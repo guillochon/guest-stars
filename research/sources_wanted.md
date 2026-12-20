@@ -29,3 +29,31 @@ login. Each entry gives the reference, why it matters, and where to get it.
 - **Link 1962**, European aurora catalog, Geofysikální sborník; **Fritz 1873**, *Verzeichniss
   beobachteter Polarlichter*. Fritz may be on archive.org or Google Books under a library login.
 
+## Nahua annals (to move those rows from unchecked to known)
+
+McDonough 2026 cites these editions; each would let us check the Nahua rows directly.
+- Tena 2011, *Anales de Cuauhtitlan*, and Tena 2012, *Tres crónicas mexicanas* (CONACULTA).
+- Celestina & Reyes García 1992, *Anales de Tecamachalco, 1398–1590* (CIESAS).
+- Sepúlveda y Herrera 1995, *Anales mexicanos: Puebla, Tepeaca, Cholula* (INAH).
+- Chimalpahin 1997, *Codex Chimalpahin*, eds. Anderson & Schroeder (Oklahoma).
+- Townsend 2010, *Here in This Year* (Stanford).
+- Zapata y Mendoza 1995, *Historia cronológica de la noble ciudad de Tlaxcala* (UAT/CIESAS).
+- Quiñones Keber 1995, *Codex Telleriano-Remensis* (Texas): folios and glosses. The codex itself is
+  digitized at Gallica (BnF Mexicain 385) and could be read directly.
+- Raczka 1979, *Winter count: A history of the Blackfoot people*, for the Bull Plume count.
+
+## Syriac, Armenian and Byzantine
+
+- **Harrak 1999**, *The Chronicle of Zuqnin, Parts III and IV, AD 488–775* (PIMS, Toronto). The full
+  English translation; gives the Zuqnin records that have no drawing.
+- **Mango & Scott 1997**, *The Chronicle of Theophanes Confessor* (Oxford), to check the 668, 675, 734
+  and 744 signs.
+- **Chabot 1927/1933**, *Chronicon anonymum Pseudo-Dionysianum* (CSCO 91, 104), may be on archive.org.
+- **Tumanyan 1968**, *History of Armenian astronomy* (Yerevan); **Vsekhsvyatskij & Tumanyan 1971**,
+  Uch. Zap. Erevan. Univ. 3, 52 (Armenian comet records); **Astapovich & Tumanyan 1969**, same journal
+  2, 40 (Armenian meteors). The main Armenian collections; Russian or Armenian, not online.
+- **Martínez et al. 2022**, Icarus 384, 115112, https://doi.org/10.1016/j.icarus.2022.115112, and
+  **Sicoli et al. 2024**, Icarus 420, 116165, https://doi.org/10.1016/j.icarus.2024.116165: orbits of
+  4th–7th-century comets that may list Byzantine and Syriac records.
+- **Triantafyllou et al. 2023**, Natural Hazards 116, 1711, https://doi.org/10.1007/s11069-022-05736-7.
+
