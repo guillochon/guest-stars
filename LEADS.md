@@ -205,3 +205,26 @@ for most of the rest.
   seen by day, so the two rows stay unchecked.
 - **Kronk.** The three files named Cometography are volume 6 and later
   volumes; the ancient comets are in volume 1, which we still do not have.
+
+## Returns of periodic comets (2026-12-20)
+
+**Halley.** The timeline now marks every perihelion of 1P/Halley on its axis. From 240 BCE the
+dates are those of Yeomans & Kiang (1981), and each return has a record. Before 240 BCE we
+integrated JPL Horizons' orbit for the 240 BCE return (record 90000001) backward. At 240 BCE
+that orbit agrees with Yeomans & Kiang to 0.1 day. It gives perihelia on 16 Sep 691, 5 Mar
+616, 3 Feb 540, 2 Jul 466, 30 Aug 391 and 31 Aug 315 BCE (Julian calendar), each uncertain by
+weeks. Only the 466 BCE return has records within a year: the Shiji comet of 467 BCE (Ho no. 13,
+which Chu Wen-hsin took for Halley) and the comet seen in Greece when the stone fell at
+Aegospotami. Both are tied to it loosely.
+
+**Swift–Tuttle.** Horizons fits 109P/Swift–Tuttle to a Chinese sighting of 69 BCE; its
+perihelion was 27 Aug 69 BCE, a week after the guest star near Guansuo (Ho no. 54) that our
+69 BCE row includes. Its earlier returns in our range, from the same orbit integrated
+backward, are 11 Dec 195, 23 Jan 322, 19 Oct 452 and 1 Jul 577 BCE. None has a record within
+a year of it. The next return, in 188 CE, falls just after the end of the timeline.
+
+**Others.** No other comet known from modern times has an orbit traced back into this period.
+Pons–Brooks, Olbers, Brorsen–Metcalf, Crommelin, Herschel–Rigollet, Ikeya–Zhang and
+Tempel–Tuttle have Horizons solutions only from 1366 onward. Hale–Bopp's previous perihelion
+was about 2200 BCE. Marsden suggested that the great comet of 372 BCE was the parent of the
+Kreutz sungrazers; that is a hypothesis about a family of comets, not a return.

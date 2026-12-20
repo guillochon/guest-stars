@@ -116,7 +116,9 @@ include the Han treatise records, Yau's aurorae, the Greek and Latin literary
 records in `research/greco_roman.md`, and the entries of four catalogs that
 were checked row by row: Ho (1962) for China and Korea, Hasegawa (1980),
 Ramsey (2007) for Greek and Latin comets, and Stothers (1979) for ancient
-aurorae. Arcs join the returns of Halley's comet, and each event with a named
+aurorae. Arcs join every return of Halley's comet from 691 BCE to 141 CE (`HALLEY` in
+`src/egs/timeline.py`): a return with no record is a faint marker in a row of its own, and
+a dotted line ties it to any comet record within a year of it. Each event with a named
 asterism has a small sky map. The positions are in `ASTERISMS` in
 `src/egs/timeline.py`; the stars and constellation lines in `data/sky.json`
 come from d3-celestial (Olaf Frohn, BSD-3-Clause), after the Yale Bright Star

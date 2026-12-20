@@ -120,6 +120,13 @@ svg.region { width: 20px; height: 20px; flex: none; }
 #chart .ev:focus-visible .hit, #chart .ev.on .hit { stroke: var(--accent); stroke-width: 1.5; fill: color-mix(in srgb, var(--accent) 13%, transparent); }
 #chart .hit { fill: transparent; stroke: transparent; }
 #chart .arc { fill: none; stroke: var(--accent); stroke-width: 1.3; stroke-dasharray: 5 3; opacity: .7; transition: opacity .2s; }
+#chart .loose { stroke: var(--accent); stroke-width: 1.1; stroke-dasharray: 1 3; stroke-linecap: round; opacity: .8; }
+#chart.focus .loose:not(.match) { opacity: .08; }
+#chart .ghost use { color: var(--muted); opacity: .42; }
+#chart .ghost:hover use, #chart .ghost.on use { opacity: .8; }
+.ghosticon { width: 19px; height: 19px; color: var(--muted); opacity: .5; }
+.lanes .tracklabel { font-family: var(--body); font-style: italic; font-size: 13px; letter-spacing: 0; color: var(--muted); }
+.lanes .tracklabel svg.region { width: 18px; height: 18px; }
 #chart .arc.hot { opacity: 1; stroke-width: 2; }
 #chart .arclabel { fill: var(--accent); font-family: var(--display); font-style: italic; font-size: 13px; }
 #chart.focus .arc:not(.match), #chart.focus .arclabel:not(.match) { opacity: .08; }
@@ -199,7 +206,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
   <header>
     <div class="kicker">Annals of the sky before the supernova of 185 CE</div>
     <h1>Early <em>guest</em> stars</h1>
-    <p class="lede">Comets, guest stars, fireballs and other sky events recorded between 687 BCE and 185 CE in the texts that we searched. Each icon marks the most likely type of the event, and its color marks the region that recorded it. Select a type in the list below to pick out its events on the timeline. A line joins records of the same year in different cultures, and dashed arcs join the returns of Halley's comet. Select an event to read its record and to see the part of the sky that the record names.</p>
+    <p class="lede">Comets, guest stars, fireballs and other sky events recorded between 687 BCE and 185 CE in the texts that we searched. Each icon marks the most likely type of the event, and its color marks the region that recorded it. Select a type in the list below to pick out its events on the timeline. A line joins records of the same year in different cultures, and dashed arcs join the returns of Halley's comet. A faint comet in the top row marks a return with no record, from the comet's computed orbit; a dotted line ties it to a record that falls within a year of it. Select an event to read its record and to see the part of the sky that the record names.</p>
     <div class="legend" id="legend"></div>
   </header>
   <section class="frame"><div class="chartrow"><div class="lanes" id="lanes" aria-hidden="true"></div><div class="scroll" id="scroll"><svg id="chart" role="group" aria-label="Timeline of events by culture"></svg></div></div><div class="scrubrow"><div class="scrublabel" aria-hidden="true">All years</div><div id="scrub" role="scrollbar" tabindex="0" aria-controls="scroll" aria-orientation="horizontal" aria-label="Years shown on the timeline"></div></div></section>
@@ -233,7 +240,8 @@ const icon = (type, cls) => `<svg class="${cls || ""}" viewBox="0 0 24 24" aria-
 // time scale: 1 px per year before 250 BCE, 5.4 px per year after
 const X0 = 30, BREAK = -250, A = 1, B = 5.4;
 const xOf = y => X0 + (y <= BREAK ? (y + 700) * A : (BREAK + 700) * A + (y - BREAK) * B);
-const W = xOf(200) + 30, LH = 84, TOP = 38, H = TOP + LANES.length * LH + 34;
+// TRACK: the row above the lanes for computed returns that no record matches
+const W = xOf(200) + 30, LH = 84, TOP = 72, TRACK = 52, H = TOP + LANES.length * LH + 34;
 
 const chart = document.getElementById("chart");
 chart.setAttribute("width", W); chart.setAttribute("height", H); chart.setAttribute("viewBox", `0 0 ${W} ${H}`);
@@ -248,6 +256,9 @@ LANES.forEach((l, i) => {
   document.getElementById("lanes").append(d);
 });
 chart.append(el("line", {x1: 0, x2: W, y1: TOP + LANES.length * LH, y2: TOP + LANES.length * LH, stroke: "var(--rule)"}));
+{ const d = document.createElement("div"); d.className = "tracklabel"; d.style.top = (TRACK - 16) + "px"; d.style.height = "32px";
+  d.innerHTML = `<svg class="region ghosticon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-comet"/></svg><span>Halley, computed</span>`;
+  document.getElementById("lanes").append(d); }
 for (let y = -700; y <= 200; y += 50) {
   if (y === 0) continue;
   if (y < BREAK && (y % 100 || y === -300)) continue;
@@ -262,6 +273,7 @@ const last = LANES.map(() => [-99, -99, -99]);
 const marks = [];
 EVENTS.forEach((e, idx) => {
   const x = xOf(e.year);
+  if (e.computed) { marks.push({e, idx, x, pts: [{li: -1, y: TRACK}]}); return; }
   const lanes = [...new Set(e.cultures.map(laneOf))].sort();
   const pts = lanes.map(li => {
     let row = [1, 0, 2].find(r => x - last[li][r] >= 24);
@@ -276,16 +288,35 @@ marks.forEach(m => { if (m.pts.length > 1) chart.append(el("line", {class: "join
 const arcsOf = {};
 ARCS.forEach((a, ai) => a.pts.slice(1).forEach((q, k) => {
   const p = a.pts[k], m1 = marks.find(m => m.idx === p.i), m2 = marks.find(m => m.idx === q.i);
-  const y1 = m1.pts.find(t => LANES[t.li][2].includes(p.culture)).y, y2 = m2.pts.find(t => LANES[t.li][2].includes(q.culture)).y;
-  const x1 = m1.x, x2 = m2.x, apex = Math.max(32, Math.min(y1, y2) - Math.min(70, (x2 - x1) * .22));
-  const cy = 2 * apex - (y1 + y2) / 2;
-  const path = el("path", {class: "arc", "data-t": "comet", "data-a": ai, d: `M${x1},${y1 - 11} Q${(x1 + x2) / 2},${cy} ${x2},${y2 - 11}`});
+  const yOf = (m, c) => c ? m.pts.find(t => LANES[t.li][2].includes(c)).y : m.pts[0].y;
+  const y1 = yOf(m1, p.culture), y2 = yOf(m2, q.culture);
+  // a cubic whose two control points sit at the same height, so the arc rises from both ends
+  // without overshooting; it stays below the year labels at the top
+  const x1 = m1.x, x2 = m2.x, top = Math.min(y1, y2) - 11, dx = x2 - x1;
+  const apex = Math.max(30, top - Math.min(60, dx * .22));
+  const path = el("path", {class: "arc", "data-t": "comet", "data-a": ai, d: `M${x1},${y1 - 11} C${x1 + dx * .3},${apex} ${x2 - dx * .3},${apex} ${x2},${y2 - 11}`});
   const t = el("title"); t.textContent = `${a.label}: ${yr(m1.e.year)} to ${yr(m2.e.year)}`; path.append(t);
   chart.append(path);
-  chart.append(el("text", {class: "arclabel", "data-t": "comet", x: (x1 + x2) / 2, y: apex + 14, "text-anchor": "middle"}, `${m2.e.year - m1.e.year - (m1.e.year < 0 && m2.e.year > 0 ? 1 : 0)} yr`));
+  chart.append(el("text", {class: "arclabel", "data-t": "comet", x: (x1 + x2) / 2, y: .25 * (y1 + y2 - 22) / 2 + .75 * apex + 13, "text-anchor": "middle"}, `${m2.e.year - m1.e.year - (m1.e.year < 0 && m2.e.year > 0 ? 1 : 0)} yr`));
   [p.i, q.i].forEach(i => (arcsOf[i] = arcsOf[i] || new Set()).add(ai));
 }));
+// loose ties: a dotted line from a computed return to each record within a year of it
+const looseOf = {};
+ARCS.forEach((a, ai) => a.pts.forEach((p, n) => p.loose.forEach(li => {
+  looseOf[li] = {ai, n};
+  const g = marks.find(m => m.idx === p.i), r = marks.find(m => m.idx === li);
+  r.pts.forEach(t => chart.append(el("line", {class: "loose", "data-t": "comet", x1: g.x, y1: TRACK + 9, x2: r.x, y2: t.y - 11})));
+})));
 marks.forEach(m => m.pts.forEach(p => {
+  if (m.e.computed) {
+    const g = el("g", {class: "ev ghost", "data-t": m.e.type, tabindex: 0, role: "button", "data-i": m.idx, "aria-label": `${yr(m.e.year)}: ${m.e.title}`});
+    g.append(el("circle", {class: "hit", cx: m.x, cy: p.y, r: 12}));
+    g.append(el("use", {href: "#i-comet", x: m.x - 9, y: p.y - 9, width: 18, height: 18}));
+    const t = el("title"); t.textContent = `${yr(m.e.year)}: ${m.e.title}`; g.append(t);
+    g.addEventListener("click", () => select(m.idx, true));
+    g.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); select(m.idx, true); } });
+    chart.append(g); return;
+  }
   const g = el("g", {class: "ev", "data-t": m.e.type, tabindex: 0, role: "button", "data-i": m.idx, "aria-label": `${yr(m.e.year)}: ${m.e.title}`});
   g.append(el("circle", {class: "hit", cx: m.x, cy: p.y, r: 13}));
   if (m.e.status === "lead") {
@@ -322,7 +353,7 @@ function drawScrub() {
   s.append(el("line", {class: "tk", x1: x0, x2: x0, y1: base - 4, y2: base + 9}));
   s.append(el("text", {class: "tl", x: x0 - 5, y: base + 19, "text-anchor": "end"}, "BCE"));
   s.append(el("text", {class: "tl", x: x0 + 5, y: base + 19}, "CE"));
-  marks.forEach(m => m.pts.forEach(p => s.append(el("rect", {class: "dot", x: m.x * sk - 1.2, y: 5 + p.li * 6, width: 2.4, height: 3.6, fill: `var(--c-${LANES[p.li][0]})`}))));
+  marks.forEach(m => m.pts.forEach(p => p.li >= 0 && s.append(el("rect", {class: "dot", x: m.x * sk - 1.2, y: 5 + p.li * 6, width: 2.4, height: 3.6, fill: `var(--c-${LANES[p.li][0]})`}))));
   winEl = el("g");
   winEl.append(el("rect", {class: "win", y: 1.5, height: base - 1.5}));
   winEl.append(el("line", {class: "winedge", y1: 1, y2: base}), el("line", {class: "winedge", y1: 1, y2: base}));
@@ -364,21 +395,25 @@ drawScrub();
 document.getElementById("legend").innerHTML =
   Object.keys(TYPES).map(t => `<button type="button" data-t="${t}" aria-pressed="false">${icon(t)}${TYPES[t]}</button>`).join("") +
   LANES.map(l => `<span>${region(l[0])}${l[1]}</span>`).join("") +
+  `<span><svg class="ghosticon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-comet"/></svg>Halley's comet, computed return with no record</span>` +
   `<span><svg viewBox="0 0 12 12" aria-hidden="true" style="width:13px;height:13px"><circle class="pos" cx="6" cy="6" r="4.6"/><circle class="posdot" cx="6" cy="6" r="1.5"/></svg>Place in the sky named; select for a map</span>`;
 
 const detail = document.getElementById("detail");
 function select(i, fromChart) {
   const e = EVENTS[i];
   document.querySelectorAll("#chart .ev").forEach(g => g.classList.toggle("on", +g.dataset.i === i));
-  const pill = e.status === "lead" ? '<span class="pill lead">Lead, unconfirmed match</span>' : e.status === "unchecked" ? '<span class="pill unchecked">Not checked against a catalog</span>' : "";
-  detail.innerHTML = `${icon(e.type)}<div class="body"><div class="when">${yr(e.year)}${e.when ? ", " + e.when : ""} · ${TYPES[e.type]} · ${e.cultures.join(" and ")}</div><h3></h3><p></p><div class="src"></div></div>`;
+  const pill = e.computed ? '<span class="pill unchecked">Computed, not a record</span>' : e.status === "lead" ? '<span class="pill lead">Lead, unconfirmed match</span>' : e.status === "unchecked" ? '<span class="pill unchecked">Not checked against a catalog</span>' : "";
+  detail.innerHTML = `${icon(e.type)}<div class="body"><div class="when">${yr(e.year)}${e.when ? ", " + e.when : ""} · ${e.computed ? "Halley's comet · computed from its orbit" : TYPES[e.type] + " · " + e.cultures.join(" and ")}</div><h3></h3><p></p><div class="src"></div></div>`;
   detail.append(skyMap(e));
   const hot = arcsOf[i] || new Set();
   chart.querySelectorAll(".arc").forEach(a => a.classList.toggle("hot", hot.has(+a.dataset.a)));
+  const note = text => { const r = document.createElement("div"); r.className = "returns"; r.textContent = text;
+    detail.querySelector(".body").insertBefore(r, detail.querySelector(".src")); };
   hot.forEach(ai => { const a = ARCS[ai], n = a.pts.findIndex(p => p.i === i);
-    const r = document.createElement("div"); r.className = "returns";
-    r.textContent = `Return ${n + 1} of the ${a.pts.length} returns of ${a.label} on this timeline; the dashed arcs join them.`;
-    detail.querySelector(".body").insertBefore(r, detail.querySelector(".src")); });
+    note(`Return ${n + 1} of the ${a.pts.length} returns of ${a.label} between ${yr(EVENTS[a.pts[0].i].year)} and ${yr(EVENTS[a.pts[a.pts.length - 1].i].year)}; perihelion ${a.pts[n].date}. The dashed arcs join them.`); });
+  if (looseOf[i]) { const {ai, n} = looseOf[i], a = ARCS[ai];
+    chart.querySelectorAll(".arc").forEach(x => x.classList.toggle("hot", +x.dataset.a === ai));
+    note(`Possibly ${a.label}: it passed perihelion on ${a.pts[n].date}, by the computed orbit. The dotted line joins this record to that return.`); }
   detail.querySelector("h3").textContent = e.title;
   detail.querySelector("p").innerHTML = pill;
   detail.querySelector("p").append(e.detail);
@@ -409,6 +444,7 @@ function circle(c) {
 }
 function skyMap(e) {
   const fig = document.createElement("figure"); fig.className = "skymap";
+  if (e.computed) { fig.innerHTML = '<p class="none">A computed return: no record gives a place in the sky.</p>'; return fig; }
   if (!e.sky.length) { fig.innerHTML = '<p class="none">The record names no place in the sky, so we show no map.</p>'; return fig; }
   const s = el("svg", {viewBox: `-14 -4 ${MW + 18} ${MH + 16}`, role: "img", "aria-label": `Sky map shading ${e.sky.map(a => a.name).join(", ")}`});
   const cp = el("clipPath", {id: "skyclip"}); cp.append(el("rect", {x: 0, y: 0, width: MW, height: MH})); s.append(cp);
@@ -442,7 +478,7 @@ const rows = document.getElementById("rows");
 function drawRows() {
   rows.innerHTML = "";
   EVENTS.forEach((e, i) => {
-    if (filter && e.type !== filter) return;
+    if (e.computed || (filter && e.type !== filter)) return;
     const tr = document.createElement("tr");
     if (e.status === "lead") tr.className = "rowlead";
     tr.innerHTML = `<td class="y">${yr(e.year)}</td><td class="i">${icon(e.type)}</td><td></td><td></td><td></td>`;
@@ -455,7 +491,7 @@ function drawRows() {
 }
 const fb = document.getElementById("filters");
 [["", "All"], ...Object.entries(TYPES)].forEach(([t, label]) => {
-  const n = t ? EVENTS.filter(e => e.type === t).length : EVENTS.length;
+  const n = EVENTS.filter(e => !e.computed && (!t || e.type === t)).length;
   const b = document.createElement("button");
   b.type = "button"; b.innerHTML = (t ? icon(t) : "") + `${label} <span>${n}</span>`;
   b.setAttribute("aria-pressed", t ? "false" : "true");
@@ -477,7 +513,7 @@ drawRows();
 const leadI = EVENTS.findIndex(e => e.status === "lead");
 select(leadI < 0 ? 0 : leadI, true);
 document.getElementById("scroll").scrollLeft = Math.max(0, xOf(-250) - 40);
-addEventListener("claude:export", e => e.detail.setRows("#rows", EVENTS.map(v => ({Year: yr(v.year), When: v.when, Type: TYPES[v.type], Event: v.title, "Recorded in": v.cultures.join(", "), Detail: v.detail, Source: v.source, Status: v.status}))));
+addEventListener("claude:export", e => e.detail.setRows("#rows", EVENTS.filter(v => !v.computed).map(v => ({Year: yr(v.year), When: v.when, Type: TYPES[v.type], Event: v.title, "Recorded in": v.cultures.join(", "), Detail: v.detail, Source: v.source, Status: v.status}))));
 </script>
 </body>
 </html>
@@ -578,10 +614,58 @@ ASTERISMS: dict[str, tuple[float, float, float]] = {
     "Langhu": (105.0, -22.0, 8), "Hu": (111.0, -27.0, 6), "Yulin": (340.0, -15.0, 8),
     "Zuozhifa": (184.9, -0.7, 3), "Nanmen": (211.0, -55.0, 5),
 }
-# Repeat appearances of one object, joined on the timeline by arcs: the returns of comet
-# 1P/Halley that the timeline carries, keyed by (year, culture of the icon to join).
-RETURNS = {"1P/Halley": [(-240, "China"), (-164, "Babylonia"), (-87, "China"), (-12, "China"),
-                         (66, "China"), (141, "China")]}
+# Every perihelion of comet 1P/Halley on the time axis, joined by arcs: (year, Julian date,
+# culture of the record to join or None). From 240 BCE the dates are Yeomans & Kiang's (1981),
+# as tabulated by Yau (1988, Table 3.2). Before that no observation fixes the orbit, and the dates
+# come from JPL Horizons' solution for the return of 240 BCE (record 90000001) integrated
+# backward, which matches Yeomans & Kiang to 0.1 day at 240 BCE; they may be off by weeks.
+HALLEY = [(-691, "16 Sep", None), (-616, "5 Mar", None), (-540, "3 Feb", None), (-466, "2 Jul", None),
+          (-391, "30 Aug", None), (-315, "31 Aug", None), (-240, "25 May", "China"),
+          (-164, "12 Nov", "Babylonia"), (-87, "6 Aug", "China"), (-12, "10 Oct", "China"),
+          (66, "26 Jan", "China"), (141, "22 Mar", "China")]
+HORIZONS = "https://ssd.jpl.nasa.gov/horizons/app.html#/"
+
+
+def yr(y: int) -> str:
+    return f"{-y} BCE" if y < 0 else f"{y} CE"
+
+
+def near_comet(e: dict, year: int) -> bool:
+    """A record that may be a comet and falls within a year of the given year."""
+    gap = abs(e["year"] - year) - (1 if (e["year"] < 0) != (year < 0) else 0)
+    return gap <= 1 and (e["type"] in ("comet", "uncertain") or "comet" in e["title"].lower())
+
+
+def halley(events: list[dict]) -> dict:
+    """Join recorded returns, add a computed marker for each return with no record, and tie
+    records that fall within a year of an unrecorded return to it loosely."""
+    pts, ghosts = [], []
+    for year, date, culture in HALLEY:
+        if culture:
+            hits = [i for i, e in enumerate(events) if e["year"] == year and culture in e["cultures"]
+                    and "Halley" in e["title"]]
+            assert len(hits) == 1, (year, culture, hits)
+            pts.append({"i": hits[0], "culture": culture, "date": f"{date} {yr(year)}", "loose": []})
+            continue
+        loose = [i for i, e in enumerate(events) if near_comet(e, year)]
+        names = "; ".join(f"\u201c{events[i]['title']}\u201d ({' and '.join(events[i]['cultures'])}, "
+                          f"{yr(events[i]['year'])})" for i in loose)
+        detail = (f"Halley's comet passed perihelion on {date} {yr(year)} (Julian calendar). The date comes "
+                  "from JPL's orbit for the return of 240 BCE, integrated backward; no record before 240 BCE "
+                  "fixes the orbit, so it may be off by weeks. ")
+        detail += (f"Records within a year of it that may be this return: {names}. The dotted lines join them."
+                   if loose else "No record on this timeline is dated to this return.")
+        ghosts.append({"year": year, "when": date, "type": "comet", "cultures": [], "computed": True,
+                       "title": "Halley's comet, computed return", "detail": detail, "status": "computed",
+                       "source": "JPL Horizons, 1P record 90000001",
+                       "cites": [{"text": "JPL Horizons, 1P record 90000001", "url": HORIZONS}], "sky": []})
+        pts.append({"ghost": len(ghosts) - 1, "date": f"{date} {yr(year)}", "loose": loose})
+    base = len(events)
+    events.extend(ghosts)
+    for q in pts:
+        if "ghost" in q:
+            q["i"] = base + q.pop("ghost")
+    return {"name": "1P/Halley", "label": "Halley's comet", "pts": pts}
 
 
 def sky(e: dict) -> list[dict]:
@@ -621,15 +705,7 @@ def build() -> Path:
             r["sky"] = sky(r)
             events.append(r)
     events.sort(key=lambda r: r["year"])
-    arcs = []
-    for name, stops in RETURNS.items():
-        pts = []
-        for year, culture in stops:
-            hits = [i for i, e in enumerate(events) if e["year"] == year and culture in e["cultures"]
-                    and "Halley" in e["title"]]
-            assert len(hits) == 1, (name, year, culture, hits)
-            pts.append({"i": hits[0], "culture": culture})
-        arcs.append({"name": name, "label": "Halley's comet", "pts": pts})
+    arcs = [halley(events)]
     stars = json.loads((DATA / "sky.json").read_text(encoding="utf-8"))
     dest = OUT / "timeline" / "index.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
@@ -637,5 +713,6 @@ def build() -> Path:
             .replace("__SKY__", json.dumps({"stars": stars["stars"], "lines": stars["lines"]}, separators=(",", ":")))
             .replace("__ARCS__", json.dumps(arcs)))
     dest.write_text(page, encoding="utf-8", newline="\n")
-    print(f"{len(events)} events -> {dest}")
+    print(f"{sum(not e.get('computed') for e in events)} events and "
+          f"{sum(bool(e.get('computed')) for e in events)} computed returns -> {dest}")
     return dest
