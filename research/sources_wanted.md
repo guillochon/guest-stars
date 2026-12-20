@@ -57,3 +57,18 @@ McDonough 2026 cites these editions; each would let us check the Nahua rows dire
   4th–7th-century comets that may list Byzantine and Syriac records.
 - **Triantafyllou et al. 2023**, Natural Hazards 116, 1711, https://doi.org/10.1007/s11069-022-05736-7.
 
+## Western aurorae
+
+- **Link 1962**, "Observations et catalogue des aurores boréales apparues en Occident de -626 à 1600",
+  Geofysikální sborník 1962, 297–392, and **Link 1964** (1601–1700). The main Western catalog: 145
+  timeline rows titled "Aurora listed in …" come from it through Silverman's catalog with no description;
+  the original would supply one for each. Not online; Czech Academy of Sciences libraries.
+- **Basurah 2006**, "Records of aurora in the Islamic chronicles during 9th–16th centuries", JASTP 68, 937,
+  https://doi.org/10.1016/j.jastp.2005.10.016 (Elsevier). The main Islamic aurora list.
+- **Bekli & Chadou 2019**, Advances in Space Research 64, 1011, https://doi.org/10.1016/j.asr.2019.05.024.
+- **Britton 1937**, *A Meteorological Chronology to A.D. 1450*, Geophysical Memoirs 70 (HMSO).
+- **Schove 1955**, JGR 60, 127, https://doi.org/10.1029/JZ060i002p00127.
+- **Vaquero & Vázquez 2009**, *The Sun Recorded Through History* (Springer),
+  https://doi.org/10.1007/978-0-387-92790-9.
+- **Sviatskij 1934** (Russian aurora catalog), **Seydl 1955**, **Botley 1964**, **Hellmann 1921**.
+
