@@ -37,11 +37,15 @@ STORY = re.compile(
 STORY_SRC = re.compile(r"\b(Sibylline|Lycosthenes|Garcilaso|Durán|Tezozómoc|Cotterill|Tankersley|HAO n\.d\.|"
                        r"Brandt & Williamson|Barentine|Robbins & Westmoreland|Miller 1955)\b")
 VAGUE = re.compile(r"(No description is available|Known only from Pingré|listed by Pingré|"
-                   r"Pingré \(p\. \d+\) lists|milk|blood rain|rained blood|armies? (?:in|fighting in) the sky|"
+                   r"Pingré \(p\. \d+\) lists|milk rain|rained milk|blood rain|rained blood|armies? (?:in|fighting in) the sky|"
                    r"battle in the sky|arms seen|fighting in the sky|may have been a halo|probably hail)", re.I)
-PHYSICAL = re.compile(r"(Its remnant is|Halley|Swift.Tuttle|Tempel.Tuttle|Pons.Brooks|Leonid|Perseid|Lyrid|"
-                      r"Eta Aquariid|Draconid|Geminid|meteorite|ice cores?|sulfate|Tambora|Laki|Krakatoa|"
-                      r"Eldgjá|Carrington|magnetic storm|magnetometer)", re.I)
+PHYSICAL_TITLE = re.compile(r"(Halley|Swift.Tuttle|Tempel.Tuttle|Pons.Brooks|Biela|Encke|Leonid|Perseid|Lyrid|"
+                            r"Eta Aquariid|Draconid|Geminid|Andromedid|meteorite|Tambora|Laki|Krakatoa|Carrington)", re.I)
+PHYSICAL = re.compile(r"(Its remnant is|ice cores?|sulfate layer|magnetic storm|magnetometer)", re.I)
+# a firm identification with a periodic comet or meteor stream in the text, not a passing comparison
+IDENT = re.compile(r"(?<!not )(?<!thought it )(?<!may be )(?<!probably )(?<!perhaps )(?<!possibly )"
+                   r"\b(?:is|was|were|are|return of|passage of|perihelion of|identif\w+ (?:it )?with) "
+                   r"(?:comet )?(?:Halley|Swift.Tuttle|Tempel.Tuttle|Pons.Brooks|the Leonid|the Perseid|the Lyrid)", re.I)
 
 
 def overrides(path: Path) -> dict[tuple[int, str], tuple[str, str]]:
@@ -58,7 +62,7 @@ def grade(e: dict, over: dict) -> tuple[str, str]:
         return over[key]
     text = f'{e["title"]} {e["detail"]}'
     lanes = {LANE.get(c, "americas") for c in e["cultures"]}
-    if PHYSICAL.search(text):
+    if PHYSICAL_TITLE.search(e["title"]) or PHYSICAL.search(text) or IDENT.search(e["detail"]):
         return "confirmed", "Physical evidence ties it down: a remnant, a known comet orbit or meteor stream, a meteorite, or a volcanic or magnetic record."
     if len(lanes) > 1 and e["type"] != "uncertain":
         return "confirmed", "Observers in more than one region recorded it independently."
@@ -66,6 +70,6 @@ def grade(e: dict, over: dict) -> tuple[str, str]:
         return "confirmed", "Followed by astronomers whose positions fix an orbit or a light curve."
     if STORY.search(text) or STORY_SRC.search(e["source"]):
         return "story", "A legend, portent story, later tradition or proposed reading of an image, not a dated observation."
-    if e["type"] == "uncertain" or VAGUE.search(text) or re.search(r"\b(doubts?|doubtful|unreliable|copied from)\b", text, re.I):
+    if e["type"] == "uncertain" or VAGUE.search(text):
         return "uncertain", "The record is vague, second-hand or without text, or what was seen is disputed."
     return "record", "A dated observation in a contemporary record."

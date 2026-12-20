@@ -139,3 +139,24 @@ BSD-3-Clause), after the Yale Bright Star Catalog.
 
 Papers retrieved through SciX are in `scix_fulltext/`, and papers that the
 user downloaded are in `papers/`; git ignores both.
+
+### Trust grades
+
+Every record carries one of four grades, shown on the chart (a ring for confirmed, faded icons for
+uncertain, the faintest for stories) and in the detail panel with a one-line reason. The Trust control
+hides everything below a chosen grade.
+
+- **confirmed**: independent observers in more than one region, or physical evidence (a remnant, a
+  periodic comet's computed return, a known meteor stream, a recovered meteorite, a volcanic layer, a
+  magnetic record, a telescopic orbit).
+- **record**: a dated sighting in a contemporary text.
+- **uncertain**: vague, second-hand, late, undescribed, or disputed.
+- **story**: legend, oracle, portent told after the fact, later tradition, or a modern proposal that an
+  image shows the event.
+
+`src/egs/grade.py` assigns a first grade by rule; `data/grades.csv` (year, title, grade, reason) holds
+the hand judgments that override it. About 2,500 rows were reviewed by hand on 2026-12-20: everything
+before 500, everything outside East Asia, and every uncertain or sky row.
+
+Research notes: `research/sources_wanted.md` lists the works we could not reach; `LEADS.md` lists open
+questions; `research/factcheck_2026-12-20.md` is a check of 50 sampled rows against their sources.
