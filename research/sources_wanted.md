@@ -157,3 +157,15 @@ McDonough 2026 cites these editions; each would let us check the Nahua rows dire
 - **Kronk 1999**, *Cometography* vol. 1 (Cambridge), https://doi.org/10.1017/CBO9780511564338. Only volumes
   5–6 are in papers/.
 
+## Japan 887–1400
+
+- **Kanda Shigeru 1935**, *Nihon tenmon shiryō* (reprint Hara Shobō 1978): the master collection of
+  Japanese sky records before 1600 (Venus by day, meteors, stone falls, vapors). Many timeline rows cite it
+  second-hand. NDL Digital Collections may have it behind a login: https://dl.ndl.go.jp
+- **Nihon kiryaku, Fusō ryakki, Hyakurenshō, Meigetsuki, Dainihonshi 359–364**: in *Shintei zōho kokushi
+  taikei* on NDL; not transcribed online.
+- **Azuma kagami vols. 6–51**: Kokushi taikei edition on NDL (pid 991112); Wikisource has only vols. 1–5, 52.
+- **Kataoka et al. 2017**, Space Weather 15, 392, https://doi.org/10.1002/2016SW001493 (Wiley returned 403):
+  the 1204 aurora.
+- **Saitō Kuniji 1999**, *Teika "Meigetsuki" no tenmon kiroku* (Keiyūsha), and **Saitō 1986**.
+
