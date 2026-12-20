@@ -82,3 +82,13 @@ McDonough 2026 cites these editions; each would let us check the Nahua rows dire
   behind the bare comet rows of 1029, 1052 and 1182. On archive.org, but the passages need finding.
 - **Dall'Olmo 1978**, "Meteors, meteor showers and meteorites in the Middle Ages", JHA 9, 123.
 
+## Mesopotamia
+
+- **Sachs & Hunger, ADART II (1989)**, the printed reconstruction of diary −165A (Austrian Academy of
+  Sciences Press); the online text lacks the restored "torch" line.
+- **Stephenson, Willis & Hallinan 2004**, "The earliest datable observation of the aurora borealis",
+  Astronomy & Geophysics 45, 6.15, https://doi.org/10.1046/j.1468-4004.2004.45615.x (Wiley).
+- **Stephenson & Walker 1985**, *Halley's Comet in History* (British Museum Publications); may list
+  fireballs the online search missed.
+- Many diary fragments in the British Museum remain unpublished; only the 401 texts on Oracc were searched.
+
