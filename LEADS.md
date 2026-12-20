@@ -290,3 +290,7 @@ cannot be traced back for centuries with any confidence, and they were faint.
   month of 885 gives Sep 12, which the timeline uses.
 - **Comet of 868 (Hasegawa 471):** the Sandai jitsuroku first reports it on 867 Dec 22.
 - **Yau App. V no. 98** is labelled Japan but cites the Jiu Wudaishi, a Chinese history.
+- **Liaoshi 3, "stars fell like rain in the south-west"**, 9th month, probably 936: not yet on the
+  timeline; year unchecked.
+- **Southern Song daytime meteors:** the Songshi has about 15 bare "a star fell by day" entries 1161–1243;
+  only 1158 is a row.
