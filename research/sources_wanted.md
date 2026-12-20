@@ -72,3 +72,13 @@ McDonough 2026 cites these editions; each would let us check the Nahua rows dire
   https://doi.org/10.1007/978-0-387-92790-9.
 - **Sviatskij 1934** (Russian aurora catalog), **Seydl 1955**, **Botley 1964**, **Hellmann 1921**.
 
+## Byzantine chronicles
+
+- **Telelis 2004**, *Μετεωρολογικά φαινόμενα και κλίμα στο Βυζάντιο* (Academy of Athens). The full
+  catalog of Byzantine sky phenomena; print only.
+- **Talbot & Sullivan 2005**, *The History of Leo the Deacon* (Dumbarton Oaks), for the 975, 986 and 989
+  records.
+- **Corpus Scriptorum Historiae Byzantinae** (Bonn, 1828–97): Cedrenus, Glycas, Zonaras and Gregoras,
+  behind the bare comet rows of 1029, 1052 and 1182. On archive.org, but the passages need finding.
+- **Dall'Olmo 1978**, "Meteors, meteor showers and meteorites in the Middle Ages", JHA 9, 123.
+
