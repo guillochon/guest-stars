@@ -1,0 +1,115 @@
+# early-guest-stars
+
+Searches early Chinese texts for records of transient stars dated before 185 CE
+(SN 185) that are missing from the published catalogues.
+
+The output is a list of leads for close reading. Nothing here is a detection.
+
+## Run
+
+```
+uv venv
+uv pip install -e ".[dev]"
+.venv/Scripts/python -m egs.cli all      # fetch, extract, match
+.venv/Scripts/python -m pytest -q
+```
+
+`egs fetch` clones 34 texts from Kanripo (about 190 MB) into `corpus/`.
+`egs extract` and `egs match` take under a minute. The process lowers its own
+priority.
+
+## Steps
+
+| Step | Module | Does | Writes |
+|---|---|---|---|
+| fetch | `fetch.py` | clones the texts in `sources.toml` | `corpus/` |
+| extract | `parse.py`, `extract.py` | finds every transient-star term, assigns a year, sets flags | `out/passages.csv` |
+| match | `match.py` | compares dated passages with known events | `out/years.csv`, `out/candidates.md` |
+
+**Terms.** 客星, 星孛, 彗星, 長星, 蓬星, 燭星, 星晝見, 有星出, 大星, 景星 and
+related forms; the list is `TERMS` in `extract.py`.
+
+**Dating.** A scan of the main text tracks the current reign or era and year:
+`元光元年`, `孝文後二年`, `昭公十七年`, the change formula `改元為建武`, and bare
+year markers such as `二年春` inside an annal. `conf` says how the year was
+obtained: `explicit` (a full date within 80 characters), `near` (within 400),
+`far`, or empty. Era names come from `data/eras.csv`, built from the
+zh.wikipedia era list by `egs build-eras`. Years BCE are negative with no year
+zero.
+
+**Known events.** Two sources:
+
+- records in the treatise chapters named by `canon` in `sources.toml` (Shiji
+  天官書, the 天文志 and 五行志 of the two Han histories, Wenxian tongkao 象緯考);
+- `data/known_events.csv`, entries from published catalogues.
+
+**Candidates.** A year before 185 CE with a usable passage and no known event
+within one year. `candidates.md` has two tiers: A, no record anywhere in the
+standard histories; B, a record in an annal or biography of a standard history
+but not in a treatise.
+
+## Limits
+
+- `data/known_events.csv` holds 36 events: guest stars from Hoffmann, Vogt &
+  Protte (2020), Stephenson & Green (2009) and Yau (1988), and the Chinese
+  comets to 147 BCE from the public sample of Kronk's *Cometography*, which
+  cites Ho (1962). After 147 BCE, and for guest stars
+  throughout, it is incomplete. Ho (1962) and Xu, Pankenier & Jiang (2000) are
+  the full catalogues and are not machine-readable; tier B must be checked
+  against them by hand, and the file extended as that is done.
+- Dates are assigned by rule and fail in known ways: an era carried too far
+  through an annal, an era name reused by a later dynasty (`era_ambiguous`,
+  with the alternatives in `year_alts`), a date that belongs to a neighbouring
+  quotation. Read the passage before trusting the year.
+- A term match is not an observation. Essays, memorials and omen lore use the
+  same words; the `omen`, `planet`, `meteor` and `has_month_day` flags help but
+  do not decide.
+- 3334 of 5928 passages have no trusted year and never reach the matching
+  step. They are in `passages.csv` with `conf` empty or `far`. Most are omen
+  lore in the Kaiyuan zhanjing; 267 carry a month or day and no omen wording.
+- Excavated manuscripts (Mawangdui, Juyan, Dunhuang, the Tsinghua slips) are
+  not in Kanripo and are not searched.
+- The Siku editions in Kanripo have copying errors and no punctuation.
+
+## Other branches
+
+Each of these is a separate command with its own output; none feeds the
+matching step.
+
+| Command | Source | Output |
+|---|---|---|
+| `egs assyrian` | State Archives of Assyria 8 and 10 on Oracc: 955 reports and letters, about 680 to 650 BCE | `out/assyrian.csv`, `.md` |
+| `egs diaries` | Babylonian Astronomical Diaries and related texts on Oracc (ADART 1-3, 5, 6): 692 tablets | `out/diaries.csv`, `.md` |
+| `egs roman` | Julius Obsequens, *Liber prodigiorum*: 72 consular years, 190 to 11 BCE | `out/roman.csv` |
+| `egs timeline` | `data/timeline.csv`, the hand-checked event table | `out/timeline/index.html` |
+
+The timeline is published to GitHub Pages by `.github/workflows/pages.yml` on
+every push to `main`. Each citation in its source column links to the cited
+work; the patterns are `CITATIONS` in `src/egs/timeline.py`, and `egs timeline`
+prints any citation that matches none of them.
+
+The Oracc texts are lemmatised JSON with no running translation, so
+`src/egs/oracc.py` searches by Akkadian citation form (comet, meteor, flash,
+torch, glow) and prints a word-by-word gloss. A second net tries sign
+spellings on every word, so that a broken or unlemmatised word is still found.
+The `.md` report adds the English translation from each tablet's Oracc page.
+A line that opens with the sign for "if" is flagged `omen`.
+
+The early chapters of the Samguk sagi (1, 2, 13-16, 23) were fetched from
+Chinese Wikisource into `corpus/samguk/` and read by hand; there is no command
+for them.
+
+## State (2026-12-20)
+
+100 Chinese sources, 8202 passages, 193 years with a usable passage; 46 tier A
+and 31 tier B candidate years. All of tier A has been read. The 66 sources
+added on 2026-12-20 gave 37 new candidate years and no new event: nearly all
+are misdated, because a regnal year of a ruler the dater does not know (Qin
+Zhaoxiang, the Zhou kings) is attached to the nearest Lu duke. Tier B is
+unchecked against Ho (1962).
+
+One lead stands: the comet of 210 BCE; see `LEADS.md`. The Assyrian,
+Babylonian and Roman branches gave no new event. `data/timeline.csv` holds the
+75 events checked so far, and `out/timeline/index.html` draws them.
+
+Papers retrieved through SciX are in `scix_fulltext/` (ignored by git).

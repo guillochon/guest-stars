@@ -1,0 +1,24 @@
+[project]
+name = "early-guest-stars"
+version = "0.1.0"
+description = "Search early Chinese texts for transient-star records missing from the published catalogues"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+# Only needed to rebuild data/eras.csv from Wikipedia.
+eras = ["opencc-python-reimplemented"]
+dev = ["pytest"]
+
+[project.scripts]
+egs = "egs.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sky events before SN 185</title>
+<meta name="claude:search" content="A timeline of comets, guest stars, fireballs and other sky events recorded between 675 BCE and 185 CE in Chinese, Korean, Babylonian, Assyrian and Roman texts. Each event has an icon for its most likely type and sits in a lane for the culture that recorded it. Select an event to read the record and its source; filter the list by type.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+DW+Pica:ital@0;1&family=IM+Fell+DW+Pica+SC&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Layout: a plate from a printed annal. Four culture lanes on one scrolling time axis inside a
+   double-ruled border; the register of records sits below as a ruled ledger.
+   Type: Fell types (cut c. 1670) for display, Gentium Book for text, since it carries Akkadian diacritics.
+   Colour: laid paper and iron-gall ink; one pigment per culture (cinnabar, verdigris, lapis, Tyrian purple). */
+:root {
+  --paper: #e9e6da;
+  --panel: #f2efe5;
+  --ink: #1d1d26;
+  --muted: #5e5a4e;
+  --rule: #b8b3a0;
+  --accent: #27325c;
+  --rubric: #8a1a14;
+  --lead: #96650a;
+  --c-china: #b3261e;
+  --c-korea: #1f6f5c;
+  --c-meso: #1f3f8a;
+  --c-rome: #6b2a6e;
+  --display: "IM Fell DW Pica", "Gentium Book Plus", Georgia, serif;
+  --caps: "IM Fell DW Pica SC", "IM Fell DW Pica", Georgia, serif;
+  --body: "Gentium Book Plus", "Iowan Old Style", Georgia, serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #0d1021; --panel: #13172e; --ink: #ebe4cf; --muted: #a59e89; --rule: #3a4066;
+    --accent: #d2ba6e; --rubric: #e37b68; --lead: #ecc552;
+    --c-china: #f08672; --c-korea: #62c8ab; --c-meso: #8eabf5; --c-rome: #cf98dc;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #0d1021; --panel: #13172e; --ink: #ebe4cf; --muted: #a59e89; --rule: #3a4066;
+  --accent: #d2ba6e; --rubric: #e37b68; --lead: #ecc552;
+  --c-china: #f08672; --c-korea: #62c8ab; --c-meso: #8eabf5; --c-rome: #cf98dc;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background-color: var(--paper);
+  background-image: repeating-linear-gradient(90deg, color-mix(in srgb, var(--ink) 4%, transparent) 0 1px, transparent 1px 27px);
+  color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.5;
+}
+main { max-width: 1180px; margin: 0 auto; padding: 40px 24px 64px; display: flex; flex-direction: column; gap: 30px; }
+header { display: flex; flex-direction: column; gap: 14px; padding-bottom: 22px; border-bottom: 3px double var(--ink); }
+.kicker { font-family: var(--caps); font-size: 15px; letter-spacing: .14em; color: var(--rubric); }
+h1 { font-family: var(--display); font-weight: 400; font-size: 58px; line-height: 1.02; margin: 0; text-wrap: balance; letter-spacing: -.005em; }
+h1 em { font-style: italic; }
+h2 { font-family: var(--display); font-style: italic; font-weight: 400; font-size: 30px; margin: 0; }
+p { margin: 0; max-width: 66ch; }
+.lede::first-letter { font-family: var(--display); font-size: 3.1em; line-height: .82; float: left; padding: 5px 2px 0 0; color: var(--rubric); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: center; font-size: 15px; font-style: italic; color: var(--muted); clear: both; }
+.legend span { display: inline-flex; align-items: center; gap: 7px; }
+.legend svg { width: 19px; height: 19px; color: var(--ink); }
+svg.region { width: 20px; height: 20px; flex: none; }
+.lanes svg.region { width: 24px; height: 24px; }
+.legend svg.region { width: 21px; height: 21px; }
+.culture { display: inline-flex; align-items: center; gap: 5px; margin-right: 12px; white-space: nowrap; }
+.culture svg.region { width: 17px; height: 17px; }
+.swatch { width: 9px; height: 9px; display: inline-block; transform: rotate(45deg); }
+.frame { background: var(--panel); border: 1px solid var(--ink); box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px var(--ink); }
+.scroll { overflow-x: auto; flex: 1; min-width: 0; }
+.chartrow { display: flex; }
+.lanes { flex: none; width: 124px; border-right: 1px solid var(--ink); position: relative; font-family: var(--caps); font-size: 14px; letter-spacing: .04em; color: var(--ink); }
+.lanes div { position: absolute; left: 12px; right: 6px; display: flex; gap: 8px; align-items: center; line-height: 1.15; }
+@media (max-width: 520px) { .lanes { width: 92px; font-size: 12px; } }
+#chart { display: block; }
+#chart text { font-family: var(--body); fill: var(--muted); font-size: 13px; }
+#chart .tick { font-family: var(--display); font-style: italic; font-size: 14px; fill: var(--ink); }
+#chart .ev { cursor: pointer; }
+#chart .ev:focus { outline: none; }
+#chart .ev:focus-visible .hit, #chart .ev.on .hit { stroke: var(--accent); stroke-width: 1.5; fill: color-mix(in srgb, var(--accent) 13%, transparent); }
+#chart .hit { fill: transparent; stroke: transparent; }
+#chart .leadring { fill: none; stroke: var(--lead); stroke-width: 1.5; stroke-dasharray: 2 3; }
+#chart .leadlabel { fill: var(--lead); font-family: var(--display); font-style: italic; font-size: 15px; }
+#detail { padding: 22px 26px; display: flex; gap: 20px; align-items: flex-start; min-height: 120px; }
+#detail svg { width: 46px; height: 46px; flex: none; color: var(--rubric); }
+#detail .when { font-family: var(--caps); font-size: 14px; letter-spacing: .08em; color: var(--muted); }
+#detail h3 { font-family: var(--display); font-size: 30px; line-height: 1.1; margin: 4px 0 10px; font-weight: 400; text-wrap: balance; }
+#detail .src { color: var(--muted); font-size: 15px; font-style: italic; margin-top: 10px; padding-top: 8px; border-top: 1px dotted var(--rule); }
+.pill { font-family: var(--caps); font-size: 14px; letter-spacing: .06em; margin-right: 8px; }
+.pill::after { content: "."; }
+.pill.lead { color: var(--lead); }
+.pill.unchecked { color: var(--muted); }
+.filters { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.filters button { font: inherit; font-size: 16px; font-style: italic; color: var(--muted); background: none; border: 0; border-bottom: 1px solid transparent; padding: 2px 0; cursor: pointer; display: inline-flex; gap: 6px; align-items: center; }
+.filters button svg { width: 16px; height: 16px; }
+.filters button:hover { color: var(--ink); border-bottom-color: var(--rule); }
+.filters button[aria-pressed="true"] { color: var(--rubric); border-bottom-color: var(--rubric); }
+.filters button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.filters button span { font-style: normal; font-size: 13px; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 16px; }
+th, td { text-align: left; padding: 7px 14px; border-bottom: 1px dotted var(--rule); vertical-align: top; }
+th { font-family: var(--caps); font-size: 14px; letter-spacing: .08em; color: var(--ink); font-weight: 400; border-bottom: 3px double var(--ink); padding-top: 10px; }
+tbody tr:last-child td { border-bottom: 0; }
+td.y { font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; width: 1%; }
+th:first-child { text-align: right; }
+td.i { width: 1%; padding-right: 0; }
+td.i svg { width: 20px; height: 20px; display: block; margin-top: 2px; }
+td:nth-child(3) { font-family: var(--display); font-size: 18px; }
+td:nth-child(4), td:nth-child(5) { color: var(--muted); font-size: 15px; }
+td:nth-child(5) { font-style: italic; }
+tr.rowlead td { background: color-mix(in srgb, var(--lead) 13%, transparent); }
+tbody tr { cursor: pointer; }
+tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent); }
+#detail .src a, td a { color: inherit; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 2px; }
+#detail .src a:hover, td a:hover { color: var(--rubric); text-decoration-color: currentColor; }
+.note { color: var(--muted); font-size: 15px; font-style: italic; }
+@media (max-width: 620px) { h1 { font-size: 38px; } h2 { font-size: 24px; } #detail { flex-direction: column; gap: 10px; padding: 16px; } #detail h3 { font-size: 24px; } body { font-size: 16px; } }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-comet" viewBox="0 0 24 24"><path d="M3 4l9.5 9.5M6.5 3l7.6 9M3 7.5l8.6 7.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="16" cy="16" r="4.2" fill="currentColor"/></symbol>
+    <symbol id="i-nova" viewBox="0 0 24 24"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z" fill="currentColor"/></symbol>
+    <symbol id="i-supernova" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M12 3l1.7 5 4.7-2.4-2.4 4.7 5 1.7-5 1.7 2.4 4.7-4.7-2.4L12 21l-1.7-5-4.7 2.4 2.4-4.7-5-1.7 5-1.7-2.4-4.7 4.7 2.4z" fill="currentColor"/></symbol>
+    <symbol id="i-meteor" viewBox="0 0 24 24"><path d="M21 3L8 16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M17 3l-7 7M21 8l-6 6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><path d="M6.5 14.5l1.2 2.3 2.3 1.2-2.3 1.2-1.2 2.3-1.2-2.3L3 18l2.3-1.2z" fill="currentColor"/></symbol>
+    <symbol id="i-sky" viewBox="0 0 24 24"><path d="M2 9c3-4 5 4 8 0s5 4 8 0 3 1 4 0M2 14c3-4 5 4 8 0s5 4 8 0 3 1 4 0M2 19c3-4 5 4 8 0s5 4 8 0 3 1 4 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-planet" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="currentColor"/><ellipse cx="12" cy="12" rx="10.5" ry="3.6" fill="none" stroke="currentColor" stroke-width="1.5" transform="rotate(-22 12 12)"/></symbol>
+    <symbol id="i-uncertain" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3.2 2.6"/><path d="M9.2 9.6a2.9 2.9 0 1 1 4.3 2.5c-.9.5-1.5 1.1-1.5 2.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="17.2" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="r-china" viewBox="0 0 24 24"><path d="M7.5 7.5V3.5h2.6v4M13.9 7.5v-4h2.6v4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3.5 7.5h17v1.3h-1C19 13 16 16 12 16s-7-3-7.5-7.2h-1z" fill="currentColor"/><path d="M8 14.6l-1.6 6.4M16 14.6l1.6 6.4M12 16v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="r-meso" viewBox="0 0 24 24"><path d="M2.5 21h19v-3.6h-2.2v-3.6h-2.6v-3.6H14V6.6h-4v3.6H7.3v3.6H4.7v3.6H2.5zM11.2 21v-10h1.6v10z" fill="currentColor" fill-rule="evenodd"/><path d="M10.6 6.6V4h2.8v2.6" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
+    <symbol id="r-korea" viewBox="0 0 24 24"><path d="M4.5 21h15v-1.8h-15z" fill="currentColor"/><path d="M6.6 19.2C7.2 14.2 8.8 10.2 9.5 7h5c.7 3.2 2.3 7.2 2.9 12.2zM11 11.6h2v2.2h-2z" fill="currentColor" fill-rule="evenodd"/><path d="M8.8 3.2h6.4V7H8.8z" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+    <symbol id="r-rome" viewBox="0 0 24 24"><g id="r-rome-branch" fill="currentColor"><path d="M11 20.5C5 19 3.5 12 6.5 4.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><ellipse cx="6.4" cy="19.8" rx="2.1" ry=".95" transform="rotate(25 6.4 19.8)"/><ellipse cx="3.9" cy="15.4" rx="2.1" ry=".95" transform="rotate(-40 3.9 15.4)"/><ellipse cx="3.4" cy="10.6" rx="2.1" ry=".95" transform="rotate(-75 3.4 10.6)"/><ellipse cx="4.6" cy="6.4" rx="1.9" ry=".9" transform="rotate(-105 4.6 6.4)"/><ellipse cx="8" cy="16.2" rx="1.9" ry=".9" transform="rotate(-55 8 16.2)"/><ellipse cx="6.9" cy="11.7" rx="1.9" ry=".9" transform="rotate(-85 6.9 11.7)"/><ellipse cx="7.6" cy="7.4" rx="1.7" ry=".85" transform="rotate(-110 7.6 7.4)"/></g><use href="#r-rome-branch" transform="matrix(-1 0 0 1 24 0)"/></symbol>
+  </defs>
+</svg>
+<main>
+  <header>
+    <div class="kicker">Annals of the sky, 675 BCE to 185 CE</div>
+    <h1>Sky events <em>before</em> SN 185</h1>
+    <p class="lede">Comets, guest stars, fireballs and other sky events recorded between 675 BCE and 185 CE, from the texts searched in this project. Each icon marks the most likely type of the event. A line joins records of the same year in different cultures.</p>
+    <div class="legend" id="legend"></div>
+  </header>
+  <section class="frame chartrow"><div class="lanes" id="lanes" aria-hidden="true"></div><div class="scroll" id="scroll"><svg id="chart" role="group" aria-label="Timeline of events by culture"></svg></div></section>
+  <section class="frame" id="detail" aria-live="polite"></section>
+  <section style="display:flex;flex-direction:column;gap:16px">
+    <h2>Register of records</h2>
+    <div class="filters" id="filters"></div>
+    <div class="frame tablewrap"><table><thead><tr><th>Year</th><th></th><th>Event</th><th>Recorded in</th><th>Source</th></tr></thead><tbody id="rows"></tbody></table></div>
+    <p class="note">Types are judgements from the wording of each record: a tail or motion makes a comet, a fixed position without a tail makes a nova candidate. Korean dates follow the traditional reign years of the Samguk sagi, whose early entries are often copied from Chinese histories. The time axis is compressed before 250 BCE.</p>
+  </section>
+</main>
+<script>
+const EVENTS = [{"year": -675, "when": "October", "type": "comet", "cultures": ["Assyria"], "title": "Comet in the path of Anu", "detail": "Two scholars quote the comet omen to the king; Jupiter data fix the date.", "source": "SAA 8 339 (Oracc); SAA 8 456 (Oracc); Kronk 1999", "status": "known", "cites": [{"text": "SAA 8 339 (Oracc)", "url": "https://oracc.museum.upenn.edu/saao/saa08/P336489"}, {"text": "SAA 8 456 (Oracc)", "url": "https://oracc.museum.upenn.edu/saao/saa08/P237796"}, {"text": "Kronk 1999", "url": "https://scixplorer.org/abs/1999ccc..book.....K/abstract"}]}, {"year": -650, "when": "29 Iyyar", "type": "sky", "cultures": ["Assyria"], "title": "Sun dimmed for hours", "detail": "From sunrise the sun's radiance was reduced; the writer says it was not an eclipse.", "source": "SAA 10 104 (Oracc)", "status": "known", "cites": [{"text": "SAA 10 104 (Oracc)", "url": "https://oracc.museum.upenn.edu/saao/saa10/P334747"}]}, {"year": -633, "when": "", "type": "comet", "cultures": ["China"], "title": "Broom star before the battle of Chengpu", "detail": "Reported only in the Lunheng.", "source": "Kronk 1999", "status": "known", "cites": [{"text": "Kronk 1999", "url": "https://scixplorer.org/abs/1999ccc..book.....K/abstract"}]}, {"year": -613, "when": "autumn", "type": "comet", "cultures": ["China"], "title": "Broom star entered the Northern Dipper", "detail": "The earliest dated comet in the Chunqiu.", "source": "Kronk 1999; Yau 1988", "status": "known", "cites": [{"text": "Kronk 1999", "url": "https://scixplorer.org/abs/1999ccc..book.....K/abstract"}, {"text": "Yau 1988", "url": "https://scixplorer.org/abs/1988PhDT........52Y/abstract"}]}, {"year": -532, "when": "spring", "type": "nova", "cultures": ["China"], "title": "A star appeared in Wunü", "detail": "No motion or tail reported; listed as a possible nova.", "source": "Yau 1988, App. III no. 1", "status": "known", "cites": [{"text": "Yau 1988, App. III no. 1", "url": "https://scixplorer.org/abs/1988PhDT........52Y/abstract"}]}, {"year": -525, "when": "winter", "type": "comet", "cultures": ["China"], "title": "Sparkling star at Dachen", "detail": "Chunqiu and Zuozhuan.", "source": "Kronk 1999", "status": "known", "cites": [{"text": "Kronk 1999", "url": "https://scixplorer.org/abs/1999ccc..book.....K/abstract"}]}, {"year": -482, "when": "", "type": "comet", "cultures": ["China"], "title": "Sparkling star in the east", "detail": "Chunqiu.", "source": "Kronk 1999", "status": "known", "cites": [{"text": "Kronk 1999", "url": "https://scixplorer.org/abs/1999ccc..book.....K/abstract"}]}, {"year": -481, "when": "", "type": "comet", "cultures": ["China"], "title": "Sparkling star", "detail": "Chunqiu; no details.", "source": "Kronk 1999", "status": "known", "cites": [{"text": "Kronk 1999", "url": "https://scixplorer.org/abs/1999ccc..book.....K/abstract"}]}, {"year": -467, "when": "", "type": "comet", "cultures": ["China"], "title": "Comet", "detail": "Year only; also reported by Greek authors.", "source": "Kronk 1999", "status": "known", "cites": [{"text": "Kronk 1999", "url": "https://scixplorer.org/abs/1999ccc..book.....K/abstract"}]}, {"year": -305, "when": "", "type": "comet", "cultures": ["China"], "title": "Broom star", "detail": "Shiji, Qin annals: year 2 of King Zhaoxiang.", "source": "Shiji 5", "status": "known", "cites": [{"text": "Shiji 5", "url": "https://github.com/kanripo/KR2a0001/blob/master/KR2a0001_100.txt#L4959"}]}, {"year": -303, "when": "", "type": "comet", "cultures": ["China"], "title": "Broom star", "detail": "Shiji.", "source": "Kronk 1999", "status": "known", "cites": [{"text": "Kronk 1999", "url": "https://scixplorer.org/abs/1999ccc..book.....K/abstract"}]}, {"year": -296, "when": "", "type": "comet", "cultures": ["China"], "title": "Broom star", "detail": "Shiji, Qin annals: year 11 of King Zhaoxiang.", "source": "Shiji 5", "status": "known", "cites": [{"text": "Shiji 5", "url": "https://github.com/kanripo/KR2a0001/blob/master/KR2a0001_100.txt#L4959"}]}, {"year": -240, "when": "", "type": "comet", "cultures": ["China"], "title": "Halley's comet", "detail": "Shiji: the earliest return generally accepted.", "source": "Kronk 1999; Yau 1988", "status": "known", "cites": [{"text": "Kronk 1999", "url": "https://scixplorer.org/abs/1999ccc..book.....K/abstract"}, {"text": "Yau 1988", "url": "https://scixplorer.org/abs/1988PhDT........52Y/abstract"}]}, {"year": -238, "when": "", "type": "comet", "cultures": ["China"], "title": "Broom star", "detail": "Shiji.", "source": "Kronk 1999", "status": "known", "cites": [{"text": "Kronk 1999", "url": "https://scixplorer.org/abs/1999ccc..book.....K/abstract"}]}, {"year": -234, "when": "Jan-Feb", "type": "comet", "cultures": ["China", "Babylonia"], "title": "Broom star in the east", "detail": "Shiji, and Babylonian diary -234A.", "source": "Yau 1988, Table 3.4; ADART -234A (Oracc)", "status": "known", "cites": [{"text": "Yau 1988, Table 3.4", "url": "https://scixplorer.org/abs/1988PhDT........52Y/abstract"}, {"text": "ADART -234A (Oracc)", "url": "https://oracc.museum.upenn.edu/adsd/adart2/X202340"}]}, {"year": -214, "when": "", "type": "comet", "cultures": ["China"], "title": "Bright star in the west", "detail": "Shiji.", "source": "Kronk 1999", "status": "known", "cites": [{"text": "Kronk 1999", "url": "https://scixplorer.org/abs/1999ccc..book.....K/abstract"}]}, {"year": -210, "when": "Jun-Jul", "type": "comet", "cultures": ["Babylonia", "China"], "title": "Comet in Scorpius; broom star at Dajiao", "detail": "Babylonian diary BM 45608: tail to the east, seen in the path of Ea in the area of Scorpius, month IV. The word for comet is broken away on the tablet and restored by its editors. The catalogues list no Chinese record. The Kaiyuan zhanjing quotes one: 5th month of Qin Shihuang's year 37, a broom star seven chi long at Dajiao (Arcturus). The match is unconfirmed.", "source": "ADART -209D (Oracc); Kaiyuan zhanjing 90; Yau 1988, Table 3.4", "status": "lead", "cites": [{"text": "ADART -209D (Oracc)", "url": "https://oracc.museum.upenn.edu/adsd/adart2/X202094"}, {"text": "Kaiyuan zhanjing 90", "url": "https://github.com/kanripo/KR3g0018/blob/master/KR3g0018_090.txt"}, {"text": "Yau 1988, Table 3.4", "url": "https://scixplorer.org/abs/1988PhDT........52Y/abstract"}]}, {"year": -204, "when": "autumn", "type": "uncertain", "cultures": ["China"], "title": "Fuzzy star at Dajiao for over ten days", "detail": "Comet or nova; no tail or motion reported.", "source": "Hoffmann, Vogt & Protte 2020", "status": "known", "cites": [{"text": "Hoffmann, Vogt & Protte 2020", "url": "https://doi.org/10.1002/asna.202013682"}]}, {"year": -185, "when": "autumn", "type": "planet", "cultures": ["China"], "title": "A star seen by day", "detail": "Hanshu annal of Empress Lü; probably Venus.", "source": "Hanshu 3", "status": "unchecked", "cites": [{"text": "Hanshu 3", "url": "https://github.com/kanripo/KR2a0007/blob/master/KR2a0007_003.txt"}]}, {"year": -182, "when": "spring", "type": "planet", "cultures": ["China"], "title": "A star seen by day", "detail": "Hanshu annal of Empress Lü; probably Venus.", "source": "Hanshu 3", "status": "unchecked", "cites": [{"text": "Hanshu 3", "url": "https://github.com/kanripo/KR2a0007/blob/master/KR2a0007_003.txt"}]}, {"year": -172, "when": "", "type": "comet", "cultures": ["China"], "title": "Long star in the east", "detail": "Hanshu.", "source": "Kronk 1999", "status": "known", "cites": [{"text": "Kronk 1999", "url": "https://scixplorer.org/abs/1999ccc..book.....K/abstract"}]}, {"year": -167, "when": "", "type": "meteor", "cultures": ["Rome"], "title": "Burning torch in the sky at Lanuvium", "detail": "Obsequens 11.", "source": "Obsequens", "status": "known", "cites": [{"text": "Obsequens", "url": "https://www.attalus.org/translate/obsequens.html"}]}, {"year": -166, "when": "", "type": "meteor", "cultures": ["Rome"], "title": "Torch in the night sky at Lanuvium", "detail": "Obsequens 12.", "source": "Obsequens", "status": "known", "cites": [{"text": "Obsequens", "url": "https://www.attalus.org/translate/obsequens.html"}]}, {"year": -164, "when": "autumn", "type": "comet", "cultures": ["Babylonia"], "title": "Halley's comet", "detail": "Babylonian diaries only; no Chinese record survives.", "source": "ADART -163B (Oracc); Yau 1988", "status": "known", "cites": [{"text": "ADART -163B (Oracc)", "url": "https://oracc.museum.upenn.edu/adsd/adart3/X301632"}, {"text": "Yau 1988", "url": "https://scixplorer.org/abs/1988PhDT........52Y/abstract"}]}, {"year": -163, "when": "Aug-Oct", "type": "comet", "cultures": ["Babylonia", "Rome"], "title": "Comet above Corona; sun seen at night at Capua", "detail": "Babylonian diary -162. Obsequens has a 'sun by night' at Capua in the same year; whether it is the same object is not known.", "source": "ADART -162 (Oracc); Obsequens 14", "status": "known", "cites": [{"text": "ADART -162 (Oracc)", "url": "https://oracc.museum.upenn.edu/adsd/adart3/X301620"}, {"text": "Obsequens 14", "url": "https://www.attalus.org/translate/obsequens.html"}]}, {"year": -162, "when": "", "type": "comet", "cultures": ["China"], "title": "Tianchan in the south-west", "detail": "Hanshu.", "source": "Kronk 1999", "status": "known", "cites": [{"text": "Kronk 1999", "url": "https://scixplorer.org/abs/1999ccc..book.....K/abstract"}]}, {"year": -157, "when": "Oct-Nov", "type": "comet", "cultures": ["China", "Babylonia"], "title": "Bushy star across Wei and Ji", "detail": "Hanshu 27, sixteen days; Babylonian diary -156B.", "source": "Yau 1988, Table 3.4", "status": "known", "cites": [{"text": "Yau 1988, Table 3.4", "url": "https://scixplorer.org/abs/1988PhDT........52Y/abstract"}]}, {"year": -155, "when": "", "type": "comet", "cultures": ["China"], "title": "Broom stars in the south-west and north-east", "detail": "Hanshu.", "source": "Kronk 1999", "status": "known", "cites": [{"text": "Kronk 1999", "url": "https://scixplorer.org/abs/1999ccc..book.....K/abstract"}]}, {"year": -154, "when": "", "type": "comet", "cultures": ["China"], "title": "Long star in the west", "detail": "Shiji.", "source": "Kronk 1999", "status": "known", "cites": [{"text": "Kronk 1999", "url": "https://scixplorer.org/abs/1999ccc..book.....K/abstract"}]}, {"year": -147, "when": "", "type": "comet", "cultures": ["China", "Rome"], "title": "Broom star in the north-west; a star burned 32 days", "detail": "Hanshu; Obsequens 20 has 'stella arsit per dies triginta duos'.", "source": "Kronk 1999; Obsequens", "status": "known", "cites": [{"text": "Kronk 1999", "url": "https://scixplorer.org/abs/1999ccc..book.....K/abstract"}, {"text": "Obsequens", "url": "https://www.attalus.org/translate/obsequens.html"}]}, {"year": -138, "when": "Apr-Jun", "type": "comet", "cultures": ["China", "Babylonia"], "title": "Bushy star at Zhang", "detail": "Hanshu 26; Babylonian diary -137A.", "source": "Yau 1988, Table 3.4", "status": "known", "cites": [{"text": "Yau 1988, Table 3.4", "url": "https://scixplorer.org/abs/1988PhDT........52Y/abstract"}]}, {"year": -137, "when": "", "type": "meteor", "cultures": ["Rome"], "title": "Burning torch at Praeneste", "detail": "Obsequens 24.", "source": "Obsequens", "status": "known", "cites": [{"text": "Obsequens", "url": "https://www.attalus.org/translate/obsequens.html"}]}, {"year": -135, "when": "", "type": "comet", "cultures": ["China"], "title": "Long star", "detail": "Hanshu; also quoted from the lost Dongji of Wei Zhao.", "source": "Hanshu; Kaiyuan zhanjing 88", "status": "known", "cites": [{"text": "Hanshu", "url": "https://github.com/kanripo/KR2a0007"}, {"text": "Kaiyuan zhanjing 88", "url": "https://github.com/kanripo/KR3g0018/blob/master/KR3g0018_088.txt"}]}, {"year": -134, "when": "Jun-Jul", "type": "nova", "cultures": ["China", "Rome"], "title": "Guest star at Fang; sun seen at night at Amiternum", "detail": "The first 'guest star' in the Hanshu, often linked to Hipparchus's new star. Obsequens 27 has a light by night in the same year; the link is speculative.", "source": "Stephenson & Green 2009 no. 1; Obsequens", "status": "known", "cites": [{"text": "Stephenson & Green 2009 no. 1", "url": "https://doi.org/10.1177/002182860904000104"}, {"text": "Obsequens", "url": "https://www.attalus.org/translate/obsequens.html"}]}, {"year": -120, "when": "Apr-Jun", "type": "comet", "cultures": ["China", "Babylonia"], "title": "Bushy star in the east", "detail": "Hanshu; Babylonian diary -119.", "source": "Yau 1988, Table 3.4", "status": "known", "cites": [{"text": "Yau 1988, Table 3.4", "url": "https://scixplorer.org/abs/1988PhDT........52Y/abstract"}]}, {"year": -113, "when": "", "type": "sky", "cultures": ["Rome"], "title": "Sky seen to burn in Gaul", "detail": "Obsequens 38; probably an aurora.", "source": "Obsequens", "status": "known", "cites": [{"text": "Obsequens", "url": "https://www.attalus.org/translate/obsequens.html"}]}, {"year": -110, "when": "", "type": "comet", "cultures": ["Babylonia"], "title": "Comet with its tail to the west", "detail": "Babylonian diary -109. Hanshu has a bushy star at Heyun between 110 and 105 BC.", "source": "ADART -109A (Oracc); Yau 1988", "status": "known", "cites": [{"text": "ADART -109A (Oracc)", "url": "https://oracc.museum.upenn.edu/adsd/adart3/X301091"}, {"text": "Yau 1988", "url": "https://scixplorer.org/abs/1988PhDT........52Y/abstract"}]}, {"year": -106, "when": "", "type": "meteor", "cultures": ["Rome"], "title": "Torch flying by day over Rome", "detail": "Obsequens 41.", "source": "Obsequens", "status": "known", "cites": [{"text": "Obsequens", "url": "https://www.attalus.org/translate/obsequens.html"}]}, {"year": -104, "when": "", "type": "uncertain", "cultures": ["China", "Rome"], "title": "Bushy star at Zhaoyao; star beside the moon by day", "detail": "Hanshu dates the star only to 104-101 BC. Obsequens 43: a star with the moon from the third to the seventh hour, probably Venus.", "source": "Hoffmann, Vogt & Protte 2020; Obsequens", "status": "known", "cites": [{"text": "Hoffmann, Vogt & Protte 2020", "url": "https://doi.org/10.1002/asna.202013682"}, {"text": "Obsequens", "url": "https://www.attalus.org/translate/obsequens.html"}]}, {"year": -100, "when": "", "type": "meteor", "cultures": ["Rome"], "title": "Burning torch fell at Tarquinii", "detail": "Obsequens 45.", "source": "Obsequens", "status": "known", "cites": [{"text": "Obsequens", "url": "https://www.attalus.org/translate/obsequens.html"}]}, {"year": -94, "when": "", "type": "sky", "cultures": ["Rome"], "title": "Torch and the whole sky ablaze", "detail": "Obsequens 51; aurora or a great fireball.", "source": "Obsequens", "status": "known", "cites": [{"text": "Obsequens", "url": "https://www.attalus.org/translate/obsequens.html"}]}, {"year": -91, "when": "", "type": "meteor", "cultures": ["Rome"], "title": "Fireballs in the north and at Spoletium", "detail": "Obsequens 54: one burst out with a great noise at sunrise.", "source": "Obsequens", "status": "known", "cites": [{"text": "Obsequens", "url": "https://www.attalus.org/translate/obsequens.html"}]}, {"year": -88, "when": "", "type": "meteor", "cultures": ["Rome"], "title": "A huge star fell from the sky", "detail": "Obsequens 56.", "source": "Obsequens", "status": "known", "cites": [{"text": "Obsequens", "url": "https://www.attalus.org/translate/obsequens.html"}]}, {"year": -87, "when": "Jul-Aug", "type": "comet", "cultures": ["China", "Babylonia"], "title": "Halley's comet", "detail": "Hanshu and Babylonian diary -86A.", "source": "Yau 1988", "status": "known", "cites": [{"text": "Yau 1988", "url": "https://scixplorer.org/abs/1988PhDT........52Y/abstract"}]}, {"year": -77, "when": "Oct-Nov", "type": "nova", "cultures": ["China"], "title": "Guest star between the Dipper and the pole", "detail": "Proposed as an ancient outburst of Z Cam.", "source": "Stephenson & Green 2009 no. 2; Yang & Hoffmann 2024", "status": "known", "cites": [{"text": "Stephenson & Green 2009 no. 2", "url": "https://doi.org/10.1177/002182860904000104"}, {"text": "Yang & Hoffmann 2024", "url": "https://doi.org/10.1088/1674-4527/ad89aa"}]}, {"year": -49, "when": "spring", "type": "uncertain", "cultures": ["Korea"], "title": "Bushy star at Wangliang", "detail": "Samguk sagi, Silla year 9; probably copied from a Chinese record.", "source": "Samguk sagi 1", "status": "known", "cites": [{"text": "Samguk sagi 1", "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%98/%E5%8D%B701"}]}, {"year": -48, "when": "May", "type": "nova", "cultures": ["China"], "title": "Guest star as large as a melon near Nandou", "detail": "Pale blue; a nova or a comet.", "source": "Stephenson & Green 2009 no. 3", "status": "known", "cites": [{"text": "Stephenson & Green 2009 no. 3", "url": "https://doi.org/10.1177/002182860904000104"}]}, {"year": -47, "when": "Jun-Jul", "type": "nova", "cultures": ["China"], "title": "Guest star east of Juanshe", "detail": "Rays three cun long; possibly stellar.", "source": "Stephenson & Green 2009 no. 4", "status": "known", "cites": [{"text": "Stephenson & Green 2009 no. 4", "url": "https://doi.org/10.1177/002182860904000104"}]}, {"year": -44, "when": "summer", "type": "comet", "cultures": ["Rome", "Korea"], "title": "Caesar's comet", "detail": "Obsequens 68: a hairy star for seven days during the games. Samguk sagi has a bushy star at Shen the same year.", "source": "Obsequens; Samguk sagi 1", "status": "known", "cites": [{"text": "Obsequens", "url": "https://www.attalus.org/translate/obsequens.html"}, {"text": "Samguk sagi 1", "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%98/%E5%8D%B701"}]}, {"year": -32, "when": "", "type": "comet", "cultures": ["China"], "title": "Comet", "detail": "Hanshu; also quoted from Wei Zhao.", "source": "Hanshu; Kaiyuan zhanjing 88", "status": "known", "cites": [{"text": "Hanshu", "url": "https://github.com/kanripo/KR2a0007"}, {"text": "Kaiyuan zhanjing 88", "url": "https://github.com/kanripo/KR3g0018/blob/master/KR3g0018_088.txt"}]}, {"year": -17, "when": "", "type": "meteor", "cultures": ["Rome"], "title": "Torch from south to north turned night to day", "detail": "Obsequens 71.", "source": "Obsequens", "status": "known", "cites": [{"text": "Obsequens", "url": "https://www.attalus.org/translate/obsequens.html"}]}, {"year": -12, "when": "autumn", "type": "comet", "cultures": ["China"], "title": "Halley's comet", "detail": "Hanshu: tracked for 56 days.", "source": "Yau 1988", "status": "known", "cites": [{"text": "Yau 1988", "url": "https://scixplorer.org/abs/1988PhDT........52Y/abstract"}]}, {"year": -5, "when": "spring", "type": "comet", "cultures": ["China"], "title": "Broom star at Qianniu", "detail": "Hanshu; seventy days.", "source": "Hoffmann, Vogt & Protte 2020", "status": "known", "cites": [{"text": "Hoffmann, Vogt & Protte 2020", "url": "https://doi.org/10.1002/asna.202013682"}]}, {"year": -4, "when": "Apr-May", "type": "uncertain", "cultures": ["China", "Korea"], "title": "A star emerged at Hegu", "detail": "Hanshu 11; Samguk sagi copies it. Comet or nova.", "source": "Yau 1988, App. III no. 7", "status": "known", "cites": [{"text": "Yau 1988, App. III no. 7", "url": "https://scixplorer.org/abs/1988PhDT........52Y/abstract"}]}, {"year": 13, "when": "", "type": "comet", "cultures": ["China"], "title": "Comet under Wang Mang", "detail": "Hanshu biography of Wang Mang.", "source": "Hanshu 99", "status": "known", "cites": [{"text": "Hanshu 99", "url": "https://github.com/kanripo/KR2a0007/blob/master/KR2a0007_099.txt"}]}, {"year": 29, "when": "", "type": "nova", "cultures": ["China"], "title": "Guest star invaded Dizuo", "detail": "Hou Hanshu 83, a biography; not in the treatise.", "source": "Yau 1988, App. III no. 8", "status": "known", "cites": [{"text": "Yau 1988, App. III no. 8", "url": "https://scixplorer.org/abs/1988PhDT........52Y/abstract"}]}, {"year": 46, "when": "winter", "type": "comet", "cultures": ["Korea"], "title": "Bushy star in the south for twenty days", "detail": "Samguk sagi, Goguryeo; date from the traditional reign years.", "source": "Samguk sagi 14", "status": "unchecked", "cites": [{"text": "Samguk sagi 14", "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%98/%E5%8D%B714"}]}, {"year": 54, "when": "spring", "type": "comet", "cultures": ["Korea"], "title": "Bushy star at Zigong", "detail": "Samguk sagi, Silla.", "source": "Samguk sagi 1", "status": "unchecked", "cites": [{"text": "Samguk sagi 1", "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%98/%E5%8D%B701"}]}, {"year": 59, "when": "summer", "type": "comet", "cultures": ["Korea"], "title": "Bushy star at Tianchuan", "detail": "Samguk sagi, Silla.", "source": "Samguk sagi 1", "status": "unchecked", "cites": [{"text": "Samguk sagi 1", "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%98/%E5%8D%B701"}]}, {"year": 64, "when": "May", "type": "comet", "cultures": ["China"], "title": "Guest star with a bright vapour near Zuozhifa", "detail": "Seen 75 days; the vapour two chi long points to a comet.", "source": "Stephenson & Green 2009 no. 5", "status": "known", "cites": [{"text": "Stephenson & Green 2009 no. 5", "url": "https://doi.org/10.1177/002182860904000104"}]}, {"year": 70, "when": "Dec", "type": "nova", "cultures": ["China"], "title": "Guest star in Xuanyuan for 48 days", "detail": "A reasonable nova candidate.", "source": "Stephenson & Green 2009 no. 6", "status": "known", "cites": [{"text": "Stephenson & Green 2009 no. 6", "url": "https://doi.org/10.1177/002182860904000104"}]}, {"year": 71, "when": "March", "type": "comet", "cultures": ["China"], "title": "Guest star from Mao to Xuanyuan", "detail": "Sixty days; it moved, so a comet.", "source": "Stephenson & Green 2009 no. 7", "status": "known", "cites": [{"text": "Stephenson & Green 2009 no. 7", "url": "https://doi.org/10.1177/002182860904000104"}]}, {"year": 79, "when": "spring", "type": "comet", "cultures": ["Korea"], "title": "Broom star in the east then north for twenty days", "detail": "Samguk sagi, Silla.", "source": "Samguk sagi 1", "status": "unchecked", "cites": [{"text": "Samguk sagi 1", "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%98/%E5%8D%B701"}]}, {"year": 85, "when": "May-Jun", "type": "comet", "cultures": ["China", "Korea"], "title": "Guest star entered Zigong", "detail": "Hou Hanshu, forty days; copied in Silla and Baekje annals.", "source": "Stephenson & Green 2009 no. 8; Samguk sagi", "status": "known", "cites": [{"text": "Stephenson & Green 2009 no. 8", "url": "https://doi.org/10.1177/002182860904000104"}, {"text": "Samguk sagi", "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%98"}]}, {"year": 101, "when": "Dec", "type": "nova", "cultures": ["China"], "title": "Small guest star in Xuanyuan", "detail": "Bluish-yellow; position given carefully, duration not.", "source": "Stephenson & Green 2009 no. 9", "status": "known", "cites": [{"text": "Stephenson & Green 2009 no. 9", "url": "https://doi.org/10.1177/002182860904000104"}]}, {"year": 104, "when": "winter", "type": "meteor", "cultures": ["Korea"], "title": "Stars fell like rain", "detail": "Samguk sagi, Silla; a meteor shower.", "source": "Samguk sagi 1", "status": "unchecked", "cites": [{"text": "Samguk sagi 1", "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%98/%E5%8D%B701"}]}, {"year": 107, "when": "Sep", "type": "nova", "cultures": ["China"], "title": "Guest star south-west of Hu", "detail": "Hou Hanshu.", "source": "Stephenson & Green 2009 no. 10", "status": "known", "cites": [{"text": "Stephenson & Green 2009 no. 10", "url": "https://doi.org/10.1177/002182860904000104"}]}, {"year": 125, "when": "Dec", "type": "nova", "cultures": ["China"], "title": "Guest star at Tianshi", "detail": "Hou Hanshu.", "source": "Stephenson & Green 2009 no. 11", "status": "known", "cites": [{"text": "Stephenson & Green 2009 no. 11", "url": "https://doi.org/10.1177/002182860904000104"}]}, {"year": 126, "when": "March", "type": "uncertain", "cultures": ["China"], "title": "Guest stars at Yulin and Taiwei", "detail": "One 'guarded' Yulin (fixed); one 'entered' Taiwei (moving).", "source": "Stephenson & Green 2009 nos 12, 13", "status": "known", "cites": [{"text": "Stephenson & Green 2009 nos 12, 13", "url": "https://doi.org/10.1177/002182860904000104"}]}, {"year": 128, "when": "autumn", "type": "comet", "cultures": ["Korea"], "title": "Long star across the sky", "detail": "Samguk sagi, Silla.", "source": "Samguk sagi 1", "status": "unchecked", "cites": [{"text": "Samguk sagi 1", "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%98/%E5%8D%B701"}]}, {"year": 149, "when": "autumn", "type": "comet", "cultures": ["Korea"], "title": "Bushy star at Tianshi", "detail": "Samguk sagi, Silla.", "source": "Samguk sagi 1", "status": "unchecked", "cites": [{"text": "Samguk sagi 1", "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%98/%E5%8D%B701"}]}, {"year": 153, "when": "winter", "type": "uncertain", "cultures": ["Korea"], "title": "Guest star invaded the moon", "detail": "Samguk sagi, Goguryeo.", "source": "Samguk sagi 15", "status": "unchecked", "cites": [{"text": "Samguk sagi 15", "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%98/%E5%8D%B715"}]}, {"year": 158, "when": "spring", "type": "uncertain", "cultures": ["Korea"], "title": "Bushy star at the Northern Dipper", "detail": "Samguk sagi, Goguryeo; listed as a possible nova.", "source": "Yau 1988, App. III no. 13", "status": "known", "cites": [{"text": "Yau 1988, App. III no. 13", "url": "https://scixplorer.org/abs/1988PhDT........52Y/abstract"}]}, {"year": 182, "when": "autumn", "type": "comet", "cultures": ["Korea"], "title": "Bushy star at Taiwei after a red vapour", "detail": "Samguk sagi, Goguryeo; the red vapour 'like a snake' reads as an aurora.", "source": "Samguk sagi 16", "status": "unchecked", "cites": [{"text": "Samguk sagi 16", "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%98/%E5%8D%B716"}]}, {"year": 185, "when": "Dec", "type": "supernova", "cultures": ["China"], "title": "Guest star in Nanmen: SN 185", "detail": "Visible for at least eight months; the oldest recorded supernova.", "source": "Zhao, Strom & Jiang 2006; Yau 1988", "status": "known", "cites": [{"text": "Zhao, Strom & Jiang 2006", "url": "https://doi.org/10.1088/1009-9271/6/5/17"}, {"text": "Yau 1988", "url": "https://scixplorer.org/abs/1988PhDT........52Y/abstract"}]}];
+const TYPES = {comet:"Comet", nova:"Guest star (nova candidate)", supernova:"Supernova", meteor:"Meteor or fireball", sky:"Sky glow or dimming", planet:"Planet by day", uncertain:"Comet or nova, unclear"};
+const LANES = [["meso","Assyria and Babylonia",["Assyria","Babylonia"]],["china","China",["China"]],["korea","Korea",["Korea"]],["rome","Rome",["Rome"]]];
+const laneOf = c => LANES.findIndex(l => l[2].includes(c));
+const yr = y => y < 0 ? (-y) + " BCE" : y + " CE";
+const NS = "http://www.w3.org/2000/svg";
+const el = (n, a = {}, t) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); if (t != null) e.textContent = t; return e; };
+const region = k => `<svg class="region" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--c-${k})"><use href="#r-${k}"/></svg>`;
+const cites = e => { const f = document.createDocumentFragment(); e.cites.forEach((c, i) => {
+  if (i) f.append("; ");
+  if (!c.url) { f.append(c.text); return; }
+  const a = document.createElement("a"); a.href = c.url; a.textContent = c.text; a.target = "_blank"; a.rel = "noopener";
+  a.addEventListener("click", ev => ev.stopPropagation()); f.append(a);
+}); return f; };
+const icon = (type, cls) => `<svg class="${cls || ""}" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-${type}"/></svg>`;
+
+// time scale: 1 px per year before 250 BCE, 5.4 px per year after
+const X0 = 30, BREAK = -250, A = 1, B = 5.4;
+const xOf = y => X0 + (y <= BREAK ? (y + 700) * A : (BREAK + 700) * A + (y - BREAK) * B);
+const W = xOf(200) + 30, LH = 84, TOP = 38, H = TOP + LANES.length * LH + 34;
+
+const chart = document.getElementById("chart");
+chart.setAttribute("width", W); chart.setAttribute("height", H); chart.setAttribute("viewBox", `0 0 ${W} ${H}`);
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+
+LANES.forEach((l, i) => {
+  const y = TOP + i * LH;
+  chart.append(el("line", {x1: 0, x2: W, y1: y, y2: y, stroke: "var(--rule)"}));
+  const d = document.createElement("div");
+  d.style.top = y + "px"; d.style.height = LH + "px";
+  d.innerHTML = `${region(l[0])}<span>${l[1]}</span>`;
+  document.getElementById("lanes").append(d);
+});
+chart.append(el("line", {x1: 0, x2: W, y1: TOP + LANES.length * LH, y2: TOP + LANES.length * LH, stroke: "var(--rule)"}));
+for (let y = -700; y <= 200; y += 50) {
+  if (y === 0) continue;
+  if (y < BREAK && (y % 100 || y === -300)) continue;
+  const x = xOf(y);
+  chart.append(el("line", {x1: x, x2: x, y1: TOP, y2: TOP + LANES.length * LH, stroke: "var(--rule)", "stroke-dasharray": "2 4"}));
+  chart.append(el("text", {x, y: 24, "text-anchor": "middle", class: "tick"}, yr(y)));
+  chart.append(el("text", {x, y: H - 10, "text-anchor": "middle", class: "tick"}, yr(y)));
+}
+
+// place icons: stagger within a lane when years are close
+const last = LANES.map(() => [-99, -99, -99]);
+const marks = [];
+EVENTS.forEach((e, idx) => {
+  const x = xOf(e.year);
+  const lanes = [...new Set(e.cultures.map(laneOf))].sort();
+  const pts = lanes.map(li => {
+    let row = [1, 0, 2].find(r => x - last[li][r] >= 24);
+    if (row === undefined) row = last[li].indexOf(Math.min(...last[li]));
+    last[li][row] = x;
+    return {li, y: TOP + li * LH + 20 + row * 22};
+  });
+  marks.push({e, idx, x, pts});
+});
+marks.forEach(m => { if (m.pts.length > 1) chart.append(el("line", {x1: m.x, x2: m.x, y1: m.pts[0].y, y2: m.pts[m.pts.length - 1].y, stroke: "var(--muted)", "stroke-width": 1, opacity: .55})); });
+marks.forEach(m => m.pts.forEach(p => {
+  const g = el("g", {class: "ev", tabindex: 0, role: "button", "data-i": m.idx, "aria-label": `${yr(m.e.year)}: ${m.e.title}`});
+  g.append(el("circle", {class: "hit", cx: m.x, cy: p.y, r: 13}));
+  if (m.e.status === "lead") {
+    g.append(el("circle", {class: "leadring", cx: m.x, cy: p.y, r: 16}));
+    if (p === m.pts[0]) g.append(el("text", {class: "leadlabel", x: m.x + 22, y: p.y - 12}, "possible match, 210 BCE"));
+  }
+  const u = el("use", {href: `#i-${m.e.type}`, x: m.x - 10, y: p.y - 10, width: 20, height: 20});
+  u.style.color = `var(--c-${LANES[p.li][0]})`;
+  g.append(u);
+  const t = el("title"); t.textContent = `${yr(m.e.year)}: ${m.e.title}`; g.append(t);
+  g.addEventListener("click", () => select(m.idx, true));
+  g.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); select(m.idx, true); } });
+  chart.append(g);
+}));
+
+document.getElementById("legend").innerHTML =
+  Object.keys(TYPES).map(t => `<span>${icon(t)}${TYPES[t]}</span>`).join("") +
+  LANES.map(l => `<span>${region(l[0])}${l[1]}</span>`).join("");
+
+const detail = document.getElementById("detail");
+function select(i, fromChart) {
+  const e = EVENTS[i];
+  document.querySelectorAll("#chart .ev").forEach(g => g.classList.toggle("on", +g.dataset.i === i));
+  const pill = e.status === "lead" ? '<span class="pill lead">Lead, unconfirmed match</span>' : e.status === "unchecked" ? '<span class="pill unchecked">Not checked against a catalogue</span>' : "";
+  detail.innerHTML = `${icon(e.type)}<div><div class="when">${yr(e.year)}${e.when ? ", " + e.when : ""} · ${TYPES[e.type]} · ${e.cultures.join(" and ")}</div><h3></h3><p></p><div class="src"></div></div>`;
+  detail.querySelector("h3").textContent = e.title;
+  detail.querySelector("p").innerHTML = pill;
+  detail.querySelector("p").append(e.detail);
+  detail.querySelector(".src").append("Source: ", cites(e));
+  if (!fromChart) {
+    const g = document.querySelector(`#chart .ev[data-i="${i}"]`), sc = document.getElementById("scroll");
+    if (g) sc.scrollTo({left: Math.max(0, xOf(e.year) - sc.clientWidth / 2), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+  }
+}
+
+let filter = null;
+const rows = document.getElementById("rows");
+function drawRows() {
+  rows.innerHTML = "";
+  EVENTS.forEach((e, i) => {
+    if (filter && e.type !== filter) return;
+    const tr = document.createElement("tr");
+    if (e.status === "lead") tr.className = "rowlead";
+    tr.innerHTML = `<td class="y">${yr(e.year)}</td><td class="i">${icon(e.type)}</td><td></td><td></td><td></td>`;
+    tr.children[2].textContent = e.title;
+    e.cultures.forEach(c => { const s = document.createElement("span"); s.className = "culture"; s.innerHTML = region(LANES[laneOf(c)][0]); s.append(c); tr.children[3].append(s); });
+    tr.children[4].append(cites(e));
+    tr.addEventListener("click", () => { select(i, false); detail.scrollIntoView({block: "nearest"}); });
+    rows.append(tr);
+  });
+}
+const fb = document.getElementById("filters");
+[["", "All"], ...Object.entries(TYPES)].forEach(([t, label]) => {
+  const n = t ? EVENTS.filter(e => e.type === t).length : EVENTS.length;
+  const b = document.createElement("button");
+  b.type = "button"; b.innerHTML = (t ? icon(t) : "") + `${label} <span>${n}</span>`;
+  b.setAttribute("aria-pressed", t ? "false" : "true");
+  b.addEventListener("click", () => { filter = t || null; fb.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); drawRows(); });
+  fb.append(b);
+});
+drawRows();
+const leadI = EVENTS.findIndex(e => e.status === "lead");
+select(leadI < 0 ? 0 : leadI, true);
+document.getElementById("scroll").scrollLeft = Math.max(0, xOf(-250) - 40);
+addEventListener("claude:export", e => e.detail.setRows("#rows", EVENTS.map(v => ({Year: yr(v.year), When: v.when, Type: TYPES[v.type], Event: v.title, "Recorded in": v.cultures.join(", "), Detail: v.detail, Source: v.source, Status: v.status}))));
+</script>
+</body>
+</html>

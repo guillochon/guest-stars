@@ -1,0 +1,563 @@
+# The corpus. Each entry is one Kanripo repository (github.com/kanripo/<id>).
+#
+# scope    "han": every era name in this text is read as a Qin/Han era.
+#          "all": era names are resolved against every dynasty; a name that was
+#                 reused later is kept but flagged `era_ambiguous`.
+# canon    regex on a chapter heading. Chapters that match are the loci from
+#          which the traditional catalogues were compiled; events found there
+#          count as already known.
+# standard true for the standard histories and the Chunqiu classics. The modern
+#          catalogues read these in full, so a record anywhere in them is
+#          probably catalogued even when it is outside the canon chapters.
+# dating   "strict" for encyclopaedias and omen collections, where each
+#          quotation is a new context: only a date written within 80
+#          characters before the term is trusted.
+
+[[source]]
+id = "KR2a0001"
+standard = true
+title = "史記"
+scope = "han"
+canon = "天官書"
+
+[[source]]
+id = "KR2a0007"
+standard = true
+title = "前漢書"
+scope = "han"
+canon = "天文志|五行志"
+
+[[source]]
+id = "KR2a0009"
+standard = true
+title = "後漢書"
+scope = "han"
+canon = "天文志|五行志"
+
+[[source]]
+id = "KR2m0009"
+title = "文獻通考"
+scope = "all"
+canon = "象緯考"
+
+[[source]]
+id = "KR1e0001"
+standard = true
+title = "春秋左傳"
+scope = "han"
+
+[[source]]
+id = "KR1e0007"
+standard = true
+title = "春秋公羊經傳解詁"
+scope = "han"
+
+[[source]]
+id = "KR1e0008"
+standard = true
+title = "春秋穀梁傳"
+scope = "han"
+
+[[source]]
+id = "KR1e0122"
+title = "春秋繁露"
+scope = "han"
+
+[[source]]
+id = "KR2b0001"
+title = "竹書紀年"
+scope = "han"
+
+[[source]]
+id = "KR2b0003"
+title = "前漢紀"
+scope = "han"
+
+[[source]]
+id = "KR2b0004"
+title = "後漢紀"
+scope = "han"
+
+[[source]]
+id = "KR2d0002"
+title = "東觀漢記"
+scope = "han"
+
+[[source]]
+id = "KR2d0022"
+title = "後漢書補逸"
+scope = "han"
+
+[[source]]
+id = "KR2e0001"
+title = "國語"
+scope = "han"
+
+[[source]]
+id = "KR2e0003"
+title = "戰國策"
+scope = "han"
+
+[[source]]
+id = "KR2m0006"
+title = "西漢會要"
+scope = "han"
+
+[[source]]
+id = "KR2m0007"
+title = "東漢會要"
+scope = "han"
+
+[[source]]
+id = "KR3j0009"
+title = "呂氏春秋"
+scope = "han"
+
+[[source]]
+id = "KR3j0010"
+title = "淮南鴻烈解"
+scope = "han"
+
+[[source]]
+id = "KR3j0080"
+title = "論衡"
+scope = "han"
+
+[[source]]
+id = "KR1g0032"
+dating = "strict"
+title = "古微書"
+scope = "han"
+
+[[source]]
+id = "KR2a0012"
+title = "三國志"
+scope = "all"
+
+[[source]]
+id = "KR2a0015"
+title = "晉書"
+scope = "all"
+
+[[source]]
+id = "KR2a0016"
+title = "宋書"
+scope = "all"
+
+[[source]]
+id = "KR2b0007"
+title = "資治通鑑"
+scope = "all"
+
+[[source]]
+id = "KR2m0001"
+dating = "strict"
+title = "通典"
+scope = "all"
+
+[[source]]
+id = "KR3f0003"
+dating = "strict"
+title = "六經天文編"
+scope = "all"
+
+[[source]]
+id = "KR3g0018"
+dating = "strict"
+title = "唐開元占經"
+scope = "all"
+
+[[source]]
+id = "KR3k0003"
+dating = "strict"
+title = "藝文類聚"
+scope = "all"
+
+[[source]]
+id = "KR3k0004"
+dating = "strict"
+title = "北堂書鈔"
+scope = "all"
+
+[[source]]
+id = "KR3k0006"
+dating = "strict"
+title = "初學記"
+scope = "all"
+
+[[source]]
+id = "KR3k0012"
+dating = "strict"
+title = "太平御覽"
+scope = "all"
+
+[[source]]
+id = "KR3k0013"
+title = "册府元龜"
+scope = "all"
+
+[[source]]
+id = "KR3k0032"
+dating = "strict"
+title = "玉海"
+scope = "all"
+
+# Added 2026-12-20 from the Kanripo catalogue.
+
+[[source]]
+id = "KR1e0012"
+title = "春秋釋例"
+scope = "han"
+
+[[source]]
+id = "KR1e0045"
+title = "春秋分記"
+scope = "han"
+
+[[source]]
+id = "KR1e0114"
+title = "春秋大事表"
+scope = "han"
+
+[[source]]
+id = "KR1c0066"
+title = "韓詩外傳"
+scope = "han"
+
+[[source]]
+id = "KR2a0011"
+title = "兩漢刋誤補遺"
+scope = "han"
+
+[[source]]
+id = "KR2b0015"
+title = "資治通鑑外紀"
+scope = "han"
+
+[[source]]
+id = "KR2b0017"
+title = "皇王大紀"
+scope = "han"
+
+[[source]]
+id = "KR2b0023"
+title = "大事記"
+scope = "han"
+
+[[source]]
+id = "KR2b0028"
+title = "西漢年紀"
+scope = "han"
+
+[[source]]
+id = "KR2b0033"
+title = "資治通鑑前編"
+scope = "han"
+
+[[source]]
+id = "KR2c0022"
+title = "左傳紀事本末"
+scope = "han"
+
+[[source]]
+id = "KR2d0001"
+title = "逸周書"
+scope = "han"
+
+[[source]]
+id = "KR2d0005"
+title = "古史"
+scope = "han"
+
+[[source]]
+id = "KR2d0008"
+title = "路史"
+scope = "han"
+
+[[source]]
+id = "KR2d0023"
+title = "春秋戰國異辭"
+scope = "han"
+
+[[source]]
+id = "KR2d0024"
+title = "尚史"
+scope = "han"
+
+[[source]]
+id = "KR2e0004"
+title = "鮑氏戰國策注"
+scope = "han"
+
+[[source]]
+id = "KR2f0011"
+title = "兩漢詔令"
+scope = "han"
+
+[[source]]
+id = "KR2g0003"
+title = "晏子春秋"
+scope = "han"
+
+[[source]]
+id = "KR2g0017"
+title = "古列女傳"
+scope = "han"
+
+[[source]]
+id = "KR2i0001"
+title = "吳越春秋"
+scope = "han"
+
+[[source]]
+id = "KR2i0002"
+title = "越絕書"
+scope = "han"
+
+[[source]]
+id = "KR2k0001"
+title = "三輔黃圖"
+scope = "han"
+
+[[source]]
+id = "KR3a0002"
+title = "荀子"
+scope = "han"
+
+[[source]]
+id = "KR3a0004"
+title = "新語"
+scope = "han"
+
+[[source]]
+id = "KR3a0005"
+title = "新書"
+scope = "han"
+
+[[source]]
+id = "KR3a0006"
+title = "鹽鐵論"
+scope = "han"
+
+[[source]]
+id = "KR3a0007"
+title = "說苑"
+scope = "han"
+
+[[source]]
+id = "KR3a0008"
+title = "新序"
+scope = "han"
+
+[[source]]
+id = "KR3a0009"
+title = "揚子法言"
+scope = "han"
+
+[[source]]
+id = "KR3a0010"
+title = "潛夫論"
+scope = "han"
+
+[[source]]
+id = "KR3a0011"
+title = "申鑒"
+scope = "han"
+
+[[source]]
+id = "KR3a0012"
+title = "中論"
+scope = "han"
+
+[[source]]
+id = "KR3c0001"
+title = "管子"
+scope = "han"
+
+[[source]]
+id = "KR3c0005"
+title = "韓非子"
+scope = "han"
+
+[[source]]
+id = "KR3j0002"
+title = "墨子"
+scope = "han"
+
+[[source]]
+id = "KR3j0023"
+title = "白虎通義"
+scope = "han"
+
+[[source]]
+id = "KR3j0024"
+title = "獨斷"
+scope = "han"
+
+[[source]]
+id = "KR3j0081"
+title = "風俗通義"
+scope = "han"
+
+[[source]]
+id = "KR3j0192"
+title = "新論"
+scope = "han"
+
+[[source]]
+id = "KR3l0001"
+title = "西京雜記"
+scope = "han"
+
+[[source]]
+id = "KR2a0002"
+title = "史記集解"
+standard = true
+scope = "han"
+canon = "天官書"
+
+[[source]]
+id = "KR2a0003"
+title = "史記索隱"
+standard = true
+scope = "han"
+canon = "天官書"
+
+[[source]]
+id = "KR2a0004"
+title = "史記正義"
+standard = true
+scope = "han"
+canon = "天官書"
+
+[[source]]
+id = "KR2a0017"
+title = "南齊書"
+scope = "all"
+canon = "天文志|天象志|五行志|靈徵志"
+
+[[source]]
+id = "KR2a0020"
+title = "魏書"
+scope = "all"
+canon = "天文志|天象志|五行志|靈徵志"
+
+[[source]]
+id = "KR2a0023"
+title = "隋書"
+scope = "all"
+canon = "天文志|天象志|五行志|靈徵志"
+
+[[source]]
+id = "KR2b0014"
+title = "稽古錄"
+scope = "all"
+canon = "天文志|天象志|五行志|靈徵志"
+
+[[source]]
+id = "KR2c0001"
+title = "通鑑紀事本末"
+scope = "all"
+canon = "天文志|天象志|五行志|靈徵志"
+
+[[source]]
+id = "KR2i0003"
+title = "華陽國志"
+scope = "all"
+canon = "天文志|天象志|五行志|靈徵志"
+
+[[source]]
+id = "KR3l0099"
+title = "搜神記"
+scope = "all"
+canon = "天文志|天象志|五行志|靈徵志"
+
+[[source]]
+id = "KR2d0006"
+title = "通志"
+scope = "all"
+dating = "strict"
+
+[[source]]
+id = "KR2k0058"
+title = "水經注"
+scope = "all"
+dating = "strict"
+
+[[source]]
+id = "KR3g0013"
+title = "天原發微"
+scope = "all"
+dating = "strict"
+
+[[source]]
+id = "KR3g0017"
+title = "靈臺祕苑"
+scope = "all"
+dating = "strict"
+
+[[source]]
+id = "KR3j0025"
+title = "古今注"
+scope = "all"
+dating = "strict"
+
+[[source]]
+id = "KR3j0041"
+title = "緯略"
+scope = "all"
+dating = "strict"
+
+[[source]]
+id = "KR3k0011"
+title = "事類賦"
+scope = "all"
+dating = "strict"
+
+[[source]]
+id = "KR3k0023"
+title = "錦繡萬花谷"
+scope = "all"
+dating = "strict"
+
+[[source]]
+id = "KR3k0024"
+title = "古今事文類聚"
+scope = "all"
+dating = "strict"
+
+[[source]]
+id = "KR3k0025"
+title = "記纂淵海"
+scope = "all"
+dating = "strict"
+
+[[source]]
+id = "KR3k0049"
+title = "天中記"
+scope = "all"
+dating = "strict"
+
+[[source]]
+id = "KR3k0054"
+title = "廣博物志"
+scope = "all"
+dating = "strict"
+
+[[source]]
+id = "KR3l0098"
+title = "拾遺記"
+scope = "all"
+dating = "strict"
+
+[[source]]
+id = "KR3l0118"
+title = "太平廣記"
+scope = "all"
+dating = "strict"
+
+[[source]]
+id = "KR3l0123"
+title = "博物志"
+scope = "all"
+dating = "strict"
