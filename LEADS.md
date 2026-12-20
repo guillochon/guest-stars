@@ -228,3 +228,39 @@ Pons–Brooks, Olbers, Brorsen–Metcalf, Crommelin, Herschel–Rigollet, Ikeya�
 Tempel–Tuttle have Horizons solutions only from 1366 onward. Hale–Bopp's previous perihelion
 was about 2200 BCE. Marsden suggested that the great comet of 372 BCE was the parent of the
 Kreutz sungrazers; that is a hypothesis about a family of comets, not a return.
+
+## Extension to 1900 (2026-12-20)
+
+The rows from 186 to 1900 follow Hasegawa (1980) Table I, one row per number, with Ho (1962) for
+the East Asian texts. Every row from a catalog has status known; rows from a single paper or a
+secondary source are unchecked. About 160 European rows rest on Pingré's Cométographie through
+Hasegawa alone and say only that.
+
+**Catalog errors corrected while extracting** (each row's detail says so):
+- Hasegawa misprints: no. 621 printed 612; no. 597 dated 1968 for 1068; no. 444 dated 827 for 817;
+  no. 446 dated 812 for 821; a second no. 363 (597, Arabia) keyed as 362; the 855 entry printed 477
+  is no. 466; and wrong Ho numbers in several rows (the right ones are Ho 152, 171, 210, 216, 251, 410, 449 and 451).
+- Hasegawa's Table 3 corrections to Ho applied: Ho 198 is 423, Ho 200 is 437 Feb 26, Ho 353 is
+  1001, Ho 431 is 1239 May 27, Ho 512 is 1443 May 3, Ho 532 is 1480 Mar 17. Ho 405, 430 and 434 are
+  rejected by Table 3 and left out.
+- Yau App. V: no. 36 is 449, not 441 (26th year of Yuanjia); no. 822 is 1717, not 1713 (the cycle
+  day fits); no. 98 is a Chinese record, not Japanese.
+- Post-1700 designations: Hasegawa's "1925 II" is Encke in 1825, and his 1861 I in the Encke row
+  is the 1862 return; the 1806 Biela row is the 1805 return.
+
+**Open questions:**
+- H793: the "star like a lamp" that Ho and Hasegawa date 1404 Nov 14 is the guest star that Yau
+  quotes from the Ming shilu under 1408 Oct 24. We keep 1404.
+- H773 (1382): Hasegawa's Aug 19 against the Korean record's Sep 19.
+- Yau App. V no. 791: the reign date may fall in early 1649, not January 1648.
+- Hasegawa marks 1881 V as Denning's comet, but its brightness fits Schaeberle's comet.
+- North American observers (the Leonids of 1833 and 1867, the meteor procession of 1860) are
+  placed with Europe, as Western records.
+
+**Back-projected comets.** Swift-Tuttle's perihelia, from JPL's orbits fitted to the returns of
+69 BCE and 188, fall on 27 Aug 69 BCE and 10 Jul 188, close to the guest stars at Guansuo that
+Yau, Yeomans and Weissman (1994) identify with it. Tempel-Tuttle is projected from 868 (JPL's
+orbit begins with the 1366 return); Pons-Brooks from 1668, because JPL has no orbit for it before
+1599. The returns of 1385 and 1457 that others have proposed for Pons-Brooks are not computed. We
+did not project the short-period comets (Encke, Biela, Faye, Brorsen and others): their orbits
+cannot be traced back for centuries with any confidence, and they were faint.

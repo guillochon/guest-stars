@@ -1,4 +1,4 @@
-# early-guest-stars
+# guest-stars
 
 Searches early Chinese texts for records of transient stars dated before 185 CE
 (SN 185) that are missing from the published catalogues.
@@ -110,19 +110,32 @@ been checked against Ho (1962): each candidate after 250 BCE is a known comet,
 a record misdated by our year mapping, or a passage of rhetoric.
 
 One lead stands: the comet of 210 BCE; see `LEADS.md`. The Assyrian,
-Babylonian and Roman branches gave no new event. `data/timeline.csv` holds the
-216 events checked so far, and `out/timeline/index.html` draws them. They
-include the Han treatise records, Yau's aurorae, the Greek and Latin literary
-records in `research/greco_roman.md`, and the entries of four catalogs that
-were checked row by row: Ho (1962) for China and Korea, Hasegawa (1980),
-Ramsey (2007) for Greek and Latin comets, and Stothers (1979) for ancient
-aurorae. Arcs join every return of Halley's comet from 691 BCE to 141 CE (`HALLEY` in
-`src/egs/timeline.py`): a return with no record is a faint marker in a row of its own, and
-a dotted line ties it to any comet record within a year of it. Each event with a named
-asterism has a small sky map. The positions are in `ASTERISMS` in
-`src/egs/timeline.py`; the stars and constellation lines in `data/sky.json`
-come from d3-celestial (Olaf Frohn, BSD-3-Clause), after the Yale Bright Star
-Catalog.
+Babylonian and Roman branches gave no new event.
+
+`data/timeline.csv` holds about 2,300 events from 687 BCE to 1900, and
+`out/timeline/index.html` draws them as the page "Guest stars". The 216 events
+before 186 CE were checked one by one (Han treatises, Yau's aurorae, the Greek
+and Latin records in `research/greco_roman.md`, and Ho 1962, Hasegawa 1980,
+Ramsey 2007 and Stothers 1979). From 186 to 1900 the rows come from catalogs,
+one row per catalog entry:
+- comets, guest stars and novae: Hasegawa (1980) Table I, with Ho (1962) for
+  the Chinese, Korean and Japanese texts to 1600, Yau (1988) App. III,
+  Stephenson & Green (2009), Barrett (1978) and Ramsey (2007);
+- East Asian aurorae to 1770: Yau (1988) App. V;
+- meteors and other events: Imoto & Hasegawa (1958), Rada & Stephenson (1992),
+  Cook (1999), Dall'Olmo (1978), Yau et al. (1994), and papers on single
+  aurorae, dust veils and novae.
+LEADS.md lists the catalog errors corrected along the way.
+
+Arcs join the returns of four periodic comets: Halley from 691 BCE,
+Swift-Tuttle from 577 BCE, Tempel-Tuttle from 868 and Pons-Brooks from 1668
+(`HALLEY`, `SWIFT_TUTTLE`, `TEMPEL_TUTTLE` and `PONS_BROOKS` in
+`src/egs/timeline.py`, from JPL Horizons). A return with no record is a faint
+marker in the band of unrecorded events, and a dotted line ties it to any
+record close to its date. Events with a named asterism or constellation have a
+small sky map: the positions are in `ASTERISMS` and `CONSTELLATIONS`; the stars
+and constellation lines in `data/sky.json` come from d3-celestial (Olaf Frohn,
+BSD-3-Clause), after the Yale Bright Star Catalog.
 
 Papers retrieved through SciX are in `scix_fulltext/`, and papers that the
 user downloaded are in `papers/`; git ignores both.

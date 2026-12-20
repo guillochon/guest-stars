@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import csv
 import json
+import math
 import re
 from pathlib import Path
 
@@ -14,7 +15,7 @@ PAGE = r"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Early guest stars</title>
+<title>Guest stars</title>
 <meta name="claude:search" content="A timeline of comets, guest stars, fireballs and other sky events recorded between 687 BCE and 185 CE in Chinese, Korean, Babylonian, Assyrian, Greek and Roman texts. Each event has an icon for its most likely type and appears in the lane of the culture that recorded it. Select an event to read the record and its source; filter the list by type.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+DW+Pica:ital@0;1&family=IM+Fell+DW+Pica+SC&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
@@ -38,6 +39,7 @@ PAGE = r"""<!DOCTYPE html>
   --c-korea: #17694f;
   --c-meso: #2e62b8;
   --c-rome: #772c84;
+  --c-japan: #0b6f80;
   --display: "IM Fell DW Pica", "Gentium Book Plus", Georgia, serif;
   --caps: "IM Fell DW Pica SC", "IM Fell DW Pica", Georgia, serif;
   --body: "Gentium Book Plus", "Iowan Old Style", Georgia, serif;
@@ -47,14 +49,14 @@ PAGE = r"""<!DOCTYPE html>
     color-scheme: dark;
     --paper: #0b1716; --panel: #10211f; --ink: #e2e9da; --muted: #93a69c; --rule: #2c4641;
     --accent: #dcb15c; --rubric: #9fb8f5; --lead: #f0a15a;
-    --c-china: #ff8466; --c-korea: #5fd0a5; --c-meso: #86aaf7; --c-rome: #d79be3;
+    --c-china: #ff8466; --c-korea: #5fd0a5; --c-meso: #86aaf7; --c-rome: #d79be3; --c-japan: #4fcfe4;
   }
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
   --paper: #0b1716; --panel: #10211f; --ink: #e2e9da; --muted: #93a69c; --rule: #2c4641;
   --accent: #dcb15c; --rubric: #9fb8f5; --lead: #f0a15a;
-  --c-china: #ff8466; --c-korea: #5fd0a5; --c-meso: #86aaf7; --c-rome: #d79be3;
+  --c-china: #ff8466; --c-korea: #5fd0a5; --c-meso: #86aaf7; --c-rome: #d79be3; --c-japan: #4fcfe4;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
@@ -122,10 +124,12 @@ svg.region { width: 20px; height: 20px; flex: none; }
 #chart .arc { fill: none; stroke: var(--accent); stroke-width: 1.3; stroke-dasharray: 5 3; opacity: .7; transition: opacity .2s; }
 #chart .loose { stroke: var(--accent); stroke-width: 1.1; stroke-dasharray: 1 3; stroke-linecap: round; opacity: .8; }
 #chart.focus .loose:not(.match) { opacity: .08; }
+#chart .span { stroke: var(--muted); stroke-width: 3; opacity: .22; stroke-linecap: round; }
+#chart .span.open { stroke-dasharray: 3 4; }
 #chart .ghost use { color: var(--muted); opacity: .42; }
 #chart .ghost:hover use, #chart .ghost.on use { opacity: .8; }
 .ghosticon { width: 19px; height: 19px; color: var(--muted); opacity: .5; }
-.lanes .tracklabel { font-family: var(--body); font-style: italic; font-size: 13px; letter-spacing: 0; color: var(--muted); }
+.lanes .tracklabel { font-family: var(--body); font-style: italic; font-size: 12px;  letter-spacing: 0; color: var(--muted); }
 .lanes .tracklabel svg.region { width: 18px; height: 18px; }
 #chart .arc.hot { opacity: 1; stroke-width: 2; }
 #chart .arclabel { fill: var(--accent); font-family: var(--display); font-style: italic; font-size: 13px; }
@@ -165,10 +169,10 @@ svg.region { width: 20px; height: 20px; flex: none; }
 .filters button[aria-pressed="true"] { color: var(--rubric); border-bottom-color: var(--rubric); }
 .filters button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .filters button span { font-style: normal; font-size: 13px; }
-.tablewrap { overflow-x: auto; }
+.tablewrap { max-height: 560px; overflow: auto; overscroll-behavior: contain; }
 table { border-collapse: collapse; width: 100%; font-size: 16px; }
 th, td { text-align: left; padding: 7px 14px; border-bottom: 1px dotted var(--rule); vertical-align: top; }
-th { font-family: var(--caps); font-size: 14px; letter-spacing: .08em; color: var(--ink); font-weight: 400; border-bottom: 3px double var(--ink); padding-top: 10px; }
+th { position: sticky; top: 0; background: var(--panel); z-index: 1; font-family: var(--caps); font-size: 14px; letter-spacing: .08em; color: var(--ink); font-weight: 400; border-bottom: 3px double var(--ink); padding-top: 10px; }
 tbody tr:last-child td { border-bottom: 0; }
 td.y { font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; width: 1%; }
 th:first-child { text-align: right; }
@@ -200,13 +204,14 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <symbol id="r-meso" viewBox="0 0 24 24"><path d="M2.5 21h19v-3.6h-2.2v-3.6h-2.6v-3.6H14V6.6h-4v3.6H7.3v3.6H4.7v3.6H2.5zM11.2 21v-10h1.6v10z" fill="currentColor" fill-rule="evenodd"/><path d="M10.6 6.6V4h2.8v2.6" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
     <symbol id="r-korea" viewBox="0 0 24 24"><path d="M4.5 21h15v-1.8h-15z" fill="currentColor"/><path d="M6.6 19.2C7.2 14.2 8.8 10.2 9.5 7h5c.7 3.2 2.3 7.2 2.9 12.2zM11 11.6h2v2.2h-2z" fill="currentColor" fill-rule="evenodd"/><path d="M8.8 3.2h6.4V7H8.8z" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
     <symbol id="r-rome" viewBox="0 0 24 24"><g id="r-rome-branch" fill="currentColor"><path d="M11 20.5C5 19 3.5 12 6.5 4.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><ellipse cx="6.4" cy="19.8" rx="2.1" ry=".95" transform="rotate(25 6.4 19.8)"/><ellipse cx="3.9" cy="15.4" rx="2.1" ry=".95" transform="rotate(-40 3.9 15.4)"/><ellipse cx="3.4" cy="10.6" rx="2.1" ry=".95" transform="rotate(-75 3.4 10.6)"/><ellipse cx="4.6" cy="6.4" rx="1.9" ry=".9" transform="rotate(-105 4.6 6.4)"/><ellipse cx="8" cy="16.2" rx="1.9" ry=".9" transform="rotate(-55 8 16.2)"/><ellipse cx="6.9" cy="11.7" rx="1.9" ry=".9" transform="rotate(-85 6.9 11.7)"/><ellipse cx="7.6" cy="7.4" rx="1.7" ry=".85" transform="rotate(-110 7.6 7.4)"/></g><use href="#r-rome-branch" transform="matrix(-1 0 0 1 24 0)"/></symbol>
+    <symbol id="r-japan" viewBox="0 0 24 24"><path d="M2.3 4.2c3.1 1 6.2 1.4 9.7 1.4s6.6-.4 9.7-1.4v2.3c-3.1.9-6.2 1.2-9.7 1.2s-6.6-.3-9.7-1.2z" fill="currentColor"/><path d="M4 10h16v1.7H4zM11.2 7.6h1.6v2.4h-1.6z" fill="currentColor"/><path d="M6.6 7.4V21M17.4 7.4V21" fill="none" stroke="currentColor" stroke-width="1.9"/></symbol>
   </defs>
 </svg>
 <main>
   <header>
-    <div class="kicker">Annals of the sky before the supernova of 185 CE</div>
-    <h1>Early <em>guest</em> stars</h1>
-    <p class="lede">Comets, guest stars, fireballs and other sky events recorded between 687 BCE and 185 CE in the texts that we searched. Each icon marks the most likely type of the event, and its color marks the region that recorded it. Select a type in the list below to pick out its events on the timeline. A line joins records of the same year in different cultures, and dashed arcs join the returns of Halley's comet. A faint comet in the top row marks a return with no record, from the comet's computed orbit; a dotted line ties it to a record that falls within a year of it. Select an event to read its record and to see the part of the sky that the record names.</p>
+    <div class="kicker">Annals of the sky from 687 BCE to 1900</div>
+    <h1><em>Guest</em> stars</h1>
+    <p class="lede">Comets, guest stars, fireballs and other sky events recorded between 687 BCE and 1900 in the texts and catalogs that we searched. Each icon marks the most likely type of the event, and its color marks the region that recorded it. Select a type in the list below to pick out its events on the timeline. A line joins records of the same year in different cultures, and dashed arcs join the returns of four periodic comets: Halley, Swift–Tuttle, Tempel–Tuttle and Pons–Brooks. The band of unrecorded events at the top holds the returns that no record matches, computed from each comet's orbit, and supernovae dated from their remnants; a dotted line ties each to any record close to its date. Select an event to read its record and to see the part of the sky that the record names.</p>
     <div class="legend" id="legend"></div>
   </header>
   <section class="frame"><div class="chartrow"><div class="lanes" id="lanes" aria-hidden="true"></div><div class="scroll" id="scroll"><svg id="chart" role="group" aria-label="Timeline of events by culture"></svg></div></div><div class="scrubrow"><div class="scrublabel" aria-hidden="true">All years</div><div id="scrub" role="scrollbar" tabindex="0" aria-controls="scroll" aria-orientation="horizontal" aria-label="Years shown on the timeline"></div></div></section>
@@ -215,7 +220,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <h2>Register of records</h2>
     <div class="filters" id="filters"></div>
     <div class="frame tablewrap"><table><thead><tr><th>Year</th><th></th><th>Event</th><th>Recorded in</th><th>Source</th></tr></thead><tbody id="rows"></tbody></table></div>
-    <p class="note">We assigned each type from the wording of the record: we class an object with a tail or motion as a comet, and a fixed object without a tail as a nova candidate. Korean dates follow the traditional reign years of the Samguk sagi, and many of its early entries are copied from Chinese histories. The time axis is compressed before 250 BCE.</p>
+    <p class="note">We assigned each type from the wording of the record: we class an object with a tail or motion as a comet, and a fixed object without a tail as a nova candidate. Korean dates follow the traditional reign years of the Samguk sagi, and many of its early entries are copied from Chinese histories. The time axis stretches where records crowd together, so a span of fifty years takes more room in a busy century than in a quiet one. After 1700 the comets are those that Hasegawa lists as seen by eye, most of them found with telescopes.</p>
   </section>
 </main>
 <script>
@@ -223,7 +228,7 @@ const EVENTS = __DATA__;
 const SKY = __SKY__;
 const ARCS = __ARCS__;
 const TYPES = {comet:"Comet", nova:"Guest star (nova candidate)", supernova:"Supernova", meteor:"Meteor or fireball", sky:"Sky glow or dimming", planet:"Planet by day", uncertain:"Comet or nova, unclear"};
-const LANES = [["meso","Assyria and Babylonia",["Assyria","Babylonia"]],["china","China",["China"]],["korea","Korea",["Korea"]],["rome","Greece and Rome",["Greece","Rome","Judea"]]];
+const LANES = [["meso","Near East",["Assyria","Babylonia","Islamic world"]],["china","China",["China","Vietnam"]],["korea","Korea",["Korea"]],["japan","Japan",["Japan","Ryukyu"]],["rome","Greece, Rome and Europe",["Greece","Rome","Judea","Byzantium","Europe"]]];
 const laneOf = c => LANES.findIndex(l => l[2].includes(c));
 const yr = y => y < 0 ? (-y) + " BCE" : y + " CE";
 const NS = "http://www.w3.org/2000/svg";
@@ -238,10 +243,22 @@ const cites = e => { const f = document.createDocumentFragment(); e.cites.forEac
 const icon = (type, cls) => `<svg class="${cls || ""}" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-${type}"/></svg>`;
 
 // time scale: 1 px per year before 250 BCE, 5.4 px per year after
-const X0 = 30, BREAK = -250, A = 1, B = 5.4;
-const xOf = y => X0 + (y <= BREAK ? (y + 700) * A : (BREAK + 700) * A + (y - BREAK) * B);
-// TRACK: the row above the lanes for computed returns that no record matches
-const W = xOf(200) + 30, LH = 84, TOP = 72, TRACK = 52, H = TOP + LANES.length * LH + 34;
+// The time axis: each 50-year block gets as many pixels a year as its busiest lane needs,
+// at least 1 before 250 BCE and 5.4 after.
+const Y0 = -700, Y1 = 1900, X0 = 30, BLK = 50;
+const SCALE = [];
+for (let b = Y0; b < Y1; b += BLK) {
+  const n = LANES.map(() => 0);
+  EVENTS.forEach(e => { if (!e.computed && e.year >= b && e.year < b + BLK) new Set(e.cultures.map(laneOf)).forEach(li => n[li]++); });
+  SCALE.push(Math.max(b < -250 ? 1 : 5.4, Math.max(...n) * 8.5 / BLK));
+}
+const xOf = y => { let x = X0, k = 0; for (let b = Y0; b < Y1; b += BLK, k++) { x += Math.min(Math.max(y - b, 0), BLK) * SCALE[k]; if (y < b + BLK) break; } return x; };
+const yearAt = x => { let b = Y0, x0 = X0; for (const s of SCALE) { if (x <= x0 + BLK * s) return b + (x - x0) / s; x0 += BLK * s; b += BLK; } return Y1; };
+// Tracks above the lanes hold computed markers that no record matches: one per periodic comet,
+// then the supernova remnants. TRACK(k) is the middle of track k.
+const NTR = 1 + Math.max(...EVENTS.filter(e => e.computed).map(e => e.track));
+const TRACK = k => 44 + k * 17;
+const W = xOf(Y1) + 30, LH = 84, TOP = TRACK(NTR) - 2, H = TOP + LANES.length * LH + 34;
 
 const chart = document.getElementById("chart");
 chart.setAttribute("width", W); chart.setAttribute("height", H); chart.setAttribute("viewBox", `0 0 ${W} ${H}`);
@@ -256,13 +273,14 @@ LANES.forEach((l, i) => {
   document.getElementById("lanes").append(d);
 });
 chart.append(el("line", {x1: 0, x2: W, y1: TOP + LANES.length * LH, y2: TOP + LANES.length * LH, stroke: "var(--rule)"}));
-{ const d = document.createElement("div"); d.className = "tracklabel"; d.style.top = (TRACK - 16) + "px"; d.style.height = "32px";
-  d.innerHTML = `<svg class="region ghosticon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-comet"/></svg><span>Halley, computed</span>`;
+{ const d = document.createElement("div"); d.className = "tracklabel"; d.style.top = (TRACK(0) - 10) + "px"; d.style.height = (TRACK(NTR - 1) - TRACK(0) + 20) + "px";
+  d.innerHTML = `<svg class="region ghosticon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-comet"/></svg><span>Unrecorded events</span>`;
   document.getElementById("lanes").append(d); }
-for (let y = -700; y <= 200; y += 50) {
+for (let y = -700, lastX = -99; y <= Y1; y += 50) {
   if (y === 0) continue;
-  if (y < BREAK && (y % 100 || y === -300)) continue;
   const x = xOf(y);
+  if (x - lastX < 70 || (y % 100 && xOf(y + 50) - x < 70)) continue;
+  lastX = x;
   chart.append(el("line", {x1: x, x2: x, y1: TOP, y2: TOP + LANES.length * LH, stroke: "var(--rule)", "stroke-dasharray": "2 4"}));
   chart.append(el("text", {x, y: 24, "text-anchor": "middle", class: "tick"}, yr(y)));
   chart.append(el("text", {x, y: H - 10, "text-anchor": "middle", class: "tick"}, yr(y)));
@@ -273,7 +291,7 @@ const last = LANES.map(() => [-99, -99, -99]);
 const marks = [];
 EVENTS.forEach((e, idx) => {
   const x = xOf(e.year);
-  if (e.computed) { marks.push({e, idx, x, pts: [{li: -1, y: TRACK}]}); return; }
+  if (e.computed) { marks.push({e, idx, x, pts: [{li: -1, y: TRACK(e.track)}]}); return; }
   const lanes = [...new Set(e.cultures.map(laneOf))].sort();
   const pts = lanes.map(li => {
     let row = [1, 0, 2].find(r => x - last[li][r] >= 24);
@@ -305,13 +323,17 @@ const looseOf = {};
 ARCS.forEach((a, ai) => a.pts.forEach((p, n) => p.loose.forEach(li => {
   looseOf[li] = {ai, n};
   const g = marks.find(m => m.idx === p.i), r = marks.find(m => m.idx === li);
-  r.pts.forEach(t => chart.append(el("line", {class: "loose", "data-t": "comet", x1: g.x, y1: TRACK + 9, x2: r.x, y2: t.y - 11})));
+  r.pts.forEach(t => chart.append(el("line", {class: "loose", "data-t": "comet", x1: g.x, y1: g.pts[0].y + 7, x2: r.x, y2: t.y - 11})));
 })));
+marks.forEach(m => { if (m.e.computed && m.e.lo != null) {
+  const x1 = xOf(m.e.lo), x2 = m.e.hi == null ? Math.min(W - 4, xOf(m.e.lo) + 160) : xOf(m.e.hi), y = m.pts[0].y;
+  chart.append(el("line", {class: "span" + (m.e.hi == null ? " open" : ""), x1, x2, y1: y, y2: y}));
+} });
 marks.forEach(m => m.pts.forEach(p => {
   if (m.e.computed) {
     const g = el("g", {class: "ev ghost", "data-t": m.e.type, tabindex: 0, role: "button", "data-i": m.idx, "aria-label": `${yr(m.e.year)}: ${m.e.title}`});
-    g.append(el("circle", {class: "hit", cx: m.x, cy: p.y, r: 12}));
-    g.append(el("use", {href: "#i-comet", x: m.x - 9, y: p.y - 9, width: 18, height: 18}));
+    g.append(el("circle", {class: "hit", cx: m.x, cy: p.y, r: 10}));
+    g.append(el("use", {href: `#i-${m.e.type}`, x: m.x - 7.5, y: p.y - 7.5, width: 15, height: 15}));
     const t = el("title"); t.textContent = `${yr(m.e.year)}: ${m.e.title}`; g.append(t);
     g.addEventListener("click", () => select(m.idx, true));
     g.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); select(m.idx, true); } });
@@ -342,14 +364,13 @@ function drawScrub() {
   const s = el("svg", {viewBox: `0 0 ${SW} ${SH}`, "aria-hidden": "true"});
   const base = 30;
   s.append(el("line", {class: "base", x1: 0, x2: SW, y1: base, y2: base}));
-  for (let y = -700; y <= 200; y += 25) {
-    if (y === 0) continue;
-    const major = y % 100 === 0 || y === -250, x = xOf(y) * sk;
-    if (y < BREAK && y % 100) continue;
-    s.append(el("line", {class: "tk" + (major ? "" : " minor"), x1: x, x2: x, y1: base, y2: base + (major ? 7 : 4)}));
-    if (major && y < 200 && (y >= BREAK || y % 200 === 0)) s.append(el("text", {class: "tl", x, y: base + 19, "text-anchor": "middle"}, y < 0 ? -y : y));
-  }
   const x0 = xOf(0) * sk;
+  for (let y = -700, lastX = -99; y <= Y1; y += 50) {
+    if (y === 0) continue;
+    const major = y % 100 === 0, x = xOf(y) * sk;
+    s.append(el("line", {class: "tk" + (major ? "" : " minor"), x1: x, x2: x, y1: base, y2: base + (major ? 7 : 4)}));
+    if (major && y < Y1 && x > 12 && x - lastX > 34 && Math.abs(x - x0) > 46) { s.append(el("text", {class: "tl", x, y: base + 19, "text-anchor": "middle"}, y < 0 ? -y : y)); lastX = x; }
+  }
   s.append(el("line", {class: "tk", x1: x0, x2: x0, y1: base - 4, y2: base + 9}));
   s.append(el("text", {class: "tl", x: x0 - 5, y: base + 19, "text-anchor": "end"}, "BCE"));
   s.append(el("text", {class: "tl", x: x0 + 5, y: base + 19}, "CE"));
@@ -372,7 +393,6 @@ function placeWin() {
   scrub.setAttribute("aria-valuenow", Math.round(100 * scroller.scrollLeft / Math.max(1, scroller.scrollWidth - scroller.clientWidth)));
   scrub.setAttribute("aria-valuetext", `${yr(first || 1)} to ${yr(lastY || 1)}`);
 }
-const yearAt = x => x <= xOf(BREAK) ? (x - X0) / A - 700 : BREAK + (x - xOf(BREAK)) / B;
 let drag = null;
 scrub.addEventListener("pointerdown", ev => {
   const r = scrub.getBoundingClientRect(), px = ev.clientX - r.left, x0 = scroller.scrollLeft * sk, w = scroller.clientWidth * sk;
@@ -395,7 +415,7 @@ drawScrub();
 document.getElementById("legend").innerHTML =
   Object.keys(TYPES).map(t => `<button type="button" data-t="${t}" aria-pressed="false">${icon(t)}${TYPES[t]}</button>`).join("") +
   LANES.map(l => `<span>${region(l[0])}${l[1]}</span>`).join("") +
-  `<span><svg class="ghosticon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-comet"/></svg>Halley's comet, computed return with no record</span>` +
+  `<span><svg class="ghosticon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-comet"/></svg>Computed return of a periodic comet, or a supernova dated from its remnant, with no record</span>` +
   `<span><svg viewBox="0 0 12 12" aria-hidden="true" style="width:13px;height:13px"><circle class="pos" cx="6" cy="6" r="4.6"/><circle class="posdot" cx="6" cy="6" r="1.5"/></svg>Place in the sky named; select for a map</span>`;
 
 const detail = document.getElementById("detail");
@@ -403,17 +423,18 @@ function select(i, fromChart) {
   const e = EVENTS[i];
   document.querySelectorAll("#chart .ev").forEach(g => g.classList.toggle("on", +g.dataset.i === i));
   const pill = e.computed ? '<span class="pill unchecked">Computed, not a record</span>' : e.status === "lead" ? '<span class="pill lead">Lead, unconfirmed match</span>' : e.status === "unchecked" ? '<span class="pill unchecked">Not checked against a catalog</span>' : "";
-  detail.innerHTML = `${icon(e.type)}<div class="body"><div class="when">${yr(e.year)}${e.when ? ", " + e.when : ""} · ${e.computed ? "Halley's comet · computed from its orbit" : TYPES[e.type] + " · " + e.cultures.join(" and ")}</div><h3></h3><p></p><div class="src"></div></div>`;
+  detail.innerHTML = `${icon(e.type)}<div class="body"><div class="when">${yr(e.year)}${e.when ? ", " + e.when : ""} · ${e.computed ? (e.type === "supernova" ? "Supernova · dated from its remnant" : "Periodic comet · computed from its orbit") : TYPES[e.type] + " · " + e.cultures.join(" and ")}</div><h3></h3><p></p><div class="src"></div></div>`;
   detail.append(skyMap(e));
   const hot = arcsOf[i] || new Set();
   chart.querySelectorAll(".arc").forEach(a => a.classList.toggle("hot", hot.has(+a.dataset.a)));
   const note = text => { const r = document.createElement("div"); r.className = "returns"; r.textContent = text;
     detail.querySelector(".body").insertBefore(r, detail.querySelector(".src")); };
-  hot.forEach(ai => { const a = ARCS[ai], n = a.pts.findIndex(p => p.i === i);
+  hot.forEach(ai => { const a = ARCS[ai], n = a.pts.findIndex(p => p.i === i); if (a.kind !== "comet") return;
     note(`Return ${n + 1} of the ${a.pts.length} returns of ${a.label} between ${yr(EVENTS[a.pts[0].i].year)} and ${yr(EVENTS[a.pts[a.pts.length - 1].i].year)}; perihelion ${a.pts[n].date}. The dashed arcs join them.`); });
   if (looseOf[i]) { const {ai, n} = looseOf[i], a = ARCS[ai];
     chart.querySelectorAll(".arc").forEach(x => x.classList.toggle("hot", +x.dataset.a === ai));
-    note(`Possibly ${a.label}: it passed perihelion on ${a.pts[n].date}, by the computed orbit. The dotted line joins this record to that return.`); }
+    note(a.kind === "comet" ? `Possibly ${a.label}: it passed perihelion on ${a.pts[n].date}, by the computed orbit. The dotted line joins this record to that return.`
+      : `Possibly the supernova that left the remnant ${a.label}, dated to ${a.pts[n].date} from the remnant. The dotted line joins this record to it.`); }
   detail.querySelector("h3").textContent = e.title;
   detail.querySelector("p").innerHTML = pill;
   detail.querySelector("p").append(e.detail);
@@ -444,7 +465,8 @@ function circle(c) {
 }
 function skyMap(e) {
   const fig = document.createElement("figure"); fig.className = "skymap";
-  if (e.computed) { fig.innerHTML = '<p class="none">A computed return: no record gives a place in the sky.</p>'; return fig; }
+  if (e.sky.length && e.sky.every(s => s.dec < -58)) { fig.innerHTML = `<p class="none">${e.sky[0].name} lies at declination ${Math.round(e.sky[0].dec)}\u00b0, south of this map and below the horizon of China, Korea, Japan and Europe.</p>`; return fig; }
+  if (e.computed && !e.sky.length) { fig.innerHTML = '<p class="none">A computed return: no record gives a place in the sky.</p>'; return fig; }
   if (!e.sky.length) { fig.innerHTML = '<p class="none">The record names no place in the sky, so we show no map.</p>'; return fig; }
   const s = el("svg", {viewBox: `-14 -4 ${MW + 18} ${MH + 16}`, role: "img", "aria-label": `Sky map shading ${e.sky.map(a => a.name).join(", ")}`});
   const cp = el("clipPath", {id: "skyclip"}); cp.append(el("rect", {x: 0, y: 0, width: MW, height: MH})); s.append(cp);
@@ -468,7 +490,7 @@ function skyMap(e) {
   [60, 30, 0, -30].forEach(d => s.append(el("text", {class: "axis", x: -2, y: my(d) + 2.5, "text-anchor": "end"}, (d > 0 ? "+" : d < 0 ? "−" : "") + Math.abs(d) + "°")));
   fig.append(s);
   const cap = document.createElement("figcaption");
-  cap.textContent = `Shaded: the part of the sky that the text names (${e.sky.map(a => a.name).join(", ")}). The patches are approximate and show where the object was, not its path. Stars to magnitude 4.5 with the Western constellation figures; east is to the left; dotted line: ecliptic.`;
+  cap.textContent = (e.computed ? `Marked: the position of the remnant ${e.sky[0].name}.` : `Shaded: the part of the sky that the text names (${e.sky.map(a => a.name).join(", ")}). The patches are approximate and show where the object was, not its path.`) + ` Stars to magnitude 4.5 with the Western constellation figures; east is to the left; dotted line: ecliptic.`;
   fig.append(cap);
   return fig;
 }
@@ -536,7 +558,88 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Stephenson & Green 2009\b.*", "https://doi.org/10.1177/002182860904000104"),
     (r"Kronk 1999", "https://scixplorer.org/abs/1999ccc..book.....K/abstract"),
     (r"Ho 1962 nos?\.? [\d*, ]+", "https://doi.org/10.1016/0083-6656(62)90007-7"),
-    (r"Hasegawa 1980", "https://doi.org/10.1016/0083-6656(80)90005-7"),
+    (r"Hasegawa 1980( nos?\.? [\d, ]+)?", "https://doi.org/10.1016/0083-6656(80)90005-7"),
+    (r"Cook 1999\b.*", "https://doi.org/10.1177/002182869903000203"),
+    (r"Dall'Olmo 1978\b.*", "https://doi.org/10.1177/002182867800900204"),
+    (r"Imoto & Hasegawa 1958\b.*", "https://ui.adsabs.harvard.edu/abs/1958SCoA....2..131I"),
+    (r"Rada & Stephenson 1992\b.*", "https://ui.adsabs.harvard.edu/abs/1992QJRAS..33....5R"),
+    (r"Yau et al\. 1994\b.*", "https://doi.org/10.1111/j.1945-5100.1994.tb01101.x"),
+    (r"Yeomans 1981\b.*", "https://doi.org/10.1016/0019-1035(81)90198-6"),
+    (r"Jenniskens 1995\b.*", "https://ui.adsabs.harvard.edu/abs/1995A%26A...295..206J"),
+    (r"Marvin 1992\b.*", "https://doi.org/10.1111/j.1945-5100.1992.tb01056.x"),
+    (r"Marvin 2006\b.*", "https://doi.org/10.1144/GSL.SP.2006.256.01.02"),
+    (r"Gounelle 2006\b.*", "https://doi.org/10.1144/GSL.SP.2006.256.01.03"),
+    (r"Hattori et al\. 2019\b.*", "https://doi.org/10.1093/mnras/stz1401"),
+    (r"Siscoe 1978\b.*", "https://doi.org/10.1029/EO059i012p00994"),
+    (r"Halley 1716\b.*", "https://doi.org/10.1098/rstl.1714.0050"),
+    (r"Kataoka & Iwahashi 2017\b.*", "https://doi.org/10.1002/2017SW001690"),
+    (r"Hayakawa et al\. 2017\b.*", "https://doi.org/10.3847/2041-8213/aa9661"),
+    (r"Green & Boardsen 2006\b.*", "https://doi.org/10.1016/j.asr.2005.08.054"),
+    (r"Hayakawa et al\. 2016\b.*", "https://doi.org/10.1093/pasj/psw097"),
+    (r"Vaquero et al\. 2008\b.*", "https://doi.org/10.1029/2007JA012943"),
+    (r"Hayakawa et al\. 2018\b.*", "https://doi.org/10.3847/1538-4357/aaca40"),
+    (r"Love 2018\b.*", "https://doi.org/10.1002/2017SW001795"),
+    (r"Capron 1883\b.*", "https://doi.org/10.1080/14786448308627358"),
+    (r"Stothers 1984b\b.*", "https://doi.org/10.1126/science.224.4654.1191"),
+    (r"Stothers 1984\b.*", "https://doi.org/10.1038/307344a0"),
+    (r"Sigl et al\. 2015\b.*", "https://doi.org/10.1038/nature14565"),
+    (r"Preiser-Kapeller & Kislinger 2022\b.*", "https://doi.org/10.1553/medievalworlds_no17_2022s3"),
+    (r"Thordarson & Self 2003\b.*", "https://doi.org/10.1029/2001JD002042"),
+    (r"Symons 1888\b.*", "https://archive.org/details/eruptionofkrakat00roya"),
+    (r"de Groot 1969\b.*", "https://ui.adsabs.harvard.edu/abs/1969BAN....20..225D"),
+    (r"Shara et al\. 1985\b.*", "https://doi.org/10.1086/163296"),
+    (r"Smith & Frew 2011\b.*", "https://doi.org/10.1111/j.1365-2966.2011.18993.x"),
+    (r"Duerbeck 1987\b.*", "https://doi.org/10.1007/BF00187826"),
+    (r"de Vaucouleurs & Corwin 1985\b.*", "https://doi.org/10.1086/163374"),
+    (r"Goldstein 1965", "https://doi.org/10.1086/109679"),
+    (r"Yau, Yeomans & Weissman 1994", "https://doi.org/10.1093/mnras/266.2.305"),
+    (r"Marsden 1973", "https://doi.org/10.1086/111470"),
+    (r"Sanguozhi (?P<n>\d+)(, \d+)*", KANRIPO + "/KR2a0012/blob/master/KR2a0012_{n:03d}.txt"),
+    (r"Sanguozhi", f"{KANRIPO}/KR2a0012"),
+    (r"Jinshu (?P<n>\d+)(, \d+)*", KANRIPO + "/KR2a0015/blob/master/KR2a0015_{n:03d}.txt"),
+    (r"Jinshu", f"{KANRIPO}/KR2a0015"),
+    (r"Songshu (?P<n>\d+)(, \d+)*", KANRIPO + "/KR2a0016/blob/master/KR2a0016_{n:03d}.txt"),
+    (r"Songshu", f"{KANRIPO}/KR2a0016"),
+    (r"Nan Qishu (?P<n>\d+)(, \d+)*", KANRIPO + "/KR2a0017/blob/master/KR2a0017_{n:03d}.txt"),
+    (r"Nan Qishu", f"{KANRIPO}/KR2a0017"),
+    (r"Liangshu (?P<n>\d+)(, \d+)*", KANRIPO + "/KR2a0018/blob/master/KR2a0018_{n:03d}.txt"),
+    (r"Liangshu", f"{KANRIPO}/KR2a0018"),
+    (r"Chenshu (?P<n>\d+)(, \d+)*", KANRIPO + "/KR2a0019/blob/master/KR2a0019_{n:03d}.txt"),
+    (r"Chenshu", f"{KANRIPO}/KR2a0019"),
+    (r"Weishu (?P<n>\d+)(, \d+)*", KANRIPO + "/KR2a0020/blob/master/KR2a0020_{n:03d}.txt"),
+    (r"Weishu", f"{KANRIPO}/KR2a0020"),
+    (r"Bei Qishu (?P<n>\d+)(, \d+)*", KANRIPO + "/KR2a0021/blob/master/KR2a0021_{n:03d}.txt"),
+    (r"Bei Qishu", f"{KANRIPO}/KR2a0021"),
+    (r"Zhoushu (?P<n>\d+)(, \d+)*", KANRIPO + "/KR2a0022/blob/master/KR2a0022_{n:03d}.txt"),
+    (r"Zhoushu", f"{KANRIPO}/KR2a0022"),
+    (r"Suishu (?P<n>\d+)(, \d+)*", KANRIPO + "/KR2a0023/blob/master/KR2a0023_{n:03d}.txt"),
+    (r"Suishu", f"{KANRIPO}/KR2a0023"),
+    (r"Nanshi (?P<n>\d+)(, \d+)*", KANRIPO + "/KR2a0024/blob/master/KR2a0024_{n:03d}.txt"),
+    (r"Nanshi", f"{KANRIPO}/KR2a0024"),
+    (r"Beishi (?P<n>\d+)(, \d+)*", KANRIPO + "/KR2a0025/blob/master/KR2a0025_{n:03d}.txt"),
+    (r"Beishi", f"{KANRIPO}/KR2a0025"),
+    (r"Jiu Tangshu (?P<n>\d+)(, \d+)*", KANRIPO + "/KR2a0026/blob/master/KR2a0026_{n:03d}.txt"),
+    (r"Jiu Tangshu", f"{KANRIPO}/KR2a0026"),
+    (r"Xin Tangshu (?P<n>\d+)(, \d+)*", KANRIPO + "/KR2a0027/blob/master/KR2a0027_{n:03d}.txt"),
+    (r"Xin Tangshu", f"{KANRIPO}/KR2a0027"),
+    (r"Jiu Wudaishi (?P<n>\d+)(, \d+)*", KANRIPO + "/KR2a0029/blob/master/KR2a0029_{n:03d}.txt"),
+    (r"Jiu Wudaishi", f"{KANRIPO}/KR2a0029"),
+    (r"Xin Wudaishi (?P<n>\d+)(, \d+)*", KANRIPO + "/KR2a0030/blob/master/KR2a0030_{n:03d}.txt"),
+    (r"Xin Wudaishi", f"{KANRIPO}/KR2a0030"),
+    (r"Songshi (?P<n>\d+)(, \d+)*", KANRIPO + "/KR2a0032/blob/master/KR2a0032_{n:03d}.txt"),
+    (r"Songshi", f"{KANRIPO}/KR2a0032"),
+    (r"Liaoshi (?P<n>\d+)(, \d+)*", KANRIPO + "/KR2a0033/blob/master/KR2a0033_{n:03d}.txt"),
+    (r"Liaoshi", f"{KANRIPO}/KR2a0033"),
+    (r"Jinshi (?P<n>\d+)(, \d+)*", KANRIPO + "/KR2a0035/blob/master/KR2a0035_{n:03d}.txt"),
+    (r"Jinshi", f"{KANRIPO}/KR2a0035"),
+    (r"Yuanshi (?P<n>\d+)(, \d+)*", KANRIPO + "/KR2a0036/blob/master/KR2a0036_{n:03d}.txt"),
+    (r"Yuanshi", f"{KANRIPO}/KR2a0036"),
+    (r"Mingshi (?P<n>\d+)(, \d+)*", KANRIPO + "/KR2a0038/blob/master/KR2a0038_{n:03d}.txt"),
+    (r"Mingshi", f"{KANRIPO}/KR2a0038"),
+    (r"Qingshi gao (?P<n>\d+)(, \d+)*", "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7{n}"),
+    (r"Qingshi gao", "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF"),
+    (r"Goryeosa( \d+)?(, \d+)*", "https://db.history.go.kr/goryeo/"),
+    (r"(Joseon wangjo sillok|\w+ sillok).*", "https://sillok.history.go.kr/"),
     (r"Ramsey 2007 (no\.|app\.) \w+", "https://doi.org/10.1177/002182860703800203"),
     (r"Stothers 1979", "https://doi.org/10.1086/352156"),
     (r"Yau 1988\b.*", "https://scixplorer.org/abs/1988PhDT........52Y/abstract"),
@@ -614,58 +717,298 @@ ASTERISMS: dict[str, tuple[float, float, float]] = {
     "Langhu": (105.0, -22.0, 8), "Hu": (111.0, -27.0, 6), "Yulin": (340.0, -15.0, 8),
     "Zuozhifa": (184.9, -0.7, 3), "Nanmen": (211.0, -55.0, 5),
 }
-# Every perihelion of comet 1P/Halley on the time axis, joined by arcs: (year, Julian date,
-# culture of the record to join or None). From 240 BCE the dates are Yeomans & Kiang's (1981),
-# as tabulated by Yau (1988, Table 3.2). Before that no observation fixes the orbit, and the dates
-# come from JPL Horizons' solution for the return of 240 BCE (record 90000001) integrated
-# backward, which matches Yeomans & Kiang to 0.1 day at 240 BCE; they may be off by weeks.
+# Every perihelion of comet 1P/Halley on the time axis, joined by arcs: (year, date, culture
+# whose icon the arc joins, or None for the record's first culture). A return is recorded when
+# a row titled with "Halley" falls within a year of it. From 240 BCE the dates are Yeomans &
+# Kiang's (1981), as tabulated by Yau (1988, Table 3.2), in the Julian calendar to 1531 and the
+# Gregorian after. Before that no observation fixes the orbit, and the dates come from JPL
+# Horizons' solution for the return of 240 BCE (record 90000001) integrated backward, which
+# matches Yeomans & Kiang to 0.1 day at 240 BCE; they may be off by weeks.
 HALLEY = [(-691, "16 Sep", None), (-616, "5 Mar", None), (-540, "3 Feb", None), (-466, "2 Jul", None),
           (-391, "30 Aug", None), (-315, "31 Aug", None), (-240, "25 May", "China"),
           (-164, "12 Nov", "Babylonia"), (-87, "6 Aug", "China"), (-12, "10 Oct", "China"),
-          (66, "26 Jan", "China"), (141, "22 Mar", "China")]
+          (66, "26 Jan", "China"), (141, "22 Mar", "China"), (218, "17 May", None), (295, "20 Apr", None),
+          (374, "16 Feb", None), (451, "28 Jun", None), (530, "27 Sep", None), (607, "15 Mar", None),
+          (684, "2 Oct", None), (760, "20 May", None), (837, "28 Feb", None), (912, "18 Jul", None),
+          (989, "5 Sep", None), (1066, "20 Mar", None), (1145, "18 Apr", None), (1222, "28 Sep", None),
+          (1301, "25 Oct", None), (1378, "10 Nov", None), (1456, "9 Jun", None), (1531, "26 Aug", None),
+          (1607, "27 Oct", None), (1682, "15 Sep", None), (1759, "13 Mar", None), (1835, "16 Nov", None)]
 HORIZONS = "https://ssd.jpl.nasa.gov/horizons/app.html#/"
+
+
+# Other periodic comets, projected the same way: (year, date, epoch of the JPL orbit used, title of
+# the record of that return or None). Dates come from JPL Horizons' orbit for the nearest observed
+# return, integrated to the date; they grow less certain with distance from that return. JPL has
+# no orbit for Pons-Brooks before 1599, nor for Tempel-Tuttle much before its return of 1366,
+# so we start them there; Swift-Tuttle's orbit rests on the Chinese records of 69 BCE and 188.
+SWIFT_TUTTLE = [(-577, "1 Jul", -68, None), (-452, "19 Oct", -68, None), (-322, "23 Jan", -68, None),
+                (-195, "11 Dec", -68, None), (-69, "27 Aug", -68, "Guest stars at Jiao and Guansuo"),
+                (59, "15 Aug", -68, None), (188, "10 Jul", 188, "Guest star at Guansuo"), (316, "20 Dec", 188, None),
+                (442, "23 Mar", 188, None), (569, "21 Apr", 188, None), (699, "5 Jun", 188, None),
+                (829, "9 Apr", 188, None), (956, "28 Dec", 188, None), (1081, "21 Dec", 188, None),
+                (1210, "8 Jan", 188, None), (1340, "19 Jul", 188, None), (1474, "22 Dec", 188, None),
+                (1610, "28 Jan", 1737, None), (1737, "15 Jun", 1737, "Comet 1737 II"),
+                (1862, "23 Aug", 1862, "Comet Swift-Tuttle")]
+TEMPEL_TUTTLE = [(y, d, 1366 if y < 1600 else 1699 if y < 1780 else 1865, t) for y, d, t in [
+    (868, "9 Feb", None), (901, "30 Sep", None), (935, "26 Jan", None), (968, "16 Mar", None),
+    (1001, "8 Jun", None), (1035, "4 Jan", None), (1069, "27 Feb", None), (1102, "19 Jun", None),
+    (1135, "26 Feb", None), (1167, "27 Nov", None), (1201, "14 Jan", None), (1234, "31 Oct", None),
+    (1268, "8 Jan", None), (1300, "18 Nov", None), (1333, "13 Sep", None), (1366, "18 Oct", "Comet Tempel-Tuttle"),
+    (1400, "18 May", None), (1433, "27 Jul", None), (1466, "26 Jul", None), (1499, "30 Aug", None),
+    (1533, "17 Feb", None), (1567, "4 Mar", None), (1600, "4 Aug", None), (1633, "26 Jun", None),
+    (1666, "8 Jun", None), (1699, "10 Oct", "Comet Tempel-Tuttle"), (1733, "28 Sep", None),
+    (1767, "14 Feb", None), (1800, "22 Feb", None), (1832, "29 Dec", None), (1866, "11 Jan", "Comet Tempel-Tuttle"),
+    (1899, "6 Jul", None)]]
+PONS_BROOKS = [(1668, "20 Apr", 1812, None), (1740, "12 Jul", 1812, None), (1812, "15 Sep", 1812, "Comet Pons-Brooks"),
+               (1884, "26 Jan", 1884, "Comet Pons-Brooks")]
+RECORDS = {"109P": {-68: 90000981, 188: 90000982, 1737: 90000983, 1862: 90000984},
+           "55P": {1366: 90000622, 1699: 90000623, 1865: 90000624}, "12P": {1812: 90000222, 1884: 90000223}}
+MONTHS = {m: i for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), 1)}
+SEASONS = {"spring": (3, 1.5), "summer": (6, 1.5), "autumn": (9, 1.5), "winter": (12, 1.5)}
 
 
 def yr(y: int) -> str:
     return f"{-y} BCE" if y < 0 else f"{y} CE"
 
 
+def when_of(e: dict) -> tuple[float, float]:
+    """A record's date as a fractional year and a half-width in years (0.5 when only the year is known)."""
+    w = e["when"]
+    ms = [MONTHS[m] for m in re.findall(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)", w)]
+    if ms:
+        lo, hi = ms[0], ms[-1] + (12 if ms[-1] < ms[0] else 0)
+        return e["year"] + ((lo + hi) / 2 - .5) / 12, (hi - lo + 1) / 24
+    for k, (m, h) in SEASONS.items():
+        if k in w.lower():
+            return e["year"] + (m - .5) / 12, h / 12
+    return e["year"] + .5, .5
+
+
+def is_comet(e: dict) -> bool:
+    return not e.get("computed") and (e["type"] in ("comet", "uncertain") or "comet" in e["title"].lower())
+
+
 def near_comet(e: dict, year: int) -> bool:
-    """A record that may be a comet and falls within a year of the given year."""
+    """For Halley before 240 BCE, whose dates and records are both loose: a comet within a year."""
     gap = abs(e["year"] - year) - (1 if (e["year"] < 0) != (year < 0) else 0)
-    return gap <= 1 and (e["type"] in ("comet", "uncertain") or "comet" in e["title"].lower())
+    return gap <= 1 and is_comet(e)
 
 
-def halley(events: list[dict]) -> dict:
-    """Join recorded returns, add a computed marker for each return with no record, and tie
-    records that fall within a year of an unrecorded return to it loosely."""
+def near_date(e: dict, year: int, date: str, months: float = 4) -> bool:
+    """A comet record whose dates fall within a few months of a perihelion date."""
+    if not is_comet(e) or abs(e["year"] - year) > 1:
+        return False
+    d, m = date.split()
+    t = year + (MONTHS[m] - 1 + int(d) / 31) / 12
+    c, h = when_of(e)
+    return abs(c - t) <= h + months / 12
+
+
+def returns(events: list[dict], track: int, name: str, label: str, stops: list, find, loose, about) -> dict:
+    """Join a comet's recorded returns, add a computed marker for each return with no record,
+    and tie records near an unrecorded return to it loosely."""
     pts, ghosts = [], []
-    for year, date, culture in HALLEY:
-        if culture:
-            hits = [i for i, e in enumerate(events) if e["year"] == year and culture in e["cultures"]
-                    and "Halley" in e["title"]]
-            assert len(hits) == 1, (year, culture, hits)
-            pts.append({"i": hits[0], "culture": culture, "date": f"{date} {yr(year)}", "loose": []})
+    for year, date, culture, extra in stops:
+        hits = [i for i, e in enumerate(events) if find(e, year, extra) and (culture is None or culture in e["cultures"])]
+        assert len(hits) <= 1, (name, year, [events[i]["title"] for i in hits])
+        cal = "Julian calendar" if year < 1582 else "Gregorian calendar"
+        if hits:
+            pts.append({"i": hits[0], "culture": culture or events[hits[0]]["cultures"][0],
+                        "date": f"{date} {yr(year)}", "loose": []})
             continue
-        loose = [i for i, e in enumerate(events) if near_comet(e, year)]
-        names = "; ".join(f"\u201c{events[i]['title']}\u201d ({' and '.join(events[i]['cultures'])}, "
-                          f"{yr(events[i]['year'])})" for i in loose)
-        detail = (f"Halley's comet passed perihelion on {date} {yr(year)} (Julian calendar). The date comes "
-                  "from JPL's orbit for the return of 240 BCE, integrated backward; no record before 240 BCE "
-                  "fixes the orbit, so it may be off by weeks. ")
-        detail += (f"Records within a year of it that may be this return: {names}. The dotted lines join them."
-                   if loose else "No record on this timeline is dated to this return.")
-        ghosts.append({"year": year, "when": date, "type": "comet", "cultures": [], "computed": True,
-                       "title": "Halley's comet, computed return", "detail": detail, "status": "computed",
-                       "source": "JPL Horizons, 1P record 90000001",
-                       "cites": [{"text": "JPL Horizons, 1P record 90000001", "url": HORIZONS}], "sky": []})
-        pts.append({"ghost": len(ghosts) - 1, "date": f"{date} {yr(year)}", "loose": loose})
+        near = [i for i, e in enumerate(events) if loose(e, year, date)]
+        names = "; ".join(f"“{events[i]['title']}” ({' and '.join(events[i]['cultures'])}, "
+                          f"{yr(events[i]['year'])})" for i in near)
+        why, source = about(year, extra)
+        detail = f"{label} passed perihelion on {date} {yr(year)} ({cal}). {why} "
+        detail += (f"Comet records close to that date that may be this return: {names}. The dotted lines join them."
+                   if near else "No comet record on this timeline is close enough to that date.")
+        ghosts.append({"year": year, "when": date, "type": "comet", "cultures": [], "computed": True, "track": track,
+                       "title": f"{label}, computed return", "detail": detail, "status": "computed",
+                       "source": source, "cites": [{"text": source, "url": HORIZONS}], "sky": []})
+        pts.append({"ghost": len(ghosts) - 1, "date": f"{date} {yr(year)}", "loose": near})
     base = len(events)
     events.extend(ghosts)
     for q in pts:
         if "ghost" in q:
             q["i"] = base + q.pop("ghost")
-    return {"name": "1P/Halley", "label": "Halley's comet", "pts": pts}
+    return {"name": name, "label": label, "kind": "comet", "track": track, "pts": pts}
+
+
+def sep(ra1: float, dec1: float, ra2: float, dec2: float) -> float:
+    """Angle between two points on the sky, in degrees."""
+    a, b, c, d = map(math.radians, (ra1, dec1, ra2, dec2))
+    return math.degrees(math.acos(max(-1, min(1, math.sin(b) * math.sin(d) + math.cos(b) * math.cos(d) * math.cos(a - c)))))
+
+
+def remnants(events: list[dict], first_track: int) -> list[dict]:
+    """Supernovae dated from their remnants, with no record of their own: a marker at the
+    estimated year, a bar over its range, and loose ties to the record proposed for it in the
+    literature and to any guest star in that range recorded near its place in the sky."""
+    out = []
+    data = json.loads((DATA / "remnants.json").read_text(encoding="utf-8"))
+    known = {x["record"]["year"] for x in data if x["record"] and x["record"]["strength"] == "identified"}
+    for k, r in enumerate(x for x in data if x["year_lo"] != x["year_hi"] and (x["year_hi"] is None or x["year_hi"] - x["year_lo"] <= 600)):
+        lo, hi = r["year_lo"], r["year_hi"]
+        rng = f"after about {yr(lo)}" if hi is None else f"between {yr(lo)} and {yr(hi)}"
+        near = []
+        for i, e in enumerate(events):
+            if e.get("computed") or e["type"] not in ("nova", "supernova", "uncertain") or e["year"] < lo or (hi and e["year"] > hi):
+                continue
+            proposed = r["record"] and r["record"]["year"] == e["year"] and e["type"] in ("supernova", "nova")
+            if e["year"] in known and not proposed:
+                continue  # a supernova whose remnant is already known
+            if proposed or any(s_["r"] <= 10 and sep(r["ra"], r["dec"], s_["ra"], s_["dec"]) <= max(s_["r"], 3) for s_ in e["sky"]):
+                near.append(i)
+        detail = f"The remnant dates the explosion {rng}. {r['note']} "
+        if near:
+            detail += "Guest-star records in that range near its place in the sky, or proposed for it: " + "; ".join(
+                f"\u201c{events[i]['title']}\u201d ({yr(events[i]['year'])})" for i in near) + ". The dotted lines join them."
+        elif r["record"]:
+            detail += f"Proposed record, not on this timeline: {r['record']['description']} ({r['record']['strength']})."
+        else:
+            detail += "No guest-star record on this timeline falls in that range near its place in the sky."
+        source = "; ".join(x["short"] for x in r["refs"])
+        events.append({"year": r["year"], "when": "", "type": "supernova", "cultures": [], "computed": True,
+                       "track": first_track + k % 2, "lo": lo, "hi": hi,
+                       "title": f"Supernova that left {r['name']}", "detail": detail.strip(), "status": "computed",
+                       "source": source, "cites": [{"text": x["short"], "url": x["url"]} for x in r["refs"]],
+                       "sky": [{"name": r["name"].split(" (")[0], "ra": r["ra"], "dec": r["dec"], "r": 2}]})
+        out.append({"name": r["name"], "label": r["name"], "kind": "remnant", "track": first_track + k % 2,
+                    "pts": [{"i": len(events) - 1, "date": f"about {yr(r['year'])}", "loose": near}]})
+    return out
+
+
+def periodic(events: list[dict]) -> list[dict]:
+    def halley_about(year, _):
+        return ("The date comes from JPL's orbit for the return of 240 BCE, integrated backward; no record before "
+                "240 BCE fixes the orbit, so it may be off by weeks.", "JPL Horizons, 1P record 90000001")
+
+    def about(code, label):
+        def f(year, epoch):
+            gap = abs(year - epoch)
+            way = "backward" if year < epoch else "forward"
+            return (f"The date comes from JPL's orbit for the {label} return of {yr(epoch)}, integrated {way} "
+                    f"{gap} years; the further from an observed return, the less certain the date.",
+                    f"JPL Horizons, {code} record {RECORDS[code][epoch]}")
+        return f
+
+    def titled(t):
+        return lambda e, year, title: not e.get("computed") and abs(e["year"] - year) <= 1 and e["title"] == title
+
+    halley = [(y, d, c, None) for y, d, c in HALLEY]
+    return [
+        returns(events, 0, "1P/Halley", "Halley's comet", halley,
+                lambda e, year, _: not e.get("computed") and abs(e["year"] - year) <= 1 and "Halley" in e["title"],
+                lambda e, year, date: near_comet(e, year), halley_about),
+        returns(events, 1, "109P/Swift-Tuttle", "Comet Swift–Tuttle",
+                [(y, d, None, (t, ep)) for y, d, ep, t in SWIFT_TUTTLE],
+                lambda e, year, x: x[0] is not None and titled(x[0])(e, year, x[0]),
+                lambda e, year, date: near_date(e, year, date), lambda y, x: about("109P", "Swift–Tuttle")(y, x[1])),
+        returns(events, 2, "55P/Tempel-Tuttle", "Comet Tempel–Tuttle",
+                [(y, d, None, (t, ep)) for y, d, ep, t in TEMPEL_TUTTLE],
+                lambda e, year, x: x[0] is not None and titled(x[0])(e, year, x[0]),
+                lambda e, year, date: near_date(e, year, date)
+                or (e["type"] == "meteor" and "Leonid" in e["title"] + e["detail"] and -1 <= e["year"] - year <= 2),
+                lambda y, x: about("55P", "Tempel–Tuttle")(y, x[1])),
+        returns(events, 3, "12P/Pons-Brooks", "Comet Pons–Brooks",
+                [(y, d, None, (t, ep)) for y, d, ep, t in PONS_BROOKS],
+                lambda e, year, x: x[0] is not None and titled(x[0])(e, year, x[0]),
+                lambda e, year, date: near_date(e, year, date), lambda y, x: about("12P", "Pons–Brooks")(y, x[1])),
+    ]
+
+# The 88 constellations, (RA, Dec, radius) in degrees: the center and spread of the stars in
+# each figure's lines. Records from Hasegawa's catalog say "First seen in Virgo".
+CONSTELLATIONS = {
+    "Andromeda": (7.7, 38.7, 14),
+    "Antlia": (154.4, -35.1, 8),
+    "Apus": (242.0, -78.8, 4),
+    "Aquarius": (335.7, -7.4, 14),
+    "Aquila": (294.8, 5.0, 10),
+    "Ara": (258.7, -55.9, 5),
+    "Aries": (32.7, 22.8, 5),
+    "Auriga": (81.7, 42.1, 11),
+    "Bootes": (216.6, 32.9, 14),
+    "Caelum": (71.3, -39.9, 6),
+    "Camelopardalis": (71.7, 66.2, 11),
+    "Cancer": (130.6, 18.0, 11),
+    "Canes Venatici": (191.3, 39.9, 4),
+    "Canis Major": (103.7, -21.9, 8),
+    "Canis Minor": (113.3, 6.8, 4),
+    "Capricornus": (314.2, -18.3, 11),
+    "Carina": (142.1, -61.3, 13),
+    "Cassiopeia": (14.8, 60.4, 6),
+    "Centaurus": (200.9, -49.7, 14),
+    "Cepheus": (327.6, 64.6, 8),
+    "Cetus": (31.4, -2.6, 14),
+    "Chamaeleon": (160.6, -79.4, 4),
+    "Circinus": (227.3, -61.1, 4),
+    "Columba": (88.1, -36.3, 7),
+    "Coma Berenices": (194.2, 24.7, 8),
+    "Corona Australis": (285.0, -40.0, 4),
+    "Corona Borealis": (236.0, 28.1, 4),
+    "Corvus": (184.5, -21.3, 4),
+    "Crater": (171.5, -16.5, 7),
+    "Crux": (187.5, -59.7, 4),
+    "Cygnus": (302.7, 40.7, 14),
+    "Delphinus": (309.9, 14.6, 4),
+    "Dorado": (76.2, -59.4, 7),
+    "Draco": (256.4, 66.5, 14),
+    "Equuleus": (318.4, 8.5, 4),
+    "Eridanus": (53.5, -26.4, 14),
+    "Fornax": (40.5, -30.4, 7),
+    "Gemini": (105.9, 23.0, 11),
+    "Grus": (336.6, -45.1, 7),
+    "Hercules": (254.8, 32.8, 14),
+    "Horologium": (46.4, -54.3, 10),
+    "Hydra": (152.6, -10.2, 14),
+    "Hydrus": (33.4, -70.1, 9),
+    "Indus": (315.1, -52.5, 6),
+    "Lacerta": (336.5, 46.2, 6),
+    "Leo": (157.3, 18.8, 11),
+    "Leo Minor": (154.1, 35.4, 8),
+    "Lepus": (83.1, -17.3, 6),
+    "Libra": (229.6, -19.3, 10),
+    "Lupus": (232.2, -41.4, 9),
+    "Lynx": (124.6, 47.2, 14),
+    "Lyra": (281.9, 36.8, 4),
+    "Mensa": (80.9, -74.5, 4),
+    "Microscopium": (315.4, -36.2, 6),
+    "Monoceros": (104.0, -0.3, 12),
+    "Musca": (187.5, -69.3, 4),
+    "Norma": (243.1, -47.5, 4),
+    "Octans": (295.5, -85.1, 7),
+    "Ophiuchus": (255.0, -8.0, 14),
+    "Orion": (81.7, 6.5, 10),
+    "Pavo": (293.6, -66.3, 11),
+    "Pegasus": (341.5, 21.1, 14),
+    "Perseus": (50.8, 45.3, 9),
+    "Phoenix": (13.6, -46.7, 7),
+    "Pictor": (91.3, -56.6, 6),
+    "Pisces": (8.4, 9.9, 14),
+    "Piscis Austrinus": (336.8, -31.3, 7),
+    "Puppis": (115.8, -31.1, 9),
+    "Pyxis": (128.8, -34.1, 7),
+    "Reticulum": (61.5, -62.1, 4),
+    "Sagitta": (296.7, 18.4, 4),
+    "Sagittarius": (284.8, -27.8, 12),
+    "Scorpius": (251.3, -32.9, 14),
+    "Sculptor": (358.9, -32.3, 8),
+    "Scutum": (279.5, -9.0, 5),
+    "Serpens": (270.4, -8.1, 14),
+    "Sextans": (153.8, -3.0, 4),
+    "Taurus": (63.6, 14.3, 13),
+    "Telescopium": (275.6, -47.0, 4),
+    "Triangulum": (30.7, 32.0, 4),
+    "Triangulum Australe": (242.9, -67.8, 5),
+    "Tucana": (349.2, -63.1, 7),
+    "Ursa Major": (164.9, 53.1, 14),
+    "Ursa Minor": (236.4, 79.7, 7),
+    "Vela": (142.4, -49.0, 10),
+    "Virgo": (198.4, -0.8, 14),
+    "Volans": (123.1, -68.1, 5),
+    "Vulpecula": (296.7, 25.2, 7),
+}
 
 
 def sky(e: dict) -> list[dict]:
@@ -676,14 +1019,25 @@ def sky(e: dict) -> list[dict]:
         m = re.search(rf"(?<![\w-]){re.escape(name)}(?![\w-])", text)
         if m:
             hits.append((m.start(), {"name": name, "ra": ra, "dec": dec, "r": rad}))
+    for name, (ra, dec, rad) in CONSTELLATIONS.items():
+        m = re.search(rf"\b(?:in|into|near|of) {name}(?![\w-]|\s(?:Minor|Major|Borealis|Australis|Austrinus|Australe|Venatici|Berenices))", text)
+        if m and not any(h["name"] == name for _, h in hits):
+            hits.append((m.start() + len(m.group()) - len(name), {"name": name, "ra": ra, "dec": dec, "r": rad}))
     return [h for _, h in sorted(hits, key=lambda h: h[0])]
+
+
+# Links for the papers cited in data/remnants.json, by their short form.
+REF_URLS = {x["short"]: x["url"] for r in json.loads((DATA / "remnants.json").read_text(encoding="utf-8")) for x in r["refs"]}
 
 
 def cite(source: str) -> list[dict]:
     """Split a source field on ';' and attach a link to each citation."""
     out = []
     for part in (x.strip() for x in source.split(";") if x.strip()):
-        url = ""
+        url = REF_URLS.get(part, "")
+        if url:
+            out.append({"text": part, "url": url})
+            continue
         for pat, tmpl in CITATIONS:
             m = re.fullmatch(pat, part)
             if m:
@@ -705,14 +1059,16 @@ def build() -> Path:
             r["sky"] = sky(r)
             events.append(r)
     events.sort(key=lambda r: r["year"])
-    arcs = [halley(events)]
+    arcs = periodic(events)
+    arcs += remnants(events, 4)
     stars = json.loads((DATA / "sky.json").read_text(encoding="utf-8"))
     dest = OUT / "timeline" / "index.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
     page = (PAGE.replace("__DATA__", json.dumps(events, ensure_ascii=False))
             .replace("__SKY__", json.dumps({"stars": stars["stars"], "lines": stars["lines"]}, separators=(",", ":")))
-            .replace("__ARCS__", json.dumps(arcs)))
+            .replace("__ARCS__", json.dumps(arcs))
+)
     dest.write_text(page, encoding="utf-8", newline="\n")
     print(f"{sum(not e.get('computed') for e in events)} events and "
-          f"{sum(bool(e.get('computed')) for e in events)} computed returns -> {dest}")
+          f"{sum(bool(e.get('computed')) for e in events)} computed markers -> {dest}")
     return dest

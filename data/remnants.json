@@ -1,0 +1,478 @@
+[
+  {
+    "name": "G1.9+0.3",
+    "ra": 267.195,
+    "dec": -27.171,
+    "year": 1900,
+    "year_lo": 1855,
+    "year_hi": 1910,
+    "method": "X-ray expansion (Chandra 2007-2011)",
+    "record": null,
+    "refs": [
+      {
+        "short": "Carlton et al. 2011",
+        "full": "Carlton, A. K., Borkowski, K. J., Reynolds, S. P., et al. 2011, ApJL, 737, L22. Expansion of the Youngest Galactic Supernova Remnant G1.9+0.3. doi:10.1088/2041-8205/737/1/L22",
+        "url": "https://doi.org/10.1088/2041-8205/737/1/L22"
+      },
+      {
+        "short": "Borkowski et al. 2014",
+        "full": "Borkowski, K. J., Reynolds, S. P., Green, D. A., et al. 2014, ApJL, 790, L18. Nonuniform Expansion of the Youngest Galactic Supernova Remnant G1.9+0.3. doi:10.1088/2041-8205/790/2/L18",
+        "url": "https://doi.org/10.1088/2041-8205/790/2/L18"
+      }
+    ],
+    "note": "The undecelerated expansion age of 156 years sets the earliest date near 1855, and Carlton et al. estimate an explosion around 1900 once deceleration is included. It lies behind about 30 magnitudes of visual extinction near the Galactic center, so no one could have seen it."
+  },
+  {
+    "name": "Cassiopeia A",
+    "ra": 350.866,
+    "dec": 58.814,
+    "year": 1681,
+    "year_lo": 1662,
+    "year_hi": 1700,
+    "method": "Optical proper motions of ejecta knots (convergence date)",
+    "record": {
+      "year": 1680,
+      "description": "Flamsteed's star '3 Cas', recorded on 1680 August 16 near the remnant's position and not seen again",
+      "strength": "disputed"
+    },
+    "refs": [
+      {
+        "short": "Fesen et al. 2006",
+        "full": "Fesen, R. A., Hammell, M. C., Morse, J., et al. 2006, ApJ, 645, 283. The Expansion Asymmetry and Age of the Cassiopeia A Supernova Remnant. doi:10.1086/504254",
+        "url": "https://doi.org/10.1086/504254"
+      },
+      {
+        "short": "Thorstensen et al. 2001",
+        "full": "Thorstensen, J. R., Fesen, R. A., & van den Bergh, S. 2001, AJ, 122, 297. The Expansion Center and Dynamical Age of the Galactic Supernova Remnant Cassiopeia A. doi:10.1086/321138",
+        "url": "https://doi.org/10.1086/321138"
+      },
+      {
+        "short": "Ashworth 1980",
+        "full": "Ashworth, W. B., Jr. 1980, Journal for the History of Astronomy, 11, 1. A Probable Flamsteed Observation of the Cassiopeia A Supernova. doi:10.1177/002182868001100102",
+        "url": "https://doi.org/10.1177/002182868001100102"
+      }
+    ],
+    "note": "The least decelerated knots converge on 1681 +/- 19; with no deceleration the knots give 1671.3 +/- 0.9. Flamsteed's 3 Cas lies about 10 arcminutes from the remnant, and whether he saw the supernova is still argued."
+  },
+  {
+    "name": "Kes 75 (G29.7-0.3)",
+    "ra": 281.604,
+    "dec": -2.975,
+    "year": 1536,
+    "year_lo": 1486,
+    "year_hi": 1586,
+    "method": "X-ray expansion of the pulsar-wind nebula (Chandra 2000-2016)",
+    "record": null,
+    "refs": [
+      {
+        "short": "Reynolds et al. 2018",
+        "full": "Reynolds, S. P., Borkowski, K. J., & Gwynne, P. H. 2018, ApJ, 856, 133. Expansion and Brightness Changes in the Pulsar-wind Nebula in the Composite Supernova Remnant Kes 75. doi:10.3847/1538-4357/aab3d3",
+        "url": "https://doi.org/10.3847/1538-4357/aab3d3"
+      }
+    ],
+    "note": "The nebula's expansion gives an age of 480 +/- 50 years as of 2016, which makes its pulsar the youngest known. It is heavily reddened and far away, so no historical sighting is expected."
+  },
+  {
+    "name": "G350.1-0.3",
+    "ra": 260.227,
+    "dec": -37.448,
+    "year": 1420,
+    "year_lo": 1420,
+    "year_hi": null,
+    "limit": "no_earlier_than",
+    "method": "X-ray proper motions of ejecta (Chandra 2009-2018)",
+    "record": null,
+    "refs": [
+      {
+        "short": "Borkowski et al. 2020",
+        "full": "Borkowski, K. J., Miltich, W., & Reynolds, S. P. 2020, ApJL, 905, L19. Expansion and Age of the Supernova Remnant G350.1-0.3: High-velocity Iron Ejecta from a Core-collapse Event. doi:10.3847/2041-8213/abcda7",
+        "url": "https://doi.org/10.3847/2041-8213/abcda7"
+      },
+      {
+        "short": "Lovchinsky et al. 2011",
+        "full": "Lovchinsky, I., Slane, P., Gaensler, B. M., et al. 2011, ApJ, 731, 70. A Chandra Observation of Supernova Remnant G350.1-0.3 and Its Central Compact Object. doi:10.1088/0004-637X/731/1/70",
+        "url": "https://doi.org/10.1088/0004-637X/731/1/70"
+      }
+    ],
+    "note": "The expansion shows the remnant is no more than about 600 years old, so the explosion came no earlier than about 1420; the authors adopt 600 years as a nominal age. It is heavily absorbed and was likely invisible to the eye."
+  },
+  {
+    "name": "G330.2+1.0",
+    "ra": 240.275,
+    "dec": -51.567,
+    "year": 1017,
+    "year_lo": 1017,
+    "year_hi": null,
+    "limit": "no_earlier_than",
+    "method": "X-ray expansion of the shell (Chandra 2006-2017)",
+    "record": null,
+    "refs": [
+      {
+        "short": "Borkowski et al. 2018",
+        "full": "Borkowski, K. J., Reynolds, S. P., Williams, B. J., & Petre, R. 2018, ApJL, 868, L21. Expansion and Age of the X-Ray Synchrotron-dominated Supernova Remnant G330.2+1.0. doi:10.3847/2041-8213/aaedb5",
+        "url": "https://doi.org/10.3847/2041-8213/aaedb5"
+      }
+    ],
+    "note": "The free-expansion age is about 1000 years, and since the shock must have slowed, the true age is less; the explosion came after about 1017. No historical record is proposed for it."
+  },
+  {
+    "name": "Pa 30 (G123.1+4.6)",
+    "ra": 13.297,
+    "dec": 67.501,
+    "year": 1152,
+    "year_lo": 1077,
+    "year_hi": 1229,
+    "method": "Ballistic expansion of optical filaments (Keck integral-field spectroscopy)",
+    "record": {
+      "year": 1181,
+      "description": "Guest star of 1181 in Chuanshe, recorded in Chinese and Japanese sources",
+      "strength": "identified"
+    },
+    "refs": [
+      {
+        "short": "Cunningham et al. 2024",
+        "full": "Cunningham, T., Caiazzo, I., Prusinski, N. Z., et al. 2024, ApJL, 975, L7. Expansion Properties of the Young Supernova Type Iax Remnant Pa 30 Revealed. doi:10.3847/2041-8213/ad713b",
+        "url": "https://doi.org/10.3847/2041-8213/ad713b"
+      },
+      {
+        "short": "Ritter et al. 2021",
+        "full": "Ritter, A., Parker, Q. A., Lykou, F., et al. 2021, ApJL, 918, L33. The Remnant and Origin of the Historical Supernova 1181 AD. doi:10.3847/2041-8213/ac2253",
+        "url": "https://doi.org/10.3847/2041-8213/ac2253"
+      },
+      {
+        "short": "Fesen et al. 2023",
+        "full": "Fesen, R. A., Schaefer, B. E., & Patchick, D. 2023, ApJL, 945, L4. Discovery of an Exceptional Optical Nebulosity in the Suspected Galactic SN Iax Remnant Pa 30 Linked to the Historical Guest Star of 1181 CE. doi:10.3847/2041-8213/acbb67",
+        "url": "https://doi.org/10.3847/2041-8213/acbb67"
+      }
+    ],
+    "note": "Free expansion of the filaments dates the explosion to 1152 (+77/-75), consistent with the guest star of 1181. Ritter et al. first found an expansion age of about 990 years, and Pa 30 has displaced 3C 58 as the favored remnant of that event."
+  },
+  {
+    "name": "G21.5-0.9",
+    "ra": 278.39,
+    "dec": -10.569,
+    "year": 1136,
+    "year_lo": 936,
+    "year_hi": 1286,
+    "method": "Radio expansion of the pulsar-wind nebula (VLA 1991-2006), assuming no deceleration",
+    "record": null,
+    "refs": [
+      {
+        "short": "Bietenholz & Bartel 2008",
+        "full": "Bietenholz, M. F. & Bartel, N. 2008, MNRAS, 386, 1411. The expansion and radio spectral index of G21.5-0.9: is PSR J1833-1034 the youngest pulsar? doi:10.1111/j.1365-2966.2008.13058.x",
+        "url": "https://doi.org/10.1111/j.1365-2966.2008.13058.x"
+      }
+    ],
+    "note": "The nebula's expansion gives an age of 870 (+200/-150) years as of 2006. No historical record is proposed for it."
+  },
+  {
+    "name": "G7.7-3.7",
+    "ra": 274.354,
+    "dec": -24.067,
+    "year": 387,
+    "year_lo": 272,
+    "year_hi": 502,
+    "method": "Radio expansion of the shell (VLA and MeerKAT, about 32-year baseline)",
+    "record": {
+      "year": 386,
+      "description": "Guest star of 386 in the Chinese asterism Nandou (Sagittarius), visible two to four months",
+      "strength": "proposed"
+    },
+    "refs": [
+      {
+        "short": "Zhou et al. 2018",
+        "full": "Zhou, P., Vink, J., Li, G., & Domcek, V. 2018, ApJL, 865, L6. G7.7-3.7: A Young Supernova Remnant Probably Associated with the Guest Star in 386 CE (SN 386). doi:10.3847/2041-8213/aae07d",
+        "url": "https://doi.org/10.3847/2041-8213/aae07d"
+      },
+      {
+        "short": "Mwaniki et al. 2025",
+        "full": "Mwaniki, P. N., Chibueze, J. O., & Wamalwa, D. S. 2025, New Astronomy, 117, 102370. MeerKAT-based multi-wavelength study of supernova remnant G7.7-3.7 (SN386?). doi:10.1016/j.newast.2025.102370",
+        "url": "https://doi.org/10.1016/j.newast.2025.102370"
+      }
+    ],
+    "note": "The radio expansion gives an age of 1636 +/- 115 years as of 2023; Zhou et al. first proposed the link from its position in Nandou and an X-ray shock age of about 1200 years. Its low foreground absorption means a supernova there could have been seen by eye."
+  },
+  {
+    "name": "RX J1713.7-3946 (G347.3-0.5)",
+    "ra": 258.46,
+    "dec": -39.75,
+    "year": 265,
+    "year_lo": -285,
+    "year_hi": 815,
+    "method": "X-ray proper motions of the shell (Chandra and XMM-Newton) with hydrodynamic models",
+    "record": {
+      "year": 393,
+      "description": "Guest star of 393 in the tail of Scorpius, visible about eight months",
+      "strength": "proposed"
+    },
+    "refs": [
+      {
+        "short": "Wang et al. 1997",
+        "full": "Wang, Z. R., Qu, Q.-Y., & Chen, Y. 1997, A&A, 318, L59. Is RX J1713.7-3946 the remnant of the AD393 guest star?",
+        "url": "https://scixplorer.org/abs/1997A%26A...318L..59W/abstract"
+      },
+      {
+        "short": "Tsuji & Uchiyama 2016",
+        "full": "Tsuji, N. & Uchiyama, Y. 2016, PASJ, 68, 108. Expansion measurements of supernova remnant RX J1713.7-3946. doi:10.1093/pasj/psw102",
+        "url": "https://doi.org/10.1093/pasj/psw102"
+      },
+      {
+        "short": "Acero et al. 2017",
+        "full": "Acero, F., Katsuda, S., Ballet, J., & Petre, R. 2017, A&A, 597, A106. Measurement of the X-ray proper motion in the south-east rim of RX J1713.7-3946. doi:10.1051/0004-6361/201629618",
+        "url": "https://doi.org/10.1051/0004-6361/201629618"
+      },
+      {
+        "short": "Katsuda et al. 2017",
+        "full": "Katsuda, S., Acero, F., Tominaga, N., et al. 2017, IAU Symp. 331, 206. Detecting Thermal X-Ray Emission and Proper Motions in RX J1713.7-3946. doi:10.1017/S1743921317004434",
+        "url": "https://doi.org/10.1017/S1743921317004434"
+      },
+      {
+        "short": "Fesen et al. 2012",
+        "full": "Fesen, R. A., Kremer, R., Patnaude, D., & Milisavljevic, D. 2012, AJ, 143, 27. The SN 393-SNR RX J1713.7-3946 (G347.3-0.5) Connection. doi:10.1088/0004-6256/143/2/27",
+        "url": "https://doi.org/10.1088/0004-6256/143/2/27"
+      }
+    ],
+    "note": "Model-dependent ages from the shell's proper motion run from about 1200 to 2300 years, which includes 393 but is wider than the other entries here. Fesen et al. argue that a supernova at this distance would have been brighter and longer-lived than the brief Chinese record suggests."
+  },
+  {
+    "name": "RCW 86 (G315.4-2.3)",
+    "ra": 220.73,
+    "dec": -62.48,
+    "year": 185,
+    "year_lo": 185,
+    "year_hi": 185,
+    "method": "Historical date; X-ray and hydrodynamic modeling consistent with that age",
+    "record": {
+      "year": 185,
+      "description": "Guest star of 185 in Nanmen (Centaurus), visible about eight months",
+      "strength": "identified"
+    },
+    "refs": [
+      {
+        "short": "Vink et al. 2006",
+        "full": "Vink, J., Bleeker, J., van der Heyden, K., et al. 2006, ApJL, 648, L33. The X-Ray Synchrotron Emission of RCW 86 and the Implications for Its Age. doi:10.1086/507628",
+        "url": "https://doi.org/10.1086/507628"
+      },
+      {
+        "short": "Williams et al. 2011",
+        "full": "Williams, B. J., Blair, W. P., Blondin, J. M., et al. 2011, ApJ, 741, 96. RCW 86: A Type Ia Supernova in a Wind-blown Bubble. doi:10.1088/0004-637X/741/2/96",
+        "url": "https://doi.org/10.1088/0004-637X/741/2/96"
+      },
+      {
+        "short": "Stephenson & Green 2002",
+        "full": "Stephenson, F. R. & Green, D. A. 2002, Historical Supernovae and their Remnants (Oxford: Clarendon Press), International Series in Astronomy and Astrophysics, 5. Bibcode 2002ISAA....5.....S.",
+        "url": "https://scixplorer.org/abs/2002ISAA....5.....S/abstract"
+      }
+    ],
+    "note": "An explosion inside a low-density cavity explains how a remnant this large can be only about 1800 years old. This makes RCW 86 the generally accepted remnant of the guest star of 185."
+  },
+  {
+    "name": "SN 1006 (G327.6+14.6)",
+    "ra": 225.73,
+    "dec": -41.93,
+    "year": 1006,
+    "year_lo": 1006,
+    "year_hi": 1006,
+    "method": "Historical date",
+    "record": {
+      "year": 1006,
+      "description": "Supernova of 1006 in Lupus, recorded worldwide",
+      "strength": "identified"
+    },
+    "refs": [
+      {
+        "short": "Stephenson & Green 2002",
+        "full": "Stephenson, F. R. & Green, D. A. 2002, Historical Supernovae and their Remnants (Oxford: Clarendon Press), International Series in Astronomy and Astrophysics, 5. Bibcode 2002ISAA....5.....S.",
+        "url": "https://scixplorer.org/abs/2002ISAA....5.....S/abstract"
+      }
+    ],
+    "note": "The remnant's position matches the well-recorded supernova of 1006, the brightest in recorded history."
+  },
+  {
+    "name": "Crab Nebula (G184.6-5.8)",
+    "ra": 83.633,
+    "dec": 22.015,
+    "year": 1054,
+    "year_lo": 1054,
+    "year_hi": 1054,
+    "method": "Historical date; filament proper motions converge on 1130 +/- 16 because the nebula has accelerated",
+    "record": {
+      "year": 1054,
+      "description": "Guest star of 1054 near Tianguan (zeta Tauri)",
+      "strength": "identified"
+    },
+    "refs": [
+      {
+        "short": "Stephenson & Green 2002",
+        "full": "Stephenson, F. R. & Green, D. A. 2002, Historical Supernovae and their Remnants (Oxford: Clarendon Press), International Series in Astronomy and Astrophysics, 5. Bibcode 2002ISAA....5.....S.",
+        "url": "https://scixplorer.org/abs/2002ISAA....5.....S/abstract"
+      },
+      {
+        "short": "Nugent 1998",
+        "full": "Nugent, R. L. 1998, PASP, 110, 831. New Measurements of the Expansion of the Crab Nebula. doi:10.1086/316199",
+        "url": "https://doi.org/10.1086/316199"
+      }
+    ],
+    "note": "Backward projection of the filaments gives 1130 +/- 16, later than 1054 because the pulsar wind has sped up the nebula's expansion. The link to the guest star of 1054 is secure."
+  },
+  {
+    "name": "Tycho's SNR (G120.1+1.4)",
+    "ra": 6.32,
+    "dec": 64.14,
+    "year": 1572,
+    "year_lo": 1572,
+    "year_hi": 1572,
+    "method": "Historical date",
+    "record": {
+      "year": 1572,
+      "description": "Tycho Brahe's new star in Cassiopeia",
+      "strength": "identified"
+    },
+    "refs": [
+      {
+        "short": "Stephenson & Green 2002",
+        "full": "Stephenson, F. R. & Green, D. A. 2002, Historical Supernovae and their Remnants (Oxford: Clarendon Press), International Series in Astronomy and Astrophysics, 5. Bibcode 2002ISAA....5.....S.",
+        "url": "https://scixplorer.org/abs/2002ISAA....5.....S/abstract"
+      }
+    ],
+    "note": "The remnant lies at the position Tycho measured for the new star of 1572."
+  },
+  {
+    "name": "Kepler's SNR (G4.5+6.8)",
+    "ra": 262.675,
+    "dec": -21.483,
+    "year": 1604,
+    "year_lo": 1604,
+    "year_hi": 1604,
+    "method": "Historical date; X-ray expansion consistent",
+    "record": {
+      "year": 1604,
+      "description": "Kepler's new star in Ophiuchus",
+      "strength": "identified"
+    },
+    "refs": [
+      {
+        "short": "Stephenson & Green 2002",
+        "full": "Stephenson, F. R. & Green, D. A. 2002, Historical Supernovae and their Remnants (Oxford: Clarendon Press), International Series in Astronomy and Astrophysics, 5. Bibcode 2002ISAA....5.....S.",
+        "url": "https://scixplorer.org/abs/2002ISAA....5.....S/abstract"
+      },
+      {
+        "short": "Vink 2008",
+        "full": "Vink, J. 2008, ApJ, 689, 231. The Kinematics of Kepler's Supernova Remnant as Revealed by Chandra. doi:10.1086/592375",
+        "url": "https://doi.org/10.1086/592375"
+      }
+    ],
+    "note": "The remnant lies at the position recorded for the new star of 1604."
+  },
+  {
+    "name": "SNR 0509-67.5 (LMC)",
+    "ra": 77.379,
+    "dec": -67.521,
+    "year": 1605,
+    "year_lo": 1485,
+    "year_hi": 1725,
+    "method": "Light-echo apparent motion",
+    "record": null,
+    "refs": [
+      {
+        "short": "Rest et al. 2005",
+        "full": "Rest, A., Suntzeff, N. B., Olsen, K., et al. 2005, Nature, 438, 1132. Light echoes from ancient supernovae in the Large Magellanic Cloud. doi:10.1038/nature04365",
+        "url": "https://doi.org/10.1038/nature04365"
+      },
+      {
+        "short": "Rest et al. 2008",
+        "full": "Rest, A., Matheson, T., Blondin, S., et al. 2008, ApJ, 680, 1137. Spectral Identification of an Ancient Supernova Using Light Echoes in the Large Magellanic Cloud. doi:10.1086/587158",
+        "url": "https://doi.org/10.1086/587158"
+      }
+    ],
+    "note": "The light echoes give an age of about 400 +/- 120 years, and their spectrum shows an overluminous Type Ia supernova. At peak it would have been near magnitude 1 or 2 low in the southern sky, but no record of it is known."
+  },
+  {
+    "name": "SNR 0519-69.0 (LMC)",
+    "ra": 79.895,
+    "dec": -69.035,
+    "year": 1400,
+    "year_lo": 1280,
+    "year_hi": 1605,
+    "method": "Light-echo apparent motion; HST proper motions of the Balmer-dominated shock",
+    "record": null,
+    "refs": [
+      {
+        "short": "Rest et al. 2005",
+        "full": "Rest, A., Suntzeff, N. B., Olsen, K., et al. 2005, Nature, 438, 1132. Light echoes from ancient supernovae in the Large Magellanic Cloud. doi:10.1038/nature04365",
+        "url": "https://doi.org/10.1038/nature04365"
+      },
+      {
+        "short": "Williams et al. 2022",
+        "full": "Williams, B. J., Ghavamian, P., Seitenzahl, I. R., et al. 2022, ApJ, 935, 78. Evidence for a Dense, Inhomogeneous Circumstellar Medium in the Type Ia SNR 0519-69.0. doi:10.3847/1538-4357/ac81ca",
+        "url": "https://doi.org/10.3847/1538-4357/ac81ca"
+      }
+    ],
+    "note": "The light echoes give about 600 +/- 200 years, and the shock proper motions give an age of at most 670 +/- 70 years as of 2020. No historical record is known."
+  },
+  {
+    "name": "N103B (SNR 0509-68.7, LMC)",
+    "ra": 77.246,
+    "dec": -68.726,
+    "year": 1167,
+    "year_lo": 1167,
+    "year_hi": null,
+    "limit": "no_earlier_than",
+    "method": "X-ray expansion (Chandra 1999-2017); light echo",
+    "record": null,
+    "refs": [
+      {
+        "short": "Williams et al. 2018",
+        "full": "Williams, B. J., Blair, W. P., Borkowski, K. J., et al. 2018, ApJL, 865, L13. The Expansion of the Young Supernova Remnant 0509-68.7 (N103B). doi:10.3847/2041-8213/aae08d",
+        "url": "https://doi.org/10.3847/2041-8213/aae08d"
+      },
+      {
+        "short": "Rest et al. 2005",
+        "full": "Rest, A., Suntzeff, N. B., Olsen, K., et al. 2005, Nature, 438, 1132. Light echoes from ancient supernovae in the Large Magellanic Cloud. doi:10.1038/nature04365",
+        "url": "https://doi.org/10.1038/nature04365"
+      }
+    ],
+    "note": "The average expansion gives an undecelerated age of about 850 years, so the true age is somewhat less and the explosion came after about 1167. Rest et al. found a light echo pointing to it but gave no age."
+  },
+  {
+    "name": "SNR 0540-69.3 (LMC)",
+    "ra": 85.047,
+    "dec": -69.332,
+    "year": 873,
+    "year_lo": 757,
+    "year_hi": 989,
+    "method": "Ejecta velocities and size from 3D spectroscopy (VLT/MUSE)",
+    "record": null,
+    "refs": [
+      {
+        "short": "Larsson et al. 2021",
+        "full": "Larsson, J., Sollerman, J., Lyman, J. D., et al. 2021, ApJ, 922, 265. Clumps and Rings of Ejecta in SNR 0540-69.3 as Seen in 3D. doi:10.3847/1538-4357/ac2a41",
+        "url": "https://doi.org/10.3847/1538-4357/ac2a41"
+      },
+      {
+        "short": "Kirshner et al. 1989",
+        "full": "Kirshner, R. P., Morse, J. A., Winkler, P. F., & Blair, W. P. 1989, ApJ, 342, 260. The Penultimate Supernova in the Large Magellanic Cloud: SNR 0540-69.3. doi:10.1086/167590",
+        "url": "https://doi.org/10.1086/167590"
+      }
+    ],
+    "note": "The ejecta ring gives an age of 1146 +/- 116 years; an older estimate from line widths gave 762 +/- 50 years, or about 1225. No historical record is known."
+  },
+  {
+    "name": "1E 0102.2-7219 (E0102, SMC)",
+    "ra": 16.01,
+    "dec": -72.032,
+    "year": 275,
+    "year_lo": 100,
+    "year_hi": 450,
+    "method": "HST proper motions of oxygen-rich ejecta knots",
+    "record": null,
+    "refs": [
+      {
+        "short": "Banovetz et al. 2021",
+        "full": "Banovetz, J., Milisavljevic, D., Sravan, N., et al. 2021, ApJ, 912, 33. The Center of Expansion and Age of the Oxygen-rich Supernova Remnant 1E 0102.2-7219. doi:10.3847/1538-4357/abe2a7",
+        "url": "https://doi.org/10.3847/1538-4357/abe2a7"
+      }
+    ],
+    "note": "The fastest knots give an explosion age of 1738 +/- 175 years as of about 2013; an earlier HST study gave 2054 +/- 584 years. No historical record is known."
+  }
+]
