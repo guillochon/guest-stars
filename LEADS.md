@@ -303,3 +303,8 @@ cannot be traced back for centuries with any confidence, and they were faint.
 - **Rus chronicles (gap2_rus):** Vyssotsky 1949 was read through the 1500 comet (PDF p. 36). Still to do: his
   comets from 1531 and his whole meteor, fireball and aurora section. Svyatsky 1915 (the Russian original) not
   read.
+- **Goryeosa 1367 red vapors:** Goryeosa 53 has red vapors on Dec 10 and 11, 1367 (north-west, then
+  north-east); the timeline has the same pair on Jun 13 and 14, 1367, from Yau. One of the two dates is
+  probably wrong. Violet vapors (紫氣) in Goryeosa 53 have not been checked against the Yau rows.
+- **Goryeosa dates with no matching cyclic day:** Venus 1096, 1183, 1325, 1355; comet of the 8th month of
+  1337; red vapors in Sinjong 4 and Wonjong 1 (see the row details).
