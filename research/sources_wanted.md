@@ -92,3 +92,28 @@ McDonough 2026 cites these editions; each would let us check the Nahua rows dire
   fireballs the online search missed.
 - Many diary fragments in the British Museum remain unpublished; only the 401 texts on Oracc were searched.
 
+## Aurorae seen far south, 1600–1900
+
+- **Aragonès & Ordaz 2010**, catalog of 80 aurorae seen in Spain and Portugal in the 18th century,
+  Treballs del Museu de Geologia de Barcelona. Open access, but raco.cat blocks automated downloads:
+  https://raco.cat/index.php/TreballsMGB/article/download/243386/326113
+- **Vaquero & Trigo 2006**, Solar Physics 235, 419, https://doi.org/10.1007/s11207-006-0024-6: aurorae seen
+  at Rio de Janeiro 1781–1788 (strong Americas records).
+- **Vaquero et al. 2007**, Earth Planets Space 59, e49, https://doi.org/10.1186/BF03352061 (open, but the
+  publisher blocked the download): the 1845 Valencia aurora.
+- **Willis, Stephenson & Singh 1996**, QJRAS 37, 733 (scan without text): the aurora of 1770 Sep 16.
+- **Vázquez & Vaquero 2010**, Solar Physics 267, 431, https://doi.org/10.1007/s11207-010-9650-0: Canary
+  Islands aurorae.
+- **Vaquero et al. 2010**, ASR 45, 1388, https://doi.org/10.1016/j.asr.2010.02.009 (Salvá's Barcelona
+  aurorae), and **Vaquero & Trigo 2005**, Solar Physics 231, 157, https://doi.org/10.1007/s11207-005-1583-7
+  (Lisbon aurorae).
+
+## Chinese meteors and meteorite falls
+
+- **Chen Zungui 1984**, *Zhongguo tianwenxue shi*, vol. 3 (Shanghai Renmin). The full list of Chinese
+  meteorite falls behind Yau, Weissman & Yeomans 1994.
+- **Xuan Ruiguang & Xia Xiaohe 1988**, in Zhuang Weifeng & Wang Lixing (eds.), *Zhongguo gudai tianxiang
+  jilu zongji* (Jiangsu kexue jishu), pp. 63–105: the union table of Chinese meteorite records.
+- **Ho Peng Yoke 1966**, *The Astronomical Chapters of the Chin Shu* (Mouton): English check on the
+  Jinshu 13 readings.
+
