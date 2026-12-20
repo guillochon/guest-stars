@@ -294,3 +294,9 @@ cannot be traced back for centuries with any confidence, and they were faint.
   timeline; year unchecked.
 - **Southern Song daytime meteors:** the Songshi has about 15 bare "a star fell by day" entries 1161–1243;
   only 1158 is a row.
+- **Pingré check (gap2_pingre):** the 1531 Sep 8 "Comet in Italy" is Fracastoro's report, which Pingré
+  takes for Halley's comet with "September" a slip for August, so the row is probably a duplicate.
+  Hasegawa's "Pingré adds a record" for 1592 is the Chinese comet from Couplet, not a European record.
+  Hasegawa no. 569 (1028, Russia) is not in Pingré. Pingré doubts the second 1472 comet in Aries, and
+  reads 1352, 1353, 1403, 1408, 1508, 1555 and the 1566 Turin sighting as probably Venus, meteors or
+  aurorae.
