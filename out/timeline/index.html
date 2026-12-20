@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sky events before SN 185</title>
+<title>Early guest stars</title>
 <meta name="claude:search" content="A timeline of comets, guest stars, fireballs and other sky events recorded between 687 BCE and 185 CE in Chinese, Korean, Babylonian, Assyrian, Greek and Roman texts. Each event has an icon for its most likely type and appears in the lane of the culture that recorded it. Select an event to read the record and its source; filter the list by type.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+DW+Pica:ital@0;1&family=IM+Fell+DW+Pica+SC&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
@@ -11,20 +11,22 @@
 /* Layout: a plate from a printed annal. Four culture lanes on one scrolling time axis inside a
    double-ruled border; the register of records sits below as a ruled ledger.
    Type: Fell types (cut c. 1670) for display, Gentium Book for text, since it carries Akkadian diacritics.
-   Color: laid paper and iron-gall ink; one pigment per culture (cinnabar, verdigris, lapis, Tyrian purple). */
+   Color: celadon glaze and blue-black ink, as on a Han star map; an indigo rubric and a brass
+   pointer; one pigment per culture (cinnabar, jade, lapis, Tyrian purple). By night the plate
+   turns to a lacquered dark green. */
 :root {
-  --paper: #e9e6da;
-  --panel: #f2efe5;
-  --ink: #1d1d26;
-  --muted: #5e5a4e;
-  --rule: #b8b3a0;
-  --accent: #27325c;
-  --rubric: #8a1a14;
-  --lead: #96650a;
-  --c-china: #b3261e;
-  --c-korea: #1f6f5c;
-  --c-meso: #1f3f8a;
-  --c-rome: #6b2a6e;
+  --paper: #d9e1d6;
+  --panel: #e6ece1;
+  --ink: #14202a;
+  --muted: #4a5a58;
+  --rule: #9daca3;
+  --accent: #8a5f12;
+  --rubric: #243f86;
+  --lead: #b0490c;
+  --c-china: #b4271b;
+  --c-korea: #17694f;
+  --c-meso: #2e62b8;
+  --c-rome: #772c84;
   --display: "IM Fell DW Pica", "Gentium Book Plus", Georgia, serif;
   --caps: "IM Fell DW Pica SC", "IM Fell DW Pica", Georgia, serif;
   --body: "Gentium Book Plus", "Iowan Old Style", Georgia, serif;
@@ -32,22 +34,23 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
-    --paper: #0d1021; --panel: #13172e; --ink: #ebe4cf; --muted: #a59e89; --rule: #3a4066;
-    --accent: #d2ba6e; --rubric: #e37b68; --lead: #ecc552;
-    --c-china: #f08672; --c-korea: #62c8ab; --c-meso: #8eabf5; --c-rome: #cf98dc;
+    --paper: #0b1716; --panel: #10211f; --ink: #e2e9da; --muted: #93a69c; --rule: #2c4641;
+    --accent: #dcb15c; --rubric: #9fb8f5; --lead: #f0a15a;
+    --c-china: #ff8466; --c-korea: #5fd0a5; --c-meso: #86aaf7; --c-rome: #d79be3;
   }
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --paper: #0d1021; --panel: #13172e; --ink: #ebe4cf; --muted: #a59e89; --rule: #3a4066;
-  --accent: #d2ba6e; --rubric: #e37b68; --lead: #ecc552;
-  --c-china: #f08672; --c-korea: #62c8ab; --c-meso: #8eabf5; --c-rome: #cf98dc;
+  --paper: #0b1716; --panel: #10211f; --ink: #e2e9da; --muted: #93a69c; --rule: #2c4641;
+  --accent: #dcb15c; --rubric: #9fb8f5; --lead: #f0a15a;
+  --c-china: #ff8466; --c-korea: #5fd0a5; --c-meso: #86aaf7; --c-rome: #d79be3;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
 body {
   background-color: var(--paper);
-  background-image: repeating-linear-gradient(90deg, color-mix(in srgb, var(--ink) 4%, transparent) 0 1px, transparent 1px 27px);
+  background-image: radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--ink) 13%, transparent) 1px, transparent 1.4px);
+  background-size: 22px 22px;
   color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.5;
 }
 main { max-width: 1180px; margin: 0 auto; padding: 40px 24px 64px; display: flex; flex-direction: column; gap: 30px; }
@@ -76,11 +79,28 @@ svg.region { width: 20px; height: 20px; flex: none; }
 .culture svg.region { width: 17px; height: 17px; }
 .swatch { width: 9px; height: 9px; display: inline-block; transform: rotate(45deg); }
 .frame { background: var(--panel); border: 1px solid var(--ink); box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px var(--ink); }
-.scroll { overflow-x: auto; flex: 1; min-width: 0; }
+.scroll { overflow-x: auto; flex: 1; min-width: 0; scrollbar-width: none; }
+.scroll::-webkit-scrollbar { display: none; }
+.scrubrow { display: flex; border-top: 3px double var(--ink); }
+.scrublabel { flex: none; width: 124px; border-right: 1px solid var(--ink); font-family: var(--caps); font-size: 13px; letter-spacing: .06em; color: var(--muted); display: flex; align-items: center; padding: 0 12px; line-height: 1.15; }
+#scrub { flex: 1; min-width: 0; height: 52px; cursor: grab; touch-action: none; position: relative; }
+#scrub:active { cursor: grabbing; }
+#scrub:focus { outline: none; }
+#scrub:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+#scrub svg { display: block; width: 100%; height: 100%; }
+#scrub .base { stroke: var(--ink); stroke-width: 1; }
+#scrub .tk { stroke: var(--muted); stroke-width: 1; }
+#scrub .tk.minor { stroke: var(--rule); }
+#scrub .tl { fill: var(--muted); font-family: var(--display); font-style: italic; font-size: 12px; }
+#scrub .dot { opacity: .85; }
+#scrub .win { fill: color-mix(in srgb, var(--accent) 14%, transparent); stroke: var(--accent); stroke-width: 1.2; }
+#scrub .winedge { stroke: var(--accent); stroke-width: 3; stroke-linecap: square; }
+#scrub .grip { stroke: var(--accent); stroke-width: 1; }
+#scrub .shade { fill: color-mix(in srgb, var(--paper) 55%, transparent); }
 .chartrow { display: flex; }
 .lanes { flex: none; width: 124px; border-right: 1px solid var(--ink); position: relative; font-family: var(--caps); font-size: 14px; letter-spacing: .04em; color: var(--ink); }
 .lanes div { position: absolute; left: 12px; right: 6px; display: flex; gap: 8px; align-items: center; line-height: 1.15; }
-@media (max-width: 520px) { .lanes { width: 92px; font-size: 12px; } }
+@media (max-width: 520px) { .lanes, .scrublabel { width: 92px; font-size: 12px; } }
 #chart { display: block; }
 #chart text { font-family: var(--body); fill: var(--muted); font-size: 13px; }
 #chart .tick { font-family: var(--display); font-style: italic; font-size: 14px; fill: var(--ink); }
@@ -92,6 +112,8 @@ svg.region { width: 20px; height: 20px; flex: none; }
 #chart .arc.hot { opacity: 1; stroke-width: 2; }
 #chart .arclabel { fill: var(--accent); font-family: var(--display); font-style: italic; font-size: 13px; }
 #chart.focus .arc:not(.match), #chart.focus .arclabel:not(.match) { opacity: .08; }
+#chart .pos, .legend .pos { fill: var(--panel); stroke: var(--ink); stroke-width: 1.1; }
+#chart .posdot, .legend .posdot { fill: var(--ink); }
 #chart .leadring { fill: none; stroke: var(--lead); stroke-width: 1.5; stroke-dasharray: 2 3; }
 #chart .leadlabel { fill: var(--lead); font-family: var(--display); font-style: italic; font-size: 15px; }
 #detail { padding: 22px 26px; display: flex; gap: 20px; align-items: flex-start; min-height: 120px; }
@@ -100,19 +122,19 @@ svg.region { width: 20px; height: 20px; flex: none; }
 #detail h3 { font-family: var(--display); font-size: 30px; line-height: 1.1; margin: 4px 0 10px; font-weight: 400; text-wrap: balance; }
 #detail .body { flex: 1; min-width: 0; }
 #detail .returns { margin-top: 8px; font-style: italic; color: var(--accent); font-size: 15px; }
-.skymap { flex: none; width: 380px; margin: 0; }
+.skymap { flex: none; width: 570px; margin: 0; }
 .skymap svg { width: 100%; height: auto; display: block; border: 1px solid var(--rule); background: var(--paper); }
-.skymap figcaption, .skymap .none { font-size: 13px; font-style: italic; color: var(--muted); margin-top: 6px; line-height: 1.35; }
+.skymap figcaption, .skymap .none { font-size: 14px; font-style: italic; color: var(--muted); margin-top: 6px; line-height: 1.35; }
 .skymap .none { border: 1px dotted var(--rule); padding: 14px; margin: 0; }
 .skymap .grid { stroke: var(--rule); stroke-width: .4; fill: none; }
 .skymap .eq { stroke: var(--muted); stroke-width: .5; stroke-dasharray: 3 2; fill: none; }
 .skymap .ecl { stroke: var(--lead); stroke-width: .6; stroke-dasharray: 1 2; fill: none; }
 .skymap .con { stroke: var(--muted); stroke-width: .45; fill: none; opacity: .6; }
 .skymap .star { fill: var(--ink); }
-.skymap .patch { fill: color-mix(in srgb, var(--rubric) 26%, transparent); stroke: var(--rubric); stroke-width: .8; }
-.skymap .pname { fill: var(--rubric); font-family: var(--display); font-style: italic; font-size: 9px; paint-order: stroke; stroke: var(--paper); stroke-width: 2.4px; }
-.skymap .axis { fill: var(--muted); font-size: 7px; font-family: var(--body); }
-@media (max-width: 900px) { .skymap { width: 100%; max-width: 460px; } #detail { flex-wrap: wrap; } }
+.skymap .patch { fill: color-mix(in srgb, var(--lead) 30%, transparent); stroke: var(--lead); stroke-width: .8; }
+.skymap .pname { fill: var(--lead); font-family: var(--display); font-style: italic; font-size: 12px; paint-order: stroke; stroke: var(--paper); stroke-width: 3px; }
+.skymap .axis { fill: var(--muted); font-size: 9px; font-family: var(--body); }
+@media (max-width: 1100px) { .skymap { width: 100%; max-width: 640px; } #detail { flex-wrap: wrap; } #detail .body { flex-basis: 70%; } }
 #detail .src { color: var(--muted); font-size: 15px; font-style: italic; margin-top: 10px; padding-top: 8px; border-top: 1px dotted var(--rule); }
 .pill { font-family: var(--caps); font-size: 14px; letter-spacing: .06em; margin-right: 8px; }
 .pill::after { content: "."; }
@@ -164,12 +186,12 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
 </svg>
 <main>
   <header>
-    <div class="kicker">Annals of the sky, 687 BCE to 185 CE</div>
-    <h1>Sky events <em>before</em> SN 185</h1>
+    <div class="kicker">Annals of the sky before the supernova of 185 CE</div>
+    <h1>Early <em>guest</em> stars</h1>
     <p class="lede">Comets, guest stars, fireballs and other sky events recorded between 687 BCE and 185 CE in the texts that we searched. Each icon marks the most likely type of the event, and its color marks the region that recorded it. Select a type in the list below to pick out its events on the timeline. A line joins records of the same year in different cultures, and dashed arcs join the returns of Halley's comet. Select an event to read its record and to see the part of the sky that the record names.</p>
     <div class="legend" id="legend"></div>
   </header>
-  <section class="frame chartrow"><div class="lanes" id="lanes" aria-hidden="true"></div><div class="scroll" id="scroll"><svg id="chart" role="group" aria-label="Timeline of events by culture"></svg></div></section>
+  <section class="frame"><div class="chartrow"><div class="lanes" id="lanes" aria-hidden="true"></div><div class="scroll" id="scroll"><svg id="chart" role="group" aria-label="Timeline of events by culture"></svg></div></div><div class="scrubrow"><div class="scrublabel" aria-hidden="true">All years</div><div id="scrub" role="scrollbar" tabindex="0" aria-controls="scroll" aria-orientation="horizontal" aria-label="Years shown on the timeline"></div></div></section>
   <section class="frame" id="detail" aria-live="polite"></section>
   <section style="display:flex;flex-direction:column;gap:16px">
     <h2>Register of records</h2>
@@ -244,12 +266,12 @@ const arcsOf = {};
 ARCS.forEach((a, ai) => a.pts.slice(1).forEach((q, k) => {
   const p = a.pts[k], m1 = marks.find(m => m.idx === p.i), m2 = marks.find(m => m.idx === q.i);
   const y1 = m1.pts.find(t => LANES[t.li][2].includes(p.culture)).y, y2 = m2.pts.find(t => LANES[t.li][2].includes(q.culture)).y;
-  const x1 = m1.x, x2 = m2.x, apex = Math.max(10, Math.min(y1, y2) - Math.min(70, (x2 - x1) * .22));
+  const x1 = m1.x, x2 = m2.x, apex = Math.max(32, Math.min(y1, y2) - Math.min(70, (x2 - x1) * .22));
   const cy = 2 * apex - (y1 + y2) / 2;
   const path = el("path", {class: "arc", "data-t": "comet", "data-a": ai, d: `M${x1},${y1 - 11} Q${(x1 + x2) / 2},${cy} ${x2},${y2 - 11}`});
   const t = el("title"); t.textContent = `${a.label}: ${yr(m1.e.year)} to ${yr(m2.e.year)}`; path.append(t);
   chart.append(path);
-  chart.append(el("text", {class: "arclabel", "data-t": "comet", x: (x1 + x2) / 2, y: apex - 4, "text-anchor": "middle"}, `${m2.e.year - m1.e.year - (m1.e.year < 0 && m2.e.year > 0 ? 1 : 0)} yr`));
+  chart.append(el("text", {class: "arclabel", "data-t": "comet", x: (x1 + x2) / 2, y: apex + 14, "text-anchor": "middle"}, `${m2.e.year - m1.e.year - (m1.e.year < 0 && m2.e.year > 0 ? 1 : 0)} yr`));
   [p.i, q.i].forEach(i => (arcsOf[i] = arcsOf[i] || new Set()).add(ai));
 }));
 marks.forEach(m => m.pts.forEach(p => {
@@ -262,15 +284,76 @@ marks.forEach(m => m.pts.forEach(p => {
   const u = el("use", {href: `#i-${m.e.type}`, x: m.x - 10, y: p.y - 10, width: 20, height: 20});
   u.style.color = `var(--c-${LANES[p.li][0]})`;
   g.append(u);
+  if (m.e.sky.length) { g.append(el("circle", {class: "pos", cx: m.x + 9, cy: p.y - 9, r: 3.4})); g.append(el("circle", {class: "posdot", cx: m.x + 9, cy: p.y - 9, r: 1.1})); }
   const t = el("title"); t.textContent = `${yr(m.e.year)}: ${m.e.title}`; g.append(t);
   g.addEventListener("click", () => select(m.idx, true));
   g.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); select(m.idx, true); } });
   chart.append(g);
 }));
 
+// Scrubber: the whole time axis in miniature, with every event as a dot in its lane and a
+// window that shows, and moves, the span in view.
+const scroller = document.getElementById("scroll"), scrub = document.getElementById("scrub");
+let sk = 1, winEl = null;
+function drawScrub() {
+  const SW = scrub.clientWidth, SH = 52; sk = SW / W;
+  const s = el("svg", {viewBox: `0 0 ${SW} ${SH}`, "aria-hidden": "true"});
+  const base = 30;
+  s.append(el("line", {class: "base", x1: 0, x2: SW, y1: base, y2: base}));
+  for (let y = -700; y <= 200; y += 25) {
+    if (y === 0) continue;
+    const major = y % 100 === 0 || y === -250, x = xOf(y) * sk;
+    if (y < BREAK && y % 100) continue;
+    s.append(el("line", {class: "tk" + (major ? "" : " minor"), x1: x, x2: x, y1: base, y2: base + (major ? 7 : 4)}));
+    if (major && y < 200 && (y >= BREAK || y % 200 === 0)) s.append(el("text", {class: "tl", x, y: base + 19, "text-anchor": "middle"}, y < 0 ? -y : y));
+  }
+  const x0 = xOf(0) * sk;
+  s.append(el("line", {class: "tk", x1: x0, x2: x0, y1: base - 4, y2: base + 9}));
+  s.append(el("text", {class: "tl", x: x0 - 5, y: base + 19, "text-anchor": "end"}, "BCE"));
+  s.append(el("text", {class: "tl", x: x0 + 5, y: base + 19}, "CE"));
+  marks.forEach(m => m.pts.forEach(p => s.append(el("rect", {class: "dot", x: m.x * sk - 1.2, y: 5 + p.li * 6, width: 2.4, height: 3.6, fill: `var(--c-${LANES[p.li][0]})`}))));
+  winEl = el("g");
+  winEl.append(el("rect", {class: "win", y: 1.5, height: base - 1.5}));
+  winEl.append(el("line", {class: "winedge", y1: 1, y2: base}), el("line", {class: "winedge", y1: 1, y2: base}));
+  s.append(winEl);
+  scrub.replaceChildren(s);
+  placeWin();
+}
+function placeWin() {
+  if (!winEl) return;
+  const x = scroller.scrollLeft * sk, w = Math.max(14, scroller.clientWidth * sk);
+  const [r, l1, l2] = winEl.children;
+  r.setAttribute("x", x); r.setAttribute("width", w);
+  l1.setAttribute("x1", x); l1.setAttribute("x2", x); l2.setAttribute("x1", x + w); l2.setAttribute("x2", x + w);
+  const first = Math.round(yearAt(scroller.scrollLeft)), lastY = Math.round(yearAt(scroller.scrollLeft + scroller.clientWidth));
+  scrub.setAttribute("aria-valuemin", 0); scrub.setAttribute("aria-valuemax", 100);
+  scrub.setAttribute("aria-valuenow", Math.round(100 * scroller.scrollLeft / Math.max(1, scroller.scrollWidth - scroller.clientWidth)));
+  scrub.setAttribute("aria-valuetext", `${yr(first || 1)} to ${yr(lastY || 1)}`);
+}
+const yearAt = x => x <= xOf(BREAK) ? (x - X0) / A - 700 : BREAK + (x - xOf(BREAK)) / B;
+let drag = null;
+scrub.addEventListener("pointerdown", ev => {
+  const r = scrub.getBoundingClientRect(), px = ev.clientX - r.left, x0 = scroller.scrollLeft * sk, w = scroller.clientWidth * sk;
+  drag = px >= x0 && px <= x0 + w ? px - x0 : w / 2;
+  scroller.scrollLeft = (px - drag) / sk;
+  scrub.setPointerCapture(ev.pointerId);
+});
+scrub.addEventListener("pointermove", ev => { if (drag === null) return; const r = scrub.getBoundingClientRect(); scroller.scrollLeft = (ev.clientX - r.left - drag) / sk; });
+scrub.addEventListener("pointerup", () => { drag = null; });
+scrub.addEventListener("keydown", ev => {
+  const step = { ArrowLeft: -120, ArrowRight: 120, PageUp: -scroller.clientWidth, PageDown: scroller.clientWidth }[ev.key];
+  if (step) { scroller.scrollLeft += step; ev.preventDefault(); }
+  if (ev.key === "Home") { scroller.scrollLeft = 0; ev.preventDefault(); }
+  if (ev.key === "End") { scroller.scrollLeft = scroller.scrollWidth; ev.preventDefault(); }
+});
+scroller.addEventListener("scroll", placeWin, {passive: true});
+addEventListener("resize", drawScrub);
+drawScrub();
+
 document.getElementById("legend").innerHTML =
   Object.keys(TYPES).map(t => `<button type="button" data-t="${t}" aria-pressed="false">${icon(t)}${TYPES[t]}</button>`).join("") +
-  LANES.map(l => `<span>${region(l[0])}${l[1]}</span>`).join("");
+  LANES.map(l => `<span>${region(l[0])}${l[1]}</span>`).join("") +
+  `<span><svg viewBox="0 0 12 12" aria-hidden="true" style="width:13px;height:13px"><circle class="pos" cx="6" cy="6" r="4.6"/><circle class="posdot" cx="6" cy="6" r="1.5"/></svg>Place in the sky named; select for a map</span>`;
 
 const detail = document.getElementById("detail");
 function select(i, fromChart) {
@@ -332,10 +415,10 @@ function skyMap(e) {
   });
   const seen = new Set();
   e.sky.forEach(a => { const k = a.ra + "," + a.dec; if (seen.has(k)) return; seen.add(k);
-    const y = a.dec + a.r >= 90 ? my(a.dec - a.r) + 9 : my(a.dec) - a.r - 2;
+    const y = a.dec + a.r >= 90 ? my(a.dec - a.r) + 12 : my(a.dec) - a.r - 3;
     g.append(el("text", {class: "pname", x: Math.min(MW - 20, Math.max(20, mx(a.ra))), y: Math.max(9, y), "text-anchor": "middle"}, a.name)); });
   for (let h = 0; h < 24; h += 4) s.append(el("text", {class: "axis", x: mx(h * 15), y: MH + 9, "text-anchor": "middle"}, h + "h"));
-  [60, 30, 0, -30].forEach(d => s.append(el("text", {class: "axis", x: -2, y: my(d) + 2.5, "text-anchor": "end"}, (d > 0 ? "+" : "") + d + "°")));
+  [60, 30, 0, -30].forEach(d => s.append(el("text", {class: "axis", x: -2, y: my(d) + 2.5, "text-anchor": "end"}, (d > 0 ? "+" : d < 0 ? "−" : "") + Math.abs(d) + "°")));
   fig.append(s);
   const cap = document.createElement("figcaption");
   cap.textContent = `Shaded: the part of the sky that the text names (${e.sky.map(a => a.name).join(", ")}). The patches are approximate and show where the object was, not its path. Stars to magnitude 4.5 with the Western constellation figures; east is to the left; dotted line: ecliptic.`;
