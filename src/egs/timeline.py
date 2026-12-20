@@ -725,6 +725,7 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Isobe et al\. 2019", "https://doi.org/10.3847/1538-4357/ab107e"),
     (r"Shima & Murayama 1992", "https://en.wikipedia.org/wiki/Ogi_(meteorite)"),
     (r"Jabarti, Aja'ib al-athar.*", "https://archive.org/details/3219Htm"),
+    (r"Viet su luoc.*", "https://zh.wikisource.org/wiki/越史略"),
     (r"Silverman 1998", "https://spdf.gsfc.nasa.gov/pub/data/aaa_special-purpose-datasets/aaa_historical_aurora/cat_ancient_auroral_obs_666bce_1951/"),
     (r"Hayakawa et al\. 2019b", "https://doi.org/10.1007/s11207-019-1424-8"),
     (r"Halfond.*", "https://jemne.org/issues/15/halfond.php"),
