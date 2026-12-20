@@ -2954,11 +2954,13 @@ year,when,type,cultures,title,detail,source,status
 1629,Sep 4,sky,Korea,Blue-red vapor in the southwest before dawn,"Just before daybreak an upright blue-red vapor of fire, tens of chi wide, stood in the southwest pointing up; the record insists it was neither an illusion nor a halo.","Yau 1988, App. V no. 778; Joseon wangjo sillok (Injo)",known
 1630,Jan-Feb,comet,Japan|Europe,Comet in the northwest,"Japan reports a comet in the northwest; it was also seen in Europe. First seen in the northwest.","Hasegawa 1980 no. 975; Shiryo sohran",known
 1631,Sep 21,sky,China,Blue-green vapor over a battle,"In thick fog a blue-green vapor rushed from the sky into the enemy camp and opened in the middle like a door; the account credits it with a victory. Yau lists it as a possible aurora.","Yau 1988, App. V no. 779; Qingshi gao 39",known
+1632,Sep 27,meteor,Japan,The Minamino stone fell near Nagoya,"An L chondrite of about 1 kg fell around midnight at Minamino in present-day Nagoya, Aichi. It is kept at the Yobitsugi shrine.","Inseki-japan n.d.",unchecked
 1633,,comet,Europe,Comet of 1633,"Known from a European record.","Hasegawa 1980 no. 976",known
 1633,Feb 9,sky,Korea,Red vapor like a pillar,"A red vapor stood like a pillar in the sky.","Yau 1988, App. V no. 780; Joseon wangjo sillok (Injo)",known
 1634,Feb,sky,China,Many-colored rings across the sky,"A vapor of many colors, like rings of various sizes, filled the sky and faded after a long time.","Yau 1988, App. V no. 781; Yanshan xianzhi; Tianjin fuzhi",known
 1634,Mar 16,sky,Korea,Torch-like red vapor after moonrise,"Just after moonrise a red vapor shaped like a torch.","Yau 1988, App. V no. 782; Joseon wangjo sillok (Injo)",known
 1635,Dec 15,sky,Korea,Flame-like vapor in the east,"The annals of King Injo report a flame-like vapor in the east.","Yau 1988, App. V no. 783; Joseon wangjo sillok (Injo)",known
+1635,Sep 7,sky,Japan,The whole sky turned red over Kyoto,"The Honcho nendaiki and the Kunshin genkoroku report that the sky turned red, bright as fire, on the 26th day of the 7th month of Kan'ei 12. Osaki's catalog had misdated it to 1672 by reading Kan'ei as Kanbun; Isobe and colleagues and Hattori and colleagues restore the 1635 date and treat it as a candidate aurora.","Isobe et al. 2019; Hattori et al. 2022; Honcho nendaiki 5",known
 1637,Jan 29,meteor,Korea,Stars fought in the southwest,"Meteors seemed to fight one another in the southwest.","Imoto & Hasegawa 1958 no. 107; Joseon wangjo sillok",known
 1638,Jun-Jul,comet,Korea,Red comet lasting a month,"A Korean record notes a comet with a very red light that lasted about a month.","Hasegawa 1980 no. 977",known
 1638,Dec 23,sky,China,Rows of red bands like swords in the northeast,"Several tens of bands of red vapor stood in a row in the northeast like swords and lances.","Yau 1988, App. V no. 784; Tongcheng xuxiu xianzhi",known
@@ -2983,6 +2985,8 @@ year,when,type,cultures,title,detail,source,status
 1651,spring,uncertain,Vietnam,Bright star in the east,"The Toan thu reports a conspicuous star in the east in spring 1651; the character used may be a miscopy for broom star.","Dai Viet su ky toan thu, Ban ky 18",unchecked
 1652,Dec 18,comet,Europe|China|Nahua,Comet in Orion,"Seen in Europe and China; about magnitude 4. First seen in Orion. An anonymous annalist of the Puebla-Tlaxcala valley records a comet with its tail toward Matlalcueye, in a year of floods, fallen bridges and a shocking murder.","Hasegawa 1980 no. 981; Qingshi gao; McDonough 2026; Townsend 2010, 100-101",known
 1653,Aug 21,comet,Korea,Comet outside Ziwei,"In Korea a comet appeared west of Ziwei, faded near Beihe and moved on; its blue-white tail pointed southwest. It was gone by Sept. 15.","Hasegawa 1980 no. 982",known
+1653,Jan,sky,Japan,Red and white flags over Shimotsuke,"Red and white vapors shaped like flags were reported in the fields between Nasu and Otawara in Shimotsuke, the red one fading first. The Tokugawa jikki files the report on 1653 Mar 2, the same day as a Chinese aurora candidate, but Hattori and colleagues trace it to the Sankeki and show it was hearsay from the 12th month, between 1652 Dec 31 and 1653 Jan 28.","Hattori et al. 2022; Isobe et al. 2019; Tokugawa jikki; Sankeki 1",known
+1653,Mar 2,sky,China,Fiery lights in four directions at Caoxian,"At night fiery lights lit the sky on all sides at Cao county in Yanzhou prefecture, then faded to a blue wisp. Isobe and colleagues read it as an aurora during the Maunder minimum; Hattori and colleagues later moved the Japanese record once paired with it to the previous winter.","Isobe et al. 2019; Hattori et al. 2022; Yanzhoufu Caoxianzhi 18",known
 1653,Mar-Apr,comet,Vietnam,Broom star in the east,"The Toan thu reports a broom star in the east in the 2nd lunar month of 1653; an amnesty followed and the reign was renamed. Lunar months are converted assuming the Vietnamese calendar matched the Chinese one.","Dai Viet su ky toan thu, Ban ky 18",unchecked
 1655,Jul 20,sky,China,Blue-black vapor like a dragon in the north,"A blue-black cloudy vapor in the north changed shape like a dragon.","Yau 1988, App. V no. 796; Qingshi gao 39",known
 1656,Sep 2,comet,Korea,Comet at Dongjing,"A Korean comet at Dongjing, like Capella in size, with a short blue-white tail. It was last seen on Sept. 17.","Hasegawa 1980 no. 983",known
@@ -3005,6 +3009,7 @@ year,when,type,cultures,title,detail,source,status
 1670,Jun 20,nova,Europe,"CK Vulpeculae, Anthelme's star","Père Anthelme found a third-magnitude star below Cygnus; Hevelius and Cassini followed it as it faded, rose again to 2.6 in 1671, and was seen a third time in 1672.","Shara et al. 1985",known
 1670,Nov 7,meteor,China,A star broke a roof beam,"In the morning a star as large as a peck measure fell with a sound, broke a beam and sank about 36 cm into the ground.","Yau et al. 1994",known
 1672,Mar 2,comet,Europe,Comet of 1672,"Seen in Europe; about magnitude 1.","Hasegawa 1980 no. 990",known
+1672,Sep 21,sky,China,Crimson vapor like fiery sand,"At night a crimson vapor filled the sky like fiery sand, in a Jiangsu gazetteer. A Japanese red-sky record once matched with it belongs to 1635.","Isobe et al. 2019; Hattori et al. 2022; Jiangsu Pingwangzhi 13",known
 1673,Mar 10,comet,China,Strange star at Lou,"A Chinese record notes a white strange star the size of a peach at Lou, with a short tail pointing east. First seen in Aries.","Hasegawa 1980 no. 991; Qingshi gao",known
 1673,Feb 25,sky,China,Green-white vapor like cloth across the north,"A green-white vapor stretched across the sky in the northwest and northeast like a piece of cloth.","Yau 1988, App. V no. 804; Qingshi gao 39",known
 1673,summer,sky,China,Red sword in the northwest,"A red object like a broad sword, more than 1 zhang long, stood in the northwest and faded after a long while.","Yau 1988, App. V no. 805; Hunan tongzhi 244",known
@@ -3033,6 +3038,7 @@ year,when,type,cultures,title,detail,source,status
 1686,Aug,comet,Europe|China|Korea,Strange star moving to Liu,"China reports a white strange star low in the east on Aug. 26 that moved slowly to Liu and Qixing with a faint tail. Korea saw a comet at Zhang on Sept. 14. About magnitude 1. First seen in the east.","Hasegawa 1980 no. 999; Qingshi gao",known
 1687,Jun 24,sky,China,Blue vapor across the sky at Qiongzhou,"Northwest of Qiongzhou county a blue vapor stretched across the sky.","Yau 1988, App. V no. 816; Qiongzhou fuzhi",known
 1688,Nov 2,uncertain,China,Guest star in Andromeda,"Hsi listed it as a nova; Hasegawa thinks it more likely a comet. First seen in Andromeda.","Hasegawa 1980 no. 1000; Qingshi gao",known
+1688,Feb 13,meteor,Japan,The Sasagase stone fell by a temple,"An H chondrite of about 0.7 kg was seen to fall near the Zofukuji temple at Sasagase in the Chubu region of central Japan.","Inseki-japan n.d.",unchecked
 1689,Dec,comet,Europe|Japan|Vietnam,Comet of 1689,"Seen in Europe and Japan; about magnitude 3. The Vietnamese Toan thu (supplement) reports a broom star at Yi and Zhen after the 10th lunar month.","Hasegawa 1980 no. 1001; Dai Viet su ky toan thu, Tuc bien 1",known
 1690,Sep 29,uncertain,China,Unusual star at Ji,"A yellow unusual star with no tail east of the third star of Ji, seen for two nights; the astronomical bureau measured it and found no motion. Hsi listed it as a nova, Hasegawa (who dates it Oct. 23) as a probable comet. First seen in Sagittarius.","Hasegawa 1980 no. 1002; Yau 1988, App. III no. 87; Qingshi gao",known
 1693,Apr 30,sky,Korea,Flame-like vapor in the night sky,"The annals of King Sukjong report a flame-like vapor at night.","Yau 1988, App. V no. 817; Joseon wangjo sillok (Sukjong)",known
@@ -3086,6 +3092,7 @@ year,when,type,cultures,title,detail,source,status
 1737,Dec 16,sky,Europe|England|China,Blood-red aurora over Italy,"A red aurora spread over Europe on Dec 5 (Old Style). At Bologna it covered about 140 degrees of sky and lit distant houses red until about one in the morning, frightening many; Padua, Rome, Naples, Edinburgh and Sussex sent accounts to the Royal Society, and Silverman's catalog adds Lisbon and Venice. In China the same night, soldiers on the city wall saw a red light rise in the northeast around midnight and spread west across the whole north, the sky the color of fire, with a black vapor and four upright white bands inside it. After the third watch the white bands grew to several tens; the red light lasted past the fifth watch and was gone by sunrise. The Chinese record is dated the 25th day of the 10th month of Qianlong 2, which is 16 December 1737; Yau's catalog prints 1738.","Philosophical Transactions 41 (1739); Silverman 1998; Yau 1988, App. V no. 844; Qing shilu",known
 1739,Jul,comet,Europe,Comet 1739,"Brightest near magnitude 3 in July 1739; tail about 2 degrees.","Hasegawa 1980 no. 1020",known
 1741,,meteor,Dakota,A humming noise heard throughout the land,"The Yanktonai John K. Bear winter count names 1741 for a buzzing or humming noise heard throughout the land. Howard read it as a large fireball exploding by day; Chamberlain finds a meteoric sound conceivable but unproven, since the count's pictographs were lost.","Chamberlain 1984; Howard 1976; John K. Bear count",known
+1741,Jun 8,meteor,Japan,The Ogi stones fell in Saga,"Around eleven in the morning, after thunder-like sounds, four H6 stones totaling about 14 kg fell near Ogi in Saga, and the domain diary (Ogi-han nikki) recorded the fall. The Nabeshima family kept them in a temple for over a century and offered them each Tanabata to the weaver goddess, from whose loom they were said to have dropped. Some lists give Jul 8.","Shima & Murayama 1992; Farrington 1900; Wikipedia, Ogi (meteorite); Inseki-japan n.d.",known
 1742,Mar,comet,Europe|China|Korea|Japan|Ryukyu,Comet Grigg-Mellish,"Brightest near magnitude 1 in March 1742; tail about 5 degrees. Also recorded in China, Korea, Japan and Ryukyu.","Hasegawa 1980 no. 1021; Qingshi gao",known
 1743,Feb,comet,Europe|Korea,Comet Grischow,"Brightest near magnitude 3 in February 1743. Also recorded in Korea.","Hasegawa 1980 no. 1022",known
 1743,Aug,comet,Europe,Comet 1743 II,"Brightest near magnitude 3 in August 1743.","Hasegawa 1980 no. 1023",known
@@ -3141,6 +3148,7 @@ year,when,type,cultures,title,detail,source,status
 1786,Aug,comet,Europe,Comet 1786 II,"Brightest near magnitude 5 in August 1786.","Hasegawa 1980 no. 1059",known
 1787,Apr,comet,Europe,Comet 1787,"Brightest near magnitude 6 in April 1787.","Hasegawa 1980 no. 1060",known
 1788,Nov,comet,Europe,Comet 1788 I,"Brightest near magnitude 5 in November 1788.","Hasegawa 1980 no. 1061",known
+1788,Oct 21-23,sky,Japan|Europe,Aurora seen at Mizuhara and Rome,"A storm of two nights: an aurora was seen at Barcelona on Oct 21-22, and at Rome and at Mizuhara in Japan on Oct 22-23, near 27.5 degrees magnetic latitude. A compass needle at Mannheim swung by more than a degree as the reports ended.","Hattori et al. 2021",known
 1789,Nov 14-15,sky,Americas,Aurora over Mexico City,"An aurora was seen over Mexico City on two nights. Antonio de León y Gama, José Antonio Alzate and Francisco Dimas Rangel studied and debated it, and León y Gama estimated its height; Ramos-Lara and colleagues put the southern limit of sightings near 34 degrees geomagnetic latitude.","Ramos-Lara et al. 2021",known
 1790,Jan,comet,Europe,Comet Tuttle,"Brightest near magnitude 6 in January 1790.","Hasegawa 1980 no. 1062",known
 1790,May,comet,Europe,Comet 1790 II,"Brightest near magnitude 4 in May 1790; tail about 4 degrees.","Hasegawa 1980 no. 1063",known
@@ -3166,6 +3174,7 @@ year,when,type,cultures,title,detail,source,status
 1813,Apr,comet,Europe,Comet 1813 II,"Brightest near magnitude 2 in April 1813.","Hasegawa 1980 no. 1076",known
 1815,Apr,comet,Europe,Comet Olbers,"Brightest near magnitude 5 in April 1815; tail about 1 degree.","Hasegawa 1980 no. 1077",known
 1815,,sky,Europe,Tambora's veil and the year without a summer,"After Tambora erupted in April 1815 a stratospheric haze dimmed the Sun and reddened twilights around the world into 1816, the cold year without a summer in Europe and New England.","Stothers 1984b",known
+1817,Dec 29,meteor,Japan,A stone fell at Hachioji,"A stone, probably an H chondrite, fell at Hachioji west of Edo. Almost all of it is lost; about 0.2 g survives.","Inseki-japan n.d.",unchecked
 1818,Dec,comet,Europe,Comet 1818 III,"Brightest near magnitude 4 in December 1818.","Hasegawa 1980 no. 1078",known
 1818,Dec,comet,Europe,Comet Encke,"Brightest near magnitude 6 in December 1818.","Hasegawa 1980 no. 1079",known
 1819,Jul,comet,Europe|Japan,Great comet of 1819 (Tralles),"Brightest near magnitude 1 in July 1819; tail about 8 degrees. Also recorded in Japan.","Hasegawa 1980 no. 1080",known
@@ -3197,6 +3206,7 @@ year,when,type,cultures,title,detail,source,status
 1835,Oct,comet,Europe|Korea|Japan|Ryukyu,Halley's comet,"Brightest near magnitude 1 in October 1835; tail about 20 degrees. Also recorded in Korea, Japan and Ryukyu.","Hasegawa 1980 no. 1101",known
 1836,Oct 18,sky,Europe,Deep red aurora over Valladolid,"From many places in Spain the sky turned an intense red with bright rays, so that buildings at Valladolid took on the same color between half past seven and ten. Italian towns from Turin to Forlì recorded it too.","Rico Sinobas 1855; Vaquero et al. 2003; Silverman 1998",known
 1837,Feb 18,sky,Europe,Aurora over Rome and Venice,"A great aurora was seen over much of Europe, south to Milan, Parma, Venice and Rome.","Silverman 1998",known
+1837,Jul 13,meteor,Japan,The Yonozu stone fell after detonations,"At four in the afternoon detonations were heard and an H4/5 stone of about 32 kg fell at Yonozu in Nishi Kambara, Niigata.","Inseki-japan n.d.",unchecked
 1838,Nov,comet,Europe,Comet Encke,"Brightest near magnitude 5 in November 1838.","Hasegawa 1980 no. 1102",known
 1839,Dec,comet,Europe,Comet 1840 I,"Brightest near magnitude 4 in December 1839.","Hasegawa 1980 no. 1103",known
 1839,Sep 3,sky,Europe|Americas,Aurora at New Orleans and Turin,"A great aurora reached the Gulf of Mexico, where it was seen at New Orleans, and in Italy it was recorded at Turin, Asti and Alessandria.","Silverman 1998",known
@@ -3228,6 +3238,7 @@ year,when,type,cultures,title,detail,source,status
 1849,Nov,comet,Europe,Comet 1849 c,"Brightest near magnitude 1 in November 1849; tail about 1 degree.","Hasegawa 1980 no. 1121",known
 1850,Jul,comet,Europe,Comet 1850 I,"Brightest near magnitude 5 in July 1850.","Hasegawa 1980 no. 1122",known
 1850,Oct 17,meteor,China,A red fireball fell into a spinning room,"A large red star with over ten small ones streamed northwest after drumming noises and fell through the roof of a house beside a woman at her spinning wheel.","Yau et al. 1994",known
+1850,Jun 13,meteor,Japan,The Kesen stone fell in Iwate,"At five in the morning an H4 chondrite of about 135 kg fell at Kesen in Iwate and was dug out about five feet underground.","Inseki-japan n.d.",unchecked
 1851,Oct,comet,Europe,Comet 1851 IV,"Brightest near magnitude 4 in October 1851; tail about 1 degree.","Hasegawa 1980 no. 1123",known
 1852,Oct,comet,Europe,Comet Westphal,"Brightest near magnitude 4 in October 1852.","Hasegawa 1980 no. 1124",known
 1853,Apr,comet,Europe,Comet 1853 II,"Brightest near magnitude 6 in April 1853.","Hasegawa 1980 no. 1125",known
@@ -3262,7 +3273,9 @@ year,when,type,cultures,title,detail,source,status
 1866,Jan,comet,Europe,Comet Tempel-Tuttle,"Brightest near magnitude 5 in January 1866.","Hasegawa 1980 no. 1150",known
 1866,Nov 14,meteor,Europe,Leonid storm of 1866,"Seen across Europe after midnight at several thousand meteors an hour. Comet Tempel-Tuttle, found that year, was soon shown to share their orbit.","Jenniskens 1995; Yeomans 1981",known
 1866,May 12,nova,Europe,"T Coronae Borealis, the Blaze Star","John Birmingham in Ireland saw a second-magnitude star in Corona Borealis; it faded below naked-eye sight within days. A recurrent nova, seen again in 1946.","Duerbeck 1987",known
+1866,Jun 7,meteor,Japan,The Sone stone fell in Kinki,"An H5 chondrite of about 17 kg fell at Sone in the Kinki region.","Inseki-japan n.d.",unchecked
 1867,Nov 14,meteor,Americas,Leonid storm of 1867,"A second storm, seen chiefly from North America at some thousands an hour despite moonlight.","Jenniskens 1995; Yeomans 1981",known
+1867,May 24,meteor,Japan,The Otomi stone fell in Tohoku,"An H chondrite of about 6.5 kg fell at Otomi in the Tohoku region.","Inseki-japan n.d.",unchecked
 1868,Jun,comet,Europe,Comet 1868 II,"Brightest near magnitude 5 in June 1868; tail about 3 degrees.","Hasegawa 1980 no. 1151",known
 1868,Jan 30,meteor,Europe,The Pultusk stone shower,"A fireball over Poland showered tens of thousands of small stones near Pultusk.","Yau et al. 1994; Marvin 2006",known
 1869,May 13,sky,Europe,Aurora over Athens and the Azores,"An aurora was recorded at Athens, in the Azores and at Rome, Venice, Padua, Leghorn and Trieste.","Silverman 1998",known
@@ -3281,6 +3294,7 @@ year,when,type,cultures,title,detail,source,status
 1880,Oct,comet,Europe,Comet 1880 III,"Brightest near magnitude 6 in October 1880; tail about 2 degrees.","Hasegawa 1980 no. 1158",known
 1880,Dec,comet,Europe,Comet 1880 V,"Brightest near magnitude 5 in December 1880.","Hasegawa 1980 no. 1159",known
 1880,Feb-Apr,meteor,Persia,Stony-iron meteorite fell west of Tehran,"A label kept with the main mass in Tehran reports that tribespeople saw a small cloud in a clear sky some three hours before sunset, heard nine reports like cannon fire, and saw smoke and fire come down and bury itself about two cubits deep; the 54 kg stone was sent on to Naser al-Din Shah. E'temad al-Saltaneh's memoir puts the fall in AH 1297. Catalogs give Apr 18, 1880 near Varamin, but Holtstam and Hassani place it near Booghin in the Zarand district, between February and April 1880.","Holtstam & Hassani 2025; Meteoritical Bulletin Database (Veramin)",known
+1880,Feb 18,meteor,Japan,The Takenouchi stone fell in Hyogo,"At half past five in the morning a single H6 stone of about 0.7 kg was seen to fall at Takenouchi in Yabu, Hyogo.","Inseki-japan n.d.",unchecked
 1881,Jul,comet,Europe|Korea|Vietnam,Great comet of 1881 (Tebbutt),"Brightest near magnitude 1 in July 1881; tail about 20 degrees. Also recorded in Korea. The Dai Nam thuc luc reports it in the lunar month of 26 Jun-25 Jul 1881, on two spells of 6 and 7 days.","Hasegawa 1980 no. 1160; Okazaki 2023; Dai Nam thuc luc",known
 1881,Aug,comet,Europe,Comet 1881 V,"Brightest near magnitude 3 in August 1881; tail about 10 degrees. Hasegawa's remarks link it to the periodic comet Denning 1, which is doubtful.","Hasegawa 1980 no. 1161",known
 1881,Nov,comet,Europe,Comet Encke,"Brightest near magnitude 5 in November 1881.","Hasegawa 1980 no. 1162",known
@@ -3289,6 +3303,7 @@ year,when,type,cultures,title,detail,source,status
 1882,Sep,comet,Europe|Korea|Vietnam,Great September comet of 1882,"Brightest near magnitude 0 in September 1882; tail about 30 degrees. Also recorded in Korea. The Dai Nam thuc luc reports it from the lunar month of 12 Sep-11 Oct 1882 for three to four months.","Hasegawa 1980 no. 1164; Okazaki 2023; Dai Nam thuc luc",known
 1882,Nov 17,sky,Europe|Americas,The auroral beam of November 1882,"A great storm upset telegraphs; over England a narrow beam of light crossed the sky in under a minute, which observers took for a meteor. Silverman's catalog lists sightings at Galveston, Punta Rassa in Florida and Yuma in Arizona, and in Italy at Rome and Florence.","Love 2018; Capron 1883; Silverman 1998",known
 1882,Apr 16,sky,Americas,Aurora at Key West,"An aurora was seen as far south as Key West and in Texas and New Mexico.","Silverman 1998",known
+1882,Mar 19,meteor,Japan,Two Fukutomi stones fell after detonations,"At one in the afternoon, after detonations, two L5 stones of 7.2 and 4.4 kg fell at Fukutomi, Kinoshima district, Saga.","Inseki-japan n.d.",unchecked
 1883,Nov,sky,Europe,Krakatoa's red twilights,"Krakatoa's veil circled the globe in weeks; from late November twilights were so red that fire engines were called out in New York and Connecticut, and blue and green suns were seen in the tropics.","Symons 1888",known
 1883,Jan-Feb,comet,Vietnam,Comet Brooks-Swift,"The Dai Nam thuc luc reports a comet for three days in the lunar month of 9 Jan-7 Feb 1883; Okazaki identifies it as C/1883 D1 (Brooks-Swift).","Okazaki 2023; Dai Nam thuc luc",known
 1884,Jan,comet,Europe|Korea,Comet Pons-Brooks,"Brightest near magnitude 1 in January 1884; tail about 6 degrees. Also recorded in Korea.","Hasegawa 1980 no. 1166",known
@@ -3300,8 +3315,10 @@ year,when,type,cultures,title,detail,source,status
 1886,May,comet,Europe,Comet 1886 II,"Brightest near magnitude 5 in May 1886; tail about 4 degrees.","Hasegawa 1980 no. 1169",known
 1886,May,comet,Europe,Comet 1886 III,"Brightest near magnitude 4 in May 1886.","Hasegawa 1980 no. 1170",known
 1886,Nov,comet,Europe,Comet 1886 IX,"Brightest near magnitude 3 in November 1886; tail about 30 degrees.","Hasegawa 1980 no. 1171",known
+1886,Oct 26,meteor,Japan,Shower of stones over Satsuma,"Many stones of an L6 chondrite, together over 45 kg, fell in Kyushu, in the old province of Satsuma. The fall is listed as Kyushu.","Inseki-japan n.d.",unchecked
 1888,Apr,comet,Europe,Comet 1888 I,"Brightest near magnitude 4 in April 1888; tail about 2 degrees.","Hasegawa 1980 no. 1173",known
 1889,Jan,comet,Europe,Comet 1889 I,"Brightest near magnitude 5 in January 1889; tail about 6 degrees.","Hasegawa 1980 no. 1174",known
+1890,,meteor,Japan,The Shirahagi iron found in Toyama,"A 22.7 kg iron (IVA) was found in the bed of the Kamiichikawa river at Shirahagi, Toyama; no fall was seen. Enomoto Takeaki acquired it and in 1898 had swords forged from it, the ryuseito or meteor swords.","Inseki-japan n.d.; Enomoto 1902",unchecked
 1891,Oct,comet,Europe,Comet Encke,"Brightest near magnitude 5 in October 1891.","Hasegawa 1980 no. 1176",known
 1892,Apr,comet,Europe,Comet 1892 I,"Brightest near magnitude 3 in April 1892; tail about 3 degrees.","Hasegawa 1980 no. 1177",known
 1892,Dec,comet,Europe,Comet Holmes,"Brightest near magnitude 5 in December 1892.","Hasegawa 1980 no. 1178",known
@@ -3313,4 +3330,7 @@ year,when,type,cultures,title,detail,source,status
 1894,,meteor,Lakota,"Falling stars, High Hawk count","The Sicangu (Brule) High Hawk count, recorded by Curtis, names 1894 for falling stars, and the Battiste Good copy at the Sioux Indian Museum, which High Hawk continued, draws a fireball for that year. Curtis added a Naval Observatory note that no shower was seen in the Dakotas in winter 1893-94 but a brilliant one on 23 November 1892; Chamberlain thinks a bright fireball more likely.","Chamberlain 1984; Curtis 1908; High Hawk count",known
 1895,Jan,comet,Europe,Comet Encke,"Brightest near magnitude 5 in January 1895; tail about 1 degree.","Hasegawa 1980 no. 1182",known
 1895,Nov,comet,Europe,Comet 1895 IV,"Brightest near magnitude 5 in November 1895; tail about 1 degree.","Hasegawa 1980 no. 1183",known
+1897,Aug 8,meteor,Japan,Two Nio stones fell in western Honshu,"Two stones of an H3-4 chondrite, about 0.45 kg together, fell at Nio in the Chugoku region.","Inseki-japan n.d.",unchecked
+1897,Aug 11,meteor,Japan,The Higashi-koen stone fell in Fukuoka,"An H5 stone of about 0.75 kg fell at Higashi-koen in Fukuoka.","Inseki-japan n.d.",unchecked
+1898,Feb 1,meteor,Japan,The Zaisho pallasite fell on Shikoku,"A stony-iron pallasite of about 0.33 kg fell at Zaisho on Shikoku.","Inseki-japan n.d.",unchecked
 1899,May,comet,Europe,Comet 1899 I,"Brightest near magnitude 3 in May 1899.","Hasegawa 1980 no. 1184",known

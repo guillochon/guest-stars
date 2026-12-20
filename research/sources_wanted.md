@@ -190,3 +190,13 @@ McDonough 2026 cites these editions; each would let us check the Nahua rows dire
 - **al-Jabarti**, *'Aja'ib al-athar*, English translation by Philipp & Perlmann 1994 (paywalled).
 - **Meteoritical Bulletin Database** returned HTTP 403 to automated requests.
 
+## Japan 1600–1900
+
+- **Meteoritical Bulletin Database** (https://www.lpi.usra.edu/meteor/metbull.php) refuses automated
+  requests; it would confirm 14 Japanese falls that now rest on a fan-made list (inseki-japan.blogspot.com).
+- **Ohsaki, S. 1994**, *Japanese Historical Astronomical Records after 1600* (Tokyo): the main source for
+  Edo-period meteors, Leonid storms (1799, 1833, 1866) and aurorae. Not online.
+- **Ahn, S.-H. 2004**, JASS 21, 529, and **2005**, JASS 22, 293 (https://doi.org/10.5140/JASS.2005.22.3.293):
+  meteor storms in Korean, Japanese and Chinese histories.
+- **Hattori et al. 2021**, PASJ 73, 1367 (paywalled): the 1788 aurora at Mizuhara.
+
