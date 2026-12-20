@@ -286,3 +286,7 @@ cannot be traced back for centuries with any confidence, and they were faint.
 - **Maghrib aurora of 879:** the Rawd al-qirtas printings on Wikisource read AH 256, which gives 28 Jan
   870; kept at 879 Oct 10 following Rius and Vaquero et al. 2000.
 - **Cook 36:** Cook files it under AH 318; al-Kamil has AH 317 (about 2 Jan 930). Kept at 929.
+- **Hayakawa et al. 2017 (Japan) no. A13:** they date it 885 Aug 14; the cyclic day with the leap 3rd
+  month of 885 gives Sep 12, which the timeline uses.
+- **Comet of 868 (Hasegawa 471):** the Sandai jitsuroku first reports it on 867 Dec 22.
+- **Yau App. V no. 98** is labelled Japan but cites the Jiu Wudaishi, a Chinese history.

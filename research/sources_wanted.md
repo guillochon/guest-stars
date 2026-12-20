@@ -132,3 +132,15 @@ McDonough 2026 cites these editions; each would let us check the Nahua rows dire
   https://diposit.ub.edu/dspace/bitstream/2445/46946/1/156235.pdf (the repository served a web page,
   not the PDF).
 
+## Early Korea and Japan
+
+- **Nihon kiryaku**, the main Japanese source for 887–1000: not on Wikisource or Kanripo as text. Scanned
+  in Shintei zoho Kokushi taikei vols. 10–11 on NDL Digital Collections (https://dl.ndl.go.jp).
+- **Stephenson 2013**, "Astronomical records in the Samguk sagi ... to A.D. 668", Korean Studies 37,
+  https://doi.org/10.1353/ks.2013.0006, and **Stephenson 2014** (Unified Silla),
+  https://doi.org/10.1353/ks.2014.a594897. Project MUSE; they judge each Samguk sagi record.
+- **Jun Yong Hoon 2020**, KJHS 42(1), 29, https://doi.org/10.36092/kjhs.2020.42.1.29 (Korean): which
+  early Samguk sagi records copy Chinese ones.
+- **Yang, Park & Park 2005**, Icarus 175, 215, https://doi.org/10.1016/j.icarus.2004.10.007: Korean meteor
+  showers; the arXiv copy's tables are unreadable.
+
