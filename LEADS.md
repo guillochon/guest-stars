@@ -117,3 +117,45 @@ that gap.
   the Shiji that the known-events list lacked (305 and 296 BCE added to the
   timeline).
 
+
+## Treatise records and aurorae added to the timeline (2026-12-20)
+
+The timeline had listed only the Chinese comets in Kronk to 147 BCE, the
+guest stars in Stephenson & Green (2009), and the comets that Yau (1988)
+matched with Babylonian records. A pass through Hanshu 26 and 27 and Hou
+Hanshu 20 to 22 added every dated comet, guest star, fireball (tiangou) and
+star fall before 186 CE that the timeline lacked: 35 records. Yau's catalog
+of East Asian aurorae (Appendix V) added 12 more. All of these are in the
+treatises or in Yau, so none is a new event.
+
+- Three existing rows gained a Chinese record of the same object or year:
+  the guest star at Wangliang in 49 BCE (Samguk sagi copies it), the broom
+  star at Tianshi in 149 CE, and the broom star at Taiwei in 182 CE.
+- Hanshu 26 has a broom star in the north-west in the 4th month of 44 BCE,
+  the year of Caesar's comet.
+- The guest star of the 1st month of 66 CE (Hou Hanshu 21) and the broom star
+  of 141 CE are returns of Halley's comet (Yau 1988, Appendix II).
+- The 4th month of 147 BCE has a second object, a fuzzy star that moved from
+  Fang to Ji in ten days, besides the broom star of the 3rd month.
+- Not added: the many ordinary meteors (liuxing) of the Hou Hanshu, and
+  Venus by day where the planet is named.
+
+## Greek and Latin literary sources (2026-12-20)
+
+Read: Livy (books 3 and 21 to 45), Pliny NH 2, Seneca NQ 1 and 7, Aristotle
+Meteorologica 1.6-7, Diodorus, Cassius Dio, Tacitus, Suetonius, Plutarch,
+Justin, Cicero, Josephus and the Parian Marble, with Barrett (1978) as the
+check list for comets. Notes, quotations and year conversions are in
+`research/greco_roman.md`; the rows are in `research/greco_roman.csv`.
+
+64 rows went into the timeline. 27 are not in Barrett or the timeline,
+nearly all sky prodigies: torches, "sky on fire", lights at night, phantom
+ships and armies. Several of these may be aurorae. None of them is a new
+comet or guest star. The Roman comets of 87 and 12 BCE are Halley's comet and
+were merged into those rows.
+
+Left out: parhelia and paraselenae ("two suns", "three moons"), halos,
+eclipses, lightning, and reports with no usable date. A sky glow over Ostia
+under Tiberius (Seneca) can be placed only within 14 to 37 CE. Livy and
+Obsequens date a prodigy by the consular year in which it was reported, so an
+event may belong to the year before.

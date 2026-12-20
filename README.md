@@ -110,6 +110,8 @@ unchecked against Ho (1962).
 
 One lead stands: the comet of 210 BCE; see `LEADS.md`. The Assyrian,
 Babylonian and Roman branches gave no new event. `data/timeline.csv` holds the
-75 events checked so far, and `out/timeline/index.html` draws them.
+186 events checked so far, and `out/timeline/index.html` draws them. They
+include the Han treatise records, Yau's aurorae, and the Greek and Latin
+literary records in `research/greco_roman.md`.
 
 Papers retrieved through SciX are in `scix_fulltext/` (ignored by git).

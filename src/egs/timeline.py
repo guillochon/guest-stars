@@ -15,7 +15,7 @@ PAGE = r"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sky events before SN 185</title>
-<meta name="claude:search" content="A timeline of comets, guest stars, fireballs and other sky events recorded between 675 BCE and 185 CE in Chinese, Korean, Babylonian, Assyrian and Roman texts. Each event has an icon for its most likely type and appears in the lane of the culture that recorded it. Select an event to read the record and its source; filter the list by type.">
+<meta name="claude:search" content="A timeline of comets, guest stars, fireballs and other sky events recorded between 687 BCE and 185 CE in Chinese, Korean, Babylonian, Assyrian, Greek and Roman texts. Each event has an icon for its most likely type and appears in the lane of the culture that recorded it. Select an event to read the record and its source; filter the list by type.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+DW+Pica:ital@0;1&family=IM+Fell+DW+Pica+SC&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
@@ -72,6 +72,14 @@ p { margin: 0; max-width: 66ch; }
 .legend { display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: center; font-size: 15px; font-style: italic; color: var(--muted); clear: both; }
 .legend span { display: inline-flex; align-items: center; gap: 7px; }
 .legend svg { width: 19px; height: 19px; color: var(--ink); }
+.legend button { font: inherit; font-style: italic; color: inherit; background: none; border: 0; border-bottom: 1px solid transparent; padding: 1px 0; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; }
+.legend button:hover { color: var(--ink); border-bottom-color: var(--rule); }
+.legend button[aria-pressed="true"] { color: var(--rubric); border-bottom-color: var(--rubric); }
+.legend button[aria-pressed="true"] svg { color: var(--rubric); }
+.legend button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+#chart .ev, #chart .join { transition: opacity .2s; }
+#chart.focus .ev:not(.match) { opacity: .12; }
+#chart.focus .join:not(.match) { opacity: .06; }
 svg.region { width: 20px; height: 20px; flex: none; }
 .lanes svg.region { width: 24px; height: 24px; }
 .legend svg.region { width: 21px; height: 21px; }
@@ -148,9 +156,9 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
 </svg>
 <main>
   <header>
-    <div class="kicker">Annals of the sky, 675 BCE to 185 CE</div>
+    <div class="kicker">Annals of the sky, 687 BCE to 185 CE</div>
     <h1>Sky events <em>before</em> SN 185</h1>
-    <p class="lede">Comets, guest stars, fireballs and other sky events recorded between 675 BCE and 185 CE in the texts that we searched. Each icon marks the most likely type of the event, and its color and emblem mark the region that recorded it. A line joins records of the same year in different cultures.</p>
+    <p class="lede">Comets, guest stars, fireballs and other sky events recorded between 687 BCE and 185 CE in the texts that we searched. Each icon marks the most likely type of the event, and its color marks the region that recorded it. Select a type in the list below to pick out its events on the timeline. A line joins records of the same year in different cultures.</p>
     <div class="legend" id="legend"></div>
   </header>
   <section class="frame chartrow"><div class="lanes" id="lanes" aria-hidden="true"></div><div class="scroll" id="scroll"><svg id="chart" role="group" aria-label="Timeline of events by culture"></svg></div></section>
@@ -165,7 +173,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
 <script>
 const EVENTS = __DATA__;
 const TYPES = {comet:"Comet", nova:"Guest star (nova candidate)", supernova:"Supernova", meteor:"Meteor or fireball", sky:"Sky glow or dimming", planet:"Planet by day", uncertain:"Comet or nova, unclear"};
-const LANES = [["meso","Assyria and Babylonia",["Assyria","Babylonia"]],["china","China",["China"]],["korea","Korea",["Korea"]],["rome","Rome",["Rome"]]];
+const LANES = [["meso","Assyria and Babylonia",["Assyria","Babylonia"]],["china","China",["China"]],["korea","Korea",["Korea"]],["rome","Greece and Rome",["Greece","Rome","Judea"]]];
 const laneOf = c => LANES.findIndex(l => l[2].includes(c));
 const yr = y => y < 0 ? (-y) + " BCE" : y + " CE";
 const NS = "http://www.w3.org/2000/svg";
@@ -220,9 +228,9 @@ EVENTS.forEach((e, idx) => {
   });
   marks.push({e, idx, x, pts});
 });
-marks.forEach(m => { if (m.pts.length > 1) chart.append(el("line", {x1: m.x, x2: m.x, y1: m.pts[0].y, y2: m.pts[m.pts.length - 1].y, stroke: "var(--muted)", "stroke-width": 1, opacity: .55})); });
+marks.forEach(m => { if (m.pts.length > 1) chart.append(el("line", {class: "join", "data-t": m.e.type, x1: m.x, x2: m.x, y1: m.pts[0].y, y2: m.pts[m.pts.length - 1].y, stroke: "var(--muted)", "stroke-width": 1, opacity: .55})); });
 marks.forEach(m => m.pts.forEach(p => {
-  const g = el("g", {class: "ev", tabindex: 0, role: "button", "data-i": m.idx, "aria-label": `${yr(m.e.year)}: ${m.e.title}`});
+  const g = el("g", {class: "ev", "data-t": m.e.type, tabindex: 0, role: "button", "data-i": m.idx, "aria-label": `${yr(m.e.year)}: ${m.e.title}`});
   g.append(el("circle", {class: "hit", cx: m.x, cy: p.y, r: 13}));
   if (m.e.status === "lead") {
     g.append(el("circle", {class: "leadring", cx: m.x, cy: p.y, r: 16}));
@@ -238,7 +246,7 @@ marks.forEach(m => m.pts.forEach(p => {
 }));
 
 document.getElementById("legend").innerHTML =
-  Object.keys(TYPES).map(t => `<span>${icon(t)}${TYPES[t]}</span>`).join("") +
+  Object.keys(TYPES).map(t => `<button type="button" data-t="${t}" aria-pressed="false">${icon(t)}${TYPES[t]}</button>`).join("") +
   LANES.map(l => `<span>${region(l[0])}${l[1]}</span>`).join("");
 
 const detail = document.getElementById("detail");
@@ -279,9 +287,20 @@ const fb = document.getElementById("filters");
   const b = document.createElement("button");
   b.type = "button"; b.innerHTML = (t ? icon(t) : "") + `${label} <span>${n}</span>`;
   b.setAttribute("aria-pressed", t ? "false" : "true");
-  b.addEventListener("click", () => { filter = t || null; fb.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); drawRows(); });
+  b.dataset.t = t;
+  b.addEventListener("click", () => setType(t || null));
   fb.append(b);
 });
+// One type choice drives the legend, the timeline highlight and the table filter.
+function setType(t) {
+  filter = t;
+  fb.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x.dataset.t === (t || "")));
+  document.querySelectorAll("#legend button").forEach(x => x.setAttribute("aria-pressed", x.dataset.t === t));
+  chart.classList.toggle("focus", !!t);
+  chart.querySelectorAll("[data-t]").forEach(n => n.classList.toggle("match", n.dataset.t === t));
+  drawRows();
+}
+document.querySelectorAll("#legend button").forEach(b => b.addEventListener("click", () => setType(filter === b.dataset.t ? null : b.dataset.t)));
 drawRows();
 const leadI = EVENTS.findIndex(e => e.status === "lead");
 select(leadI < 0 ? 0 : leadI, true);
@@ -295,6 +314,8 @@ addEventListener("claude:export", e => e.detail.setRows("#rows", EVENTS.map(v =>
 
 ORACC = "https://oracc.museum.upenn.edu"
 KANRIPO = "https://github.com/kanripo"
+LATIN = "https://www.thelatinlibrary.com"
+THAYER = "https://penelope.uchicago.edu/Thayer/E/Roman/Texts"
 WIKISOURCE = "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%98"
 
 # A citation in the source column, matched by regex, and the work it links to.
@@ -320,9 +341,31 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Shiji 5", f"{KANRIPO}/KR2a0001/blob/master/KR2a0001_100.txt#L4959"),
     (r"Hanshu (?P<n>\d+)", KANRIPO + "/KR2a0007/blob/master/KR2a0007_{n:03d}.txt"),
     (r"Hanshu", f"{KANRIPO}/KR2a0007"),
+    (r"Hou Hanshu (?P<n>\d+)", KANRIPO + "/KR2a0009/blob/master/KR2a0009_{n:03d}.txt"),
     (r"Kaiyuan zhanjing (?P<n>\d+)", KANRIPO + "/KR3g0018/blob/master/KR3g0018_{n:03d}.txt"),
     (r"Samguk sagi (?P<n>\d+)", WIKISOURCE + "/%E5%8D%B7{n:02d}"),
     (r"Samguk sagi", WIKISOURCE),
+    (r"Barrett 1978 no\. \d+", "https://scixplorer.org/abs/1978JRASC..72...81B/abstract"),
+    (r"Livy (?P<n>\d+)\.\d+", LATIN + "/livy/liv.{n}.shtml"),
+    (r"Pliny, NH 2\.[\d\-,. ]+", LATIN + "/pliny.nh2.html"),
+    (r"Seneca, NQ (?P<n>\d+)\.[\d\-,. ]+", LATIN + "/sen/sen.qn{n}.shtml"),
+    (r"Cicero, De nat\. deor\. 2\.[\d\-,. ]+", LATIN + "/cicero/nd2.shtml"),
+    (r"Justin 37\.[\d\-,. ]+", LATIN + "/justin/37.html"),
+    (r"Tacitus, Ann\. (?P<n>\d+)\.[\d\-,. ]+", LATIN + "/tacitus/tac.ann{n}.shtml"),
+    (r"Suetonius, Iul\. [\d.]+", LATIN + "/suetonius/suet.caesar.html"),
+    (r"Suetonius, Claud\. [\d.]+", LATIN + "/suetonius/suet.claudius.html"),
+    (r"Suetonius, Nero [\d.]+", LATIN + "/suetonius/suet.nero.html"),
+    (r"Suetonius, Vesp\. [\d.]+", LATIN + "/suetonius/suet.vesp.html"),
+    (r"Cassius Dio (?P<n>\d+)\.[\d\-,. ]+", THAYER + "/Cassius_Dio/{n}*.html"),
+    (r"Plutarch, Caes\. [\d\-]+", THAYER + "/Plutarch/Lives/Caesar*.html"),
+    (r"Plutarch, Luc\. [\d\-]+", THAYER + "/Plutarch/Lives/Lucullus*.html"),
+    (r"Plutarch, Lys\. [\d\-]+", THAYER + "/Plutarch/Lives/Lysander*.html"),
+    (r"Plutarch, Mar\. [\d\-]+", THAYER + "/Plutarch/Lives/Marius*.html"),
+    (r"Plutarch, Tim\. [\d\-]+", THAYER + "/Plutarch/Lives/Timoleon*.html"),
+    (r"Diodorus [\d.\-]+", THAYER + "/Diodorus_Siculus/home.html"),
+    (r"Aristotle, Meteor\..*", "https://el.wikisource.org/wiki/%CE%9C%CE%B5%CF%84%CE%B5%CF%89%CF%81%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CE%AC/%CE%91"),
+    (r"Josephus, BJ 6\.[\d\-]+", "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0148:book=6"),
+    (r"Marmor Parium .*", "https://www-current.chs.harvard.edu/chapter/2-text-and-translation"),
 ]
 
 
