@@ -300,3 +300,6 @@ cannot be traced back for centuries with any confidence, and they were faint.
   Hasegawa no. 569 (1028, Russia) is not in Pingré. Pingré doubts the second 1472 comet in Aries, and
   reads 1352, 1353, 1403, 1408, 1508, 1555 and the 1566 Turin sighting as probably Venus, meteors or
   aurorae.
+- **Rus chronicles (gap2_rus):** Vyssotsky 1949 was read through the 1500 comet (PDF p. 36). Still to do: his
+  comets from 1531 and his whole meteor, fireball and aurora section. Svyatsky 1915 (the Russian original) not
+  read.
