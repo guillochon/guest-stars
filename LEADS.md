@@ -280,3 +280,9 @@ cannot be traced back for centuries with any confidence, and they were faint.
   1028/1031 and the Korean comet of 1053; the Byzantine aurora of 970 and the row for 971.
 - **Link's aurora of 934 Oct 14:** Dall'Olmo reads it as the Leonid shower of that night.
 - **Sunspots:** the 807 sunspot is filed as a sky glow; a sunspot type may be worth adding.
+- **Arabic meteor duplicates (Basurah 2012):** Rada & Stephenson no. 18 (952) is probably the shower of
+  855; no. 20 (1060 Jan 22) and Cook 64 (1059 Dec 15) are probably one event; the 1026 event was a
+  single meteor; the 1198 event belongs to 1199. Notes added; rows left in place.
+- **Maghrib aurora of 879:** the Rawd al-qirtas printings on Wikisource read AH 256, which gives 28 Jan
+  870; kept at 879 Oct 10 following Rius and Vaquero et al. 2000.
+- **Cook 36:** Cook files it under AH 318; al-Kamil has AH 317 (about 2 Jan 930). Kept at 929.

@@ -117,3 +117,18 @@ McDonough 2026 cites these editions; each would let us check the Nahua rows dire
 - **Ho Peng Yoke 1966**, *The Astronomical Chapters of the Chin Shu* (Mouton): English check on the
   Jinshu 13 readings.
 
+## Arabic chronicles
+
+- **Bekli & Chadou 2020**, "Records of auroras in Arabic historical sources: additional list and
+  preliminary analysis", Solar Physics 295, 3, https://doi.org/10.1007/s11207-019-1567-7. The main recent
+  list of Arabic aurorae.
+- **Basurah 2006**, JASTP 68, 937, https://doi.org/10.1016/j.jastp.2005.10.016: 18 displays; the timeline
+  has about 8.
+- **Vernet 1982**, "Algunos fenómenos astronómicos observados bajo los omeyas españoles", Revista del
+  Instituto Egipcio de Estudios Islámicos 21, 23–30: Andalusian records from Ibn Hayyan and Ibn 'Idhari.
+- **Codera 1910**, "Datos acerca de cometas en dos historiadores árabes", Boletín de la Real Academia de
+  la Historia 56, 364–370.
+- **Rius 2000**, "Sobre la supernova del 1006":
+  https://diposit.ub.edu/dspace/bitstream/2445/46946/1/156235.pdf (the repository served a web page,
+  not the PDF).
+
