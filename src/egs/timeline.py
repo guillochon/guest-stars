@@ -99,12 +99,31 @@ svg.region { width: 20px; height: 20px; flex: none; }
 #chart .ev:focus { outline: none; }
 #chart .ev:focus-visible .hit, #chart .ev.on .hit { stroke: var(--accent); stroke-width: 1.5; fill: color-mix(in srgb, var(--accent) 13%, transparent); }
 #chart .hit { fill: transparent; stroke: transparent; }
+#chart .arc { fill: none; stroke: var(--accent); stroke-width: 1.3; stroke-dasharray: 5 3; opacity: .7; transition: opacity .2s; }
+#chart .arc.hot { opacity: 1; stroke-width: 2; }
+#chart .arclabel { fill: var(--accent); font-family: var(--display); font-style: italic; font-size: 13px; }
+#chart.focus .arc:not(.match), #chart.focus .arclabel:not(.match) { opacity: .08; }
 #chart .leadring { fill: none; stroke: var(--lead); stroke-width: 1.5; stroke-dasharray: 2 3; }
 #chart .leadlabel { fill: var(--lead); font-family: var(--display); font-style: italic; font-size: 15px; }
 #detail { padding: 22px 26px; display: flex; gap: 20px; align-items: flex-start; min-height: 120px; }
-#detail svg { width: 46px; height: 46px; flex: none; color: var(--rubric); }
+#detail > svg { width: 46px; height: 46px; flex: none; color: var(--rubric); }
 #detail .when { font-family: var(--caps); font-size: 14px; letter-spacing: .08em; color: var(--muted); }
 #detail h3 { font-family: var(--display); font-size: 30px; line-height: 1.1; margin: 4px 0 10px; font-weight: 400; text-wrap: balance; }
+#detail .body { flex: 1; min-width: 0; }
+#detail .returns { margin-top: 8px; font-style: italic; color: var(--accent); font-size: 15px; }
+.skymap { flex: none; width: 380px; margin: 0; }
+.skymap svg { width: 100%; height: auto; display: block; border: 1px solid var(--rule); background: var(--paper); }
+.skymap figcaption, .skymap .none { font-size: 13px; font-style: italic; color: var(--muted); margin-top: 6px; line-height: 1.35; }
+.skymap .none { border: 1px dotted var(--rule); padding: 14px; margin: 0; }
+.skymap .grid { stroke: var(--rule); stroke-width: .4; fill: none; }
+.skymap .eq { stroke: var(--muted); stroke-width: .5; stroke-dasharray: 3 2; fill: none; }
+.skymap .ecl { stroke: var(--lead); stroke-width: .6; stroke-dasharray: 1 2; fill: none; }
+.skymap .con { stroke: var(--muted); stroke-width: .45; fill: none; opacity: .6; }
+.skymap .star { fill: var(--ink); }
+.skymap .patch { fill: color-mix(in srgb, var(--rubric) 26%, transparent); stroke: var(--rubric); stroke-width: .8; }
+.skymap .pname { fill: var(--rubric); font-family: var(--display); font-style: italic; font-size: 9px; paint-order: stroke; stroke: var(--paper); stroke-width: 2.4px; }
+.skymap .axis { fill: var(--muted); font-size: 7px; font-family: var(--body); }
+@media (max-width: 900px) { .skymap { width: 100%; max-width: 460px; } #detail { flex-wrap: wrap; } }
 #detail .src { color: var(--muted); font-size: 15px; font-style: italic; margin-top: 10px; padding-top: 8px; border-top: 1px dotted var(--rule); }
 .pill { font-family: var(--caps); font-size: 14px; letter-spacing: .06em; margin-right: 8px; }
 .pill::after { content: "."; }
@@ -158,7 +177,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
   <header>
     <div class="kicker">Annals of the sky, 687 BCE to 185 CE</div>
     <h1>Sky events <em>before</em> SN 185</h1>
-    <p class="lede">Comets, guest stars, fireballs and other sky events recorded between 687 BCE and 185 CE in the texts that we searched. Each icon marks the most likely type of the event, and its color marks the region that recorded it. Select a type in the list below to pick out its events on the timeline. A line joins records of the same year in different cultures.</p>
+    <p class="lede">Comets, guest stars, fireballs and other sky events recorded between 687 BCE and 185 CE in the texts that we searched. Each icon marks the most likely type of the event, and its color marks the region that recorded it. Select a type in the list below to pick out its events on the timeline. A line joins records of the same year in different cultures, and dashed arcs join the returns of Halley's comet. Select an event to read its record and to see the part of the sky that the record names.</p>
     <div class="legend" id="legend"></div>
   </header>
   <section class="frame chartrow"><div class="lanes" id="lanes" aria-hidden="true"></div><div class="scroll" id="scroll"><svg id="chart" role="group" aria-label="Timeline of events by culture"></svg></div></section>
@@ -172,6 +191,8 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
 </main>
 <script>
 const EVENTS = __DATA__;
+const SKY = __SKY__;
+const ARCS = __ARCS__;
 const TYPES = {comet:"Comet", nova:"Guest star (nova candidate)", supernova:"Supernova", meteor:"Meteor or fireball", sky:"Sky glow or dimming", planet:"Planet by day", uncertain:"Comet or nova, unclear"};
 const LANES = [["meso","Assyria and Babylonia",["Assyria","Babylonia"]],["china","China",["China"]],["korea","Korea",["Korea"]],["rome","Greece and Rome",["Greece","Rome","Judea"]]];
 const laneOf = c => LANES.findIndex(l => l[2].includes(c));
@@ -229,6 +250,19 @@ EVENTS.forEach((e, idx) => {
   marks.push({e, idx, x, pts});
 });
 marks.forEach(m => { if (m.pts.length > 1) chart.append(el("line", {class: "join", "data-t": m.e.type, x1: m.x, x2: m.x, y1: m.pts[0].y, y2: m.pts[m.pts.length - 1].y, stroke: "var(--muted)", "stroke-width": 1, opacity: .55})); });
+// arcs between returns of one object, bowed upward; the label gives the interval in years
+const arcsOf = {};
+ARCS.forEach((a, ai) => a.pts.slice(1).forEach((q, k) => {
+  const p = a.pts[k], m1 = marks.find(m => m.idx === p.i), m2 = marks.find(m => m.idx === q.i);
+  const y1 = m1.pts.find(t => LANES[t.li][2].includes(p.culture)).y, y2 = m2.pts.find(t => LANES[t.li][2].includes(q.culture)).y;
+  const x1 = m1.x, x2 = m2.x, apex = Math.max(10, Math.min(y1, y2) - Math.min(70, (x2 - x1) * .22));
+  const cy = 2 * apex - (y1 + y2) / 2;
+  const path = el("path", {class: "arc", "data-t": "comet", "data-a": ai, d: `M${x1},${y1 - 11} Q${(x1 + x2) / 2},${cy} ${x2},${y2 - 11}`});
+  const t = el("title"); t.textContent = `${a.label}: ${yr(m1.e.year)} to ${yr(m2.e.year)}`; path.append(t);
+  chart.append(path);
+  chart.append(el("text", {class: "arclabel", "data-t": "comet", x: (x1 + x2) / 2, y: apex - 4, "text-anchor": "middle"}, `${m2.e.year - m1.e.year - (m1.e.year < 0 && m2.e.year > 0 ? 1 : 0)} yr`));
+  [p.i, q.i].forEach(i => (arcsOf[i] = arcsOf[i] || new Set()).add(ai));
+}));
 marks.forEach(m => m.pts.forEach(p => {
   const g = el("g", {class: "ev", "data-t": m.e.type, tabindex: 0, role: "button", "data-i": m.idx, "aria-label": `${yr(m.e.year)}: ${m.e.title}`});
   g.append(el("circle", {class: "hit", cx: m.x, cy: p.y, r: 13}));
@@ -254,7 +288,14 @@ function select(i, fromChart) {
   const e = EVENTS[i];
   document.querySelectorAll("#chart .ev").forEach(g => g.classList.toggle("on", +g.dataset.i === i));
   const pill = e.status === "lead" ? '<span class="pill lead">Lead, unconfirmed match</span>' : e.status === "unchecked" ? '<span class="pill unchecked">Not checked against a catalog</span>' : "";
-  detail.innerHTML = `${icon(e.type)}<div><div class="when">${yr(e.year)}${e.when ? ", " + e.when : ""} · ${TYPES[e.type]} · ${e.cultures.join(" and ")}</div><h3></h3><p></p><div class="src"></div></div>`;
+  detail.innerHTML = `${icon(e.type)}<div class="body"><div class="when">${yr(e.year)}${e.when ? ", " + e.when : ""} · ${TYPES[e.type]} · ${e.cultures.join(" and ")}</div><h3></h3><p></p><div class="src"></div></div>`;
+  detail.append(skyMap(e));
+  const hot = arcsOf[i] || new Set();
+  chart.querySelectorAll(".arc").forEach(a => a.classList.toggle("hot", hot.has(+a.dataset.a)));
+  hot.forEach(ai => { const a = ARCS[ai], n = a.pts.findIndex(p => p.i === i);
+    const r = document.createElement("div"); r.className = "returns";
+    r.textContent = `Return ${n + 1} of the ${a.pts.length} returns of ${a.label} on this timeline; the dashed arcs join them.`;
+    detail.querySelector(".body").insertBefore(r, detail.querySelector(".src")); });
   detail.querySelector("h3").textContent = e.title;
   detail.querySelector("p").innerHTML = pill;
   detail.querySelector("p").append(e.detail);
@@ -263,6 +304,54 @@ function select(i, fromChart) {
     const g = document.querySelector(`#chart .ev[data-i="${i}"]`), sc = document.getElementById("scroll");
     if (g) sc.scrollTo({left: Math.max(0, xOf(e.year) - sc.clientWidth / 2), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
   }
+}
+
+// Sky map: equirectangular, right ascension increasing to the left as on the sky,
+// declination -60 to +90. One unit per degree.
+const DEC0 = 90, DEC1 = -60, MW = 360, MH = DEC0 - DEC1;
+const mx = ra => MW - ra, my = dec => DEC0 - dec;
+const RAD = Math.PI / 180;
+function circle(c) {
+  // a small circle of angular radius c.r around (c.ra, c.dec), unwrapped in right ascension
+  const pts = [], d = c.r * RAD, la = c.dec * RAD;
+  let prev = null;
+  for (let k = 0; k <= 48; k++) {
+    const th = k / 48 * 2 * Math.PI;
+    const lat = Math.asin(Math.sin(la) * Math.cos(d) + Math.cos(la) * Math.sin(d) * Math.cos(th));
+    let ra = c.ra + Math.atan2(Math.sin(th) * Math.sin(d) * Math.cos(la), Math.cos(d) - Math.sin(la) * Math.sin(lat)) / RAD;
+    if (prev !== null) while (ra - prev > 180) ra -= 360; while (prev !== null && prev - ra > 180) ra += 360;
+    prev = ra; pts.push([ra, lat / RAD]);
+  }
+  return pts;
+}
+function skyMap(e) {
+  const fig = document.createElement("figure"); fig.className = "skymap";
+  if (!e.sky.length) { fig.innerHTML = '<p class="none">The record names no place in the sky, so we show no map.</p>'; return fig; }
+  const s = el("svg", {viewBox: `-14 -4 ${MW + 18} ${MH + 16}`, role: "img", "aria-label": `Sky map shading ${e.sky.map(a => a.name).join(", ")}`});
+  const cp = el("clipPath", {id: "skyclip"}); cp.append(el("rect", {x: 0, y: 0, width: MW, height: MH})); s.append(cp);
+  const g = el("g", {"clip-path": "url(#skyclip)"}); s.append(g);
+  for (let ra = 0; ra <= 360; ra += 30) g.append(el("line", {class: "grid", x1: mx(ra), x2: mx(ra), y1: 0, y2: MH}));
+  for (let dec = -60; dec <= 90; dec += 30) g.append(el("line", {class: dec ? "grid" : "eq", x1: 0, x2: MW, y1: my(dec), y2: my(dec)}));
+  let ecl = ""; for (let ra = 0; ra <= 360; ra += 5) ecl += `${ra ? "L" : "M"}${mx(ra)},${my(Math.atan(Math.sin(ra * RAD) * Math.tan(23.44 * RAD)) / RAD)}`;
+  g.append(el("path", {class: "ecl", d: ecl}));
+  SKY.lines.forEach(l => { let d = ""; l.forEach((p, k) => { d += (k && Math.abs(p[0] - l[k - 1][0]) < 180 ? "L" : "M") + `${mx(p[0])},${my(p[1])}`; }); g.append(el("path", {class: "con", d})); });
+  SKY.stars.forEach(([ra, dec, mag]) => { if (dec >= DEC1) g.append(el("circle", {class: "star", cx: mx(ra), cy: my(dec), r: Math.max(.35, 2.1 - mag * .4)})); });
+  e.sky.forEach(a => {
+    let pts = circle(a);
+    if (a.dec + a.r >= 90) pts = [[0, a.dec - a.r], [360, a.dec - a.r], [360, 90], [0, 90]];
+    [-360, 0, 360].forEach(sh => g.append(el("polygon", {class: "patch", points: pts.map(([ra, dec]) => `${mx(ra + sh)},${my(Math.min(90, dec))}`).join(" ")})));
+  });
+  const seen = new Set();
+  e.sky.forEach(a => { const k = a.ra + "," + a.dec; if (seen.has(k)) return; seen.add(k);
+    const y = a.dec + a.r >= 90 ? my(a.dec - a.r) + 9 : my(a.dec) - a.r - 2;
+    g.append(el("text", {class: "pname", x: Math.min(MW - 20, Math.max(20, mx(a.ra))), y: Math.max(9, y), "text-anchor": "middle"}, a.name)); });
+  for (let h = 0; h < 24; h += 4) s.append(el("text", {class: "axis", x: mx(h * 15), y: MH + 9, "text-anchor": "middle"}, h + "h"));
+  [60, 30, 0, -30].forEach(d => s.append(el("text", {class: "axis", x: -2, y: my(d) + 2.5, "text-anchor": "end"}, (d > 0 ? "+" : "") + d + "°")));
+  fig.append(s);
+  const cap = document.createElement("figcaption");
+  cap.textContent = `Shaded: the part of the sky that the text names (${e.sky.map(a => a.name).join(", ")}). The patches are approximate and show where the object was, not its path. Stars to magnitude 4.5 with the Western constellation figures; east is to the left; dotted line: ecliptic.`;
+  fig.append(cap);
+  return fig;
 }
 
 let filter = null;
@@ -327,6 +416,10 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Zhao, Strom & Jiang 2006", "https://doi.org/10.1088/1009-9271/6/5/17"),
     (r"Stephenson & Green 2009\b.*", "https://doi.org/10.1177/002182860904000104"),
     (r"Kronk 1999", "https://scixplorer.org/abs/1999ccc..book.....K/abstract"),
+    (r"Ho 1962 nos?\.? [\d*, ]+", "https://doi.org/10.1016/0083-6656(62)90007-7"),
+    (r"Hasegawa 1980", "https://doi.org/10.1016/0083-6656(80)90005-7"),
+    (r"Ramsey 2007 (no\.|app\.) \w+", "https://doi.org/10.1177/002182860703800203"),
+    (r"Stothers 1979", "https://doi.org/10.1086/352156"),
     (r"Yau 1988\b.*", "https://scixplorer.org/abs/1988PhDT........52Y/abstract"),
     (r"SAA 8 339 \(Oracc\)", f"{ORACC}/saao/saa08/P336489"),
     (r"SAA 8 456 \(Oracc\)", f"{ORACC}/saao/saa08/P237796"),
@@ -339,14 +432,17 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Obsequens( \d+)?", "https://www.attalus.org/translate/obsequens.html"),
     # Kanripo's Shiji keeps all twelve annals in one file; the Qin annals start here.
     (r"Shiji 5", f"{KANRIPO}/KR2a0001/blob/master/KR2a0001_100.txt#L4959"),
+    # The ten tables (Shiji 13-22) are KR2a0001_201 to _210.
+    (r"Shiji 14", f"{KANRIPO}/KR2a0001/blob/master/KR2a0001_202.txt"),
+    (r"Shiji 15", f"{KANRIPO}/KR2a0001/blob/master/KR2a0001_203.txt"),
     (r"Hanshu (?P<n>\d+)", KANRIPO + "/KR2a0007/blob/master/KR2a0007_{n:03d}.txt"),
     (r"Hanshu", f"{KANRIPO}/KR2a0007"),
     (r"Hou Hanshu (?P<n>\d+)", KANRIPO + "/KR2a0009/blob/master/KR2a0009_{n:03d}.txt"),
     (r"Kaiyuan zhanjing (?P<n>\d+)", KANRIPO + "/KR3g0018/blob/master/KR3g0018_{n:03d}.txt"),
     (r"Samguk sagi (?P<n>\d+)", WIKISOURCE + "/%E5%8D%B7{n:02d}"),
     (r"Samguk sagi", WIKISOURCE),
-    (r"Barrett 1978 no\. \d+", "https://scixplorer.org/abs/1978JRASC..72...81B/abstract"),
-    (r"Livy (?P<n>\d+)\.\d+", LATIN + "/livy/liv.{n}.shtml"),
+    (r"Barrett 1978 nos?\.? [\d, ]+", "https://scixplorer.org/abs/1978JRASC..72...81B/abstract"),
+    (r"Livy (?P<n>\d+)\.[\d.]+", LATIN + "/livy/liv.{n}.shtml"),
     (r"Pliny, NH 2\.[\d\-,. ]+", LATIN + "/pliny.nh2.html"),
     (r"Seneca, NQ (?P<n>\d+)\.[\d\-,. ]+", LATIN + "/sen/sen.qn{n}.shtml"),
     (r"Cicero, De nat\. deor\. 2\.[\d\-,. ]+", LATIN + "/cicero/nd2.shtml"),
@@ -362,11 +458,58 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Plutarch, Lys\. [\d\-]+", THAYER + "/Plutarch/Lives/Lysander*.html"),
     (r"Plutarch, Mar\. [\d\-]+", THAYER + "/Plutarch/Lives/Marius*.html"),
     (r"Plutarch, Tim\. [\d\-]+", THAYER + "/Plutarch/Lives/Timoleon*.html"),
+    (r"Lucan (?P<n>\d+)\.[\d\-]+", LATIN + "/lucan/lucan{n}.shtml"),
+    (r"Silius (?P<n>\d+)\.[\d\-]+", LATIN + "/silius/silius{n}.shtml"),
+    (r"Juvenal (?P<n>\d+)\.[\d\-]+", LATIN + "/juvenal/{n}.shtml"),
+    (r"Hist\. Aug\., Ant\. Pius [\d.]+", LATIN + "/sha/ant.shtml"),
+    (r"Cicero, Cat\. (?P<n>\d+)\.[\d\-]+", LATIN + "/cicero/cat{n}.shtml"),
+    (r"Orosius (?P<n>\d+)\.[\d.\-]+", LATIN + "/orosius/orosius{n}.shtml"),
+    (r"Dionysius, Ant\. Rom\. (?P<n>\d+)\.[\d.\-]+", THAYER + "/Dionysius_of_Halicarnassus/{n}A*.html"),
     (r"Diodorus [\d.\-]+", THAYER + "/Diodorus_Siculus/home.html"),
     (r"Aristotle, Meteor\..*", "https://el.wikisource.org/wiki/%CE%9C%CE%B5%CF%84%CE%B5%CF%89%CF%81%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CE%AC/%CE%91"),
     (r"Josephus, BJ 6\.[\d\-]+", "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0148:book=6"),
     (r"Marmor Parium .*", "https://www-current.chs.harvard.edu/chapter/2-text-and-translation"),
 ]
+
+
+# Where the named lunar mansions, asterisms and constellations lie: J2000 right ascension and
+# declination of the determinative star or the middle of the group, and a radius in degrees
+# that covers the group. Names are matched as whole words in an event's title and detail.
+# Ambiguous romanizations (the three mansions spelled Wei, and Yi) are left out on purpose.
+ASTERISMS: dict[str, tuple[float, float, float]] = {
+    "Jiao": (201.3, -11.2, 5), "Kang": (213.2, -10.3, 5), "Fang": (239.7, -26.1, 5),
+    "Dachen": (247.4, -26.4, 4), "Antares": (247.4, -26.4, 4), "Ji": (271.5, -30.4, 5),
+    "Nandou": (283.0, -27.0, 7), "Qianniu": (305.3, -14.8, 5), "Wunü": (311.9, -9.5, 5),
+    "Xu": (322.9, -5.6, 5), "Yingshi": (346.2, 15.2, 6), "Dongbi": (3.3, 15.2, 6),
+    "Kui": (15.0, 28.0, 8), "Lou": (28.7, 20.8, 5), "Mao": (56.9, 24.1, 4), "Bi": (67.0, 17.0, 6),
+    "Shen": (83.0, 0.0, 9), "Dongjing": (95.7, 22.5, 7), "Yugui": (127.9, 18.1, 4),
+    "Liu": (129.4, 5.7, 5), "Zhang": (147.9, -14.8, 6),
+    "Ziwei": (0.0, 80.0, 14), "Zigong": (0.0, 80.0, 14), "pole": (0.0, 86.0, 6),
+    "Taiwei": (177.0, 10.0, 10), "Tianshi": (255.0, 10.0, 14), "Xuanyuan": (150.0, 22.0, 10),
+    "Dipper": (180.0, 55.0, 12), "Dajiao": (213.9, 19.2, 4), "Sheti": (214.0, 16.0, 6),
+    "Zhaoyao": (218.0, 38.3, 4), "Genghe": (221.0, 27.0, 4), "Guansuo": (234.0, 28.0, 5),
+    "Corona": (234.0, 28.0, 5), "Tianji": (255.0, 27.0, 6), "Zhinü": (279.2, 38.8, 4),
+    "Dizuo": (258.7, 14.4, 4), "Scorpius": (250.0, -30.0, 10), "Hegu": (297.7, 8.9, 4),
+    "Wangliang": (2.3, 59.1, 5), "Gedao": (25.0, 65.0, 5), "Juanshe": (58.0, 40.0, 4),
+    "Tianchuan": (51.0, 49.9, 5), "Santai": (145.0, 45.0, 10), "Tianyuan": (62.0, -18.0, 8),
+    "Langhu": (105.0, -22.0, 8), "Hu": (111.0, -27.0, 6), "Yulin": (340.0, -15.0, 8),
+    "Zuozhifa": (184.9, -0.7, 3), "Nanmen": (211.0, -55.0, 5),
+}
+# Repeat appearances of one object, joined on the timeline by arcs: the returns of comet
+# 1P/Halley that the timeline carries, keyed by (year, culture of the icon to join).
+RETURNS = {"1P/Halley": [(-240, "China"), (-164, "Babylonia"), (-87, "China"), (-12, "China"),
+                         (66, "China"), (141, "China")]}
+
+
+def sky(e: dict) -> list[dict]:
+    """Asterisms named in an event's record, in the order in which the text names them."""
+    text = f"{e['title']} {e['detail']}"
+    hits = []
+    for name, (ra, dec, rad) in ASTERISMS.items():
+        m = re.search(rf"(?<![\w-]){re.escape(name)}(?![\w-])", text)
+        if m:
+            hits.append((m.start(), {"name": name, "ra": ra, "dec": dec, "r": rad}))
+    return [h for _, h in sorted(hits, key=lambda h: h[0])]
 
 
 def cite(source: str) -> list[dict]:
@@ -392,11 +535,24 @@ def build() -> Path:
             r["year"] = int(r["year"])
             r["cultures"] = r["cultures"].split("|")
             r["cites"] = cite(r["source"])
+            r["sky"] = sky(r)
             events.append(r)
     events.sort(key=lambda r: r["year"])
+    arcs = []
+    for name, stops in RETURNS.items():
+        pts = []
+        for year, culture in stops:
+            hits = [i for i, e in enumerate(events) if e["year"] == year and culture in e["cultures"]
+                    and "Halley" in e["title"]]
+            assert len(hits) == 1, (name, year, culture, hits)
+            pts.append({"i": hits[0], "culture": culture})
+        arcs.append({"name": name, "label": "Halley's comet", "pts": pts})
+    stars = json.loads((DATA / "sky.json").read_text(encoding="utf-8"))
     dest = OUT / "timeline" / "index.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
-    dest.write_text(PAGE.replace("__DATA__", json.dumps(events, ensure_ascii=False)),
-                    encoding="utf-8", newline="\n")
+    page = (PAGE.replace("__DATA__", json.dumps(events, ensure_ascii=False))
+            .replace("__SKY__", json.dumps({"stars": stars["stars"], "lines": stars["lines"]}, separators=(",", ":")))
+            .replace("__ARCS__", json.dumps(arcs)))
+    dest.write_text(page, encoding="utf-8", newline="\n")
     print(f"{len(events)} events -> {dest}")
     return dest

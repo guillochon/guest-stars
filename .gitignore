@@ -7,3 +7,4 @@ out/passages.csv
 .env
 scix_fulltext/
 .claude/
+papers/

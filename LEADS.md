@@ -159,3 +159,49 @@ eclipses, lightning, and reports with no usable date. A sky glow over Ostia
 under Tiberius (Seneca) can be placed only within 14 to 37 CE. Livy and
 Obsequens date a prodigy by the consular year in which it was reported, so an
 event may belong to the year before.
+
+
+## Ho, Hasegawa, Ramsey and Stothers (2026-12-20)
+
+We read the four catalogs that the user downloaded and checked every entry
+before 186 CE against the timeline. None of them gives an event that is new to
+the literature; they add 31 rows that the timeline lacked (and we merged two Roman rows into one) and catalog numbers
+for most of the rest.
+
+- **Ho (1962), entries 1 to 109.** 20 missing entries added: the Shiji
+  comets of 516, 500, 470 and 361 BCE, the Wenxian tongkao comet of 433 BCE,
+  the Tongjian gangmu comets (148, the third of 147, 138, 137, 84, 61 and
+  10 BCE), Hanshu records of 135, 108 and 83 BCE, the meteor of 74 BCE that
+  Williams took for a comet, the Chinese broom star of 54 CE, the guest star
+  of 31 January 66, the vapor of 12 January 101, and the Silla comet of 153.
+  The six Korean comets now have Ho numbers and count as known. Ho's
+  legendary entries (1 to 3) fall before the start of the timeline.
+- **Hasegawa (1980).** Table 3 corrects two of Ho's dates that we had copied:
+  Ho no. 93 is 9 January 117, not 116, and Ho no. 97 is 29 January 132, not
+  131. The Goguryeo guest star that invaded the moon falls on 31 January 154.
+- **Ramsey (2007).** Three changes of date or type: Barrett's comet of 48 BCE
+  is the comet of April and May 49 BCE, joined with Dio's fire (Ramsey no. 25),
+  in the same months as the Chinese guest star at Wangliang; Dio's torch
+  before Actium is a possible comet of February and March 32 BCE (no. 27); the
+  comets before Augustus died are dated to late 13 CE (no. 32). The torch of
+  204 BCE at Setia is classed as a comet, as Ramsey has it. New rows: Silius
+  Italicus's comet before Cannae (216 BCE), Posidonius's comet during an
+  eclipse (104 BCE, or 73 BCE), Obsequens's torch of 92 BCE, Juvenal's comet of
+  Trajan's Parthian war (117), and a Roman witness to Halley's comet in 141
+  (Historia Augusta). Ramsey's appendix entry for 162 (Cassiodorus) is left
+  out, as he finds no comet in it.
+- **Stothers (1979).** Twelve unchecked Greek and Roman sky prodigies are in
+  his list of probable aurorae and now count as known. Seven new rows: the
+  sky fires of 464 and 459 BCE, 223 BCE (Orosius), 162, 102 and 93 BCE
+  (Obsequens), and the fiery javelin of 63 BCE. His milk rain, blood rain and
+  later entries are left out.
+- **Candidates.** The tier B years after 250 BCE are all known: 236 and
+  246 BCE are Ho nos 21 and 19 under another year count, 199 BCE is Ho no. 24,
+  142 BCE is Ho no. 27 (the Hanshu annals put it in the second year of Jingdi,
+  155 BCE), 16 CE is Ho no. 65, 42 CE is Ho no. 81 and 49 CE is Ho no. 70. The
+  rest are rhetoric or commentary.
+- **The 210 BCE lead and the day stars of 185 and 182 BCE.** Neither Ho nor
+  Hasegawa lists the 210 BCE comet, so the lead stands. Ho leaves out stars
+  seen by day, so the two rows stay unchecked.
+- **Kronk.** The three files named Cometography are volume 6 and later
+  volumes; the ancient comets are in volume 1, which we still do not have.

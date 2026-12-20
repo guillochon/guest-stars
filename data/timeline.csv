@@ -1,187 +1,217 @@
 year,when,type,cultures,title,detail,source,status
 -675,October,comet,Assyria,Comet in the path of Anu,"Two scholars quote the comet omen to the king; Jupiter data fix the date.","SAA 8 339 (Oracc); SAA 8 456 (Oracc); Kronk 1999",known
 -650,29 Iyyar,sky,Assyria,Sun dimmed for hours,"From sunrise the sun's radiance was reduced; the writer says that it was not an eclipse.","SAA 10 104 (Oracc)",known
--633,,comet,China,Broom star before the battle of Chengpu,"Reported only in the Lunheng.","Kronk 1999",known
--613,autumn,comet,China,Broom star entered the Northern Dipper,"The earliest dated comet in the Chunqiu.","Kronk 1999; Yau 1988",known
--532,spring,nova,China,A star appeared in Wunü,"No motion or tail reported; listed as a possible nova.","Yau 1988, App. III no. 1",known
--525,winter,comet,China,Sparkling star at Dachen,"Chunqiu and Zuozhuan.","Kronk 1999",known
--482,,comet,China,Sparkling star in the east,"Chunqiu.","Kronk 1999",known
--481,,comet,China,Sparkling star,"Chunqiu; no details.","Kronk 1999",known
--467,,comet,China,Comet,"Year only; also reported by Greek authors.","Kronk 1999",known
--303,,comet,China,Broom star,"Shiji.","Kronk 1999",known
--240,,comet,China,Halley's comet,"Shiji: the earliest return that is generally accepted.","Kronk 1999; Yau 1988",known
--238,,comet,China,Broom star,"Shiji.","Kronk 1999",known
--234,Jan-Feb,comet,China|Babylonia,Broom star in the east,"Shiji, and Babylonian diary -234A.","Yau 1988, Table 3.4; ADART -234A (Oracc)",known
--214,,comet,China,Bright star in the west,"Shiji.","Kronk 1999",known
+-633,,comet,China,Broom star before the battle of Chengpu,"Reported only in the Lunheng.","Kronk 1999; Ho 1962 no. 4",known
+-613,autumn,comet,China,Broom star entered the Northern Dipper,"The earliest dated comet in the Chunqiu.","Kronk 1999; Yau 1988; Ho 1962 no. 5",known
+-532,spring,nova,China,A star appeared in Wunü,"No motion or tail reported; listed as a possible nova.","Yau 1988, App. III no. 1; Ho 1962 no. 6",known
+-525,winter,comet,China,Sparkling star at Dachen,"Chunqiu and Zuozhuan.","Kronk 1999; Ho 1962 no. 7",known
+-482,,comet,China,Sparkling star in the east,"Chunqiu.","Kronk 1999; Ho 1962 no. 10",known
+-481,,comet,China,Sparkling star,"Chunqiu; no details.","Kronk 1999; Ho 1962 no. 11",known
+-467,,comet,China,Comet,"Year only; also reported by Greek authors.","Kronk 1999; Ho 1962 no. 13",known
+-303,,comet,China,Broom star,"Shiji.","Kronk 1999; Ho 1962 no. 17",known
+-240,,comet,China,Halley's comet,"Shiji: the earliest return that is generally accepted.","Kronk 1999; Yau 1988; Ho 1962 no. 19",known
+-238,,comet,China,Broom star,"Shiji.","Kronk 1999; Ho 1962 no. 20",known
+-234,Jan-Feb,comet,China|Babylonia,Broom star in the east,"Shiji, and Babylonian diary -234A.","Yau 1988, Table 3.4; ADART -234A (Oracc); Ho 1962 no. 21",known
+-214,,comet,China,Bright star in the west,"Shiji.","Kronk 1999; Ho 1962 no. 22",known
 -210,Jun-Jul,comet,Babylonia|China,Comet in Scorpius; broom star at Dajiao,"Babylonian diary BM 45608: tail to the east, seen in the path of Ea in the area of Scorpius, month IV. The word for comet is broken away on the tablet and restored by its editors. The catalogs list no Chinese record. The Kaiyuan zhanjing quotes one: 5th month of Qin Shihuang's year 37, a broom star seven chi long at Dajiao (Arcturus). The match is unconfirmed.","ADART -209D (Oracc); Kaiyuan zhanjing 90; Yau 1988, Table 3.4",lead
--204,autumn,uncertain,China,Fuzzy star at Dajiao for over ten days,"Comet or nova; no tail or motion reported.","Hoffmann, Vogt & Protte 2020",known
+-204,autumn,uncertain,China,Fuzzy star at Dajiao for over ten days,"Comet or nova; no tail or motion reported.","Hoffmann, Vogt & Protte 2020; Ho 1962 no. 23",known
 -185,autumn,planet,China,A star seen by day,"Hanshu annal of Empress Lü; probably Venus.","Hanshu 3",unchecked
 -182,spring,planet,China,A star seen by day,"Hanshu annal of Empress Lü; probably Venus.","Hanshu 3",unchecked
--172,,comet,China,Long star in the east,"Hanshu.","Kronk 1999",known
--167,,meteor,Rome,Burning torch in the sky at Lanuvium,"Obsequens 11.","Obsequens",known
--166,,meteor,Rome,Torch in the night sky at Lanuvium,"Obsequens 12.","Obsequens",known
+-172,,comet,China,Long star in the east,"Hanshu.","Kronk 1999; Ho 1962 no. 24",known
+-167,,meteor,Rome,Burning torch in the sky at Lanuvium,"Obsequens 11.","Obsequens; Ramsey 2007 no. 14",known
+-166,,meteor,Rome,Torch in the night sky at Lanuvium,"Obsequens 12.","Obsequens; Ramsey 2007 no. 15",known
 -164,autumn,comet,Babylonia,Halley's comet,"Babylonian diaries only; no Chinese record survives.","ADART -163B (Oracc); Yau 1988",known
--163,Aug-Oct,comet,Babylonia|Rome,Comet above Corona; sun seen at night at Capua,"Babylonian diary -162. Obsequens has a 'sun by night' at Capua in the same year; we do not know whether it is the same object.","ADART -162 (Oracc); Obsequens 14",known
--162,,comet,China,Tianchan in the south-west,"Hanshu.","Kronk 1999",known
--157,Oct-Nov,comet,China|Babylonia,Bushy star across Wei and Ji,"Hanshu 27, sixteen days; Babylonian diary -156B.","Yau 1988, Table 3.4",known
--155,,comet,China,Broom stars in the south-west and north-east,"Hanshu.","Kronk 1999",known
--154,,comet,China,Long star in the west,"Shiji.","Kronk 1999",known
--147,,comet,China|Rome,Broom star in the north-west; a star burned 32 days,"Hanshu; Obsequens 20 has 'stella arsit per dies triginta duos'.","Kronk 1999; Obsequens",known
--138,Apr-Jun,comet,China|Babylonia,Bushy star at Zhang,"Hanshu 26; Babylonian diary -137A.","Yau 1988, Table 3.4",known
--137,,meteor,Rome,Burning torch at Praeneste,"Obsequens 24.","Obsequens",known
--135,,comet,China,Long star,"Hanshu; also quoted from the lost Dongji of Wei Zhao.","Hanshu; Kaiyuan zhanjing 88",known
--134,Jun-Jul,nova,China|Rome,Guest star at Fang; sun seen at night at Amiternum,"The first 'guest star' in the Hanshu, often linked to Hipparchus's new star. Obsequens 27 has a light by night in the same year; the link is speculative.","Stephenson & Green 2009 no. 1; Obsequens",known
--120,Apr-Jun,comet,China|Babylonia,Bushy star in the east,"Hanshu; Babylonian diary -119.","Yau 1988, Table 3.4",known
--113,,sky,Rome,Sky seen to burn in Gaul,"Obsequens 38; probably an aurora.","Obsequens",known
+-163,Aug-Oct,comet,Babylonia|Rome,Comet above Corona; sun seen at night at Capua,"Babylonian diary -162. Obsequens has a 'sun by night' at Capua in the same year; we do not know whether it is the same object.","ADART -162 (Oracc); Obsequens 14; Ramsey 2007 no. 16",known
+-162,,comet,China,Tianchan in the south-west,"Hanshu.","Kronk 1999; Ho 1962 no. 25",known
+-157,Oct-Nov,comet,China|Babylonia,Bushy star across Wei and Ji,"Hanshu 27, sixteen days; Babylonian diary -156B.","Yau 1988, Table 3.4; Ho 1962 no. 26",known
+-155,,comet,China,Broom stars in the south-west and north-east,"Hanshu.","Kronk 1999; Ho 1962 nos 27, 28",known
+-154,,comet,China,Long star in the west,"Shiji.","Kronk 1999; Ho 1962 no. 29",known
+-147,,comet,China|Rome,Broom star in the north-west; a star burned 32 days,"Hanshu; Obsequens 20 has 'stella arsit per dies triginta duos'.","Kronk 1999; Obsequens; Ho 1962 no. 31",known
+-138,Apr-Jun,comet,China|Babylonia,Bushy star at Zhang,"Hanshu 26; Babylonian diary -137A.","Yau 1988, Table 3.4; Ho 1962 no. 34",known
+-137,,meteor,Rome,Burning torch at Praeneste,"Obsequens 24.","Obsequens; Ramsey 2007 no. 18",known
+-135,,comet,China,Long star,"Hanshu; also quoted from the lost Dongji of Wei Zhao.","Hanshu; Kaiyuan zhanjing 88; Ho 1962 no. 39",known
+-134,Jun-Jul,nova,China|Rome,Guest star at Fang; sun seen at night at Amiternum,"The first 'guest star' in the Hanshu, often linked to the new star that Pliny says Hipparchus found. Obsequens 27 has a light by night in the same year. Ramsey lists the Greek and Latin reports among objects that were not comets; the link is speculative.","Stephenson & Green 2009 no. 1; Obsequens; Ho 1962 no. 40; Pliny, NH 2.95; Ramsey 2007 app. 6a",known
+-120,Apr-Jun,comet,China|Babylonia,Bushy star in the east,"Hanshu; Babylonian diary -119.","Yau 1988, Table 3.4; Ho 1962 no. 42",known
+-113,,sky,Rome,Sky seen to burn in Gaul,"Obsequens 38; probably an aurora.","Obsequens; Stothers 1979",known
 -110,,comet,Babylonia,Comet with its tail to the west,"Babylonian diary -109. Hanshu has a bushy star at Heyun between 110 and 105 BCE.","ADART -109A (Oracc); Yau 1988",known
--106,,meteor,Rome,Torch flying by day over Rome,"Obsequens 41.","Obsequens",known
--104,,uncertain,China|Rome,Bushy star at Zhaoyao; star beside the moon by day,"Hanshu dates the star only to 104 to 101 BCE. Obsequens 43: a star with the moon from the third to the seventh hour, probably Venus. Pliny and Plutarch report armies seen fighting in the sky in the same years, probably an aurora.","Hoffmann, Vogt & Protte 2020; Obsequens; Pliny, NH 2.148; Plutarch, Mar. 17",known
--100,,meteor,Rome,Burning torch fell at Tarquinii,"Obsequens 45. Pliny has a burning shield that crossed the sky from west to east at sunset in the same year.","Obsequens; Pliny, NH 2.100",known
--94,,sky,Rome,Torch and the whole sky ablaze,"Obsequens 51; aurora or a great fireball.","Obsequens",known
--91,,meteor,Rome,Fireballs in the north and at Spoletium,"Obsequens 54: one burst out with a great noise at sunrise.","Obsequens",known
--88,,meteor,Rome,A huge star fell from the sky,"Obsequens 56.","Obsequens",known
--87,Jul-Aug,comet,China|Babylonia|Rome,Halley's comet,"Hanshu and Babylonian diary -86A. Cicero and Pliny mention comets in Rome during the war of Octavius in the same year.","Yau 1988; Cicero, De nat. deor. 2.14; Pliny, NH 2.92",known
--77,Oct-Nov,nova,China,Guest star between the Dipper and the pole,"Yang & Hoffmann (2024) propose that it was an ancient outburst of Z Cam.","Stephenson & Green 2009 no. 2; Yang & Hoffmann 2024",known
--49,Apr-May,uncertain,China|Korea,Guest star at Wangliang,"Hanshu 26, 1st year of Huanglong, 3rd month: a guest star with a tail more than one zhang long pointed west and moved through Gedao into Ziwei. The Samguk sagi copies it as a bushy star in Silla year 9.","Hanshu 26; Samguk sagi 1",known
--48,May,nova,China,Guest star as large as a melon near Nandou,"Pale blue; a nova or a comet.","Stephenson & Green 2009 no. 3",known
--47,Jun-Jul,nova,China,Guest star east of Juanshe,"Rays three cun long; possibly stellar.","Stephenson & Green 2009 no. 4",known
--44,summer,comet,Rome|Korea|China,Caesar's comet,"Obsequens 68: a hairy star for seven days during the games. Hanshu 26 has a red-yellow broom star in the north-west in the 4th month, eight chi long and growing to over one zhang. Samguk sagi has a bushy star at Shen in the same year.","Obsequens; Hanshu 26; Samguk sagi 1",known
--32,,comet,China,Comet,"Hanshu; also quoted from Wei Zhao.","Hanshu; Kaiyuan zhanjing 88",known
--17,,meteor,Rome,Torch from south to north turned night to day,"Obsequens 71. Cassius Dio has a flame that crossed from south to north all night, under 16 BCE.","Obsequens; Cassius Dio 54.19.7",known
--12,autumn,comet,China|Rome,Halley's comet,"Hanshu: the court astronomers tracked it for 56 days. Cassius Dio has a comet that hung over Rome for many days before the death of Agrippa.","Yau 1988; Cassius Dio 54.29.8",known
--5,spring,comet,China,Broom star at Qianniu,"Hanshu; seventy days.","Hoffmann, Vogt & Protte 2020",known
--4,Apr-May,uncertain,China|Korea,A star emerged at Hegu,"Hanshu 11; Samguk sagi copies it. Comet or nova.","Yau 1988, App. III no. 7",known
-13,,comet,China,Comet under Wang Mang,"Hanshu biography of Wang Mang.","Hanshu 99",known
-29,,nova,China,Guest star invaded Dizuo,"Hou Hanshu 83, a biography; not in the treatise.","Yau 1988, App. III no. 8",known
-46,winter,comet,Korea,Bushy star in the south for twenty days,"Samguk sagi, Goguryeo; the date comes from the traditional reign years.","Samguk sagi 14",unchecked
-54,spring,comet,Korea,Bushy star at Zigong,"Samguk sagi, Silla.","Samguk sagi 1",unchecked
-59,summer,comet,Korea,Bushy star at Tianchuan,"Samguk sagi, Silla.","Samguk sagi 1",unchecked
-64,May,comet,China,Guest star with a bright vapor near Zuozhifa,"Seen for 75 days; the vapor, two chi long, points to a comet.","Stephenson & Green 2009 no. 5",known
-70,Dec,nova,China,Guest star in Xuanyuan for 48 days,"A reasonable nova candidate.","Stephenson & Green 2009 no. 6",known
-71,March,comet,China,Guest star from Mao to Xuanyuan,"Sixty days; it moved, so a comet.","Stephenson & Green 2009 no. 7",known
-79,spring,comet,Korea,Broom star in the east then north for twenty days,"Samguk sagi, Silla.","Samguk sagi 1",unchecked
-85,May-Jun,comet,China|Korea,Guest star entered Zigong,"Hou Hanshu, forty days; copied in Silla and Baekje annals.","Stephenson & Green 2009 no. 8; Samguk sagi",known
-101,Dec,nova,China,Small guest star in Xuanyuan,"Bluish-yellow; position given carefully, duration not.","Stephenson & Green 2009 no. 9",known
+-106,,meteor,Rome,Torch flying by day over Rome,"Obsequens 41.","Obsequens; Ramsey 2007 app. 7a",known
+-104,,uncertain,China|Rome,Bushy star at Zhaoyao; star beside the moon by day,"Hanshu dates the star only to 104 to 101 BCE. Obsequens 43: a star with the moon from the third to the seventh hour, probably Venus. Pliny and Plutarch report armies seen fighting in the sky in the same years, probably an aurora.","Hoffmann, Vogt & Protte 2020; Obsequens; Pliny, NH 2.148; Plutarch, Mar. 17; Ho 1962 no. 46",known
+-100,,meteor,Rome,Burning torch fell at Tarquinii,"Obsequens 45. Pliny has a burning shield that crossed the sky from west to east at sunset in the same year.","Obsequens; Pliny, NH 2.100; Ramsey 2007 app. 8a",known
+-94,,sky,Rome,Torch and the whole sky ablaze,"Obsequens 51; aurora or a great fireball.","Obsequens; Ramsey 2007 no. 22; Stothers 1979",known
+-91,,meteor,Rome,Fireballs in the north and at Spoletium,"Obsequens 54: one burst out with a great noise at sunrise.","Obsequens; Ramsey 2007 app. 9a",known
+-88,,meteor,Rome,A huge star fell from the sky,"Obsequens 56.","Obsequens; Ramsey 2007 app. 10a",known
+-87,Jul-Aug,comet,China|Babylonia|Rome,Halley's comet,"Hanshu and Babylonian diary -86A. Cicero and Pliny mention comets in Rome during the war of Octavius in the same year.","Yau 1988; Cicero, De nat. deor. 2.14; Pliny, NH 2.92; Ho 1962 no. 47; Ramsey 2007 no. 24",known
+-77,Oct-Nov,nova,China,Guest star between the Dipper and the pole,"Yang & Hoffmann (2024) propose that it was an ancient outburst of Z Cam.","Stephenson & Green 2009 no. 2; Yang & Hoffmann 2024; Ho 1962 no. 50",known
+-49,Apr-May,uncertain,China|Korea,Guest star at Wangliang,"Hanshu 26, 1st year of Huanglong, 3rd month: a guest star with a tail more than one zhang long pointed west and moved through Gedao into Ziwei. The Samguk sagi copies it as a bushy star in Silla year 9.","Hanshu 26; Samguk sagi 1; Ho 1962 no. 56; Ramsey 2007 no. 25",known
+-48,May,nova,China,Guest star as large as a melon near Nandou,"Pale blue; a nova or a comet.","Stephenson & Green 2009 no. 3; Ho 1962 no. 57",known
+-47,Jun-Jul,nova,China,Guest star east of Juanshe,"Rays three cun long; possibly stellar.","Stephenson & Green 2009 no. 4; Ho 1962 no. 58",known
+-44,summer,comet,Rome|Korea|China,Caesar's comet,"Obsequens 68: a hairy star for seven days during the games. Hanshu 26 has a red-yellow broom star in the north-west in the 4th month, eight chi long and growing to over one zhang. Samguk sagi has a bushy star at Shen in the same year.","Obsequens; Hanshu 26; Samguk sagi 1; Ho 1962 no. 59; Ramsey 2007 no. 26",known
+-32,,comet,China,Comet,"Hanshu; also quoted from Wei Zhao.","Hanshu; Kaiyuan zhanjing 88; Ho 1962 no. 60; Ramsey 2007 no. 27",known
+-17,,meteor,Rome,Torch from south to north turned night to day,"Obsequens 71. Cassius Dio has a flame that crossed from south to north all night, under 16 BCE. Ramsey lists it as a possible comet; Stothers lists it as an aurora.","Obsequens; Cassius Dio 54.19.7; Ramsey 2007 no. 29; Stothers 1979",known
+-12,autumn,comet,China|Rome,Halley's comet,"Hanshu: the court astronomers tracked it for 56 days. Cassius Dio has a comet that hung over Rome for many days before the death of Agrippa.","Yau 1988; Cassius Dio 54.29.8; Ho 1962 no. 61; Ramsey 2007 no. 30",known
+-5,spring,comet,China,Broom star at Qianniu,"Hanshu; seventy days.","Hoffmann, Vogt & Protte 2020; Ho 1962 no. 63",known
+-4,Apr-May,uncertain,China|Korea,A star emerged at Hegu,"Hanshu 11; Samguk sagi copies it. Comet or nova.","Yau 1988, App. III no. 7; Ho 1962 no. 64",known
+13,,comet,China,Comet under Wang Mang,"Hanshu biography of Wang Mang.","Hanshu 99; Ho 1962 no. 65; Ramsey 2007 no. 32",known
+29,,nova,China,Guest star invaded Dizuo,"Hou Hanshu 83, a biography; not in the treatise.","Yau 1988, App. III no. 8; Ho 1962 no. 67",known
+46,winter,comet,Korea,Bushy star in the south for twenty days,"Samguk sagi, Goguryeo; the date comes from the traditional reign years.","Samguk sagi 14; Ho 1962 no. 69",known
+54,spring,comet,Korea,Bushy star at Zigong,"Samguk sagi, Silla.","Samguk sagi 1; Ho 1962 no. 70",known
+59,summer,comet,Korea,Bushy star at Tianchuan,"Samguk sagi, Silla, 6th month of the 3rd year of Talhae. Ho notes that the Chinese broom star of 60 CE appeared at the same place in the same month, and that the Korean dates of this period are not secure, so the two may be one comet.","Samguk sagi 1; Ho 1962 no. 72",known
+64,May,comet,China,Guest star with a bright vapor near Zuozhifa,"Seen for 75 days; the vapor, two chi long, points to a comet.","Stephenson & Green 2009 no. 5; Ho 1962 no. 75",known
+70,Dec,nova,China,Guest star in Xuanyuan for 48 days,"A reasonable nova candidate.","Stephenson & Green 2009 no. 6; Ho 1962 no. 79",known
+71,March,comet,China,Guest star from Mao to Xuanyuan,"Sixty days; it moved, so a comet.","Stephenson & Green 2009 no. 7; Ho 1962 no. 80",known
+79,spring,comet,Korea,Broom star in the east then north for twenty days,"Samguk sagi, Silla.","Samguk sagi 1; Ho 1962 no. 84",known
+85,May-Jun,comet,China|Korea,Guest star entered Zigong,"Hou Hanshu, forty days; copied in Silla and Baekje annals.","Stephenson & Green 2009 no. 8; Samguk sagi; Ho 1962 no. 86",known
+101,Dec,nova,China,Small guest star in Xuanyuan,"Bluish-yellow; position given carefully, duration not.","Stephenson & Green 2009 no. 9; Ho 1962 no. 88",known
 104,winter,meteor,Korea,Stars fell like rain,"Samguk sagi, Silla; a meteor shower.","Samguk sagi 1",unchecked
-107,Sep,nova,China,Guest star south-west of Hu,"Hou Hanshu.","Stephenson & Green 2009 no. 10",known
-125,Dec,nova,China,Guest star at Tianshi,"Hou Hanshu.","Stephenson & Green 2009 no. 11",known
-126,March,uncertain,China,Guest stars at Yulin and Taiwei,"One 'guarded' Yulin (fixed); one 'entered' Taiwei (moving).","Stephenson & Green 2009 nos 12, 13",known
-128,autumn,comet,Korea,Long star across the sky,"Samguk sagi, Silla.","Samguk sagi 1",unchecked
-149,autumn,comet,China|Korea,Bushy star at Tianshi,"Hou Hanshu 22, 3rd year of Jianhe, 8th month: a broom star with a ray five chi long in Tianshi, seen until the 9th month. Samguk sagi, Silla, has the same object.","Hou Hanshu 22; Samguk sagi 1",known
-153,winter,uncertain,Korea,Guest star invaded the moon,"Samguk sagi, Goguryeo.","Samguk sagi 15",unchecked
-158,spring,uncertain,Korea,Bushy star at the Northern Dipper,"Samguk sagi, Goguryeo; listed as a possible nova.","Yau 1988, App. III no. 13",known
-182,autumn,comet,Korea|China,Bushy star at Taiwei after a red vapor,"Samguk sagi, Goguryeo: a red vapor 'like a snake' (probably an aurora), then a bushy star at Taiwei. Hou Hanshu 22 has a broom star in the 7th month of the same year that rose below Santai and moved east into Taiwei for more than twenty days.","Samguk sagi 16; Hou Hanshu 22",known
-185,Dec,supernova,China,Guest star in Nanmen: SN 185,"Visible for at least eight months; the oldest recorded supernova.","Zhao, Strom & Jiang 2006; Yau 1988",known
--305,,comet,China,Broom star,"Shiji, Qin annals: year 2 of King Zhaoxiang.","Shiji 5",known
--296,,comet,China,Broom star,"Shiji, Qin annals: year 11 of King Zhaoxiang.","Shiji 5",known
+107,Sep,nova,China,Guest star south-west of Hu,"Hou Hanshu.","Stephenson & Green 2009 no. 10; Ho 1962 no. 90",known
+125,Dec,nova,China,Guest star at Tianshi,"Hou Hanshu.","Stephenson & Green 2009 no. 11; Ho 1962 no. 94",known
+126,March,uncertain,China,Guest stars at Yulin and Taiwei,"One 'guarded' Yulin (fixed); one 'entered' Taiwei (moving).","Stephenson & Green 2009 nos 12, 13; Ho 1962 no. 95",known
+128,autumn,comet,Korea,Long star across the sky,"Samguk sagi, Silla.","Samguk sagi 1; Ho 1962 no. 96",known
+149,autumn,comet,China|Korea,Bushy star at Tianshi,"Hou Hanshu 22, 3rd year of Jianhe, 8th month: a broom star with a ray five chi long in Tianshi, seen until the 9th month. Samguk sagi, Silla, has the same object.","Hou Hanshu 22; Samguk sagi 1; Ho 1962 no. 101",known
+154,Jan 31,uncertain,Korea,Guest star invaded the moon,"Samguk sagi, Goguryeo: on the last day of the 12th month of the 8th year of Chadae, a guest star invaded the moon. Ho converts the date to 31 January 154.","Samguk sagi 15; Ho 1962 no. 103",known
+158,spring,uncertain,Korea,Bushy star at the Northern Dipper,"Samguk sagi, Goguryeo; listed as a possible nova.","Yau 1988, App. III no. 13; Ho 1962 no. 104",known
+182,autumn,comet,Korea|China,Bushy star at Taiwei after a red vapor,"Samguk sagi, Goguryeo: a red vapor 'like a snake' (probably an aurora), then a bushy star at Taiwei. Hou Hanshu 22 has a broom star in the 7th month of the same year that rose below Santai and moved east into Taiwei for more than twenty days.","Samguk sagi 16; Hou Hanshu 22; Ho 1962 no. 108",known
+185,Dec,supernova,China,Guest star in Nanmen: SN 185,"Visible for at least eight months; the oldest recorded supernova.","Zhao, Strom & Jiang 2006; Yau 1988; Ho 1962 no. 109",known
+-305,,comet,China,Broom star,"Shiji, Qin annals: year 2 of King Zhaoxiang.","Shiji 5; Ho 1962 no. 16",known
+-296,,comet,China,Broom star,"Shiji, Qin annals: year 11 of King Zhaoxiang.","Shiji 5; Ho 1962 no. 18",known
 -687,4th month,meteor,China,Stars fell like rain,"Chunqiu, 7th year of Duke Zhuang of Lu: at midnight the fixed stars could not be seen, and stars fell like rain.","Hanshu 27",known
 -644,1st month,meteor,China,Five stones fell in Song,"Chunqiu, 16th year of Duke Xi of Lu: five stones fell in Song. The Zuozhuan says that they were falling stars.","Hanshu 27",known
 -193,,sky,China,The sky opened in the north-east,"Hanshu, 2nd year of Emperor Hui: an opening more than ten zhang wide and twenty zhang long. Yau lists it as an aurora.","Hanshu 26; Yau 1988, App. V no. 1",known
 -158,Sep-Oct,meteor,China,Tiangou fell over Liang,"Hanshu 26: in the 8th month a tiangou, a fireball that reached the ground, came down over the territory of Liang.","Hanshu 26",known
 -154,Aug-Sep,sky,China,Red object like a mat in the north,"Hanshu 26, 7th month: a red object more than ten zhang long; some called it a red vapor, others said that the sky had split. Yau lists it as an aurora.","Hanshu 26; Yau 1988, App. V no. 2",known
 -154,Aug-Sep,meteor,China,Tiangou fell after the revolt of the seven states,"Hanshu 26: in the 7th month, when the war ended, a tiangou came down. Hanshu 27 places it over Liang.","Hanshu 26; Hanshu 27",known
--147,Jul-Aug,comet,China,Fuzzy star moved from Fang to Ji in ten days,"Hanshu 26, 6th month: a white fuzzy star, as large as a two-dou vessel, appeared in the south-west near Fang. Over ten days it moved past Xin and Wei to Ji and shrank. It is a second object, after the broom star of the 3rd month.","Hanshu 26",known
+-147,Jul-Aug,comet,China,Fuzzy star moved from Fang to Ji in ten days,"Hanshu 26, 6th month: a white fuzzy star, as large as a two-dou vessel, appeared in the south-west near Fang. Over ten days it moved past Xin and Wei to Ji and shrank. It is a second object, after the broom star of the 3rd month.","Hanshu 26; Ho 1962 no. 32",known
 -139,Jun 11,sky,China,As if the sun came out at night,"Hanshu 6, annal of Emperor Wu, 4th month. Yau lists it as an aurora. Obsequens reports a sun seen at night in Italy in other years.","Hanshu 6; Yau 1988, App. V no. 3",known
--138,May-Jun,comet,China,Broom star from Tianji to Zhinü,"Hanshu 26: in the 4th month a second broom star of the year appeared at Tianji and reached Zhinü (Vega).","Hanshu 26",known
--119,May-Jun,comet,China,Long star in the north-west,"Hanshu 27, 4th year of Yuanshou: a long star appeared again, in the north-west.","Hanshu 27",known
+-138,May-Jun,comet,China,Broom star from Tianji to Zhinü,"Hanshu 26: in the 4th month a second broom star of the year appeared at Tianji and reached Zhinü (Vega).","Hanshu 26; Ho 1962 no. 35",known
+-119,May-Jun,comet,China,Long star in the north-west,"Hanshu 27, 4th year of Yuanshou: a long star appeared again, in the north-west.","Hanshu 27; Ho 1962 no. 43",known
 -113,Dec 24,sky,China,A beautiful light on the night of the solstice,"Hanshu 25: on the night of the winter solstice there was a beautiful light. Yau lists it as an aurora.","Yau 1988, App. V no. 4",known
 -112,Jan 3,sky,China,Ten auspicious lights at night,"Hanshu 6: there seemed to be ten auspicious lights, two of them bright. Yau lists it as an aurora.","Hanshu 6; Yau 1988, App. V no. 5",known
--110,Jun-Jul,comet,China,Broom stars at Dongjing and Santai,"Hanshu 27, 1st year of Yuanfeng, 5th month: a broom star at Dongjing, and again at Santai.","Hanshu 27",known
--76,May-Jun,uncertain,China,Candle star between Kui and Lou,"Hanshu 26, 5th year of Yuanfeng: a zhuxing, or candle star. The text gives no tail or motion.","Hanshu 26",known
--69,Feb-Mar,comet,China,Broom star in the west near Venus,"Hanshu 27, 1st year of Dijie, 1st month: a broom star two zhang from Venus.","Hanshu 27",known
+-110,Jun-Jul,comet,China,Broom stars at Dongjing and Santai,"Hanshu 27, 1st year of Yuanfeng, 5th month: a broom star at Dongjing, and again at Santai.","Hanshu 27; Ho 1962 no. 44",known
+-76,May-Jun,uncertain,China,Candle star between Kui and Lou,"Hanshu 26, 5th year of Yuanfeng: a zhuxing, or candle star. The text gives no tail or motion.","Hanshu 26; Ho 1962 no. 51",known
+-69,Feb-Mar,comet,China,Broom star in the west near Venus,"Hanshu 27, 1st year of Dijie, 1st month: a broom star two zhang from Venus.","Hanshu 27; Ho 1962 no. 52",known
 -69,Jul-Aug,comet,China,Guest stars at Jiao and Guansuo,"Hanshu 26, 6th month: a white guest star with a ray two chi long between the two stars of Jiao. Later a second guest star appeared north-east of Guansuo and moved south into Tianshi.","Hanshu 26",known
 -32,May 13,sky,China,Flames in the north-west at night,"Hanshu 27: at night it was as if there were flames in the north-west. Yau lists it as an aurora.","Yau 1988, App. V no. 6",known
 -30,Aug-Sep,sky,China,A blue and yellow-white vapor lit the ground,"A vapor more than ten zhang long that shone on the ground; it was said that the sky had split. The record survives only in a late compilation, the Gujin tushu jicheng.","Yau 1988, App. V no. 7",known
 -15,Mar 27,meteor,China,Stars fell like rain until cockcrow,"Hanshu 27, 2nd year of Yongshi: after midnight stars fell like rain, one or two zhang long, and vanished before they reached the ground. Yau lists a red glow on the same night among the aurorae.","Hanshu 27; Yau 1988, App. V no. 8",known
 -6,Feb-Mar,meteor,China,Tiangou at sunrise with a noise like thunder,"Hanshu 26, 1st year of Jianping: at sunrise a white vapor as wide as a bolt of cloth and more than ten zhang long moved south-west with a roar. It was called a tiangou.","Hanshu 26",known
 12,summer,sky,China,Red vapor across the sky,"Hanshu 99, under Wang Mang: a red vapor appeared in the south-east and stretched across the sky. Yau lists it as an aurora.","Hanshu 99; Yau 1988, App. V no. 9",known
-22,Dec-Jan,comet,China,Broom star at Zhang,"Hou Hanshu 20, 3rd year of Dihuang, 11th month: a broom star at Zhang that moved south-east and was gone after five days.","Hou Hanshu 20",known
+22,Dec-Jan,comet,China,Broom star at Zhang,"Hou Hanshu 20, 3rd year of Dihuang, 11th month: a broom star at Zhang that moved south-east and was gone after five days.","Hou Hanshu 20; Ho 1962 no. 66",known
 22,,sky,China,A light like a bright red fire,"Lunheng: in the early days of Emperor Guangwu a light like a red fire was seen briefly. Yau dates it to 22 and lists it as an aurora.","Yau 1988, App. V no. 10",known
-39,Feb-Mar,comet,China,Broom star from Mao to Dongbi for 49 days,"Hou Hanshu 20, 15th year of Jianwu: a broom star at Mao with a tail three zhang long. It moved north-west into Yingshi and was gone at Dongbi after 49 days.","Hou Hanshu 20",known
-55,Nov-Dec,comet,China,Guest star near Yugui for 113 days,"Hou Hanshu 20, 31st year of Jianwu: a guest star with rays two chi long moved south-west and faded north-east of Yugui in the 2nd month of the next year.","Hou Hanshu 20",known
-60,Jul-Aug,comet,China,Broom star north of Tianchuan for 135 days,"Hou Hanshu 21, 3rd year of Yongping: a broom star two chi long that moved north to south of Kang.","Hou Hanshu 21",known
-61,Sep-Oct,comet,China,Guest star at Genghe for 70 days,"Hou Hanshu 21, 4th year of Yongping: a guest star at Genghe that pointed north-west toward Guansuo. It pointed, so it had a tail.","Hou Hanshu 21",known
-65,Jul-Aug,comet,China,Long star from Liu and Zhang to Taiwei,"Hou Hanshu 21, 8th year of Yongping: a long star at Liu and Zhang that crossed Xuanyuan and Tianchuan and reached Taiwei, seen for 56 days.","Hou Hanshu 21",known
-66,Feb-Mar,comet,China,Halley's comet,"Hou Hanshu 21, 9th year of Yongping, 1st month: a guest star eight chi long at Qianniu that passed Jian to the south of Fang and was seen for 50 days. Halley's comet reached perihelion in late January 66.","Hou Hanshu 21; Yau 1988",known
-75,Jul-Aug,comet,China,Broom star at Zhang,"Hou Hanshu 21, 18th year of Yongping: a broom star three chi long at Zhang that turned south of Langjiang into Taiwei.","Hou Hanshu 21",known
-76,Sep-Oct,comet,China,Broom star from Tianshi to Qianniu,"Hou Hanshu 21, 1st year of Jianchu: a broom star two chi long in Tianshi that moved into Qianniu and faded after 40 days.","Hou Hanshu 21",known
-77,Jan-Feb,comet,China,Broom star from Lou into Ziwei for 106 days,"Hou Hanshu 21: in the 12th month a broom star eight or nine chi long at Lou that moved into Ziwei. The Qing editors date it to the 2nd year of Jianchu.","Hou Hanshu 21",known
-84,May-Jun,comet,China,Guest star from Wei into Ziwei,"Hou Hanshu 21, 1st year of Yuanhe: a guest star three chi long at dawn in the east at Wei. It passed Gedao into Ziwei and stayed for 40 days.","Hou Hanshu 21",known
+39,Feb-Mar,comet,China,Broom star from Mao to Dongbi for 49 days,"Hou Hanshu 20, 15th year of Jianwu: a broom star at Mao with a tail three zhang long. It moved north-west into Yingshi and was gone at Dongbi after 49 days.","Hou Hanshu 20; Ho 1962 no. 68",known
+55,Nov-Dec,comet,China,Guest star near Yugui for 113 days,"Hou Hanshu 20, 31st year of Jianwu: a guest star with rays two chi long moved south-west and faded north-east of Yugui in the 2nd month of the next year.","Hou Hanshu 20; Ho 1962 no. 71",known
+60,Jul-Aug,comet,China,Broom star north of Tianchuan for 135 days,"Hou Hanshu 21, 3rd year of Yongping: a broom star two chi long that moved north to south of Kang.","Hou Hanshu 21; Ho 1962 no. 73",known
+61,Sep-Oct,comet,China,Guest star at Genghe for 70 days,"Hou Hanshu 21, 4th year of Yongping: a guest star at Genghe that pointed north-west toward Guansuo. It pointed, so it had a tail.","Hou Hanshu 21; Ho 1962 no. 74",known
+65,Jul-Aug,comet,China,Long star from Liu and Zhang to Taiwei,"Hou Hanshu 21, 8th year of Yongping: a long star at Liu and Zhang that crossed Xuanyuan and Tianchuan and reached Taiwei, seen for 56 days.","Hou Hanshu 21; Ho 1962 no. 76",known
+66,Feb-Mar,comet,China,Halley's comet,"Hou Hanshu 21, 9th year of Yongping, 1st month: a guest star eight chi long at Qianniu that passed Jian to the south of Fang and was seen for 50 days. Halley's comet reached perihelion in late January 66.","Hou Hanshu 21; Yau 1988; Ho 1962 no. 78",known
+75,Jul-Aug,comet,China,Broom star at Zhang,"Hou Hanshu 21, 18th year of Yongping: a broom star three chi long at Zhang that turned south of Langjiang into Taiwei.","Hou Hanshu 21; Ho 1962 no. 81",known
+76,Sep-Oct,comet,China,Broom star from Tianshi to Qianniu,"Hou Hanshu 21, 1st year of Jianchu: a broom star two chi long in Tianshi that moved into Qianniu and faded after 40 days.","Hou Hanshu 21; Ho 1962 no. 82",known
+77,Jan-Feb,comet,China,Broom star from Lou into Ziwei for 106 days,"Hou Hanshu 21: in the 12th month a broom star eight or nine chi long at Lou that moved into Ziwei. The Qing editors date it to the 2nd year of Jianchu.","Hou Hanshu 21; Ho 1962 no. 83",known
+84,May-Jun,comet,China,Guest star from Wei into Ziwei,"Hou Hanshu 21, 1st year of Yuanhe: a guest star three chi long at dawn in the east at Wei. It passed Gedao into Ziwei and stayed for 40 days.","Hou Hanshu 21; Ho 1962 no. 85",known
 104,May 30,sky,China,White vapor like silk floss in Ziwei,"Hou Hanshu 21, 16th year of Yongyuan, 4th month. Yau lists it as an aurora.","Hou Hanshu 21; Yau 1988, App. V no. 11",known
-104,Jun,comet,China,Guest star from Ziwei west to Mao,"Hou Hanshu 21: eleven days after the white vapor, a guest star moved west from Ziwei to Mao and was gone in the 5th month.","Hou Hanshu 21",known
-110,Jan-Feb,comet,China,Broom star south of Tianyuan,"Hou Hanshu 21: in the 12th month of the 3rd year of Yongchu a broom star rose south of Tianyuan and moved north-east.","Hou Hanshu 21",known
-110,Jul-Aug,comet,China,Guest star the size of a plum,"Hou Hanshu 21, 4th year of Yongchu, 6th month: a pale white guest star with a ray two chi long that pointed south-west at Shangjie.","Hou Hanshu 21",known
-115,Dec-Jan,comet,China,Guest star from Xu and Wei to Wei and Mao,"Hou Hanshu 21, 2nd year of Yuanchu, 11th month: a guest star in the west that moved past Xu and Wei to Wei and Mao.","Hou Hanshu 21",known
+104,Jun,comet,China,Guest star from Ziwei west to Mao,"Hou Hanshu 21: eleven days after the white vapor, a guest star moved west from Ziwei to Mao and was gone in the 5th month.","Hou Hanshu 21; Ho 1962 no. 89",known
+110,Jan-Feb,comet,China,Broom star south of Tianyuan,"Hou Hanshu 21: in the 12th month of the 3rd year of Yongchu a broom star rose south of Tianyuan and moved north-east.","Hou Hanshu 21; Ho 1962 no. 91",known
+110,Jul-Aug,comet,China,Guest star the size of a plum,"Hou Hanshu 21, 4th year of Yongchu, 6th month: a pale white guest star with a ray two chi long that pointed south-west at Shangjie.","Hou Hanshu 21; Ho 1962 no. 92",known
+117,Jan,comet,China,Guest star from Xu and Wei to Wei and Mao,"Hou Hanshu 21: a guest star in the west that moved past Xu and Wei to Wei and Mao. The days named fall in the 12th month, not the 11th; Hasegawa corrects Ho's date to 9 January 117. Ramsey links it to the comet that Juvenal says threatened the kings of Armenia and Parthia during Trajan's war.","Hou Hanshu 21; Ho 1962 no. 93; Hasegawa 1980",known
 127,Oct 28,sky,China,White vapor from Beilao to Nandou,"Hou Hanshu 28: a white vapor three chi wide and more than ten zhang long. Yau lists it as an aurora.","Yau 1988, App. V no. 12",known
-131,Jan-Feb,comet,China,Guest star with a ray at Qianniu,"Hou Hanshu 21, 6th year of Yongjian, 12th month: a pale white guest star with a ray more than two chi long that pointed south-west, at Qianniu.","Hou Hanshu 21",known
-132,,comet,China,White guest star five zhang long at Tianyuan,"Hou Hanshu 21, 1st year of Yangjia, intercalary month: a white vapor two chi wide and five zhang long that rose south-west of Tianyuan.","Hou Hanshu 21",known
-141,Mar-Apr,comet,China,Halley's comet,"Hou Hanshu 21, 6th year of Yonghe: a blue-white broom star in the east that passed Kui, Mao, Bi, Dongjing and Liu and faded in Xuanyuan. Yau counts it among the best ancient observations of the comet.","Hou Hanshu 21; Yau 1988",known
-161,Jun-Jul,comet,China,Guest star in Yingshi became a broom star,"Hou Hanshu 22, 4th year of Yanxi, 5th month: a guest star in Yingshi grew a ray five chi long, moved to Xin and turned into a broom star.","Hou Hanshu 22",known
+132,Jan-Feb,comet,China,Guest star with a ray at Qianniu,"Hou Hanshu 21, 6th year of Yongjian, 12th month: a pale white guest star with a ray more than two chi long that pointed south-west, at Qianniu. Hasegawa corrects the year to 132; Ho no. 98 may be the same comet.","Hou Hanshu 21; Ho 1962 no. 97; Hasegawa 1980",known
+132,,comet,China,White guest star five zhang long at Tianyuan,"Hou Hanshu 21, 1st year of Yangjia, intercalary month: a white vapor two chi wide and five zhang long that rose south-west of Tianyuan.","Hou Hanshu 21; Ho 1962 no. 99",known
+141,Mar-Apr,comet,China|Rome,Halley's comet,"Hou Hanshu 21, 6th year of Yonghe: a blue-white broom star in the east that passed Kui, Mao, Bi, Dongjing and Liu and faded in Xuanyuan. Yau counts it among the best ancient observations of the comet. The Historia Augusta lists a comet among the disasters of the reign of Antoninus Pius; Ramsey dates it to this return.","Hou Hanshu 21; Yau 1988; Ho 1962 no. 100; Hist. Aug., Ant. Pius 9.3; Ramsey 2007 no. 42",known
+161,Jun-Jul,comet,China,Guest star in Yingshi became a broom star,"Hou Hanshu 22, 4th year of Yanxi, 5th month: a guest star in Yingshi grew a ray five chi long, moved to Xin and turned into a broom star.","Hou Hanshu 22; Ho 1962 no. 105",known
 166,Apr 21,sky,China,A rolling flame at night in the capital,"Hou Hanshu 24: the people were alarmed. Yau lists it as an aurora.","Yau 1988, App. V no. 13",known
-178,Sep-Oct,comet,China,Broom star from Kang into Tianshi for 80 days,"Hou Hanshu 22, 1st year of Guanghe, 8th month: a red broom star north of Kang that grew to five or six zhang and crossed more than ten lunar mansions.","Hou Hanshu 22",known
-180,winter,comet,China,Broom star from Langhu to Zhang,"Hou Hanshu 22, 3rd year of Guanghe: a broom star at Langhu that moved east to Zhang.","Hou Hanshu 22",known
+178,Sep-Oct,comet,China,Broom star from Kang into Tianshi for 80 days,"Hou Hanshu 22, 1st year of Guanghe, 8th month: a red broom star north of Kang that grew to five or six zhang and crossed more than ten lunar mansions.","Hou Hanshu 22; Ho 1962 no. 106",known
+180,winter,comet,China,Broom star from Langhu to Zhang,"Hou Hanshu 22, 3rd year of Guanghe: a broom star at Langhu that moved east to Zhang.","Hou Hanshu 22; Ho 1962 no. 107",known
 181,,uncertain,China,Guohuang star like a torch,"Hou Hanshu 22: in the Guanghe era (178 to 184) a guohuang star like a torch stood low in the south-east for more than ten days.","Hou Hanshu 22",known
--480,,comet,Greece,Horn-shaped comet at Salamis,"Pliny names the ceratias type after the comet seen at the battle of Salamis.","Pliny, NH 2.90; Barrett 1978 no. 1",known
+-480,,comet,Greece,Horn-shaped comet at Salamis,"Pliny names the ceratias type after the comet seen at the battle of Salamis.","Pliny, NH 2.90; Barrett 1978 no. 1; Ramsey 2007 no. 1",known
 -467,,meteor,Greece,Stone fell at Aegospotami; comet in the evening,"A stone fell by day in Thrace while a comet was seen. Plutarch quotes Daimachus: a fiery cloud showed for 75 days before the fall.","Aristotle, Meteor. 1.7 344b; Pliny, NH 2.149; Plutarch, Lys. 12",known
--461,,sky,Rome,Sky seen to burn,"Livy lists it with an earthquake and a rain of flesh in the consulship of Volumnius and Sulpicius.","Livy 3.10",unchecked
--426,Gamelion,comet,Greece,Comet in the north at the winter solstice,"Archonship of Eucles son of Molon at Athens.","Aristotle, Meteor. 1.6 343b; Barrett 1978 no. 4",known
--394,,sky,Greece,Fiery beam when Sparta lost the sea,"Pliny cites a trabs (beam) seen when the Spartans were beaten at sea, at Cnidus.","Pliny, NH 2.96",unchecked
--372,winter,comet,Greece,Great comet at the fall of Helice,"Seen in the west in a frosty winter, archon Asteius; its tail spanned a third of the sky and reached Orion's belt. Diodorus puts a 'flaming beam' that cast shadows in 372/1.","Aristotle, Meteor. 1.6-7 343b-344b; Seneca, NQ 7.5.3-4, 7.16.2; Diodorus 15.50.2-3",known
--350,,meteor,Greece,Fire fell to the earth under Philip,"Pliny dates a burning mass that fell to earth to Olympiad 107.3, while Philip shook Greece.","Pliny, NH 2.97",unchecked
--346,,comet,Greece,Comet whose mane turned into a spear,"Pliny gives Olympiad 108 and AUC 408; the manuscripts disagree on the date.","Pliny, NH 2.90; Barrett 1978 no. 6",known
+-461,,sky,Rome,Sky seen to burn,"Livy lists it with an earthquake and a rain of flesh in the consulship of Volumnius and Sulpicius.","Livy 3.10; Stothers 1979",known
+-426,Gamelion,comet,Greece,Comet in the north at the winter solstice,"Archonship of Eucles son of Molon at Athens.","Aristotle, Meteor. 1.6 343b; Barrett 1978 no. 4; Ramsey 2007 no. 3",known
+-394,,sky,Greece,Fiery beam when Sparta lost the sea,"Pliny cites a trabs (beam) seen when the Spartans were beaten at sea, at Cnidus.","Pliny, NH 2.96; Stothers 1979",known
+-372,winter,comet,Greece,Great comet at the fall of Helice,"Seen in the west in a frosty winter, archon Asteius; its tail spanned a third of the sky and reached Orion's belt. Diodorus puts a 'flaming beam' that cast shadows in 372/1.","Aristotle, Meteor. 1.6-7 343b-344b; Seneca, NQ 7.5.3-4, 7.16.2; Diodorus 15.50.2-3; Ramsey 2007 no. 4",known
+-350,,meteor,Greece,Fire fell to the earth under Philip,"Pliny dates a burning mass that fell to earth to Olympiad 107.3, while Philip shook Greece.","Pliny, NH 2.97; Stothers 1979",known
+-346,,comet,Greece,Comet whose mane turned into a spear,"Pliny gives Olympiad 108 and AUC 408; the manuscripts disagree on the date.","Pliny, NH 2.90; Barrett 1978 no. 6; Ramsey 2007 no. 5",known
 -344,,meteor,Greece,Torch led Timoleon's fleet to Italy,"A torch burned all night ahead of the ships, archon Eubulus (345/4). Plutarch says the sky seemed to split and pour out fire.","Diodorus 16.66.3; Plutarch, Tim. 8",known
--341,,comet,Greece,Comet near the equator for a few days,"Archonship of Nicomachus at Athens.","Aristotle, Meteor. 1.7 345a; Barrett 1978 no. 7",known
--303,,comet,Greece,A comet appeared,"Parian Marble, archon Leostratus; the word comet is restored on the stone.","Marmor Parium B25; Barrett 1978 no. 8",known
+-341,,comet,Greece,Comet near the equator for a few days,"Archonship of Nicomachus at Athens.","Aristotle, Meteor. 1.7 345a; Barrett 1978 no. 7; Ramsey 2007 no. 7",known
+-303,,comet,Greece,A comet appeared,"Parian Marble, archon Leostratus; the word comet is restored on the stone.","Marmor Parium B25; Barrett 1978 no. 8; Ramsey 2007 no. 8",known
 -217,winter 218/217,sky,Rome,Phantom ships shone in the sky,"Among the prodigies of the first winter of the war with Hannibal.","Livy 21.62",unchecked
 -217,spring,meteor,Rome,Burning stones fell at Praeneste,"Reported before Lake Trasimene.","Livy 22.1",unchecked
--217,spring,sky,Rome,Sky split open at Falerii; sky ablaze at Capua,"Also shields seen in the sky at Arpi, the sun fighting the moon, and two moons by day at Capena.","Livy 22.1",unchecked
+-217,spring,sky,Rome,Sky split open at Falerii; sky ablaze at Capua,"Also shields seen in the sky at Arpi, the sun fighting the moon, and two moons by day at Capena.","Livy 22.1; Stothers 1979",known
 -214,,sky,Rome,Altar in the sky at Hadria,"Figures in white were seen around it.","Livy 24.10",unchecked
 -212,,meteor,Rome,Huge rock seen flying at Reate,"The sun was redder than usual, like blood. Reported at the start of the consular year.","Livy 25.7",unchecked
--206,,sky,Rome,Two suns at Alba; light at night at Fregellis,"","Livy 28.11",unchecked
--204,,meteor,Rome,Torch from east to west at Setia,"Two suns and a light in the night were also reported.","Livy 29.14; Barrett 1978 no. 10",known
--203,,meteor,Rome,Scattered fires then a great torch at Anagnia,"A ring around the sun was seen at Frusino.","Livy 30.2; Barrett 1978 no. 11",known
--200,,sky,Rome,Sky burned in Lucania,"At Privernum the sun was red all day in clear weather.","Livy 31.12",unchecked
--198,,sky,Rome,Sky seen to burn at Arretium,"","Livy 32.9",unchecked
--197,,sky,Rome,Light rose in the night at Frusino,"","Livy 32.29",unchecked
+-206,,sky,Rome,Two suns at Alba; light at night at Fregellis,"","Livy 28.11; Stothers 1979",known
+-204,,comet,Rome,Torch from east to west at Setia,"Livy 29.14. Ramsey classes it as a comet and matches it with the bushy star that the Chinese saw at Dajiao in August and September. Two suns and a light in the night were also reported.","Livy 29.14; Barrett 1978 no. 10; Ramsey 2007 no. 10",known
+-203,,meteor,Rome,Scattered fires then a great torch at Anagnia,"A ring around the sun was seen at Frusino.","Livy 30.2; Barrett 1978 no. 11; Ramsey 2007 no. 11",known
+-200,,sky,Rome,Sky burned in Lucania,"At Privernum the sun was red all day in clear weather.","Livy 31.12; Stothers 1979",known
+-198,,sky,Rome,Sky seen to burn at Arretium,"","Livy 32.9; Stothers 1979",known
+-197,,sky,Rome,Light rose in the night at Frusino,"","Livy 32.29; Stothers 1979",known
 -186,,uncertain,Rome,Fires from the sky in Picenum,"They scorched people's clothes; stones also rained for three days. Also in Obsequens 3.","Livy 39.22",unchecked
--176,,meteor,Rome,Torch in the sky at Tusculum,"","Livy 41.16; Barrett 1978 no. 12",known
--174,,meteor,Rome,"Three suns, then many torches in one night","Pliny also gives three suns in this consulship.","Livy 41.21; Pliny, NH 2.99; Barrett 1978 no. 13",known
+-176,,meteor,Rome,Torch in the sky at Tusculum,"","Livy 41.16; Barrett 1978 no. 12; Ramsey 2007 no. 12",known
+-174,,meteor,Rome,"Three suns, then many torches in one night","Pliny also gives three suns in this consulship.","Livy 41.21; Pliny, NH 2.99; Barrett 1978 no. 13; Ramsey 2007 app. 4a; Stothers 1979",known
 -173,,sky,Rome,Phantom fleet in the sky at Lanuvium,"","Livy 42.2",unchecked
--169,,meteor,Rome,Torch at Anagnia; burning sky at Minturnae,"","Livy 43.13; Barrett 1978 no. 14",known
--168,,meteor,Rome,Fireball as large as the moon,"Seen while Paullus fought Perseus.","Seneca, NQ 1.1.2; Barrett 1978 no. 15",known
--147,,comet,Greece,Comet as large as the sun,"After the death of Demetrius of Syria, a little before the Achaean war; red at first, then faded.","Seneca, NQ 7.15.1; Barrett 1978 no. 19",known
--137,,comet,Greece,Comet at the start of Attalus's reign,"Small at first, it grew until it stretched to the equator and matched the Milky Way.","Seneca, NQ 7.15.2; Barrett 1978 no. 20",known
--134,,comet,Greece,Comet in the year Mithridates was born,"Seventy days; the whole sky seemed on fire.","Justin 37.2.1-3; Barrett 1978 no. 21",known
--120,,comet,Greece,Comet in the year Mithridates began to reign,"Seventy days; it filled a quarter of the sky.","Justin 37.2.2-3; Barrett 1978 no. 22",known
+-169,,meteor,Rome,Torch at Anagnia; burning sky at Minturnae,"","Livy 43.13; Barrett 1978 no. 14; Ramsey 2007 no. 13; Stothers 1979",known
+-168,,meteor,Rome,Fireball as large as the moon,"Seen while Paullus fought Perseus.","Seneca, NQ 1.1.2; Barrett 1978 no. 15; Ramsey 2007 app. 5a",known
+-147,,comet,Greece,Comet as large as the sun,"After the death of Demetrius of Syria, a little before the Achaean war; red at first, then faded.","Seneca, NQ 7.15.1; Barrett 1978 no. 19; Ramsey 2007 no. 17",known
+-137,,comet,Greece,Comet at the start of Attalus's reign,"Small at first, it grew until it stretched to the equator and matched the Milky Way. Ramsey dates this comet and the next one to 135 BCE and treats them as one object.","Seneca, NQ 7.15.2; Barrett 1978 no. 20; Ramsey 2007 no. 19",known
+-134,,comet,Greece,Comet in the year Mithridates was born,"Seventy days; the whole sky seemed on fire. Ramsey dates it to July to September 135 BCE and matches it with the Chinese long star.","Justin 37.2.1-3; Barrett 1978 no. 21; Ramsey 2007 no. 19",known
+-120,,comet,Greece,Comet in the year Mithridates began to reign,"Seventy days; it filled a quarter of the sky. Ramsey dates it to March to June 119 BCE and matches it with the Chinese records of that spring.","Justin 37.2.2-3; Barrett 1978 no. 22; Ramsey 2007 no. 20",known
 -113,,sky,Rome,Light in the sky by night,"Consulship of Caecilius and Papirius; matches the sky ablaze in Gaul (Obsequens 38).","Pliny, NH 2.100",known
--76,,meteor,Rome,Spark fell from a star and grew to the moon's size,"It lit the sky like a cloudy day, then went back up as a torch. Seen by the proconsul Silanus.","Pliny, NH 2.100; Barrett 1978 no. 28",known
+-76,,meteor,Rome,Spark fell from a star and grew to the moon's size,"It lit the sky like a cloudy day, then went back up as a torch. Seen by the proconsul Silanus.","Pliny, NH 2.100; Barrett 1978 no. 28; Ramsey 2007 app. 11a",known
 -73,,meteor,Rome,Fiery body fell between two armies,"Shaped like a wine jar and the color of molten silver; at Otryae in Phrygia, before a battle of Lucullus and Mithridates.","Plutarch, Luc. 8",unchecked
--56,,meteor,Rome,Flash from south to north,"","Cassius Dio 39.20.1; Barrett 1978 no. 30",known
--52,,meteor,Rome,Meteor from south to east,"","Cassius Dio 40.47.2; Barrett 1978 no. 31",known
--49,,meteor,Rome,Fire from west to east,"Among the portents of Pompey's defeat.","Cassius Dio 41.14.3; Barrett 1978 no. 32",known
--48,,comet,Rome,Comet in the war of Pompey and Caesar,"","Pliny, NH 2.92; Barrett 1978 no. 33",known
--45,,meteor,Rome,Torches from east to west in Spain,"Before the battle of Munda.","Cassius Dio 43.35.3",unchecked
+-56,,meteor,Rome,Flash from south to north,"","Cassius Dio 39.20.1; Barrett 1978 no. 30; Ramsey 2007 app. 13a",known
+-52,,meteor,Rome,Meteor from south to east,"","Cassius Dio 40.47.2; Barrett 1978 no. 31; Ramsey 2007 app. 14a",known
+-49,Apr-May,comet,Rome,Comet in the civil war of Caesar and Pompey,"Lucan and Pliny name a comet among the portents of the war, and Cassius Dio has a fire that crossed from west to east. Ramsey dates it to April and May 49 BCE, when the Chinese saw a guest star at Wangliang.","Lucan 1.526-529; Pliny, NH 2.92; Cassius Dio 41.14.3; Barrett 1978 nos 32, 33; Ramsey 2007 no. 25",known
+-45,,meteor,Rome,Torches from east to west in Spain,"Before the battle of Munda.","Cassius Dio 43.35.3; Ramsey 2007 app. 15a",known
 -44,,sky,Rome,Pale sun for a whole year; three suns,"Plutarch: the sun rose pale and weak all year. Pliny lists three suns in this consulship.","Plutarch, Caes. 69; Pliny, NH 2.98-99",unchecked
--43,,meteor,Rome,Fireball at Mutina,"Pliny's example of the bolis type.","Pliny, NH 2.96",unchecked
+-43,,meteor,Rome,Fireball at Mutina,"Pliny's example of the bolis type.","Pliny, NH 2.96; Ramsey 2007 app. 16a",known
 -43,,uncertain,Rome,Flash from east to west; new star for several days,"","Cassius Dio 45.17.4; Barrett 1978 no. 35",known
--42,,sky,Rome,Sun trebled and shone at night; meteors,"Pliny also has three suns in this consulship; Obsequens 70 too.","Cassius Dio 47.40.2; Pliny, NH 2.99",unchecked
--31,,meteor,Rome,Torch rose over the sea for many days,"Before Actium.","Cassius Dio 50.8.2; Barrett 1978 no. 37",known
--30,,comet,Rome,Comets after Cleopatra's death,"","Cassius Dio 51.17.5; Barrett 1978 no. 38",known
+-42,,sky,Rome,Sun trebled and shone at night; meteors,"Pliny also has three suns in this consulship; Obsequens 70 too.","Cassius Dio 47.40.2; Pliny, NH 2.99; Ramsey 2007 app. 17a; Stothers 1979",known
+-32,Feb-Mar,comet,Rome,Torch rose over the sea for many days,"Cassius Dio: for many days a torch rose over the sea toward Greece before Actium. Ramsey dates it to February and March 32 BCE and classes it as a possible comet, the same as the Chinese broom star at Yingshi; Stothers lists it as an aurora.","Cassius Dio 50.8.2; Barrett 1978 no. 37; Ramsey 2007 no. 27; Stothers 1979",known
+-30,,comet,Rome,Comets after Cleopatra's death,"","Cassius Dio 51.17.5; Barrett 1978 no. 38; Ramsey 2007 no. 28; Stothers 1979",known
 -9,,meteor,Rome,Shooting stars at the death of Drusus,"Consulship of Drusus and Crispinus.","Cassius Dio 55.1.5",unchecked
 6,,meteor,Rome,Torch across the sky at midday,"During gladiatorial games given by Germanicus; Dio puts such games in 6 CE.","Pliny, NH 2.96; Cassius Dio 55.27.3",unchecked
-9,,comet,Rome,Many comets after the Varus disaster,"","Cassius Dio 56.24.4; Barrett 1978 no. 41",known
-9,,sky,Rome,Sky ablaze in many places,"Spears also seemed to dart from the north.","Cassius Dio 56.24.3-4",unchecked
-14,,comet,Rome,Blood-red comets before Augustus died,"","Cassius Dio 56.29.3; Barrett 1978 no. 42",known
-14,,sky,Rome,Sky on fire with embers falling,"Before Augustus's death. Seneca saw a fireball about the same time.","Cassius Dio 56.29.3; Seneca, NQ 1.1.3",unchecked
+9,,comet,Rome,Many comets after the Varus disaster,"","Cassius Dio 56.24.4; Barrett 1978 no. 41; Ramsey 2007 no. 31",known
+9,,sky,Rome,Sky ablaze in many places,"Spears also seemed to dart from the north.","Cassius Dio 56.24.3-4; Stothers 1979",known
+13,Nov-Dec,comet,Rome,Blood-red comets before Augustus died,"Cassius Dio lists blood-red comets among the signs before Augustus died in August 14. Ramsey dates them to November and December 13, when the Chinese saw a broom star.","Cassius Dio 56.29.3; Barrett 1978 no. 42; Ramsey 2007 no. 32",known
+14,,sky,Rome,Sky on fire with embers falling,"Before Augustus's death. Seneca saw a fireball about the same time.","Cassius Dio 56.29.3; Seneca, NQ 1.1.3; Stothers 1979",known
 19,,meteor,Rome,Fireball before Germanicus died,"","Seneca, NQ 1.1.3",unchecked
 31,,meteor,Rome,Fireball at the fall of Sejanus,"","Seneca, NQ 1.1.3",unchecked
-50,,sky,Rome,Sky seemed on fire,"On the day that Claudius adopted Nero and made him his son-in-law; the date falls in 50 to 53 CE.","Cassius Dio 60.33.2",unchecked
-54,,comet,Rome,Comet before Claudius died,"Seneca: it rose from the north to the zenith and moved east, growing fainter.","Suetonius, Claud. 46; Pliny, NH 2.92; Seneca, NQ 7.21.3; Cassius Dio 60.35.1",known
-60,,comet,Rome,Comet for six months under Nero,"Consulship of Paterculus and Vopiscus; it went from north through west to south.","Tacitus, Ann. 14.22; Seneca, NQ 7.21.3, 7.28.3",known
-64,late,comet,Rome,Comet at the end of the year,"Suetonius: it rose on successive nights before the Pisonian plot.","Tacitus, Ann. 15.47; Suetonius, Nero 36",known
-66,,comet,Judea,Sword-like star and a comet for a year,"Over Jerusalem before the revolt.","Josephus, BJ 6.289; Barrett 1978 no. 46",known
+50,,sky,Rome,Sky seemed on fire,"On the day that Claudius adopted Nero and made him his son-in-law; the date falls in 50 to 53 CE.","Cassius Dio 60.33.2; Stothers 1979",known
+54,,comet,Rome,Comet before Claudius died,"Seneca: it rose from the north to the zenith and moved east, growing fainter.","Suetonius, Claud. 46; Pliny, NH 2.92; Seneca, NQ 7.21.3; Cassius Dio 60.35.1; Ramsey 2007 no. 33",known
+60,,comet,Rome,Comet for six months under Nero,"Consulship of Paterculus and Vopiscus; it went from north through west to south.","Tacitus, Ann. 14.22; Seneca, NQ 7.21.3, 7.28.3; Ramsey 2007 no. 34",known
+64,late,comet,Rome,Comet at the end of the year,"Suetonius: it rose on successive nights before the Pisonian plot.","Tacitus, Ann. 15.47; Suetonius, Nero 36; Ramsey 2007 no. 35",known
+66,,comet,Judea,Sword-like star and a comet for a year,"Over Jerusalem before the revolt.","Josephus, BJ 6.289; Barrett 1978 no. 46; Ramsey 2007 no. 36",known
 66,21 Artemisius,sky,Judea,Chariots and armies in the sky,"Seen before sunset over the whole country, after the feast of unleavened bread before the revolt.","Josephus, BJ 6.296-298",unchecked
-69,,comet,Rome,Comet under Vitellius,"","Cassius Dio 64.8.1; Barrett 1978 no. 46",known
-76,,comet,Rome,Javelin-shaped comet of Titus's fifth consulship,"Titus wrote a poem on it.","Pliny, NH 2.89; Barrett 1978 no. 47",known
-79,,comet,Rome,Comet before Vespasian died,"Seen for a long time.","Suetonius, Vesp. 23.4; Cassius Dio 66.17.2",known
-130,,uncertain,Rome,Star of Antinous,"Hadrian said that he saw a new star after Antinous died in Egypt; a nova or a comet.","Cassius Dio 69.11.4; Barrett 1978 no. 49",known
+69,,comet,Rome,Comet under Vitellius,"","Cassius Dio 64.8.1; Barrett 1978 no. 46; Ramsey 2007 no. 37",known
+76,,comet,Rome,Javelin-shaped comet of Titus's fifth consulship,"Titus wrote a poem on it.","Pliny, NH 2.89; Barrett 1978 no. 47; Ramsey 2007 no. 38",known
+79,,comet,Rome,Comet before Vespasian died,"Seen for a long time.","Suetonius, Vesp. 23.4; Cassius Dio 66.17.2; Ramsey 2007 no. 39",known
+130,,uncertain,Rome,Star of Antinous,"Hadrian said that he saw a new star after Antinous died in Egypt; a nova or a comet. Ramsey dates the star to 132 and matches it with the Chinese guest star of that year.","Cassius Dio 69.11.4; Barrett 1978 no. 49; Ramsey 2007 no. 41",known
+-516,,comet,China,Broom star in Qi,"Shiji 14: a broom star in the 32nd year of Duke Zhuang of Qi. Williams read 'at Qi' as a star name.","Shiji 14; Ho 1962 no. 8",known
+-500,,comet,China,Broom star seen,"Shiji 14, 1st year of Duke Hui of Qin.","Shiji 14; Ho 1962 no. 9",known
+-470,,comet,China,Broom star seen,"Shiji 15, 7th year of Duke Ligong of Qin.","Shiji 15; Ho 1962 no. 12",known
+-433,,comet,China,Broom star observed,"Wenxian tongkao, 8th year of King Kao of Zhou; no earlier source is known.","Ho 1962 no. 14",known
+-361,,comet,China,Broom star in the west,"Shiji 15, 1st year of Duke Xiao of Qin.","Shiji 15; Ho 1962 no. 15",known
+-148,Apr-May,comet,China,Comet in the north-west,"Tongjian gangmu, summer, 4th month of the 2nd year of Zhongyuan.","Ho 1962 no. 30",known
+-147,Oct-Nov,comet,China,Comet in the north-west,"Tongjian gangmu, 9th month of the 3rd year of Zhongyuan; the third comet that year.","Ho 1962 no. 33",known
+-138,Aug-Sep,comet,China,Bushy star in the north-west,"Tongjian gangmu, 7th month of the 3rd year of Jianyuan.","Ho 1962 no. 36",known
+-137,Sep-Oct,comet,China,Comet in the north-east,"Tongjian gangmu, 9th month of the 4th year of Jianyuan. Ramsey matches it with the Roman portent of the same year.","Ho 1962 no. 37; Ramsey 2007 no. 18",known
+-135,Jul-Aug,comet,China,Bushy star in the north,"Hanshu 27, 6th month of the 6th year of Jianyuan, two months before the long star.","Hanshu 27; Ho 1962 no. 38",known
+-108,,comet,China,Bushy star at Hegu,"Hanshu 26: in the middle of the Yuanfeng period a bushy star was seen at Hegu.","Hanshu 26; Ho 1962 no. 45",known
+-84,Mar-Apr,comet,China,Bushy star in the north-west,"Tongjian gangmu, 2nd month of the 3rd year of Shiyuan.","Ho 1962 no. 48",known
+-83,,comet,China,Rushing star at the gate of Tianshi,"Hanshu 26: in the middle of the Shiyuan period a rushing star in the west passed Hegu and entered Yingshi. Chu Wen-hsin suggested that it was Halley's comet of 87 BCE.","Hanshu 26; Ho 1962 no. 49",known
+-74,Apr 7,meteor,China,A star like the moon with many stars behind it,"Hanshu 26: a large star like the moon moved west in the morning and many stars followed it. Williams listed it as a comet; the Tongjian gangmu calls it a meteor.","Hanshu 26; Ho 1962 no. 51*",known
+-61,Jul-Aug,comet,China,Bushy star in the east,"Tongjian gangmu, 6th month of the 1st year of Shenjue.","Ho 1962 no. 55",known
+-10,,comet,China,Bushy star at Sheti and Dajiao,"Only in the commentary of the Tongjian gangmu, 3rd year of Yuanyan.","Ho 1962 no. 62",known
+54,Jun 9,comet,China,A star at Dongjing became a broom star,"Hou Hanshu 20: an object first taken for Mercury grew a white vapor and became a broom star that moved north-east to the wall of Ziwei and was seen for 31 days. Ramsey identifies it with the comet read in Rome as an omen of Claudius's death.","Hou Hanshu 20; Ho 1962 no. 70; Ramsey 2007 no. 33",known
+66,Jan 31,uncertain,China,Guest star in the east,"Only in the commentary to Hou Hanshu 21, three weeks before Halley's comet was seen.","Ho 1962 no. 77",known
+101,Jan 12,comet,China,Gray vapor 3 zhang long at Tianyuan,"Hou Hanshu 21: a gray vapor rose north-east of Tianyuan, pointed at Jianshi and stayed ten days. Hasegawa lists it as a comet.","Hou Hanshu 21; Ho 1962 no. 87; Hasegawa 1980",known
+153,Nov-Dec,comet,Korea,Broom star in the east then the north-east,"Samguk sagi, Silla, 10th month of the 20th year of Ilseong.","Samguk sagi 1; Ho 1962 no. 102",known
+-216,,comet,Rome,Comet before Cannae,"Silius Italicus names a comet, the overthrower of kingdoms, among the signs before the battle of Cannae. The poem is late, and Ramsey marks the comet as uncertain.","Silius 8.636-637; Ramsey 2007 no. 9",known
+-104,Jul 19,comet,Greece,Comet seen during a solar eclipse,"Seneca quotes Posidonius: a comet appeared when the sun was eclipsed. Ramsey prefers the eclipse of 19 July 104 BCE and gives 8 May 73 BCE as the other choice.","Seneca, NQ 7.20.4; Ramsey 2007 no. 21",known
+-92,,meteor,Rome,A torch seen in the sky,"Obsequens 53. Ramsey lists it as a possible comet.","Obsequens 53; Ramsey 2007 no. 23",known
+117,Jan,comet,Rome,Comet that threatened Armenia and Parthia,"Juvenal mocks a gossip who is the first to see the comet that threatens the kings of Armenia and Parthia. Ramsey dates it to Trajan's Parthian war and the Chinese guest star of January 117.","Juvenal 6.407-408; Ramsey 2007 no. 40",known
+-464,,sky,Rome,Sky seen to burn with much fire,"Livy 3.5: after the victory of Quinctius over the Aequi the sky seemed to burn with much fire. Stothers lists it as an aurora.","Livy 3.5.14; Stothers 1979",known
+-459,,sky,Rome,Sky seen on fire,"Dionysius of Halicarnassus; Stothers lists it as an aurora.","Dionysius, Ant. Rom. 10.2.3; Stothers 1979",known
+-223,,sky,Rome,Sky burned and three moons seen,"Orosius and Zonaras report a burning sky and a sun seen at night in the year of the Gallic war. Stothers lists it as an aurora.","Orosius 4.13.12; Stothers 1979",known
+-162,,sky,Rome,Sky blazed with fire at Anagnia,"Obsequens 15: at Anagnia the sky blazed with fire at night.","Obsequens 15; Stothers 1979",known
+-102,,sky,Rome,Light by night in the camp in Gaul,"Obsequens 44: in Gaul a light gleamed at night in the camp; blood also rained by the Anio.","Obsequens 44; Stothers 1979",known
+-93,,sky,Rome,Sky split open with flames at Volsinii,"Obsequens 52: at daybreak flames burst from the sky, joined into a dark red glow, and the sky seemed to open with coils of flame.","Obsequens 52; Stothers 1979",known
+-63,,sky,Rome,Fiery javelin from the west,"Obsequens 61 and Cicero: in the year of Catiline's conspiracy a fiery javelin stretched across the sky from the west. Stothers lists it as an aurora; Ramsey lists it among objects that were not comets.","Obsequens 61; Cicero, Cat. 3.18; Ramsey 2007 app. 12a; Stothers 1979",known
