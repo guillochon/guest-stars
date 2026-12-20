@@ -617,6 +617,8 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Theophanes, Chronographia.*", "https://archive.org/details/theophanischrono01theo"),
     (r"Rodgers 1952", "https://ui.adsabs.harvard.edu/abs/1952JRASC..46..177R"),
     (r"Preiser-Kapeller 2022", "https://arxiv.org/abs/2206.10109"),
+    (r"Barrett 1978.*", "https://ui.adsabs.harvard.edu/abs/1978JRASC..72...81B"),
+    (r"Obsequens.*", "https://www.thelatinlibrary.com/obsequens.html"),
     (r"Silverman 1998", "https://spdf.gsfc.nasa.gov/pub/data/aaa_special-purpose-datasets/aaa_historical_aurora/cat_ancient_auroral_obs_666bce_1951/"),
     (r"Hayakawa et al\. 2019b", "https://doi.org/10.1007/s11207-019-1424-8"),
     (r"Halfond.*", "https://jemne.org/issues/15/halfond.php"),
