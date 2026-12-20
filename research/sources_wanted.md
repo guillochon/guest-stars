@@ -144,3 +144,16 @@ McDonough 2026 cites these editions; each would let us check the Nahua rows dire
 - **Yang, Park & Park 2005**, Icarus 175, 215, https://doi.org/10.1016/j.icarus.2004.10.007: Korean meteor
   showers; the arXiv copy's tables are unreadable.
 
+## Late Roman world
+
+- **Ramsey 2006**, "A descriptive catalogue of Greco-Roman comets from 500 B.C. to A.D. 400", Syllecta
+  Classica 17, 1–180, https://doi.org/10.1353/syl.2006.0004 (Project MUSE). The full catalog; the 2007
+  paper in papers/ is the summary. Its appendix of non-comets may hold the 193 and 208 items.
+- **Pingré 1783**, *Cométographie* vol. 1, pp. 294–313 (Gallica, Google Books): the primary sources behind
+  the "Roman comet listed by Pingré" rows of 190–455.
+- **Burgess 1993**, *The Chronicle of Hydatius* (Oxford), for standard numbering; **Croke 1995**,
+  *The Chronicle of Marcellinus* (Byzantina Australiensia 7); **Whitby & Whitby 1986**, *Theophylact
+  Simocatta* (Oxford).
+- **Kronk 1999**, *Cometography* vol. 1 (Cambridge), https://doi.org/10.1017/CBO9780511564338. Only volumes
+  5–6 are in papers/.
+
