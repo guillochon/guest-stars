@@ -713,6 +713,8 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Kataoka et al\. 2017", "https://doi.org/10.1002/2016SW001493"),
     (r"Greg 1860", "https://meteoritehistory.info/GREG/CAT1.HTM"),
     (r"Dall'Olmo 1978", "https://doi.org/10.1177/002182867800900204"),
+    (r"Dai Viet su ky toan thu.*", "https://zh.wikisource.org/wiki/大越史記全書"),
+    (r"Okazaki 2023", "https://www.sciengine.com/doi/pdf/E7822D776A8D440391168D2D91E83E4D"),
     (r"Silverman 1998", "https://spdf.gsfc.nasa.gov/pub/data/aaa_special-purpose-datasets/aaa_historical_aurora/cat_ancient_auroral_obs_666bce_1951/"),
     (r"Hayakawa et al\. 2019b", "https://doi.org/10.1007/s11207-019-1424-8"),
     (r"Halfond.*", "https://jemne.org/issues/15/halfond.php"),

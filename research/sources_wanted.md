@@ -169,3 +169,14 @@ McDonough 2026 cites these editions; each would let us check the Nahua rows dire
   the 1204 aurora.
 - **Saitō Kuniji 1999**, *Teika "Meigetsuki" no tenmon kiroku* (Keiyūsha), and **Saitō 1986**.
 
+## Vietnam
+
+- **Ho Peng Yoke 1964**, "Natural phenomena recorded in the Đại-Việt Sử-Ký Toàn-Thư", JAOS 84, 127–149,
+  https://www.jstor.org/stable/597101 (JSTOR login). The standard catalog; it would let the Toàn thư rows
+  become checked and fix their lunar dates, which are now approximate (lunar month n put at about month n+1).
+- **Okazaki & Yokoo 1983**, "Astronomical records (1040–1225) in … Việt Sử Lược", Journal of Oriental
+  Studies 21, 40–44 (Hong Kong; not online).
+- **Okazaki & Tanokura 2011**, in *Mapping the Oriental Sky* (ICOA-7), NAOJ, 77–81.
+- Not yet read: Việt sử lược and the Khâm định Việt sử thông giám cương mục; Venus records of 1644–1772 in
+  the Toàn thư.
+
