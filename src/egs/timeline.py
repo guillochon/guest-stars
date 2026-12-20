@@ -15,14 +15,14 @@ PAGE = r"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sky events before SN 185</title>
-<meta name="claude:search" content="A timeline of comets, guest stars, fireballs and other sky events recorded between 675 BCE and 185 CE in Chinese, Korean, Babylonian, Assyrian and Roman texts. Each event has an icon for its most likely type and sits in a lane for the culture that recorded it. Select an event to read the record and its source; filter the list by type.">
+<meta name="claude:search" content="A timeline of comets, guest stars, fireballs and other sky events recorded between 675 BCE and 185 CE in Chinese, Korean, Babylonian, Assyrian and Roman texts. Each event has an icon for its most likely type and appears in the lane of the culture that recorded it. Select an event to read the record and its source; filter the list by type.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+DW+Pica:ital@0;1&family=IM+Fell+DW+Pica+SC&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
 /* Layout: a plate from a printed annal. Four culture lanes on one scrolling time axis inside a
    double-ruled border; the register of records sits below as a ruled ledger.
    Type: Fell types (cut c. 1670) for display, Gentium Book for text, since it carries Akkadian diacritics.
-   Colour: laid paper and iron-gall ink; one pigment per culture (cinnabar, verdigris, lapis, Tyrian purple). */
+   Color: laid paper and iron-gall ink; one pigment per culture (cinnabar, verdigris, lapis, Tyrian purple). */
 :root {
   --paper: #e9e6da;
   --panel: #f2efe5;
@@ -150,7 +150,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
   <header>
     <div class="kicker">Annals of the sky, 675 BCE to 185 CE</div>
     <h1>Sky events <em>before</em> SN 185</h1>
-    <p class="lede">Comets, guest stars, fireballs and other sky events recorded between 675 BCE and 185 CE, from the texts searched in this project. Each icon marks the most likely type of the event. A line joins records of the same year in different cultures.</p>
+    <p class="lede">Comets, guest stars, fireballs and other sky events recorded between 675 BCE and 185 CE in the texts that we searched. Each icon marks the most likely type of the event, and its color and emblem mark the region that recorded it. A line joins records of the same year in different cultures.</p>
     <div class="legend" id="legend"></div>
   </header>
   <section class="frame chartrow"><div class="lanes" id="lanes" aria-hidden="true"></div><div class="scroll" id="scroll"><svg id="chart" role="group" aria-label="Timeline of events by culture"></svg></div></section>
@@ -159,7 +159,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <h2>Register of records</h2>
     <div class="filters" id="filters"></div>
     <div class="frame tablewrap"><table><thead><tr><th>Year</th><th></th><th>Event</th><th>Recorded in</th><th>Source</th></tr></thead><tbody id="rows"></tbody></table></div>
-    <p class="note">Types are judgements from the wording of each record: a tail or motion makes a comet, a fixed position without a tail makes a nova candidate. Korean dates follow the traditional reign years of the Samguk sagi, whose early entries are often copied from Chinese histories. The time axis is compressed before 250 BCE.</p>
+    <p class="note">We assigned each type from the wording of the record: we class an object with a tail or motion as a comet, and a fixed object without a tail as a nova candidate. Korean dates follow the traditional reign years of the Samguk sagi, and many of its early entries are copied from Chinese histories. The time axis is compressed before 250 BCE.</p>
   </section>
 </main>
 <script>
@@ -245,7 +245,7 @@ const detail = document.getElementById("detail");
 function select(i, fromChart) {
   const e = EVENTS[i];
   document.querySelectorAll("#chart .ev").forEach(g => g.classList.toggle("on", +g.dataset.i === i));
-  const pill = e.status === "lead" ? '<span class="pill lead">Lead, unconfirmed match</span>' : e.status === "unchecked" ? '<span class="pill unchecked">Not checked against a catalogue</span>' : "";
+  const pill = e.status === "lead" ? '<span class="pill lead">Lead, unconfirmed match</span>' : e.status === "unchecked" ? '<span class="pill unchecked">Not checked against a catalog</span>' : "";
   detail.innerHTML = `${icon(e.type)}<div><div class="when">${yr(e.year)}${e.when ? ", " + e.when : ""} · ${TYPES[e.type]} · ${e.cultures.join(" and ")}</div><h3></h3><p></p><div class="src"></div></div>`;
   detail.querySelector("h3").textContent = e.title;
   detail.querySelector("p").innerHTML = pill;
