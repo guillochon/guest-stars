@@ -9,6 +9,7 @@ import re
 from pathlib import Path
 
 from . import DATA, OUT
+from .grade import grade, overrides
 
 PAGE = r"""<!DOCTYPE html>
 <html lang="en">
@@ -119,6 +120,26 @@ svg.region { width: 20px; height: 20px; flex: none; }
 #chart text { font-family: var(--body); fill: var(--muted); font-size: 13px; }
 #chart .tick { font-family: var(--display); font-style: italic; font-size: 14px; fill: var(--ink); }
 #chart .ev { cursor: pointer; }
+#chart .ev.g-uncertain use { opacity: .45; }
+#chart .ev.g-story use { opacity: .3; filter: grayscale(1); }
+#chart .ev.g-confirmed .conf { fill: none; stroke: currentColor; stroke-width: 1.2; opacity: .55; }
+#chart .ev.below, #chart .join.below { display: none; }
+.trust { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; margin-top: 14px; font-size: 15px; font-style: italic; color: var(--muted); }
+.trust .trustlabel { font-family: var(--caps); font-style: normal; letter-spacing: .08em; font-size: 13px; color: var(--ink); margin-right: 2px; }
+.trust button { font: inherit; color: inherit; background: none; border: 0; border-bottom: 1px solid transparent; padding: 1px 0; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; }
+.trust button:hover { color: var(--ink); border-bottom-color: var(--rule); }
+.trust button[aria-pressed="true"] { color: var(--rubric); border-bottom-color: var(--rubric); }
+.trust button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.trust .sw { display: inline-block; width: 11px; height: 11px; border-radius: 50%; background: var(--ink); }
+.trust .sw.g-confirmed { box-shadow: 0 0 0 2px var(--panel), 0 0 0 3.2px var(--ink); }
+.trust .sw.g-uncertain { opacity: .45; }
+.trust .sw.g-story { opacity: .25; }
+.trust .trustnote { flex-basis: 100%; margin: 2px 0 0; font-size: 14px; max-width: 78ch; }
+.trust .trustnote b { font-weight: normal; color: var(--ink); }
+.trustline { margin-top: 10px; font-size: 15px; color: var(--muted); }
+.trustline b { font-family: var(--caps); font-weight: normal; letter-spacing: .06em; color: var(--ink); }
+#rows tr.g-uncertain td { opacity: .7; }
+#rows tr.g-story td { opacity: .5; }
 #chart .ev:focus { outline: none; }
 #chart .ev:focus-visible .hit, #chart .ev.on .hit { stroke: var(--accent); stroke-width: 1.5; fill: color-mix(in srgb, var(--accent) 13%, transparent); }
 #chart .hit { fill: transparent; stroke: transparent; }
@@ -219,6 +240,14 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <h1><em>Guest</em> stars</h1>
     <p class="lede">Comets, guest stars, fireballs and other sky events recorded between 687 BCE and 1900 in the texts and catalogs that we searched. Each icon marks the most likely type of the event, and its color marks the region that recorded it. Select a type in the list below to pick out its events on the timeline. A line joins records of the same year in different cultures, and dashed arcs join the returns of four periodic comets: Halley, Swift–Tuttle, Tempel–Tuttle and Pons–Brooks. The band of unrecorded events at the top holds the returns that no record matches, computed from each comet's orbit, and supernovae dated from their remnants; a dotted line ties each to any record close to its date. Select an event to read its record and to see the part of the sky that the record names.</p>
     <div class="legend" id="legend"></div>
+    <div class="trust" id="trust" role="group" aria-label="How far to trust a record">
+      <span class="trustlabel">Trust</span>
+      <button type="button" data-g="3" aria-pressed="true"><i class="sw g-story"></i>Everything, stories too</button>
+      <button type="button" data-g="2" aria-pressed="false"><i class="sw g-uncertain"></i>Uncertain and better</button>
+      <button type="button" data-g="1" aria-pressed="false"><i class="sw g-record"></i>Records and better</button>
+      <button type="button" data-g="0" aria-pressed="false"><i class="sw g-confirmed"></i>Confirmed only</button>
+      <p class="trustnote">Solid icons are observations: <b>confirmed</b> ones were seen by observers in more than one region or are tied to physical evidence, such as a remnant, a comet's orbit, a meteor stream or a meteorite; a <b>record</b> is a dated sighting in a contemporary text. Faded icons are <b>uncertain</b>: vague, second-hand or disputed. The faintest are <b>stories</b>: legends, portents told after the fact, and modern proposals that an image shows the event. Choose a level to hide everything below it.</p>
+    </div>
   </header>
   <section class="frame"><div class="chartrow"><div class="lanes" id="lanes" aria-hidden="true"></div><div class="scroll" id="scroll"><svg id="chart" role="group" aria-label="Timeline of events by culture"></svg></div></div><div class="scrubrow"><div class="scrublabel" aria-hidden="true">All years</div><div id="scrub" role="scrollbar" tabindex="0" aria-controls="scroll" aria-orientation="horizontal" aria-label="Years shown on the timeline"></div></div></section>
   <section class="frame" id="detail" aria-live="polite"></section>
@@ -349,7 +378,7 @@ marks.forEach(m => m.pts.forEach(p => {
     g.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); select(m.idx, true); } });
     chart.append(g); return;
   }
-  const g = el("g", {class: "ev", "data-t": m.e.type, tabindex: 0, role: "button", "data-i": m.idx, "aria-label": `${yr(m.e.year)}: ${m.e.title}`});
+  const g = el("g", {class: "ev g-" + m.e.grade, "data-t": m.e.type, tabindex: 0, role: "button", "data-i": m.idx, "aria-label": `${yr(m.e.year)}: ${m.e.title}`});
   g.append(el("circle", {class: "hit", cx: m.x, cy: p.y, r: 13}));
   if (m.e.status === "lead") {
     g.append(el("circle", {class: "leadring", cx: m.x, cy: p.y, r: 16}));
@@ -358,6 +387,7 @@ marks.forEach(m => m.pts.forEach(p => {
   const u = el("use", {href: `#i-${m.e.type}`, x: m.x - 10, y: p.y - 10, width: 20, height: 20});
   u.style.color = `var(--c-${tint(p.li, m.e)})`;
   g.append(u);
+  if (m.e.grade === "confirmed") { const c = el("circle", {class: "conf", cx: m.x, cy: p.y, r: 12.5}); c.style.color = `var(--c-${tint(p.li, m.e)})`; g.append(c); }
   if (m.e.sky.length) { g.append(el("circle", {class: "pos", cx: m.x + 9, cy: p.y - 9, r: 3.4})); g.append(el("circle", {class: "posdot", cx: m.x + 9, cy: p.y - 9, r: 1.1})); }
   const t = el("title"); t.textContent = `${yr(m.e.year)}: ${m.e.title}`; g.append(t);
   g.addEventListener("click", () => select(m.idx, true));
@@ -449,6 +479,7 @@ function select(i, fromChart) {
       : `Possibly the supernova that left the remnant ${a.label}, dated to ${a.pts[n].date} from the remnant. The dotted line joins this record to it.`); }
   detail.querySelector("h3").textContent = e.title;
   detail.querySelector("p").innerHTML = pill;
+  if (!e.computed) { const t = document.createElement("div"); t.className = "trustline"; t.innerHTML = `<b>${{confirmed: "Confirmed", record: "Record", uncertain: "Uncertain", story: "Story"}[e.grade]}.</b> `; t.append(e.why); detail.querySelector(".body").append(t); }
   detail.querySelector("p").append(e.detail);
   detail.querySelector(".src").append("Source: ", cites(e));
   if (!fromChart) {
@@ -517,12 +548,15 @@ function skyMap(e) {
 
 let filter = null;
 const rows = document.getElementById("rows");
+const RANK = {confirmed: 0, record: 1, uncertain: 2, story: 3};
+let trust = 3;
 function drawRows() {
   rows.innerHTML = "";
   EVENTS.forEach((e, i) => {
-    if (e.computed || (filter && e.type !== filter)) return;
+    if (e.computed || (filter && e.type !== filter) || RANK[e.grade] > trust) return;
     const tr = document.createElement("tr");
-    if (e.status === "lead") tr.className = "rowlead";
+    tr.classList.add("g-" + e.grade);
+    if (e.status === "lead") tr.classList.add("rowlead");
     tr.innerHTML = `<td class="y">${yr(e.year)}</td><td class="i">${icon(e.type)}</td><td></td><td></td><td></td>`;
     tr.children[2].textContent = e.title;
     e.cultures.forEach(c => { const s = document.createElement("span"); s.className = "culture"; s.innerHTML = region(isAmericas(c) ? "americas" : LANES[laneOf(c)][0]); s.append(c); tr.children[3].append(s); });
@@ -551,6 +585,15 @@ function setType(t) {
   drawRows();
 }
 document.querySelectorAll("#legend button").forEach(b => b.addEventListener("click", () => setType(filter === b.dataset.t ? null : b.dataset.t)));
+// The trust level hides every record graded below it, on the chart and in the register.
+function setTrust(level) {
+  trust = level;
+  document.querySelectorAll("#trust button").forEach(b => b.setAttribute("aria-pressed", +b.dataset.g === level));
+  chart.querySelectorAll(".ev[data-i]").forEach(g => { const e = EVENTS[+g.dataset.i]; g.classList.toggle("below", !e.computed && RANK[e.grade] > level); });
+  chart.querySelectorAll(".join").forEach(j => j.classList.toggle("below", RANK[EVENTS[+j.dataset.i].grade] > level));
+  drawRows();
+}
+document.querySelectorAll("#trust button").forEach(b => b.addEventListener("click", () => setTrust(+b.dataset.g)));
 drawRows();
 const leadI = EVENTS.findIndex(e => e.status === "lead");
 select(leadI < 0 ? 0 : leadI, true);
@@ -1176,12 +1219,14 @@ def cite(source: str) -> list[dict]:
 
 def build() -> Path:
     events = []
+    over = overrides(DATA / "grades.csv")
     with (DATA / "timeline.csv").open(encoding="utf-8") as f:
         for r in csv.DictReader(f):
             r["year"] = int(r["year"])
             r["cultures"] = r["cultures"].split("|")
             r["cites"] = cite(r["source"])
             r["sky"] = sky(r)
+            r["grade"], r["why"] = grade(r, over)
             events.append(r)
     events.sort(key=lambda r: r["year"])
     arcs = periodic(events)
