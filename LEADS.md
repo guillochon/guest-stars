@@ -308,3 +308,5 @@ cannot be traced back for centuries with any confidence, and they were faint.
   probably wrong. Violet vapors (紫氣) in Goryeosa 53 have not been checked against the Yau rows.
 - **Goryeosa dates with no matching cyclic day:** Venus 1096, 1183, 1325, 1355; comet of the 8th month of
   1337; red vapors in Sinjong 4 and Wonjong 1 (see the row details).
+- **Goryeosa 1090 violet vapor:** the record's day 乙丑 is not in the 1st month of 1090; the timeline's Feb 25
+  (from Yau) is not an 乙丑 day either. Check Yau's conversion.
