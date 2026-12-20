@@ -200,3 +200,12 @@ McDonough 2026 cites these editions; each would let us check the Nahua rows dire
   meteor storms in Korean, Japanese and Chinese histories.
 - **Hattori et al. 2021**, PASJ 73, 1367 (paywalled): the 1788 aurora at Mizuhara.
 
+## Late Byzantium
+
+- **Schreiner, P.**, *Die byzantinischen Kleinchroniken*, 3 vols. (CFHB XII, Vienna 1975–79): comets,
+  meteor showers and earthquakes in the short chronicles. Not free online.
+- **Philippides 1980**, *The Fall of the Byzantine Empire* (Sphrantzes, Chronicon Minus): would show whether
+  the 1454 comet is in the genuine text or only in the 16th-century Maius.
+- **Magoulias 1975**, *Doukas, Decline and Fall of Byzantium*: on archive.org; the 1402 comet chapter needs
+  checking.
+
