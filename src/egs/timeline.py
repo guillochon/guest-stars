@@ -711,6 +711,8 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Azuma kagami.*", "https://zh.wikisource.org/wiki/吾妻鏡"),
     (r"Yuasa 2012", "https://saigaku.repo.nii.ac.jp/records/379"),
     (r"Kataoka et al\. 2017", "https://doi.org/10.1002/2016SW001493"),
+    (r"Greg 1860", "https://meteoritehistory.info/GREG/CAT1.HTM"),
+    (r"Dall'Olmo 1978", "https://doi.org/10.1177/002182867800900204"),
     (r"Silverman 1998", "https://spdf.gsfc.nasa.gov/pub/data/aaa_special-purpose-datasets/aaa_historical_aurora/cat_ancient_auroral_obs_666bce_1951/"),
     (r"Hayakawa et al\. 2019b", "https://doi.org/10.1007/s11207-019-1424-8"),
     (r"Halfond.*", "https://jemne.org/issues/15/halfond.php"),

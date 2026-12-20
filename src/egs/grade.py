@@ -70,6 +70,8 @@ def grade(e: dict, over: dict) -> tuple[str, str]:
         return "confirmed", "Followed by astronomers whose positions fix an orbit or a light curve."
     if STORY.search(text) or STORY_SRC.search(e["source"]):
         return "story", "A legend, portent story, later tradition or proposed reading of an image, not a dated observation."
+    if e["source"].strip() in ("Greg 1860",):  # an old, uncritical compilation with no text of its own
+        return "uncertain", "Listed only in Greg's 1860 catalog of fireballs and meteorites, an uncritical compilation."
     if e["type"] == "uncertain" or VAGUE.search(text):
         return "uncertain", "The record is vague, second-hand or without text, or what was seen is disputed."
     return "record", "A dated observation in a contemporary record."
