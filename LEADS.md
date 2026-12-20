@@ -264,3 +264,19 @@ orbit begins with the 1366 return); Pons-Brooks from 1668, because JPL has no or
 1599. The returns of 1385 and 1457 that others have proposed for Pons-Brooks are not computed. We
 did not project the short-period comets (Encke, Biela, Faye, Brorsen and others): their orbits
 cannot be traced back for centuries with any confidence, and they were faint.
+
+## Gap-filling round, 2026-12-20: open questions
+
+- **Star of Antinous:** dated 130 on the timeline; Ramsey dates the star to 132. Check Ramsey's text.
+- **Ho 12 broom star:** on the timeline at 470 BCE; Hasegawa has 469 BCE.
+- **Comet at Lou, 77 CE:** the Qing editors of the Hou Hanshu put it in Jianchu 2, 12th month (about
+  January 78); Ho and the timeline have January 77.
+- **Shower of 15 BCE:** Mar 27 on the timeline, Mar 26 in Imoto & Hasegawa; probably the same night.
+- **Imoto & Hasegawa no. 114** ("566 BCE") is the Song stone fall of 645 BCE, folded into that row.
+- **Hasegawa no. 23** (626 BCE, Pingré via de Mailla) is likely the 687 BCE "stars fell like rain" moved by
+  one 60-year cycle; folded into the 687 BCE row.
+- **Possible duplicates left in place:** H483 (890) and the Anglo-Saxon Chronicle comet of 891; H612
+  (1096 Oct 7) and the comet of 1097 Oct 4; Rodgers's bare comets of 1029 and 1052 against Pingré's
+  1028/1031 and the Korean comet of 1053; the Byzantine aurora of 970 and the row for 971.
+- **Link's aurora of 934 Oct 14:** Dall'Olmo reads it as the Leonid shower of that night.
+- **Sunspots:** the 807 sunspot is filed as a sky glow; a sunspot type may be worth adding.
