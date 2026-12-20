@@ -113,7 +113,7 @@ svg.region { width: 20px; height: 20px; flex: none; }
 .chartrow { display: flex; }
 .lanes { flex: none; width: 124px; border-right: 1px solid var(--ink); position: relative; font-family: var(--caps); font-size: 14px; letter-spacing: .04em; color: var(--ink); }
 .lanes div { position: absolute; left: 12px; right: 6px; display: flex; gap: 8px; align-items: center; line-height: 1.15; }
-@media (max-width: 520px) { .lanes, .scrublabel { width: 92px; font-size: 12px; } }
+@media (max-width: 520px) { .lanes, .scrublabel { width: 44px; font-size: 11px; } .lanes div { left: 9px; } .lanes div span { display: none; } .scrublabel { font-size: 0; } }
 #chart { display: block; }
 #chart text { font-family: var(--body); fill: var(--muted); font-size: 13px; }
 #chart .tick { font-family: var(--display); font-style: italic; font-size: 14px; fill: var(--ink); }
@@ -169,7 +169,7 @@ svg.region { width: 20px; height: 20px; flex: none; }
 .filters button[aria-pressed="true"] { color: var(--rubric); border-bottom-color: var(--rubric); }
 .filters button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .filters button span { font-style: normal; font-size: 13px; }
-.tablewrap { max-height: 560px; overflow: auto; overscroll-behavior: contain; }
+.tablewrap { max-height: min(560px, 70vh); overflow: auto; overscroll-behavior: contain; }
 table { border-collapse: collapse; width: 100%; font-size: 16px; }
 th, td { text-align: left; padding: 7px 14px; border-bottom: 1px dotted var(--rule); vertical-align: top; }
 th { position: sticky; top: 0; background: var(--panel); z-index: 1; font-family: var(--caps); font-size: 14px; letter-spacing: .08em; color: var(--ink); font-weight: 400; border-bottom: 3px double var(--ink); padding-top: 10px; }
