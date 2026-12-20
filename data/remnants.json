@@ -474,5 +474,63 @@
       }
     ],
     "note": "The fastest knots give an explosion age of 1738 +/- 175 years as of about 2013; an earlier HST study gave 2054 +/- 584 years. No historical record is known."
+  },
+  {
+    "name": "G11.2-0.3",
+    "ra": 272.87,
+    "dec": -19.42,
+    "year": 114,
+    "year_lo": -386,
+    "year_hi": 614,
+    "method": "Chandra X-ray expansion of the shell, 2000-2013",
+    "record": {
+      "year": 386,
+      "description": "Guest star of 386 in Nandou (Sagittarius)",
+      "strength": "proposed"
+    },
+    "refs": [
+      {
+        "short": "Borkowski et al. 2016",
+        "full": "Borkowski, K. J., Reynolds, S. P., & Roberts, M. S. E. 2016, ApJ, 819, 160. G11.2-0.3: The Young Remnant of a Stripped-Envelope Supernova. doi:10.3847/0004-637X/819/2/160",
+        "url": "https://doi.org/10.3847/0004-637X/819/2/160"
+      }
+    ],
+    "note": "The shell expands 0.0277% a year, which gives an age of 1400 to 2400 years. Clark and Stephenson proposed it in 1977 as the remnant of the guest star of 386; Zhou et al. 2018 favor G7.7-3.7 for that star instead. Heavy dust in front of it would have dimmed the supernova."
+  },
+  {
+    "name": "N132D (LMC)",
+    "ra": 81.27,
+    "dec": -69.64,
+    "year": -750,
+    "year_lo": -1250,
+    "year_hi": -250,
+    "method": "Hubble proper motions of oxygen-rich ejecta knots over 16 years",
+    "record": null,
+    "refs": [
+      {
+        "short": "Banovetz et al. 2023",
+        "full": "Banovetz, J., Milisavljevic, D., Sravan, N., et al. 2023, ApJ, 948, 33. HST Proper Motion Measurements of Supernova Remnant N132D: Center of Expansion and Age. doi:10.3847/1538-4357/acb8b6",
+        "url": "https://doi.org/10.3847/1538-4357/acb8b6"
+      }
+    ],
+    "note": "The knots give an explosion age of 2770 +/- 500 years, in line with about 2500 years from 3D models of the ejecta. In the Large Magellanic Cloud, at declination -70, it was below the horizon for every literate culture of the time."
+  },
+  {
+    "name": "G292.0+1.8 (MSH 11-54)",
+    "ra": 171.15,
+    "dec": -59.27,
+    "year": -982,
+    "year_lo": -1042,
+    "year_hi": -922,
+    "method": "Optical proper motions of oxygen-rich ejecta knots over 21 years (CTIO, 1986-2008)",
+    "record": null,
+    "refs": [
+      {
+        "short": "Winkler et al. 2009",
+        "full": "Winkler, P. F., Twelker, K., Reith, C. N., & Long, K. S. 2009, ApJ, 692, 1489. Expanding Ejecta in the Oxygen-Rich Supernova Remnant G292.0+1.8: Direct Measurement through Proper Motions. doi:10.1088/0004-637X/692/2/1489",
+        "url": "https://doi.org/10.1088/0004-637X/692/2/1489"
+      }
+    ],
+    "note": "The knots expand from one point with a kinematic age of 2990 +/- 60 years as of 2008. At declination -59 it never rose far above the horizon for any people then keeping written records, and it is older than every record on this timeline."
   }
 ]

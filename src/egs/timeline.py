@@ -17,7 +17,7 @@ PAGE = r"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guest stars</title>
-<meta name="claude:search" content="A timeline of comets, guest stars, fireballs and other sky events recorded between 687 BCE and 185 CE in Chinese, Korean, Babylonian, Assyrian, Greek and Roman texts. Each event has an icon for its most likely type and appears in the lane of the culture that recorded it. Select an event to read the record and its source; filter the list by type.">
+<meta name="claude:search" content="A timeline of comets, guest stars, fireballs and other sky events recorded between 687 BCE and 1900 in the texts and catalogs of Asia, the Near East, Europe and the Americas. Each event has an icon for its most likely type and appears in the lane of the culture that recorded it. Select an event to read the record and its source; filter the list by type.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+DW+Pica:ital@0;1&family=IM+Fell+DW+Pica+SC&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
@@ -238,7 +238,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
   <header>
     <div class="kicker">Annals of the sky from 687 BCE to 1900</div>
     <h1><em>Guest</em> stars</h1>
-    <p class="lede">Comets, guest stars, fireballs and other sky events recorded between 687 BCE and 1900 in the texts and catalogs that we searched. Each icon marks the most likely type of the event, and its color marks the region that recorded it. Select a type in the list below to pick out its events on the timeline. A line joins records of the same year in different cultures, and dashed arcs join the returns of four periodic comets: Halley, Swift–Tuttle, Tempel–Tuttle and Pons–Brooks. The band of unrecorded events at the top holds the returns that no record matches, computed from each comet's orbit, and supernovae dated from their remnants; a dotted line ties each to any record close to its date. Select an event to read its record and to see the part of the sky that the record names.</p>
+    <p class="lede">Comets, guest stars, fireballs and other sky events recorded between 687 BCE and 1900 in the texts and catalogs that we searched. Each icon marks the most likely type of the event, and its color marks the region that recorded it. Select a type in the list below to pick out its events on the timeline. A line joins records of the same year in different cultures, and dashed arcs join the returns of four periodic comets: Halley, Swift–Tuttle, Tempel–Tuttle and Pons–Brooks. The band of unrecorded events at the top holds the returns that no record matches, computed from each comet's orbit, and supernovae dated from their remnants, two of which probably exploded before the first record here; a dotted line ties each to any record close to its date. Select an event to read its record and to see the part of the sky that the record names.</p>
     <div class="legend" id="legend"></div>
     <div class="trust" id="trust" role="group" aria-label="How far to trust a record">
       <span class="trustlabel">Trust</span>
@@ -284,7 +284,7 @@ const icon = (type, cls) => `<svg class="${cls || ""}" viewBox="0 0 24 24" aria-
 // time scale: 1 px per year before 250 BCE, 5.4 px per year after
 // The time axis: each 50-year block gets as many pixels a year as its busiest lane needs,
 // at least 1 before 250 BCE and 5.4 after.
-const Y0 = -700, Y1 = 1900, X0 = 30, BLK = 50;
+const Y0 = -1050, Y1 = 1900, X0 = 30, BLK = 50;
 const SCALE = [];
 for (let b = Y0; b < Y1; b += BLK) {
   const n = LANES.map(() => 0);
@@ -315,7 +315,7 @@ chart.append(el("line", {x1: 0, x2: W, y1: TOP + LANES.length * LH, y2: TOP + LA
 { const d = document.createElement("div"); d.className = "tracklabel"; d.style.top = (TRACK(0) - 10) + "px"; d.style.height = (TRACK(NTR - 1) - TRACK(0) + 20) + "px";
   d.innerHTML = `<svg class="region ghosticon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-comet"/></svg><span>Unrecorded events</span>`;
   document.getElementById("lanes").append(d); }
-for (let y = -700, lastX = -99; y <= Y1; y += 50) {
+for (let y = Math.ceil(Y0 / 50) * 50, lastX = -99; y <= Y1; y += 50) {
   if (y === 0) continue;
   const x = xOf(y);
   if (x - lastX < 70 || (y % 100 && xOf(y + 50) - x < 70)) continue;
@@ -405,7 +405,7 @@ function drawScrub() {
   const base = 30;
   s.append(el("line", {class: "base", x1: 0, x2: SW, y1: base, y2: base}));
   const x0 = xOf(0) * sk;
-  for (let y = -700, lastX = -99; y <= Y1; y += 50) {
+  for (let y = Math.ceil(Y0 / 50) * 50, lastX = -99; y <= Y1; y += 50) {
     if (y === 0) continue;
     const major = y % 100 === 0, x = xOf(y) * sk;
     s.append(el("line", {class: "tk" + (major ? "" : " minor"), x1: x, x2: x, y1: base, y2: base + (major ? 7 : 4)}));
@@ -1021,7 +1021,7 @@ def remnants(events: list[dict], first_track: int) -> list[dict]:
     out = []
     data = json.loads((DATA / "remnants.json").read_text(encoding="utf-8"))
     known = {x["record"]["year"] for x in data if x["record"] and x["record"]["strength"] == "identified"}
-    for k, r in enumerate(x for x in data if x["year_lo"] != x["year_hi"] and (x["year_hi"] is None or x["year_hi"] - x["year_lo"] <= 600)):
+    for k, r in enumerate(x for x in data if x["year_lo"] != x["year_hi"] and (x["year_hi"] is None or x["year_hi"] - x["year_lo"] <= 1000)):
         lo, hi = r["year_lo"], r["year_hi"]
         rng = f"after about {yr(lo)}" if hi is None else f"between {yr(lo)} and {yr(hi)}"
         near = []
