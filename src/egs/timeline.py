@@ -40,6 +40,7 @@ PAGE = r"""<!DOCTYPE html>
   --c-meso: #2e62b8;
   --c-rome: #772c84;
   --c-japan: #0b6f80;
+  --c-americas: #56690f;
   --display: "IM Fell DW Pica", "Gentium Book Plus", Georgia, serif;
   --caps: "IM Fell DW Pica SC", "IM Fell DW Pica", Georgia, serif;
   --body: "Gentium Book Plus", "Iowan Old Style", Georgia, serif;
@@ -49,14 +50,14 @@ PAGE = r"""<!DOCTYPE html>
     color-scheme: dark;
     --paper: #0b1716; --panel: #10211f; --ink: #e2e9da; --muted: #93a69c; --rule: #2c4641;
     --accent: #dcb15c; --rubric: #9fb8f5; --lead: #f0a15a;
-    --c-china: #ff8466; --c-korea: #5fd0a5; --c-meso: #86aaf7; --c-rome: #d79be3; --c-japan: #4fcfe4;
+    --c-china: #ff8466; --c-korea: #5fd0a5; --c-meso: #86aaf7; --c-rome: #d79be3; --c-japan: #4fcfe4; --c-americas: #bfd46a;
   }
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
   --paper: #0b1716; --panel: #10211f; --ink: #e2e9da; --muted: #93a69c; --rule: #2c4641;
   --accent: #dcb15c; --rubric: #9fb8f5; --lead: #f0a15a;
-  --c-china: #ff8466; --c-korea: #5fd0a5; --c-meso: #86aaf7; --c-rome: #d79be3; --c-japan: #4fcfe4;
+  --c-china: #ff8466; --c-korea: #5fd0a5; --c-meso: #86aaf7; --c-rome: #d79be3; --c-japan: #4fcfe4; --c-americas: #bfd46a;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
@@ -121,8 +122,12 @@ svg.region { width: 20px; height: 20px; flex: none; }
 #chart .ev:focus { outline: none; }
 #chart .ev:focus-visible .hit, #chart .ev.on .hit { stroke: var(--accent); stroke-width: 1.5; fill: color-mix(in srgb, var(--accent) 13%, transparent); }
 #chart .hit { fill: transparent; stroke: transparent; }
-#chart .arc { fill: none; stroke: var(--accent); stroke-width: 1.3; stroke-dasharray: 5 3; opacity: .7; transition: opacity .2s; }
-#chart .loose { stroke: var(--accent); stroke-width: 1.1; stroke-dasharray: 1 3; stroke-linecap: round; opacity: .8; }
+#chart .arc { fill: none; stroke: var(--accent); stroke-width: 1.3; stroke-dasharray: 5 3; opacity: .3; transition: opacity .2s; }
+#chart .loose { stroke: var(--accent); stroke-width: 1.1; stroke-dasharray: 1 3; stroke-linecap: round; opacity: .35; }
+#chart .join { opacity: .22; }
+#chart .join.hot, #chart .loose.hot { opacity: 1; }
+#chart .arclabel { opacity: .5; transition: opacity .2s; }
+#chart .arclabel.hot { opacity: 1; }
 #chart.focus .loose:not(.match) { opacity: .08; }
 #chart .span { stroke: var(--muted); stroke-width: 3; opacity: .22; stroke-linecap: round; }
 #chart .span.open { stroke-dasharray: 3 4; }
@@ -205,6 +210,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <symbol id="r-korea" viewBox="0 0 24 24"><path d="M4.5 21h15v-1.8h-15z" fill="currentColor"/><path d="M6.6 19.2C7.2 14.2 8.8 10.2 9.5 7h5c.7 3.2 2.3 7.2 2.9 12.2zM11 11.6h2v2.2h-2z" fill="currentColor" fill-rule="evenodd"/><path d="M8.8 3.2h6.4V7H8.8z" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
     <symbol id="r-rome" viewBox="0 0 24 24"><g id="r-rome-branch" fill="currentColor"><path d="M11 20.5C5 19 3.5 12 6.5 4.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><ellipse cx="6.4" cy="19.8" rx="2.1" ry=".95" transform="rotate(25 6.4 19.8)"/><ellipse cx="3.9" cy="15.4" rx="2.1" ry=".95" transform="rotate(-40 3.9 15.4)"/><ellipse cx="3.4" cy="10.6" rx="2.1" ry=".95" transform="rotate(-75 3.4 10.6)"/><ellipse cx="4.6" cy="6.4" rx="1.9" ry=".9" transform="rotate(-105 4.6 6.4)"/><ellipse cx="8" cy="16.2" rx="1.9" ry=".9" transform="rotate(-55 8 16.2)"/><ellipse cx="6.9" cy="11.7" rx="1.9" ry=".9" transform="rotate(-85 6.9 11.7)"/><ellipse cx="7.6" cy="7.4" rx="1.7" ry=".85" transform="rotate(-110 7.6 7.4)"/></g><use href="#r-rome-branch" transform="matrix(-1 0 0 1 24 0)"/></symbol>
     <symbol id="r-japan" viewBox="0 0 24 24"><path d="M2.3 4.2c3.1 1 6.2 1.4 9.7 1.4s6.6-.4 9.7-1.4v2.3c-3.1.9-6.2 1.2-9.7 1.2s-6.6-.3-9.7-1.2z" fill="currentColor"/><path d="M4 10h16v1.7H4zM11.2 7.6h1.6v2.4h-1.6z" fill="currentColor"/><path d="M6.6 7.4V21M17.4 7.4V21" fill="none" stroke="currentColor" stroke-width="1.9"/></symbol>
+    <symbol id="r-americas" viewBox="0 0 24 24"><path d="M12 12.2c.9 0 1.3-.8.9-1.5-.6-.9-2.1-.8-2.7.2-.8 1.4.2 3.1 1.8 3.3 2.2.3 3.8-1.7 3.4-3.8-.5-2.6-3.4-3.9-5.8-3-3 1.2-4 4.8-2.4 7.5 1.9 3.2 6.2 4 9.2 1.9 3.4-2.4 3.8-7.3 1.3-10.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M3.5 21h17" stroke="currentColor" stroke-width="1.5"/></symbol>
   </defs>
 </svg>
 <main>
@@ -228,8 +234,12 @@ const EVENTS = __DATA__;
 const SKY = __SKY__;
 const ARCS = __ARCS__;
 const TYPES = {comet:"Comet", nova:"Guest star (nova candidate)", supernova:"Supernova", meteor:"Meteor or fireball", sky:"Sky glow or dimming", planet:"Planet by day", uncertain:"Comet or nova, unclear"};
-const LANES = [["meso","Near East",["Assyria","Babylonia","Islamic world"]],["china","China",["China","Vietnam"]],["korea","Korea",["Korea"]],["japan","Japan",["Japan","Ryukyu"]],["rome","Greece, Rome and Europe",["Greece","Rome","Judea","Byzantium","Europe"]]];
-const laneOf = c => LANES.findIndex(l => l[2].includes(c));
+const LANES = [["meso","Near East",["Assyria","Babylonia","Islamic world","Syria","Armenia","Persia","Egypt"]],["china","China",["China","Vietnam"]],["korea","Korea",["Korea"]],["japan","Japan",["Japan","Ryukyu"]],["rome","Europe and the Americas",["Greece","Rome","Judea","Byzantium","Europe","Ireland","England","Francia","Rus"]]];
+// Any culture not listed (the peoples of the Americas) goes to the last lane, where its icons
+// keep a color and symbol of their own.
+const isAmericas = c => !LANES.some(l => l[2].includes(c));
+const tint = (li, e) => li === LANES.length - 1 && e.cultures.some(isAmericas) && !e.cultures.some(c => LANES[li][2].includes(c)) ? "americas" : LANES[li][0];
+const laneOf = c => { const i = LANES.findIndex(l => l[2].includes(c)); return i < 0 ? LANES.length - 1 : i; };
 const yr = y => y < 0 ? (-y) + " BCE" : y + " CE";
 const NS = "http://www.w3.org/2000/svg";
 const el = (n, a = {}, t) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); if (t != null) e.textContent = t; return e; };
@@ -301,7 +311,7 @@ EVENTS.forEach((e, idx) => {
   });
   marks.push({e, idx, x, pts});
 });
-marks.forEach(m => { if (m.pts.length > 1) chart.append(el("line", {class: "join", "data-t": m.e.type, x1: m.x, x2: m.x, y1: m.pts[0].y, y2: m.pts[m.pts.length - 1].y, stroke: "var(--muted)", "stroke-width": 1, opacity: .55})); });
+marks.forEach(m => { if (m.pts.length > 1) chart.append(el("line", {class: "join", "data-i": m.idx, "data-t": m.e.type, x1: m.x, x2: m.x, y1: m.pts[0].y, y2: m.pts[m.pts.length - 1].y, stroke: "var(--muted)", "stroke-width": 1})); });
 // arcs between returns of one object, bowed upward; the label gives the interval in years
 const arcsOf = {};
 ARCS.forEach((a, ai) => a.pts.slice(1).forEach((q, k) => {
@@ -315,7 +325,7 @@ ARCS.forEach((a, ai) => a.pts.slice(1).forEach((q, k) => {
   const path = el("path", {class: "arc", "data-t": "comet", "data-a": ai, d: `M${x1},${y1 - 11} C${x1 + dx * .3},${apex} ${x2 - dx * .3},${apex} ${x2},${y2 - 11}`});
   const t = el("title"); t.textContent = `${a.label}: ${yr(m1.e.year)} to ${yr(m2.e.year)}`; path.append(t);
   chart.append(path);
-  chart.append(el("text", {class: "arclabel", "data-t": "comet", x: (x1 + x2) / 2, y: .25 * (y1 + y2 - 22) / 2 + .75 * apex + 13, "text-anchor": "middle"}, `${m2.e.year - m1.e.year - (m1.e.year < 0 && m2.e.year > 0 ? 1 : 0)} yr`));
+  chart.append(el("text", {class: "arclabel", "data-a": ai, "data-t": "comet", x: (x1 + x2) / 2, y: .25 * (y1 + y2 - 22) / 2 + .75 * apex + 13, "text-anchor": "middle"}, `${m2.e.year - m1.e.year - (m1.e.year < 0 && m2.e.year > 0 ? 1 : 0)} yr`));
   [p.i, q.i].forEach(i => (arcsOf[i] = arcsOf[i] || new Set()).add(ai));
 }));
 // loose ties: a dotted line from a computed return to each record within a year of it
@@ -323,7 +333,7 @@ const looseOf = {};
 ARCS.forEach((a, ai) => a.pts.forEach((p, n) => p.loose.forEach(li => {
   looseOf[li] = {ai, n};
   const g = marks.find(m => m.idx === p.i), r = marks.find(m => m.idx === li);
-  r.pts.forEach(t => chart.append(el("line", {class: "loose", "data-t": "comet", x1: g.x, y1: g.pts[0].y + 7, x2: r.x, y2: t.y - 11})));
+  r.pts.forEach(t => chart.append(el("line", {class: "loose", "data-g": p.i, "data-r": li, "data-t": "comet", x1: g.x, y1: g.pts[0].y + 7, x2: r.x, y2: t.y - 11})));
 })));
 marks.forEach(m => { if (m.e.computed && m.e.lo != null) {
   const x1 = xOf(m.e.lo), x2 = m.e.hi == null ? Math.min(W - 4, xOf(m.e.lo) + 160) : xOf(m.e.hi), y = m.pts[0].y;
@@ -346,7 +356,7 @@ marks.forEach(m => m.pts.forEach(p => {
     if (p === m.pts[0]) g.append(el("text", {class: "leadlabel", x: m.x + 22, y: p.y - 12}, "possible match, 210 BCE"));
   }
   const u = el("use", {href: `#i-${m.e.type}`, x: m.x - 10, y: p.y - 10, width: 20, height: 20});
-  u.style.color = `var(--c-${LANES[p.li][0]})`;
+  u.style.color = `var(--c-${tint(p.li, m.e)})`;
   g.append(u);
   if (m.e.sky.length) { g.append(el("circle", {class: "pos", cx: m.x + 9, cy: p.y - 9, r: 3.4})); g.append(el("circle", {class: "posdot", cx: m.x + 9, cy: p.y - 9, r: 1.1})); }
   const t = el("title"); t.textContent = `${yr(m.e.year)}: ${m.e.title}`; g.append(t);
@@ -374,7 +384,7 @@ function drawScrub() {
   s.append(el("line", {class: "tk", x1: x0, x2: x0, y1: base - 4, y2: base + 9}));
   s.append(el("text", {class: "tl", x: x0 - 5, y: base + 19, "text-anchor": "end"}, "BCE"));
   s.append(el("text", {class: "tl", x: x0 + 5, y: base + 19}, "CE"));
-  marks.forEach(m => m.pts.forEach(p => p.li >= 0 && s.append(el("rect", {class: "dot", x: m.x * sk - 1.2, y: 5 + p.li * 6, width: 2.4, height: 3.6, fill: `var(--c-${LANES[p.li][0]})`}))));
+  marks.forEach(m => m.pts.forEach(p => p.li >= 0 && s.append(el("rect", {class: "dot", x: m.x * sk - 1.2, y: 3 + p.li * 4.4, width: 2.4, height: 3.2, fill: `var(--c-${tint(p.li, m.e)})`}))));
   winEl = el("g");
   winEl.append(el("rect", {class: "win", y: 1.5, height: base - 1.5}));
   winEl.append(el("line", {class: "winedge", y1: 1, y2: base}), el("line", {class: "winedge", y1: 1, y2: base}));
@@ -414,7 +424,7 @@ drawScrub();
 
 document.getElementById("legend").innerHTML =
   Object.keys(TYPES).map(t => `<button type="button" data-t="${t}" aria-pressed="false">${icon(t)}${TYPES[t]}</button>`).join("") +
-  LANES.map(l => `<span>${region(l[0])}${l[1]}</span>`).join("") +
+  LANES.map(l => `<span>${region(l[0])}${l[1] === "Europe and the Americas" ? "Europe" : l[1]}</span>`).join("") + `<span>${region("americas")}The Americas</span>` +
   `<span><svg class="ghosticon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-comet"/></svg>Computed return of a periodic comet, or a supernova dated from its remnant, with no record</span>` +
   `<span><svg viewBox="0 0 12 12" aria-hidden="true" style="width:13px;height:13px"><circle class="pos" cx="6" cy="6" r="4.6"/><circle class="posdot" cx="6" cy="6" r="1.5"/></svg>Place in the sky named; select for a map</span>`;
 
@@ -426,13 +436,15 @@ function select(i, fromChart) {
   detail.innerHTML = `${icon(e.type)}<div class="body"><div class="when">${yr(e.year)}${e.when ? ", " + e.when : ""} · ${e.computed ? (e.type === "supernova" ? "Supernova · dated from its remnant" : "Periodic comet · computed from its orbit") : TYPES[e.type] + " · " + e.cultures.join(" and ")}</div><h3></h3><p></p><div class="src"></div></div>`;
   detail.append(skyMap(e));
   const hot = arcsOf[i] || new Set();
-  chart.querySelectorAll(".arc").forEach(a => a.classList.toggle("hot", hot.has(+a.dataset.a)));
+  chart.querySelectorAll(".arc, .arclabel").forEach(a => a.classList.toggle("hot", hot.has(+a.dataset.a)));
+  chart.querySelectorAll(".join").forEach(j => j.classList.toggle("hot", +j.dataset.i === i));
+  chart.querySelectorAll(".loose").forEach(l => l.classList.toggle("hot", +l.dataset.g === i || +l.dataset.r === i));
   const note = text => { const r = document.createElement("div"); r.className = "returns"; r.textContent = text;
     detail.querySelector(".body").insertBefore(r, detail.querySelector(".src")); };
   hot.forEach(ai => { const a = ARCS[ai], n = a.pts.findIndex(p => p.i === i); if (a.kind !== "comet") return;
     note(`Return ${n + 1} of the ${a.pts.length} returns of ${a.label} between ${yr(EVENTS[a.pts[0].i].year)} and ${yr(EVENTS[a.pts[a.pts.length - 1].i].year)}; perihelion ${a.pts[n].date}. The dashed arcs join them.`); });
   if (looseOf[i]) { const {ai, n} = looseOf[i], a = ARCS[ai];
-    chart.querySelectorAll(".arc").forEach(x => x.classList.toggle("hot", +x.dataset.a === ai));
+    chart.querySelectorAll(".arc, .arclabel").forEach(x => x.classList.toggle("hot", +x.dataset.a === ai));
     note(a.kind === "comet" ? `Possibly ${a.label}: it passed perihelion on ${a.pts[n].date}, by the computed orbit. The dotted line joins this record to that return.`
       : `Possibly the supernova that left the remnant ${a.label}, dated to ${a.pts[n].date} from the remnant. The dotted line joins this record to it.`); }
   detail.querySelector("h3").textContent = e.title;
@@ -444,6 +456,14 @@ function select(i, fromChart) {
     if (g) sc.scrollTo({left: Math.max(0, xOf(e.year) - sc.clientWidth / 2), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
   }
 }
+
+// A click on the chart away from any event clears the selection.
+function deselect() {
+  chart.querySelectorAll(".ev.on").forEach(g => g.classList.remove("on"));
+  chart.querySelectorAll(".hot").forEach(x => x.classList.remove("hot"));
+  detail.innerHTML = '<p class="none">Select an event on the timeline, or a row of the register, to read its record and see where it was in the sky.</p>';
+}
+chart.addEventListener("click", ev => { if (!ev.target.closest(".ev")) deselect(); });
 
 // Sky map: equirectangular, right ascension increasing to the left as on the sky,
 // declination -60 to +90. One unit per degree.
@@ -505,7 +525,7 @@ function drawRows() {
     if (e.status === "lead") tr.className = "rowlead";
     tr.innerHTML = `<td class="y">${yr(e.year)}</td><td class="i">${icon(e.type)}</td><td></td><td></td><td></td>`;
     tr.children[2].textContent = e.title;
-    e.cultures.forEach(c => { const s = document.createElement("span"); s.className = "culture"; s.innerHTML = region(LANES[laneOf(c)][0]); s.append(c); tr.children[3].append(s); });
+    e.cultures.forEach(c => { const s = document.createElement("span"); s.className = "culture"; s.innerHTML = region(isAmericas(c) ? "americas" : LANES[laneOf(c)][0]); s.append(c); tr.children[3].append(s); });
     tr.children[4].append(cites(e));
     tr.addEventListener("click", () => { select(i, false); detail.scrollIntoView({block: "nearest"}); });
     rows.append(tr);
@@ -592,6 +612,21 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Duerbeck 1987\b.*", "https://doi.org/10.1007/BF00187826"),
     (r"de Vaucouleurs & Corwin 1985\b.*", "https://doi.org/10.1086/163374"),
     (r"Goldstein 1965", "https://doi.org/10.1086/109679"),
+    (r"Chamberlain 1984", "https://ui.adsabs.harvard.edu/abs/1984JHAS...15....1C"),
+    (r"Mooney 1898", "https://www.gutenberg.org/ebooks/46479"),
+    (r"Mallery 1886", "https://www.gutenberg.org/ebooks/54643"),
+    (r"Mallery 1893", "https://www.gutenberg.org/ebooks/54653"),
+    (r"Russell 1908", "https://archive.org/details/annualreportofbu26smithso"),
+    (r"Brandt & Williamson 1979", "https://ui.adsabs.harvard.edu/abs/1979JHAS...10....1B"),
+    (r"Barentine 2006", "https://ui.adsabs.harvard.edu/abs/2006AAS...208.0201B"),
+    (r"Khalisi 2020", "https://doi.org/10.48550/arXiv.2008.08982"),
+    (r"Ramos-Lara et al\. 2021", "https://doi.org/10.1016/j.asr.2021.05.001"),
+    (r"González-Esparza & Cuevas-Cardona 2018", "https://doi.org/10.1029/2017SW001789"),
+    (r"Moreno Cárdenas et al\. 2016", "https://doi.org/10.1016/j.asr.2015.08.026"),
+    (r"Silverman 2008", "https://doi.org/10.1016/j.jastp.2008.03.012"),
+    (r"Lockhart 1993", "https://enl.wired-humanities.org/FCBk12Ch01"),
+    (r"Garcilaso 16(09|17)", "https://archive.org/details/loscomentariosre03vega"),
+    (r"HAO n\.d\.", "https://www2.hao.ucar.edu/education/prehistoric-southwest/supernova-pictograph"),
     (r"Yau, Yeomans & Weissman 1994", "https://doi.org/10.1093/mnras/266.2.305"),
     (r"Marsden 1973", "https://doi.org/10.1086/111470"),
     (r"Sanguozhi (?P<n>\d+)(, \d+)*", KANRIPO + "/KR2a0012/blob/master/KR2a0012_{n:03d}.txt"),
