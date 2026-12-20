@@ -180,3 +180,13 @@ McDonough 2026 cites these editions; each would let us check the Nahua rows dire
 - Not yet read: Việt sử lược and the Khâm định Việt sử thông giám cương mục; Venus records of 1644–1772 in
   the Toàn thư.
 
+## Islamic world 1600–1900
+
+- **Ottoman chronicles** (Silahdar, Raşid, Şemdanizade) and the court astrologers' reports on the comets of
+  1664–1882: no online text or study found.
+- **Cook 1999**, JHA 30, 131–160, https://doi.org/10.1177/002182869903000202 (paywalled): survey of Muslim
+  comet and meteor records.
+- **Kennedy 1980**, Centaurus 24, 162–177 (paywalled): Junabadi's 1618 comets, used only as Kapoor quotes it.
+- **al-Jabarti**, *'Aja'ib al-athar*, English translation by Philipp & Perlmann 1994 (paywalled).
+- **Meteoritical Bulletin Database** returned HTTP 403 to automated requests.
+
