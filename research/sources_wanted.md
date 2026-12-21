@@ -12,6 +12,9 @@ matters, and where to get it.
   https://babel.hathitrust.org/cgi/pt?id=wu.89119127843
 - **Britton 1937**, *A Meteorological Chronology to A.D. 1450*, Geophysical Memoirs 70: possibly in the Met Office
   Digital Library, https://digital.nmla.metoffice.gov.uk
+- **Shipley 2025**, "Ancient Greek observations of T Coronae Borealis?", JHA 56, 482 (open access; Sage refused
+  our fetches): read only in abstract. Which English chronicle dates the 1217 eruption of T CrB, and to when; his
+  case for an eruption in the 160s BCE. https://doi.org/10.1177/00218286251369500
 - **Meteoritical Bulletin Database** write-ups: would confirm 14 Japanese falls that rest on a fan-made list
   (inseki-japan.blogspot.com). https://www.lpi.usra.edu/meteor/metbull.php
 
@@ -22,6 +25,9 @@ matters, and where to get it.
   https://doi.org/10.1353/syl.2006.0004
 - **Jun Yong Hoon 2020**, KJHS 42(1), 29 (Korean): which early Samguk sagi records copy Chinese ones.
   https://doi.org/10.36092/kjhs.2020.42.1.29 (may be free on KCI, kci.go.kr)
+- **Shylaja 2026**, "Astrolabes as records of previous eruptions of the recurrent nova T Coronae Borealis", JApA 47,
+  39: star dials that may show T CrB in eruption before 1641 and in the 18th century, near the projected eruptions
+  of about 1625 and 1706. https://doi.org/10.1007/s12036-026-10162-3
 - **Hattori et al. 2021**, PASJ 73, 1367: the 1788 aurora at Mizuhara. https://doi.org/10.1093/pasj/psab079
 
 ## Books (library, interlibrary loan or purchase)

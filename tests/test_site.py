@@ -31,3 +31,13 @@ def test_csv_matches_register():
     # The page takes its type names, lanes and regions from the same Python definitions.
     assert "const TYPES = " + json.dumps(TYPE_LABEL) + ";" in page
     assert "__" + "LANES__" not in page and "__" + "REGIONS__" not in page
+
+
+def test_tcrb_projection():
+    """T CrB's projected eruptions fill the 1217-1787 gap and reach back only while the uncertainty stays small."""
+    from egs.timeline import TCRB_MAX, tcrb_projection
+    p = tcrb_projection()
+    assert len(p) == 10 and all(0 < s <= TCRB_MAX for _, s in p)
+    gaps = [b - a for (a, _), (b, _) in zip(p, p[1:])]
+    assert all(80 < g < 82 for g in gaps if g < 100)  # one cycle apart, except across 1217
+    assert round(p[0][0]) == 894 and round(p[-1][0]) == 1706
