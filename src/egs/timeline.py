@@ -18,7 +18,7 @@ PAGE = r"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guest stars</title>
-<meta name="claude:search" content="A timeline of comets, guest stars, fireballs and other sky events recorded between 687 BCE and 1900 in the texts, catalogs and oral traditions of Asia, the Near East, India, Europe, the Americas and Oceania. Each event has an icon for its most likely type and appears in the lane of the culture that recorded it. Select an event to read the record and its source; filter the list by type.">
+<meta name="claude:search" content="A timeline of comets, guest stars, fireballs and other sky events recorded between 687 BCE and 1900 in the texts, catalogs and oral traditions of Asia, the Near East, India, Africa, Europe, the Americas and Oceania. Each event has an icon for its most likely type and appears in the lane of the culture that recorded it. Select an event to read the record and its source; filter the list by type.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+DW+Pica:ital@0;1&family=IM+Fell+DW+Pica+SC&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
@@ -128,6 +128,30 @@ svg.region { width: 20px; height: 20px; flex: none; }
 .lanetip li span { flex: 1; }
 .lanetip li i { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .lanetip p { font-size: 13px; font-style: italic; color: var(--muted); margin-top: 8px; border-top: 1px dotted var(--rule); padding-top: 5px; }
+/* Records per century: stacked columns, one color and icon per region, below the register. */
+.centframe { padding: 16px 18px 10px; }
+.centkey { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0 0 8px; padding: 0; list-style: none; font-size: 15px; }
+.centkey li { display: flex; align-items: center; gap: 6px; }
+.centkey .sw { width: 12px; height: 12px; border-radius: 2px; }
+.centkey svg.region { width: 17px; height: 17px; }
+#cent { display: block; width: 100%; height: 340px; overflow: visible; }
+#cent .grid { stroke: var(--rule); stroke-width: 1; stroke-dasharray: 2 3; }
+#cent .base { stroke: var(--ink); stroke-width: 1.2; }
+#cent text { font-family: var(--body); fill: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+#cent text.era { font-family: var(--caps); letter-spacing: .08em; fill: var(--ink); }
+#cent .col { cursor: default; }
+#cent .col .hit { fill: transparent; }
+#cent .col:hover .hit, #cent .col.on .hit { fill: color-mix(in srgb, var(--accent) 10%, transparent); }
+#cent .seg { stroke: var(--panel); stroke-width: 2; }
+.centtip td { padding: 0; }
+details.centtable { margin-top: 6px; font-size: 15px; }
+details.centtable summary { cursor: pointer; color: var(--muted); font-style: italic; }
+details.centtable table { margin-top: 8px; font-size: 14px; }
+details.centtable th, details.centtable td { padding: 4px 10px; text-align: right; font: inherit; font-size: 14px; color: var(--ink); font-style: normal; position: static; }
+details.centtable th { font-family: var(--caps); letter-spacing: .06em; border-bottom: 1px solid var(--ink); background: none; }
+details.centtable th:first-child, details.centtable td:first-child { text-align: left; }
+details.centtable tbody tr { cursor: default; }
+details.centtable tbody tr:hover td { background: none; }
 .scrubrow { display: flex; border-top: 3px double var(--ink); }
 .scrublabel { flex: none; width: 144px; border-right: 1px solid var(--ink); font-family: var(--caps); font-size: 13px; letter-spacing: .06em; color: var(--muted); display: flex; align-items: center; padding: 0 12px; line-height: 1.15; }
 #scrub { flex: 1; min-width: 0; height: 52px; cursor: grab; touch-action: none; position: relative; }
@@ -333,13 +357,19 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <div class="frame regframe"><div class="tablewrap" id="tablewrap"><table><thead><tr><th data-k="year" aria-sort="ascending"><button type="button">Year</button></th><th data-k="type" aria-sort="none"><button type="button" aria-label="Type">Type</button></th><th data-k="title" aria-sort="none"><button type="button">Event</button></th><th data-k="cultures" aria-sort="none"><button type="button">Recorded in</button></th><th data-k="source" aria-sort="none"><button type="button">Source</button></th></tr></thead><tbody id="rows"></tbody></table></div><div class="vbar" id="vbar" aria-hidden="true"><div class="thumb"></div></div></div>
     <p class="note">We assigned each type from the wording of the record: we class an object with a tail or motion as a comet, and a fixed object without a tail as a nova candidate. Korean dates follow the traditional reign years of the Samguk sagi, and many of its early entries are copied from Chinese histories. The time axis stretches where records crowd together, so a span of fifty years takes more room in a busy century than in a quiet one. After 1700 the comets are those that Hasegawa lists as seen by eye, most of them found with telescopes.</p>
   </section>
+  <section style="display:flex;flex-direction:column;gap:12px">
+    <h2>Records by century</h2>
+    <div class="frame centframe"><ul class="centkey" id="centkey"></ul><svg id="cent" role="img" aria-label="Stacked columns of records per century from the seventh century BCE to the nineteenth century CE, by region"></svg>
+    <details class="centtable"><summary>The counts as a table</summary><div id="centtable"></div></details></div>
+    <p class="note">Each column counts the records of one century, split by the region that made them; a record seen in two regions counts in both, so a column can stand taller than its number of events. Computed comet returns and supernova remnants are left out. The counts follow what survives and what we have read, not how often the sky changed: the peak in the 1500s comes chiefly from the annals of the Joseon court in Korea, and the drop after 1700 from our use of naked-eye comets only.</p>
+  </section>
 </main>
 <script>
 const EVENTS = __DATA__;
 const SKY = __SKY__;
 const ARCS = __ARCS__;
 const TYPES = {comet:"Comet", nova:"Guest star (nova candidate)", supernova:"Supernova", meteor:"Meteor or fireball", sky:"Sky glow or dimming", planet:"Planet by day", uncertain:"Comet or nova, unclear"};
-const LANES = [["meso","Near East and India",["Assyria","Babylonia","Islamic world","Syria","Armenia","Persia","Egypt","India"]],["china","China",["China","Vietnam"]],["korea","Korea",["Korea"]],["japan","Japan",["Japan","Ryukyu"]],["rome","Europe, Americas & Oceania",["Greece","Rome","Judea","Byzantium","Europe","Ireland","England","Francia","Rus"]]];
+const LANES = [["meso","Near East, Africa & India",["Assyria","Babylonia","Islamic world","Syria","Armenia","Persia","Egypt","West Africa","India"]],["china","China & Southeast Asia",["China","Vietnam","Burma"]],["korea","Korea",["Korea"]],["japan","Japan",["Japan","Ryukyu"]],["rome","Europe, Americas & Oceania",["Greece","Rome","Judea","Byzantium","Europe","Ireland","England","Francia","Rus"]]];
 // Any culture not listed (the peoples of the Americas, and of Australia and New Zealand)
 // goes to the last lane, where its icons keep a color and symbol of their own.
 const OCEANIA = ["Aboriginal Australia", "Boorong", "Ngarrindjeri", "Bindal", "Māori"];
@@ -783,6 +813,72 @@ document.getElementById("plate").addEventListener("click", () => {
 });
 document.getElementById("scroll").scrollLeft = Math.max(0, xOf(-250) - 40);
 addEventListener("claude:export", e => e.detail.setRows("#rows", EVENTS.filter(v => !v.computed).map(v => ({Year: yr(v.year), When: v.when, Type: TYPES[v.type], Event: v.title, "Common name": v.name, "Recorded in": v.cultures.join(", "), Detail: v.detail, Source: v.source, Status: v.status}))));
+
+// Records per century, stacked by region. The stack order keeps neighbouring colors apart.
+{
+  const KINDS = [["japan", "Japan"], ["china", "China and Southeast Asia"], ["korea", "Korea"], ["rome", "Europe"], ["americas", "The Americas"], ["meso", "Near East, Africa and India"], ["oceania", "Oceania"]];
+  const cent = y => y < 0 ? -(Math.floor((-y - 1) / 100) + 1) : Math.floor((y - 1) / 100) + 1;
+  const name = c => { const n = Math.abs(c), s = n % 100 > 10 && n % 100 < 14 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th"; return `${n}${s} century ${c < 0 ? "BCE" : "CE"}`; };
+  const span = c => c < 0 ? `${-c * 100}–${-c * 100 - 99} BCE` : `${c * 100 - 99}–${c * 100} CE`;
+  const recs = EVENTS.filter(e => !e.computed);
+  const lo = Math.min(...recs.map(e => cent(e.year))), hi = Math.max(...recs.map(e => cent(e.year)));
+  const C = []; for (let c = lo; c <= hi; c++) if (c) C.push(c);
+  const data = C.map(c => { const n = {}, ev = recs.filter(e => cent(e.year) === c);
+    KINDS.forEach(([k]) => n[k] = 0);
+    ev.forEach(e => new Set(e.cultures.map(kindOf)).forEach(k => n[k]++));
+    return {c, n, events: ev.length, total: KINDS.reduce((a, [k]) => a + n[k], 0)}; });
+  document.getElementById("centkey").innerHTML = KINDS.slice().reverse().map(([k, l]) => `<li><span class="sw" style="background:var(--c-${k})"></span>${region(k)}${l}</li>`).join("");
+  const tb = KINDS.slice().reverse();
+  document.getElementById("centtable").innerHTML = `<table><thead><tr><th>Century</th>${tb.map(([, l]) => `<th>${l}</th>`).join("")}<th>Records</th></tr></thead><tbody>${data.map(d => `<tr><td>${name(d.c)}</td>${tb.map(([k]) => `<td>${d.n[k] || "–"}</td>`).join("")}<td>${d.events}</td></tr>`).join("")}</tbody></table>`;
+  const svg = document.getElementById("cent"), tip = document.createElement("div");
+  tip.className = "lanetip centtip"; tip.hidden = true; document.body.append(tip);
+  const max = Math.max(...data.map(d => d.total)), step = max > 400 ? 100 : 50, top = Math.ceil(max / step) * step;
+  let on = null;
+  const draw = () => {
+    svg.replaceChildren();
+    const W = svg.clientWidth, H = 340, L = 42, R = 6, T = 10, B = 54, ph = H - T - B, band = (W - L - R) / data.length, bw = Math.min(24, band * .66);
+    svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+    const y = v => T + ph - v / top * ph;
+    for (let v = 0; v <= top; v += step) {
+      if (v) svg.append(el("line", {class: "grid", x1: L, x2: W - R, y1: y(v), y2: y(v)}));
+      svg.append(el("text", {x: L - 8, y: y(v) + 4, "text-anchor": "end"}, v));
+    }
+    data.forEach((d, i) => {
+      const cx = L + band * (i + .5), g = el("g", {class: "col"});
+      g.append(el("rect", {class: "hit", x: L + band * i, y: T, width: band, height: ph}));
+      let base = 0; const segs = KINDS.filter(([k]) => d.n[k]);
+      segs.forEach(([k], j) => {
+        const v = d.n[k], y0 = y(base), y1 = y(base + v), last = j === segs.length - 1, h = y0 - y1, r = last ? Math.min(4, h, bw / 2) : 0;
+        const x = cx - bw / 2;
+        const path = `M${x},${y0}V${y1 + r}${r ? `Q${x},${y1} ${x + r},${y1}` : ""}H${x + bw - r}${r ? `Q${x + bw},${y1} ${x + bw},${y1 + r}` : ""}V${y0}Z`;
+        const p = el("path", {class: "seg", d: path}); p.style.fill = `var(--c-${k})`; g.append(p); base += v;
+      });
+      svg.append(g);
+      svg.append(el("text", {x: cx, y: T + ph + 18, "text-anchor": "middle"}, Math.abs(d.c)));
+      g.addEventListener("mouseenter", ev => show(g, d)); g.addEventListener("mouseleave", hide);
+      g.addEventListener("click", ev => { ev.stopPropagation(); on === g ? hide() : show(g, d); });
+    });
+    svg.append(el("line", {class: "base", x1: L, x2: W - R, y1: T + ph, y2: T + ph}));
+    const iCE = data.findIndex(d => d.c > 0);
+    if (iCE > 0) {
+      svg.append(el("text", {class: "era", x: L + band * iCE / 2, y: H - 8, "text-anchor": "middle"}, "Centuries BCE"));
+      svg.append(el("text", {class: "era", x: L + band * (iCE + (data.length - iCE) / 2), y: H - 8, "text-anchor": "middle"}, "Centuries CE"));
+      svg.append(el("line", {class: "grid", x1: L + band * iCE, x2: L + band * iCE, y1: T, y2: H - 22}));
+    }
+  };
+  const show = (g, d) => {
+    if (on) on.classList.remove("on"); on = g; g.classList.add("on");
+    tip.innerHTML = `<div class="tiphead">${name(d.c)}</div><ul style="columns:1">${KINDS.slice().reverse().filter(([k]) => d.n[k]).map(([k, l]) => `<li>${region(k)}<span>${l}</span><i>${d.n[k].toLocaleString("en")}</i></li>`).join("")}</ul><p>${d.events.toLocaleString("en")} records, ${span(d.c)}</p>`;
+    tip.hidden = false;
+    const r = g.getBoundingClientRect(), t = tip.getBoundingClientRect();
+    const left = r.right + 12 + t.width < innerWidth - 8 ? r.right + 12 : r.left - t.width - 12;
+    tip.style.left = Math.max(8, left) + "px";
+    tip.style.top = Math.max(8, Math.min(innerHeight - t.height - 8, r.top + r.height / 2 - t.height / 2)) + "px";
+  };
+  const hide = () => { if (on) on.classList.remove("on"); on = null; tip.hidden = true; };
+  addEventListener("scroll", hide, {passive: true}); document.addEventListener("click", hide);
+  draw(); new ResizeObserver(() => { hide(); draw(); }).observe(svg);
+}
 </script>
 </body>
 </html>

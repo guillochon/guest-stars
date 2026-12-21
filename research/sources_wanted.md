@@ -106,24 +106,27 @@ A search on 2026-12-21 for sources from regions with few or no records. Read and
 2010, Hamacher & Norris 2011 and Hamacher 2014 (Aboriginal Australia), Orchiston & Drummond 2019 (Māori), and
 Al-Trabulsy 1993 (Arabic chronicles). Kapoor 2016 was already in use. What is left:
 
-### Free, not yet read
+### Free works read on 2026-12-21
 
-- **Dutt 1898**, *Kings of Káshmíra*, vol. 3, the Rajatarangini continuations of Jonaraja, Srivara, Prajyabhatta
-  and Suka (public domain, on archive.org). It would check Kak's three comets, and the years 1150–1586 could hold
-  more sky omens.
-- **Stein 1900**, *Kalhaṇa's Rājataraṅgiṇī* (public domain): Kashmir to 1150, not searched for sky events.
-- **Elliot & Dowson 1867–1877**, *The History of India as Told by Its Own Historians*, and **Beveridge's
-  *Akbarnama***: Kapoor finds only the comets of 1577 and 1618 in Mughal writing, but these also record fireballs
-  and eclipses.
-- **Best 1922**, *The Astronomical Knowledge of the Maori* (Dominion Museum Monograph 3; public domain): Māori names
-  for comets and meteors. We use it only through Orchiston & Drummond 2019.
-- **Houdas 1900**, *Tarikh es-Soudan*, and **Houdas & Delafosse 1913**, *Tarikh el-fettach* (French, public domain):
-  the Timbuktu chronicles. No study of their sky records turned up.
-- **Pe Maung Tin & Luce 1923**, *The Glass Palace Chronicle of the Kings of Burma* (public domain): not searched. No
-  study of comets in the Burmese, Thai or Javanese chronicles was found. Gislén's 2019 papers cover only how those
-  calendars were calculated.
-- **Brinton 1885**, *The Annals of the Cakchiquels*, and **Roys 1933**, *The Book of Chilam Balam of Chumayel*
-  (public domain): no comet entry is known in either.
+All ten were read in open copies, and what they hold is now in the data:
+
+- **Dutt 1898** (Kashmir to 1586): Kak's comets of 1468, 1531 and 1533 check out (the last two are Suka's, not
+  Prajyabhatta's). Added the 1471/72 comet, a fireball of 1484, the falling stars of 1533, and a red sky of about 1574.
+- **Stein 1900** (Kalhana): only an undated mention of comets under Jayasimha (1128–1149).
+- **Elliot & Dowson** and the **Akbarnama**: falling stars near Lahore in July 1592, a comet in 1596, and later
+  Persian retellings of the comets of 941, 1006 and 1618. The *Tuzuk* holds nothing beyond the 1618 comets and the
+  1621 meteorite.
+- **Best 1922**: a daylight fireball at Ōtaki in 1834; the rest is undated lore.
+- **Houdas 1900** (*Tarikh es-Soudan*): one comet, at Timbuktu in September 1618.
+- **Glass Palace Chronicle**: three Pagan-era omens (1044, 1211, 1235). The earlier ones are legendary and were left out.
+- **Brinton 1885** and **Roys 1933**: no sky records. Brinton prints only half of the Kaqchikel annals.
+
+### Free, still to get
+
+- **Houdas & Delafosse 1913**, *Tarikh el-fettach* (French): no open copy reachable; Gallica and HathiTrust refuse
+  automated access. The archive.org item has the Arabic text only.
+- **Recinos & Goetz 1953**, *The Annals of the Cakchiquels*: the full text, with entries to about 1604 that Brinton
+  left out (in copyright).
 
 ### Paywalled, in print, or not traced
 
