@@ -249,8 +249,6 @@ Hasegawa alone and say only that.
   is the 1862 return; the 1806 Biela row is the 1805 return.
 
 **Open questions:**
-- H793: the "star like a lamp" that Ho and Hasegawa date 1404 Nov 14 is the guest star that Yau
-  quotes from the Ming shilu under 1408 Oct 24. We keep 1404.
 - H773 (1382): Hasegawa's Aug 19 against the Korean record's Sep 19.
 - Yau App. V no. 791: settled in the third fact-check; Shunzhi 5, 12th month, 30th day is about Feb 10, 1649.
 - 1881 V: settled; Hasegawa's bright August comet is Schaeberle's, 1881 IV, and the row now says so.
@@ -267,10 +265,9 @@ cannot be traced back for centuries with any confidence, and they were faint.
 
 ## Gap-filling round, 2026-12-20: open questions
 
-- **Star of Antinous:** dated 130 on the timeline; Ramsey dates the star to 132. Check Ramsey's text.
+- **Star of Antinous:** dated 130 on the timeline, the year Antinous died; Ramsey 2007 (no. 41) gives "132?",
+  from the guest star at Qianniu, near Antinous' stars. Kept at 130.
 - **Ho 12 broom star:** on the timeline at 470 BCE; Hasegawa has 469 BCE.
-- **Comet at Lou, 77 CE:** the Qing editors of the Hou Hanshu put it in Jianchu 2, 12th month (about
-  January 78); Ho and the timeline have January 77.
 - **Shower of 15 BCE:** Mar 27 on the timeline, Mar 26 in Imoto & Hasegawa; probably the same night.
 - **Imoto & Hasegawa no. 114** ("566 BCE") is the Song stone fall of 645 BCE, folded into that row.
 - **Hasegawa no. 23** (626 BCE, Pingré via de Mailla) is likely the 687 BCE "stars fell like rain" moved by
@@ -288,14 +285,12 @@ cannot be traced back for centuries with any confidence, and they were faint.
 - **Cook 36:** Cook files it under AH 318; al-Kamil has AH 317 (about 2 Jan 930). Kept at 929.
 - **Hayakawa et al. 2017 (Japan) no. A13:** they date it 885 Aug 14; the cyclic day with the leap 3rd
   month of 885 gives Sep 12, which the timeline uses.
-- **Comet of 868 (Hasegawa 471):** the Sandai jitsuroku first reports it on 867 Dec 22.
 - **Yau App. V no. 98** is labelled Japan but cites the Jiu Wudaishi, a Chinese history.
 - **Liaoshi 3, "stars fell like rain in the south-west"**, 9th month, probably 936: not yet on the
   timeline; year unchecked.
 - **Southern Song daytime meteors:** the Songshi has about 15 bare "a star fell by day" entries 1161–1243;
   only 1158 is a row.
-- **Pingré check (gap2_pingre):** the 1531 Sep 8 "Comet in Italy" is Fracastoro's report, which Pingré
-  takes for Halley's comet with "September" a slip for August, so the row is probably a duplicate.
+- **Pingré check (gap2_pingre):** the 1531 Sep 8 "Comet in Italy" is now part of the Halley row.
   Hasegawa's "Pingré adds a record" for 1592 is the Chinese comet from Couplet, not a European record.
   Hasegawa no. 569 (1028, Russia) is not in Pingré. Pingré doubts the second 1472 comet in Aries, and
   reads 1352, 1353, 1403, 1408, 1508, 1555 and the 1566 Turin sighting as probably Venus, meteors or
@@ -315,7 +310,8 @@ cannot be traced back for centuries with any confidence, and they were faint.
 
 Full notes, row by row, are in research/factcheck_2026-12-20c.md. Doubts left open:
 - **Hydatius numbering:** two rows of the 450s both cite "Hydatius 151"; Burgess 1993 would settle it.
-- **706 shower:** the detail dates it to Seleucid 1019 (708 CE); Cook 1999 no. 4 would settle it.
+- **706 shower:** the detail dates it to Seleucid 1019 (708 CE); Cook 1999 no. 4
+  has AH 87, 16 July 706, so the two still disagree.
 - **193 CE:** Dio's three stars around the sun are dated March in one row and April-May in another.
 - **254 CE white vapor near Nandou** appears twice, as a comet and as an aurora.
 - **899:** Dall'Olmo cites the Annales Xantenses, which end in 873.
@@ -323,7 +319,6 @@ Full notes, row by row, are in research/factcheck_2026-12-20c.md. Doubts left op
 - **1105 (was 1107-1108):** Goryeosa "12th year" of Sukjong is impossible; the cyclic days fit 1105. Check a
   second edition.
 - **1117 Dec 16 aurora:** "a lunar eclipse confirms the date" is unchecked; full moon was about Dec 10-11.
-- **1178 shower:** Goryeosa has Sep 17; the row keeps Oct 11 from an unchecked source.
 - **1184:** the "sign in the sun on May 1" may be the solar eclipse of May 1, 1185.
 - **1202 Russian aurora:** Link's Feb 16 against the chronicle year 6711 (1203-1204).
 - **1263, 1377:** Hijri weekday and date disagree by one or two days.
@@ -334,7 +329,20 @@ Full notes, row by row, are in research/factcheck_2026-12-20c.md. Doubts left op
 - **1580 comet:** Pskov year 7088 ended in Aug 1580; the October comet falls in 7089.
 - **1594 Greek light:** Aug 4 is probably Julian (Aug 14 Gregorian), which fits the Perseids better.
 - **1629, 1635, 1651, 1687 Chinese aurorae:** Yau's reign dates and Western dates disagree (see the notes).
-- **Novae 1360-1500** and **Cook 1999** rows: not checked against the scans of Stephenson & Green 2009
-  and Cook 1999, which have no text layer.
+- **Cook 1999** rows: not checked against the scan of Cook 1999.
 - **Lead:** Jinshu 8 has the sky splitting open with a sound like thunder in the 8th month of Shengping 5
   (361 CE); not yet a row.
+
+## Critical-literature pass, 2026-12-21: open questions
+
+Dates, positions and kinds were checked against Stephenson & Green 2009 and the papers of Neuhäuser and
+others (2015-2025); eight misdated copies were folded into the records they repeat.
+
+- **Moon and planets:** the guest stars near the Moon of 1399 Jan 5 and 1527 Apr 5 stood beside Saturn and
+  Jupiter by our own calculation. No published study says so yet. No planet fits 642 or 1356.
+- **304 guest star "guarding" Bi:** Jupiter was about 4 degrees from Bi that month, and "guard" is also used of
+  planets near a stationary point. Not enough to change the row.
+- **1437:** Shara et al. 2017 tie the nova to a binary beside the nebula HaTr 5; Guerrero et al. 2025 find that
+  the nebula is unrelated. Whether the binary is still the right one is open.
+- **1645 "large star in Yugui"** (Korea): Neuhäuser et al. 2025 reject the link with AT Cancri and read it as
+  Mars. Not a row.

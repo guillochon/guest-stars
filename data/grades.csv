@@ -126,7 +126,7 @@ year,title,grade,reason
 840,Battle lines on two nights,uncertain,Battle lines in the sky with no further detail; a possible aurora but what was seen is unclear.
 844,Comet said to be seen by Albumasar,uncertain,Pingré found nothing in Albumasar; the year comes from Licetus centuries later and the Arabic text is undated.
 855,Long star,record,Only Pingré's listing supports the European side; the single strongest report is a dated chronicle entry.
-868,Broom star,record,The European side is not described; the Japanese chronicle entry is a dated observation.
+867,Broom star west of Ziwei,record,The European side is not described; the Japanese chronicle entry is a dated observation.
 868,Broom star at Lou and Wei,record,Only Pingré's listing supports the European side; the single strongest report is a dated chronicle entry.
 869,Broom star at Daling pointing north-east,record,Only Pingré's listing supports the European side; the single strongest report is a dated chronicle entry.
 874,Very big stones fell,uncertain,"Big stones in an annal with an uncertain date; no stone recovered, and hail is possible."
@@ -162,7 +162,6 @@ year,title,grade,reason
 1005,Guest star with rays beside Ziwei,record,Only Pingré's listing supports the European side; the single strongest report is a dated chronicle entry.
 1006,Supernova of 1006,confirmed,"Remnant SN 1006 and records across Asia, the Islamic world and Europe; the merged rock-art proposal is only a story."
 1010,Comet reported in Europe,record,The Annalista Saxo and the Annals of Quedlinburg record comets this year.
-1012,Comet in the south reported in Europe,record,Hepidannus of St. Gall describes a new star of extraordinary brightness under 1012; a contemporary account.
 1017,Comet reported in Europe,record,Sigebert of Gembloux and other chroniclers report a beam-like comet seen for four months.
 1019,Broom star in Tianshi,record,Only Pingré's listing supports the European side; the single strongest report is a dated chronicle entry.
 1023,Comet in Leo reported in France,record,"Ademar of Chabannes, a contemporary, describes it in Leo all autumn, though in a fanciful way."
@@ -359,7 +358,6 @@ year,title,grade,reason
 1892,Comet Holmes,confirmed,"A periodic comet with a known orbit, observed telescopically."
 1892,Nova Aurigae 1892,confirmed,The star was followed by astronomers and is still identified today.
 1895,Comet Encke,confirmed,"A computed return of the periodic comet Encke, observed telescopically."
-1531,Comet in Italy,uncertain,"Fracastoro's report; Pingré reads its September as a slip for August, making it Halley's comet of 1531."
 1421,Stones fell from a fiery cloud at Novgorod,uncertain,"Stones fell with rain and hail; Vyssotsky reads it as a meteorite fall, but hail fits as well and no stone survives."
 14,Meteor fell on the Lelang camp,uncertain,"Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain."
 34,Red vapor in the east,uncertain,"Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain."
@@ -410,3 +408,7 @@ year,title,grade,reason
 614,A star seen in daytime,uncertain,"McCarthy and Breen take it for the solar eclipse of 612 seen in Spain, reaching Ireland through Isidore; not an Irish sighting."
 1454,Comet in the west,uncertain,"Only the 16th-century Maius has it; the genuine Sphrantzes does not."
 1886,Tiramaroa before the Tarawera eruption,uncertain,"Remembered years later and tied to the eruption; which comet is meant is inferred from the date."
+1065,Guest star at Tianmiao,record,"The Chinese and Korean reports are six weeks apart and may be of different objects."
+716,Comet with a lunar eclipse,uncertain,"Known only through Pingré, who doubts the comet."
+985,Comet reported at Rome,uncertain,"Platina reports it as hearsay, centuries later, and Pingré doubts it."
+995,Comet in August reported in France,uncertain,"Schove argues that the Anglo-Saxon Chronicle moved Halley's comet of 989 to this year."

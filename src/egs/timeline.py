@@ -1948,6 +1948,16 @@ TCRB = [(1217.8, "autumn 1217", (1217, "Comet in the southwest reported in Europ
 TCRB_SIGMA, TCRB_BACK, TCRB_MAX = 2.0, 4, 5.0  # years per cycle; cycles before 1217; largest uncertainty shown
 TCRB_SKY = {"name": "T CrB", "ra": 239.876, "dec": 25.920, "r": 2}
 CITATIONS += [
+    (r"Neuhäuser, Neuhäuser & Chapman 2021", "https://arxiv.org/abs/2012.06285"),
+    (r"Neuhäuser & Neuhäuser 2021", "https://doi.org/10.1002/asna.202113872"),
+    (r"Neuhäuser et al\. 2024", "https://arxiv.org/abs/2412.13756"),
+    (r"Neuhäuser et al\. 2025", "https://arxiv.org/abs/2512.13277"),
+    (r"Yang, Vogt & Hoffmann 2025", "https://arxiv.org/abs/2505.10728"),
+    (r"Shara et al\. 2017", "https://arxiv.org/abs/1704.00086"),
+    (r"Guerrero et al\. 2025", "https://arxiv.org/abs/2412.12813"),
+    (r"Guo et al\. 2026", "https://arxiv.org/abs/2611.22800"),
+    (r"Park et al\. 2016", "https://arxiv.org/abs/1611.03576"),
+    (r"Hoffmann & Vogt 2020", "https://arxiv.org/abs/2007.01013"),
     (r"Schaefer 2023\b.*", "https://arxiv.org/abs/2308.13668"),
     (r"Schaefer 2010\b.*", "https://arxiv.org/abs/0912.4426"),
     (r"Shipley 2025\b.*", "https://doi.org/10.1177/00218286251369500"),
