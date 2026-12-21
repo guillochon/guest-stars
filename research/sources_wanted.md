@@ -244,7 +244,7 @@ row-by-row results are in the session scratchpad. Pirate mirrors and unauthorize
 - Ramsey 2006, Syllecta Classica 17: https://doi.org/10.1353/syl.2006.0004
 - Stephenson 2013, Korean Studies 37: https://muse.jhu.edu/article/549937
 - Stephenson 2014, Korean Studies 38: https://muse.jhu.edu/article/594897
-- Jun Yong Hoon 2020, KJHS 42(1), 29: https://doi.org/10.36092/kjhs.2020.42.1.29
+- Jun Yong Hoon 2020, KJHS 42(1), 29: https://doi.org/10.36092/kjhs.2020.42.1.29 (may be free on KCI, kci.go.kr)
 - Hattori et al. 2021, PASJ 73, 1367: https://doi.org/10.1093/pasj/psab079
 - Triantafyllou et al. 2023, Natural Hazards 116, 1711: https://doi.org/10.1007/s11069-022-05736-7
 - Basurah 2006, JASTP 68, 937: https://doi.org/10.1016/j.jastp.2006.02.005
