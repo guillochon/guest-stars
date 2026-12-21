@@ -223,17 +223,19 @@ svg.region { width: 20px; height: 20px; flex: none; }
 .aka { font-style: italic; color: var(--rubric); }
 #detail h3 .aka { font-size: .82em; }
 #rows tr.empty td { font-style: italic; color: var(--muted); text-align: center; padding: 24px; cursor: default; }
-.tablewrap { max-height: min(560px, 70vh); overflow: auto; overscroll-behavior: contain; }
-/* The register's scrollbar: a brass slider in a ruled channel. Chrome and Safari take the
-   ::-webkit-scrollbar rules; Firefox, which has no such rules, gets the standard color. */
-.tablewrap::-webkit-scrollbar { width: 22px; height: 22px; }
-.tablewrap::-webkit-scrollbar-track { background: repeating-linear-gradient(0deg, transparent 0 9px, color-mix(in srgb, var(--rule) 55%, transparent) 9px 10px), var(--paper); border-left: 3px double var(--ink); }
-.tablewrap::-webkit-scrollbar-thumb { border: 5px solid transparent; background-clip: padding-box; border-radius: 11px; min-height: 60px;
-  background-color: var(--accent); background-image: repeating-linear-gradient(0deg, transparent 0 4px, color-mix(in srgb, var(--panel) 38%, transparent) 4px 5px); }
-.tablewrap::-webkit-scrollbar-thumb:hover { background-color: color-mix(in srgb, var(--accent) 80%, var(--ink)); }
-.tablewrap::-webkit-scrollbar-thumb:active { background-color: var(--lead); }
-.tablewrap::-webkit-scrollbar-corner { background: var(--paper); }
-@supports not selector(::-webkit-scrollbar) { .tablewrap { scrollbar-color: var(--accent) var(--paper); scrollbar-width: auto; } }
+/* The register scrolls in a frame whose scrollbar we draw ourselves: a brass slider in a ruled
+   channel. Browsers' own scrollbars are hidden, since Firefox will not draw a wide one. */
+.regframe { display: flex; }
+.tablewrap { flex: 1; min-width: 0; max-height: min(560px, 70vh); overflow: auto; overscroll-behavior: contain; scrollbar-width: none; }
+.tablewrap::-webkit-scrollbar { display: none; }
+.vbar { flex: none; width: 24px; position: relative; border-left: 3px double var(--ink); cursor: pointer; touch-action: none;
+  background: repeating-linear-gradient(0deg, transparent 0 9px, color-mix(in srgb, var(--rule) 55%, transparent) 9px 10px), var(--paper); }
+.vbar[hidden] { display: none; }
+.vbar .thumb { position: absolute; left: 4px; right: 4px; top: 0; min-height: 40px; border-radius: 9px; cursor: grab;
+  background-color: var(--accent); background-image: repeating-linear-gradient(0deg, transparent 0 4px, color-mix(in srgb, var(--panel) 38%, transparent) 4px 5px);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink) 35%, transparent); }
+.vbar:hover .thumb { background-color: color-mix(in srgb, var(--accent) 80%, var(--ink)); }
+.vbar.drag .thumb { background-color: var(--lead); cursor: grabbing; }
 th button { font: inherit; letter-spacing: inherit; color: inherit; background: none; border: 0; border-bottom: 1px solid transparent; padding: 1px 0; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
 th button::after { content: "\2195"; font-family: var(--body); font-size: 12px; color: var(--rule); }
 th[aria-sort="ascending"] button::after { content: "\25B2"; font-size: 9px; color: var(--rubric); }
@@ -312,7 +314,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <h2>Register of records</h2>
     <div class="findrow"><label class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" id="search" placeholder="Search the register: a year, name, culture or source" aria-label="Search the register" autocomplete="off" spellcheck="false"></label><span id="found" class="found" aria-live="polite"></span></div>
     <div class="filters" id="filters"></div>
-    <div class="frame tablewrap"><table><thead><tr><th data-k="year" aria-sort="ascending"><button type="button">Year</button></th><th data-k="type" aria-sort="none"><button type="button" aria-label="Type">Type</button></th><th data-k="title" aria-sort="none"><button type="button">Event</button></th><th data-k="cultures" aria-sort="none"><button type="button">Recorded in</button></th><th data-k="source" aria-sort="none"><button type="button">Source</button></th></tr></thead><tbody id="rows"></tbody></table></div>
+    <div class="frame regframe"><div class="tablewrap" id="tablewrap"><table><thead><tr><th data-k="year" aria-sort="ascending"><button type="button">Year</button></th><th data-k="type" aria-sort="none"><button type="button" aria-label="Type">Type</button></th><th data-k="title" aria-sort="none"><button type="button">Event</button></th><th data-k="cultures" aria-sort="none"><button type="button">Recorded in</button></th><th data-k="source" aria-sort="none"><button type="button">Source</button></th></tr></thead><tbody id="rows"></tbody></table></div><div class="vbar" id="vbar" aria-hidden="true"><div class="thumb"></div></div></div>
     <p class="note">We assigned each type from the wording of the record: we class an object with a tail or motion as a comet, and a fixed object without a tail as a nova candidate. Korean dates follow the traditional reign years of the Samguk sagi, and many of its early entries are copied from Chinese histories. The time axis stretches where records crowd together, so a span of fifty years takes more room in a busy century than in a quiet one. After 1700 the comets are those that Hasegawa lists as seen by eye, most of them found with telescopes.</p>
   </section>
 </main>
@@ -730,6 +732,30 @@ function setTrust(level) {
 }
 document.querySelectorAll("#trust button").forEach(b => b.addEventListener("click", () => setTrust(+b.dataset.g)));
 drawRows();
+// The register's drawn scrollbar: the thumb follows the scroll position; dragging it scrolls,
+// and a press on the channel pages up or down.
+{
+  const wrap = document.getElementById("tablewrap"), bar = document.getElementById("vbar"), thumb = bar.firstElementChild;
+  let grab = null;
+  const place = () => {
+    const H = bar.clientHeight, ratio = wrap.clientHeight / wrap.scrollHeight;
+    bar.hidden = ratio >= 1; if (ratio >= 1) return;
+    const th = Math.max(40, H * ratio), room = H - th;
+    thumb.style.height = th + "px";
+    thumb.style.transform = `translateY(${room * wrap.scrollTop / (wrap.scrollHeight - wrap.clientHeight)}px)`;
+  };
+  const toScroll = dy => dy * (wrap.scrollHeight - wrap.clientHeight) / (bar.clientHeight - thumb.offsetHeight);
+  thumb.addEventListener("pointerdown", ev => { ev.stopPropagation(); ev.preventDefault();
+    grab = {y: ev.clientY, top: wrap.scrollTop}; bar.classList.add("drag"); thumb.setPointerCapture(ev.pointerId); });
+  thumb.addEventListener("pointermove", ev => { if (grab) wrap.scrollTop = grab.top + toScroll(ev.clientY - grab.y); });
+  const drop = () => { grab = null; bar.classList.remove("drag"); };
+  thumb.addEventListener("pointerup", drop); thumb.addEventListener("pointercancel", drop);
+  bar.addEventListener("pointerdown", ev => { const r = thumb.getBoundingClientRect();
+    wrap.scrollBy({top: (ev.clientY < r.top ? -1 : 1) * wrap.clientHeight * .9, behavior: "smooth"}); });
+  wrap.addEventListener("scroll", place, {passive: true});
+  new ResizeObserver(place).observe(wrap); new ResizeObserver(place).observe(wrap.firstElementChild);
+  place();
+}
 const leadI = EVENTS.findIndex(e => e.status === "lead");
 select(leadI < 0 ? 0 : leadI, true);
 document.getElementById("plate").addEventListener("click", () => {
