@@ -26,7 +26,7 @@ matters, and where to get it.
 
 ## Books (library, interlibrary loan or purchase)
 
-- **Kronk 1999**, *Cometography* vol. 1, comets to 1799: https://doi.org/10.1017/CBO9780511564338
+- **Kronk 1999**, *Cometography* vol. 1, comets to 1799 (print only; Cambridge Core has only vols. 4 and 6 online)
   (only a 24-page sample of front matter is in papers/processed/).
 - **Ho Peng Yoke 1966**, *The Astronomical Chapters of the Chin Shu* (Mouton): English check on the Jinshu readings.
 - **Burgess 1993**, *The Chronicle of Hydatius* (Oxford): standard numbering, needed to settle two rows that both
@@ -58,7 +58,6 @@ matters, and where to get it.
 - **Kanda 1935**, *Nihon tenmon shiryō*: the master collection of Japanese sky records before 1600; many rows cite
   it second-hand. https://dl.ndl.go.jp/pid/1063788 (1978 reprint: pids 12624108, 12624009)
 - **Ohsaki 1994**, *Kinsei Nihon tenmon shiryō*: Japanese records after 1600. https://dl.ndl.go.jp/pid/13613814
-- **Dainihonshi 359–363** (the yin-yang treatise): https://dl.ndl.go.jp/pid/925899
 - **Saitō 1999**, *Teika "Meigetsuki" no tenmon kiroku* (pid 14327543), and **Saitō 1986** (pid 12624026): on site only.
 
 ## Not online anywhere (specialist libraries)
@@ -72,7 +71,7 @@ matters, and where to get it.
   **Okazaki & Tanokura 2011** (NAOJ proceedings).
 - **Vernet 1982**, Andalusian sky records from Ibn Hayyan and Ibn 'Idhari (Revista del Instituto Egipcio de
   Estudios Islámicos 21).
-- **Ottoman chronicles** of Silahdar and Şemdanizade, for the comets of 1664–1882 (Raşid is readable at MDZ,
+- **Şemdanizade**'s Ottoman chronicle, for the comets of the 18th century (Raşid is readable at MDZ,
   bsb10251825–29).
 - Unpublished Babylonian diary fragments in the British Museum.
 
@@ -94,7 +93,6 @@ Sources for regions with few or no records, from a search on 2026-12-21.
   reports it.
 - **Mousavi 2000**, "Science and superstition under Akbar and Jahangir", in Habib (ed.), *Akbar and His India*
   (Oxford): the Mughal sky records together.
-- **Modi 1917**, *Asiatic Papers* II (Bombay), the translations of Abu'l Fazl that Kapoor quotes.
 - **Kirwitzer 1620**, the Latin treatise on the comets of 1618 observed from Goa.
 - **Pankhurst**, on a light in the sky at an Ethiopian church founding in 1456, perhaps Halley's comet. We found it
   only through a blog and have not traced the printed source.
