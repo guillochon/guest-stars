@@ -5,10 +5,8 @@ login. Each entry gives the reference, why it matters, and where to get it.
 
 ## Americas
 
-- **A 2026 Taylor & Francis (tandfonline) article on Nahua sky records.** The research agent found it
-  but got a 403 and did not record the full reference; a search on tandfonline.com for "Nahua" and
-  "comet" or "smoking star" should find it. It may confirm the Codex Telleriano-Remensis comets of
-  1490 and 1529, which are left out for now.
+- **Resolved:** the 2026 Nahua article is McDonough 2026, *Tapuya* 9(1), doi:10.1080/25729861.2026.2651573
+  (open access; already in papers/nahua.pdf).
 - **Chamberlain 1984**, "Astronomical content of North American Plains Indian calendars",
   Archaeoastronomy no. 6 (JHA 15), S1–S54. Most winter-count rows rest on the ADS abstract and
   summaries; the full text would let us check each count. https://ui.adsabs.harvard.edu/abs/1984JHAS...15....1C
@@ -20,7 +18,7 @@ login. Each entry gives the reference, why it matters, and where to get it.
   Vistas in Astronomy 41, 117–138. https://doi.org/10.1016/S0083-6656(96)00052-9 (Elsevier). Their
   full list for 442–1133; the Irish rows were read from the annals but not checked against it.
 - **McCarthy & Breen 1997b**, "Astronomical observations in the Irish annals and their motivation",
-  Peritia 11, 1–43. https://doi.org/10.1484/J.Peri.3.255 (Brepols).
+  Peritia 11, 1–43. https://doi.org/10.1484/J.Peri.3.278 (Brepols).
 - **Dall'Olmo 1979**, "An additional list of auroras from European sources from 450 to 1466 A.D.",
   JGR 84, 1525. https://doi.org/10.1029/JA084iA04p01525 (AGU). The key check for the Gregory of Tours
   and Frankish aurora rows.
@@ -33,7 +31,7 @@ login. Each entry gives the reference, why it matters, and where to get it.
 
 McDonough 2026 cites these editions; each would let us check the Nahua rows directly.
 - Tena 2011, *Anales de Cuauhtitlan*, and Tena 2012, *Tres crónicas mexicanas* (CONACULTA).
-- Celestina & Reyes García 1992, *Anales de Tecamachalco, 1398–1590* (CIESAS).
+- Celestino Solís & Reyes García 1992, *Anales de Tecamachalco, 1398–1590* (CIESAS).
 - Sepúlveda y Herrera 1995, *Anales mexicanos: Puebla, Tepeaca, Cholula* (INAH).
 - Chimalpahin 1997, *Codex Chimalpahin*, eds. Anderson & Schroeder (Oklahoma).
 - Townsend 2010, *Here in This Year* (Stanford).
@@ -64,7 +62,7 @@ McDonough 2026 cites these editions; each would let us check the Nahua rows dire
   timeline rows titled "Aurora listed in …" come from it through Silverman's catalog with no description;
   the original would supply one for each. Not online; Czech Academy of Sciences libraries.
 - **Basurah 2006**, "Records of aurora in the Islamic chronicles during 9th–16th centuries", JASTP 68, 937,
-  https://doi.org/10.1016/j.jastp.2005.10.016 (Elsevier). The main Islamic aurora list.
+  https://doi.org/10.1016/j.jastp.2006.02.005 (Elsevier). The main Islamic aurora list.
 - **Bekli & Chadou 2019**, Advances in Space Research 64, 1011, https://doi.org/10.1016/j.asr.2019.05.024.
 - **Britton 1937**, *A Meteorological Chronology to A.D. 1450*, Geophysical Memoirs 70 (HMSO).
 - **Schove 1955**, JGR 60, 127, https://doi.org/10.1029/JZ060i002p00127.
@@ -122,7 +120,7 @@ McDonough 2026 cites these editions; each would let us check the Nahua rows dire
 - **Bekli & Chadou 2020**, "Records of auroras in Arabic historical sources: additional list and
   preliminary analysis", Solar Physics 295, 3, https://doi.org/10.1007/s11207-019-1567-7. The main recent
   list of Arabic aurorae.
-- **Basurah 2006**, JASTP 68, 937, https://doi.org/10.1016/j.jastp.2005.10.016: 18 displays; the timeline
+- **Basurah 2006**, JASTP 68, 937, https://doi.org/10.1016/j.jastp.2006.02.005: 18 displays; the timeline
   has about 8.
 - **Vernet 1982**, "Algunos fenómenos astronómicos observados bajo los omeyas españoles", Revista del
   Instituto Egipcio de Estudios Islámicos 21, 23–30: Andalusian records from Ibn Hayyan and Ibn 'Idhari.
@@ -172,7 +170,7 @@ McDonough 2026 cites these editions; each would let us check the Nahua rows dire
 ## Vietnam
 
 - **Ho Peng Yoke 1964**, "Natural phenomena recorded in the Đại-Việt Sử-Ký Toàn-Thư", JAOS 84, 127–149,
-  https://www.jstor.org/stable/597101 (JSTOR login). The standard catalog; it would let the Toàn thư rows
+  https://www.jstor.org/stable/597100 (JSTOR login). The standard catalog; it would let the Toàn thư rows
   become checked; their lunar dates were recomputed with a calendar converter, assuming the Vietnamese
   calendar matched the Chinese one.
 - **Okazaki & Yokoo 1983**, "Astronomical records (1040–1225) in … Việt Sử Lược", Journal of Oriental
@@ -185,7 +183,7 @@ McDonough 2026 cites these editions; each would let us check the Nahua rows dire
 
 - **Ottoman chronicles** (Silahdar, Raşid, Şemdanizade) and the court astrologers' reports on the comets of
   1664–1882: no online text or study found.
-- **Cook 1999**, JHA 30, 131–160, https://doi.org/10.1177/002182869903000202 (paywalled): survey of Muslim
+- **Cook 1999**, JHA 30, 131–160, https://doi.org/10.1177/002182869903000203 (paywalled): survey of Muslim
   comet and meteor records.
 - **Kennedy 1980**, Centaurus 24, 162–177 (paywalled): Junabadi's 1618 comets, used only as Kapoor quotes it.
 - **al-Jabarti**, *'Aja'ib al-athar*, English translation by Philipp & Perlmann 1994 (paywalled).
@@ -222,3 +220,73 @@ McDonough 2026 cites these editions; each would let us check the Nahua rows dire
 - **A second edition of the Goryeosa** (e.g. the Yonsei or NIKH edition) for the impossible "12th year of
   Sukjong" entry, which we re-dated to 1105-1106.
 - **MGH Scriptores ii** (the page Dall'Olmo cites for the 899 shower in the Annales Xantenses, which end in 873).
+
+## Access sweep, 2026-12-20: what is still out of reach
+
+Six agents tried every work above by open routes (SciX/ADS scans, OpenAlex, Semantic Scholar, archive.org, HathiTrust,
+Gallica, MDZ, NDL, KoreaScience, author and university repositories). Copies found are in papers/fetched/ (gitignored);
+row-by-row results are in the session scratchpad. Pirate mirrors and unauthorized uploads were skipped.
+
+**Free in a normal browser (our scripts were stopped by bot checks):**
+- Fritz 1873, *Verzeichniss beobachteter Polarlichter*: https://babel.hathitrust.org/cgi/pt?id=wu.89119127843
+- Dall'Olmo 1979, JGR 84, 1525: https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/JA084iA04p01525
+- Schove 1955, JGR 60, 127: https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/JZ060i002p00127
+- Kataoka et al. 2017, Space Weather 15, 392: https://doi.org/10.1002/2016SW001493
+- Vaquero et al. 2007, EPS 59, e49 (CC BY): https://earth-planets-space.springeropen.com/counter/pdf/10.1186/BF03352061
+- Townsend & Beraldi, Anales de Tecamachalco (UNAM): https://www.noticonquista.unam.mx/sites/default/files/2020-01/townsend_-_tecamachalco_-_final.pdf
+- Britton 1937, Geophysical Memoirs 70: possibly in the Met Office Digital Library, https://digital.nmla.metoffice.gov.uk
+- Ho Peng Yoke 1964, JAOS 84, 127: https://www.jstor.org/stable/597100 (a free JSTOR account can read it)
+
+**Paywalled articles (institutional login):**
+- McCarthy & Breen 1997a, Vistas 41, 117: https://doi.org/10.1016/S0083-6656(96)00052-9
+- McCarthy & Breen 1997b, Peritia 11: https://doi.org/10.1484/J.Peri.3.278
+- Robbins & Westmoreland 1991, Astronomy Quarterly 8, 65: https://doi.org/10.1016/0364-9229(91)90017-F
+- Ramsey 2006, Syllecta Classica 17: https://doi.org/10.1353/syl.2006.0004
+- Stephenson 2013, Korean Studies 37: https://muse.jhu.edu/article/549937
+- Stephenson 2014, Korean Studies 38: https://muse.jhu.edu/article/594897
+- Jun Yong Hoon 2020, KJHS 42(1), 29: https://doi.org/10.36092/kjhs.2020.42.1.29
+- Hattori et al. 2021, PASJ 73, 1367: https://doi.org/10.1093/pasj/psab079
+- Triantafyllou et al. 2023, Natural Hazards 116, 1711: https://doi.org/10.1007/s11069-022-05736-7
+- Basurah 2006, JASTP 68, 937: https://doi.org/10.1016/j.jastp.2006.02.005
+- Bekli & Chadou 2019, ASR 64, 1011: https://doi.org/10.1016/j.asr.2019.05.024
+- Bekli & Chadou 2020, Solar Physics 295, 3: https://doi.org/10.1007/s11207-019-1567-7
+- Vaquero & Trigo 2005, Solar Physics 231, 157: https://doi.org/10.1007/s11207-005-1583-7
+- Vaquero & Trigo 2006, Solar Physics 235, 419: https://doi.org/10.1007/s11207-006-0024-6
+- Vaquero et al. 2010, ASR 45, 1388: https://doi.org/10.1016/j.asr.2010.02.009
+- Vázquez & Vaquero 2010, Solar Physics 267, 431: https://doi.org/10.1007/s11207-010-9650-0
+- Kennedy 1980, Centaurus 24, 162: https://doi.org/10.1111/j.1600-0498.1980.tb00373.x
+
+**Books in print or by e-book purchase (library or interlibrary loan):**
+- Kronk 1999, *Cometography* vol. 1: https://doi.org/10.1017/CBO9780511564338
+- Vaquero & Vázquez 2009, *The Sun Recorded Through History*: https://doi.org/10.1007/978-0-387-92790-9
+- Croke 1995, *The Chronicle of Marcellinus*: https://brill.com/view/title/34770
+- Burgess 1993, *The Chronicle of Hydatius* (Oxford); Whitby & Whitby 1986, *Theophylact Simocatta* (Oxford)
+- Mango & Scott 1997, *Theophanes* (Oxford); Harrak 1999, *Chronicle of Zuqnin* (PIMS)
+- Sachs & Hunger, *ADART* II (Austrian Academy of Sciences Press); Schreiner, *Die byzantinischen Kleinchroniken* (same)
+- Ho Peng Yoke 1966, *The Astronomical Chapters of the Chin Shu* (Mouton)
+- Townsend 2010, *Here in This Year* (Stanford; only the introduction is free)
+- Tena 2012, *Tres crónicas mexicanas*; Sepúlveda y Herrera 1995, *Anales mexicanos*; Zapata y Mendoza 1995; Raczka 1979
+
+**archive.org loans (need a free archive.org account; some need print-disability access):**
+- Newton 1972: https://archive.org/details/trent_0116301280545
+- Schove 1984: https://archive.org/details/chronologyofecli0000scho
+- Celestino Solís & Reyes García 1992: https://archive.org/details/analesdetecamach0000unse
+- Chimalpahin 1997: https://archive.org/details/codexchimalpahin0001chim
+- Stephenson & Walker 1985: https://archive.org/details/halleyscometinhi0000unse
+- Philippides 1980: https://archive.org/details/fallofbyzantine00gerg
+- Magoulias 1975, *Doukas*: https://archive.org/details/declinefallofbyz0000douk
+
+**National Diet Library, Japan (registered user or on site):**
+- Kanda 1935, *Nihon tenmon shiryo*: https://dl.ndl.go.jp/pid/1063788 (1978 reprint: pid 12624108, 12624009)
+- Ohsaki 1994, *Kinsei Nihon tenmon shiryo*: https://dl.ndl.go.jp/pid/13613814
+- Dainihonshi 359-364: https://dl.ndl.go.jp/pid/925899
+- Saito 1999 (pid 14327543) and Saito 1986 (pid 12624026), on site only
+
+**Not online anywhere (specialist libraries):**
+- Link 1962 and 1964, Seydl 1955 (Czech Academy of Sciences library)
+- Tumanyan 1968; Vsekhsvyatskij & Tumanyan 1971; Astapovich & Tumanyan 1969 (Yerevan State University, National Library of Armenia)
+- Chen Zungui 1984, *Zhongguo tianwenxue shi* vol. 3; Xuan & Xia 1988
+- Okazaki & Yokoo 1983 (Journal of Oriental Studies, Hong Kong); Okazaki & Tanokura 2011 (NAOJ proceedings)
+- Vernet 1982 (Revista del Instituto Egipcio de Estudios Islámicos)
+- Ottoman chronicles of Silahdar and Şemdanizade (Raşid is readable at MDZ, bsb10251825-29)
+- Meteoritical Bulletin write-ups (the site refuses scripts; https://www.lpi.usra.edu/meteor/metbull.php works in a browser)
