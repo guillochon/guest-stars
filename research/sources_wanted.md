@@ -3,9 +3,10 @@
 Works that would fill gaps in `data/timeline.csv` but that we could not get by open routes (SciX/ADS scans,
 OpenAlex, Semantic Scholar, archive.org, HathiTrust, Gallica, MDZ, NDL, KoreaScience, author and university
 repositories; sweep of 2026-12-20). Works obtained since then are in `papers/processed/` (gitignored), one
-folder per work, and are no longer listed here. The archive.org lending books (Newton 1972, Schove 1984,
-Stephenson & Walker 1985, Codex Chimalpahin 1997, Philippides 1980, Magoulias 1975, Anales de Tecamachalco 1992)
-were read through archive.org's search-inside on 2026-12-20 and are cited with links. Each entry gives the reference, why it matters, and where to get it.
+folder per work, and are no longer listed here. The archive.org lending books (Stephenson & Walker 1985,
+Codex Chimalpahin 1997, Philippides 1980, Magoulias 1975, Anales de Tecamachalco 1992) were read through
+archive.org's search-inside on 2026-12-20, and Newton 1972 was borrowed and its comet tables (pp. 670-683)
+read in full; all are cited with links. Each entry gives the reference, why it matters, and where to get it.
 
 ## Free in a normal browser (our scripts were stopped by bot checks)
 
@@ -68,6 +69,12 @@ were read through archive.org's search-inside on 2026-12-20 and are cited with l
   mexicanas*; Sepúlveda y Herrera 1995, *Anales mexicanos*; Zapata y Mendoza 1995, *Historia cronológica de
   Tlaxcala*; Quiñones Keber 1995, *Codex Telleriano-Remensis* (her commentary; the codex scans are in papers/processed/).
 - **Raczka 1979**, *Winter count: A history of the Blackfoot people*, for the Bull Plume count.
+
+## archive.org, print-disability access only
+
+- **Schove 1984**, *Chronology of Eclipses and Comets AD 1–1000*: lent only to patrons with print disabilities.
+  Its search-inside was used for the redatings of Bede's comets and the 890 and 995 comets; its comet tables, which
+  would check every European comet row before 1000, are unread. https://archive.org/details/chronologyofecli0000scho
 
 ## National Diet Library, Japan (registered user, or on site)
 

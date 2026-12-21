@@ -624,7 +624,7 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Celestino Solís & Reyes García 1992(, [\d\u2013-]+)?", "https://archive.org/details/analesdetecamach0000unse"),
     (r"Chimalpahin 1997(, [\d\u2013-]+)?", "https://archive.org/details/codexchimalpahin0001chim"),
     (r"Doukas, Historia \(Magoulias 1975, pp?\. [\d\u2013-]+\)", "https://archive.org/details/declinefallofbyz0000douk"),
-    (r"Newton 1972", "https://archive.org/details/trent_0116301280545"),
+    (r"Newton 1972(, pp?\. [\d\u2013, -]+)?", "https://archive.org/details/trent_0116301280545"),
     (r"Philippides 1980", "https://archive.org/details/fallofbyzantine00gerg"),
     (r"Schove 1984", "https://archive.org/details/chronologyofecli0000scho"),
     (r"Stephenson & Walker 1985", "https://archive.org/details/halleyscometinhi0000unse"),
