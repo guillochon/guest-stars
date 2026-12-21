@@ -335,7 +335,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <div class="headtext">
     <div class="kicker">Annals of the sky from 687 BCE to 1900</div>
     <h1><em>Guest</em> stars</h1>
-    <p class="lede">Comets, guest stars, fireballs and other sky events recorded between 687 BCE and 1900 in the texts and catalogs that we searched. Each icon marks the most likely type of the event, and its color marks the region that recorded it. Select a type in the list below to pick out its events on the timeline. A line joins records of the same year in different cultures, and dashed arcs join the returns of four periodic comets: Halley, Swift–Tuttle, Tempel–Tuttle and Pons–Brooks. The band of unrecorded events at the top holds the returns that no record matches, computed from each comet's orbit, and supernovae dated from their remnants, two of which probably exploded before the first record here; a dotted line ties each to any record close to its date. Select an event to read its record and to see the part of the sky that the record names.</p>
+    <p class="lede">Comets, guest stars, fireballs and other sky events recorded between 687 BCE and 1900 in the texts and catalogs that we searched. Each icon marks the most likely type of the event, and its color marks the region that recorded it. Select a type in the list below to pick out its events on the timeline. A line joins records of the same year in different cultures, and dashed arcs join the returns of four periodic comets, Halley, Swift–Tuttle, Tempel–Tuttle and Pons–Brooks, and the eruptions of the recurrent nova T Coronae Borealis, about every 80 years. The band of unrecorded events at the top holds the returns that no record matches, computed from each comet's orbit, the eruptions of T CrB projected from its known ones, with bars for their uncertainty, and supernovae dated from their remnants, two of which probably exploded before the first record here; a dotted line ties each to any record close to its date. Select an event to read its record and to see the part of the sky that the record names.</p>
     </div>
     <figure class="plate">
       <button type="button" class="platebtn" id="plate" aria-label="Kepler's chart of the new star of 1604; select to read the record of the supernova of 1604">
@@ -497,10 +497,10 @@ ARCS.forEach((a, ai) => a.pts.slice(1).forEach((q, k) => {
   // without overshooting; it stays below the year labels at the top
   const x1 = m1.x, x2 = m2.x, top = Math.min(y1, y2) - 11, dx = x2 - x1;
   const apex = Math.max(30, top - Math.min(60, dx * .22));
-  const path = el("path", {class: "arc", "data-t": "comet", "data-a": ai, d: `M${x1},${y1 - 11} C${x1 + dx * .3},${apex} ${x2 - dx * .3},${apex} ${x2},${y2 - 11}`});
+  const path = el("path", {class: "arc", "data-t": a.kind === "nova" ? "nova" : "comet", "data-a": ai, d: `M${x1},${y1 - 11} C${x1 + dx * .3},${apex} ${x2 - dx * .3},${apex} ${x2},${y2 - 11}`});
   const t = el("title"); t.textContent = `${a.label}: ${yr(m1.e.year)} to ${yr(m2.e.year)}`; path.append(t);
   chart.append(path);
-  chart.append(el("text", {class: "arclabel", "data-a": ai, "data-t": "comet", x: (x1 + x2) / 2, y: .25 * (y1 + y2 - 22) / 2 + .75 * apex + 13, "text-anchor": "middle"}, `${m2.e.year - m1.e.year - (m1.e.year < 0 && m2.e.year > 0 ? 1 : 0)} yr`));
+  chart.append(el("text", {class: "arclabel", "data-a": ai, "data-t": a.kind === "nova" ? "nova" : "comet", x: (x1 + x2) / 2, y: .25 * (y1 + y2 - 22) / 2 + .75 * apex + 13, "text-anchor": "middle"}, `${m2.e.year - m1.e.year - (m1.e.year < 0 && m2.e.year > 0 ? 1 : 0)} yr`));
   [p.i, q.i].forEach(i => (arcsOf[i] = arcsOf[i] || new Set()).add(ai));
 }));
 // loose ties: a dotted line from a computed return to each record within a year of it
@@ -508,7 +508,7 @@ const looseOf = {};
 ARCS.forEach((a, ai) => a.pts.forEach((p, n) => p.loose.forEach(li => {
   looseOf[li] = {ai, n};
   const g = marks.find(m => m.idx === p.i), r = marks.find(m => m.idx === li);
-  r.pts.forEach(t => chart.append(el("line", {class: "loose", "data-g": p.i, "data-r": li, "data-t": "comet", x1: g.x, y1: g.pts[0].y + 7, x2: r.x, y2: t.y - 11})));
+  r.pts.forEach(t => chart.append(el("line", {class: "loose", "data-g": p.i, "data-r": li, "data-t": a.kind === "nova" ? "nova" : "comet", x1: g.x, y1: g.pts[0].y + 7, x2: r.x, y2: t.y - 11})));
 })));
 marks.forEach(m => { if (m.e.computed && m.e.lo != null) {
   const x1 = xOf(m.e.lo), x2 = m.e.hi == null ? Math.min(W - 4, xOf(m.e.lo) + 160) : xOf(m.e.hi), y = m.pts[0].y;
@@ -618,7 +618,7 @@ drawScrub();
 document.getElementById("legend").innerHTML =
   Object.keys(TYPES).map(t => `<button type="button" data-t="${t}" aria-pressed="false">${icon(t)}${TYPES[t]}</button>`).join("") +
   LANES.map(l => `<span>${region(l[0])}${l[0] === "rome" ? "Europe" : l[1]}</span>`).join("") + `<span>${region("americas")}The Americas</span><span>${region("oceania")}Oceania</span>` +
-  `<span><svg class="ghosticon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-comet"/></svg>Computed return of a periodic comet, or a supernova dated from its remnant, with no record</span>` +
+  `<span><svg class="ghosticon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-comet"/></svg>Computed return of a periodic comet, projected eruption of the recurrent nova T CrB, or supernova dated from its remnant, with no record</span>` +
   `<span><svg viewBox="0 0 12 12" aria-hidden="true" style="width:13px;height:13px"><circle class="pos" cx="6" cy="6" r="4.6"/><circle class="posdot" cx="6" cy="6" r="1.5"/></svg>Place in the sky named; select for a map</span>`;
 
 const detail = document.getElementById("detail");
@@ -626,7 +626,7 @@ function select(i, fromChart) {
   const e = EVENTS[i];
   document.querySelectorAll("#chart .ev").forEach(g => g.classList.toggle("on", +g.dataset.i === i));
   const pill = e.computed ? '<span class="pill unchecked">Computed, not a record</span>' : e.status === "lead" ? '<span class="pill lead">Lead, unconfirmed match</span>' : e.status === "unchecked" ? '<span class="pill unchecked">Not checked against a catalog</span>' : "";
-  detail.innerHTML = `${icon(e.type)}<div class="body"><div class="when">${yr(e.year)}${e.when ? ", " + e.when : ""} · ${e.computed ? (e.type === "supernova" ? "Supernova · dated from its remnant" : "Periodic comet · computed from its orbit") : TYPES[e.type] + " · " + e.cultures.join(" and ")}</div><h3></h3><p></p><div class="src"></div></div>`;
+  detail.innerHTML = `${icon(e.type)}<div class="body"><div class="when">${yr(e.year)}${e.when ? ", " + e.when : ""} · ${e.computed ? ({supernova: "Supernova · dated from its remnant", nova: "Recurrent nova · projected from its eruptions"}[e.type] || "Periodic comet · computed from its orbit") : TYPES[e.type] + " · " + e.cultures.join(" and ")}</div><h3></h3><p></p><div class="src"></div></div>`;
   detail.append(skyMap(e));
   const hot = arcsOf[i] || new Set();
   chart.querySelectorAll(".arc, .arclabel").forEach(a => a.classList.toggle("hot", hot.has(+a.dataset.a)));
@@ -634,11 +634,13 @@ function select(i, fromChart) {
   chart.querySelectorAll(".loose").forEach(l => l.classList.toggle("hot", +l.dataset.g === i || +l.dataset.r === i));
   const note = text => { const r = document.createElement("div"); r.className = "returns"; r.textContent = text;
     detail.querySelector(".body").insertBefore(r, detail.querySelector(".src")); };
-  hot.forEach(ai => { const a = ARCS[ai], n = a.pts.findIndex(p => p.i === i); if (a.kind !== "comet") return;
+  hot.forEach(ai => { const a = ARCS[ai], n = a.pts.findIndex(p => p.i === i); if (a.kind === "nova") { note(`Eruption ${n + 1} of the ${a.pts.length} known or projected eruptions of ${a.label} between ${yr(EVENTS[a.pts[0].i].year)} and ${yr(EVENTS[a.pts[a.pts.length - 1].i].year)}: ${a.pts[n].date}. The dashed arcs join them; the eruptions of 1217 and 1787 are identifications by Schaefer (2023), the others projections.`); return; }
+    if (a.kind !== "comet") return;
     note(`Return ${n + 1} of the ${a.pts.length} returns of ${a.label} between ${yr(EVENTS[a.pts[0].i].year)} and ${yr(EVENTS[a.pts[a.pts.length - 1].i].year)}; perihelion ${a.pts[n].date}. The dashed arcs join them.`); });
   if (looseOf[i]) { const {ai, n} = looseOf[i], a = ARCS[ai];
     chart.querySelectorAll(".arc, .arclabel").forEach(x => x.classList.toggle("hot", +x.dataset.a === ai));
     note(a.kind === "comet" ? `Possibly ${a.label}: it passed perihelion on ${a.pts[n].date}, by the computed orbit. The dotted line joins this record to that return.`
+      : a.kind === "nova" ? `Possibly an eruption of ${a.label}, projected for ${a.pts[n].date}. The dotted line joins this record to it.`
       : `Possibly the supernova that left the remnant ${a.label}, dated to ${a.pts[n].date} from the remnant. The dotted line joins this record to it.`); }
   named(detail.querySelector("h3"), e);
   detail.querySelector("p").innerHTML = pill;
@@ -704,7 +706,7 @@ function skyMap(e) {
   [60, 30, 0, -30].forEach(d => s.append(el("text", {class: "axis", x: -2, y: my(d) + 2.5, "text-anchor": "end"}, (d > 0 ? "+" : d < 0 ? "−" : "") + Math.abs(d) + "°")));
   fig.append(s);
   const cap = document.createElement("figcaption");
-  cap.textContent = (e.computed ? `Marked: the position of the remnant ${e.sky[0].name}.` : `Shaded: the part of the sky that the text names (${e.sky.map(a => a.name).join(", ")}). The patches are approximate and show where the object was, not its path.`) + ` Stars to magnitude 4.5 with the Western constellation figures; east is to the left; dotted line: ecliptic.`;
+  cap.textContent = (e.computed ? `Marked: the position of ${e.type === "nova" ? "" : "the remnant "}${e.sky[0].name}.` : `Shaded: the part of the sky that the text names (${e.sky.map(a => a.name).join(", ")}). The patches are approximate and show where the object was, not its path.`) + ` Stars to magnitude 4.5 with the Western constellation figures; east is to the left; dotted line: ecliptic.`;
   fig.append(cap);
   return fig;
 }
@@ -1914,6 +1916,31 @@ PONS_BROOKS = [(1668, "20 Apr", 1812, None), (1740, "12 Jul", 1812, None), (1812
                (1884, "26 Jan", 1884, "Comet Pons-Brooks")]
 RECORDS = {"109P": {-68: 90000981, 188: 90000982, 1737: 90000983, 1862: 90000984},
            "55P": {1366: 90000622, 1699: 90000623, 1865: 90000624}, "12P": {1812: 90000222, 1884: 90000223}}
+# The recurrent nova T Coronae Borealis, projected back from its eruptions like the comets. Of the
+# ten known recurrent novae in the Galaxy only T CrB reaches the naked eye at its best (V 2-2.5);
+# RS Oph peaks near 4.8 and the rest at 6.4 (T Pyx) to 9.5, and RS Oph, T Pyx and U Sco recur at
+# intervals that vary by 24-40% (Schaefer 2010), which no projection survives. T CrB's eruptions:
+# (fractional year, date, year and title of the record, or None for 1946, after this timeline).
+# 1217 and 1787 rest on Schaefer's (2023) readings of Burchard of Ursperg and of Wollaston's
+# catalog. The intervals are 7 x 81.4 (1217-1787), 78.5 and 79.7 years, and the next is over
+# 80.9, since T CrB had not erupted again by late 2026. Their scatter about the mean is near
+# 2 years a cycle, and we take the cycles to vary independently: between 1217 and 1787 the
+# six eruptions fall at even spacing, uncertain by 2 to 2.6 years (one standard deviation); before
+# 1217 the mean of the nine cycles to 1946 (80.9 years, itself uncertain by 2/3 of a year) is
+# projected back, and the uncertainty grows to 4.8 years after four cycles, about 894. We stop
+# there: beyond, a match by date alone means little, and every step rests on 1217 being T CrB.
+TCRB = [(1217.8, "autumn 1217", (1217, "Comet in the southwest reported in Europe")),
+        (1787.9, "Dec 1787", (1787, "Star at the place of T Coronae Borealis in Wollaston's catalog")),
+        (1866.4, "12 May 1866", (1866, "T Coronae Borealis, the Blaze Star")), (1946.1, "9 Feb 1946", None)]
+TCRB_SIGMA, TCRB_BACK, TCRB_MAX = 2.0, 4, 5.0  # years per cycle; cycles before 1217; largest uncertainty shown
+TCRB_SKY = {"name": "T CrB", "ra": 239.876, "dec": 25.920, "r": 2}
+CITATIONS += [
+    (r"Schaefer 2023\b.*", "https://arxiv.org/abs/2308.13668"),
+    (r"Schaefer 2010\b.*", "https://arxiv.org/abs/0912.4426"),
+    (r"Shipley 2025\b.*", "https://doi.org/10.1177/00218286251369500"),
+    (r"Pei et al\. 2026\b.*", "https://arxiv.org/abs/2607.15245"),
+    (r"Wollaston 1789\b.*", "https://archive.org/details/bim_eighteenth-century_a-specimen-of-a-general-_wollaston-francis_1789"),
+]
 MONTHS = {m: i for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), 1)}
 SEASONS = {"spring": (3, 1.5), "summer": (6, 1.5), "autumn": (9, 1.5), "winter": (12, 1.5)}
 
@@ -2067,6 +2094,64 @@ def periodic(events: list[dict]) -> list[dict]:
                 lambda e, year, x: x[0] is not None and titled(x[0])(e, year, x[0]),
                 lambda e, year, date: near_date(e, year, date), lambda y, x: about("12P", "Pons–Brooks")(y, x[1])),
     ]
+
+
+def tcrb_projection() -> list[tuple[float, float]]:
+    """T CrB's unrecorded eruptions as (fractional year, one-standard-deviation uncertainty in years):
+    between the eruptions of 1217 and 1787 at even spacing, a Brownian bridge with TCRB_SIGMA a
+    cycle; before 1217 the mean cycle to 1946 projected back, a random walk plus the error of the mean."""
+    (t0, *_), (t1, *_) = TCRB[0], TCRB[1]
+    n = 7
+    out = [(t0 + k * (t1 - t0) / n, TCRB_SIGMA * math.sqrt(k * (n - k) / n)) for k in range(1, n)]
+    cycles = 9
+    mean = (TCRB[-1][0] - t0) / cycles
+    for k in range(1, TCRB_BACK + 1):
+        s = math.sqrt(k * TCRB_SIGMA ** 2 + (k * TCRB_SIGMA / math.sqrt(cycles)) ** 2)
+        assert s <= TCRB_MAX, (k, s)
+        out.append((t0 - k * mean, s))
+    return sorted(out)
+
+
+def recurrent(events: list[dict], track: int) -> list[dict]:
+    """T CrB's eruptions on the timeline: the records of them, a computed marker with an error bar
+    for each projected eruption, and loose ties to any nova-like record near its place and date."""
+    label = "T Coronae Borealis"
+    stops = [(t, None, date, rec) for t, date, rec in TCRB if rec] + [(t, s, None, None) for t, s in tcrb_projection()]
+    pts, ghosts = [], []
+    for t, s, date, rec in sorted(stops, key=lambda x: x[0]):
+        if rec:
+            hits = [i for i, e in enumerate(events) if not e.get("computed") and (e["year"], e["title"]) == rec]
+            if hits:  # until data/timeline.csv has the row, the arc passes it by
+                pts.append({"i": hits[0], "date": date, "loose": []})
+            continue
+        lo, hi, year = t - s, t + s, math.floor(t)
+        near = [i for i, e in enumerate(events) if not e.get("computed") and e["type"] in ("nova", "uncertain")
+                and t - 2 * s <= e["year"] + .5 <= t + 2 * s
+                and any(x["r"] <= 10 and sep(TCRB_SKY["ra"], TCRB_SKY["dec"], x["ra"], x["dec"]) <= max(x["r"], 3) for x in e["sky"])]
+        bridge = t < TCRB[1][0] and t > TCRB[0][0]
+        why = ("It lies between the eruptions of 1217 and 1787, seven cycles apart, so the date assumes even spacing between them."
+               if bridge else
+               f"It is {round((TCRB[0][0] - t) / ((TCRB[-1][0] - TCRB[0][0]) / 9))} cycles before 1217, at the mean cycle "
+               f"of {(TCRB[-1][0] - TCRB[0][0]) / 9:.1f} years from 1217 to 1946, and stands or falls with the reading of 1217.")
+        detail = (f"By the spacing of its known eruptions, the recurrent nova T Coronae Borealis should have erupted in about "
+                  f"{year}, give or take {s:.0f} years (one standard deviation; the bar spans it). {why} In eruption T CrB "
+                  "rises from about magnitude 10 to 2 within a day and fades below naked-eye sight within about a week, in "
+                  "Corona Borealis, the Chinese asterism Guansuo. The intervals between its eruptions vary by about 2 years a cycle. ")
+        detail += ("Records of a new star near Corona Borealis within twice that range: " + "; ".join(
+            f"“{events[i]['title']}” ({' and '.join(events[i]['cultures'])}, {yr(events[i]['year'])})" for i in near)
+            + ". The dotted lines join them." if near else
+            "No record on this timeline of a new star near Corona Borealis falls within twice that range.")
+        source = "Schaefer 2023; Schaefer 2010"
+        ghosts.append({"year": year, "when": "", "type": "nova", "cultures": [], "computed": True, "track": track,
+                       "lo": round(lo, 1), "hi": round(hi, 1), "title": f"{label}, projected eruption", "detail": detail,
+                       "status": "computed", "source": source, "cites": cite(source), "sky": [dict(TCRB_SKY)]})
+        pts.append({"ghost": len(ghosts) - 1, "date": f"about {year} ± {s:.0f} yr", "loose": near})
+    base = len(events)
+    events.extend(ghosts)
+    for q in pts:
+        if "ghost" in q:
+            q["i"] = base + q.pop("ghost")
+    return [{"name": "T CrB", "label": label, "kind": "nova", "track": track, "pts": pts}]
 
 # The 88 constellations, (RA, Dec, radius) in degrees: the center and spread of the stars in
 # each figure's lines. Records from Hasegawa's catalog say "First seen in Virgo".
@@ -2288,6 +2373,7 @@ def build() -> Path:
     events.sort(key=lambda r: r["year"])
     arcs = periodic(events)
     arcs += remnants(events, 4)
+    arcs += recurrent(events, 6)
     # Common names: those in data/names.csv, and the periodic comet of each recorded return.
     with (DATA / "names.csv").open(encoding="utf-8") as f:
         names = {(int(r["year"]), r["when"], r["title"]): r["name"] for r in csv.DictReader(f)}
