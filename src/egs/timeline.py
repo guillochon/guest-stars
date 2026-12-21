@@ -10,7 +10,7 @@ import shutil
 from pathlib import Path
 
 from . import DATA, OUT, ROOT
-from .grade import grade, overrides
+from .grade import LANE, grade, overrides
 
 PAGE = r"""<!DOCTYPE html>
 <html lang="en">
@@ -19,6 +19,9 @@ PAGE = r"""<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guest stars</title>
 <meta name="claude:search" content="A timeline of comets, guest stars, fireballs and other sky events recorded between 687 BCE and 1900 in the texts, catalogs and oral traditions of Asia, the Near East, India, Africa, Europe, the Americas and Oceania. Each event has an icon for its most likely type and appears in the lane of the culture that recorded it. Select an event to read the record and its source; filter the list by type.">
+<link rel="alternate" type="text/csv" href="guest-stars.csv" title="Every record as CSV, with a link for each source">
+<link rel="alternate" type="text/plain" href="llms.txt" title="A plain-text guide to this page and its data, for agents">
+<script type="application/ld+json">__LD__</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+DW+Pica:ital@0;1&family=IM+Fell+DW+Pica+SC&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
@@ -258,6 +261,10 @@ details.centtable tbody tr:hover td { background: none; }
 .find input { flex: 1; min-width: 0; font: inherit; font-size: 17px; font-style: italic; color: var(--ink); background: none; border: 0; outline: none; padding: 0; }
 .find input::placeholder { color: var(--muted); opacity: .8; }
 .find input::-webkit-search-cancel-button { cursor: pointer; }
+.dl { margin-left: auto; display: inline-flex; align-items: center; gap: 7px; font-family: var(--caps); font-size: 15px; letter-spacing: .06em; color: var(--ink); text-decoration: none; border: 1px solid var(--ink); background: var(--panel); padding: 6px 13px; }
+.dl svg { width: 17px; height: 17px; }
+.dl:hover { color: var(--rubric); border-color: var(--rubric); }
+.dl:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .found { font-family: var(--caps); font-size: 14px; letter-spacing: .06em; color: var(--rubric); }
 .aka { font-style: italic; color: var(--rubric); }
 #detail h3 .aka { font-size: .82em; }
@@ -352,7 +359,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
   <section class="frame" id="detail" aria-live="polite"></section>
   <section style="display:flex;flex-direction:column;gap:16px">
     <h2>Register of records</h2>
-    <div class="findrow"><label class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" id="search" placeholder="Search the register: a year, name, culture or source" aria-label="Search the register" autocomplete="off" spellcheck="false"></label><span id="found" class="found" aria-live="polite"></span></div>
+    <div class="findrow"><label class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" id="search" placeholder="Search the register: a year, name, culture or source" aria-label="Search the register" autocomplete="off" spellcheck="false"></label><span id="found" class="found" aria-live="polite"></span><a class="dl" href="guest-stars.csv" download type="text/csv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10.5l5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Download CSV</a></div>
     <div class="filters" id="filters"></div>
     <div class="frame regframe"><div class="tablewrap" id="tablewrap"><table><thead><tr><th data-k="year" aria-sort="ascending"><button type="button">Year</button></th><th data-k="type" aria-sort="none"><button type="button" aria-label="Type">Type</button></th><th data-k="title" aria-sort="none"><button type="button">Event</button></th><th data-k="cultures" aria-sort="none"><button type="button">Recorded in</button></th><th data-k="source" aria-sort="none"><button type="button">Source</button></th></tr></thead><tbody id="rows"></tbody></table></div><div class="vbar" id="vbar" aria-hidden="true"><div class="thumb"></div></div></div>
     <p class="note">We assigned each type from the wording of the record: we class an object with a tail or motion as a comet, and a fixed object without a tail as a nova candidate. Korean dates follow the traditional reign years of the Samguk sagi, and many of its early entries are copied from Chinese histories. The time axis stretches where records crowd together, so a span of fifty years takes more room in a busy century than in a quiet one. After 1700 the comets are those that Hasegawa lists as seen by eye, most of them found with telescopes.</p>
@@ -368,11 +375,12 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
 const EVENTS = __DATA__;
 const SKY = __SKY__;
 const ARCS = __ARCS__;
-const TYPES = {comet:"Comet", nova:"Guest star (nova candidate)", supernova:"Supernova", meteor:"Meteor or fireball", sky:"Sky glow or dimming", planet:"Planet by day", uncertain:"Comet or nova, unclear"};
-const LANES = [["meso","Near East, Africa & India",["Assyria","Babylonia","Islamic world","Syria","Armenia","Persia","Egypt","West Africa","India"]],["china","China & Southeast Asia",["China","Vietnam","Burma"]],["korea","Korea",["Korea"]],["japan","Japan",["Japan","Ryukyu"]],["rome","Europe, Americas & Oceania",["Greece","Rome","Judea","Byzantium","Europe","Ireland","England","Francia","Rus"]]];
+const TYPES = __TYPES__;
+const LANES = __LANES__;
 // Any culture not listed (the peoples of the Americas, and of Australia and New Zealand)
 // goes to the last lane, where its icons keep a color and symbol of their own.
-const OCEANIA = ["Aboriginal Australia", "Boorong", "Ngarrindjeri", "Bindal", "Māori"];
+const OCEANIA = __OCEANIA__;
+const REGIONS = __REGIONS__;
 const isOceania = c => OCEANIA.includes(c);
 const isAmericas = c => !LANES.some(l => l[2].includes(c)) && !isOceania(c);
 const kindOf = c => isAmericas(c) ? "americas" : isOceania(c) ? "oceania" : LANES[laneOf(c)][0];
@@ -725,7 +733,7 @@ document.querySelectorAll("thead th[data-k]").forEach(th => th.querySelector("bu
 // The search box keeps the rows whose year, name, cultures, source or record holds every word
 // typed, ignoring case and accents.
 const fold = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
-const HAY = EVENTS.map(e => fold([yr(e.year), e.when, e.title, e.name, TYPES[e.type], e.cultures.join(" "), e.source, e.detail].join(" ")));
+const HAY = EVENTS.map(e => fold([e.year_label, e.when, e.title, e.name, e.type_label, e.cultures.join(" "), e.source, e.detail].join(" ")));
 const search = document.getElementById("search"), found = document.getElementById("found");
 let words = [];
 const matches = i => words.every(w => HAY[i].includes(w));
@@ -741,7 +749,7 @@ function drawRows() {
     const tr = document.createElement("tr");
     tr.classList.add("g-" + e.grade);
     if (e.status === "lead") tr.classList.add("rowlead");
-    tr.innerHTML = `<td class="y">${yr(e.year)}</td><td class="i">${icon(e.type)}</td><td></td><td></td><td></td>`;
+    tr.innerHTML = `<td class="y">${e.year_label}</td><td class="i">${icon(e.type)}</td><td></td><td></td><td></td>`;
     named(tr.children[2], e);
     e.cultures.forEach(c => { const s = document.createElement("span"); s.className = "culture"; s.innerHTML = region(kindOf(c)); s.append(c); tr.children[3].append(s); });
     tr.children[4].append(cites(e));
@@ -812,11 +820,11 @@ document.getElementById("plate").addEventListener("click", () => {
   if (i >= 0) { select(i, false); detail.scrollIntoView({block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); }
 });
 document.getElementById("scroll").scrollLeft = Math.max(0, xOf(-250) - 40);
-addEventListener("claude:export", e => e.detail.setRows("#rows", EVENTS.filter(v => !v.computed).map(v => ({Year: yr(v.year), When: v.when, Type: TYPES[v.type], Event: v.title, "Common name": v.name, "Recorded in": v.cultures.join(", "), Detail: v.detail, Source: v.source, Status: v.status}))));
+addEventListener("claude:export", e => e.detail.setRows("#rows", EVENTS.filter(v => !v.computed).map(v => ({Year: v.year_label, When: v.when, Type: v.type_label, Event: v.title, "Common name": v.name, "Recorded in": v.cultures.join("; "), Trust: v.grade, Detail: v.detail, Sources: v.cites.map(c => c.url ? `${c.text} <${c.url}>` : c.text).join("; ")}))));
 
 // Records per century, stacked by region. The stack order keeps neighbouring colors apart.
 {
-  const KINDS = [["japan", "Japan"], ["china", "China and Southeast Asia"], ["korea", "Korea"], ["rome", "Europe"], ["americas", "The Americas"], ["meso", "Near East, Africa and India"], ["oceania", "Oceania"]];
+  const KINDS = ["japan", "china", "korea", "rome", "americas", "meso", "oceania"].map(k => [k, REGIONS[k]]);
   const cent = y => y < 0 ? -(Math.floor((-y - 1) / 100) + 1) : Math.floor((y - 1) / 100) + 1;
   const name = c => { const n = Math.abs(c), s = n % 100 > 10 && n % 100 < 14 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th"; return `${n}${s} century ${c < 0 ? "BCE" : "CE"}`; };
   const span = c => c < 0 ? `${-c * 100}–${-c * 100 - 99} BCE` : `${c * 100 - 99}–${c * 100} CE`;
@@ -952,7 +960,7 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Goldstein 1965", "https://doi.org/10.1086/109679"),
     (r"Basurah 2006", "https://doi.org/10.1016/j.jastp.2005.10.016"),
     (r"Schove 1955", "https://doi.org/10.1029/JZ060i002p00127"),
-    (r"Theophanes, Chronographia.*", "https://archive.org/details/theophanischrono01theo"),
+    (r"Theophanes, Chronographia.*", "https://archive.org/details/bub_gb_QlPPAAAAMAAJ"),
     (r"Rodgers 1952", "https://ui.adsabs.harvard.edu/abs/1952JRASC..46..177R"),
     (r"Preiser-Kapeller 2022", "https://arxiv.org/abs/2206.10109"),
     (r"Barrett 1978.*", "https://ui.adsabs.harvard.edu/abs/1978JRASC..72...81B"),
@@ -1181,6 +1189,583 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Aristotle, Meteor\..*", "https://el.wikisource.org/wiki/%CE%9C%CE%B5%CF%84%CE%B5%CF%89%CF%81%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CE%AC/%CE%91"),
     (r"Josephus, BJ 6\.[\d\-]+", "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0148:book=6"),
     (r"Marmor Parium .*", "https://www-current.chs.harvard.edu/chapter/2-text-and-translation"),
+    # Links found on 2026-12-21 for sources that had none: open texts first, then DOIs, catalogs, Wikipedia.
+    ("'Abd al-Latif al-Baghdadi", 'https://en.wikipedia.org/wiki/Abd_al-Latif_al-Baghdadi'),  # 4: Wikipedia on the author
+    ("Abu'l Fazl, Akbarnama", 'https://archive.org/details/in.ernet.dli.2015.55648'),  # 1: Beveridge tr., vol. 1
+    ("ADART -118A rev\\. 10' \\(Oracc\\)", 'https://oracc.museum.upenn.edu/adsd/adart3/X301181'),  # 1: Oracc ADSD, diary -118A
+    ("ADART -136B obv\\. 4'-5' \\(Oracc\\)", 'https://oracc.museum.upenn.edu/adsd/adart3/X301362'),  # 1: Oracc ADSD, diary -136B
+    ("ADART -144 obv\\. 33'-34' \\(Oracc\\)", 'https://oracc.museum.upenn.edu/adsd/adart3/X301440'),  # 1: Oracc ADSD, diary -144
+    ('ADART -322D obv\\. 3 \\(Oracc\\)', 'https://oracc.museum.upenn.edu/adsd/adart1/X103224'),  # 1: Oracc ADSD, diary -322D
+    ('ADART -381C obv\\. 2 \\(Oracc\\)', 'https://oracc.museum.upenn.edu/adsd/adart1/X103813'),  # 1: Oracc ADSD, diary -381C
+    ("ADART -567 rev\\. 10' \\(Oracc\\)", 'https://oracc.museum.upenn.edu/adsd/adart1/X105670'),  # 1: Oracc ADSD, diary -567
+    ('Agapius', 'https://www.tertullian.org/fathers/agapius_history_02_part2.htm'),  # 1: Vasiliev's PO text, English tr. (tertullian.org)
+    ('Al-Kurdī al-Makkī, al-Tārīkh al-qawīm( \\d+)?', 'https://ar.wikipedia.org/wiki/محمد_طاهر_الكردي'),  # 4: Arabic Wikipedia on the author
+    ('al-Maqrizi, al-Suluk, AH \\d+', 'https://archive.org/details/AAlexandrina-009087'),  # 1: al-Suluk, Cairo ed. (Ziyada/Ashur)
+    ("al-Razi, Tarikh Madinat San'a", 'https://archive.org/details/history00103'),  # 1: Arabic ed. of Tarikh Madinat San'a
+    ('al-Tabari', 'https://en.wikipedia.org/wiki/History_of_the_Prophets_and_Kings'),  # 4: Wikipedia on the Tarikh
+    ('Albertino Mussato', 'https://archive.org/details/bub_gb_Di8jEeG3KpUC'),  # 1: Historia augusta etc., Venice 1636
+    ('Anna Comnena, Alexiad', 'https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad.asp'),  # 1: Dawes tr. 1928, Fordham Sourcebook
+    ('Annales Casinenses', 'https://www.dmgh.de/mgh_ss_19/index.htm#page/303/mode/1up'),  # 1: MGH SS 19, p. 303
+    ('Annales Dorenses', 'https://www.dmgh.de/mgh_ss_27/'),  # 1: MGH SS 27
+    ('Annales Fuldenses( \\d+)?', 'https://www.dmgh.de/mgh_ss_rer_germ_7/'),  # 1: MGH SS rer. Germ. 7 (Kurze 1891)
+    ('Annales Ianuenses', 'https://www.dmgh.de/mgh_ss_18/'),  # 1: MGH SS 18
+    ('Annales Parmenses minores', 'https://www.dmgh.de/mgh_ss_18/'),  # 1: MGH SS 18
+    ('Annales S\\. Dionysii Remenses', 'https://www.dmgh.de/mgh_ss_13/'),  # 1: MGH SS 13
+    ('Annales S\\. Pantaleonis Colonienses', 'https://www.dmgh.de/mgh_ss_rer_germ_18/'),  # 1: MGH SS rer. Germ. 18 (Chronica regia Coloniensis)
+    ('Annals of Boyle', 'https://en.wikipedia.org/wiki/Annals_of_Boyle'),  # 4: Wikipedia
+    ('Annals of Waverley', 'https://archive.org/details/annalesmonastici02luar'),  # 1: Luard, Annales monastici vol. 2 (Rolls Series)
+    ('Antoninus of Florence', 'https://en.wikipedia.org/wiki/Antoninus_of_Florence'),  # 4: Wikipedia on the author
+    ('Aretius', 'https://en.wikipedia.org/wiki/Benedictus_Aretius'),  # 4: Wikipedia on the author
+    ('Balderic', 'https://www.dmgh.de/mgh_ss_7/'),  # 1: MGH SS 7 (Gesta episcoporum Cameracensium)
+    ('Beckwith 1937', 'https://openlibrary.org/works/OL6914762W'),  # 3: Mandan-Hidatsa Myths and Ceremonies, Open Library record
+    ('Beveridge 1939, Akbarnama vol\\. 3, p\\. .*', 'https://archive.org/details/in.ernet.dli.2015.189291'),  # 1: Beveridge tr., vol. 3
+    ('Bonincontri, Annales', 'https://en.wikipedia.org/wiki/Lorenzo_Bonincontri'),  # 4: Wikipedia on the author
+    ('Buko nenpyo', 'https://ja.wikipedia.org/wiki/武江年表'),  # 4: Japanese Wikipedia
+    ('Bzovius( \\d+)?', 'https://en.wikipedia.org/wiki/Abraham_Bzovius'),  # 4: Wikipedia on the author
+    ('Cardan, De rerum varietate', 'https://archive.org/details/bub_gb_nznSgGjLE6QC'),  # 1: Basel 1557 ed.
+    ('Cassius Dio 74', 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/74*.html'),  # 1: Cary tr., LacusCurtius
+    ('Cedrenus', 'https://archive.org/details/bub_gb_WM0GAAAAQAAJ'),  # 1: CSHB ed. (Bekker 1838)
+    ('Chimalpahin 2006, 228-229', 'https://openlibrary.org/works/OL1737593W'),  # 3: Annals of His Time (2006), Open Library record
+    ('Chronica Sancti Benedicti', 'https://www.dmgh.de/mgh_ss_3/'),  # 1: MGH SS 3
+    ('Chronicle of Melrose', 'https://en.wikipedia.org/wiki/Chronicle_of_Melrose'),  # 4: Wikipedia
+    ('Chronicle of Zuqnin', 'https://en.wikipedia.org/wiki/Chronicle_of_Zuqnin'),  # 4: Wikipedia
+    ('Chronicon Bremense', 'https://de.wikipedia.org/wiki/Rynesberch-Chronik'),  # 4: German Wikipedia on the Bremen chronicle (Rinesberch-Schene)
+    ('Chronicon Parmense', 'https://en.wikipedia.org/wiki/Rerum_italicarum_scriptores'),  # 4: Wikipedia on RIS, where it is edited (RIS 9.9)
+    ('Chronicon Taurinense', 'https://archive.org/details/comtographieou01ping'),  # 4: work not identified; Pingré vol. 1, which cites it
+    ('Claudian, De bello Getico', 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Claudian/De_Bello_Gothico*.html'),  # 1: Platnauer tr., LacusCurtius
+    ('Codex Telleriano-Remensis( \\d+[rv])?', 'https://archive.org/details/codextellerianor00unse'),  # 1: Hamy 1899 facsimile
+    ('continuator of Aimoin', 'https://en.wikipedia.org/wiki/Aimoin'),  # 4: Wikipedia on Aimoin
+    ('Cotterill 1954', 'https://openlibrary.org/works/OL10976446W'),  # 3: The Southern Indians, Open Library record
+    ('Crusius, Annales Suevici( [\\d.]+)?', 'https://archive.org/details/bub_gb_FztaRZ7zCNMC'),  # 1: Frankfurt 1595 ed.
+    ('Da Jin guozhi (?P<n>\\d+)', 'https://github.com/kanripo/KR2d0010/blob/master/KR2d0010_{n:03d}.txt'),  # 1: Siku text, Kanripo
+    ('Dangtu xianzhi', 'https://en.wikipedia.org/wiki/Difangzhi'),  # 4: Wikipedia on local gazetteers
+    ('Diarium Romanum', 'https://openlibrary.org/works/OL38836639W'),  # 3: Il diario romano di Antonio di Pietro dello Schiavo (RIS 24.5), Open Library
+    ('Dongtinghu zhi', 'https://en.wikipedia.org/wiki/Difangzhi'),  # 4: Wikipedia on local gazetteers
+    ('Dvina chronicle( \\d+)?', 'https://psrl.csu.ru/toms/Tom_33.shtml'),  # 1: PSRL vol. 33
+    ('Ekkehard, Chronicon universale', 'https://www.dmgh.de/mgh_ss_6/'),  # 1: MGH SS 6
+    ('Eulogium historiarum', 'https://archive.org/details/eulogiumhistoria03hayd'),  # 1: Haydon ed., Rolls Series vol. 3
+    ('Fabricius', 'https://de.wikipedia.org/wiki/Paul_Fabricius'),  # 4: German Wikipedia on Paul Fabricius (identification probable)
+    ('Florence of Worcester, Chronicon', 'https://archive.org/details/chronicleofflore00flor'),  # 1: Forester tr. 1854
+    ('Fujian tongzhi', 'https://en.wikipedia.org/wiki/Difangzhi'),  # 4: Wikipedia on local gazetteers
+    ('Gaguin', 'https://archive.org/details/CompendiumGaguin1497'),  # 1: Compendium de origine et gestis Francorum, 1497
+    ('Genesius, Basileiai( \\d+)?', 'https://en.wikipedia.org/wiki/Joseph_Genesios'),  # 4: Wikipedia on the author
+    ('Gervase of Canterbury, Chronica', 'https://archive.org/details/thehistoricalworksofgerva1'),  # 1: Stubbs ed., Rolls Series vol. 1
+    ('Ghewond, History( \\d+)?', 'https://en.wikipedia.org/wiki/Ghevond'),  # 4: Wikipedia on the author
+    ('(Giovanni )?Villani, Cronica', 'https://it.wikisource.org/wiki/Nuova_Cronica'),  # 1: Nuova Cronica, Italian Wikisource
+    ('Glycas, Annales', 'https://archive.org/details/michaelisglycae01glycgoog'),  # 1: CSHB ed. (Bekker 1836)
+    ('Gregg 1844', 'https://archive.org/details/commerceprairie03greggoog'),  # 1: Commerce of the Prairies, 1844
+    ('Gustyn chronicle( \\d+)?', 'https://psrl.csu.ru/toms/Tom_02.shtml'),  # 1: PSRL vol. 2
+    ('Hayabiki nenreki taisei', 'https://ui.adsabs.harvard.edu/abs/1958SCoA....2..131I'),  # 4: work not found online; Imoto & Hasegawa 1958, which cites it
+    ('Helinand of Froidmont, Chronicon', 'https://en.wikipedia.org/wiki/Helinand_of_Froidmont'),  # 4: Wikipedia on the author
+    ('Herlicius', 'https://de.wikipedia.org/wiki/David_Herlitz'),  # 4: German Wikipedia on the author
+    ('High Hawk count', 'https://en.wikipedia.org/wiki/Winter_count'),  # 4: Wikipedia on winter counts (count printed in Curtis 1908, vol. 3)
+    ('History of the Patriarchs of Alexandria', 'https://en.wikipedia.org/wiki/History_of_the_Patriarchs_of_Alexandria'),  # 4: Wikipedia
+    ('Hosshoji sessho ki', 'https://ui.adsabs.harvard.edu/abs/1958SCoA....2..131I'),  # 4: work not found online; Imoto & Hasegawa 1958, which cites it
+    ('Huguang tongzhi', 'https://github.com/kanripo/KR2k0046'),  # 1: Siku ed., Kanripo
+    ('Hypatian chronicle( \\d+)?', 'https://psrl.csu.ru/toms/Tom_02.shtml'),  # 1: PSRL vol. 2
+    ("Ibn al-'Imad, Shadharat al-dhahab", 'https://en.wikipedia.org/wiki/Ibn_al-Imad'),  # 4: Wikipedia on the author
+    ('Ibn al-Jawzi', 'https://en.wikipedia.org/wiki/Ibn_al-Jawzi'),  # 4: Wikipedia on the author
+    ('Ibn Hayyan, al-Muqtabis( [IVX]+)?', 'https://en.wikipedia.org/wiki/Ibn_Hayyan'),  # 4: Wikipedia on the author
+    ('Ibn Qadi Shuhba, Tarikh', 'https://ar.wikipedia.org/wiki/ابن_قاضي_شهبة'),  # 4: Arabic Wikipedia on the author
+    ('Isidore, Historia Gothorum( \\d+)?', 'https://www.thelatinlibrary.com/isidore/historia.shtml'),  # 1: Latin Library
+    ('Jiangxi tongzhi', 'https://github.com/kanripo/KR2k0043'),  # 1: Siku ed., Kanripo
+    ('Jinan fuzhi', 'https://en.wikipedia.org/wiki/Difangzhi'),  # 4: Wikipedia on local gazetteers
+    ('Joachim Heller', 'https://de.wikipedia.org/wiki/Joachim_Heller'),  # 4: German Wikipedia on the author
+    ('John Malalas', 'https://archive.org/details/ioannismalalaec00malagoog'),  # 1: CSHB ed. (Dindorf 1831)
+    ('Junabadi, Tanbihat al-munajjimin', 'https://doi.org/10.1111/j.1600-0498.1980.tb00372.x'),  # 4: not found online; Kennedy 1980, cited with it
+    ('Keckermann', 'https://en.wikipedia.org/wiki/Bartholomäus_Keckermann'),  # 4: Wikipedia on the author
+    ('Kritoboulos( \\d+)?', 'https://en.wikipedia.org/wiki/Michael_Critobulus'),  # 4: Wikipedia on the author
+    ('Lavater', 'https://en.wikipedia.org/wiki/Ludwig_Lavater'),  # 4: Wikipedia on the author
+    ('Link 1962', 'https://cs.wikipedia.org/wiki/František_Link'),  # 4: Czech Wikipedia on the author (paper not online)
+    ('Lowe 1870', 'https://archive.org/details/naturalphenomen00lowegoog'),  # 1: Natural Phenomena and Chronology of the Seasons
+    ('Lupus Protospatarius', 'https://www.dmgh.de/mgh_ss_5/'),  # 1: MGH SS 5
+    ('Magdeburg Chronicle', 'https://de.wikipedia.org/wiki/Magdeburger_Schöppenchronik'),  # 4: German Wikipedia
+    ('Manilius 1\\.[\\d\\-]+', 'https://www.thelatinlibrary.com/manilius1.html'),  # 1: Latin Library, book 1
+    ('Matthew of Westminster', 'https://archive.org/details/floreshistoriar00luargoog'),  # 1: Luard ed. of Flores historiarum
+    ('Matthew Paris, Historia Anglorum', 'https://archive.org/details/matthaeiparisien0000sirf'),  # 1: Madden ed., Rolls Series
+    ('Meiji Kaei nenkan roku', 'https://ui.adsabs.harvard.edu/abs/1958SCoA....2..131I'),  # 4: work not found online; Imoto & Hasegawa 1958, which cites it
+    ('Meyer, Annales Flandriae( \\d+)?', 'https://archive.org/details/rerumflandricaru00meye'),  # 1: Meyer, Rerum Flandricarum
+    ('Miller 1955', 'https://en.wikipedia.org/wiki/SN_1054'),  # 4: paper not online; Wikipedia on SN 1054
+    ('Ming zhaodai dianze', 'https://ui.adsabs.harvard.edu/abs/1958SCoA....2..131I'),  # 4: work not found online; Imoto & Hasegawa 1958, which cites it
+    ('Morrill 1864(, p\\. \\d+)?', 'https://en.wikipedia.org/wiki/James_Morrill'),  # 4: Wikipedia on the author
+    ('Nan Tangshu (?P<n>\\d+)', 'https://github.com/kanripo/KR2i0018/blob/master/KR2i0018_{n:03d}.txt'),  # 1: Lu You's Nan Tangshu, Kanripo
+    ('Nicephorus Callistus, HE', 'https://archive.org/details/bub_gb_m45aepFl9ggC'),  # 1: Latin tr., Basel 1562
+    ('Nihon kiryaku', 'https://en.wikipedia.org/wiki/Nihon_Kiryaku'),  # 4: Wikipedia
+    ('Nikon chronicle( \\d+)?', 'https://psrl.csu.ru/toms/Tom_09.shtml'),  # 1: PSRL vol. 9
+    ('Novgorod Fourth Chronicle( \\d+)?', 'https://psrl.csu.ru/toms/Tom_04.shtml'),  # 1: PSRL vol. 4
+    ('Olmsted 1834', 'https://archive.org/details/sim_american-journal-of-science_1834-01_25'),  # 1: Am. J. Sci. 25 (1834), p. 354
+    ('Pang 1993', 'https://en.wikipedia.org/wiki/Kuwae'),  # 4: abstract not online; Wikipedia on Kuwae
+    ('Philostorgius( [\\d.]+)?', 'https://www.tertullian.org/fathers/philostorgius.htm'),  # 1: Walford tr., tertullian.org
+    ('Platina, Lives of the Popes', 'https://archive.org/details/thelivesofthepop01platuoft'),  # 1: Benham tr., vol. 1
+    ('Pontano( \\d+)?', 'https://en.wikipedia.org/wiki/Giovanni_Pontano'),  # 4: Wikipedia on the author
+    ('Praetorius', 'https://archive.org/details/bub_gb_1KrLtzKy6aYC'),  # 1: Praetorius, De cometis, 1578
+    ('Pskov chronicle( \\d+)?', 'https://psrl.csu.ru/toms/Tom_05.shtml'),  # 1: PSRL vol. 5
+    ('Qing shilu( \\d+)?', 'https://zh.wikisource.org/wiki/清實錄'),  # 1: Chinese Wikisource
+    ('Radbod of Utrecht, note in the Xanten codex \\(MGH SS 2, p\\. 218\\)', 'https://www.dmgh.de/mgh_ss_2/index.htm#page/218/mode/1up'),  # 1: MGH SS 2, p. 218
+    ('Renshou xianzhi', 'https://en.wikipedia.org/wiki/Difangzhi'),  # 4: Wikipedia on local gazetteers
+    ('Rius 1998 no\\. \\d+', 'http://hdl.handle.net/2445/46945'),  # 2: Rius 1998, Barcelona repository
+    ('Rockenbach 1602', 'https://archive.org/details/comtographieou01ping'),  # 4: not found online; Pingré vol. 1, which cites it
+    ('Romuald of Salerno', 'https://www.dmgh.de/mgh_ss_19/'),  # 1: MGH SS 19
+    ('SAA 10 111 \\(Oracc\\)', 'https://oracc.museum.upenn.edu/saao/saa10/P237234'),  # 1: Oracc SAAo
+    ('SAA 8 334 \\(Oracc\\)', 'https://oracc.museum.upenn.edu/saao/saa08/P236979'),  # 1: Oracc SAAo
+    ('SAA 8 432 \\(Oracc\\)', 'https://oracc.museum.upenn.edu/saao/saa08/P237943'),  # 1: Oracc SAAo
+    ('Sankeki( \\d+)?', 'https://doi.org/10.3389/fspas.2022.832618'),  # 4: not found online; Hattori et al. 2022, cited with it
+    ('Schurmann 1846(, p\\. \\d+)?', 'https://archive.org/details/nativetribessou00taplgoog'),  # 1: reprinted in Woods 1879, Native Tribes of South Australia
+    ('Seydl 1955', 'https://cs.wikipedia.org/wiki/Otto_Seydl'),  # 4: Czech Wikipedia on the author
+    ('Shiji 27', 'https://github.com/kanripo/KR2a0001/blob/master/KR2a0001_300.txt#L3887'),  # 1: Tianguan shu, Kanripo
+    ('Shiji 38', 'https://github.com/kanripo/KR2a0001/blob/master/KR2a0001_400.txt#L6506'),  # 1: Song Weizi shijia, Kanripo
+    ("Sibt ibn al-Jawzi, Mir'at al-zaman", 'https://en.wikipedia.org/wiki/Sibt_ibn_al-Jawzi'),  # 4: Wikipedia on the author
+    ('Sigebert of Gembloux, Chronica', 'https://www.dmgh.de/mgh_ss_6/'),  # 1: MGH SS 6
+    ('Simeon chronicle( \\d+)?', 'https://psrl.csu.ru/toms/Tom_18.shtml'),  # 1: PSRL vol. 18
+    ('Smith 1960', 'https://en.wikipedia.org/wiki/Winter_count'),  # 4: work not identified; Wikipedia on winter counts
+    ('Sophia Second Chronicle( \\d+)?', 'https://psrl.csu.ru/toms/Tom_06.shtml'),  # 1: PSRL vol. 6
+    ('Stanbridge 1858(, p\\. \\d+)?', 'https://archive.org/details/bub_gb_Vl5OAAAAYAAJ'),  # 1: Trans. Philos. Inst. Victoria 2 (1858)
+    ('Stumpf', 'https://en.wikipedia.org/wiki/Johannes_Stumpf'),  # 4: Wikipedia on the author
+    ('Sveyro', 'https://archive.org/details/bub_gb_3OTjAniAteQC'),  # 1: Sueyro, Anales de Flandes, 1624
+    ('Taiping yulan (?P<n>\\d+)', 'https://github.com/kanripo/KR3k0012/blob/master/KR3k0012_{n:03d}.txt'),  # 1: Kanripo
+    ('Tang huiyao (?P<n>\\d+)', 'https://github.com/kanripo/KR2m0002/blob/master/KR2m0002_{n:03d}.txt'),  # 1: Kanripo
+    ('Tena 2011(, [\\d\\-]+)?', 'https://openlibrary.org/works/OL22747813W'),  # 3: Anales de Cuauhtitlan (Tena 2011), Open Library record
+    ('Theophylact Simocatta, Histories', 'https://archive.org/details/theophylactisim00goog'),  # 1: de Boor ed. 1887
+    ('Tianwen kaogulu', 'https://ui.adsabs.harvard.edu/abs/1958SCoA....2..131I'),  # 4: work not found online; Imoto & Hasegawa 1958, which cites it
+    ('Tongjian gangmu 24', 'https://github.com/kanripo/KR2o0020/blob/master/KR2o0020_035.txt'),  # 1: Yupi Tongjian gangmu, Kanripo (file 035 = juan 24)
+    ('Tongjian gangmu 31', 'https://github.com/kanripo/KR2o0020/blob/master/KR2o0020_043.txt'),  # 1: Yupi Tongjian gangmu, Kanripo (file 043 = juan 31)
+    ('Trithemius, Chronicon Hirsaugiense', 'https://en.wikipedia.org/wiki/Johannes_Trithemius'),  # 4: Wikipedia on the author
+    ('Widukind, Res gestae Saxonicae', 'https://www.dmgh.de/mgh_ss_rer_germ_60/'),  # 1: MGH SS rer. Germ. 60
+    ('Wolf, Lectiones memorabiles( \\d+)?', 'https://archive.org/details/iohanvvolfiiicle00wolf_0'),  # 1: Lauingen 1600 ed.
+    ('Xi Wei shu( \\d+)?', 'https://zh.wikipedia.org/wiki/西魏書'),  # 4: Chinese Wikipedia
+    ('Yahya of Antioch, continuation of Eutychius', 'https://archive.org/details/patrologiaorient18pariuoft'),  # 1: Kratchkovsky & Vasiliev, PO 18
+    ('Yau, Weissman & Yeomans 1994', 'https://doi.org/10.1111/j.1945-5100.1994.tb01101.x'),  # 2: Meteoritics 29, 864
+    ('Zapata y Mendoza 1995(, [\\d\\-]+)?', 'https://openlibrary.org/works/OL2437110W'),  # 3: Historia cronológica de Tlaxcala (1995), Open Library record
+    ('Zonaras', 'https://archive.org/details/ioannoutouzonara03zonauoft'),  # 1: Dindorf ed., vol. 3
+    ("'Arif Qandahari, Tarikh-i Akbar Shahi", 'https://archive.org/details/dli.ernet.244042'),  # 1: Tarikh-i Akbari, Rampur 1962 Persian text (DLI scan)
+    ("Abu'l Fazl, Akbarnama \\(Beveridge 1897-1939, vol\\. 3\\)", 'https://archive.org/details/in.ernet.dli.2015.55650'),  # 1: Beveridge translation vol. 3 (DLI scan)
+    ("ADART -(122A|137A|162|82A) (obv|rev)\\. [\\d\\-']+ \\(Oracc\\)", 'http://oracc.org/adsd/adart3'),  # 1: ADSD/ADART vol. 3 (-164 to -61) on Oracc
+    ("ADART -(332A|384) (obv|rev)\\. [\\d\\-']+ \\(Oracc\\)", 'http://oracc.org/adsd/adart1'),  # 1: ADSD/ADART vol. 1 (-651 to -261) on Oracc
+    ('Aimoin', 'https://en.wikipedia.org/wiki/Aimoin'),  # 4: Wikipedia; no edition located
+    ('al-Makin, Chronicle', 'https://archive.org/details/bub_gb_gXT4YnwbyZEC'),  # 1: Erpenius 1625, Historia Saracenica
+    ("al-Maqrizi, Itti'az al-hunafa, AH \\d+", 'https://shamela.ws/book/176'),  # 1: Itti'az al-hunafa, Cairo 1967-73 ed., Shamela full text
+    ("al-Sa'di, Tarikh al-Sudan", 'https://archive.org/details/tarikhessoudanpa00sadauoft'),  # 1: Houdas 1900 French translation
+    ('al-Tabari, Tarikh', 'https://shamela.ws/book/9783'),  # 1: Tarikh al-rusul wa'l-muluk, Shamela full text
+    ('Ali Shah al-Bukhari, Ashjar wa athmar', 'https://www.fihrist.org.uk/catalog/manuscript_1887'),  # 3: Fihrist catalogue, Cambridge UL manuscript
+    ('Annales Beneventani', 'https://www.dmgh.de/mgh_ss_3/index.htm'),  # 1: MGH SS 3 (dMGH)
+    ('Annales Colmarienses maiores', 'https://www.dmgh.de/mgh_ss_17/index.htm'),  # 1: MGH SS 17 (dMGH)
+    ('Annales Egmundani', 'https://www.dmgh.de/mgh_ss_16/index.htm'),  # 1: MGH SS 16 (dMGH)
+    ('Annales Genuenses', 'https://archive.org/details/RerumItalicarumScriptores17'),  # 1: Giorgio Stella, Annales Genuenses, Muratori RIS 17 (1730)
+    ('Annales Magdeburgenses', 'https://www.dmgh.de/mgh_ss_16/index.htm'),  # 1: MGH SS 16 (dMGH)
+    ('Annales Quedlinburgenses( \\d+)?', 'https://www.dmgh.de/mgh_ss_rer_germ_72/index.htm'),  # 1: MGH SS rer. Germ. 72, Giese 2004 (dMGH)
+    ('Annales S\\. Disibodi', 'https://www.dmgh.de/mgh_ss_17/index.htm'),  # 1: MGH SS 17 (dMGH)
+    ('Annales Stederburgenses', 'https://www.dmgh.de/mgh_ss_16/index.htm'),  # 1: MGH SS 16 (dMGH)
+    ('Annals of Burton', 'https://archive.org/details/annalesmonastici01luar'),  # 1: Luard, Annales monastici vol. 1 (Rolls Series 36)
+    ('Anonymus Leobiensis', 'https://en.wikipedia.org/wiki/Anonymus_Leobiensis'),  # 4: Wikipedia; Zahn 1865 ed. not found online
+    ('Antonio di Pietro, Diario romano', 'https://archive.org/details/RerumItalicarumScriptores24'),  # 1: Diarium Romanum, Muratori RIS 24 (1738)
+    ('Attaleiates, History', 'https://archive.org/details/michaelisattali01bekkgoog'),  # 1: Bekker 1853, CSHB
+    ("(Baoding fuzhi|Haining xianzhi|Huimin xianzhi \\d+|Jianning fuzhi|Jingjiang xianzhi|Lu'an fuzhi|Nanchang fuzhi|Qiongzhou fuzhi|Shanghai xianzhi|Yanshan xianzhi|Yunnan tongzhi \\d+|Zezhou zhi)", 'https://en.wikipedia.org/wiki/Gazetteer#China'),  # 4: Wikipedia on Chinese local gazetteers; no edition located
+    ('Benedict of Soracte', 'https://www.dmgh.de/mgh_ss_3/index.htm'),  # 1: MGH SS 3 (dMGH)
+    ('Boece, Scotorum historia \\d+', 'https://archive.org/details/scotorumhistoria00boec'),  # 1: Paris 1526 edition
+    ('Botley 1964', 'https://ui.adsabs.harvard.edu/abs/1964JBAA...74..281B'),  # 2: JBAA 74, 281-297
+    ('Bull Plume count', 'https://en.wikipedia.org/wiki/Winter_count'),  # 4: Wikipedia on winter counts
+    ('Caesarius of Heisterbach', 'https://archive.org/details/dialogusmiraculo01caes'),  # 1: Strange 1851, Dialogus miraculorum vol. 1
+    ('Cardan, De subtilitate \\d+', 'https://archive.org/details/bub_gb_Tmf3wRsurVsC'),  # 1: Cardano, De subtilitate, 1550
+    ('Cavallo 1784', 'https://doi.org/10.1098/rstl.1784.0010'),  # 2: Phil. Trans. 74, 108-111
+    ('(Cedrenus, Historiarum compendium|Scylitzes)', 'https://archive.org/details/GeorgiusCedrenusCompendiumHistoriarumTomusAlterGRLT'),  # 1: Bekker 1839, CSHB Cedrenus vol. 2 (with Scylitzes)
+    ('Chimalpahin 2006, [\\d–-]+', 'https://sup.org/books/history/annals-his-time'),  # 3: Stanford UP page, Annals of His Time
+    ('Chronicle of Admont', 'https://www.dmgh.de/mgh_ss_9/index.htm'),  # 1: Continuatio Admuntensis, MGH SS 9 (dMGH)
+    ('Chronicle of Novalesa', 'https://www.dmgh.de/mgh_ss_7/index.htm'),  # 1: Chronicon Novaliciense, MGH SS 7 (dMGH)
+    ('Chronicon Belgicum', 'https://archive.org/details/bub_gb__kdDAAAAcAAJ'),  # 1: Pistorius 1607, Chronicon magnum Belgicum
+    ('Chronicon Cavense', 'https://archive.org/details/RerumItalicarumScriptores7'),  # 1: Muratori RIS 7 (1725)
+    ('Chronicon pontificum et imperatorum Basileense', 'https://doi.org/10.1177/002182867800900204'),  # 4: no edition located; Dall'Olmo 1978, which quotes it
+    ('Chytraeus', 'https://en.wikipedia.org/wiki/David_Chytraeus'),  # 4: Wikipedia
+    ('Claudian, De bello Gothico [\\d–-]+', 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Claudian/De_Bello_Gothico*.html'),  # 1: Loeb 1922 on LacusCurtius
+    ('Codinus, Patria', 'https://archive.org/details/scriptoresorigi01preggoog'),  # 1: Preger, Scriptores originum Constantinopolitanarum vol. 2 (1907)
+    ('continuator of Guillaume de Nangis', 'https://archive.org/details/chroniquelatined02guiluoft'),  # 1: Geraud 1843, vol. 2
+    ('Couplet', 'https://archive.org/details/confuciussinarum00conf'),  # 1: Confucius Sinarum philosophus 1687, with Tabula chronologica
+    ('Curr 1886, p\\. \\d+', 'https://archive.org/details/australianracei01currgoog'),  # 1: The Australian Race vol. 1
+    ('Dai Nam thuc luc', 'https://en.wikipedia.org/wiki/%C4%90%E1%BA%A1i_Nam_th%E1%BB%B1c_l%E1%BB%A5c'),  # 4: Wikipedia
+    ('de Thou, Historiae sui temporis', 'https://archive.org/details/bub_gb_Aywr7IrhgrcC'),  # 1: London 1733 ed., tomus primus
+    ('Dietrich of Nieheim', 'https://en.wikipedia.org/wiki/Dietrich_of_Nieheim'),  # 4: Wikipedia
+    ('Dubravius, Historia Boiemica \\d+', 'https://archive.org/details/bub_gb_30x_f2JeiLkC'),  # 1: Basel 1575 edition
+    ('Eckstorm( 1621)?', 'https://de.wikipedia.org/wiki/Heinrich_Eckstorm'),  # 4: German Wikipedia; 1621 Historia eclipsium not found online
+    ('Elliot & Dowson 1869, vol\\. 2, pp?\\. [\\d–-]+( n\\.)?', 'https://archive.org/details/india.history.resource.629'),  # 1: History of India vol. 2
+    ('Elliot & Dowson 1872, vol\\. 4, pp?\\. [\\d–-]+( n\\.)?', 'https://archive.org/details/india.history.resource.374'),  # 1: History of India vol. 4
+    ('Elliot & Dowson 1875, vol\\. 6, pp?\\. [\\d–-]+( n\\.)?', 'https://archive.org/details/india.history.resource.372'),  # 1: History of India vol. 6
+    ('Elliot & Dowson 1877, vol\\. 8, pp?\\. [\\d–-]+( n\\.)?', 'https://archive.org/details/india.history.resource.310'),  # 1: History of India vol. 8
+    ('Eutropius 10\\.[\\d.]+', 'https://www.thelatinlibrary.com/eutropius/eutropius10.shtml'),  # 1: Latin Library, book 10
+    ('Farrington 1900', 'https://doi.org/10.2307/533884'),  # 2: The Worship and Folk-Lore of Meteorites, J. Am. Folklore 13
+    ('Flores historiarum', 'https://archive.org/details/floreshistoriaru0002henr'),  # 1: Luard 1890, vol. 2 (Rolls Series 95)
+    ('Fulcher of Chartres, Historia Hierosolymitana', 'https://archive.org/details/historiahierosol00foucuoft'),  # 1: Hagenmeyer 1913
+    ('Gaimar, Estoire des Engleis', 'https://archive.org/details/lestoriedesengle0001thom'),  # 1: Hardy & Martin 1888, vol. 1 (Rolls Series 91)
+    ('Geoffrey of Monmouth, Historia regum Britanniae \\d+', 'https://www.gutenberg.org/ebooks/37848'),  # 1: Giles, Old English Chronicles (Bohn), British History
+    ('Gesta episcoporum Cameracensium', 'https://www.dmgh.de/mgh_ss_7/index.htm'),  # 1: MGH SS 7 (dMGH)
+    ('Ghirardacci', 'https://archive.org/details/bub_gb_SAkw1zVi55gC'),  # 1: Della historia di Bologna, parte seconda, 1669
+    ('Glass Palace Chronicle \\(Hmannan Yazawin\\)', 'https://archive.org/details/in.ernet.dli.2015.99723'),  # 1: Pe Maung Tin & Luce 1923 translation
+    ('Godellus, Chronicon', 'https://www.dmgh.de/mgh_ss_26/index.htm'),  # 1: Chronicon Willelmi Godelli, MGH SS 26 (dMGH)
+    ('Grigor the Priest, Continuation of Matthew of Edessa', 'https://archive.org/details/RecueilDesHistoriensDesCroisadesDocumentsArmeniensTomePremier'),  # 1: RHC Documents armeniens vol. 1
+    ('Hayakawa et al\\. 2019', 'https://doi.org/10.3847/2041-8213/ab42e4'),  # 2: ApJL 884, L18 (Assyrian aurorae)
+    ('Hellmann 1921', 'https://archive.org/details/DieMeteorologieInDenDeutschenFlugschriftenUndFlugblaettern'),  # 1: Abh. Preuss. Akad. 1921
+    ('Hermannus Contractus', 'https://www.dmgh.de/mgh_ss_5/index.htm'),  # 1: MGH SS 5 (dMGH)
+    ('Hirshfeld 2015', 'https://www.harvardmagazine.com/2015/08/william-cranch-bond'),  # 1: Harvard Magazine article on W. C. Bond
+    ('Honcho nendaiki \\d+', 'https://ndlsearch.ndl.go.jp/search?cs=bib&keyword=%E6%9C%AC%E6%9C%9D%E5%B9%B4%E4%BB%A3%E8%A8%98'),  # 3: NDL Search catalogue results
+    ('Houdas 1900, p\\. (?P<p>\\d+)', 'https://archive.org/details/tarikhessoudanpa00sadauoft/page/{p}'),  # 1: Tarikh es-Soudan, Houdas 1900 translation
+    ("Ibn 'Idhari, al-Bayan al-mughrib", 'https://shamela.ws/book/11782'),  # 1: Colin & Levi-Provencal ed., Shamela full text
+    ('Ibn al-Athir, al-Kamil( \\d+\\.\\d+)?', 'https://shamela.ws/book/21712'),  # 1: Tadmuri ed., Shamela full text (volume numbers differ from Beirut ed.)
+    ('Ibn al-Jawzi, al-Muntazam( \\d+\\.\\d+)?', 'https://shamela.ws/book/12406'),  # 1: Beirut 1992 ed., Shamela full text
+    ("Ibn Iyas, Bada'i' al-zuhur", 'https://shamela.ws/book/30059'),  # 1: Mustafa ed., Shamela full text
+    ('Ibn Taghribirdi, al-Nujum al-zahira( \\d+\\.\\d+)?', 'https://shamela.ws/book/11988'),  # 1: Cairo ed., Shamela full text
+    ('Jeremiah 1870', 'https://doi.org/10.1038/003174a0'),  # 2: Nature 3, 174 (Early Mention of the Aurora Borealis); 003046c0 also possible
+    ('John de Taxter, Chronica', 'https://archive.org/details/florentiiwigorni02flor'),  # 1: Thorpe 1849, Florence of Worcester vol. 2 with Bury continuation
+    ('John of Reading, Chronica', 'https://archive.org/details/chronicajohannis00taituoft'),  # 1: Tait 1914
+    ('(Kalhana, Rajatarangini|Stein 1900, vol\\. 2, p\\. \\d+ \\([IVX]+\\.\\d+\\))', 'https://archive.org/details/dli.pahar.1528'),  # 1: Stein 1900 translation vol. 2
+    ('Kirwitzer 1620', 'https://en.wikipedia.org/wiki/Wenceslas_Pantaleon_Kirwitzer'),  # 4: Wikipedia; 1620 treatise not found online
+    ('Köhler 2002', 'https://de.wikipedia.org/wiki/Ulrich_K%C3%B6hler_(Ethnologe)'),  # 4: German Wikipedia on the author; paper not identified
+    ('Leo Grammaticus, Chronographia', 'https://archive.org/details/leonisgrammatic00bekkgoog'),  # 1: Bekker 1842, CSHB
+    ('Littara', 'https://it.wikipedia.org/wiki/Vincenzo_Littara'),  # 4: Italian Wikipedia
+    ('Lycosthenes( 1557)?', 'https://archive.org/details/BIUSante_01429'),  # 1: Prodigiorum ac ostentorum chronicon, Basel 1557
+    ('Malalas, Chronographia( \\d+)?', 'https://archive.org/details/ioannismalalaec00dindgoog'),  # 1: Dindorf 1831, CSHB
+    ('Matteo Palmieri, Liber de temporibus', 'https://en.wikipedia.org/wiki/Matteo_Palmieri'),  # 4: Wikipedia; Scaramella 1906 RIS ed. not found free
+    ('Matthew Paris', 'https://archive.org/details/matthiparisien01pari'),  # 1: Luard, Chronica majora vol. 1 (Rolls Series 57)
+    ('Maurolico', 'https://en.wikipedia.org/wiki/Francesco_Maurolico'),  # 4: Wikipedia
+    ('Meteoritical Bulletin Database \\(Jalandhar\\)', 'https://www.lpi.usra.edu/meteor/metbull.php?code=12069'),  # 1: MetBull entry for Jalandhar
+    ('MGH Poetae \\d+', 'https://www.dmgh.de/mgh_poetae_3/index.htm'),  # 1: MGH Poetae 3 (dMGH)
+    ('Ming shi gao \\d+', 'https://zh.wikisource.org/wiki/%E6%98%8E%E5%8F%B2%E7%A8%BF'),  # 1: Wikisource
+    ('Mizaud', 'https://en.wikipedia.org/wiki/Antonio_Mizauld'),  # 4: Wikipedia
+    ("Mu'tamad Khan, Iqbalnama-i Jahangiri", 'https://archive.org/details/india.history.resource.372'),  # 1: extracts in Elliot & Dowson vol. 6
+    ('Nicephorus Gregoras, Byzantine History', 'https://archive.org/details/nicephorigregor00bekkgoog'),  # 1: Schopen 1829, CSHB vol. 1
+    ('Nihon ryoiki', 'https://en.wikipedia.org/wiki/Nihon_Ry%C5%8Diki'),  # 4: Wikipedia
+    ('Nizam ud-Din Ahmad, Tabaqat-i Akbari', 'https://archive.org/details/in.ernet.dli.2015.2530'),  # 1: De translation (Bibliotheca Indica), 1936 vol.
+    ('Novgorod Second Chronicle \\d+', 'https://psrl.csu.ru/toms/Tom_30.shtml'),  # 1: PSRL 30
+    ('Olson et al\\. 2010', 'https://en.wikipedia.org/wiki/1860_Great_Meteor'),  # 4: Wikipedia; the S&T July 2010 article is not online free
+    ('Paulus Diaconus \\d+\\.\\d+', 'https://www.dmgh.de/mgh_auct_ant_2/index.htm'),  # 1: Historia Romana, MGH AA 2 (dMGH)
+    ('Philostorgius, HE', 'https://www.tertullian.org/fathers/philostorgius.htm'),  # 1: Walford translation
+    ('Plutarch, Caes\\. (?P<c>\\d+)\\.\\d+', 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html#{c}'),  # 1: Loeb on LacusCurtius
+    ('Pontanus( \\d+)?', 'https://en.wikipedia.org/wiki/Johannes_Isacius_Pontanus'),  # 4: Wikipedia; Historia Gelrica 1639 not found online
+    ('Procopius, Wars [12]\\.\\d+', 'https://www.gutenberg.org/ebooks/16764'),  # 1: Dewing translation, Books I-II
+    ('Procopius, Wars [34]\\.\\d+', 'https://www.gutenberg.org/ebooks/16765'),  # 1: Dewing translation, Books III-IV
+    ('Pskov First Chronicle \\d+', 'https://psrl.csu.ru/toms/Tom_05.shtml'),  # 1: PSRL 5
+    ('Ralph de Diceto, Ymagines historiarum', 'https://archive.org/details/radulfidedicetod01dice'),  # 1: Stubbs 1876, vol. 1 (Rolls Series 68)
+    ('Reyes García 2001, [\\d–-]+', 'https://search.worldcat.org/search?q=Anales+de+Juan+Bautista+Reyes+Garc%C3%ADa'),  # 3: WorldCat search, Anales de Juan Bautista (CIESAS 2001)
+    ('Robert of Torigni', 'https://www.dmgh.de/mgh_ss_6/index.htm'),  # 1: MGH SS 6 (dMGH)
+    ('Roger of Hoveden', 'https://archive.org/details/chronicamagistri01roge'),  # 1: Stubbs 1868, vol. 1 (Rolls Series 51)
+    ('Romuald of Salerno, Chronicon', 'https://www.dmgh.de/mgh_ss_19/index.htm'),  # 1: MGH SS 19 (dMGH)
+    ('SAA 8 \\d+ \\(Oracc\\)', 'http://oracc.org/saao/saa08'),  # 1: SAA 8 on Oracc
+    ('Santucci', 'https://en.wikipedia.org/wiki/Antonio_Santucci'),  # 4: Wikipedia
+    ('(Shinzanshu|Taiseiki)', 'https://ui.adsabs.harvard.edu/abs/1958SCoA....2..131I'),  # 4: no edition identified; Imoto & Hasegawa 1958, which quotes it
+    ('Sicard of Cremona, Chronicon', 'https://www.dmgh.de/mgh_ss_31/index.htm'),  # 1: MGH SS 31 (dMGH)
+    ('Sigeberti auctarium Mortui Maris', 'https://www.dmgh.de/mgh_ss_6/index.htm'),  # 1: MGH SS 6 (dMGH)
+    ('Simeon of Durham', 'https://archive.org/details/symeonismonachiopera2'),  # 1: Arnold 1885, vol. 2, Historia regum
+    ('Smyth 1878, p\\. (?P<p>\\d+)', 'https://archive.org/details/aboriginesofvict01smyt/page/{p}'),  # 1: Aborigines of Victoria vol. 1
+    ('Sozomen, HE', 'https://www.newadvent.org/fathers/2602.htm'),  # 1: NPNF2 vol. 2 on New Advent
+    ('Suka, Rajatarangini', 'https://archive.org/details/in.ernet.dli.2015.530049'),  # 1: Dutt 1898, Kings of Kashmira vol. 3
+    ('Sviatskij 1934', 'https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D1%8F%D1%82%D1%81%D0%BA%D0%B8%D0%B9,_%D0%94%D0%B0%D0%BD%D0%B8%D0%B8%D0%BB_%D0%9E%D1%81%D0%B8%D0%BF%D0%BE%D0%B2%D0%B8%D1%87'),  # 4: Russian Wikipedia on the author
+    ('Tankersley 2025', 'https://en.wikipedia.org/wiki/Great_Comet_of_1811'),  # 4: Wikipedia; 2025 paper not identified
+    ('Tena 2012, [\\d–-]+', 'https://search.worldcat.org/search?q=Tres+cr%C3%B3nicas+mexicanas+Tena'),  # 3: WorldCat search, Tres cronicas mexicanas (Conaculta 2012)
+    ('Thietmar, Chronicon', 'https://www.dmgh.de/mgh_ss_rer_germ_n_s_9/index.htm'),  # 1: MGH SS rer. Germ. N.S. 9 (dMGH)
+    ('Tokugawa jikki', 'https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B7%9D%E5%AE%9F%E7%B4%80'),  # 4: Japanese Wikipedia
+    ('Townsend 2010, [\\d–-]+', 'https://sup.org/books/history/here-year'),  # 3: Stanford UP page, Here in This Year
+    ('Tver chronicle \\d+', 'https://psrl.csu.ru/toms/Tom_15.shtml'),  # 1: PSRL 15
+    ('Voskresensk chronicle \\d+', 'https://psrl.csu.ru/toms/Tom_08.shtml'),  # 1: PSRL 8
+    ('Wikipedia, Ogi \\(meteorite\\)', 'https://en.wikipedia.org/wiki/Ogi_(meteorite)'),  # 4: Wikipedia
+    ('Wood n\\.d\\.', 'https://nahuatl.wired-humanities.org/content/citlalin-popoca'),  # 1: Online Nahuatl Dictionary entry citlalin popoca
+    ('Xu Tangshu \\d+', 'https://zh.wikipedia.org/wiki/%E7%BA%8C%E5%94%90%E6%9B%B8'),  # 4: Chinese Wikipedia
+    ('Zonaras, Epitome', 'https://archive.org/details/ioannoutouzonara03zonauoft'),  # 1: Dindorf 1868-75, vol. 3
+    ('A\\. de Tummulillis, Notabilia temporum', 'https://archive.org/details/notabiliatemporu00tumm'),  # 1: Corvisieri ed. 1890 (FSI 7)
+    ('Acropolites, Annales', 'https://archive.org/details/bub_gb_DbVYt63HgnYC'),  # 1: Bonn CSHB ed. 1836
+    ("ADART -122D rev\\. 4' \\(Oracc\\)", 'https://oracc.museum.upenn.edu/adsd/adart3/X301224'),  # 1: Oracc ADSD diary -122D
+    ("ADART -140A rev\\. 12' \\(Oracc\\)", 'https://oracc.museum.upenn.edu/adsd/adart3/X301401'),  # 1: Oracc ADSD diary -140A
+    ("ADART -266A rev\\. 9' \\(Oracc\\)", 'https://oracc.museum.upenn.edu/adsd/adart1/X102661'),  # 1: Oracc ADSD diary -266A
+    ('ADART -342A obv\\. 5 \\(Oracc\\)', 'https://oracc.museum.upenn.edu/adsd/adart1/X103421'),  # 1: Oracc ADSD diary -342A
+    ('ADART -391 obv\\. 4 \\(Oracc\\)', 'https://oracc.museum.upenn.edu/adsd/adart1/X103910'),  # 1: Oracc ADSD diary -391
+    ('Ademar of Chabannes, Chronicon', 'https://www.dmgh.de/mgh_ss_4/index.htm'),  # 1: MGH SS 4 (Pertz 1841)
+    ('al-Azdi, Tarikh al-Mawsil', 'https://archive.org/details/AAlexandrina-146505'),  # 1: Cairo ed. 1967 (Bibliotheca Alexandrina scan)
+    ('al-Maqrizi', 'https://en.wikipedia.org/wiki/Al-Maqrizi'),  # 4: Wikipedia on the author
+    ("al-Mas'udi, al-Tanbih", 'https://archive.org/details/dli.ernet.325390'),  # 1: de Goeje ed. 1894 (BGA 8)
+    ('al-Samarqandi', 'https://en.wikipedia.org/wiki/Abd-al-Razzaq_Samarqandi'),  # 4: Wikipedia on Abd al-Razzaq Samarqandi
+    ("al-Ya'qubi, Tarikh", 'https://en.wikipedia.org/wiki/Al-Yaqubi'),  # 4: Wikipedia on the author
+    ('Alsted', 'https://archive.org/details/thesauruschronol00alst'),  # 1: Thesaurus chronologiae 1624
+    ('Annales Burburgenses', 'https://www.dmgh.de/mgh_ss_16/index.htm'),  # 1: MGH SS 16
+    ('Annales de Dunstaplia', 'https://archive.org/details/annalesmonastici03luar'),  # 1: Luard, Annales monastici 3 (RS 36) 1866
+    ('Annales Erphesfurdenses', 'https://www.dmgh.de/mgh_ss_rer_germ_42/index.htm'),  # 1: MGH SS rer. Germ. 42 (Monumenta Erphesfurtensia)
+    ('Annales Gradicenses', 'https://www.dmgh.de/mgh_ss_17/index.htm'),  # 1: MGH SS 17
+    ('Annales Mediolanenses', 'https://archive.org/details/RerumItalicarumScriptores16'),  # 1: Muratori RIS 16 (1730)
+    ('Annales Rosenveldenses', 'https://www.dmgh.de/mgh_ss_16/index.htm'),  # 1: MGH SS 16
+    ('Annales S\\. Jacobi Leodienses', 'https://www.dmgh.de/mgh_ss_16/index.htm'),  # 1: MGH SS 16
+    ('Annales Veterocellenses', 'https://www.dmgh.de/mgh_ss_16/index.htm'),  # 1: MGH SS 16
+    ('Annals of Clonmacnoise( \\d+)?', 'https://archive.org/details/annalsofclonmacn00murp'),  # 1: Murphy ed. 1896
+    ('Anqing fuzhi', 'https://en.wikipedia.org/wiki/Difangzhi'),  # 4: Wikipedia on Chinese local gazetteers
+    ('Apian', 'https://en.wikipedia.org/wiki/Petrus_Apianus'),  # 4: Wikipedia on the author
+    ('Augustine, De urbis excidio( [\\d.]+)?', 'https://bkv.unifr.ch/works/cpl-312/versions/de-la-ruine-de-rome/divisions/1'),  # 1: French trans. Burlereaux 1869 (BKV)
+    ('Bar Hebraeus, Chronography', 'https://archive.org/details/b31365334'),  # 1: Budge trans. 1932
+    ('Berthold of Zwiefalten, Chronicon', 'https://www.dmgh.de/mgh_ss_10/index.htm'),  # 1: MGH SS 10
+    ('Boece, Scotorum historia appendix', 'https://en.wikipedia.org/wiki/Hector_Boece'),  # 4: Wikipedia on the author (appendix in 1574 Ferrerius ed.)
+    ('Britton 1937', 'https://search.worldcat.org/search?q=Britton+%22meteorological+chronology+to+A.D.+1450%22'),  # 3: WorldCat search: Geophysical Memoirs 70
+    ('Burchard of Ursperg, Chronicon', 'https://www.dmgh.de/mgh_ss_rer_germ_16/index.htm'),  # 1: MGH SS rer. Germ. 16 (Holder-Egger & Simson 1916)
+    ('Camerarius', 'https://en.wikipedia.org/wiki/Joachim_Camerarius'),  # 4: Wikipedia on the author
+    ('Cassiodorus, Chronica', 'https://www.dmgh.de/mgh_auct_ant_11/index.htm'),  # 1: MGH Auct. ant. 11 (Mommsen 1894)
+    ('Cavitelli', 'https://archive.org/details/bub_gb_iX0fpjY_U9EC'),  # 1: Annales Cremonenses 1588
+    ('Changshan xianzhi', 'https://en.wikipedia.org/wiki/Difangzhi'),  # 4: Wikipedia on Chinese local gazetteers
+    ('Chronica apostolorum et imperatorum Basileensia', 'https://www.dmgh.de/mgh_ss_31/index.htm'),  # 1: MGH SS 31 (Chronicon pontificum et imperatorum Basileense), probable
+    ('Chronicle of Angers', 'https://archive.org/details/recueildannalesa00halp'),  # 1: Halphen, Recueil d'annales angevines 1903
+    ('Chronicle of Poitou', 'https://archive.org/details/comtographieou01ping'),  # 4: no ed. found; cited via Pingré 1783 vol. 1
+    ('Chronicon Bossianum', 'https://it.wikipedia.org/wiki/Donato_Bossi'),  # 4: Wikipedia on Donato Bossi
+    ('Chronicon Estense', 'https://archive.org/details/RerumItalicarumScriptores15'),  # 1: Muratori RIS 15 (1729)
+    ('Chronicon Rotomagense', 'https://archive.org/details/comtographieou01ping'),  # 4: no ed. found; cited via Pingré 1783 vol. 1
+    ('Cicero, Div\\.( [\\d.]+)?', 'https://www.thelatinlibrary.com/cicero/divinatione1.shtml'),  # 1: Latin Library, De divinatione 1
+    ('Claudian, IV Cons\\. Hon\\.( [\\d–-]+)?', 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Claudian/De_IV_Consulatu_Honorii*.html'),  # 1: LacusCurtius, Loeb text
+    ('Comiers', 'https://archive.org/details/bub_gb_14L10T4GVgoC'),  # 1: La nature et presage des cometes 1665
+    ('Cosmae chronica, continuatio canonicorum Wissegradensium', 'https://www.dmgh.de/mgh_ss_9/index.htm'),  # 1: MGH SS 9
+    ('Cromer( \\d+)?', 'https://archive.org/details/bub_gb_Tk5gqoktPysC'),  # 1: De origine et rebus gestis Polonorum, 1568 ed.
+    ('Curtis 1908', 'https://archive.org/details/northamericanind0003vari'),  # 1: The North American Indian vol. 3, 1908
+    ('Dai Viet su ky', 'https://zh.wikisource.org/wiki/大越史記全書'),  # 1: Wikisource text
+    ('Dempsey 1965', 'https://search.worldcat.org/search?q=Dempsey+%22Blackfoot+winter+count%22'),  # 3: WorldCat search: Glenbow occasional paper 1
+    ('Dlugosz( \\d+)?', 'https://en.wikipedia.org/wiki/Jan_Długosz'),  # 4: Wikipedia on the author
+    ('Durán 1867', 'https://archive.org/details/historiadelasind01dur'),  # 1: Ramírez ed. vol. 1, 1867
+    ('Einhard, Vita Karoli', 'https://www.dmgh.de/mgh_ss_rer_germ_25/index.htm'),  # 1: MGH SS rer. Germ. 25 (Holder-Egger 1911)
+    ('Engelhus, Chronicon', 'https://archive.org/details/scriptoresrerumbrunsvicensium1'),  # 1: Leibniz, SS rer. Brunsvic. (Engelhus in vol. 2)
+    ('Eutychius', 'https://archive.org/details/CheikhoEutychiiPatriarchaeAlexandriniAnnalesPart1'),  # 1: Cheikho ed. (CSCO)
+    ('Flodoard, Annales', 'https://archive.org/details/lesannalesdeflod00floduoft'),  # 1: Lauer ed. 1905
+    ('Foresti, Supplementum chronicarum( \\d+)?', 'https://archive.org/details/A3350661'),  # 1: Supplementum chronicarum 1486
+    ('Funccius', 'https://archive.org/details/bib_fict_9736975'),  # 1: Funck, Chronologia 1601
+    ('Garcilaso 1609, bk\\. \\d+ ch\\. \\d+', 'https://archive.org/details/comentarios-reales-de-los-incas-1609'),  # 1: Comentarios reales 1609
+    ('Garcilaso 1617, bk\\. \\d+ ch\\. \\d+', 'https://archive.org/details/historiagenerald00vega'),  # 1: Historia general del Peru 1617
+    ('George the Monk', 'https://archive.org/details/theophanesconti00theogoog'),  # 1: Bonn CSHB Theophanes Continuatus etc. 1838
+    ('Gesta Stephani', 'https://archive.org/details/chroniclesofreig03howl'),  # 1: Howlett, Chronicles vol. 3 (RS 82)
+    ('Ghirardacci, Historia di Bologna( [\\d.]+)?', 'https://archive.org/details/dellahistoriadib00ghir'),  # 1: Della historia di Bologna 1605
+    ('Glenbow Museum n\\.d\\.', 'https://en.wikipedia.org/wiki/Glenbow_Museum'),  # 4: Wikipedia on the Glenbow Museum
+    ('Grandes Chroniques de France', 'https://archive.org/details/lesgrandeschroni06viar'),  # 1: Viard ed. vol. 6
+    ('Guglielmo Schiavina, Annales Alexandrini', 'https://archive.org/details/HistoriaePatriaeMonumenta11'),  # 1: Historiae patriae monumenta (1863)
+    ('Haishan ji', 'https://zh.wikisource.org/wiki/隋煬帝海山記'),  # 1: Wikisource text
+    ('Hejian xianzhi', 'https://en.wikipedia.org/wiki/Difangzhi'),  # 4: Wikipedia on Chinese local gazetteers
+    ('Henry Knighton', 'https://archive.org/details/chroniconhenrici01knig'),  # 1: Lumby ed. vol. 1 (RS 92)
+    ('Herodian 1\\.14(\\.\\d+)?', 'https://www.tertullian.org/fathers/herodian_01_book1.htm'),  # 1: Echols trans. 1961, book 1
+    ('Historia Bononiensis', 'https://archive.org/details/RerumItalicarumScriptores18'),  # 1: Muratori RIS 18 (Historia miscella Bononiensis)
+    ('Honorius Augustodunensis, Summa et imago mundi', 'https://www.dmgh.de/mgh_ss_10/index.htm'),  # 1: MGH SS 10
+    ('Howard 1960a', 'https://archive.org/details/bulletin1731960smit/page/335'),  # 1: BAE Bull. 173 (Anth. Pap. 61), pp. 335-416
+    ('Howard 1960b', 'https://doi.org/10.2307/480740'),  # 2: Ethnohistory 7
+    ('Howard 1976', 'https://doi.org/10.1080/2052546.1976.11908759'),  # 2: Plains Anthropologist memoir 11
+    ('Hunan tongzhi( \\d+)?', 'https://en.wikipedia.org/wiki/Difangzhi'),  # 4: Wikipedia on Chinese local gazetteers
+    ("Ibn 'Isa", 'https://ui.adsabs.harvard.edu/abs/1992QJRAS..33....5R'),  # 4: no ed. found; cited via Rada & Stephenson 1992
+    ('Ibn al-Athir, al-Kamil, AH \\d+', 'https://archive.org/details/kamil-Tornberg'),  # 1: Tornberg ed. (1851-76)
+    ('Ibn al-Qalanisi, Tarikh Dimashq', 'https://archive.org/details/tarikhabiyala00ibnauoft'),  # 1: Amedroz ed. 1908
+    ("Ibn Iyas, Bada'i' al-zuhur, AH \\d+", 'https://en.wikipedia.org/wiki/Ibn_Iyas'),  # 4: Wikipedia on the author
+    ('Ibn Tulun', 'https://ar.wikipedia.org/wiki/ابن_طولون_الصالحي'),  # 4: Arabic Wikipedia on the author
+    ('Jeungbo munheon bigo( \\d+)?', 'https://zh.wikisource.org/wiki/增補文獻備考'),  # 1: Wikisource text
+    ('Jiaxing fuzhi', 'https://en.wikipedia.org/wiki/Difangzhi'),  # 4: Wikipedia on Chinese local gazetteers
+    ('Jingyan xianzhi', 'https://en.wikipedia.org/wiki/Difangzhi'),  # 4: Wikipedia on Chinese local gazetteers
+    ('John K\\. Bear count', 'https://doi.org/10.1080/2052546.1976.11908759'),  # 2: Howard 1976, Plains Anthropologist
+    ('John of Worcester, Chronicle', 'https://archive.org/details/florentiiwigorni02flor'),  # 1: Thorpe ed. vol. 2, 1849
+    ('Kazi Ahmad Ghaffari, Nigaristan', 'https://en.wikipedia.org/wiki/Ahmad_Ghaffari_Qazvini'),  # 4: Wikipedia on the author
+    ('Konendai shiki', 'https://ui.adsabs.harvard.edu/abs/1958SCoA....2..131I'),  # 4: no ed. found; cited via Imoto & Hasegawa 1958
+    ('Lampridius, Life of Commodus', 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Commodus*.html'),  # 1: LacusCurtius, Historia Augusta
+    ('Leo the Deacon, History [\\d.]+', 'https://archive.org/details/leonisdiaconica00theogoog'),  # 1: Bonn CSHB ed. 1828
+    ('Liudprand, Antapodosis( \\d+)?', 'https://www.dmgh.de/mgh_ss_rer_germ_41/index.htm'),  # 1: MGH SS rer. Germ. 41 (Becker 1915)
+    ('Lubienietzki 1667', 'https://archive.org/details/bub_gb_ed6PpMG3aVsC'),  # 1: Theatrum cometicum (1681 issue)
+    ('Lydus, De ostentis( \\d+)?', 'https://archive.org/details/joanneslaurenti00wachgoog'),  # 1: Wachsmuth ed. 1897
+    ('Malvecius, Chronicon', 'https://archive.org/details/RerumItalicarumScriptores14'),  # 1: Muratori RIS 14 (Chronicon Brixianum)
+    ('Matteo Villani, Cronica( \\d+)?', 'https://archive.org/details/b29325365_0001'),  # 1: Moutier ed. 1825 vol. 1
+    ('Matthew Paris, Chronica maiora', 'https://archive.org/details/matthiparisiens01luargoog'),  # 1: Luard ed. (RS 57)
+    ('McAfee & Barlow 2016', 'https://doi.org/10.19130/iifl.tlalocan.1952.360'),  # 2: Tlalocan 3(2), Anales de San Gregorio Acapulco
+    ('Meteoritical Bulletin Database \\(Nogata\\)', 'https://www.lpi.usra.edu/meteor/metbull.php?sea=Nogata&sfor=names&stype=exact'),  # 1: MetBull name search Nogata (site blocks bots; unverified)
+    ('Miechowita( \\d+)?', 'https://archive.org/details/chronicaabortupo00miec'),  # 1: Chronica Polonorum 1521
+    ('Ming shilu', 'https://zh.wikisource.org/wiki/明實錄'),  # 1: Wikisource text
+    ('Mizu kagami', 'https://ja.wikisource.org/wiki/水鏡'),  # 1: Wikisource text
+    ("Muhammad 'Ali, Burhan al-Futuh", 'https://archive.org/details/the-history-of-india-as-told-by-its-own-historians-vol-8'),  # 1: Elliot & Dowson vol. 8 (extract)
+    ('Nektarios, Epitome', 'https://en.wikipedia.org/wiki/Nectarius_of_Jerusalem'),  # 4: Wikipedia on the author
+    ('Nicetas Choniates, History', 'https://archive.org/details/nicetaechoniata01chongoog'),  # 1: Bonn CSHB ed. 1835
+    ('Nihon temmon shiryo( \\d+)?', 'https://dl.ndl.go.jp/pid/1063788'),  # 1: NDL scan, Kanda 1935
+    ('Nongtian yuhua( \\d+)?', 'https://ctext.org/wiki.pl?if=gb&res=6145512'),  # 1: ctext wiki text
+    ('Novgorod Third Chronicle( \\d+)?', 'https://psrl.csu.ru/toms/Tom_03.shtml'),  # 1: PSRL vol. 3
+    ('Ovalle 1646', 'https://archive.org/details/historicarelacio00oval_0'),  # 1: Historica relacion 1646
+    ('Pe Maung Tin & Luce 1923, p\\. \\d+', 'https://archive.org/details/in.ernet.dli.2015.99723'),  # 1: Glass Palace Chronicle 1923
+    ('Pier Candido Decembrio', 'https://archive.org/details/RerumItalicarumScriptores20'),  # 1: Muratori RIS 20 (Vita Philippi Mariae)
+    ('Polydore Vergil( \\d+)?', 'https://archive.org/details/bub_gb_LcXYNKVo1swC'),  # 1: Anglica historia, Basel 1534
+    ("Povest' vremennykh let( \\d+)?", 'https://ru.wikisource.org/wiki/Повесть_временных_лет'),  # 1: Wikisource text
+    ('Pseudo-Sphrantzes, Chronicon Maius', 'https://archive.org/details/fallofbyzantine00gerg'),  # 1: Philippides trans. 1980
+    ('Ptolemy of Lucca, Historia ecclesiastica', 'https://archive.org/details/RerumItalicarumScriptores11'),  # 1: Muratori RIS 11
+    ('Raczka 1979', 'https://search.worldcat.org/search?q=Raczka+%22Winter+count%22+Blackfoot'),  # 3: WorldCat search
+    ('Ralph of Coggeshall, Chronicon Anglicanum', 'https://archive.org/details/ChroniconAnglicanum'),  # 1: Stevenson ed. 1875 (RS 66)
+    ('Riccioli( 1651)?', 'https://archive.org/details/bub_gb_KcKeqsUu7FwC'),  # 1: Almagestum novum 1651
+    ('Robert of Torigni, Chronica', 'https://archive.org/details/chroniclesofreig04howl'),  # 1: Howlett, Chronicles vol. 4 (RS 82)
+    ('Roger of Howden, Chronica', 'https://archive.org/details/chronicamagistri01roge'),  # 1: Stubbs ed. vol. 1 (RS 51)
+    ('Rosales, Historia general del Reyno de Chile', 'https://archive.org/details/historiageneral01rosagoog'),  # 1: Vicuña Mackenna ed. 1877
+    ('SAA 8 303 \\(Oracc\\)', 'https://oracc.museum.upenn.edu/saao/saa08/P236917'),  # 1: Oracc SAAo
+    ('SAA 8 35 \\(Oracc\\)', 'https://oracc.museum.upenn.edu/saao/saa08/P336584'),  # 1: Oracc SAAo
+    ('Saba Malaspina( [\\d.]+)?', 'https://www.dmgh.de/mgh_ss_35/index.htm'),  # 1: MGH SS 35 (Koller & Nitschke 1999)
+    ('Schove & Ho 1959', 'https://search.worldcat.org/search?q=%22Journal+of+the+British+Astronomical+Association%22'),  # 3: JBAA 69 (not on ADS); WorldCat journal search
+    ('Sepúlveda y Herrera 1995', 'https://search.worldcat.org/search?q=Sep%C3%BAlveda+%22Anales+mexicanos%22'),  # 3: WorldCat search: Anales mexicanos
+    ('Shanxi tongzhi', 'https://en.wikipedia.org/wiki/Difangzhi'),  # 4: Wikipedia on Chinese local gazetteers
+    ('Shiryo sohran', 'https://ja.wikipedia.org/wiki/史料綜覧'),  # 4: Japanese Wikipedia on the work
+    ('Sifridus presbyter, Epitome', 'https://www.dmgh.de/mgh_ss_25/index.htm'),  # 1: MGH SS 25
+    ('Sigonius', 'https://en.wikipedia.org/wiki/Carlo_Sigonio'),  # 4: Wikipedia on the author
+    ('Simeon of Durham, Historia regum', 'https://archive.org/details/symeonismonachiopera2'),  # 1: Arnold ed. vol. 2 (RS 75)
+    ('Socrates, HE( [\\d.]+)?', 'https://www.newadvent.org/fathers/26016.htm'),  # 1: NPNF trans., book 6
+    ('Srivara, Jaina-Rajatarangini', 'https://archive.org/details/in.ernet.dli.2015.38805'),  # 1: Dutt trans. 1898
+    ('Stepanos Taronetsi, Universal History', 'https://archive.org/details/desstephanosvont00step'),  # 1: Gelzer & Burckhardt trans. 1907
+    ('Suka, Rajatarangini \\(Dutt 1898, p\\. \\d+\\)', 'https://archive.org/details/in.ernet.dli.2015.38805'),  # 1: Dutt trans. 1898
+    ('Symeon Magister, Annales', 'https://archive.org/details/theophanesconti00theogoog'),  # 1: Bonn CSHB ed. 1838
+    ('Taiyuan xianzhi( \\d+)?', 'https://en.wikipedia.org/wiki/Difangzhi'),  # 4: Wikipedia on Chinese local gazetteers
+    ('Tarikh-i Alfi', 'https://en.wikipedia.org/wiki/Tarikh-i_Alfi'),  # 4: Wikipedia on the work
+    ('Theophanes', 'https://archive.org/details/bub_gb_QlPPAAAAMAAJ'),  # 1: de Boor ed. 1883
+    ('Thomas Walsingham, Historia Anglicana', 'https://archive.org/details/historiaanglican01wals'),  # 1: Riley ed. vol. 1 (RS 28)
+    ('Tommaso Fecini, Cronaca senese', 'https://search.worldcat.org/search?q=%22Cronache+senesi%22+Lisini+Iacometti'),  # 3: WorldCat search: Cronache senesi, RIS2 15.6
+    ('Townsend 2010(, [\\d–-]+)?', 'https://search.worldcat.org/search?q=Townsend+%22Here+in+This+Year%22'),  # 3: WorldCat search: Stanford UP 2010
+    ('Vaquero et al\\. 2000', 'https://doi.org/10.3989/alqantara.2000.v21.i1.413'),  # 2: Al-Qantara 21
+    ('Wenxian tongkao( \\d+)?', 'https://zh.wikisource.org/wiki/文獻通考'),  # 1: Wikisource text (partial)
+    ('William of Newburgh, Historia rerum Anglicarum', 'https://archive.org/details/chroniclesofreig01howl'),  # 1: Howlett, Chronicles vol. 1 (RS 82)
+    ('Wudai huiyao 11', 'https://zh.wikisource.org/wiki/五代會要/卷十一'),  # 1: Wikisource juan 11
+    ('Wudai huiyao( \\d+)?', 'https://zh.wikisource.org/wiki/五代會要'),  # 1: Wikisource text
+    ('Xu Wenxian tongkao( \\d+)?', 'https://zh.wikipedia.org/wiki/續文獻通考'),  # 4: Chinese Wikipedia on the work
+    ('Yanzhoufu Caoxianzhi( \\d+)?', 'https://en.wikipedia.org/wiki/Difangzhi'),  # 4: Wikipedia on Chinese local gazetteers
+    ('Zapata y Mendoza 1995(, [\\d–-]+)?', 'https://search.worldcat.org/search?q=Zapata+y+Mendoza+%22Historia+cronol%C3%B3gica+de+la+noble+ciudad+de+Tlaxcala%22'),  # 3: WorldCat search
+    ('Zhending xianzhi', 'https://en.wikipedia.org/wiki/Difangzhi'),  # 4: Wikipedia on Chinese local gazetteers
+    ('Abbott 1865', 'https://ui.adsabs.harvard.edu/abs/1865MNRAS..25..197A'),  # 2: Abbott, On a New Comet observed in Australia, MNRAS 25 (also: Pap. Proc. R. Soc.
+    ("ADART -105A rev\\. A26' \\(Oracc\\)", 'https://oracc.museum.upenn.edu/adsd/adart3/X301051'),  # 1: Oracc ADsD text -105A
+    ("ADART -129A1 rev\\. 10' \\(Oracc\\)", 'https://oracc.museum.upenn.edu/adsd/adart3/X301291'),  # 1: Oracc ADsD text -129A1
+    ("ADART -143A flake 21' \\(Oracc\\)", 'https://oracc.museum.upenn.edu/adsd/adart3/X301431'),  # 1: Oracc ADsD text -143A
+    ('ADART -309 obv\\. 10 \\(Oracc\\)', 'https://oracc.museum.upenn.edu/adsd/adart1/X103090'),  # 1: Oracc ADsD text -309
+    ("ADART -343 rev\\. 10', 12', 18' \\(Oracc\\)", 'https://oracc.museum.upenn.edu/adsd/adart1/X103430'),  # 1: Oracc ADsD text -343
+    ('ADART -418A obv\\. 7-8, 12 \\(Oracc\\)', 'https://oracc.museum.upenn.edu/adsd/adart1/X104181'),  # 1: Oracc ADsD text -418A
+    ('Adlzreitter, Annales Boicae gentis', 'https://archive.org/details/11683767bsb'),  # 1: Adlzreitter, Annales Boicae gentis, Frankfurt 1710 (BSB scan)
+    ('al-Jawhari', 'https://en.wikipedia.org/wiki/Nur_al-Din_Ali_ibn_Da%27ud_al-Jawhari_al-Sayrafi'),  # 4: Wikipedia on al-Jawhari al-Sayrafi (Nuzhat al-nufus)
+    ('al-Maqrizi, al-Suluk', 'https://shamela.ws/book/6667'),  # 1: al-Suluk, ed. Ata (Beirut 1997), Shamela
+    ("al-Mas'udi, Muruj al-dhahab", 'https://archive.org/details/bub_gb_dsGO2_tsVWYC'),  # 1: Les Prairies d'or, ed./tr. Barbier de Meynard (Paris 1864)
+    ('al-Suyuti, Husn al-muhadara', 'https://shamela.ws/book/3283'),  # 1: Husn al-muhadara, ed. Abu al-Fadl Ibrahim (1967), Shamela
+    ('Alberic of Trois-Fontaines', 'https://www.dmgh.de/mgh_ss_23/'),  # 1: MGH SS 23 (Chronica Albrici)
+    ('Ammianus (?P<n>\\d+)\\.[\\d.\\-]+', 'https://www.thelatinlibrary.com/ammianus/{n}.shtml'),  # 1: Latin Library, Ammianus by book
+    ('Annales Cameracenses', 'https://www.dmgh.de/mgh_ss_16/'),  # 1: MGH SS 16
+    ('Annales de Waverleia', 'https://archive.org/details/annalesmonastici02luar'),  # 1: Luard, Annales monastici vol. 2 (Rolls Series 1865)
+    ('Annales Flandriae', 'https://dspace.library.uu.nl/handle/1874/428568'),  # 1: Meyerus, Commentarii sive Annales rerum Flandricarum (Antwerp 1561), Utrecht UL
+    ('Annales Hirsaugienses', 'https://archive.org/details/bub_gb_3whCAAAAcAAJ'),  # 1: Trithemius, Annales Hirsaugienses (St Gallen 1690)
+    ('Annales Neresheimenses', 'https://www.dmgh.de/mgh_ss_10/'),  # 1: MGH SS 10
+    ('Annales S\\. Blasii', 'https://www.dmgh.de/mgh_ss_17/'),  # 1: MGH SS 17 (volume not checked page by page)
+    ('Annales S\\. Nicasii Remenses', 'https://www.dmgh.de/mgh_ss_13/'),  # 1: MGH SS 13
+    ('Annalista Saxo', 'https://www.dmgh.de/mgh_ss_6/'),  # 1: MGH SS 6 (Waitz)
+    ('Annals of Margam', 'https://archive.org/details/annalesmonastici01luar'),  # 1: Luard, Annales monastici vol. 1 (Rolls Series 1864)
+    ('Antiquitates Constantinopolis', 'https://archive.org/details/georgiicodiniex00lambgoog'),  # 1: Codinus, Excerpta de antiquitatibus Constantinopolitanis (Bonn 1843)
+    ('Appian, BC (?P<n>\\d+)\\.[\\d\\-]+', 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/{n}*.html'),  # 1: Appian, Civil Wars, Loeb tr. on LacusCurtius
+    ('Badauni, Muntakhab al-tawarikh', 'https://archive.org/details/in.ernet.dli.2015.533974'),  # 1: Muntakhabu-t-tawarikh vol. 2, tr. Lowe (1899)
+    ('Basurah 2012 no\\. \\d+', 'https://arxiv.org/abs/1210.3941'),  # 2: Basurah 2012, arXiv
+    ('Best 1899, p\\. (?P<p>\\d+)', 'https://archive.org/details/journal-of-the-polynesian-society_1899_8/page/{p}'),  # 1: Journal of the Polynesian Society vol. 8 (1899)
+    ('Best 1922, pp?\\. [\\d, \\-]+', 'https://www.knowledge-basket.co.nz/kete/taonga/contents/taonga/text/dm/dm3.html'),  # 1: Best, Astronomical Knowledge of the Maori (Dominion Museum Monograph 3, 1922)
+    ('Best 1955, pp?\\. [\\d, \\-]+', 'https://www.knowledge-basket.co.nz/kete/taonga/contents/taonga/text/dm/dm3.html'),  # 1: 1955 reprint of Dominion Museum Monograph 3; online text of 1922 ed.
+    ('Bonfini, Rerum Ungaricarum decades [\\d.]+', 'https://archive.org/details/bub_gb_NBPp2aOaL0AC'),  # 1: Bonfini, Rerum Ungaricarum decades (Basel 1543)
+    ('Brother Giles \\(Ægid\\., cited by Struyck\\)', 'https://en.wikipedia.org/wiki/Gilles_Li_Muisis'),  # 4: Wikipedia on Gilles Li Muisis (identification of Aegidius probable, not certain)
+    ('Bustamante 1845', 'https://archive.org/details/apuntesparalahi00bustgoog'),  # 1: Bustamante, Apuntes para la historia del gobierno de Santa-Anna (Mexico 1845)
+    ('Cardan', 'https://archive.org/details/hieronymicardani00card'),  # 1: Cardano, De subtilitate (1580); which Cardano work Pingré used is not certain
+    ('Cassiodorus, Variae 12\\.\\d+', 'https://www.thelatinlibrary.com/cassiodorus/varia12.shtml'),  # 1: Latin Library, Variae book 12
+    ('Cavitelli, Annales Cremonenses', 'https://archive.org/details/bub_gb_iX0fpjY_U9EC'),  # 1: Cavitelli, Annales (Cremona 1588)
+    ('Chimalpahin 2006, [\\d\\-–]+', 'https://www.sup.org/books/title/?id=10319'),  # 3: Annals of His Time (Stanford UP 2006), publisher page
+    ('Chronica regia Coloniensis \\(Annales Colonienses maximi\\)', 'https://www.dmgh.de/mgh_ss_rer_germ_18/'),  # 1: MGH SS rer. Germ. 18 (Waitz 1880)
+    ('Chronicle of Maillezais', 'https://archive.org/details/chroniquesdesgl00mabigoog'),  # 1: Marchegay & Mabille, Chroniques des églises d'Anjou (1869), with Chronicon Malle
+    ('Chronicle of Tours', 'https://search.worldcat.org/search?q=ti%3ARecueil+de+chroniques+de+Touraine'),  # 3: WorldCat search for Salmon, Recueil de chroniques de Touraine (1854); no free sc
+    ('Chronicon Bothonis', 'https://de.wikipedia.org/wiki/Cronecken_der_Sassen'),  # 4: Wikipedia (de) on Bote's Cronecken der Sassen
+    ('Chronicon Moissiacense', 'https://www.dmgh.de/mgh_ss_1/'),  # 1: MGH SS 1
+    ('Chronicon S\\. Aegidii', 'https://www.dmgh.de/mgh_ss_30_1/'),  # 1: MGH SS 30,1 (Chronica S. Aegidii Brunswicensis); contents not checked
+    ('Cieza de León', 'https://archive.org/details/travelsofpedrode33ciez'),  # 1: Cieza de León, Travels (Chronicle of Peru pt 1), tr. Markham, Hakluyt 1864
+    ("Clémencet, L'art de vérifier les dates", 'https://archive.org/details/bub_gb_MAg7AAAAcAAJ'),  # 1: L'art de vérifier les dates (1819 ed.)
+    ('continuation of Sigebert of Gembloux \\(ed\\. with Anselm of Gembloux\\)', 'https://www.dmgh.de/mgh_ss_6/'),  # 1: MGH SS 6 (Sigebert and continuations)
+    ('Cosmae chronica, continuatio monachi Sazavensis', 'https://www.dmgh.de/mgh_ss_9/'),  # 1: MGH SS 9
+    ('Cronica gestorum in partibus Lombardie', 'https://archive.org/details/cronicagestorum00bonagoog'),  # 1: RIS2 22.3, ed. Bonazzi (1904)
+    ('Cyril of Jerusalem, Letter to Constantius \\d+', 'https://en.wikipedia.org/wiki/Cyril_of_Jerusalem'),  # 4: Wikipedia on Cyril (no free text of the letter found; ed. PG 33)
+    ('Dainihonshi 359', 'https://dl.ndl.go.jp/pid/925899'),  # 1: Dainihonshi treatises (NDL)
+    ('Diarium Parmense', 'https://archive.org/details/RerumItalicarumScriptores22'),  # 1: Muratori, RIS 22 (1733)
+    ('Dlugosz, Annales( \\d+)?', 'https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR011225'),  # 1: Dlugosz, Historiae Polonicae libri XII (Leipzig 1711)
+    ('Dutt 1898, pp?\\. (?P<p>\\d+)(-\\d+)?', 'https://archive.org/details/kingsofkashmira03kalhuoft/page/{p}'),  # 1: Dutt, Kings of Kashmira vol. 3 (1898)
+    ('Ekkehard of Aura, Chronicon', 'https://www.dmgh.de/mgh_ss_6/'),  # 1: MGH SS 6
+    ('Enomoto 1902', 'https://ja.wikipedia.org/wiki/%E6%B5%81%E6%98%9F%E5%88%80'),  # 4: Wikipedia (ja) on Enomoto's Ryuseito and his 1902 Ryuseito kiji
+    ('Eyre 1845, pp?\\. (?P<p>\\d+)(-\\d+)?', 'https://archive.org/details/journalsofexpedi02eyre/page/{p}'),  # 1: Eyre, Journals of Expeditions vol. 2 (1845)
+    ('Florence of Worcester', 'https://archive.org/details/florentiiwigorni01flor'),  # 1: Thorpe, Florentii Wigorniensis Chronicon vol. 1 (1848)
+    ('Fracastoro, Homocentrica \\d+', 'https://archive.org/details/bub_gb_stLnVvFizA0C'),  # 1: Fracastoro, Homocentrica (Venice 1538)
+    ('Fuso ryakki', 'https://dl.ndl.go.jp/pid/991096'),  # 1: Kokushi taikei vol. 6 (1897), NDL
+    ('Gemma Frisius', 'https://en.wikipedia.org/wiki/Gemma_Frisius'),  # 4: Wikipedia on Gemma Frisius
+    ('Georgios Hamartolos, Chronicon', 'https://archive.org/details/georgiimonachic00boorgoog'),  # 1: de Boor, Georgii monachi chronicon vol. 2 (1904)
+    ('Gesta Treverorum', 'https://www.dmgh.de/mgh_ss_24/'),  # 1: MGH SS 24 (Gesta Treverorum continuationes)
+    ('Giacomo Malvecci, Chronicon', 'https://archive.org/details/RerumItalicarumScriptores14'),  # 1: Muratori, RIS 14 (1729), Chronicon Brixianum
+    ('Glycas', 'https://archive.org/details/michaelisglycae00glycgoog'),  # 1: Bekker, Michaelis Glycae Annales (Bonn 1836)
+    ('Green & Orchiston 2004', 'https://ui.adsabs.harvard.edu/abs/2004Arch...18..110G'),  # 2: Archaeoastronomy 18, 110
+    ('Guillaume de Nangis', 'https://archive.org/details/chroniquelatined01guiluoft'),  # 1: Géraud, Chronique latine de Guillaume de Nangis vol. 1 (1843)
+    ('Hassrick 1964', 'https://www.oupress.com/9780806121406/the-sioux'),  # 3: Univ. of Oklahoma Press page
+    ('Helinand of Froidmont', 'https://archive.org/details/patrologiaecursu0212mign'),  # 1: Migne, PL 212 (Helinand, Chronicon)
+    ('Hepidannus, Annales', 'https://www.dmgh.de/mgh_ss_1/'),  # 1: MGH SS 1 (Annales Sangallenses maiores / Hepidanni)
+    ('Hevelius( 1668)?', 'https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR044098'),  # 1: Hevelius, Cometographia (Danzig 1668)
+    ('Historia miscella \\d+', 'https://www.dmgh.de/mgh_auct_ant_2/'),  # 1: MGH Auct. ant. 2 (Droysen)
+    ('Horyaku genraishu', 'https://ndlsearch.ndl.go.jp/books/R100000039-I12406170'),  # 3: NDL record, Zoku Nihon zuihitsu taisei bekkan 6 (1982)
+    ('Hugo Floriacensis', 'https://www.dmgh.de/mgh_ss_9/'),  # 1: MGH SS 9
+    ('Hyde 1937', 'https://en.wikipedia.org/wiki/George_E._Hyde'),  # 4: Wikipedia on George E. Hyde (Red Cloud's Folk)
+    ('Ibn Abi Zar, Rawd al-qirtas \\(Rabat 1976\\) p\\. \\d+', 'https://ar.wikisource.org/wiki/الأنيس_المطرب_بروض_القرطاس'),  # 1: Arabic Wikisource text (not the Rabat 1976 edition)
+    ('Ibn al-Dawadari, Kanz al-durar', 'https://shamela.ws/book/18147'),  # 1: Kanz al-durar (Cairo 1961-94), Shamela
+    ('Ibn Fadlan, Risala', 'https://en.wikipedia.org/wiki/Ahmad_ibn_Fadlan'),  # 4: Wikipedia on Ibn Fadlan
+    ('Ibn Kathir, al-Bidaya wa-l-nihaya', 'https://shamela.ws/book/23708'),  # 1: al-Bidaya wa-l-nihaya (Sa'ada ed.), Shamela
+    ('Iperius', 'https://archive.org/details/ThesaurusNovusAnecdotorum3'),  # 1: Martène & Durand, Thesaurus novus anecdotorum 3 (1717), Chronicon Sithiense
+    ('Jiangsu Pingwangzhi \\d+', 'https://search.worldcat.org/search?q=%E5%B9%B3%E6%9C%9B%E5%BF%97'),  # 3: WorldCat search for Pingwang zhi
+    ('Jiaxing xianzhi( \\d+)?', 'https://search.worldcat.org/search?q=%E5%98%89%E8%88%88%E7%B8%A3%E5%BF%97'),  # 3: WorldCat search for Jiaxing xianzhi
+    ('Jizhou zhi', 'https://search.worldcat.org/search?q=%E5%90%89%E5%B7%9E%E5%BF%97'),  # 3: WorldCat search for Jizhou zhi
+    ('John Lydus, De ostentis \\d+', 'https://archive.org/details/ioannislaurentii00lydu'),  # 1: Wachsmuth, Lydus De ostentis (Teubner 1897)
+    ('Jordanus, Chronicon', 'https://search.worldcat.org/search?q=Jordanus+Chronicon'),  # 3: WorldCat search; edition not identified
+    ('Keating 1824', 'https://archive.org/details/narrativeofexped01keat'),  # 1: Keating, Narrative of an Expedition vol. 1 (1824)
+    ('Krey 1921', 'https://archive.org/details/firstcrusadeacco00krey'),  # 1: Krey, The First Crusade (1921)
+    ('Laurentian chronicle \\d+', 'https://archive.org/details/Complete_Collection_of_Russian_Chronicles_1926_Vol_1_Laurentian_Chronicle'),  # 1: PSRL vol. 1 (1926)
+    ('Leovitius', 'https://archive.org/details/bim_early-english-books-1475-1640_de-coniunctionibus-magni_geowitz-cyp-von_1573'),  # 1: Leowitz, De coniunctionibus magnis (London 1573)
+    ('Lone Dog, The Swan, Cloud Shield, Iron Shell and Ironhawk counts', 'https://www.gutenberg.org/ebooks/54643'),  # 1: Mallery 1886, Pictographs (Gutenberg)
+    ('Luojiao siyu', 'https://zh.wikisource.org/wiki/樂郊私語'),  # 1: Chinese Wikisource
+    ('Magdeburg Centuries', 'https://archive.org/details/bub_gb_lb4IceI1_gUC'),  # 1: Ecclesiastica historia (Basel 1574 vol.); centuria not checked
+    ('Manilius 1\\.[\\d\\-]+', 'https://www.thelatinlibrary.com/manilius1.html'),  # 1: Latin Library, Astronomica 1
+    ('Matthew of Edessa, Chronicle( [\\d.]+)?', 'https://archive.org/details/india.history.resource.87168'),  # 1: Dulaurier, Bibliothèque historique arménienne (1858), French tr.
+    ('Matthew Paris, Chronica majora', 'https://archive.org/details/matthiparisien03pari'),  # 1: Luard, Chronica majora vol. 3 (Rolls Series 1876)
+    ('Meigetsuki', 'https://dl.ndl.go.jp/pid/991253'),  # 1: Meigetsuki vol. 1 (Kokusho kankokai 1911), NDL
+    ('Meteoritical Bulletin Database \\(Veramin\\)', 'https://www.lpi.usra.edu/meteor/metbull.php?code=24162'),  # 1: MetBull entry Veramin (code from NASA landings data)
+    ('Miechowita, Chronica Polonorum \\d+', 'https://archive.org/details/chronicaabortupo00miec'),  # 1: Miechowita, Chronica Polonorum (Kraków 1521)
+    ('Ming Xiaozong shilu \\d+', 'https://ctext.org/wiki.pl?if=gb&res=6114372'),  # 1: Ctext Ming shilu: Xiaozong shilu
+    ('Mizukagami', 'https://ja.wikisource.org/wiki/水鏡'),  # 1: Japanese Wikisource
+    ('Nan Qi shu (?P<n>\\d+)', 'https://github.com/kanripo/KR2a0017/blob/master/KR2a0017_{n:03d}.txt'),  # 1: Kanripo Nan Qishu
+    ('Neuhäuser et al\\. 2016', 'https://doi.org/10.1177/0003702816645734'),  # 2: Tycho Brahe, Abu Mashar and the comet beyond Venus, JHA 47
+    ('Neuhäuser et al\\. 2017a', 'https://doi.org/10.1002/asna.201613139'),  # 2: Yemeni reports of SN 1006, AN 338
+    ('Neuhäuser et al\\. 2017b', 'https://doi.org/10.1002/asna.201613200'),  # 2: Ibn Sina on SN 1006, AN 338
+    ('Nicolò Barbaro, Giornale', 'https://archive.org/details/giornale-dell-assedio-di-costantinopoli-1453-1856'),  # 1: Barbaro, Giornale, ed. Cornet (1856)
+    ('Nikephoros Gregoras \\d+', 'https://archive.org/details/nicephorigregor06schogoog'),  # 1: Gregoras, Byzantina historia vol. 1 (Bonn 1829)
+    ('Novgorod First Chronicle \\d+', 'https://archive.org/details/chronicleofnovgo00michrich'),  # 1: Michell & Forbes tr. (1914)
+    ('Nuremberg Chronicle', 'https://archive.org/details/LiberChronicarum'),  # 1: Schedel, Liber chronicarum (1493)
+    ('Pachymeres, History', 'https://archive.org/details/bub_gb_0-YPAAAAQAAJ'),  # 1: Bekker, Pachymeres (Bonn 1835)
+    ('Petrarch', 'https://en.wikipedia.org/wiki/Petrarch'),  # 4: Wikipedia on Petrarch; work not named
+    ('Pingré 1783', 'https://archive.org/details/comtographieou01ping'),  # 1: Pingré, Cométographie vol. 1
+    ('Pingré 1783, p\\. (?P<p>\\d+)', 'https://archive.org/details/comtographieou01ping/page/{p}'),  # 1: Pingré, Cométographie vol. 1, page
+    ('Polydore Vergil, Anglica historia \\d+', 'https://philological.cal.bham.ac.uk/polverg/intro.html'),  # 1: Sutton's hypertext edition (Philological Museum); not reachable from here
+    ('Powers 1963', 'https://en.wikipedia.org/wiki/Winter_count'),  # 4: Wikipedia on winter counts (Powers, A winter count of the Oglala)
+    ('Pseudo-Zachariah, Chronicle [\\d.]+', 'https://archive.org/details/syriacchroniclek00zachuoft'),  # 1: Hamilton & Brooks tr. (1899)
+    ('Qidan guozhi \\d+', 'https://zh.wikisource.org/wiki/契丹國志'),  # 1: Chinese Wikisource
+    ('Rada & Neuhäuser 2015', 'https://doi.org/10.1002/asna.201412152'),  # 2: AN 336, 249
+    ('Regino, Chronicon \\d+', 'https://archive.org/details/reginonisabbatis00regiuoft'),  # 1: Kurze, MGH SS rer. Germ. 50 (1890)
+    ('Ripamonti, Historia Mediolanensis \\d+', 'https://archive.org/details/bub_gb_BJcZ2rsLMNwC'),  # 1: Ripamonti, Historiae patriae (1648)
+    ('Robert the Monk, Historia Hierosolymitana \\d+', 'https://archive.org/details/RecueilDesHistoriensDesCroisadesOccidentaux3'),  # 1: RHC Occ. 3 (1866)
+    ('Rolandino of Padua, Chronicon', 'https://www.dmgh.de/mgh_ss_19/'),  # 1: MGH SS 19
+    ('Roupas 2010, pp?\\. [\\d, \\-]+', 'https://www.astro.auth.gr/documents/diplomas/102010_Roupas-ByzantinePhenomena-gr.pdf'),  # 1: Roupas 2010 thesis PDF
+    ('SAA 8 309 \\(Oracc\\)', 'https://oracc.museum.upenn.edu/saao/saa08/P236907'),  # 1: Oracc SAAo
+    ('SAA 8 396 \\(Oracc\\)', 'https://oracc.museum.upenn.edu/saao/saa08/P237892'),  # 1: Oracc SAAo
+    ('Sangang shilue', 'https://zh.wikisource.org/wiki/三岡識略'),  # 1: Chinese Wikisource
+    ('Schreiner, Chronica Byzantina Breviora', 'https://search.worldcat.org/search?q=ti%3ADie+byzantinischen+Kleinchroniken'),  # 3: WorldCat search, Schreiner, Die byzantinischen Kleinchroniken (CFHB 12)
+    ('Sepúlveda y Herrera 1995, [\\d\\-–]+', 'https://search.worldcat.org/search?q=Anales+mexicanos+Puebla+Tepeaca+Cholula'),  # 3: WorldCat search, Anales mexicanos: Puebla, Tepeaca, Cholula (INAH 1995)
+    ('Shen Kuo, Mengxi bitan (?P<n>\\d+)', 'https://zh.wikisource.org/wiki/夢溪筆談/卷{n}'),  # 1: Chinese Wikisource by chapter
+    ("Sibt ibn al-'Ajami, Kunuz al-dhahab", 'https://shamela.ws/book/11786'),  # 1: Kunuz al-dhahab (Aleppo 1996), Shamela
+    ('Sigebert of Gembloux', 'https://www.dmgh.de/mgh_ss_6/'),  # 1: MGH SS 6
+    ('Silliman & Kingsley 1809', 'https://doi.org/10.2307/1004809'),  # 2: Trans. Am. Phil. Soc. 6 (1809)
+    ('Sitiankao', 'https://github.com/kanripo/KR2a0030/blob/master/KR2a0030_059.txt'),  # 1: Xin Wudaishi 59, Sitian kao 2 (Kanripo)
+    ('Sofia Second Chronicle \\d+', 'https://ru.wikipedia.org/wiki/Софийская_вторая_летопись'),  # 4: Wikipedia (ru)
+    ('Srivara, Jaina-Rajatarangini \\(Dutt 1898, p\\. (?P<p>\\d+)\\)', 'https://archive.org/details/kingsofkashmira03kalhuoft/page/{p}'),  # 1: Dutt, Kings of Kashmira vol. 3 (1898)
+    ('Stephenson, Willis & Hallinan 2004', 'https://doi.org/10.1046/j.1468-4004.2003.45615.x'),  # 2: A&G 45, 6.15
+    ('Suprasl chronicle \\d+', 'https://ru.wikipedia.org/wiki/Супрасльская_летопись'),  # 4: Wikipedia (ru)
+    ('Tackius', 'https://search.worldcat.org/search?q=au%3ATackius'),  # 3: WorldCat author search; work not identified
+    ('Tale of Nestor-Iskander', 'https://en.wikipedia.org/wiki/Nestor_Iskander%27s_Tale_on_the_Taking_of_Tsargrad'),  # 4: Wikipedia
+    ('Taylor, Te Ika a Maui', 'https://archive.org/details/teikamauiornewze1855rich'),  # 1: Taylor, Te Ika a Maui (1855)
+    ('Theophanes Continuatus', 'https://archive.org/details/theophanesconti00theogoog'),  # 1: Bekker, Theophanes continuatus (Bonn 1838)
+    ('Tianjin fuzhi', 'https://ctext.org/wiki.pl?if=gb&res=553906'),  # 1: Ctext, Tianjin fuzhi (Qing)
+    ('Tongcheng xuxiu xianzhi', 'https://search.worldcat.org/search?q=%E6%A1%90%E5%9F%8E%E7%BA%8C%E4%BF%AE%E7%B8%A3%E5%BF%97'),  # 3: WorldCat search
+    ('Townsend 2010, [\\d\\-–]+', 'https://doi.org/10.1515/9780804773478'),  # 2: Here in This Year (Stanford UP)
+    ('Vergil, Georg\\. 1\\.[\\d\\-]+', 'https://www.thelatinlibrary.com/vergil/geo1.shtml'),  # 1: Latin Library, Georgics 1
+    ('Whitby & Whitby 1989', 'https://doi.org/10.3828/978-0-85323-096-0'),  # 2: Chronicon Paschale 284-628 AD (TTH 7)
+    ('William of Tocco, Life of Thomas Aquinas', 'https://pims.ca/?p=1282'),  # 3: PIMS ed. Le Brun-Gouanvic (1996), publisher page
+    ('Wuding fuzhi \\d+', 'https://ctext.org/wiki.pl?if=gb&res=391148'),  # 1: Ctext Wuding fuzhi (Qing); edition not matched to Yau
+    ('Xu Zizhi tongjian', 'https://zh.wikisource.org/wiki/續資治通鑑'),  # 1: Chinese Wikisource
+    ('Yasutomi ki', 'https://ja.wikipedia.org/wiki/%E5%BA%B7%E5%AF%8C%E8%A8%98'),  # 4: Wikipedia (ja)
+    ('Zapata y Mendoza 1995, [\\d\\-–]+', 'https://catalog.lib.ecu.edu/catalog/1053012'),  # 3: Library record, Historia cronológica de Tlaxcala (1995)
+    ('Zoku honcho tsugan', 'https://ja.wikipedia.org/wiki/%E6%9C%AC%E6%9C%9D%E9%80%9A%E9%91%91'),  # 4: Wikipedia (ja) on Honcho tsugan
 ]
 
 
@@ -1539,6 +2124,77 @@ def cite(source: str) -> list[dict]:
     return out
 
 
+SITE = "https://guillochon.github.io/guest-stars/"
+# Region and lane names, and the type names, are defined here once; the page receives them as data.
+REGIONS = {"meso": "Near East, Africa and India", "china": "China and Southeast Asia", "korea": "Korea",
+           "japan": "Japan", "rome": "Europe", "americas": "The Americas", "oceania": "Oceania"}
+LANE_KEY = {"near": "meso", "china": "china", "korea": "korea", "japan": "japan", "west": "rome", "oceania": "oceania"}
+LANES = [["meso", "Near East, Africa & India"], ["china", "China & Southeast Asia"], ["korea", "Korea"],
+         ["japan", "Japan"], ["rome", "Europe, Americas & Oceania"]]
+LANES = [[k, label, [c for c, g in LANE.items() if LANE_KEY[g] == k]] for k, label in LANES]
+OCEANIA = [c for c, g in LANE.items() if g == "oceania"]
+
+
+def region(culture: str) -> str:
+    return LANE_KEY.get(LANE.get(culture), "americas")
+TYPE_LABEL = {"comet": "Comet", "nova": "Guest star (nova candidate)", "supernova": "Supernova",
+              "meteor": "Meteor or fireball", "sky": "Sky glow or dimming", "planet": "Planet by day",
+              "uncertain": "Comet or nova, unclear"}
+CSV_FIELDS = ["year", "year_label", "date", "type", "type_label", "event", "common_name", "recorded_in", "regions",
+              "trust", "description", "sources", "source_urls", "sources_markdown"]
+LD = {"@context": "https://schema.org", "@type": "Dataset", "name": "Guest stars: annals of the sky, 687 BCE to 1900",
+      "description": "Comets, guest stars (novae and supernovae), meteors and fireballs, aurorae and other sky events "
+                     "recorded in the histories, catalogs and oral traditions of Asia, the Near East, India, Africa, "
+                     "Europe, the Americas and Oceania, with a citation and a link for every source.",
+      "url": SITE, "temporalCoverage": "-0687/1900", "creator": {"@type": "Person", "name": "James Guillochon"},
+      "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": SITE + "guest-stars.csv"}]}
+LLMS = f"""# Guest stars
+
+> A timeline of comets, guest stars, meteors, aurorae and other sky events recorded between 687 BCE and 1900 in the
+> histories, catalogs and oral traditions of Asia, the Near East, India, Africa, Europe, the Americas and Oceania.
+
+The data, one row per recorded event, with every source cited and linked:
+
+- [guest-stars.csv]({SITE}guest-stars.csv): UTF-8 CSV with a header row.
+
+Columns:
+- year: integer year; negative is BCE (-687 is 687 BCE; there is no year 0).
+- year_label: the year as read, e.g. "687 BCE" or "1054 CE".
+- date: month and day or season when known (Julian before 1582, Gregorian after), else empty.
+- type: comet, nova, supernova, meteor, sky (aurora, red or dark sky), planet (seen by day), or uncertain.
+- type_label: the type in words.
+- event: a short title. common_name: the modern name, if any (e.g. Halley's comet, SN 1054).
+- recorded_in: the cultures that recorded it, separated by "; ".
+- regions: the regions of those cultures, separated by "; ".
+- trust: confirmed (seen in more than one region or tied to a known object), record, uncertain, or story.
+- description: what the sources say, with dates worked out.
+- sources: the citations, separated by "; ". source_urls: one URL per citation, in the same order, separated by
+  " ; ". sources_markdown: the same pairs as Markdown links.
+
+Notes: a record seen in several cultures is one row. Computed returns of periodic comets, shown on the page,
+are not in the CSV. Counts follow what survives and what has been read, not how often the sky changed.
+"""
+
+
+def csv_row(e: dict) -> dict:
+    """One record as the CSV has it. The page's register shows the same fields."""
+    return {"year": e["year"], "year_label": e["year_label"], "date": e["when"], "type": e["type"],
+            "type_label": e["type_label"], "event": e["title"], "common_name": e["name"],
+            "recorded_in": "; ".join(e["cultures"]),
+            "regions": "; ".join(dict.fromkeys(REGIONS[region(c)] for c in e["cultures"])),
+            "trust": e["grade"], "description": e["detail"],
+            "sources": "; ".join(c["text"] for c in e["cites"]),
+            "source_urls": " ; ".join(c["url"] for c in e["cites"]),
+            "sources_markdown": "; ".join(f"[{c['text']}]({c['url']})" if c["url"] else c["text"] for c in e["cites"])}
+
+
+def write_csv(events: list[dict], path: Path) -> None:
+    with path.open("w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, CSV_FIELDS)
+        w.writeheader()
+        w.writerows(csv_row(e) for e in events if not e.get("computed"))
+
+
 def build() -> Path:
     events = []
     over = overrides(DATA / "grades.csv")
@@ -1566,14 +2222,22 @@ def build() -> Path:
                 e = events[p["i"]]
                 if not e.get("computed") and not e["name"] and flat(a["label"]) not in flat(e["title"]):
                     e["name"] = a["label"]
+    for e in events:
+        e["year_label"], e["type_label"] = yr(e["year"]), TYPE_LABEL[e["type"]]
     stars = json.loads((DATA / "sky.json").read_text(encoding="utf-8"))
     dest = OUT / "timeline" / "index.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
     page = (PAGE.replace("__DATA__", json.dumps(events, ensure_ascii=False))
             .replace("__SKY__", json.dumps({"stars": stars["stars"], "lines": stars["lines"]}, separators=(",", ":")))
             .replace("__ARCS__", json.dumps(arcs))
+            .replace("__TYPES__", json.dumps(TYPE_LABEL)).replace("__LANES__", json.dumps(LANES, ensure_ascii=False))
+            .replace("__OCEANIA__", json.dumps(OCEANIA, ensure_ascii=False))
+            .replace("__REGIONS__", json.dumps(REGIONS))
 )
+    page = page.replace("__LD__", json.dumps(LD, ensure_ascii=False).replace("</", "<\\/"))
     dest.write_text(page, encoding="utf-8", newline="\n")
+    write_csv(events, dest.parent / "guest-stars.csv")
+    (dest.parent / "llms.txt").write_text(LLMS, encoding="utf-8", newline="\n")
     for f in (ROOT / "assets").glob("*"):
         shutil.copyfile(f, dest.parent / f.name)
     print(f"{sum(not e.get('computed') for e in events)} events and "

@@ -2,11 +2,9 @@
 
 Works that would fill gaps in `data/timeline.csv` but that we could not get by open routes (SciX/ADS scans,
 OpenAlex, Semantic Scholar, archive.org, HathiTrust, Gallica, MDZ, NDL, KoreaScience, author and university
-repositories; sweep of 2026-12-20). Works obtained since then are in `papers/processed/` (gitignored), one
-folder per work, and are no longer listed here. The archive.org lending books (Stephenson & Walker 1985,
-Codex Chimalpahin 1997, Philippides 1980, Magoulias 1975, Anales de Tecamachalco 1992) were read through
-archive.org's search-inside on 2026-12-20, and Newton 1972 was borrowed and its comet tables (pp. 670-683)
-read in full; all are cited with links. Each entry gives the reference, why it matters, and where to get it.
+repositories). Only works we have not read are listed: once a work is read, its entry comes out, and the work
+itself goes in `papers/processed/` (gitignored), one folder per work. Each entry gives the reference, why it
+matters, and where to get it.
 
 ## Free in a normal browser (our scripts were stopped by bot checks)
 
@@ -17,8 +15,6 @@ read in full; all are cited with links. Each entry gives the reference, why it m
   https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/JA084iA04p01525
 - **Schove 1955**, JGR 60, 127: https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/JZ060i002p00127
 - **Kataoka et al. 2017**, Space Weather 15, 392: the 1204 aurora. https://doi.org/10.1002/2016SW001493
-- **Vaquero et al. 2007**, Earth Planets Space 59, e49 (CC BY): the 1845 Valencia aurora.
-  https://earth-planets-space.springeropen.com/counter/pdf/10.1186/BF03352061
 - **Britton 1937**, *A Meteorological Chronology to A.D. 1450*, Geophysical Memoirs 70: possibly in the Met Office
   Digital Library, https://digital.nmla.metoffice.gov.uk
 - **Meteoritical Bulletin Database** write-ups: would confirm 14 Japanese falls that rest on a fan-made list
@@ -101,30 +97,10 @@ read in full; all are cited with links. Each entry gives the reference, why it m
 
 ## Regions still thin: India, Oceania, Africa, the Caucasus, Southeast Asia, the Maya
 
-A search on 2026-12-21 for sources from regions with few or no records. Read and added that day: Kak 2003
-(Kashmir), Kapoor 2015 (Mughal records of 1577, and Abu'l Fazl's notes on 1264, 1402 and 1433), Hamacher & Frew
-2010, Hamacher & Norris 2011 and Hamacher 2014 (Aboriginal Australia), Orchiston & Drummond 2019 (Māori), and
-Al-Trabulsy 1993 (Arabic chronicles). Kapoor 2016 was already in use. What is left:
+Sources for regions with few or no records, from a search on 2026-12-21.
 
-### Free works read on 2026-12-21
+### In print
 
-All ten were read in open copies, and what they hold is now in the data:
-
-- **Dutt 1898** (Kashmir to 1586): Kak's comets of 1468, 1531 and 1533 check out (the last two are Suka's, not
-  Prajyabhatta's). Added the 1471/72 comet, a fireball of 1484, the falling stars of 1533, and a red sky of about 1574.
-- **Stein 1900** (Kalhana): only an undated mention of comets under Jayasimha (1128–1149).
-- **Elliot & Dowson** and the **Akbarnama**: falling stars near Lahore in July 1592, a comet in 1596, and later
-  Persian retellings of the comets of 941, 1006 and 1618. The *Tuzuk* holds nothing beyond the 1618 comets and the
-  1621 meteorite.
-- **Best 1922**: a daylight fireball at Ōtaki in 1834; the rest is undated lore.
-- **Houdas 1900** (*Tarikh es-Soudan*): one comet, at Timbuktu in September 1618.
-- **Glass Palace Chronicle**: three Pagan-era omens (1044, 1211, 1235). The earlier ones are legendary and were left out.
-- **Brinton 1885** and **Roys 1933**: no sky records. Brinton prints only half of the Kaqchikel annals.
-
-### Free, still to get
-
-- **Houdas & Delafosse 1913**, *Tarikh el-fettach* (French): no open copy reachable; Gallica and HathiTrust refuse
-  automated access. The archive.org item has the Arabic text only.
 - **Recinos & Goetz 1953**, *The Annals of the Cakchiquels*: the full text, with entries to about 1604 that Brinton
   left out (in copyright).
 

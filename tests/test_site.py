@@ -1,0 +1,33 @@
+"""The register on the page and the downloadable CSV must hold the same records."""
+
+import csv
+import json
+import re
+
+from egs.timeline import CSV_FIELDS, TYPE_LABEL, build
+
+
+def test_csv_matches_register():
+    page_path = build()
+    page = page_path.read_text(encoding="utf-8")
+    events = json.loads(re.search(r"^const EVENTS = (.*);$", page, re.M).group(1))
+    records = [e for e in events if not e.get("computed")]
+    with (page_path.parent / "guest-stars.csv").open(encoding="utf-8", newline="") as f:
+        reader = csv.DictReader(f)
+        assert reader.fieldnames == CSV_FIELDS
+        rows = list(reader)
+    assert len(rows) == len(records)
+    for e, r in zip(records, rows):
+        # These are the fields the register shows: year, type, event and name, cultures, and the linked sources.
+        assert r["year"] == str(e["year"]) and r["year_label"] == e["year_label"]
+        assert r["type"] == e["type"] and r["type_label"] == e["type_label"] == TYPE_LABEL[e["type"]]
+        assert (r["event"], r["common_name"], r["date"]) == (e["title"], e["name"], e["when"])
+        assert r["recorded_in"].split("; ") == e["cultures"]
+        assert r["sources"] == "; ".join(c["text"] for c in e["cites"])
+        assert r["source_urls"].split(" ; ") == [c["url"] for c in e["cites"]]
+        # Every source is linked: add a pattern to CITATIONS in src/egs/timeline.py for a new one.
+        assert all(c["url"].startswith("http") for c in e["cites"]), (e["year"], e["title"], e["source"])
+        assert (r["trust"], r["description"]) == (e["grade"], e["detail"])
+    # The page takes its type names, lanes and regions from the same Python definitions.
+    assert "const TYPES = " + json.dumps(TYPE_LABEL) + ";" in page
+    assert "__" + "LANES__" not in page and "__" + "REGIONS__" not in page
