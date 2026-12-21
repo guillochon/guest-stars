@@ -3,7 +3,9 @@
 Works that would fill gaps in `data/timeline.csv` but that we could not get by open routes (SciX/ADS scans,
 OpenAlex, Semantic Scholar, archive.org, HathiTrust, Gallica, MDZ, NDL, KoreaScience, author and university
 repositories; sweep of 2026-12-20). Works obtained since then are in `papers/processed/` (gitignored), one
-folder per work, and are no longer listed here. Each entry gives the reference, why it matters, and where to get it.
+folder per work, and are no longer listed here. The archive.org lending books (Newton 1972, Schove 1984,
+Stephenson & Walker 1985, Codex Chimalpahin 1997, Philippides 1980, Magoulias 1975, Anales de Tecamachalco 1992)
+were read through archive.org's search-inside on 2026-12-20 and are cited with links. Each entry gives the reference, why it matters, and where to get it.
 
 ## Free in a normal browser (our scripts were stopped by bot checks)
 
@@ -66,17 +68,6 @@ folder per work, and are no longer listed here. Each entry gives the reference, 
   mexicanas*; Sepúlveda y Herrera 1995, *Anales mexicanos*; Zapata y Mendoza 1995, *Historia cronológica de
   Tlaxcala*; Quiñones Keber 1995, *Codex Telleriano-Remensis* (her commentary; the codex scans are in papers/processed/).
 - **Raczka 1979**, *Winter count: A history of the Blackfoot people*, for the Bull Plume count.
-
-## archive.org loans (free archive.org account; some need print-disability access)
-
-- **Newton 1972**, *Medieval Chronicles and the Rotation of the Earth*: https://archive.org/details/trent_0116301280545
-- **Schove 1984**, *Chronology of Eclipses and Comets AD 1–1000*: https://archive.org/details/chronologyofecli0000scho
-- **Stephenson & Walker 1985**, *Halley's Comet in History*: https://archive.org/details/halleyscometinhi0000unse
-- **Chimalpahin 1997**, *Codex Chimalpahin*: https://archive.org/details/codexchimalpahin0001chim
-- **Philippides 1980**, *The Fall of the Byzantine Empire* (Sphrantzes): whether the 1454 comet is in the genuine
-  text or only in the Maius. https://archive.org/details/fallofbyzantine00gerg
-- **Magoulias 1975**, *Doukas*: the 1402 comet (the Greek Bonn text is in papers/processed/).
-  https://archive.org/details/declinefallofbyz0000douk
 
 ## National Diet Library, Japan (registered user, or on site)
 
