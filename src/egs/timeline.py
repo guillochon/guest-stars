@@ -1152,6 +1152,7 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Qingshi gao (?P<n>\d+)(, \d+)*", "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7{n}"),
     (r"Qingshi gao", "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF"),
     (r"Goryeosa( \d+)?(, \d+)*", "https://db.history.go.kr/goryeo/"),
+    (r"\w+ (?:sillok|ilgi) [^,;]+, (?P<id>[kw][a-z]a_\d+_\d+)", "https://sillok.history.go.kr/id/{id}"),
     (r"(Joseon wangjo sillok|\w+ sillok).*", "https://sillok.history.go.kr/"),
     (r"Ramsey 2007 (no\.|app\.) \w+", "https://doi.org/10.1177/002182860703800203"),
     (r"Stothers 1979", "https://doi.org/10.1086/352156"),
@@ -1864,6 +1865,8 @@ ASTERISMS: dict[str, tuple[float, float, float]] = {
     "Tianchuan": (51.0, 49.9, 5), "Santai": (145.0, 45.0, 10), "Tianyuan": (62.0, -18.0, 8),
     "Langhu": (105.0, -22.0, 8), "Hu": (111.0, -27.0, 6), "Yulin": (340.0, -15.0, 8),
     "Zuozhifa": (184.9, -0.7, 3), "Nanmen": (211.0, -55.0, 5),
+    "Wuche": (80.0, 38.0, 10), "Beihe": (113.0, 30.0, 4), "Kulou": (210.0, -45.0, 8),
+    "Tianbang": (265.0, 53.0, 7), "Tianjiang": (258.0, -24.0, 4),
 }
 # Every perihelion of comet 1P/Halley on the time axis, joined by arcs: (year, date, culture
 # whose icon the arc joins, or None for the record's first culture). A return is recorded when
@@ -2168,7 +2171,10 @@ def sky(e: dict) -> list[dict]:
         if m:
             hits.append((m.start(), {"name": name, "ra": ra, "dec": dec, "r": rad}))
     for name, (ra, dec, rad) in CONSTELLATIONS.items():
-        m = re.search(rf"\b(?:in|into|near|of) {name}(?![\w-]|\s(?:Minor|Major|Borealis|Australis|Austrinus|Australe|Venatici|Berenices))", text)
+        # A constellation named as the Sun's place ("when the Sun was in Gemini") dates the
+        # record, and says nothing of where the object was.
+        m = next((m for m in re.finditer(rf"\b(?:in|into|near|of) {name}(?![\w-]|\s(?:Minor|Major|Borealis|Australis|Austrinus|Australe|Venatici|Berenices))", text)
+                  if not re.search(r"\b[Ss]un (?:was |is |being )?$", text[max(0, m.start() - 12):m.start()])), None)
         if m and not any(h["name"] == name for _, h in hits):
             hits.append((m.start() + len(m.group()) - len(name), {"name": name, "ra": ra, "dec": dec, "r": rad}))
     return [h for _, h in sorted(hits, key=lambda h: h[0])]
@@ -2189,7 +2195,7 @@ def cite(source: str) -> list[dict]:
         for pat, tmpl in CITATIONS:
             m = re.fullmatch(pat, part)
             if m:
-                url = tmpl.format(**{k: int(v) for k, v in m.groupdict().items()})
+                url = tmpl.format(**{k: int(v) if v.isdigit() else v for k, v in m.groupdict().items()})
                 break
         else:
             print(f"no link for citation: {part}")
