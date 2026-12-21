@@ -621,6 +621,8 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Stephenson & Green 2009\b.*", "https://doi.org/10.1177/002182860904000104"),
     (r"Kronk 1999", "https://scixplorer.org/abs/1999ccc..book.....K/abstract"),
     (r"Ho 1962 nos?\.? [\d*, ]+", "https://doi.org/10.1016/0083-6656(62)90007-7"),
+    (r"Robbins & Westmoreland 1991", "https://doi.org/10.1016/0364-9229(91)90017-F"),
+    (r"Triantafyllou et al\. 2023", "https://doi.org/10.1007/s11069-022-05736-7"),
     (r"Stephenson 2013(, pp?\. [\d\u2013, -]+)?", "https://doi.org/10.1353/ks.2013.0006"),
     (r"Stephenson 2014(, pp?\. [\d\u2013, -]+)?", "https://doi.org/10.1353/ks.2014.a594897"),
     (r"Ho 1964(,? (?:nos?\.|p\.) [\divx., ]+)?", "https://doi.org/10.2307/597100"),
