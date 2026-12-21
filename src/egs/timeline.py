@@ -18,7 +18,7 @@ PAGE = r"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guest stars</title>
-<meta name="claude:search" content="A timeline of comets, guest stars, fireballs and other sky events recorded between 687 BCE and 1900 in the texts and catalogs of Asia, the Near East, Europe and the Americas. Each event has an icon for its most likely type and appears in the lane of the culture that recorded it. Select an event to read the record and its source; filter the list by type.">
+<meta name="claude:search" content="A timeline of comets, guest stars, fireballs and other sky events recorded between 687 BCE and 1900 in the texts, catalogs and oral traditions of Asia, the Near East, India, Europe, the Americas and Oceania. Each event has an icon for its most likely type and appears in the lane of the culture that recorded it. Select an event to read the record and its source; filter the list by type.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+DW+Pica:ital@0;1&family=IM+Fell+DW+Pica+SC&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
@@ -43,6 +43,7 @@ PAGE = r"""<!DOCTYPE html>
   --c-rome: #772c84;
   --c-japan: #0b6f80;
   --c-americas: #56690f;
+  --c-oceania: #87501f;
   --display: "IM Fell DW Pica", "Gentium Book Plus", Georgia, serif;
   --caps: "IM Fell DW Pica SC", "IM Fell DW Pica", Georgia, serif;
   --body: "Gentium Book Plus", "Iowan Old Style", Georgia, serif;
@@ -52,14 +53,14 @@ PAGE = r"""<!DOCTYPE html>
     color-scheme: dark;
     --paper: #0b1716; --panel: #10211f; --ink: #e2e9da; --muted: #93a69c; --rule: #2c4641;
     --accent: #dcb15c; --rubric: #9fb8f5; --lead: #f0a15a;
-    --c-china: #ff8466; --c-korea: #5fd0a5; --c-meso: #86aaf7; --c-rome: #d79be3; --c-japan: #4fcfe4; --c-americas: #bfd46a;
+    --c-china: #ff8466; --c-korea: #5fd0a5; --c-meso: #86aaf7; --c-rome: #d79be3; --c-japan: #4fcfe4; --c-americas: #bfd46a; --c-oceania: #e0a878;
   }
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
   --paper: #0b1716; --panel: #10211f; --ink: #e2e9da; --muted: #93a69c; --rule: #2c4641;
   --accent: #dcb15c; --rubric: #9fb8f5; --lead: #f0a15a;
-  --c-china: #ff8466; --c-korea: #5fd0a5; --c-meso: #86aaf7; --c-rome: #d79be3; --c-japan: #4fcfe4; --c-americas: #bfd46a;
+  --c-china: #ff8466; --c-korea: #5fd0a5; --c-meso: #86aaf7; --c-rome: #d79be3; --c-japan: #4fcfe4; --c-americas: #bfd46a; --c-oceania: #e0a878;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
@@ -293,6 +294,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <symbol id="r-korea" viewBox="0 0 24 24"><path d="M4.5 21h15v-1.8h-15z" fill="currentColor"/><path d="M6.6 19.2C7.2 14.2 8.8 10.2 9.5 7h5c.7 3.2 2.3 7.2 2.9 12.2zM11 11.6h2v2.2h-2z" fill="currentColor" fill-rule="evenodd"/><path d="M8.8 3.2h6.4V7H8.8z" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
     <symbol id="r-rome" viewBox="0 0 24 24"><g id="r-rome-branch" fill="currentColor"><path d="M11 20.5C5 19 3.5 12 6.5 4.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><ellipse cx="6.4" cy="19.8" rx="2.1" ry=".95" transform="rotate(25 6.4 19.8)"/><ellipse cx="3.9" cy="15.4" rx="2.1" ry=".95" transform="rotate(-40 3.9 15.4)"/><ellipse cx="3.4" cy="10.6" rx="2.1" ry=".95" transform="rotate(-75 3.4 10.6)"/><ellipse cx="4.6" cy="6.4" rx="1.9" ry=".9" transform="rotate(-105 4.6 6.4)"/><ellipse cx="8" cy="16.2" rx="1.9" ry=".9" transform="rotate(-55 8 16.2)"/><ellipse cx="6.9" cy="11.7" rx="1.9" ry=".9" transform="rotate(-85 6.9 11.7)"/><ellipse cx="7.6" cy="7.4" rx="1.7" ry=".85" transform="rotate(-110 7.6 7.4)"/></g><use href="#r-rome-branch" transform="matrix(-1 0 0 1 24 0)"/></symbol>
     <symbol id="r-japan" viewBox="0 0 24 24"><path d="M2.3 4.2c3.1 1 6.2 1.4 9.7 1.4s6.6-.4 9.7-1.4v2.3c-3.1.9-6.2 1.2-9.7 1.2s-6.6-.3-9.7-1.2z" fill="currentColor"/><path d="M4 10h16v1.7H4zM11.2 7.6h1.6v2.4h-1.6z" fill="currentColor"/><path d="M6.6 7.4V21M17.4 7.4V21" fill="none" stroke="currentColor" stroke-width="1.9"/></symbol>
+    <symbol id="r-oceania" viewBox="0 0 24 24"><path d="M12 1.0l0.93 2.27 2.27 0.93-2.27 0.93L12 7.4l-0.93-2.27-2.27-0.93 2.27-0.93z" fill="currentColor"/><path d="M13 16.6l0.99 2.41 2.41 0.99-2.41 0.99L13 23.4l-0.99-2.41-2.41-0.99 2.41-0.99z" fill="currentColor"/><path d="M5 8.3l0.78 1.92 1.92 0.78-1.92 0.78L5 13.7l-0.78-1.92-1.92-0.78 1.92-0.78z" fill="currentColor"/><path d="M19.2 9.9l0.72 1.77 1.77 0.72-1.77 0.72L19.2 14.9l-0.72-1.77-1.77-0.72 1.77-0.72z" fill="currentColor"/><path d="M15.6 13.9l0.43 1.06 1.06 0.43-1.06 0.43L15.6 16.9l-0.43-1.06-1.06-0.43 1.06-0.43z" fill="currentColor"/></symbol>
     <symbol id="r-americas" viewBox="0 0 24 24"><path d="M12 12.2c.9 0 1.3-.8.9-1.5-.6-.9-2.1-.8-2.7.2-.8 1.4.2 3.1 1.8 3.3 2.2.3 3.8-1.7 3.4-3.8-.5-2.6-3.4-3.9-5.8-3-3 1.2-4 4.8-2.4 7.5 1.9 3.2 6.2 4 9.2 1.9 3.4-2.4 3.8-7.3 1.3-10.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M3.5 21h17" stroke="currentColor" stroke-width="1.5"/></symbol>
   </defs>
 </svg>
@@ -337,11 +339,14 @@ const EVENTS = __DATA__;
 const SKY = __SKY__;
 const ARCS = __ARCS__;
 const TYPES = {comet:"Comet", nova:"Guest star (nova candidate)", supernova:"Supernova", meteor:"Meteor or fireball", sky:"Sky glow or dimming", planet:"Planet by day", uncertain:"Comet or nova, unclear"};
-const LANES = [["meso","Near East",["Assyria","Babylonia","Islamic world","Syria","Armenia","Persia","Egypt"]],["china","China",["China","Vietnam"]],["korea","Korea",["Korea"]],["japan","Japan",["Japan","Ryukyu"]],["rome","Europe and the Americas",["Greece","Rome","Judea","Byzantium","Europe","Ireland","England","Francia","Rus"]]];
-// Any culture not listed (the peoples of the Americas) goes to the last lane, where its icons
-// keep a color and symbol of their own.
-const isAmericas = c => !LANES.some(l => l[2].includes(c));
-const tint = (li, e) => li === LANES.length - 1 && e.cultures.some(isAmericas) && !e.cultures.some(c => LANES[li][2].includes(c)) ? "americas" : LANES[li][0];
+const LANES = [["meso","Near East and India",["Assyria","Babylonia","Islamic world","Syria","Armenia","Persia","Egypt","India"]],["china","China",["China","Vietnam"]],["korea","Korea",["Korea"]],["japan","Japan",["Japan","Ryukyu"]],["rome","Europe, Americas, Oceania",["Greece","Rome","Judea","Byzantium","Europe","Ireland","England","Francia","Rus"]]];
+// Any culture not listed (the peoples of the Americas, and of Australia and New Zealand)
+// goes to the last lane, where its icons keep a color and symbol of their own.
+const OCEANIA = ["Aboriginal Australia", "Boorong", "Ngarrindjeri", "Bindal", "Māori"];
+const isOceania = c => OCEANIA.includes(c);
+const isAmericas = c => !LANES.some(l => l[2].includes(c)) && !isOceania(c);
+const kindOf = c => isAmericas(c) ? "americas" : isOceania(c) ? "oceania" : LANES[laneOf(c)][0];
+const tint = (li, e) => li !== LANES.length - 1 || e.cultures.some(c => LANES[li][2].includes(c)) ? LANES[li][0] : e.cultures.some(isAmericas) ? "americas" : e.cultures.some(isOceania) ? "oceania" : LANES[li][0];
 const laneOf = c => { const i = LANES.findIndex(l => l[2].includes(c)); return i < 0 ? LANES.length - 1 : i; };
 const full = e => e.name ? `${e.title} (${e.name})` : e.title;
 // The title, then the common name in parentheses, set in its own span.
@@ -396,8 +401,8 @@ LANES.forEach((l, i) => {
   const americas = Object.keys(count).filter(isAmericas).sort((a, b) => count[b] - count[a] || a.localeCompare(b));
   const list = (cs, k) => `<ul>${cs.map(c => `<li>${region(k)}<span>${c}</span><i>${(count[c] || 0).toLocaleString("en")}</i></li>`).join("")}</ul>`;
   const html = i => { const l = LANES[i], own = l[2].slice().sort((a, b) => (count[b] || 0) - (count[a] || 0));
-    let h = `<div class="tiphead">${l[1] === "Europe and the Americas" ? "Europe" : l[1]}</div>` + list(own, l[0]);
-    if (i === LANES.length - 1) h += `<div class="tiphead">The Americas</div>` + list(americas, "americas");
+    let h = `<div class="tiphead">${i === LANES.length - 1 ? "Europe" : l[1]}</div>` + list(own, l[0]);
+    if (i === LANES.length - 1) h += `<div class="tiphead">The Americas</div>` + list(americas, "americas") + `<div class="tiphead">Oceania</div>` + list(OCEANIA.filter(c => count[c]), "oceania");
     return h + `<p>Records per culture; a record seen in two cultures counts in both.</p>`; };
   let on = null;
   const show = d => { on = d; tip.innerHTML = html(+d.dataset.li); tip.hidden = false;
@@ -574,7 +579,7 @@ drawScrub();
 
 document.getElementById("legend").innerHTML =
   Object.keys(TYPES).map(t => `<button type="button" data-t="${t}" aria-pressed="false">${icon(t)}${TYPES[t]}</button>`).join("") +
-  LANES.map(l => `<span>${region(l[0])}${l[1] === "Europe and the Americas" ? "Europe" : l[1]}</span>`).join("") + `<span>${region("americas")}The Americas</span>` +
+  LANES.map(l => `<span>${region(l[0])}${l[0] === "rome" ? "Europe" : l[1]}</span>`).join("") + `<span>${region("americas")}The Americas</span><span>${region("oceania")}Oceania</span>` +
   `<span><svg class="ghosticon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-comet"/></svg>Computed return of a periodic comet, or a supernova dated from its remnant, with no record</span>` +
   `<span><svg viewBox="0 0 12 12" aria-hidden="true" style="width:13px;height:13px"><circle class="pos" cx="6" cy="6" r="4.6"/><circle class="posdot" cx="6" cy="6" r="1.5"/></svg>Place in the sky named; select for a map</span>`;
 
@@ -708,7 +713,7 @@ function drawRows() {
     if (e.status === "lead") tr.classList.add("rowlead");
     tr.innerHTML = `<td class="y">${yr(e.year)}</td><td class="i">${icon(e.type)}</td><td></td><td></td><td></td>`;
     named(tr.children[2], e);
-    e.cultures.forEach(c => { const s = document.createElement("span"); s.className = "culture"; s.innerHTML = region(isAmericas(c) ? "americas" : LANES[laneOf(c)][0]); s.append(c); tr.children[3].append(s); });
+    e.cultures.forEach(c => { const s = document.createElement("span"); s.className = "culture"; s.innerHTML = region(kindOf(c)); s.append(c); tr.children[3].append(s); });
     tr.children[4].append(cites(e));
     tr.addEventListener("click", () => { select(i, false); detail.scrollIntoView({block: "nearest"}); });
     rows.append(tr);
@@ -907,6 +912,13 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Dai Viet su ky toan thu.*", "https://zh.wikisource.org/wiki/大越史記全書"),
     (r"Okazaki 2023", "https://www.sciengine.com/doi/pdf/E7822D776A8D440391168D2D91E83E4D"),
     (r"Kapoor 2016", "https://doi.org/10.3724/sp.j.1440-2807.2016.03.04"),
+    (r"Kapoor 2015", "https://ui.adsabs.harvard.edu/abs/2015JAHH...18..249K"),
+    (r"Kak 2003", "https://arxiv.org/abs/physics/0309113"),
+    (r"Hamacher & Frew 2010", "https://arxiv.org/abs/1010.4610"),
+    (r"Hamacher & Norris 2011", "https://arxiv.org/abs/1010.0801"),
+    (r"Hamacher 2014", "https://arxiv.org/abs/1404.3253"),
+    (r"Orchiston & Drummond 2019", "https://ui.adsabs.harvard.edu/abs/2019JAHH...22..521O"),
+    (r"Al-Trabulsy 1993.*", "https://etheses.durham.ac.uk/id/eprint/5691"),
     (r"Tuzuk-i Jahangiri.*", "https://www.gutenberg.org/ebooks/53716"),
     (r"Holtstam & Hassani 2025", "https://doi.org/10.5194/hgss-16-23-2025"),
     (r"Kennedy 1980", "https://doi.org/10.1111/j.1600-0498.1980.tb00372.x"),

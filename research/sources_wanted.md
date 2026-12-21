@@ -98,3 +98,45 @@ read in full; all are cited with links. Each entry gives the reference, why it m
 - **Ottoman chronicles** of Silahdar and Şemdanizade, for the comets of 1664–1882 (Raşid is readable at MDZ,
   bsb10251825–29).
 - Unpublished Babylonian diary fragments in the British Museum.
+
+## Regions still thin: India, Oceania, Africa, the Caucasus, Southeast Asia, the Maya
+
+A search on 2026-12-21 for sources from regions with few or no records. Read and added that day: Kak 2003
+(Kashmir), Kapoor 2015 (Mughal records of 1577, and Abu'l Fazl's notes on 1264, 1402 and 1433), Hamacher & Frew
+2010, Hamacher & Norris 2011 and Hamacher 2014 (Aboriginal Australia), Orchiston & Drummond 2019 (Māori), and
+Al-Trabulsy 1993 (Arabic chronicles). Kapoor 2016 was already in use. What is left:
+
+### Free, not yet read
+
+- **Dutt 1898**, *Kings of Káshmíra*, vol. 3, the Rajatarangini continuations of Jonaraja, Srivara, Prajyabhatta
+  and Suka (public domain, on archive.org). It would check Kak's three comets, and the years 1150–1586 could hold
+  more sky omens.
+- **Stein 1900**, *Kalhaṇa's Rājataraṅgiṇī* (public domain): Kashmir to 1150, not searched for sky events.
+- **Elliot & Dowson 1867–1877**, *The History of India as Told by Its Own Historians*, and **Beveridge's
+  *Akbarnama***: Kapoor finds only the comets of 1577 and 1618 in Mughal writing, but these also record fireballs
+  and eclipses.
+- **Best 1922**, *The Astronomical Knowledge of the Maori* (Dominion Museum Monograph 3; public domain): Māori names
+  for comets and meteors. We use it only through Orchiston & Drummond 2019.
+- **Houdas 1900**, *Tarikh es-Soudan*, and **Houdas & Delafosse 1913**, *Tarikh el-fettach* (French, public domain):
+  the Timbuktu chronicles. No study of their sky records turned up.
+- **Pe Maung Tin & Luce 1923**, *The Glass Palace Chronicle of the Kings of Burma* (public domain): not searched. No
+  study of comets in the Burmese, Thai or Javanese chronicles was found. Gislén's 2019 papers cover only how those
+  calendars were calculated.
+- **Brinton 1885**, *The Annals of the Cakchiquels*, and **Roys 1933**, *The Book of Chilam Balam of Chumayel*
+  (public domain): no comet entry is known in either.
+
+### Paywalled, in print, or not traced
+
+- **Giorgobiani & Ramishvili 2002**, "Comets in ancient Georgian sources", and **Giorgobiani 1986** on a Georgian
+  inscription tied to Halley's comet. Both are cited in https://doi.org/10.1007/978-3-319-07614-0_8; we did not
+  find where they appeared. They are the way into the *Kartlis Tskhovreba*.
+- **Green & Orchiston 2004**, on Mahutonga as a possible Māori record of a supernova. We use it only as Hamacher
+  reports it.
+- **Mousavi 2000**, "Science and superstition under Akbar and Jahangir", in Habib (ed.), *Akbar and His India*
+  (Oxford): the Mughal sky records together.
+- **Modi 1917**, *Asiatic Papers* II (Bombay), the translations of Abu'l Fazl that Kapoor quotes.
+- **Kirwitzer 1620**, the Latin treatise on the comets of 1618 observed from Goa.
+- **Pankhurst**, on a light in the sky at an Ethiopian church founding in 1456, perhaps Halley's comet. We found it
+  only through a blog and have not traced the printed source.
+- **Kapoor's later papers**: his 2016 notes say he has been gathering comet sightings from India since 2009.
+- Tibet and Mongolia: no source found.
