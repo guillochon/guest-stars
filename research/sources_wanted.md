@@ -10,11 +10,6 @@ matters, and where to get it.
 
 - **Fritz 1873**, *Verzeichniss beobachteter Polarlichter*: the old European aurora catalog.
   https://babel.hathitrust.org/cgi/pt?id=wu.89119127843
-- **Dall'Olmo 1979**, "An additional list of auroras from European sources from 450 to 1466 A.D.", JGR 84, 1525:
-  the check for the Gregory of Tours and Frankish aurora rows.
-  https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/JA084iA04p01525
-- **Schove 1955**, JGR 60, 127: https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/JZ060i002p00127
-- **Kataoka et al. 2017**, Space Weather 15, 392: the 1204 aurora. https://doi.org/10.1002/2016SW001493
 - **Britton 1937**, *A Meteorological Chronology to A.D. 1450*, Geophysical Memoirs 70: possibly in the Met Office
   Digital Library, https://digital.nmla.metoffice.gov.uk
 - **Meteoritical Bulletin Database** write-ups: would confirm 14 Japanese falls that rest on a fan-made list
@@ -22,26 +17,12 @@ matters, and where to get it.
 
 ## Paywalled articles (institutional login)
 
-- **McCarthy & Breen 1997b**, "Astronomical observations in the Irish annals and their motivation", Peritia 11.
-  https://doi.org/10.1484/J.Peri.3.278
 - **Ramsey 2006**, "A descriptive catalogue of Greco-Roman comets from 500 B.C. to A.D. 400", Syllecta Classica 17:
   the full catalog behind the 2007 summary; its appendix of non-comets may hold the 193 and 208 items.
   https://doi.org/10.1353/syl.2006.0004
 - **Jun Yong Hoon 2020**, KJHS 42(1), 29 (Korean): which early Samguk sagi records copy Chinese ones.
   https://doi.org/10.36092/kjhs.2020.42.1.29 (may be free on KCI, kci.go.kr)
 - **Hattori et al. 2021**, PASJ 73, 1367: the 1788 aurora at Mizuhara. https://doi.org/10.1093/pasj/psab079
-- **Kennedy 1980**, Centaurus 24, 162: Junabadi's comets of 1618, now used only as Kapoor quotes it.
-  https://doi.org/10.1111/j.1600-0498.1980.tb00373.x
-- **Basurah 2006**, "Records of aurora in the Islamic chronicles during 9th–16th centuries", JASTP 68, 937:
-  18 displays; the timeline has about 8. https://doi.org/10.1016/j.jastp.2006.02.005
-- **Bekli & Chadou 2019**, ASR 64, 1011: https://doi.org/10.1016/j.asr.2019.05.024
-- **Bekli & Chadou 2020**, "Records of auroras in Arabic historical sources: additional list", Solar Physics 295, 3.
-  https://doi.org/10.1007/s11207-019-1567-7
-- **Vaquero & Trigo 2005**, Solar Physics 231, 157 (Lisbon aurorae): https://doi.org/10.1007/s11207-005-1583-7
-- **Vaquero & Trigo 2006**, Solar Physics 235, 419 (Rio de Janeiro aurorae 1781–1788):
-  https://doi.org/10.1007/s11207-006-0024-6
-- **Vaquero et al. 2010**, ASR 45, 1388 (Salvá's Barcelona aurorae): https://doi.org/10.1016/j.asr.2010.02.009
-- **Vázquez & Vaquero 2010**, Solar Physics 267, 431 (Canary Islands aurorae): https://doi.org/10.1007/s11207-010-9650-0
 
 ## Books (library, interlibrary loan or purchase)
 

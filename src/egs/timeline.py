@@ -958,7 +958,7 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Duerbeck 1987\b.*", "https://doi.org/10.1007/BF00187826"),
     (r"de Vaucouleurs & Corwin 1985\b.*", "https://doi.org/10.1086/163374"),
     (r"Goldstein 1965", "https://doi.org/10.1086/109679"),
-    (r"Basurah 2006", "https://doi.org/10.1016/j.jastp.2005.10.016"),
+    (r"Basurah 2006\b.*", "https://doi.org/10.1016/j.jastp.2006.02.005"),
     (r"Schove 1955", "https://doi.org/10.1029/JZ060i002p00127"),
     (r"Theophanes, Chronographia.*", "https://archive.org/details/bub_gb_QlPPAAAAMAAJ"),
     (r"Rodgers 1952", "https://ui.adsabs.harvard.edu/abs/1952JRASC..46..177R"),
@@ -1010,7 +1010,7 @@ CITATIONS: list[tuple[str, str]] = [
     (r"(Chronicon Paschale|Great Chronographer).*", "https://archive.org/details/chronicon-p"),
     (r"Azuma kagami.*", "https://zh.wikisource.org/wiki/吾妻鏡"),
     (r"Yuasa 2012", "https://saigaku.repo.nii.ac.jp/records/379"),
-    (r"Kataoka et al\. 2017", "https://doi.org/10.1002/2016SW001493"),
+    (r"Kataoka et al\. 2017\b.*", "https://doi.org/10.1002/2016SW001493"),
     (r"Greg 1860", "https://meteoritehistory.info/GREG/CAT1.HTM"),
     (r"Dall'Olmo 1978", "https://doi.org/10.1177/002182867800900204"),
     (r"Dai Viet su ky toan thu.*", "https://zh.wikisource.org/wiki/大越史記全書"),
@@ -1025,7 +1025,7 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Al-Trabulsy 1993.*", "https://etheses.durham.ac.uk/id/eprint/5691"),
     (r"Tuzuk-i Jahangiri.*", "https://www.gutenberg.org/ebooks/53716"),
     (r"Holtstam & Hassani 2025", "https://doi.org/10.5194/hgss-16-23-2025"),
-    (r"Kennedy 1980", "https://doi.org/10.1111/j.1600-0498.1980.tb00372.x"),
+    (r"Kennedy 1980\b.*", "https://doi.org/10.1111/j.1600-0498.1980.tb00373.x"),
     (r"Inseki-japan n\.d\.", "https://inseki-japan.blogspot.com"),
     (r"Hattori et al\. 2022", "https://doi.org/10.3389/fspas.2022.832618"),
     (r"Hattori et al\. 2021", "https://doi.org/10.1093/pasj/psab079"),
@@ -1041,7 +1041,15 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Silverman 1998", "https://spdf.gsfc.nasa.gov/pub/data/aaa_special-purpose-datasets/aaa_historical_aurora/cat_ancient_auroral_obs_666bce_1951/"),
     (r"Hayakawa et al\. 2019b", "https://doi.org/10.1007/s11207-019-1424-8"),
     (r"Halfond.*", "https://jemne.org/issues/15/halfond.php"),
-    (r"Dall'Olmo 1979", "https://doi.org/10.1029/JA084iA04p01525"),
+    (r"Dall'Olmo 1979\b.*", "https://doi.org/10.1029/JA084iA04p01525"),
+    (r"Hayakawa et al\. 2015\b.*", "https://arxiv.org/abs/1506.03715"),
+    (r"McCarthy & Breen 1997b\b.*", "https://doi.org/10.1484/J.Peri.3.278"),
+    (r"Bekli & Chadou 2020\b.*", "https://doi.org/10.1007/s11207-019-1567-7"),
+    (r"Bekli & Chadou 2019\b.*", "https://doi.org/10.1016/j.asr.2019.05.024"),
+    (r"Vaquero & Trigo 2005\b.*", "https://doi.org/10.1007/s11207-005-1583-7"),
+    (r"Vaquero & Trigo 2006\b.*", "https://doi.org/10.1007/s11207-006-0024-6"),
+    (r"Vaquero et al\. 2010\b.*", "https://doi.org/10.1016/j.asr.2010.02.009"),
+    (r"Vázquez & Vaquero 2010\b.*", "https://doi.org/10.1007/s11207-010-9650-0"),
     (r"Dall'Olmo 1980", "https://doi.org/10.1177/002182868001100103"),
     (r"Tertullian, Ad Scapulam.*", "https://www.thelatinlibrary.com/tertullian/tertullian.scapulam.shtml"),
     (r"Paul the Deacon.*", "https://www.thelatinlibrary.com/pauldeacon.html"),
@@ -1063,6 +1071,8 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Annals of Inisfallen.*", "https://celt.ucc.ie/published/T100004.html"),
     (r"Chronicon Scotorum.*", "https://celt.ucc.ie/published/T100016.html"),
     (r"Annals of the Four Masters.*", "https://celt.ucc.ie/published/T100005B.html"),
+    (r"Annals of Loch Cé.*", "https://celt.ucc.ie/published/T100010A.html"),
+    (r"Fragmentary Annals.*", "https://celt.ucc.ie/published/T100017.html"),
     (r"Fredegar.*", "https://www.thelatinlibrary.com/fredegarius.html"),
     (r"Bede.*", "https://www.thelatinlibrary.com/bede.html"),
     (r"(Royal Frankish Annals|Annales regni Francorum).*", "https://la.wikisource.org/wiki/Annales_regni_Francorum"),
@@ -1272,7 +1282,7 @@ CITATIONS: list[tuple[str, str]] = [
     ('Jinan fuzhi', 'https://en.wikipedia.org/wiki/Difangzhi'),  # 4: Wikipedia on local gazetteers
     ('Joachim Heller', 'https://de.wikipedia.org/wiki/Joachim_Heller'),  # 4: German Wikipedia on the author
     ('John Malalas', 'https://archive.org/details/ioannismalalaec00malagoog'),  # 1: CSHB ed. (Dindorf 1831)
-    ('Junabadi, Tanbihat al-munajjimin', 'https://doi.org/10.1111/j.1600-0498.1980.tb00372.x'),  # 4: not found online; Kennedy 1980, cited with it
+    ('Junabadi, Tanbihat al-munajjimin', 'https://doi.org/10.1111/j.1600-0498.1980.tb00373.x'),  # 4: not found online; Kennedy 1980, cited with it
     ('Keckermann', 'https://en.wikipedia.org/wiki/Bartholomäus_Keckermann'),  # 4: Wikipedia on the author
     ('Kritoboulos( \\d+)?', 'https://en.wikipedia.org/wiki/Michael_Critobulus'),  # 4: Wikipedia on the author
     ('Lavater', 'https://en.wikipedia.org/wiki/Ludwig_Lavater'),  # 4: Wikipedia on the author
@@ -1766,6 +1776,64 @@ CITATIONS: list[tuple[str, str]] = [
     ('Yasutomi ki', 'https://ja.wikipedia.org/wiki/%E5%BA%B7%E5%AF%8C%E8%A8%98'),  # 4: Wikipedia (ja)
     ('Zapata y Mendoza 1995, [\\d\\-–]+', 'https://catalog.lib.ecu.edu/catalog/1053012'),  # 3: Library record, Historia cronológica de Tlaxcala (1995)
     ('Zoku honcho tsugan', 'https://ja.wikipedia.org/wiki/%E6%9C%AC%E6%9C%9D%E9%80%9A%E9%91%91'),  # 4: Wikipedia (ja) on Honcho tsugan
+    ('Ademar of Chabannes, Historia', 'https://www.dmgh.de/mgh_ss_4/index.htm'),  # 1: Historiarum libri III, MGH SS 4 (Waitz 1841) (dMGH)
+    ('Aimoin, Historia Francorum', 'https://archive.org/details/RecueilDesHistoriensDesGaules31741'),  # 1: Bouquet, RHF 3 (1741), Aimoin excerpts (archive.org)
+    ('Andreas Bergomas, Historia', 'https://www.dmgh.de/mgh_ss_rer_lang_1/index.htm'),  # 1: MGH SS rer. Lang. 1 (Waitz 1878) (dMGH)
+    ('Angelus de Tummulillis, Notabilia temporum', 'https://archive.org/details/notabiliatemporu00tumm'),  # 1: Corvisieri ed., Fonti per la storia d'Italia 7 (1890) (archive.org)
+    ('Annales Brunwilarenses', 'https://www.dmgh.de/mgh_ss_16/index.htm'),  # 1: MGH SS 16 (dMGH)
+    ('Annales Lausannenses', 'https://www.dmgh.de/mgh_ss_24/index.htm'),  # 1: MGH SS 24 (dMGH)
+    ('Annales Polonorum', 'https://www.dmgh.de/mgh_ss_19/index.htm'),  # 1: MGH SS 19 (dMGH)
+    ('Annales Scheftlarienses minores', 'https://www.dmgh.de/mgh_ss_17/index.htm'),  # 1: MGH SS 17 (dMGH)
+    ('Annales Stadenses', 'https://www.dmgh.de/mgh_ss_16/index.htm'),  # 1: MGH SS 16 (dMGH)
+    ('Annales Wirziburgenses', 'https://www.dmgh.de/mgh_ss_2/index.htm'),  # 1: MGH SS 2 (dMGH)
+    ('Catalogus imperatorum et pontificum Romanorum Cencianus', 'https://www.dmgh.de/mgh_ss_24/index.htm'),  # 1: MGH SS 24 (Weiland) (dMGH)
+    ('Chronicon Novalicense', 'https://www.dmgh.de/mgh_ss_7/index.htm'),  # 1: MGH SS 7 (dMGH)
+    ('Chronicon S\\. Michaelis in periculo maris', 'https://archive.org/details/bub_gb_AA1UJk28wGQC'),  # 1: Labbe, Nova bibliotheca manuscriptorum 1 (1657) (archive.org)
+    ('Conforto da Costoza, Frammenti di storia vicentina', 'https://archive.org/details/p1rerumitalicarums13card'),  # 1: RIS2 13.1 (Steiner ed.) (archive.org)
+    ('Continuatio Zwetlensis quarta', 'https://www.dmgh.de/mgh_ss_9/index.htm'),  # 1: MGH SS 9 (dMGH)
+    ('Cronaca senese', 'https://archive.org/details/p6arerumitalicarums15card'),  # 1: Cronache senesi, RIS2 15.6 (Lisini & Iacometti) (archive.org)
+    ('Galvano Fiamma, Opusculum', 'https://archive.org/details/p4rerumitalicarums12card'),  # 1: Opusculum de rebus gestis ab Azone..., RIS2 12.4 (Castiglioni) (archive.org)
+    ('Gesta Boemundi archiepiscopi Treverensis', 'https://www.dmgh.de/mgh_ss_24/index.htm'),  # 1: MGH SS 24 (dMGH)
+    ('Guillaume de Nangis, Chronicon', 'https://archive.org/details/chroniquelatined01guiluoft'),  # 1: Geraud ed., Chronique latine, vol. 1 (1843) (archive.org)
+    ('Helmold, Chronica Slavorum', 'https://www.dmgh.de/mgh_ss_rer_germ_32/index.htm'),  # 1: MGH SS rer. Germ. 32 (Schmeidler 1937) (dMGH)
+    ('Jacobus Malvecius, Chronicon', 'https://archive.org/details/RerumItalicarumScriptores14'),  # 1: Muratori, RIS 14 (1729) (archive.org)
+    ('Jiu Wudaishi, Jin annals', 'https://zh.wikisource.org/wiki/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B776'),  # 1: Jiu Wudaishi juan 76 (Jin Gaozu ji 2, Tianfu 2) (Wikisource)
+    ('Monumenta Poloniae historica 3', 'https://commons.wikimedia.org/wiki/File:Monumenta_Poloniae_Historica_T3.djvu'),  # 1: MPH vol. 3 scan (Wikimedia Commons)
+    ('Omuro Soshoki', 'https://ndlsearch.ndl.go.jp/books/R100000002-I000001062509'),  # 3: Ninnaji shiryo, Jishi-hen 1 (1964), NDL Search record
+    ('Pietro di Mattiolo, Cronaca bolognese', 'https://archive.org/details/cronacabolognese00matt'),  # 1: Ricci ed. (1885) (archive.org)
+    ('Richer, Historiae', 'https://www.dmgh.de/mgh_ss_38/index.htm'),  # 1: MGH SS 38 (Hoffmann 2000) (dMGH)
+    ('Rolandinus Patavinus, Chronicon', 'https://www.dmgh.de/mgh_ss_19/index.htm'),  # 1: MGH SS 19 (dMGH)
+    ('Thomas Agnellus, Sermo de morte et sepultura Henrici regis junioris', 'https://archive.org/details/ChroniconAnglicanum'),  # 1: In Stevenson ed., Ralph of Coggeshall, Chronicon Anglicanum, Rolls Series 66 (18
+    ('Zoku shigusho', 'https://dl.ndl.go.jp/pid/991110'),  # 1: Kokushi taikei (1902) vol. 3, Zoku shigusho maki 55-81 (NDL Digital)
+    ("Abu Shama, al-Dhayl 'ala al-Rawdatayn", 'https://archive.org/details/20251207_20251207_1900'),  # 1: Abu Shama, al-Dhayl 'ala al-Rawdatayn, Arabic printed ed. scan (archive.org)
+    ('Abu al-Qasim Balkhi, Kitab al-tasyirat', 'https://doi.org/10.1111/j.1600-0498.1980.tb00373.x'),  # 2: Lost work, known via Junabadi; Kennedy 1980 (Centaurus) DOI
+    ('Basurah 2010', 'https://doi.org/10.4197/Sci.22-2.15'),  # 2: Basurah 2010, Auroras in Arabian Peninsula, JKAU Sci. 22(2) 195
+    ('De la Guerra y Peña 2002', 'https://doi.org/10.1007/s11207-010-9650-0'),  # 2: Memorias (Cabildo de Tenerife 2002) not online; Vázquez & Vaquero 2010 DOI
+    ('Dhikr bilad al-Andalus \\(Molina 1983\\)', 'https://archive.org/details/BBib-Alex-04654'),  # 1: Molina ed. (CSIC 1983), vol. 1 Arabic text (archive.org)
+    ('Eco del Comercio 1854', 'https://doi.org/10.1007/s11207-010-9650-0'),  # 2: Santa Cruz newspaper, no reachable scan (Jable blocks); Vázquez & Vaquero 2010 D
+    ('El Atlante, 15 Nov 1837', 'https://doi.org/10.1007/s11207-010-9650-0'),  # 2: Santa Cruz newspaper, no reachable scan (Jable blocks); Vázquez & Vaquero 2010 D
+    ('Gazeta de Madrid, 9 Feb 1779, p\\. 99', 'https://www.boe.es/datos/pdfs/BOE//1779/012/A00099-00100.pdf'),  # 1: Gazeta de Madrid no. 12 (9 Feb 1779) pp. 99-100, BOE historical archive PDF
+    ('Ibn Kathir, al-Bidaya wa al-nihaya', 'https://shamela.ws/book/4445'),  # 1: al-Bidaya wa al-nihaya, ed. al-Turki, full text (al-Maktaba al-Shamila)
+    ("Ibn al-'Ajami, Kunuz al-dhahab", 'https://shamela.ws/book/11786'),  # 1: Kunuz al-dhahab, ed. Sha'ath & al-Bakkur (Aleppo 1996), full text (Shamela)
+    ('Praetorius 178[2356], Almanach de Lisboa', 'https://doi.org/10.1007/s11207-005-1583-7'),  # 2: Almanach de Lisboa not found online; Vaquero & Trigo 2005 DOI
+    ('Salvá, Tablas meteorológicas \\(manuscript\\)', 'https://doi.org/10.1016/j.asr.2010.02.009'),  # 2: Manuscript; Vaquero et al. 2010 (ASR) DOI
+    ('Sanches Dorta 1797', 'https://archive.org/details/memoriasdaacadem01lisb/page/n361'),  # 1: Memorias da Academia Real das Sciencias de Lisboa 1 (1797) p. 345 (archive.org)
+    ('Sanches Dorta 1799a', 'https://archive.org/details/memoriasdaacadem02lisb/page/n368'),  # 1: Memorias ... Lisboa 2 (1799) p. 346 (archive.org)
+    ('Sanches Dorta 1799b', 'https://archive.org/details/memoriasdaacadem02lisb/page/n393'),  # 1: Memorias ... Lisboa 2 (1799) p. 369 (archive.org)
+    ('Sanches Dorta 1812a', 'https://archive.org/details/memoriasdaacadem03lisb/page/n76'),  # 1: Memorias ... Lisboa 3 (1812) p. 68 (archive.org)
+    ('Sanches Dorta 1812a, p\\. 77', 'https://archive.org/details/memoriasdaacadem03lisb/page/n85'),  # 1: Memorias ... Lisboa 3 (1812) p. 77 (archive.org)
+    ('Sanches Dorta 1812b', 'https://archive.org/details/memoriasdaacadem03lisb/page/n116'),  # 1: Memorias ... Lisboa 3 (1812) p. 108 (archive.org)
+    ('Sanches Dorta 1812b, p\\. 116', 'https://archive.org/details/memoriasdaacadem03lisb/page/n124'),  # 1: Memorias ... Lisboa 3 (1812) p. 116 (archive.org)
+    ('Sanches Dorta 1812c, p\\. 167', 'https://archive.org/details/memoriasdaacadem03lisb/page/n175'),  # 1: Memorias ... Lisboa 3 (1812) p. 167 (archive.org)
+    ('Schulze 1790 \\(manuscript\\)', 'https://doi.org/10.1007/s11207-005-1583-7'),  # 2: Manuscript, Academia das Ciências de Lisboa; Vaquero & Trigo 2005 DOI
+    ('Viera y Clavijo 1770', 'https://doi.org/10.1007/s11207-010-9650-0'),  # 2: Carta filosófica sobre la aurora boreal (1770), no scan found; Vázquez & Vaquero
+    ("al-'Azimi, Tarikh Halab \\(ed\\. Za'rur 1984\\), p\\. 258", 'https://archive.org/details/p.d.f4454/page/n257'),  # 1: Za'rur ed. (Damascus 1984) p. 258 (archive.org)
+    ("al-'Azimi, Tarikh Halab \\(ed\\. Za'rur 1984\\), p\\. 363", 'https://archive.org/details/p.d.f4454/page/n362'),  # 1: Za'rur ed. (Damascus 1984) p. 363 (archive.org)
+    ("al-'Azimi, Tarikh Halab \\(ed\\. Za'rur 1984\\), p\\. 383", 'https://archive.org/details/p.d.f4454/page/n382'),  # 1: Za'rur ed. (Damascus 1984) p. 383 (archive.org)
+    ('al-Diyarbakri, Tarikh al-khamis', 'https://archive.org/details/in.ernet.dli.2015.361110'),  # 1: Tarikh al-khamis vol. 2 (Cairo 1302/1884) (archive.org, DLI)
+    ('al-Nasiri, Kitab al-Istiqsa(, vol\\. 3, p\\. 360)?', 'https://shamela.ws/book/6627'),  # 1: al-Istiqsa, printed-ed. pagination, full text (Shamela)
+    ("as-Salati, Ma'alim al-istibsar \\(MSS Algiers BNA 2694, 2678\\)", 'https://doi.org/10.1007/s11207-019-1567-7'),  # 2: Manuscripts, Algiers BNA; Bekli & Chadou 2020 DOI
+    ('Álvarez Rixo, Anales del Puerto de la Cruz', 'https://doi.org/10.1007/s11207-010-9650-0'),  # 2: Anales (Cabildo de Tenerife 1994) not online; Vázquez & Vaquero 2010 DOI
 ]
 
 
