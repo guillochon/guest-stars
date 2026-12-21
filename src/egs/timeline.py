@@ -226,6 +226,17 @@ svg.region { width: 20px; height: 20px; flex: none; }
 .filters button[aria-pressed="true"] { color: var(--rubric); border-bottom-color: var(--rubric); }
 .filters button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .filters button span { font-style: normal; font-size: 13px; }
+.findrow { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.find { flex: 1; max-width: 560px; min-width: 240px; display: flex; align-items: center; gap: 10px; background: var(--panel); border: 1px solid var(--ink); box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px var(--ink); padding: 7px 12px; }
+.find:focus-within { box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px var(--accent); border-color: var(--accent); }
+.find svg { width: 18px; height: 18px; flex: none; color: var(--muted); }
+.find input { flex: 1; min-width: 0; font: inherit; font-size: 17px; font-style: italic; color: var(--ink); background: none; border: 0; outline: none; padding: 0; }
+.find input::placeholder { color: var(--muted); opacity: .8; }
+.find input::-webkit-search-cancel-button { cursor: pointer; }
+.found { font-family: var(--caps); font-size: 14px; letter-spacing: .06em; color: var(--rubric); }
+.aka { font-style: italic; color: var(--rubric); }
+#detail h3 .aka { font-size: .82em; }
+#rows tr.empty td { font-style: italic; color: var(--muted); text-align: center; padding: 24px; cursor: default; }
 .tablewrap { max-height: min(560px, 70vh); overflow: auto; overscroll-behavior: contain; }
 /* The register's scrollbar: a brass slider in a ruled channel. Chrome and Safari take the
    ::-webkit-scrollbar rules; Firefox, which has no such rules, gets the standard color. */
@@ -313,6 +324,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
   <section class="frame" id="detail" aria-live="polite"></section>
   <section style="display:flex;flex-direction:column;gap:16px">
     <h2>Register of records</h2>
+    <div class="findrow"><label class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" id="search" placeholder="Search the register: a year, name, culture or source" aria-label="Search the register" autocomplete="off" spellcheck="false"></label><span id="found" class="found" aria-live="polite"></span></div>
     <div class="filters" id="filters"></div>
     <div class="frame tablewrap"><table><thead><tr><th data-k="year" aria-sort="ascending"><button type="button">Year</button></th><th data-k="type" aria-sort="none"><button type="button" aria-label="Type">Type</button></th><th data-k="title" aria-sort="none"><button type="button">Event</button></th><th data-k="cultures" aria-sort="none"><button type="button">Recorded in</button></th><th data-k="source" aria-sort="none"><button type="button">Source</button></th></tr></thead><tbody id="rows"></tbody></table></div>
     <p class="note">We assigned each type from the wording of the record: we class an object with a tail or motion as a comet, and a fixed object without a tail as a nova candidate. Korean dates follow the traditional reign years of the Samguk sagi, and many of its early entries are copied from Chinese histories. The time axis stretches where records crowd together, so a span of fifty years takes more room in a busy century than in a quiet one. After 1700 the comets are those that Hasegawa lists as seen by eye, most of them found with telescopes.</p>
@@ -329,6 +341,9 @@ const LANES = [["meso","Near East",["Assyria","Babylonia","Islamic world","Syria
 const isAmericas = c => !LANES.some(l => l[2].includes(c));
 const tint = (li, e) => li === LANES.length - 1 && e.cultures.some(isAmericas) && !e.cultures.some(c => LANES[li][2].includes(c)) ? "americas" : LANES[li][0];
 const laneOf = c => { const i = LANES.findIndex(l => l[2].includes(c)); return i < 0 ? LANES.length - 1 : i; };
+const full = e => e.name ? `${e.title} (${e.name})` : e.title;
+// The title, then the common name in parentheses, set in its own span.
+const named = (node, e) => { node.textContent = e.title; if (e.name) { const s = document.createElement("span"); s.className = "aka"; s.textContent = ` (${e.name})`; node.append(s); } };
 const yr = y => y < 0 ? (-y) + " BCE" : y + " CE";
 const NS = "http://www.w3.org/2000/svg";
 const el = (n, a = {}, t) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); if (t != null) e.textContent = t; return e; };
@@ -464,7 +479,7 @@ marks.forEach(m => m.pts.forEach(p => {
     g.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); select(m.idx, true); } });
     chart.append(g); return;
   }
-  const g = el("g", {class: "ev g-" + m.e.grade, "data-t": m.e.type, tabindex: 0, role: "button", "data-i": m.idx, "aria-label": `${yr(m.e.year)}: ${m.e.title}`});
+  const g = el("g", {class: "ev g-" + m.e.grade, "data-t": m.e.type, tabindex: 0, role: "button", "data-i": m.idx, "aria-label": `${yr(m.e.year)}: ${full(m.e)}`});
   g.append(el("circle", {class: "hit", cx: m.x, cy: p.y, r: 13}));
   if (m.e.status === "lead") {
     g.append(el("circle", {class: "leadring", cx: m.x, cy: p.y, r: 16}));
@@ -475,7 +490,7 @@ marks.forEach(m => m.pts.forEach(p => {
   g.append(u);
   if (m.e.grade === "confirmed") { const c = el("circle", {class: "conf", cx: m.x, cy: p.y, r: 12.5}); c.style.color = `var(--c-${tint(p.li, m.e)})`; g.append(c); }
   if (m.e.sky.length) { g.append(el("circle", {class: "pos", cx: m.x + 9, cy: p.y - 9, r: 3.4})); g.append(el("circle", {class: "posdot", cx: m.x + 9, cy: p.y - 9, r: 1.1})); }
-  const t = el("title"); t.textContent = `${yr(m.e.year)}: ${m.e.title}`; g.append(t);
+  const t = el("title"); t.textContent = `${yr(m.e.year)}: ${full(m.e)}`; g.append(t);
   g.addEventListener("click", () => select(m.idx, true));
   g.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); select(m.idx, true); } });
   chart.append(g);
@@ -580,7 +595,7 @@ function select(i, fromChart) {
     chart.querySelectorAll(".arc, .arclabel").forEach(x => x.classList.toggle("hot", +x.dataset.a === ai));
     note(a.kind === "comet" ? `Possibly ${a.label}: it passed perihelion on ${a.pts[n].date}, by the computed orbit. The dotted line joins this record to that return.`
       : `Possibly the supernova that left the remnant ${a.label}, dated to ${a.pts[n].date} from the remnant. The dotted line joins this record to it.`); }
-  detail.querySelector("h3").textContent = e.title;
+  named(detail.querySelector("h3"), e);
   detail.querySelector("p").innerHTML = pill;
   if (!e.computed) { const t = document.createElement("div"); t.className = "trustline"; t.innerHTML = `<b>${{confirmed: "Confirmed", record: "Record", uncertain: "Uncertain", story: "Story"}[e.grade]}.</b> `; t.append(e.why); detail.querySelector(".body").append(t); }
   detail.querySelector("p").append(e.detail);
@@ -660,7 +675,7 @@ const bare = s => s.replace(/^[^\p{L}\p{N}]+/u, "").toLocaleLowerCase();
 const SORTS = {
   year: (a, b) => a.year - b.year,
   type: (a, b) => TORDER.indexOf(a.type) - TORDER.indexOf(b.type),
-  title: (a, b) => bare(a.title).localeCompare(bare(b.title)),
+  title: (a, b) => bare(full(a)).localeCompare(bare(full(b))),
   cultures: (a, b) => a.cultures.join(", ").localeCompare(b.cultures.join(", ")),
   source: (a, b) => bare(a.source).localeCompare(bare(b.source)),
 };
@@ -670,21 +685,34 @@ document.querySelectorAll("thead th[data-k]").forEach(th => th.querySelector("bu
   document.querySelectorAll("thead th[data-k]").forEach(x => x.setAttribute("aria-sort", x === th ? (sortDir > 0 ? "ascending" : "descending") : "none"));
   drawRows(); document.querySelector(".tablewrap").scrollTop = 0;
 }));
+// The search box keeps the rows whose year, name, cultures, source or record holds every word
+// typed, ignoring case and accents.
+const fold = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const HAY = EVENTS.map(e => fold([yr(e.year), e.when, e.title, e.name, TYPES[e.type], e.cultures.join(" "), e.source, e.detail].join(" ")));
+const search = document.getElementById("search"), found = document.getElementById("found");
+let words = [];
+const matches = i => words.every(w => HAY[i].includes(w));
+search.addEventListener("input", () => { words = fold(search.value).split(/\s+/).filter(Boolean); drawRows(); document.querySelector(".tablewrap").scrollTop = 0; });
+search.addEventListener("keydown", ev => { if (ev.key === "Escape" && search.value) { search.value = ""; search.dispatchEvent(new Event("input")); } });
 function drawRows() {
   rows.innerHTML = "";
+  let shown = 0;
   const order = EVENTS.map((e, i) => i).sort((p, q) => sortDir * (SORTS[sortKey](EVENTS[p], EVENTS[q]) || (sortKey === "year" ? 0 : sortDir * (EVENTS[p].year - EVENTS[q].year))));
   order.forEach(i => { const e = EVENTS[i];
-    if (e.computed || (filter && e.type !== filter) || RANK[e.grade] > trust) return;
+    if (e.computed || (filter && e.type !== filter) || RANK[e.grade] > trust || !matches(i)) return;
+    shown++;
     const tr = document.createElement("tr");
     tr.classList.add("g-" + e.grade);
     if (e.status === "lead") tr.classList.add("rowlead");
     tr.innerHTML = `<td class="y">${yr(e.year)}</td><td class="i">${icon(e.type)}</td><td></td><td></td><td></td>`;
-    tr.children[2].textContent = e.title;
+    named(tr.children[2], e);
     e.cultures.forEach(c => { const s = document.createElement("span"); s.className = "culture"; s.innerHTML = region(isAmericas(c) ? "americas" : LANES[laneOf(c)][0]); s.append(c); tr.children[3].append(s); });
     tr.children[4].append(cites(e));
     tr.addEventListener("click", () => { select(i, false); detail.scrollIntoView({block: "nearest"}); });
     rows.append(tr);
   });
+  found.textContent = words.length ? `${shown.toLocaleString("en")} ${shown === 1 ? "record matches" : "records match"}` : "";
+  if (!shown) rows.innerHTML = '<tr class="empty"><td colspan="5">No record matches. Try fewer words, or another type or trust level.</td></tr>';
 }
 const fb = document.getElementById("filters");
 [["", "All"], ...Object.entries(TYPES)].forEach(([t, label]) => {
@@ -723,7 +751,7 @@ document.getElementById("plate").addEventListener("click", () => {
   if (i >= 0) { select(i, false); detail.scrollIntoView({block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); }
 });
 document.getElementById("scroll").scrollLeft = Math.max(0, xOf(-250) - 40);
-addEventListener("claude:export", e => e.detail.setRows("#rows", EVENTS.filter(v => !v.computed).map(v => ({Year: yr(v.year), When: v.when, Type: TYPES[v.type], Event: v.title, "Recorded in": v.cultures.join(", "), Detail: v.detail, Source: v.source, Status: v.status}))));
+addEventListener("claude:export", e => e.detail.setRows("#rows", EVENTS.filter(v => !v.computed).map(v => ({Year: yr(v.year), When: v.when, Type: TYPES[v.type], Event: v.title, "Common name": v.name, "Recorded in": v.cultures.join(", "), Detail: v.detail, Source: v.source, Status: v.status}))));
 </script>
 </body>
 </html>
@@ -1391,6 +1419,19 @@ def build() -> Path:
     events.sort(key=lambda r: r["year"])
     arcs = periodic(events)
     arcs += remnants(events, 4)
+    # Common names: those in data/names.csv, and the periodic comet of each recorded return.
+    with (DATA / "names.csv").open(encoding="utf-8") as f:
+        names = {(int(r["year"]), r["when"], r["title"]): r["name"] for r in csv.DictReader(f)}
+    for e in events:
+        e["name"] = names.pop((e["year"], e["when"], e["title"]), "")
+    assert not names, f"names.csv rows that match no event: {list(names)}"
+    flat = lambda t: t.replace("\u2013", "-").lower()
+    for a in arcs:
+        if a["kind"] == "comet":
+            for p in a["pts"]:
+                e = events[p["i"]]
+                if not e.get("computed") and not e["name"] and flat(a["label"]) not in flat(e["title"]):
+                    e["name"] = a["label"]
     stars = json.loads((DATA / "sky.json").read_text(encoding="utf-8"))
     dest = OUT / "timeline" / "index.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
