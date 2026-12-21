@@ -766,7 +766,7 @@ CITATIONS: list[tuple[str, str]] = [
     (r"(Royal Frankish Annals|Annales regni Francorum).*", "https://la.wikisource.org/wiki/Annales_regni_Francorum"),
     (r"(Annals of Xanten|Annales Xantenses).*", "https://la.wikisource.org/wiki/Annales_Xantenses"),
     (r"(Annals of Saint-Bertin|Annales Bertiniani).*", "https://la.wikisource.org/wiki/Annales_Bertiniani"),
-    (r"McCarthy & Breen 1997", "https://doi.org/10.1016/S0083-6656(96)00052-9"),
+    (r"McCarthy & Breen 1997(, pp?\. [\d\u2013, -]+)?", "https://doi.org/10.1016/S0083-6656(96)00052-9"),
     (r"Collins et al\. 1999", "https://doi.org/10.1086/316401"),
     (r"Usoskin et al\. 2013", "https://doi.org/10.1051/0004-6361/201321080"),
     (r"McDonough 2026", "https://doi.org/10.1080/25729861.2026.2651573"),

@@ -25,8 +25,6 @@ folder per work, and are no longer listed here. Each entry gives the reference, 
 
 ## Paywalled articles (institutional login)
 
-- **McCarthy & Breen 1997a**, "An evaluation of astronomical observations in the Irish annals", Vistas in
-  Astronomy 41, 117: their full list for 442–1133, comets included. https://doi.org/10.1016/S0083-6656(96)00052-9
 - **McCarthy & Breen 1997b**, "Astronomical observations in the Irish annals and their motivation", Peritia 11.
   https://doi.org/10.1484/J.Peri.3.278
 - **Ramsey 2006**, "A descriptive catalogue of Greco-Roman comets from 500 B.C. to A.D. 400", Syllecta Classica 17:
