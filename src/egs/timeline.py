@@ -6,9 +6,10 @@ import csv
 import json
 import math
 import re
+import shutil
 from pathlib import Path
 
-from . import DATA, OUT
+from . import DATA, OUT, ROOT
 from .grade import grade, overrides
 
 PAGE = r"""<!DOCTYPE html>
@@ -76,6 +77,21 @@ h1 em { font-style: italic; }
 h2 { font-family: var(--display); font-style: italic; font-weight: 400; font-size: 30px; margin: 0; }
 p { margin: 0; max-width: 66ch; }
 .lede::first-letter { font-family: var(--display); font-size: 3.1em; line-height: .82; float: left; padding: 5px 2px 0 0; color: var(--rubric); }
+.headgrid { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 18px 40px; align-items: start; }
+.headtext { display: flex; flex-direction: column; gap: 14px; }
+.plate { margin: 4px 0 0; }
+.platebtn { display: block; position: relative; width: 100%; padding: 0; border: 1px solid var(--ink); box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px var(--ink); background: var(--panel); cursor: pointer; line-height: 0; }
+.platebtn img { width: 100%; height: auto; display: block; }
+.platebtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; }
+.plate .ring { position: absolute; left: 48.7%; top: 74.9%; width: 30px; height: 30px; margin: -15px 0 0 -15px; border: 1.6px solid var(--lead); border-radius: 50%; animation: halo 2.8s ease-in-out infinite; }
+.plate .ringlabel { position: absolute; left: calc(48.7% + 20px); top: calc(74.9% + 10px); font-family: var(--display); font-style: italic; font-size: 13px; line-height: 1; color: #7a2a05; background: color-mix(in srgb, #efe4cf 85%, transparent); padding: 2px 5px; opacity: 0; transition: opacity .2s; }
+.platebtn:hover .ringlabel, .platebtn:focus-visible .ringlabel { opacity: 1; }
+@keyframes halo { 0%, 100% { transform: scale(.85); opacity: .95; } 50% { transform: scale(1.25); opacity: .35; } }
+@media (prefers-reduced-motion: reduce) { .plate .ring { animation: none; } }
+.plate figcaption { font-size: 14px; font-style: italic; color: var(--muted); margin-top: 12px; line-height: 1.38; }
+:root[data-theme="dark"] .platebtn img { filter: brightness(.86) contrast(1.04); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .platebtn img { filter: brightness(.86) contrast(1.04); } }
+@media (max-width: 980px) { .headgrid { grid-template-columns: 1fr; } .plate { display: none; } }
 .legend { display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: center; font-size: 15px; font-style: italic; color: var(--muted); clear: both; }
 .legend span { display: inline-flex; align-items: center; gap: 7px; }
 .legend svg { width: 19px; height: 19px; color: var(--ink); }
@@ -96,6 +112,21 @@ svg.region { width: 20px; height: 20px; flex: none; }
 .frame { background: var(--panel); border: 1px solid var(--ink); box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px var(--ink); }
 .scroll { overflow-x: auto; flex: 1; min-width: 0; scrollbar-width: none; }
 .scroll::-webkit-scrollbar { display: none; }
+.scroll { cursor: grab; }
+.scroll.panning, .scroll.panning * { cursor: grabbing !important; user-select: none; }
+.lanes .lanelabel { cursor: help; }
+.lanes .lanelabel span { border-bottom: 1px dotted var(--rule); }
+.lanes .lanelabel:hover span { border-bottom-color: var(--ink); }
+.lanetip { position: fixed; z-index: 20; background: var(--panel); border: 1px solid var(--ink); box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px var(--ink), 0 10px 28px rgb(0 0 0 / .22); padding: 12px 16px 12px; min-width: 210px; max-width: 360px; pointer-events: none; }
+.lanetip .tiphead { font-family: var(--caps); font-size: 14px; letter-spacing: .08em; color: var(--rubric); border-bottom: 3px double var(--ink); padding-bottom: 4px; margin-bottom: 6px; }
+.lanetip .tiphead + ul + .tiphead { margin-top: 10px; }
+.lanetip ul { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 22px; }
+.lanetip ul:has(li:only-child), .lanetip ul:has(li:nth-child(2):last-child) { columns: 1; }
+.lanetip li { display: flex; align-items: center; gap: 6px; font-size: 15px; line-height: 1.5; break-inside: avoid; white-space: nowrap; }
+.lanetip li svg.region { width: 15px; height: 15px; }
+.lanetip li span { flex: 1; }
+.lanetip li i { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.lanetip p { font-size: 13px; font-style: italic; color: var(--muted); margin-top: 8px; border-top: 1px dotted var(--rule); padding-top: 5px; }
 .scrubrow { display: flex; border-top: 3px double var(--ink); }
 .scrublabel { flex: none; width: 124px; border-right: 1px solid var(--ink); font-family: var(--caps); font-size: 13px; letter-spacing: .06em; color: var(--muted); display: flex; align-items: center; padding: 0 12px; line-height: 1.15; }
 #scrub { flex: 1; min-width: 0; height: 52px; cursor: grab; touch-action: none; position: relative; }
@@ -196,6 +227,24 @@ svg.region { width: 20px; height: 20px; flex: none; }
 .filters button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .filters button span { font-style: normal; font-size: 13px; }
 .tablewrap { max-height: min(560px, 70vh); overflow: auto; overscroll-behavior: contain; }
+/* The register's scrollbar: a brass slider in a ruled channel. Chrome and Safari take the
+   ::-webkit-scrollbar rules; Firefox, which has no such rules, gets the standard color. */
+.tablewrap::-webkit-scrollbar { width: 22px; height: 22px; }
+.tablewrap::-webkit-scrollbar-track { background: repeating-linear-gradient(0deg, transparent 0 9px, color-mix(in srgb, var(--rule) 55%, transparent) 9px 10px), var(--paper); border-left: 3px double var(--ink); }
+.tablewrap::-webkit-scrollbar-thumb { border: 5px solid transparent; background-clip: padding-box; border-radius: 11px; min-height: 60px;
+  background-color: var(--accent); background-image: repeating-linear-gradient(0deg, transparent 0 4px, color-mix(in srgb, var(--panel) 38%, transparent) 4px 5px); }
+.tablewrap::-webkit-scrollbar-thumb:hover { background-color: color-mix(in srgb, var(--accent) 80%, var(--ink)); }
+.tablewrap::-webkit-scrollbar-thumb:active { background-color: var(--lead); }
+.tablewrap::-webkit-scrollbar-corner { background: var(--paper); }
+@supports not selector(::-webkit-scrollbar) { .tablewrap { scrollbar-color: var(--accent) var(--paper); scrollbar-width: auto; } }
+th button { font: inherit; letter-spacing: inherit; color: inherit; background: none; border: 0; border-bottom: 1px solid transparent; padding: 1px 0; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+th button::after { content: "\2195"; font-family: var(--body); font-size: 12px; color: var(--rule); }
+th[aria-sort="ascending"] button::after { content: "\25B2"; font-size: 9px; color: var(--rubric); }
+th[aria-sort="descending"] button::after { content: "\25BC"; font-size: 9px; color: var(--rubric); }
+th[aria-sort="ascending"] button, th[aria-sort="descending"] button { color: var(--rubric); }
+th button:hover { border-bottom-color: var(--rule); }
+th button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+th:nth-child(2) { padding-left: 0; padding-right: 0; font-size: 12px; }
 table { border-collapse: collapse; width: 100%; font-size: 16px; }
 th, td { text-align: left; padding: 7px 14px; border-bottom: 1px dotted var(--rule); vertical-align: top; }
 th { position: sticky; top: 0; background: var(--panel); z-index: 1; font-family: var(--caps); font-size: 14px; letter-spacing: .08em; color: var(--ink); font-weight: 400; border-bottom: 3px double var(--ink); padding-top: 10px; }
@@ -236,9 +285,20 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
 </svg>
 <main>
   <header>
+    <div class="headgrid">
+    <div class="headtext">
     <div class="kicker">Annals of the sky from 687 BCE to 1900</div>
     <h1><em>Guest</em> stars</h1>
     <p class="lede">Comets, guest stars, fireballs and other sky events recorded between 687 BCE and 1900 in the texts and catalogs that we searched. Each icon marks the most likely type of the event, and its color marks the region that recorded it. Select a type in the list below to pick out its events on the timeline. A line joins records of the same year in different cultures, and dashed arcs join the returns of four periodic comets: Halley, Swift–Tuttle, Tempel–Tuttle and Pons–Brooks. The band of unrecorded events at the top holds the returns that no record matches, computed from each comet's orbit, and supernovae dated from their remnants, two of which probably exploded before the first record here; a dotted line ties each to any record close to its date. Select an event to read its record and to see the part of the sky that the record names.</p>
+    </div>
+    <figure class="plate">
+      <button type="button" class="platebtn" id="plate" aria-label="Kepler's chart of the new star of 1604; select to read the record of the supernova of 1604">
+        <img src="kepler-1606-de-stella-nova.jpg" width="1100" height="802" alt="An engraved star chart of Ophiuchus, the serpent-bearer, standing on the Scorpion, with Sagittarius below left and Aquila above; a letter N marks a new star at the serpent-bearer's right foot.">
+        <span class="ring" aria-hidden="true"></span><span class="ringlabel" aria-hidden="true">the guest star of 1604</span>
+      </button>
+      <figcaption>Kepler, <i>De stella nova in pede Serpentarii</i> (Prague, 1606): the new star of October 1604, marked N at the foot of Ophiuchus. China and Korea logged the same object as a guest star. Public domain; scan from Wikimedia Commons.</figcaption>
+    </figure>
+    </div>
     <div class="legend" id="legend"></div>
     <div class="trust" id="trust" role="group" aria-label="How far to trust a record">
       <span class="trustlabel">Trust</span>
@@ -254,7 +314,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
   <section style="display:flex;flex-direction:column;gap:16px">
     <h2>Register of records</h2>
     <div class="filters" id="filters"></div>
-    <div class="frame tablewrap"><table><thead><tr><th>Year</th><th></th><th>Event</th><th>Recorded in</th><th>Source</th></tr></thead><tbody id="rows"></tbody></table></div>
+    <div class="frame tablewrap"><table><thead><tr><th data-k="year" aria-sort="ascending"><button type="button">Year</button></th><th data-k="type" aria-sort="none"><button type="button" aria-label="Type">Type</button></th><th data-k="title" aria-sort="none"><button type="button">Event</button></th><th data-k="cultures" aria-sort="none"><button type="button">Recorded in</button></th><th data-k="source" aria-sort="none"><button type="button">Source</button></th></tr></thead><tbody id="rows"></tbody></table></div>
     <p class="note">We assigned each type from the wording of the record: we class an object with a tail or motion as a comet, and a fixed object without a tail as a nova candidate. Korean dates follow the traditional reign years of the Samguk sagi, and many of its early entries are copied from Chinese histories. The time axis stretches where records crowd together, so a span of fifty years takes more room in a busy century than in a quiet one. After 1700 the comets are those that Hasegawa lists as seen by eye, most of them found with telescopes.</p>
   </section>
 </main>
@@ -308,9 +368,35 @@ LANES.forEach((l, i) => {
   chart.append(el("line", {x1: 0, x2: W, y1: y, y2: y, stroke: "var(--rule)"}));
   const d = document.createElement("div");
   d.style.top = y + "px"; d.style.height = LH + "px";
+  d.className = "lanelabel"; d.dataset.li = i;
   d.innerHTML = `${region(l[0])}<span>${l[1]}</span>`;
   document.getElementById("lanes").append(d);
 });
+// Hovering a lane's name lists the cultures it holds, with the number of records from each.
+{
+  const tip = document.createElement("div"); tip.className = "lanetip"; tip.hidden = true; document.body.append(tip);
+  const count = {}; EVENTS.forEach(e => { if (!e.computed) e.cultures.forEach(c => count[c] = (count[c] || 0) + 1); });
+  const americas = Object.keys(count).filter(isAmericas).sort((a, b) => count[b] - count[a] || a.localeCompare(b));
+  const list = (cs, k) => `<ul>${cs.map(c => `<li>${region(k)}<span>${c}</span><i>${(count[c] || 0).toLocaleString("en")}</i></li>`).join("")}</ul>`;
+  const html = i => { const l = LANES[i], own = l[2].slice().sort((a, b) => (count[b] || 0) - (count[a] || 0));
+    let h = `<div class="tiphead">${l[1] === "Europe and the Americas" ? "Europe" : l[1]}</div>` + list(own, l[0]);
+    if (i === LANES.length - 1) h += `<div class="tiphead">The Americas</div>` + list(americas, "americas");
+    return h + `<p>Records per culture; a record seen in two cultures counts in both.</p>`; };
+  let on = null;
+  const show = d => { on = d; tip.innerHTML = html(+d.dataset.li); tip.hidden = false;
+    const r = d.getBoundingClientRect(), t = tip.getBoundingClientRect();
+    const label = d.querySelector("span").getBoundingClientRect(), mid = r.top + r.height / 2;
+    tip.style.left = Math.min(innerWidth - t.width - 8, (label.width ? label : r).right + 22) + "px";
+    tip.style.top = Math.max(8, Math.min(innerHeight - t.height - 8, mid - 22)) + "px"; };
+  const hide = () => { on = null; tip.hidden = true; };
+  document.querySelectorAll(".lanes .lanelabel").forEach(d => {
+    d.addEventListener("mouseenter", () => show(d));
+    d.addEventListener("mouseleave", hide);
+    d.addEventListener("click", ev => { ev.stopPropagation(); on === d ? hide() : show(d); });
+  });
+  addEventListener("scroll", hide, {passive: true});
+  document.addEventListener("click", hide);
+}
 chart.append(el("line", {x1: 0, x2: W, y1: TOP + LANES.length * LH, y2: TOP + LANES.length * LH, stroke: "var(--rule)"}));
 { const d = document.createElement("div"); d.className = "tracklabel"; d.style.top = (TRACK(0) - 10) + "px"; d.style.height = (TRACK(NTR - 1) - TRACK(0) + 20) + "px";
   d.innerHTML = `<svg class="region ghosticon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-comet"/></svg><span>Unrecorded events</span>`;
@@ -448,6 +534,23 @@ scrub.addEventListener("keydown", ev => {
   if (ev.key === "Home") { scroller.scrollLeft = 0; ev.preventDefault(); }
   if (ev.key === "End") { scroller.scrollLeft = scroller.scrollWidth; ev.preventDefault(); }
 });
+// Drag the timeline by its background with the mouse; touch screens already pan it natively.
+// A drag of more than a few pixels swallows the click that ends it, so it does not deselect.
+let pan = null, panned = false;
+scroller.addEventListener("pointerdown", ev => {
+  if (ev.pointerType !== "mouse" || ev.button !== 0 || ev.target.closest(".ev")) return;
+  pan = {x: ev.clientX, left: scroller.scrollLeft, id: ev.pointerId}; panned = false;
+});
+scroller.addEventListener("pointermove", ev => {
+  if (!pan) return;
+  const dx = ev.clientX - pan.x;
+  if (!panned && Math.abs(dx) > 4) { panned = true; scroller.classList.add("panning"); scroller.setPointerCapture(pan.id); }
+  if (panned) { scroller.scrollLeft = pan.left - dx; ev.preventDefault(); }
+});
+const endPan = () => { pan = null; scroller.classList.remove("panning"); };
+scroller.addEventListener("pointerup", endPan);
+scroller.addEventListener("pointercancel", endPan);
+scroller.addEventListener("click", ev => { if (panned) { ev.stopPropagation(); panned = false; } }, true);
 scroller.addEventListener("scroll", placeWin, {passive: true});
 addEventListener("resize", drawScrub);
 drawScrub();
@@ -550,9 +653,27 @@ let filter = null;
 const rows = document.getElementById("rows");
 const RANK = {confirmed: 0, record: 1, uncertain: 2, story: 3};
 let trust = 3;
+// Sorting the register: each column header is a button; a second press reverses the order.
+// Ties keep the order by year.
+const TORDER = Object.keys(TYPES);
+const bare = s => s.replace(/^[^\p{L}\p{N}]+/u, "").toLocaleLowerCase();
+const SORTS = {
+  year: (a, b) => a.year - b.year,
+  type: (a, b) => TORDER.indexOf(a.type) - TORDER.indexOf(b.type),
+  title: (a, b) => bare(a.title).localeCompare(bare(b.title)),
+  cultures: (a, b) => a.cultures.join(", ").localeCompare(b.cultures.join(", ")),
+  source: (a, b) => bare(a.source).localeCompare(bare(b.source)),
+};
+let sortKey = "year", sortDir = 1;
+document.querySelectorAll("thead th[data-k]").forEach(th => th.querySelector("button").addEventListener("click", () => {
+  sortDir = sortKey === th.dataset.k ? -sortDir : 1; sortKey = th.dataset.k;
+  document.querySelectorAll("thead th[data-k]").forEach(x => x.setAttribute("aria-sort", x === th ? (sortDir > 0 ? "ascending" : "descending") : "none"));
+  drawRows(); document.querySelector(".tablewrap").scrollTop = 0;
+}));
 function drawRows() {
   rows.innerHTML = "";
-  EVENTS.forEach((e, i) => {
+  const order = EVENTS.map((e, i) => i).sort((p, q) => sortDir * (SORTS[sortKey](EVENTS[p], EVENTS[q]) || (sortKey === "year" ? 0 : sortDir * (EVENTS[p].year - EVENTS[q].year))));
+  order.forEach(i => { const e = EVENTS[i];
     if (e.computed || (filter && e.type !== filter) || RANK[e.grade] > trust) return;
     const tr = document.createElement("tr");
     tr.classList.add("g-" + e.grade);
@@ -597,6 +718,10 @@ document.querySelectorAll("#trust button").forEach(b => b.addEventListener("clic
 drawRows();
 const leadI = EVENTS.findIndex(e => e.status === "lead");
 select(leadI < 0 ? 0 : leadI, true);
+document.getElementById("plate").addEventListener("click", () => {
+  const i = EVENTS.findIndex(e => !e.computed && e.year === 1604 && e.type === "supernova");
+  if (i >= 0) { select(i, false); detail.scrollIntoView({block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); }
+});
 document.getElementById("scroll").scrollLeft = Math.max(0, xOf(-250) - 40);
 addEventListener("claude:export", e => e.detail.setRows("#rows", EVENTS.filter(v => !v.computed).map(v => ({Year: yr(v.year), When: v.when, Type: TYPES[v.type], Event: v.title, "Recorded in": v.cultures.join(", "), Detail: v.detail, Source: v.source, Status: v.status}))));
 </script>
@@ -1274,6 +1399,8 @@ def build() -> Path:
             .replace("__ARCS__", json.dumps(arcs))
 )
     dest.write_text(page, encoding="utf-8", newline="\n")
+    for f in (ROOT / "assets").glob("*"):
+        shutil.copyfile(f, dest.parent / f.name)
     print(f"{sum(not e.get('computed') for e in events)} events and "
           f"{sum(bool(e.get('computed')) for e in events)} computed markers -> {dest}")
     return dest
