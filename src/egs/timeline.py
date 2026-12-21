@@ -129,7 +129,7 @@ svg.region { width: 20px; height: 20px; flex: none; }
 .lanetip li i { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .lanetip p { font-size: 13px; font-style: italic; color: var(--muted); margin-top: 8px; border-top: 1px dotted var(--rule); padding-top: 5px; }
 .scrubrow { display: flex; border-top: 3px double var(--ink); }
-.scrublabel { flex: none; width: 124px; border-right: 1px solid var(--ink); font-family: var(--caps); font-size: 13px; letter-spacing: .06em; color: var(--muted); display: flex; align-items: center; padding: 0 12px; line-height: 1.15; }
+.scrublabel { flex: none; width: 144px; border-right: 1px solid var(--ink); font-family: var(--caps); font-size: 13px; letter-spacing: .06em; color: var(--muted); display: flex; align-items: center; padding: 0 12px; line-height: 1.15; }
 #scrub { flex: 1; min-width: 0; height: 52px; cursor: grab; touch-action: none; position: relative; }
 #scrub:active { cursor: grabbing; }
 #scrub:focus { outline: none; }
@@ -145,7 +145,7 @@ svg.region { width: 20px; height: 20px; flex: none; }
 #scrub .grip { stroke: var(--accent); stroke-width: 1; }
 #scrub .shade { fill: color-mix(in srgb, var(--paper) 55%, transparent); }
 .chartrow { display: flex; }
-.lanes { flex: none; width: 124px; border-right: 1px solid var(--ink); position: relative; font-family: var(--caps); font-size: 14px; letter-spacing: .04em; color: var(--ink); }
+.lanes { flex: none; width: 144px; border-right: 1px solid var(--ink); position: relative; font-family: var(--caps); font-size: 14px; letter-spacing: .04em; color: var(--ink); }
 .lanes div { position: absolute; left: 12px; right: 6px; display: flex; gap: 8px; align-items: center; line-height: 1.15; }
 @media (max-width: 520px) { .lanes, .scrublabel { width: 44px; font-size: 11px; } .lanes div { left: 9px; } .lanes div span { display: none; } .scrublabel { font-size: 0; } }
 #chart { display: block; }
@@ -339,7 +339,7 @@ const EVENTS = __DATA__;
 const SKY = __SKY__;
 const ARCS = __ARCS__;
 const TYPES = {comet:"Comet", nova:"Guest star (nova candidate)", supernova:"Supernova", meteor:"Meteor or fireball", sky:"Sky glow or dimming", planet:"Planet by day", uncertain:"Comet or nova, unclear"};
-const LANES = [["meso","Near East and India",["Assyria","Babylonia","Islamic world","Syria","Armenia","Persia","Egypt","India"]],["china","China",["China","Vietnam"]],["korea","Korea",["Korea"]],["japan","Japan",["Japan","Ryukyu"]],["rome","Europe, Americas, Oceania",["Greece","Rome","Judea","Byzantium","Europe","Ireland","England","Francia","Rus"]]];
+const LANES = [["meso","Near East and India",["Assyria","Babylonia","Islamic world","Syria","Armenia","Persia","Egypt","India"]],["china","China",["China","Vietnam"]],["korea","Korea",["Korea"]],["japan","Japan",["Japan","Ryukyu"]],["rome","Europe, Americas & Oceania",["Greece","Rome","Judea","Byzantium","Europe","Ireland","England","Francia","Rus"]]];
 // Any culture not listed (the peoples of the Americas, and of Australia and New Zealand)
 // goes to the last lane, where its icons keep a color and symbol of their own.
 const OCEANIA = ["Aboriginal Australia", "Boorong", "Ngarrindjeri", "Bindal", "Māori"];
