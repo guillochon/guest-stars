@@ -173,7 +173,8 @@ McDonough 2026 cites these editions; each would let us check the Nahua rows dire
 
 - **Ho Peng Yoke 1964**, "Natural phenomena recorded in the Đại-Việt Sử-Ký Toàn-Thư", JAOS 84, 127–149,
   https://www.jstor.org/stable/597101 (JSTOR login). The standard catalog; it would let the Toàn thư rows
-  become checked and fix their lunar dates, which are now approximate (lunar month n put at about month n+1).
+  become checked; their lunar dates were recomputed with a calendar converter, assuming the Vietnamese
+  calendar matched the Chinese one.
 - **Okazaki & Yokoo 1983**, "Astronomical records (1040–1225) in … Việt Sử Lược", Journal of Oriental
   Studies 21, 40–44 (Hong Kong; not online).
 - **Okazaki & Tanokura 2011**, in *Mapping the Oriental Sky* (ICOA-7), NAOJ, 77–81.
@@ -209,3 +210,15 @@ McDonough 2026 cites these editions; each would let us check the Nahua rows dire
 - **Magoulias 1975**, *Doukas, Decline and Fall of Byzantium*: on archive.org; the 1402 comet chapter needs
   checking.
 
+
+## Needed to settle the third fact-check's doubts
+
+- **Stephenson & Green 2009** (JHA 40, 31): the local copy is a scan with no text layer, so the novae of
+  1360-1500 and the 1011 and 1073 guest stars were not checked against it. A text PDF or careful page reading.
+- **Cook 1999** (above): the same problem for the Islamic rows of 1169-1351.
+- **Vyssotsky 1949**, *Astronomical records in the Russian chronicles*, p. 47 (the 1572 Novgorod lights) and the
+  1202 aurora; **Roupas 2010** for the 1594 Greek light.
+- **Jeungbo munheon bigo** (Korean encyclopedia, 1908): whether the 1056 comet at Zhen is a copy of 1075.
+- **A second edition of the Goryeosa** (e.g. the Yonsei or NIKH edition) for the impossible "12th year of
+  Sukjong" entry, which we re-dated to 1105-1106.
+- **MGH Scriptores ii** (the page Dall'Olmo cites for the 899 shower in the Annales Xantenses, which end in 873).
