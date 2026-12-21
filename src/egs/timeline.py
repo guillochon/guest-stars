@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import csv
+import html
 import json
 import math
 import re
@@ -307,6 +308,13 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
 #detail .src a, td a { color: inherit; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 2px; }
 #detail .src a:hover, td a:hover { color: var(--rubric); text-decoration-color: currentColor; }
 .note { color: var(--muted); font-size: 15px; font-style: italic; }
+.requests { display: flex; flex-direction: column; gap: 10px; }
+.requests a { color: inherit; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 2px; }
+.requests a:hover { text-decoration-color: currentColor; }
+.requests ul { list-style: none; margin: 8px 0 0; padding: 0; columns: 2 340px; column-gap: 36px; font-size: 15px; line-height: 1.4; }
+.requests li { break-inside: avoid; padding: 0 0 8px; overflow-wrap: anywhere; }
+.requests li span { color: var(--muted); }
+.requests summary { cursor: pointer; }
 @media (max-width: 620px) { h1 { font-size: 38px; } h2 { font-size: 24px; } #detail { flex-direction: column; gap: 10px; padding: 16px; } #detail h3 { font-size: 24px; } body { font-size: 16px; } }
 </style>
 </head>
@@ -369,6 +377,11 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <div class="frame centframe"><ul class="centkey" id="centkey"></ul><svg id="cent" role="img" aria-label="Stacked columns of records per century from the seventh century BCE to the nineteenth century CE, by region"></svg>
     <details class="centtable"><summary>The counts as a table</summary><div id="centtable"></div></details></div>
     <p class="note">Each column counts the records of one century, split by the region that made them; a record seen in two regions counts in both, so a column can stand taller than its number of events. Computed comet returns and supernova remnants are left out. The counts follow what survives and what we have read, not how often the sky changed: the peak in the 1500s comes chiefly from the annals of the Joseon court in Korea, and the drop after 1700 from our use of naked-eye comets only.</p>
+  </section>
+  <section class="requests" id="requests">
+    <h2>Literature requests</h2>
+    <p class="note">These works would fill gaps in the record, but we have not been able to get them. If you have access to any of them, please send a direct message on X to <a href="https://x.com/spallingerrer">@spallingerrer</a>. A scan of the part named is enough.</p>
+__REQUESTS__
   </section>
 </main>
 <script>
@@ -2359,6 +2372,26 @@ def write_csv(events: list[dict], path: Path) -> None:
         w.writerows(csv_row(e) for e in events if not e.get("computed"))
 
 
+def requests_html() -> str:
+    """The works we ask readers for, from data/requests.csv: a folded list each for articles and books."""
+    with (DATA / "requests.csv").open(encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f))
+    esc, out = html.escape, []
+    for kind, label in (("article", "Articles"), ("book", "Books and chapters")):
+        items = []
+        for r in (r for r in rows if r["kind"] == kind):
+            # A title in square brackets is our description, where we do not have the exact title.
+            t = r["title"]
+            title = esc(t[1:-1]) if t.startswith("[") else f"<cite>{esc(t)}</cite>"
+            if r["url"]:
+                title = f'<a href="{esc(r["url"])}">{title}</a>'
+            where = f", {esc(r['where'])}" if r["where"] else ""
+            items.append(f"<li>{esc(r['author'])} {esc(r['year'])}, {title}{where}. "
+                         f"<span>Needed: {esc(r['need'])}.</span></li>")
+        out.append(f"    <details><summary>{label} ({len(items)})</summary><ul>\n" + "\n".join(items) + "\n</ul></details>")
+    return "\n".join(out)
+
+
 def build() -> Path:
     events = []
     over = overrides(DATA / "grades.csv")
@@ -2398,6 +2431,7 @@ def build() -> Path:
             .replace("__TYPES__", json.dumps(TYPE_LABEL)).replace("__LANES__", json.dumps(LANES, ensure_ascii=False))
             .replace("__OCEANIA__", json.dumps(OCEANIA, ensure_ascii=False))
             .replace("__REGIONS__", json.dumps(REGIONS))
+            .replace("__REQUESTS__", requests_html())
 )
     page = page.replace("__LD__", json.dumps(LD, ensure_ascii=False).replace("</", "<\\/"))
     dest.write_text(page, encoding="utf-8", newline="\n")

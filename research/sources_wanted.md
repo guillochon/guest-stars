@@ -6,6 +6,9 @@ repositories). Only works we have not read are listed: once a work is read, its 
 itself goes in `papers/processed/` (gitignored), one folder per work. Each entry gives the reference, why it
 matters, and where to get it.
 
+The page's "Literature requests" section asks readers for some of these, from `data/requests.csv`: when an entry comes
+out here, take its row out there too (`tests/test_site.py` checks).
+
 ## Free in a normal browser (our scripts were stopped by bot checks)
 
 - **Fritz 1873**, *Verzeichniss beobachteter Polarlichter*: the old European aurora catalog.

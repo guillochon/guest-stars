@@ -41,3 +41,18 @@ def test_tcrb_projection():
     gaps = [b - a for (a, _), (b, _) in zip(p, p[1:])]
     assert all(80 < g < 82 for g in gaps if g < 100)  # one cycle apart, except across 1217
     assert round(p[0][0]) == 894 and round(p[-1][0]) == 1706
+
+
+def test_requests_are_still_wanted():
+    """The page asks only for works still on the wanted list: when one is read, drop it from both."""
+    from egs import DATA, ROOT
+    from egs.timeline import requests_html
+    wanted = " ".join((ROOT / "research" / "sources_wanted.md").read_text(encoding="utf-8").split())
+    with (DATA / "requests.csv").open(encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f))
+    for r in rows:
+        assert None not in r and None not in r.values(), r
+        assert r["kind"] in ("article", "book") and r["title"] and r["need"], r
+        assert r["key"].replace("**", "") in wanted.replace("**", ""), f"{r['key']} is not in sources_wanted.md"
+        assert not r["url"] or r["url"].startswith("https://"), r
+    assert requests_html().count("<li>") == len(rows)
