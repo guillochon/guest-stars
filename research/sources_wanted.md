@@ -16,8 +16,6 @@ folder per work, and are no longer listed here. Each entry gives the reference, 
 - **Kataoka et al. 2017**, Space Weather 15, 392: the 1204 aurora. https://doi.org/10.1002/2016SW001493
 - **Vaquero et al. 2007**, Earth Planets Space 59, e49 (CC BY): the 1845 Valencia aurora.
   https://earth-planets-space.springeropen.com/counter/pdf/10.1186/BF03352061
-- **Townsend & Beraldi**, *Anales de Tecamachalco* (UNAM translation), for the Nahua rows.
-  https://www.noticonquista.unam.mx/sites/default/files/2020-01/townsend_-_tecamachalco_-_final.pdf
 - **Britton 1937**, *A Meteorological Chronology to A.D. 1450*, Geophysical Memoirs 70: possibly in the Met Office
   Digital Library, https://digital.nmla.metoffice.gov.uk
 - **Meteoritical Bulletin Database** write-ups: would confirm 14 Japanese falls that rest on a fan-made list
@@ -74,7 +72,6 @@ folder per work, and are no longer listed here. Each entry gives the reference, 
 - **Newton 1972**, *Medieval Chronicles and the Rotation of the Earth*: https://archive.org/details/trent_0116301280545
 - **Schove 1984**, *Chronology of Eclipses and Comets AD 1–1000*: https://archive.org/details/chronologyofecli0000scho
 - **Stephenson & Walker 1985**, *Halley's Comet in History*: https://archive.org/details/halleyscometinhi0000unse
-- **Celestino Solís & Reyes García 1992**, *Anales de Tecamachalco*: https://archive.org/details/analesdetecamach0000unse
 - **Chimalpahin 1997**, *Codex Chimalpahin*: https://archive.org/details/codexchimalpahin0001chim
 - **Philippides 1980**, *The Fall of the Byzantine Empire* (Sphrantzes): whether the 1454 comet is in the genuine
   text or only in the Maius. https://archive.org/details/fallofbyzantine00gerg
