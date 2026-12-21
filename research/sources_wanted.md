@@ -6,7 +6,7 @@ login. Each entry gives the reference, why it matters, and where to get it.
 ## Americas
 
 - **Resolved:** the 2026 Nahua article is McDonough 2026, *Tapuya* 9(1), doi:10.1080/25729861.2026.2651573
-  (open access; already in papers/nahua.pdf).
+  (open access; already in papers/processed/mcdonough2026-nahua/).
 - **Chamberlain 1984**, "Astronomical content of North American Plains Indian calendars",
   Archaeoastronomy no. 6 (JHA 15), S1–S54. Most winter-count rows rest on the ADS abstract and
   summaries; the full text would let us check each count. https://ui.adsabs.harvard.edu/abs/1984JHAS...15....1C
@@ -224,8 +224,10 @@ McDonough 2026 cites these editions; each would let us check the Nahua rows dire
 ## Access sweep, 2026-12-20: what is still out of reach
 
 Six agents tried every work above by open routes (SciX/ADS scans, OpenAlex, Semantic Scholar, archive.org, HathiTrust,
-Gallica, MDZ, NDL, KoreaScience, author and university repositories). Copies found are in papers/fetched/ (gitignored);
+Gallica, MDZ, NDL, KoreaScience, author and university repositories). Copies found are in papers/processed/ (gitignored);
 row-by-row results are in the session scratchpad. Pirate mirrors and unauthorized uploads were skipped.
+
+**Obtained since (in papers/processed/ and merged): Ho 1964 (JAOS), Stephenson 2013 and 2014 (Korean Studies).**
 
 **Free in a normal browser (our scripts were stopped by bot checks):**
 - Fritz 1873, *Verzeichniss beobachteter Polarlichter*: https://babel.hathitrust.org/cgi/pt?id=wu.89119127843
@@ -235,15 +237,12 @@ row-by-row results are in the session scratchpad. Pirate mirrors and unauthorize
 - Vaquero et al. 2007, EPS 59, e49 (CC BY): https://earth-planets-space.springeropen.com/counter/pdf/10.1186/BF03352061
 - Townsend & Beraldi, Anales de Tecamachalco (UNAM): https://www.noticonquista.unam.mx/sites/default/files/2020-01/townsend_-_tecamachalco_-_final.pdf
 - Britton 1937, Geophysical Memoirs 70: possibly in the Met Office Digital Library, https://digital.nmla.metoffice.gov.uk
-- Ho Peng Yoke 1964, JAOS 84, 127: https://www.jstor.org/stable/597100 (a free JSTOR account can read it)
 
 **Paywalled articles (institutional login):**
 - McCarthy & Breen 1997a, Vistas 41, 117: https://doi.org/10.1016/S0083-6656(96)00052-9
 - McCarthy & Breen 1997b, Peritia 11: https://doi.org/10.1484/J.Peri.3.278
 - Robbins & Westmoreland 1991, Astronomy Quarterly 8, 65: https://doi.org/10.1016/0364-9229(91)90017-F
 - Ramsey 2006, Syllecta Classica 17: https://doi.org/10.1353/syl.2006.0004
-- Stephenson 2013, Korean Studies 37: https://muse.jhu.edu/article/549937
-- Stephenson 2014, Korean Studies 38: https://muse.jhu.edu/article/594897
 - Jun Yong Hoon 2020, KJHS 42(1), 29: https://doi.org/10.36092/kjhs.2020.42.1.29 (may be free on KCI, kci.go.kr)
 - Hattori et al. 2021, PASJ 73, 1367: https://doi.org/10.1093/pasj/psab079
 - Triantafyllou et al. 2023, Natural Hazards 116, 1711: https://doi.org/10.1007/s11069-022-05736-7
