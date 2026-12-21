@@ -252,8 +252,8 @@ Hasegawa alone and say only that.
 - H793: the "star like a lamp" that Ho and Hasegawa date 1404 Nov 14 is the guest star that Yau
   quotes from the Ming shilu under 1408 Oct 24. We keep 1404.
 - H773 (1382): Hasegawa's Aug 19 against the Korean record's Sep 19.
-- Yau App. V no. 791: the reign date may fall in early 1649, not January 1648.
-- Hasegawa marks 1881 V as Denning's comet, but its brightness fits Schaeberle's comet.
+- Yau App. V no. 791: settled in the third fact-check; Shunzhi 5, 12th month, 30th day is about Feb 10, 1649.
+- 1881 V: settled; Hasegawa's bright August comet is Schaeberle's, 1881 IV, and the row now says so.
 - North American observers (the Leonids of 1833 and 1867, the meteor procession of 1860) are
   placed with Europe, as Western records.
 
@@ -305,8 +305,36 @@ cannot be traced back for centuries with any confidence, and they were faint.
   read.
 - **Goryeosa 1367 red vapors:** Goryeosa 53 has red vapors on Dec 10 and 11, 1367 (north-west, then
   north-east); the timeline has the same pair on Jun 13 and 14, 1367, from Yau. One of the two dates is
-  probably wrong. Violet vapors (紫氣) in Goryeosa 53 have not been checked against the Yau rows.
+  probably wrong. Settled in the third fact-check: the Goryeosa text has the 11th month, so Dec 10 and 11. Violet vapors (紫氣) in Goryeosa 53 have not been checked against the Yau rows.
 - **Goryeosa dates with no matching cyclic day:** Venus 1096, 1183, 1325, 1355; comet of the 8th month of
   1337; red vapors in Sinjong 4 and Wonjong 1 (see the row details).
 - **Goryeosa 1090 violet vapor:** the record's day 乙丑 is not in the 1st month of 1090; the timeline's Feb 25
   (from Yau) is not an 乙丑 day either. Check Yau's conversion.
+
+## Third fact-check, 2026-12-20: open questions
+
+Full notes, row by row, are in research/factcheck_2026-12-20c.md. Doubts left open:
+- **Hydatius numbering:** two rows of the 450s both cite "Hydatius 151"; Burgess 1993 would settle it.
+- **706 shower:** the detail dates it to Seleucid 1019 (708 CE); Cook 1999 no. 4 would settle it.
+- **193 CE:** Dio's three stars around the sun are dated March in one row and April-May in another.
+- **254 CE white vapor near Nandou** appears twice, as a comet and as an aurora.
+- **899:** Dall'Olmo cites the Annales Xantenses, which end in 873.
+- **1056 comet at Zhen** is not in Goryeosa 47 or 48; it may be a copy of the 1075 comet at Zhen.
+- **1105 (was 1107-1108):** Goryeosa "12th year" of Sukjong is impossible; the cyclic days fit 1105. Check a
+  second edition.
+- **1117 Dec 16 aurora:** "a lunar eclipse confirms the date" is unchecked; full moon was about Dec 10-11.
+- **1178 shower:** Goryeosa has Sep 17; the row keeps Oct 11 from an unchecked source.
+- **1184:** the "sign in the sun on May 1" may be the solar eclipse of May 1, 1185.
+- **1202 Russian aurora:** Link's Feb 16 against the chronicle year 6711 (1203-1204).
+- **1263, 1377:** Hijri weekday and date disagree by one or two days.
+- **1389 comet:** Hasegawa's table has Ophiuchus, his note the Niu mansion.
+- **1530:** Margaret of Austria died Dec 1, 1530 by most accounts; the row follows Pingré's Nov 30.
+- **1572 Novgorod lights:** "Feb 9, Saturday of butter-week" against Easter 1572 (Apr 6), which puts that
+  Saturday on Feb 16. Vyssotsky p. 47.
+- **1580 comet:** Pskov year 7088 ended in Aug 1580; the October comet falls in 7089.
+- **1594 Greek light:** Aug 4 is probably Julian (Aug 14 Gregorian), which fits the Perseids better.
+- **1629, 1635, 1651, 1687 Chinese aurorae:** Yau's reign dates and Western dates disagree (see the notes).
+- **Novae 1360-1500** and **Cook 1999** rows: not checked against the scans of Stephenson & Green 2009
+  and Cook 1999, which have no text layer.
+- **Lead:** Jinshu 8 has the sky splitting open with a sound like thunder in the 8th month of Shengping 5
+  (361 CE); not yet a row.
