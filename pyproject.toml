@@ -3,6 +3,8 @@ name = "early-guest-stars"
 version = "0.1.0"
 description = "Search early Chinese texts for transient-star records missing from the published catalogues"
 requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
 dependencies = []
 
 [project.optional-dependencies]
@@ -14,7 +16,7 @@ dev = ["pytest"]
 egs = "egs.cli:main"
 
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
