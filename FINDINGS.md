@@ -631,6 +631,51 @@ Vanden Broecke 2006) not read.*
 - **Could be wrong.** The chronicle is a 16th-century expansion, and we tried 37 returns (no. 65), so one match means little. The comet's brightness is guessed.
 - **Register and code.** 1454 summer; `research/periodic_comets.py`.
 
+### 93. The great white star of 370 cannot have stood where the text puts it
+*Strong that the text is wrong, open what the star was. Checked 2026-12-21. Not found in SciX, Ho or Hasegawa*
+- **Text.** A note in the Kaiyuan zhanjing 77 quotes a lost Qin history (Shen Ying's Qinshu): 苻堅建元六年四月天苑有大星色甚白. "In the 4th month of the 6th year of Jianyuan
+  there was a great star at Tianyuan, very white in color." Diviners called it a sign of peace. (Our translation.)
+- **Claim.** It looks like a lost nova in Eridanus, but it is not one as written. From 12 May to 9 June 370 the middle and west of Tianyuan stayed at least 10° below
+  the horizon of Chang'an in the dark; only its eastern end (eta Eridani) reached 4°, at the end of the month.
+- **What it may be.** Venus was at its brightest (-4.5 to -4.7) in the evening, in the Well, the stars of Qin itself. Or it may be the guest star of 369 at the western wall (西垣)
+  of Ziwei, seen from the 3rd month to the 7th: 苑 and 垣 sound alike, and the year is one off. If so, that nova was very white. We cannot choose.
+- **Register and code.** 370 May-Jun; `research/auspicious_stars.py`.
+
+### 94. The auspicious star of 398 was probably Venus meeting Saturn
+*Likely. Checked 2026-12-21. Not found in SciX, Ho or Hasegawa*
+- **Text.** Murong De led his people to Huatai in the 1st month (4 February to 4 March 398); 景星見於尾箕, "an auspicious star was seen at the Tail and the Basket".
+- **Claim.** Its place, near where a guest star had shone in 393, suggests a nova. But Venus passed 0.8° from Saturn in the Basket about 15 January, some 22° high before dawn.
+  An old definition makes an auspicious star out of several stars that join.
+- **Could be wrong.** The meeting was three weeks or more before he arrived, and by then Venus had left the Basket; only Saturn was there. The sign may also be
+  invented: the Tail and the Basket are the stars of Yan, the kingdom he claimed.
+- **Register and code.** 398 Jan; `research/auspicious_stars.py`.
+
+### 95. A second lost history backs the year of the comet of 373
+*Likely. Checked 2026-12-21 against Hirayama (1911), Ho and Hasegawa; newer comet catalogs not checked*
+- **Claim.** The comet that rose in the Tail and the Basket and swept the Well belongs to 373 and is not Halley's comet of 374. Hirayama had the year only from the Zizhi tongjian and from the
+  Shiliuguo chunqiu, which is suspected of being a forgery. The Kaiyuan zhanjing 89 (8th century) quotes Che Pin's Qinshu for "the 9th year of Fu Jian, 4th month": 373.
+- **Why it matters.** Ho and Hasegawa have no comet in 373.
+- **Could be wrong.** The quotation leaves out the reign name. But it names the Murong as captives in Qin, which they were only after 370. All the accounts may go back to one Qin record.
+- **Register.** 373 May-Jun.
+
+### 96. The auspicious star of 971 was probably Canopus
+*Likely. Checked 2026-12-21. Not found in SciX*
+- **Claim.** The Songshi annals and the Yuhai date it 20 September 971. The Yuhai lists the days when the Song court saw the Old Man Star, Canopus. Fourteen autumn days
+  we converted, from 965 to 994, all fall between 10 and 22 September, when it first stood 1-3° above Kaifeng's southern horizon before dawn. 971 has no entry of its own.
+- **Could be wrong.** The Songshi treatise has another day, 2 October, and the court knew Canopus by name.
+- **Register and code.** 971 Sep 20; `research/auspicious_stars.py`.
+
+### 97. The guest stars of 1138 and 1139 were known at the Jin court too
+*Strong that Jin stories name both, suggestive for the rest. Checked 2026-12-21. Not found in SciX*
+- **Why it matters.** Both are good nova candidates, but the catalogs rest them on one line each in the Songshi.
+- **Text.** The Da Jin guozhi 27 and two Song histories tell that the Jin minister Wanyan Xiyin asked about a guest star guarding Lu, the land under Lou. The Jin astronomer said that it was no
+  concern of theirs. Then came a star guarding Chen, the land under Kang, and Xiyin was put to death.
+- **Claim.** These are the stars that the Songshi puts at Lou in the 5th month of 1138 and at Kang on 23 March 1139. The Wenxian tongkao already joins the story to them.
+- **The dates do not hold.** The story runs from the first star in the 5th month to the killing of the princes in the 7th. The Jin annals put that in 1139 (30 July), not 1138, so the star of Lou may belong to 1139.
+  Xiyin died on 3 November 1140. The story puts the second star in the 9th month, or in the 7th; in the 9th month Kang was lost in the Sun's glare for most of 1139 and 1140. So it is no proof that the star lasted from March.
+- **A caution.** Mars crossed the lodge Lou in June and July 1138, about 11° south of its stars. Astronomers knew Mars, but a report passed on by laymen might not.
+- **Register and code.** 1138 Jun-Jul and 1139 Mar 23; `research/auspicious_stars.py`.
+
 ## Texts: copies, readings and translations
 
 ### 42. The early Joseon annals repeat whole sets of meteors
