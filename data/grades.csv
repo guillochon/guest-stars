@@ -1,4 +1,21 @@
 year,title,grade,reason
+-2164,Emperor Yao's lucky star,story,A sign of a sage king in a late text; the year rests on legendary reigns.
+-2150,Many stars fell before the fall of Akkad,story,"A portent told after the fact, in a later omen collection."
+-2100,A star passed through the Pleiades before the birth of Yu,story,A birth legend of a sage king in a late text.
+-1900,A star fell and burned the serpents,story,"A tale, not a report."
+-1750,A star of Anu fell on Gilgamesh in a dream,story,A dream in a poem.
+-1615,Ten suns rose together,story,A royal omen on a mythical theme; the year rests on legendary reigns.
+-1600,"The Nebra sky disk, read as a new star",uncertain,An object with no text; most scholars read the circle as the Sun or Moon.
+-1580,Stars fell like rain under King Jie,story,A late text whose wording matches the record of 687 BCE.
+-1447,A star fell on the enemies of Thutmose III,uncertain,"A royal inscription; the star may be a metaphor, and the battle is not dated."
+-1318,Thunderbolt that struck Apasa,uncertain,"A contemporary royal text, but it may describe lightning."
+-1200,New great star and the Fire Star on an oracle bone,uncertain,"A contemporary bone, but its reading is disputed and it gives no year."
+-1200,Stars all went west: oracle bone,uncertain,"A contemporary bone, but damaged, undated and open to other readings."
+-1110,Great star when Nebuchadnezzar I defeated Elam,uncertain,Reported second-hand more than 400 years later.
+-1046,Broom star at King Wu's conquest of Shang,story,A portent told some 900 years later; an older account of the march has no comet.
+-1019,Day turned to night and there was fire in the sky,uncertain,"The king's name is lost, and a storm would explain it as well."
+-977,Five-colored light through Ziwei,uncertain,Quoted from a lost text; the year and the reading are disputed.
+-708,A bronze shield fell from the sky to Numa,story,"A tale that explains a ritual, told some 800 years later."
 -675,Red covers the sky,uncertain,Quotes an omen for a red sky without saying it was seen; dated only to a decade.
 -675,Torch-like meteor and a circling flash,uncertain,Omen quotations read as good signs for a campaign; not clearly a report of what was seen.
 -672,Red cloud kept appearing in the sky,uncertain,"Quotes the omen for a red cloud; whether it was observed, and when, is unclear."
@@ -95,9 +112,10 @@ year,title,grade,reason
 453,Three great stones fell in Thrace,record,"Two Byzantine chroniclers report the stone fall, but no meteorite survives and both may share one source."
 478,Fiery stars fell into the sea,uncertain,Only one late extract has the falling stars during the earthquake; the other chronicles omit them.
 504,Comet in England listed by Pingré,story,Geoffrey of Monmouth's legendary star at the death of Ambrosius Aurelianus; no historical observation.
-512,Aurora listed in Italy,record,"Marcellinus Comes, a contemporary, reports the northern sky often seen burning in 512."
+512,The northern sky often seen burning,record,"Marcellinus Comes, a contemporary, reports the northern sky often seen burning in 512."
 524,Possible nova in Italy listed by Pingré,record,"The Anonymus Valesianus, near contemporary, describes a comet hanging for fifteen days; Byzantine chroniclers also list a comet of 524."
 531,A great meteor shower taken as an omen,record,Cedrenus and Theophanes report a shower but disagree on the year; the Syriac dancing stars are dated 533.
+531,Maya king's accession after a likely meteor storm,uncertain,The inscription names no sky event; the match rests on a calculation.
 556,Comet at Constantinople,record,"Malalas, a contemporary, records a comet of 556; the Syriac link is only tentative."
 563,Comet in France listed by Pingré,record,"Gregory of Tours, a contemporary, describes a sword-like comet over the Auvergne."
 567,Fiery battle lines in the Italian night,uncertain,"Paul the Deacon's fiery battle lines, written two centuries later as a portent of the Lombard invasion."
@@ -106,10 +124,8 @@ year,title,grade,reason
 586,A roaring meteorite fall in Gaul,record,"Fredegar reports a roaring fireball, but no meteorite was recovered."
 586,Comet at Constantinople,uncertain,"The compilers cite Zonaras, who has nothing of it; the contemporary sources report only a fireball."
 589,Comet in Arabia listed by Pingré,story,"A comet tied to the coming birth of Muhammad by a 16th-century compiler, with no early source."
-605,Comet in the morning sky,uncertain,"Known only from Pingré's listing of a second comet, with no source text."
 609,Meteors at the first revelation,story,Meteors at the Prophet's first revelation come from religious tradition; the date is a modern reconstruction.
 614,Comet at the Persian capture of Jerusalem,uncertain,Pingré's comet at the fall of Jerusalem rests on sources that date it anywhere from 614 to 617.
-632,Beam-shaped sign in the south for 30 days,record,"The Byzantine and Syriac accounts likely share one source, Theophilus of Edessa, and their dates disagree."
 668,A sign in the sky in winter,uncertain,Theophanes says only that a sign appeared in the sky; its nature is unknown.
 675,A sign in the sky on a Sabbath,uncertain,Theophanes says only that a sign appeared on a Sabbath; it may be aurora or comet.
 675,Broom star south of Jiao and Kang,record,The Chinese record is solid; the European side is only a Pingré listing.
@@ -125,6 +141,7 @@ year,title,grade,reason
 837,A star fell; alarm in Raqqa,record,"A single dated falling-star report; the Halley match is only Cook's guess, not physical evidence."
 840,Battle lines on two nights,uncertain,Battle lines in the sky with no further detail; a possible aurora but what was seen is unclear.
 844,Comet said to be seen by Albumasar,uncertain,Pingré found nothing in Albumasar; the year comes from Licetus centuries later and the Arabic text is undated.
+849,'It forms the earth': Maya monuments after a likely meteor storm,uncertain,The inscription names no sky event; the match rests on a calculation.
 855,Long star,record,Only Pingré's listing supports the European side; the single strongest report is a dated chronicle entry.
 867,Broom star west of Ziwei,record,The European side is not described; the Japanese chronicle entry is a dated observation.
 868,Broom star at Lou and Wei,record,Only Pingré's listing supports the European side; the single strongest report is a dated chronicle entry.
@@ -412,3 +429,9 @@ year,title,grade,reason
 716,Comet with a lunar eclipse,uncertain,"Known only through Pingré, who doubts the comet."
 985,Comet reported at Rome,uncertain,"Platina reports it as hearsay, centuries later, and Pingré doubts it."
 995,Comet in August reported in France,uncertain,"Schove argues that the Anglo-Saxon Chronicle moved Halley's comet of 989 to this year."
+-655,Stones rained on the Alban Mount,story,Told six centuries later to explain a rite.
+-593,Ezekiel's vision of fire from the north,uncertain,A religious vision; reading it as an aurora is a modern proposal.
+1271,Shining object at Nichiren's execution ground,uncertain,"Known only from writings of the monk and his followers, whose authenticity is disputed."
+-1953,Five planets like a string of pearls,story,The gathering is computed and certain; the tie to the legend is modern.
+-1059,The five planets gathered before the Zhou conquest,uncertain,The gathering is computed and certain; the texts are late and name another part of the sky.
+-661,Five planets gathered as Duke Huan rose,uncertain,A late text with no year; the date is our best match by calculation.

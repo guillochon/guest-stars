@@ -531,6 +531,29 @@
         "url": "https://doi.org/10.1088/0004-637X/692/2/1489"
       }
     ],
-    "note": "The knots expand from one point with a kinematic age of 2990 +/- 60 years as of 2008. At declination -59 it never rose far above the horizon for any people then keeping written records, and it is older than every record on this timeline."
+    "note": "The knots expand from one point with a kinematic age of 2990 +/- 60 years as of 2008. At declination -59 it never rose far above the horizon for any people then keeping written records."
+  },
+  {
+    "name": "Puppis A (G260.4-3.4)",
+    "ra": 125.6,
+    "dec": -42.96,
+    "year": -1700,
+    "year_lo": -2000,
+    "year_hi": -1400,
+    "method": "Proper motions of oxygen-rich ejecta knots",
+    "record": null,
+    "refs": [
+      {
+        "short": "Winkler et al. 1988",
+        "full": "Winkler, P. F., Tuttle, J. H., Kirshner, R. P., & Irwin, M. J. 1988, in IAU Colloq. 101, Supernova Remnants and the Interstellar Medium, 65. Kinematics of Oxygen-Rich Filaments in Puppis A",
+        "url": "https://ui.adsabs.harvard.edu/abs/1988srim.conf...65W"
+      },
+      {
+        "short": "Mayer et al. 2020",
+        "full": "Mayer, M., Becker, W., Patnaude, D., Winkler, P. F., & Kraft, R. 2020, ApJ, 899, 138. The Proper Motion of the Central Compact Object RX J0822-4300 in the Supernova Remnant Puppis A, Revisited. doi:10.3847/1538-4357/aba121",
+        "url": "https://arxiv.org/abs/2005.09457"
+      }
+    ],
+    "note": "The knots give an age of 3,700 +/- 300 years if nothing has slowed them. The motion of the neutron star gives 4,600 years, with an error of 600 to 700, and a model with strong braking of the gas would bring that down to about 1,950, so the bar understates the doubt. By our estimate, for a distance of 1.3 to 2 kiloparsecs, it shone about as bright as Venus, low in the south from Egypt, Mesopotamia and China."
   }
 ]

@@ -112,7 +112,7 @@ a record misdated by our year mapping, or a passage of rhetoric.
 One lead stands: the comet of 210 BCE; see `LEADS.md`. The Assyrian,
 Babylonian and Roman branches gave no new event.
 
-`data/timeline.csv` holds about 2,300 events from 687 BCE to 1900, and
+`data/timeline.csv` holds about 4,100 events up to 1900, firmly dated from 687 BCE, and
 `out/timeline/index.html` draws them as the page "Guest stars". The 216 events
 before 186 CE were checked one by one (Han treatises, Yau's aurorae, the Greek
 and Latin records in `research/greco_roman.md`, and Ho 1962, Hasegawa 1980,
@@ -127,10 +127,13 @@ one row per catalog entry:
   aurorae, dust veils and novae.
 LEADS.md lists the catalog errors corrected along the way.
 
-Arcs join the returns of four periodic comets: Halley from 691 BCE,
-Swift-Tuttle from 577 BCE, Tempel-Tuttle from 868 and Pons-Brooks from 1668
-(`HALLEY`, `SWIFT_TUTTLE`, `TEMPEL_TUTTLE` and `PONS_BROOKS` in
-`src/egs/timeline.py`, from JPL Horizons). A return with no record is a faint
+Arcs join the returns of six periodic comets: Halley from 1404 BCE, Swift-Tuttle
+from 1497 BCE, Tempel-Tuttle from 868, Pons-Brooks from 33, Ikeya-Zhang and
+C/1743 X1 (the lists are in `src/egs/timeline.py`, each with its source). The
+previous visits of great comets (`data/visits.json`) are integrated by
+`research/previous_visits.py`, and `research/halley_visibility.py` works out how
+well each early return of Halley could be seen. `research/planet_gatherings.py`
+computes the gatherings of the five planets. A return with no record is a faint
 marker in the band of unrecorded events, and a dotted line ties it to any
 record close to its date. Events with a named asterism or constellation have a
 small sky map: the positions are in `ASTERISMS` and `CONSTELLATIONS`; the stars

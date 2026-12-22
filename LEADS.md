@@ -208,14 +208,11 @@ for most of the rest.
 
 ## Returns of periodic comets (2026-12-20)
 
-**Halley.** The timeline now marks every perihelion of 1P/Halley on its axis. From 240 BCE the
-dates are those of Yeomans & Kiang (1981), and each return has a record. Before 240 BCE we
-integrated JPL Horizons' orbit for the 240 BCE return (record 90000001) backward. At 240 BCE
-that orbit agrees with Yeomans & Kiang to 0.1 day. It gives perihelia on 16 Sep 691, 5 Mar
-616, 3 Feb 540, 2 Jul 466, 30 Aug 391 and 31 Aug 315 BCE (Julian calendar), each uncertain by
-weeks. Only the 466 BCE return has records within a year: the Shiji comet of 467 BCE (Ho no. 13,
-which Chu Wen-hsin took for Halley) and the comet seen in Greece when the stone fell at
-Aegospotami. Both are tied to it loosely.
+**Halley.** Every perihelion of 1P/Halley since 1404 BCE is marked, with the dates of Yeomans & Kiang (1981), Table 4.
+From 240 BCE each return has a record. Before that they allow an error of about a month: 22 Jan 690, 28 Jul 616, 10 May
+540, 18 Jul 466, 14 Sep 391 and 8 Sep 315 BCE, and ten earlier. Only 466 BCE has records within a year: the Shiji comet of 467
+BCE (Ho no. 13, which Chu Wen-hsin took for Halley) and the comet seen in Greece when the stone fell at Aegospotami.
+Both are tied to it loosely. `research/halley_visibility.py` works out when each return could be seen.
 
 **Swift–Tuttle.** Horizons fits 109P/Swift–Tuttle to a Chinese sighting of 69 BCE; its
 perihelion was 27 Aug 69 BCE, a week after the guest star near Guansuo (Ho no. 54) that our
@@ -224,9 +221,9 @@ backward, are 11 Dec 195, 23 Jan 322, 19 Oct 452 and 1 Jul 577 BCE. None has a r
 a year of it. The next return, in 188 CE, falls just after the end of the timeline.
 
 **Others.** No other comet known from modern times has an orbit traced back into this period.
-Pons–Brooks, Olbers, Brorsen–Metcalf, Crommelin, Herschel–Rigollet, Ikeya–Zhang and
-Tempel–Tuttle have Horizons solutions only from 1366 onward. Hale–Bopp's previous perihelion
-was about 2200 BCE. Marsden suggested that the great comet of 372 BCE was the parent of the
+Pons–Brooks and Ikeya–Zhang can be followed into the first centuries CE through their medieval returns (see the
+section on antiquity below). Olbers, Brorsen–Metcalf, Crommelin and Herschel–Rigollet have Horizons solutions only for
+recent centuries. Marsden suggested that the great comet of 372 BCE was the parent of the
 Kreutz sungrazers; that is a hypothesis about a family of comets, not a return.
 
 ## Extension to 1900 (2026-12-20)
@@ -258,8 +255,7 @@ Hasegawa alone and say only that.
 **Back-projected comets.** Swift-Tuttle's perihelia, from JPL's orbits fitted to the returns of
 69 BCE and 188, fall on 27 Aug 69 BCE and 10 Jul 188, close to the guest stars at Guansuo that
 Yau, Yeomans and Weissman (1994) identify with it. Tempel-Tuttle is projected from 868 (JPL's
-orbit begins with the 1366 return); Pons-Brooks from 1668, because JPL has no orbit for it before
-1599. The returns of 1385 and 1457 that others have proposed for Pons-Brooks are not computed. We
+orbit begins with the 1366 return); Pons-Brooks from 33 CE, by the orbit of Meyer et al. (2020). We
 did not project the short-period comets (Encke, Biela, Faye, Brorsen and others): their orbits
 cannot be traced back for centuries with any confidence, and they were faint.
 
@@ -318,7 +314,6 @@ Full notes, row by row, are in research/factcheck_2026-12-20c.md. Doubts left op
 - **1056 comet at Zhen** is not in Goryeosa 47 or 48; it may be a copy of the 1075 comet at Zhen.
 - **1105 (was 1107-1108):** Goryeosa "12th year" of Sukjong is impossible; the cyclic days fit 1105. Check a
   second edition.
-- **1117 Dec 16 aurora:** "a lunar eclipse confirms the date" is unchecked; full moon was about Dec 10-11.
 - **1184:** the "sign in the sun on May 1" may be the solar eclipse of May 1, 1185.
 - **1202 Russian aurora:** Link's Feb 16 against the chronicle year 6711 (1203-1204).
 - **1263, 1377:** Hijri weekday and date disagree by one or two days.
@@ -346,3 +341,115 @@ others (2015-2025); eight misdated copies were folded into the records they repe
   the nebula is unrelated. Whether the binary is still the right one is open.
 - **1645 "large star in Yugui"** (Korea): Neuhäuser et al. 2025 reject the link with AT Cancri and read it as
   Mars. Not a row.
+
+## Before 687 BCE, and events computed for antiquity (2026-12-21)
+
+**What the texts give.** No sky event before 687 BCE has a year that all accept. The rows added are oracle bones
+(Heji 11503 and 17282), royal inscriptions (Gebel Barkal, Mursili II), Babylonian omens and a chronicle of portents, and
+legends (Yao, Jie, King Wu, Numa). Each has a nominal year and is graded uncertain or story.
+
+**Rejected or left out:** the Tulli Papyrus (a modern fake); the planisphere K 8538 as a report of the Köfels
+landslide; Joshua's long day, Typhon, Phaethon and the lost Pleiad as datable comets; Pingré's comets between
+2191 and 1495 BCE, which rest on late compilers; Indian lists of comets with no year. The Kaali craters in Estonia are real but
+have no text and no agreed date. Henbury and Campo del Cielo have no dated tradition.
+
+**Comets of long period.** `research/previous_visits.py` takes eleven great comets back one revolution. Control: it puts C/1861 J1
+in 1499, give or take a year and a half, and Hasegawa & Nakano link that comet to the one of April 1500. Of 55
+comets tried, 18 fell near a record where chance alone gives about 11, which proves nothing. The best single
+case is Comet Bennett and the bushy star of 19 Nov 374: a lead, with a chance match at least 1 in 7. Hale–Bopp came
+about 2260 BCE by our integration and in 2215 BCE by Marsden's; no text is dated well enough to test it.
+
+**Periodic comets in the records (from published studies).** Pons–Brooks in 1457, 1385 and probably 245 (Meyer et
+al. 2020); Ikeya–Zhang in 1661, 1273 and 877 (Hasegawa & Nakano 2003); C/1743 X1 in 1402, 1032, 676 and perhaps 336 (Meyer &
+Kronk 2025). Doubtful, and not drawn as returns:
+- 1110 as Pons–Gambart (Hasegawa & Nakano 1995) assumed a period of 66 years. The comet's return in 2012 gives 188.
+- 1337 = 1468, with a period of 132 years (same paper). They predicted a well-placed return in 1984, and no such
+  comet was seen, so the link is doubtful. Their back-projection to 104 BCE, to match the comet at Zhaoyao, falls with it.
+- C/1861 J1 in June 1110: the same paper predicts magnitude -1, and no such comet is recorded. The orbit before 1500 is too
+  uncertain to use.
+- 322P/SOHO as the comet of 254 (Cui et al. 2025): more than 400 revolutions back.
+
+**Solar storms.** Tree rings date storms to 664-663 BCE, 774/775 and 992-994. Two older ones, 7176 and 5259 BCE (Brehm et
+al. 2022), are before any text. A possible excursion about 814-813 BCE is unconfirmed.
+
+**Supernova remnants.** Puppis A (about 1700 BCE, with wide doubt) is added. Left out: RCW 103, whose age is 2,000 or 4,400
+years depending on the study; Kes 73, hidden by dust; Vela Junior, whose age is not settled.
+
+**Kreutz sungrazers.** Sekanina's scheme takes the comet of 372 BCE as the parent, with a swarm in 363 and returns in 1106 and
+1138. We cite it in those rows as his view.
+
+**Medieval annals read in the Monumenta Germaniae Historica.** Some 25 rows known only as "Aurora listed in ..." now have a
+description. Matching an annal to a catalog entry is by date and place, since Link and Seydl are still unread. Points to settle:
+- 937: 14 or 24 February. The 14th is the night of the great Chinese aurora.
+- 923 Feb 1 (Newton) may be the display the Sens annals put under 919.
+- 955 June (Link) may be the headless dragon that the Chronicon Aquitanicum has in 956.
+- 888 Jan 13 may be a deathbed vision in Hermann of Reichenau.
+- No text found for 1105 Dec 23, 1118 Apr 13, 1130 (Jan 6, Aug 26, Oct 1) or 1168 (Jul, Aug).
+- The 1118 Dec 20 aurora of Guillaume de Nangis repeats the words of the Gembloux chronicle for 16 Dec 1117. The two rows
+  could be merged.
+
+**Other leads.**
+- The Armenian date of the comet of 989 (5 August) places it before the Chinese discovery. The conversion rests on the feast of the
+  Dormition, which Armenians keep near 15 August, so it needs a check.
+- An Urartian cuneiform text may name a comet (Grekyan, Aramazd 13); it would be the first from Urartu.
+- Jun (2020), by his abstract, finds that all the day-dated records in the Samguk sagi were filled in from Chinese books in 1145. That
+  would weaken Korean rows before about 670 as independent witnesses.
+- Nogata meteorite: the Meteoritical Society's table has 860, our row 19 May 861.
+
+## Comets of 400-842 and 1582, from the Sormano-Valencia group (2026-12-21)
+
+Read: Martínez et al. 2022, Sicoli et al. 2023 (book) and 2024, Sicoli, Cesario & Gorelli 2022, Martínez & Marco 2021, Sicoli & Testa 2025.
+Rows folded because these works or the texts themselves show them to be copies: the comets "of 605" (Paul the Deacon 4.32-33,
+which belong to 607), "of 632" and "of 633" (the comet of 634), Marcellinus's comet of 423, the second listing of December 423,
+the white vapor of 467 listed as an aurora, and the bloody spear "of 633" (Paul the Deacon 4.15, about 600). Open:
+- **Halley in 607:** Yeomans & Kiang have the perihelion on 15 March, Sicoli et al. on 26 March after correcting three Chinese
+  day signs. The computed marker keeps 15 March; the row gives both.
+- **626:** Venus stood just past the Pleiades at magnitude -4.75, which fits the Chronicon Paschale's four evenings. The
+  Chinese star moved to Juanshe in Perseus by 31 March, so it was not Venus.
+- **840 Mar and 841 Jul-Aug:** perhaps misdated copies of the comets of 839 and 841; kept as rows.
+- **580:** Gregory's comet may be that of January 582.
+- **539 = 1245:** possible; the period of about 700 years comes from assuming the link to the 15-Bootids.
+- **418:** one orbit (Martínez et al. 2022) covers both Chinese comets; the two rows are kept because the texts give two dates.
+
+## Gatherings of planets, dimmed suns, meteor streams and rains of stones (2026-12-21)
+
+**The five planets.** `research/planet_gatherings.py` computes how closely the five naked-eye planets stood together
+(JPL Horizons). The gatherings of 1953 BCE (4.4 degrees) and 1059 BCE (6.5) were real and visible, but no text that dates
+them is older than the Warring States. The Han founder's gathering of "207 BCE" took place in May 205 BCE. The one in 1186
+was too near the Sun to be seen. Not made rows: 1576 BCE (at best 29 degrees), 185 BCE (6.9 degrees, and no record found) and 1524 (10.9
+degrees, beside the Sun; feared across Europe as a flood omen, but we have no source in hand).
+
+**Eruptions and the dimmed Sun.** Sigl et al. (2022, HolVol) list eruptions from polar ice. Of 17 rows between 180 and
+800 with a dimmed or blood-red Sun, six fall from a year before to two years after an eruption of at least 3 Tg of sulfur (306, 472, 536, 626, 682, 684).
+Chance alone gives 2.6. That includes 536 and 626, which were known; dust explains many of the rest. Before the common era HolVol runs a few
+years early (it has Okmok near 49 BCE, McConnell et al. 43 BCE), so its dates cannot be used there without a shift. The
+greatest eruption of the period, near 426 BCE, has no record of a dim Sun that we know of.
+
+**Meteor streams.** Ahn (2005) tests old showers against the streams: 74 BCE is the oldest Eta Aquariid shower and 36 CE the oldest
+Perseid one, while 687 BCE does not fit the Eta Aquariids. Fujiwara & Hasegawa (2001) list 20 single Leonids from 81 to 1519, and
+Hasegawa (1999) 29 Geminids or Monocerotids; only 381 and 1077 are marked in our rows. Kinsman & Asher (2017, 2020) compute
+showers that match Maya royal dates; no Maya text says that a shower was seen, so those rows are graded low.
+
+**Rains of stones in Livy.** Fifteen rows, all graded uncertain. D'Orazio (2007) sorts the ancient falls and should be read before any is
+raised to a meteorite.
+
+**776.** The white bands of 12 January 776 are an aurora to Stephenson et al. (2019) and a lunar halo to Neuhäuser. The "comet of
+January 776" (Hasegawa no. 437) is a miscopy of the comet of January 767 (Chapman et al. 2015).
+
+**Old novae with a shell or a known star.** Proposed matches now noted in their rows: Z Cam (77 BCE), BK Lyn (101), Te 11 (483),
+U Gem (829), YY Hya (1065) and V341 Ara (1240). None is proved. RX Pup has a shell about 1,300 years old (Ilkiewicz et al. 2024), which
+would put an eruption near 700; we have no guest star in Puppis or Vela near then.
+
+**Betelgeuse was yellow.** Neuhäuser et al. (2022) show that Sima Qian (about 100 BCE) and Hyginus give Betelgeuse a yellow color
+like Saturn's; it has since turned red. This is a real change in a star seen in antiquity, but a slow one with no date, so it has no
+row. The page would need a type for it.
+
+**Weighed and left out:**
+- Algol's period in the Cairo Calendar, about 1200 BCE (Jetsu et al. 2013, Porceddu et al. 2018): lucky and unlucky days, not a
+  sighting on a date.
+- The airburst said to have destroyed Tall el-Hammam about 1650 BCE (Bunch et al. 2021): Scientific Reports retracted the paper in 2025.
+- The Burzahama rock carving in Kashmir as a supernova: no date, and the reading is a guess.
+- Park & Chae's extra returns of Pons-Brooks: the positions do not fit.
+
+**Not yet read closely:** Michael the Syrian for 1106-1150, and the English annals for
+1188 Dec 20, 1195 Sep 10 and 1387.

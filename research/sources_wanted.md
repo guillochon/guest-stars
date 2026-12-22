@@ -15,16 +15,27 @@ out here, take its row out there too (`tests/test_site.py` checks).
   https://babel.hathitrust.org/cgi/pt?id=wu.89119127843
 - **Britton 1937**, *A Meteorological Chronology to A.D. 1450*, Geophysical Memoirs 70: possibly in the Met Office
   Digital Library, https://digital.nmla.metoffice.gov.uk
-- **Shipley 2025**, "Ancient Greek observations of T Coronae Borealis?", JHA 56, 482 (open access; Sage refused
-  our fetches): read only in abstract. Which English chronicle dates the 1217 eruption of T CrB, and to when; his
-  case for an eruption in the 160s BCE. https://doi.org/10.1177/00218286251369500
-- **Meteoritical Bulletin Database** write-ups: would confirm 14 Japanese falls that rest on a fan-made list
-  (inseki-japan.blogspot.com). https://www.lpi.usra.edu/meteor/metbull.php
+- **Sauter 2018**, *All the heavens just and true* (thesis, University of Southern Queensland): sky records in Georgian
+  manuscripts, the best way in to Georgia. https://doi.org/10.26192/5f697128dccd2 (file Sauter_2018_whole.pdf)
+- **Meteoritical Bulletin Database** write-ups: days and circumstances of 14 Japanese falls that rest on a fan-made list
+  (inseki-japan.blogspot.com). Years and masses agree with the Society's own table.
+  https://www.lpi.usra.edu/meteor/metbull.php
 
 ## Paywalled articles (institutional login)
 
+- **D'Orazio 2007**, "Meteorite records in the ancient Greek and Latin literature", Geological Society Special Publications 273,
+  215-225: a catalog that sorts likely falls from myths; needed to grade Livy's rains of stones.
+  https://doi.org/10.1144/gsl.sp.2007.273.01.17
+- **Martínez Usó & Marco Castillo 2017**, "A review of the Dall'Olmo survey of meteors, meteor showers and meteorites in the Middle
+  Ages", Journal for the History of Astronomy 48, 62-120: corrected dates and texts for medieval European meteors.
+  https://doi.org/10.1177/0021828617693081
+- **Yong-Ki et al. 2019**, "Comet 27P/Crommelin observed in ancient Korea", Journal for the History of Astronomy 50, 447-455: a
+  periodic comet whose early returns we do not draw. https://doi.org/10.1177/0021828619877965
+- **Köhler 2002**, "Meteors and comets in ancient Mexico", Geological Society of America Special Paper 356: Aztec records.
+  https://doi.org/10.1130/0-8137-2356-6.1
 - **Ramsey 2006**, "A descriptive catalogue of Greco-Roman comets from 500 B.C. to A.D. 400", Syllecta Classica 17:
-  the full catalog behind the 2007 summary; its appendix of non-comets may hold the 193 and 208 items.
+  the full catalog behind the 2007 summary. We need only the summary table (pp. 29-46) and appendix 1, objects judged not
+  to be comets (pp. 191-214), which may hold the 193 and 208 items.
   https://doi.org/10.1353/syl.2006.0004
 - **Jun Yong Hoon 2020**, KJHS 42(1), 29 (Korean): which early Samguk sagi records copy Chinese ones.
   https://doi.org/10.36092/kjhs.2020.42.1.29 (may be free on KCI, kci.go.kr)
@@ -32,6 +43,20 @@ out here, take its row out there too (`tests/test_site.py` checks).
   39: star dials that may show T CrB in eruption before 1641 and in the 18th century, near the projected eruptions
   of about 1625 and 1706. https://doi.org/10.1007/s12036-026-10162-3
 - **Hattori et al. 2021**, PASJ 73, 1367: the 1788 aurora at Mizuhara. https://doi.org/10.1093/pasj/psab079
+
+- **Grekyan**, "Evidence of celestial phenomena in Urartian cuneiform texts?", Aramazd 13(1): a possible comet, which would be
+  the first record from Urartu; read only in abstract.
+  https://archaeopresspublishing.com/ojs/index.php/aramazd/article/view/952
+- **Cui et al. 2025**, Icarus 429, 116382: the case for 322P/SOHO as the comet of 254; read only in abstract.
+  https://doi.org/10.1016/j.icarus.2024.116382
+- **Martínez-González 2026**, RNAAS 10, 188 and 215: Maya accessions on the dates of the comets of 770 and 773; read only in
+  abstract. https://doi.org/10.3847/2515-5172/ae8791
+- **van der Sluijs & Hayakawa 2023**, Adv. Space Res.: early Chinese candidate aurorae; read only in abstract.
+  https://doi.org/10.1016/j.asr.2022.01.010
+- **Winkler 2013**, Revue d'Égyptologie 64: the star of the Gebel Barkal stela. https://doi.org/10.2143/RE.64.0.3011336
+- **Hasegawa 2002**, PASJ 54, 1091: orbits of ten ancient and medieval comets. https://doi.org/10.1093/pasj/54.6.1091
+- **Hasegawa & Nakano 2001**, PASJ 53, 931: possible Kreutz sungrazers in historical records; read only in abstract.
+  https://doi.org/10.1093/pasj/53.5.931
 
 ## Books (library, interlibrary loan or purchase)
 
@@ -71,13 +96,15 @@ out here, take its row out there too (`tests/test_site.py` checks).
 
 ## Not online anywhere (specialist libraries)
 
-- **Link 1962 and 1964**, the European aurora catalogs, and **Seydl 1955**: 145 rows titled "Aurora listed in …"
-  have no description without them. Czech Academy of Sciences library.
-- **Tumanyan 1968**, *History of Armenian astronomy*; **Vsekhsvyatskij & Tumanyan 1971** (Armenian comets);
-  **Astapovich & Tumanyan 1969** (Armenian meteors): Yerevan State University, National Library of Armenia.
+- **Link 1962 and 1964**, the European aurora catalogs, and **Seydl 1955**: 86 rows titled "Aurora listed in …"
+  have no description without them. Link: Travaux de l'Institut Géophysique de l'Académie Tchécoslovaque des Sciences
+  nos. 173 (1962), p. 297, and 212 (1964), p. 501. Seydl: same series no. 17 (1954), p. 159. Czech Academy of Sciences library.
+- **Tumanyan 1968**, *History of Armenian astronomy*; **Vsekhsvyatskij & Tumanyan 1971** (Armenian comets;
+  other papers cite it as 1970, Uchenye zapiski of Yerevan State University, natural sciences, no. 3, 52-71);
+  **Astapovich & Tumanyan 1969** (Armenian meteors; Scientific Works of the same university 111, 40-47): Yerevan State University, National Library of Armenia.
 - **Chen Zungui 1984**, *Zhongguo tianwenxue shi* vol. 3, and **Xuan & Xia 1988**: the Chinese meteorite-fall lists.
-- **Okazaki & Yokoo 1983** (Việt sử lược records 1040–1225, Journal of Oriental Studies, Hong Kong) and
-  **Okazaki & Tanokura 2011** (NAOJ proceedings).
+- **Okazaki & Yokoo 1983** (Việt sử lược records 1040–1225, Journal of Oriental Studies 21, 40-44, Hong Kong) and
+  **Okazaki & Tanokura 2011** (*Mapping the Oriental Sky*, NAOJ, 77-81; only occultations and planets, so low value).
 - **Vernet 1982**, Andalusian sky records from Ibn Hayyan and Ibn 'Idhari (Revista del Instituto Egipcio de
   Estudios Islámicos 21).
 - **Şemdanizade**'s Ottoman chronicle, for the comets of the 18th century (Raşid is readable at MDZ,
@@ -96,14 +123,13 @@ Sources for regions with few or no records, from a search on 2026-12-21.
 ### Paywalled, in print, or not traced
 
 - **Giorgobiani & Ramishvili 2002**, "Comets in ancient Georgian sources", and **Giorgobiani 1986** on a Georgian
-  inscription tied to Halley's comet. Both are cited in https://doi.org/10.1007/978-3-319-07614-0_8; we did not
-  find where they appeared. They are the way into the *Kartlis Tskhovreba*.
+  inscription at Lykhni tied to Halley's comet. The first is in the proceedings of the conference *Nasiraddin Tusi and
+  Modern Astronomy* (Shamakhy, 2001), 57-65; the second in Istoriko-astronomicheskie issledovaniya 18, 61-64. They are the way into the *Kartlis Tskhovreba*.
 - **Green & Orchiston 2004**, on Mahutonga as a possible Māori record of a supernova. We use it only as Hamacher
-  reports it.
+  reports it; Wade (2019, open) quotes some of the same sources.
 - **Mousavi 2000**, "Science and superstition under Akbar and Jahangir", in Habib (ed.), *Akbar and His India*
   (Oxford): the Mughal sky records together.
 - **Kirwitzer 1620**, the Latin treatise on the comets of 1618 observed from Goa.
 - **Pankhurst**, on a light in the sky at an Ethiopian church founding in 1456, perhaps Halley's comet. We found it
   only through a blog and have not traced the printed source.
-- **Kapoor's later papers**: his 2016 notes say he has been gathering comet sightings from India since 2009.
 - Tibet and Mongolia: no source found.

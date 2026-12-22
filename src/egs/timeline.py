@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import csv
+import functools
 import html
 import json
 import math
@@ -19,7 +20,7 @@ PAGE = r"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guest stars</title>
-<meta name="claude:search" content="A timeline of comets, guest stars, fireballs and other sky events recorded between 687 BCE and 1900 in the texts, catalogs and oral traditions of Asia, the Near East, India, Africa, Europe, the Americas and Oceania. Each event has an icon for its most likely type and appears in the lane of the culture that recorded it. Select an event to read the record and its source; filter the list by type.">
+<meta name="claude:search" content="A timeline of comets, guest stars, fireballs and other sky events recorded from antiquity to 1900, with firm dates from 687 BCE, in the texts, catalogs and oral traditions of Asia, the Near East, India, Africa, Europe, the Americas and Oceania. Each event has an icon for its most likely type and appears in the lane of the culture that recorded it. Select an event to read the record and its source; filter the list by type.">
 <link rel="alternate" type="text/csv" href="guest-stars.csv" title="Every record as CSV, with a link for each source">
 <link rel="alternate" type="text/plain" href="llms.txt" title="A plain-text guide to this page and its data, for agents">
 <script type="application/ld+json">__LD__</script>
@@ -341,9 +342,9 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
   <header>
     <div class="headgrid">
     <div class="headtext">
-    <div class="kicker">Annals of the sky from 687 BCE to 1900</div>
+    <div class="kicker">Annals of the sky from antiquity to 1900</div>
     <h1><em>Guest</em> stars</h1>
-    <p class="lede">Comets, guest stars, fireballs and other sky events recorded between 687 BCE and 1900 in the texts and catalogs that we searched. Each icon marks the most likely type of the event, and its color marks the region that recorded it. Select a type in the list below to pick out its events on the timeline. A line joins records of the same year in different cultures, and dashed arcs join the returns of four periodic comets, Halley, Swift–Tuttle, Tempel–Tuttle and Pons–Brooks, and the eruptions of the recurrent nova T Coronae Borealis, about every 80 years. The band of unrecorded events at the top holds the returns that no record matches, computed from each comet's orbit, the eruptions of T CrB projected from its known ones, with bars for their uncertainty, and supernovae dated from their remnants, two of which probably exploded before the first record here; a dotted line ties each to any record close to its date. Select an event to read its record and to see the part of the sky that the record names.</p>
+    <p class="lede">Comets, guest stars, fireballs and other sky events recorded up to 1900 in the texts and catalogs that we searched. The first with a firm date is a meteor shower of 687 BCE; the few entries before it are legends, omens told long afterwards, and finds with no year of their own, such as two oracle bones. Each icon marks the most likely type of the event, and its color marks the region that recorded it. Select a type in the list below to pick out its events on the timeline. A line joins records of the same year in different cultures, and dashed arcs join the returns of six periodic comets (Halley, Swift–Tuttle, Tempel–Tuttle, Pons–Brooks, Ikeya–Zhang and C/1743 X1) and the eruptions of the recurrent nova T Coronae Borealis, about every 80 years. The band of unrecorded events at the top holds the returns that no record matches, computed from each comet's orbit, the eruptions of T CrB projected from its known ones, with bars for their uncertainty, supernovae dated from their remnants, the last visits of eleven great comets before the modern one, and three solar storms dated from tree rings; a dotted line ties each to any record close to its date. Select an event to read its record and to see the part of the sky that the record names.</p>
     </div>
     <figure class="plate">
       <button type="button" class="platebtn" id="plate" aria-label="Kepler's chart of the new star of 1604; select to read the record of the supernova of 1604">
@@ -376,7 +377,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <h2>Records by century</h2>
     <div class="frame centframe"><ul class="centkey" id="centkey"></ul><svg id="cent" role="img" aria-label="Stacked columns of records per century from the seventh century BCE to the nineteenth century CE, by region"></svg>
     <details class="centtable"><summary>The counts as a table</summary><div id="centtable"></div></details></div>
-    <p class="note">Each column counts the records of one century, split by the region that made them; a record seen in two regions counts in both, so a column can stand taller than its number of events. Computed comet returns and supernova remnants are left out. The counts follow what survives and what we have read, not how often the sky changed: the peak in the 1500s comes chiefly from the annals of the Joseon court in Korea, and the drop after 1700 from our use of naked-eye comets only.</p>
+    <p class="note">Each column counts the records of one century, split by the region that made them; a record seen in two regions counts in both, so a column can stand taller than its number of events. Computed events are left out, and so are the few entries before 700 BCE, none of which has a firm date. The counts follow what survives and what we have read, not how often the sky changed: the peak in the 1500s comes chiefly from the annals of the Joseon court in Korea, and the drop after 1700 from our use of naked-eye comets only.</p>
   </section>
   <section class="requests" id="requests">
     <h2>Literature requests</h2>
@@ -414,20 +415,19 @@ const cites = e => { const f = document.createDocumentFragment(); e.cites.forEac
 }); return f; };
 const icon = (type, cls) => `<svg class="${cls || ""}" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-${type}"/></svg>`;
 
-// time scale: 1 px per year before 250 BCE, 5.4 px per year after
 // The time axis: each 50-year block gets as many pixels a year as its busiest lane needs,
-// at least 1 before 250 BCE and 5.4 after.
-const Y0 = -1050, Y1 = 1900, X0 = 30, BLK = 50;
+// at least 0.75 before 1100 BCE, 1 from there to 250 BCE and 5.4 after.
+const Y0 = -2500, Y1 = 1900, X0 = 30, BLK = 50;
 const SCALE = [];
 for (let b = Y0; b < Y1; b += BLK) {
   const n = LANES.map(() => 0);
   EVENTS.forEach(e => { if (!e.computed && e.year >= b && e.year < b + BLK) new Set(e.cultures.map(laneOf)).forEach(li => n[li]++); });
-  SCALE.push(Math.max(b < -250 ? 1 : 5.4, Math.max(...n) * 8.5 / BLK));
+  SCALE.push(Math.max(b < -1100 ? .75 : b < -250 ? 1 : 5.4, Math.max(...n) * 8.5 / BLK));
 }
 const xOf = y => { let x = X0, k = 0; for (let b = Y0; b < Y1; b += BLK, k++) { x += Math.min(Math.max(y - b, 0), BLK) * SCALE[k]; if (y < b + BLK) break; } return x; };
 const yearAt = x => { let b = Y0, x0 = X0; for (const s of SCALE) { if (x <= x0 + BLK * s) return b + (x - x0) / s; x0 += BLK * s; b += BLK; } return Y1; };
 // Tracks above the lanes hold computed markers that no record matches: one per periodic comet,
-// then the supernova remnants. TRACK(k) is the middle of track k.
+// then the supernova remnants, T CrB, and the long-period comets and solar storms. TRACK(k) is the middle of track k.
 const NTR = 1 + Math.max(...EVENTS.filter(e => e.computed).map(e => e.track));
 const TRACK = k => 44 + k * 17;
 const W = xOf(Y1) + 30, LH = 84, TOP = TRACK(NTR) - 2, H = TOP + LANES.length * LH + 34;
@@ -521,7 +521,7 @@ const looseOf = {};
 ARCS.forEach((a, ai) => a.pts.forEach((p, n) => p.loose.forEach(li => {
   looseOf[li] = {ai, n};
   const g = marks.find(m => m.idx === p.i), r = marks.find(m => m.idx === li);
-  r.pts.forEach(t => chart.append(el("line", {class: "loose", "data-g": p.i, "data-r": li, "data-t": a.kind === "nova" ? "nova" : "comet", x1: g.x, y1: g.pts[0].y + 7, x2: r.x, y2: t.y - 11})));
+  r.pts.forEach(t => chart.append(el("line", {class: "loose", "data-g": p.i, "data-r": li, "data-t": EVENTS[p.i].type, x1: g.x, y1: g.pts[0].y + 7, x2: r.x, y2: t.y - 11})));
 })));
 marks.forEach(m => { if (m.e.computed && m.e.lo != null) {
   const x1 = xOf(m.e.lo), x2 = m.e.hi == null ? Math.min(W - 4, xOf(m.e.lo) + 160) : xOf(m.e.hi), y = m.pts[0].y;
@@ -631,7 +631,7 @@ drawScrub();
 document.getElementById("legend").innerHTML =
   Object.keys(TYPES).map(t => `<button type="button" data-t="${t}" aria-pressed="false">${icon(t)}${TYPES[t]}</button>`).join("") +
   LANES.map(l => `<span>${region(l[0])}${l[0] === "rome" ? "Europe" : l[1]}</span>`).join("") + `<span>${region("americas")}The Americas</span><span>${region("oceania")}Oceania</span>` +
-  `<span><svg class="ghosticon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-comet"/></svg>Computed return of a periodic comet, projected eruption of the recurrent nova T CrB, or supernova dated from its remnant, with no record</span>` +
+  `<span><svg class="ghosticon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-comet"/></svg>Computed return of a periodic comet, projected eruption of the recurrent nova T CrB, supernova dated from its remnant, earlier visit of a great comet, or solar storm dated from tree rings, with no record</span>` +
   `<span><svg viewBox="0 0 12 12" aria-hidden="true" style="width:13px;height:13px"><circle class="pos" cx="6" cy="6" r="4.6"/><circle class="posdot" cx="6" cy="6" r="1.5"/></svg>Place in the sky named; select for a map</span>`;
 
 const detail = document.getElementById("detail");
@@ -639,7 +639,7 @@ function select(i, fromChart) {
   const e = EVENTS[i];
   document.querySelectorAll("#chart .ev").forEach(g => g.classList.toggle("on", +g.dataset.i === i));
   const pill = e.computed ? '<span class="pill unchecked">Computed, not a record</span>' : e.status === "lead" ? '<span class="pill lead">Lead, unconfirmed match</span>' : e.status === "unchecked" ? '<span class="pill unchecked">Not checked against a catalog</span>' : "";
-  detail.innerHTML = `${icon(e.type)}<div class="body"><div class="when">${yr(e.year)}${e.when ? ", " + e.when : ""} · ${e.computed ? ({supernova: "Supernova · dated from its remnant", nova: "Recurrent nova · projected from its eruptions"}[e.type] || "Periodic comet · computed from its orbit") : TYPES[e.type] + " · " + e.cultures.join(" and ")}</div><h3></h3><p></p><div class="src"></div></div>`;
+  detail.innerHTML = `${icon(e.type)}<div class="body"><div class="when">${yr(e.year)}${e.when ? ", " + e.when : ""} · ${e.computed ? e.kicker || ({supernova: "Supernova · dated from its remnant", nova: "Recurrent nova · projected from its eruptions"}[e.type] || "Periodic comet · computed from its orbit") : TYPES[e.type] + " · " + e.cultures.join(" and ")}</div><h3></h3><p></p><div class="src"></div></div>`;
   detail.append(skyMap(e));
   const hot = arcsOf[i] || new Set();
   chart.querySelectorAll(".arc, .arclabel").forEach(a => a.classList.toggle("hot", hot.has(+a.dataset.a)));
@@ -653,6 +653,8 @@ function select(i, fromChart) {
   if (looseOf[i]) { const {ai, n} = looseOf[i], a = ARCS[ai];
     chart.querySelectorAll(".arc, .arclabel").forEach(x => x.classList.toggle("hot", +x.dataset.a === ai));
     note(a.kind === "comet" ? `Possibly ${a.label}: it passed perihelion on ${a.pts[n].date}, by the computed orbit. The dotted line joins this record to that return.`
+      : a.kind === "visit" ? `Possibly the previous visit of ${a.label}, computed for ${a.pts[n].date}. The dotted line joins this record to it.`
+      : a.kind === "storm" ? `Discussed with the solar storm that tree rings date to ${a.pts[n].date}. The dotted line joins this record to it.`
       : a.kind === "nova" ? `Possibly an eruption of ${a.label}, projected for ${a.pts[n].date}. The dotted line joins this record to it.`
       : `Possibly the supernova that left the remnant ${a.label}, dated to ${a.pts[n].date} from the remnant. The dotted line joins this record to it.`); }
   named(detail.querySelector("h3"), e);
@@ -695,7 +697,7 @@ function circle(c) {
 function skyMap(e) {
   const fig = document.createElement("figure"); fig.className = "skymap";
   if (e.sky.length && e.sky.every(s => s.dec < -58)) { fig.innerHTML = `<p class="none">${e.sky[0].name} lies at declination ${Math.round(e.sky[0].dec)}\u00b0, south of this map and below the horizon of China, Korea, Japan and Europe.</p>`; return fig; }
-  if (e.computed && !e.sky.length) { fig.innerHTML = '<p class="none">A computed return: no record gives a place in the sky.</p>'; return fig; }
+  if (e.computed && !e.sky.length) { fig.innerHTML = '<p class="none">Computed, not recorded: we show no place in the sky.</p>'; return fig; }
   if (!e.sky.length) { fig.innerHTML = '<p class="none">The record names no place in the sky, so we show no map.</p>'; return fig; }
   const s = el("svg", {viewBox: `-14 -4 ${MW + 18} ${MH + 16}`, role: "img", "aria-label": `Sky map shading ${e.sky.map(a => a.name).join(", ")}`});
   const cp = el("clipPath", {id: "skyclip"}); cp.append(el("rect", {x: 0, y: 0, width: MW, height: MH})); s.append(cp);
@@ -843,7 +845,7 @@ addEventListener("claude:export", e => e.detail.setRows("#rows", EVENTS.filter(v
   const cent = y => y < 0 ? -(Math.floor((-y - 1) / 100) + 1) : Math.floor((y - 1) / 100) + 1;
   const name = c => { const n = Math.abs(c), s = n % 100 > 10 && n % 100 < 14 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th"; return `${n}${s} century ${c < 0 ? "BCE" : "CE"}`; };
   const span = c => c < 0 ? `${-c * 100}–${-c * 100 - 99} BCE` : `${c * 100 - 99}–${c * 100} CE`;
-  const recs = EVENTS.filter(e => !e.computed);
+  const recs = EVENTS.filter(e => !e.computed && e.year >= -700);  // earlier entries are legends and undated finds
   const lo = Math.min(...recs.map(e => cent(e.year))), hi = Math.max(...recs.map(e => cent(e.year)));
   const C = []; for (let c = lo; c <= hi; c++) if (c) C.push(c);
   const data = C.map(c => { const n = {}, ev = recs.filter(e => cent(e.year) === c);
@@ -1887,11 +1889,15 @@ ASTERISMS: dict[str, tuple[float, float, float]] = {
 # whose icon the arc joins, or None for the record's first culture). A return is recorded when
 # a row titled with "Halley" falls within a year of it. From 240 BCE the dates are Yeomans &
 # Kiang's (1981), as tabulated by Yau (1988, Table 3.2), in the Julian calendar to 1531 and the
-# Gregorian after. Before that no observation fixes the orbit, and the dates come from JPL
-# Horizons' solution for the return of 240 BCE (record 90000001) integrated backward, which
-# matches Yeomans & Kiang to 0.1 day at 240 BCE; they may be off by weeks.
-HALLEY = [(-691, "16 Sep", None), (-616, "5 Mar", None), (-540, "3 Feb", None), (-466, "2 Jul", None),
-          (-391, "30 Aug", None), (-315, "31 Aug", None), (-240, "25 May", "China"),
+# Gregorian after. Before that no observation fixes the orbit: the dates are their Table 4, integrated
+# back from the observed returns, the push of the comet's jets included. They put the error at no
+# more than about a month as far as 1404 BCE, and stop there because the comet then passed 0.04 AU from
+# the Earth (JPL Horizons' own backward run drifts from theirs by up to five months by 616 BCE).
+HALLEY = [(-1404, "15 Oct", None), (-1334, "25 Aug", None), (-1266, "5 Sep", None), (-1198, "11 May", None),
+          (-1129, "3 Apr", None), (-1059, "3 Dec", None), (-986, "2 Dec", None), (-911, "20 May", None),
+          (-836, "9 May", None), (-763, "5 Aug", None), (-690, "22 Jan", None), (-616, "28 Jul", None),
+          (-540, "10 May", None), (-466, "18 Jul", None), (-391, "14 Sep", None), (-315, "8 Sep", None),
+          (-240, "25 May", "China"),
           (-164, "12 Nov", "Babylonia"), (-87, "6 Aug", "China"), (-12, "10 Oct", "China"),
           (66, "26 Jan", "China"), (141, "22 Mar", "China"), (218, "17 May", None), (295, "20 Apr", None),
           (374, "16 Feb", None), (451, "28 Jun", None), (530, "27 Sep", None), (607, "15 Mar", None),
@@ -1899,15 +1905,30 @@ HALLEY = [(-691, "16 Sep", None), (-616, "5 Mar", None), (-540, "3 Feb", None), 
           (989, "5 Sep", None), (1066, "20 Mar", None), (1145, "18 Apr", None), (1222, "28 Sep", None),
           (1301, "25 Oct", None), (1378, "10 Nov", None), (1456, "9 Jun", None), (1531, "26 Aug", None),
           (1607, "27 Oct", None), (1682, "15 Sep", None), (1759, "13 Mar", None), (1835, "16 Nov", None)]
+# When each unrecorded return could be seen by eye from latitude 34 N, by our calculation
+# (research/halley_visibility.py) from the same orbits.
+HALLEY_SEEN = {
+    -1404: "from late August to mid-November; it passed 0.04 AU from the Earth on 7 Sep, almost as close as in 837",
+    -1334: "from mid-July to mid-September", -1266: "from late July to late September", -1198: "from mid-April to late June",
+    -1129: "from late March to late May",
+    -1059: "from late September to late January 1058, though it stayed far from the Earth and faint, near magnitude 2.6 at best",
+    -986: "from late September 986 to late January 985, though never brighter than magnitude 2.6", -911: "from late April to late June", -836: "from mid-April to mid-June",
+    -763: "in July and August", -690: "from late December 691 to early April 690", -616: "from late June to late August",
+    -540: "from late April to late June", -466: "from mid-June to mid-August", -391: "from early August to late September",
+    -315: "from late July to late September"}
 HORIZONS = "https://ssd.jpl.nasa.gov/horizons/app.html#/"
 
 
 # Other periodic comets, projected the same way: (year, date, epoch of the JPL orbit used, title of
 # the record of that return or None). Dates come from JPL Horizons' orbit for the nearest observed
 # return, integrated to the date; they grow less certain with distance from that return. JPL has
-# no orbit for Pons-Brooks before 1599, nor for Tempel-Tuttle much before its return of 1366,
+# no orbit for Tempel-Tuttle much before its return of 1366,
 # so we start them there; Swift-Tuttle's orbit rests on the Chinese records of 69 BCE and 188.
-SWIFT_TUTTLE = [(-577, "1 Jul", -68, None), (-452, "19 Oct", -68, None), (-322, "23 Jan", -68, None),
+# Its dates before 577 BCE are our own integration of the same JPL orbit (the code of
+# research/previous_visits.py), which gives JPL's date for 577 BCE within 5 days.
+SWIFT_TUTTLE = [(-1497, "19 Nov", -68, None), (-1365, "10 Jun", -68, None), (-1229, "12 Feb", -68, None),
+                (-1095, "10 Jul", -68, None), (-963, "17 Feb", -68, None), (-833, "17 Dec", -68, None),
+                (-703, "10 Mar", -68, None), (-577, "1 Jul", -68, None), (-452, "19 Oct", -68, None), (-322, "23 Jan", -68, None),
                 (-195, "11 Dec", -68, None), (-69, "27 Aug", -68, "Guest stars at Jiao and Guansuo"),
                 (59, "15 Aug", -68, None), (188, "10 Jul", 188, "Guest star at Guansuo"), (316, "20 Dec", 188, None),
                 (442, "23 Mar", 188, None), (569, "21 Apr", 188, None), (699, "5 Jun", 188, None),
@@ -1925,10 +1946,37 @@ TEMPEL_TUTTLE = [(y, d, 1366 if y < 1600 else 1699 if y < 1780 else 1865, t) for
     (1666, "8 Jun", None), (1699, "10 Oct", "Comet Tempel-Tuttle"), (1733, "28 Sep", None),
     (1767, "14 Feb", None), (1800, "22 Feb", None), (1832, "29 Dec", None), (1866, "11 Jan", "Comet Tempel-Tuttle"),
     (1899, "6 Jul", None)]]
-PONS_BROOKS = [(1668, "20 Apr", 1812, None), (1740, "12 Jul", 1812, None), (1812, "15 Sep", 1812, "Comet Pons-Brooks"),
-               (1884, "26 Jan", 1884, "Comet Pons-Brooks")]
+# Meyer et al. 2020, Table 2: one orbit fitted to positions from 1385 to 2020. The third entry is the title
+# of the record; the fourth, for a return with none, is what they say of the records near it.
+PONS_BROOKS = [
+    (33, "24 Mar", None, None), (105, "27 Aug", None, None), (176, "17 May", None, None),
+    (245, "15 Sep", "White broom star at Xing", None), (315, "12 Mar", None, None),
+    (386, "8 Sep", None, "The guest star seen in Sagittarius from spring to summer that year was elsewhere in the sky."),
+    (459, "16 Jul", None, None), (532, "28 Jun", None, None), (603, "3 Jul", None, None),
+    (673, "8 Jan", None, "It should have reached about second magnitude at the end of 672, well placed. The Korean annals' broom star "
+     "seen seven times in the north in the autumn of 672 could be it only if it had flared up."),
+    (742, "28 Oct", None, "It should have reached about magnitude 1.5 in October, well placed, yet no record can be tied to it."),
+    (813, "6 Aug", None, "The sign that Theophanes reports on 4 August 813 reads more like a fireball."),
+    (886, "2 Apr", None, "The bushy star of June 886 was in another part of the sky."),
+    (959, "24 Jan", None, "The Byzantine comet of 959 came in the autumn, too late for it."), (1030, "12 Jul", None, None),
+    (1100, "12 Jun", None, None), (1170, "27 Feb", None, None),
+    (1241, "11 Apr", None, "The broom star that Japan saw on 17 February 1241 could be it only if it had flared up."),
+    (1313, "1 May", None, "The comet of April 1313 was in Gemini, while this one was in Aries, close to the Sun."),
+    (1385, "6 Nov", "Star in Taiwei", None), (1457, "30 Jan", "Broom star at Bi", None), (1527, "12 Mar", None, None),
+    (1597, "3 Jul", None, None), (1668, "17 Apr", None, "The great comet of March 1668 followed another orbit."),
+    (1740, "14 Jul", None, None), (1812, "15 Sep", "Comet Pons-Brooks", None), (1884, "26 Jan", "Comet Pons-Brooks", None)]
+# Hasegawa & Nakano 2003, Table 1, and Meyer & Kronk 2025, Table 4: comets of longer period, whose visits
+# are linked through the records themselves.
+IKEYA_ZHANG = [
+    (77, "31 Dec", None, "It is not known whether the comets of January 78 in China or of 79 in Korea and Rome were this one."),
+    (459, "18 Apr", None, "None of the three Chinese comets between 455 and 466 fits it."),
+    (877, "14 Feb", "Guest star in Dongbi, seen in the west", None), (1273, "5 Feb", "Broom star of February 1273", None),
+    (1661, "29 Jan", "Comet of February 1661", None)]
+CHESEAUX = [(336, "25 Feb", "Broom star within Kui at dusk", None), (676, "4 Nov", "Broom star at Dongjing for 58 days", None),
+            (1032, "31 Jul", "Guest star with rays in the northeast", None), (1402, "25 Mar", "Broom star east of Kui", None),
+            (1744, "1 Mar", "De Chéseaux's comet of 1744", None)]
 RECORDS = {"109P": {-68: 90000981, 188: 90000982, 1737: 90000983, 1862: 90000984},
-           "55P": {1366: 90000622, 1699: 90000623, 1865: 90000624}, "12P": {1812: 90000222, 1884: 90000223}}
+           "55P": {1366: 90000622, 1699: 90000623, 1865: 90000624}}
 # The recurrent nova T Coronae Borealis, projected back from its eruptions like the comets. Of the
 # ten known recurrent novae in the Galaxy only T CrB reaches the naked eye at its best (V 2-2.5);
 # RS Oph peaks near 4.8 and the rest at 6.4 (T Pyx) to 9.5, and RS Oph, T Pyx and U Sco recur at
@@ -1947,7 +1995,121 @@ TCRB = [(1217.8, "autumn 1217", (1217, "Comet in the southwest reported in Europ
         (1866.4, "12 May 1866", (1866, "T Coronae Borealis, the Blaze Star")), (1946.1, "9 Feb 1946", None)]
 TCRB_SIGMA, TCRB_BACK, TCRB_MAX = 2.0, 4, 5.0  # years per cycle; cycles before 1217; largest uncertainty shown
 TCRB_SKY = {"name": "T CrB", "ra": 239.876, "dec": 25.920, "r": 2}
+CITATIONS[:0] = [  # the pass before 687 BCE and the works read with it, 2026-12-21
+    (r"Zhushu jinian, current text \(with sources\), vol\. 1", "https://zh.wikisource.org/wiki/%E4%BB%8A%E6%9C%AC%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4%E7%96%8F%E8%AD%89/%E5%8D%B7%E4%B8%8A"),
+    (r"Zhushu jinian, current text \(with sources\), vol\. 2", "https://zh.wikisource.org/wiki/%E4%BB%8A%E6%9C%AC%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4%E7%96%8F%E8%AD%89/%E5%8D%B7%E4%B8%8B"),
+    (r"Huainanzi 15", "https://zh.wikisource.org/wiki/%E6%B7%AE%E5%8D%97%E5%AD%90/%E5%85%B5%E7%95%A5%E8%A8%93"),
+    (r"Yuejue shu 6", "https://zh.wikisource.org/wiki/%E8%B6%8A%E7%B5%95%E6%9B%B8/%E5%8D%B7%E5%85%AD"),
+    (r"Wu 2022", "https://ui.adsabs.harvard.edu/abs/2022AcASn..63...63W"),
+    (r"Mereghetti et al\. 1996", "https://doi.org/10.1086/177370"),
+    (r"Pankenier 1992", "https://www.lehigh.edu/~dwp0/Assets/images/bambooannals2.pdf"),
+    (r"Hughes 1979", "https://doi.org/10.1038/281428a0"),
+    (r"Heji (?:11503|17282)", "https://www.thepaper.cn/newsDetail_forward_33681666"),
+    (r"Xia 2026", "https://www.thepaper.cn/newsDetail_forward_33681666"),
+    (r"Liu et al\. 2021", "https://doi.org/10.1017/RDC.2020.90"),
+    (r"Stephenson & Green 2005", "https://ui.adsabs.harvard.edu/abs/2005JHA....36..217S"),
+    (r"Wang 1987", "https://doi.org/10.1126/science.235.4795.1485"),
+    (r"van der Sluijs & Hayakawa 2023", "https://doi.org/10.1016/j.asr.2022.01.010"),
+    (r"Bjorkman 1973", "https://adsabs.harvard.edu/pdf/1973Metic...8...91B"),
+    (r"Lynn 1903", "https://adsabs.harvard.edu/pdf/1903Obs....26..422L"),
+    (r"SAA 8 158 \(Oracc\)", "https://oracc.museum.upenn.edu/saao/saa08/P336503"),
+    (r"Gebel Barkal stela, lines 33-36", "https://mjn.host.cs.st-andrews.ac.uk/egyptian/texts/corpus/pdf/GebelBarkalTuthmosisIII.pdf"),
+    (r"Winkler 2013", "https://doi.org/10.2143/RE.64.0.3011336"),
+    (r"Annals of Mursili II, AhT 1A-1B", "https://www.sbl-site.org/wp-content/uploads/2024/11/Beckman_Ahhiyawa.pdf"),
+    (r"Cooper 2012", "https://www.talanta.nl/wp-content/uploads/2017/08/Cooper.pdf"),
+    (r"Religious Chronicle \(ABC 17\) ii 14", "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-17-religious-chronicle/?level=2"),
+    (r"Glassner 2004", "https://www.sbl-site.org/wp-content/uploads/2024/11/Glassner.pdf"),
+    (r"van Gent, Babylonian chronology", "https://webspace.science.uu.nl/~gent0113/babylon/babybibl_chronology.htm"),
+    (r"Plutarch, Numa 13", "https://en.wikisource.org/wiki/Lives_(Dryden_translation)/Numa_Pompilius"),
+    (r"Gheorghe & McBeath 2006", "https://adsabs.harvard.edu/pdf/2006JIMO...34...94G"),
+    (r"Ezekiel 1:1-4", "https://en.wikisource.org/wiki/Bible_(King_James)/Ezekiel"),
+    (r"Siscoe, Silverman & Siebert 2002", "https://doi.org/10.1029/2002EO000113"),
+    (r"Silverman 2006", "https://doi.org/10.1016/j.asr.2005.03.158"),
+    (r"Sekanina 2025 \(arXiv:(?P<x>[\d.]+)\)", "https://arxiv.org/abs/{x}"),
+    (r"Sekanina 2022", "https://arxiv.org/abs/2202.01164"),
+    (r"Sekanina & Królikowska 2026", "https://arxiv.org/abs/2607.25939"),
+    (r"Shara et al\. 2026", "https://arxiv.org/abs/2608.26555"),
+    (r"Shara et al\. 2024", "https://arxiv.org/abs/2310.00123"),
+    (r"Neuhäuser 2026", "https://ui.adsabs.harvard.edu/abs/2026AAS...24841308N"),
+    (r"Annals of Dunstable 1217", "https://figshare.com/articles/journal_contribution/29377373"),
+    (r"Kapoor 2019a", "https://ui.adsabs.harvard.edu/abs/2019JAHH...22..137K"),
+    (r"Kapoor 2019b", "https://ui.adsabs.harvard.edu/abs/2019JAHH...22..147K"),
+    (r"Kapoor 2021a", "https://ui.adsabs.harvard.edu/abs/2021JAHH...24..665K"),
+    (r"Kapoor 2021b", "https://ui.adsabs.harvard.edu/abs/2021JAHH...24..703K"),
+    (r"Kapoor 2022, pp?\. [\d-]+", "https://ui.adsabs.harvard.edu/abs/2022JAHH...25..518K"),
+    (r"(?:Ahom|Tungkhungia) Buranji \(.*", "https://ui.adsabs.harvard.edu/abs/2021JAHH...24..665K"),
+    (r"Gurzadyan 2012", "https://arxiv.org/abs/1207.3865"),
+    (r"Stone 2022, pp\. [\d-]+", "https://glorisunglobalnetwork.org/wp-content/uploads/2023/06/hualin5.1_stone.pdf"),
+    (r"Wade 2019", "https://repository.up.ac.za/handle/2263/76028"),
+    (r"World Tribune 2024", "https://www.worldtribune.org/2024/the-dawn-of-tatsunokuchi-part-1/"),
+]
 CITATIONS += [
+    (r"Marsden 1997", "https://doi.org/10.1023/A:1006268813208"),
+    # the comets of the 4th to 9th centuries, from the group at Sormano and Valencia
+    (r"Kinsman & Asher 2017", "https://arxiv.org/abs/1707.08246"),
+    (r"Kinsman & Asher 2020", "https://arxiv.org/abs/2002.00106"),
+    (r"Martínez-González 2026", "https://doi.org/10.3847/2515-5172/ae8791"),
+    (r"Lodders 2024", "https://www.hou.usra.edu/meetings/metsoc2024/pdf/6466.pdf"),
+    (r"Papyrus Hermitage 1115", "https://en.wikipedia.org/wiki/Tale_of_the_Shipwrecked_Sailor"),
+    (r"Jastrow & Clay 1920", "https://www.gutenberg.org/ebooks/11000"),
+    (r"Shanhaijing, Guo Pu commentary", "https://zh.wikisource.org/wiki/%E5%B1%B1%E6%B5%B7%E7%B6%93"),
+    (r"Pizzone 2020", "https://arxiv.org/abs/2005.07411"),
+    (r"Vogt & Crocco 2024", "https://doi.org/10.1002/asna.20240042"),
+    (r"Hasegawa 1999", "https://ui.adsabs.harvard.edu/abs/1999md98.conf..177H/abstract"),
+    (r"Chapman et al. 2015", "https://arxiv.org/abs/1508.06627"),
+    (r"Tamazawa et al. 2017", "https://arxiv.org/abs/1612.03283"),
+    (r"Stephenson et al. 2019", "https://arxiv.org/abs/1903.06806"),
+    (r"Cosmas of Prague.*", "https://www.dmgh.de/mgh_ss_rer_germ_n_s_2/index.htm"),
+    (r"Shiji 6", "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"),
+    (r"Shiji 40", "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7040"),
+    (r"Shiji 44", "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7044"),
+    (r"McConnell et al\. 2020", "https://doi.org/10.1073/pnas.2002722117"),
+    (r"Sigl et al\. 2022", "https://doi.org/10.5194/essd-14-3167-2022"),
+    (r"Patterson et al\. 2013", "https://arxiv.org/abs/1212.5836"),
+    (r"Kimeswenger et al\. 2021", "https://arxiv.org/abs/2110.03935"),
+    (r"Castro Segura et al\. 2021", "https://arxiv.org/abs/2008.07462"),
+    (r"Ahn 2005", "https://doi.org/10.5140/JASS.2005.22.3.293"),
+    (r"Zizhi tongjian 209", "https://zh.wikisource.org/wiki/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7209"),
+    (r"Nithard, Histories", "https://www.thelatinlibrary.com/nithardus.html"),
+    (r"Liber Pontificalis", "https://archive.org/details/duchesne01"),
+    (r"Sicoli et al\. 2023", "https://doi.org/10.4995/sccie.2023.666301"),
+    (r"Sicoli et al\. 2024", "https://riunet.upv.es/handle/10251/219898"),
+    (r"Martínez et al\. 2022", "https://riunet.upv.es/handle/10251/196927"),
+    (r"Martínez & Marco 2021", "http://hdl.handle.net/10234/194571"),
+    (r"Sicoli, Cesario & Gorelli 2022", "https://ui.adsabs.harvard.edu/abs/2022JAHH...25..213S"),
+    (r"Sicoli & Testa 2025", "https://ui.adsabs.harvard.edu/abs/2025JAHH...28..925S"),
+    (r"Hasegawa & Nakano 2001", "https://doi.org/10.1093/pasj/53.5.931"),
+    # Monumenta Germaniae Historica, Scriptores: scans of the folio volumes
+    (r"Annales Sanctae Columbae Senonensis", "https://archive.org/details/gri_33125006186502"),
+    (r"Fragmentum chronici Fontanellensis", "https://archive.org/details/gri_33125006186494"),
+    (r"Annales Einsidlenses", "https://archive.org/details/gri_33125006186577"),
+    (r"Annales Sancti Maximini Trevirensis", "https://archive.org/details/gri_33125006186585"),
+    (r"Lampert of Hersfeld, Annales", "https://archive.org/details/gri_33125006186593"),
+    (r"Bernold, Chronicon", "https://archive.org/details/gri_33125006186593"),
+    (r"Anselm of Gembloux, Chronica", "https://archive.org/details/gri_33125006186601"),
+    (r"Hugh of Flavigny, Chronicon", "https://archive.org/details/gri_33125006186627"),
+    (r"Historia Francorum Senonensis", "https://archive.org/details/gri_33125006186635"),
+    (r"Annales Pragenses", "https://archive.org/details/gri_33125006186635"),
+    (r"Annales Sancti Rudberti Salisburgenses", "https://archive.org/details/gri_33125006186635"),
+    (r"Annales Remenses et Colonienses", "https://archive.org/details/gri_33125006186718"),
+    (r"Annales Sancti Blasii", "https://archive.org/details/gri_33125006186726"),
+    (r"Annales Reicherspergenses", "https://archive.org/details/gri_33125006186726"),
+    (r"Annales Colonienses maximi", "https://archive.org/details/gri_33125006186726"),
+    (r"Baldwin of Ninove, Chronicon", "https://archive.org/details/gri_33125006186809"),
+    (r"JPL Horizons\b.*", HORIZONS),
+    (r"JPL Small-Body Database", "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"),
+    (r"our integration \(previous_visits\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/previous_visits.py"),
+    (r"Yeomans & Kiang 1981", "https://ui.adsabs.harvard.edu/abs/1981MNRAS.197..633Y"),
+    (r"Panyushkina et al\. 2024", "https://doi.org/10.1038/s43247-024-01618-x"),
+    (r"Hasegawa & Nakano 2003", "https://doi.org/10.1046/j.1365-8711.2003.07009.x"),
+    (r"Meyer et al\. 2020", "https://arxiv.org/abs/2012.15583"),
+    (r"Meyer & Kronk 2025", "https://ui.adsabs.harvard.edu/abs/2025JAHH...28...29M"),
+    (r"Cui et al\. 2025", "https://doi.org/10.1016/j.icarus.2024.116382"),
+    (r"Martínez-González 2026a", "https://doi.org/10.3847/2515-5172/ae8791"),
+    (r"Martínez-González 2026b", "https://doi.org/10.3847/2515-5172/ae914f"),
+    (r"Hasegawa & Nakano 1995", "https://doi.org/10.1093/pasj/47.5.699"),
+    (r"Miyake et al\. 2012", "https://doi.org/10.1038/nature11123"),
+    (r"Miyake et al\. 2013", "https://doi.org/10.1038/ncomms2783"),
     (r"Neuhäuser, Neuhäuser & Chapman 2021", "https://arxiv.org/abs/2012.06285"),
     (r"Neuhäuser & Neuhäuser 2021", "https://doi.org/10.1002/asna.202113872"),
     (r"Neuhäuser et al\. 2024", "https://arxiv.org/abs/2412.13756"),
@@ -1960,7 +2122,7 @@ CITATIONS += [
     (r"Hoffmann & Vogt 2020", "https://arxiv.org/abs/2007.01013"),
     (r"Schaefer 2023\b.*", "https://arxiv.org/abs/2308.13668"),
     (r"Schaefer 2010\b.*", "https://arxiv.org/abs/0912.4426"),
-    (r"Shipley 2025\b.*", "https://doi.org/10.1177/00218286251369500"),
+    (r"Shipley 2025\b.*", "https://figshare.com/articles/journal_contribution/29377373"),
     (r"Pei et al\. 2026\b.*", "https://arxiv.org/abs/2607.15245"),
     (r"Wollaston 1789\b.*", "https://archive.org/details/bim_eighteenth-century_a-specimen-of-a-general-_wollaston-francis_1789"),
 ]
@@ -2020,13 +2182,13 @@ def returns(events: list[dict], track: int, name: str, label: str, stops: list, 
         near = [i for i, e in enumerate(events) if loose(e, year, date)]
         names = "; ".join(f"“{events[i]['title']}” ({' and '.join(events[i]['cultures'])}, "
                           f"{yr(events[i]['year'])})" for i in near)
-        why, source = about(year, extra)
+        why, source, *verdict = about(year, extra)  # verdict: what the source says of the records near this return
         detail = f"{label} passed perihelion on {date} {yr(year)} ({cal}). {why} "
         detail += (f"Comet records close to that date that may be this return: {names}. The dotted lines join them."
-                   if near else "No comet record on this timeline is close enough to that date.")
+                   if near else verdict[0] if verdict and verdict[0] else "No comet record on this timeline is close enough to that date.")
         ghosts.append({"year": year, "when": date, "type": "comet", "cultures": [], "computed": True, "track": track,
                        "title": f"{label}, computed return", "detail": detail, "status": "computed",
-                       "source": source, "cites": [{"text": source, "url": HORIZONS}], "sky": []})
+                       "source": source, "cites": cite(source), "sky": []})
         pts.append({"ghost": len(ghosts) - 1, "date": f"{date} {yr(year)}", "loose": near})
     base = len(events)
     events.extend(ghosts)
@@ -2082,8 +2244,9 @@ def remnants(events: list[dict], first_track: int) -> list[dict]:
 
 def periodic(events: list[dict]) -> list[dict]:
     def halley_about(year, _):
-        return ("The date comes from JPL's orbit for the return of 240 BCE, integrated backward; no record before "
-                "240 BCE fixes the orbit, so it may be off by weeks.", "JPL Horizons, 1P record 90000001")
+        return ("Yeomans and Kiang computed the date from the later, observed returns; no record before 240 BCE is known "
+                "to be Halley's, and they allow an error of about a month. By our calculation it could have been seen "
+                f"by eye from latitude 34 N {HALLEY_SEEN[year]}.", "Yeomans & Kiang 1981")
 
     def about(code, label):
         def f(year, epoch):
@@ -2096,6 +2259,12 @@ def periodic(events: list[dict]) -> list[dict]:
 
     def titled(t):
         return lambda e, year, title: not e.get("computed") and abs(e["year"] - year) <= 1 and e["title"] == title
+
+    def linked(e, year, x):
+        return x[0] is not None and titled(x[0])(e, year, x[0])
+
+    def unlinked(e, year, date):  # the sources weigh the records near these returns: we add no ties of our own
+        return False
 
     halley = [(y, d, c, None) for y, d, c in HALLEY]
     return [
@@ -2113,9 +2282,14 @@ def periodic(events: list[dict]) -> list[dict]:
                 or (e["type"] == "meteor" and "Leonid" in e["title"] + e["detail"] and -1 <= e["year"] - year <= 2),
                 lambda y, x: about("55P", "Tempel–Tuttle")(y, x[1])),
         returns(events, 3, "12P/Pons-Brooks", "Comet Pons–Brooks",
-                [(y, d, None, (t, ep)) for y, d, ep, t in PONS_BROOKS],
-                lambda e, year, x: x[0] is not None and titled(x[0])(e, year, x[0]),
-                lambda e, year, date: near_date(e, year, date), lambda y, x: about("12P", "Pons–Brooks")(y, x[1])),
+                [(y, d, None, (t, note)) for y, d, t, note in PONS_BROOKS], linked, unlinked,
+                lambda y, x: ("Meyer and colleagues computed the date from positions between 1385 and 2020.", "Meyer et al. 2020", x[1])),
+        returns(events, 7, "153P/Ikeya-Zhang", "Comet Ikeya–Zhang",
+                [(y, d, None, (t, note)) for y, d, t, note in IKEYA_ZHANG], linked, unlinked,
+                lambda y, x: ("Hasegawa and Nakano computed the date from the visits of 877, 1661 and 2002; it may be off by two or "
+                              "three years.", "Hasegawa & Nakano 2003", x[1])),
+        returns(events, 7, "C/1743 X1", "the great comet of 1744",
+                [(y, d, None, (t, note)) for y, d, t, note in CHESEAUX], linked, unlinked, None),
     ]
 
 
@@ -2133,6 +2307,83 @@ def tcrb_projection() -> list[tuple[float, float]]:
         assert s <= TCRB_MAX, (k, s)
         out.append((t0 - k * mean, s))
     return sorted(out)
+
+
+# Three bursts of carbon-14 in dated tree rings, each put down to an extreme solar particle storm:
+# (year, first and last year, words for the date, note, source, records discussed with it).
+STORMS = [
+    (-664, -664, -663, "664 or 663 BCE",
+     "The three Assyrian reports of red glows that Hayakawa and colleagues read as possible aurorae fall within some "
+     "fifteen years of it; one of them, dated to 679-655 BCE, may be of the same years.",
+     "Panyushkina et al. 2024; Hayakawa et al. 2019", ["Red glow blazing high in the sky"]),
+    (774, 774, 775, "774 or 775 CE",
+     "Whether anyone saw its lights is argued: the signs of 772 and 773 in Syria are too early, and the red "
+     "cross in England has been read both as an aurora and as a halo.",
+     "Miyake et al. 2012; Usoskin et al. 2013; Neuhäuser & Neuhäuser 2015", ["A red cross in the sky after sunset"]),
+    (993, 992, 994, "992 to 994 CE",
+     "Red skies were reported from Saxony, Ireland and Korea between October 992 and January 993, and Hayakawa and "
+     "colleagues link them to the same active Sun.",
+     "Miyake et al. 2013; Hayakawa et al. 2017 (990s)",
+     ["Blood-red sky on St Stephen's night", "The whole sky red three times", "The gate of heaven opened"])]
+
+
+def storms(events: list[dict], track: int) -> list[dict]:
+    """Solar storms dated from carbon-14 in tree rings, tied to the aurora-like records discussed with them."""
+    out = []
+    for year, lo, hi, words, note, source, titles in STORMS:
+        near = [i for i, e in enumerate(events) if not e.get("computed") and e["title"] in titles and abs(e["year"] - year) <= 4]
+        assert len(near) == len(titles), (year, titles)
+        events.append({"year": year, "when": "", "type": "sky", "cultures": [], "computed": True, "track": track,
+                       "lo": lo, "hi": hi, "title": "Solar storm recorded in tree rings",
+                       "kicker": "Solar storm · dated from tree rings",
+                       "detail": f"Tree rings of {words} hold a sudden excess of carbon-14, put down to a burst of "
+                                 "particles from the Sun stronger than any measured directly. Such an outburst may come with aurorae "
+                                 f"far from the poles, but need not. {note} The dotted lines join the records discussed with it.",
+                       "status": "computed", "source": source, "cites": cite(source), "sky": []})
+        out.append({"name": f"storm {year}", "label": "the solar storm", "kind": "storm", "track": track,
+                    "pts": [{"i": len(events) - 1, "date": words, "loose": near}]})
+    return out
+
+
+# A record worth weighing against a computed visit: designation -> (year, title, what we make of it).
+VISIT_LEADS = {
+    "C/1969 Y1": (374, "Bushy star at Tianshi",
+                  "If the comet passed the Sun in the last days of October 374, it would have come out of the evening twilight about "
+                  "19 to 21 November in Tianshi, near magnitude 2.5: the place and day of the bushy star of 19 November 374. "
+                  "That is one position and one date, which a wrong comet would match by chance at least one time in seven, and we tried 55 "
+                  "comets, so it is a lead and not an identification."),
+    "C/1861 J1": (1500, "Broom star above Leibizhen",
+                  "Hasegawa and Nakano identify it with the comet of 1500, which passed the Sun about 20 April by their orbit.")}
+VISIT_NOTES = {
+    "C/1769 P1": "The Greek comets of 346 and 341 BCE fall in the range, but no text says enough of where they stood to test them.",
+    "C/1995 O1": "Marsden put it in 2215 BCE, after a close pass by Jupiter that may have changed the orbit; before it no "
+                 "date can be trusted."}
+
+
+def visits(events: list[dict], track: int) -> list[dict]:
+    """The previous visit of each great comet with a long period (data/visits.json, from
+    research/previous_visits.py), with a bar over its uncertainty."""
+    out = []
+    for v in json.loads((DATA / "visits.json").read_text(encoding="utf-8")):
+        hist = lambda t: math.floor(t) if t >= 1 else math.floor(t) - 1  # noqa: E731  (1 BCE is year 0 there)
+        year, lo, hi = hist(v["year"]), hist(v["year"] - v["sigma"]), hist(v["year"] + v["sigma"])
+        lead = VISIT_LEADS.get(v["designation"])
+        near = [i for i, e in enumerate(events) if lead and not e.get("computed") and (e["year"], e["title"]) == lead[:2]]
+        assert not lead or len(near) == 1, lead
+        short = re.sub(r" of \d{4}$", "", v["name"])
+        source = "JPL Small-Body Database; our integration (previous_visits.py)" + {"C/1861 J1": "; Hasegawa & Nakano 1995", "C/1995 O1": "; Marsden 1997"}.get(v["designation"], "")
+        detail = (f"Before {v['seen']}, {short} ({v['designation']}) last came by in about {yr(year)}, give or take {v['sigma']:.0f} years (one standard "
+                  f"deviation; the bar spans it). We integrated its orbit backward with the pull of the planets. The spread "
+                  f"{'combines the error of the orbit with' if v['formal'] else 'rests on'} an allowance of ours for "
+                  f"{'the push of the comet' + chr(39) + 's own jets' if v['formal'] else 'an old orbit and the push of the comet' + chr(39) + 's own jets'}. ")
+        detail += (lead[2] + " The dotted line joins them." if lead else
+                   VISIT_NOTES.get(v["designation"], "With so wide a range, no record can be tied to it by date alone."))
+        events.append({"year": year, "when": "", "type": "comet", "cultures": [], "computed": True, "track": track,
+                       "lo": lo, "hi": hi, "title": f"Previous visit of {v['name']}", "kicker": "Long-period comet · computed from its orbit",
+                       "detail": detail, "status": "computed", "source": source, "cites": cite(source), "sky": []})
+        out.append({"name": v["designation"], "label": v["name"], "kind": "visit", "track": track,
+                    "pts": [{"i": len(events) - 1, "date": f"about {yr(year)} ± {v['sigma']:.0f} yr", "loose": near}]})
+    return out
 
 
 def recurrent(events: list[dict], track: int) -> list[dict]:
@@ -2292,23 +2543,25 @@ def sky(e: dict) -> list[dict]:
 REF_URLS = {x["short"]: x["url"] for r in json.loads((DATA / "remnants.json").read_text(encoding="utf-8")) for x in r["refs"]}
 
 
+# Compiled once: there are more patterns than re's own cache holds.
+PATTERNS = [(re.compile(pat), tmpl) for pat, tmpl in CITATIONS]
+
+
+@functools.cache
+def citation_url(part: str) -> str:
+    """The link for one citation: a remnant paper's, or the first pattern in CITATIONS that fits all of it."""
+    if part in REF_URLS:
+        return REF_URLS[part]
+    for pat, tmpl in PATTERNS:
+        if m := pat.fullmatch(part):
+            return tmpl.format(**{k: int(v) if v.isdigit() else v for k, v in m.groupdict().items()})
+    print(f"no link for citation: {part}")
+    return ""
+
+
 def cite(source: str) -> list[dict]:
     """Split a source field on ';' and attach a link to each citation."""
-    out = []
-    for part in (x.strip() for x in source.split(";") if x.strip()):
-        url = REF_URLS.get(part, "")
-        if url:
-            out.append({"text": part, "url": url})
-            continue
-        for pat, tmpl in CITATIONS:
-            m = re.fullmatch(pat, part)
-            if m:
-                url = tmpl.format(**{k: int(v) if v.isdigit() else v for k, v in m.groupdict().items()})
-                break
-        else:
-            print(f"no link for citation: {part}")
-        out.append({"text": part, "url": url})
-    return out
+    return [{"text": part, "url": citation_url(part)} for x in source.split(";") if (part := x.strip())]
 
 
 SITE = "https://guillochon.github.io/guest-stars/"
@@ -2325,19 +2578,19 @@ OCEANIA = [c for c, g in LANE.items() if g == "oceania"]
 def region(culture: str) -> str:
     return LANE_KEY.get(LANE.get(culture), "americas")
 TYPE_LABEL = {"comet": "Comet", "nova": "Guest star (nova candidate)", "supernova": "Supernova",
-              "meteor": "Meteor or fireball", "sky": "Sky glow or dimming", "planet": "Planet by day",
+              "meteor": "Meteor or fireball", "sky": "Sky glow or dimming", "planet": "Planet by day or planets together",
               "uncertain": "Comet or nova, unclear"}
 CSV_FIELDS = ["year", "year_label", "date", "type", "type_label", "event", "common_name", "recorded_in", "regions",
               "trust", "description", "sources", "source_urls", "sources_markdown"]
-LD = {"@context": "https://schema.org", "@type": "Dataset", "name": "Guest stars: annals of the sky, 687 BCE to 1900",
+LD = {"@context": "https://schema.org", "@type": "Dataset", "name": "Guest stars: annals of the sky, from antiquity to 1900",
       "description": "Comets, guest stars (novae and supernovae), meteors and fireballs, aurorae and other sky events "
                      "recorded in the histories, catalogs and oral traditions of Asia, the Near East, India, Africa, "
                      "Europe, the Americas and Oceania, with a citation and a link for every source.",
-      "url": SITE, "temporalCoverage": "-0687/1900", "creator": {"@type": "Person", "name": "James Guillochon"},
+      "url": SITE, "temporalCoverage": "-2164/1900", "creator": {"@type": "Person", "name": "James Guillochon"},
       "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": SITE + "guest-stars.csv"}]}
 LLMS = f"""# Guest stars
 
-> A timeline of comets, guest stars, meteors, aurorae and other sky events recorded between 687 BCE and 1900 in the
+> A timeline of comets, guest stars, meteors, aurorae and other sky events recorded from antiquity to 1900 in the
 > histories, catalogs and oral traditions of Asia, the Near East, India, Africa, Europe, the Americas and Oceania.
 
 The data, one row per recorded event, with every source cited and linked:
@@ -2348,7 +2601,7 @@ Columns:
 - year: integer year; negative is BCE (-687 is 687 BCE; there is no year 0).
 - year_label: the year as read, e.g. "687 BCE" or "1054 CE".
 - date: month and day or season when known (Julian before 1582, Gregorian after), else empty.
-- type: comet, nova, supernova, meteor, sky (aurora, red or dark sky), planet (seen by day), or uncertain.
+- type: comet, nova, supernova, meteor, sky (aurora, red or dark sky), planet (seen by day, or all five gathered), or uncertain.
 - type_label: the type in words.
 - event: a short title. common_name: the modern name, if any (e.g. Halley's comet, SN 1054).
 - recorded_in: the cultures that recorded it, separated by "; ".
@@ -2358,8 +2611,9 @@ Columns:
 - sources: the citations, separated by "; ". source_urls: one URL per citation, in the same order, separated by
   " ; ". sources_markdown: the same pairs as Markdown links.
 
-Notes: a record seen in several cultures is one row. Computed returns of periodic comets, shown on the page,
-are not in the CSV. Counts follow what survives and what has been read, not how often the sky changed.
+Notes: the first row with a firm date is 687 BCE; earlier ones are legends, omens told later or undated finds, with a
+nominal year explained in the description. A record seen in several cultures is one row. Events computed from orbits, remnants and tree
+rings, shown on the page, are not in the CSV. Counts follow what survives and what has been read, not how often the sky changed.
 """
 
 
@@ -2417,6 +2671,8 @@ def build() -> Path:
     arcs = periodic(events)
     arcs += remnants(events, 4)
     arcs += recurrent(events, 6)
+    arcs += visits(events, 7)
+    arcs += storms(events, 7)
     # Common names: those in data/names.csv, and the periodic comet of each recorded return.
     with (DATA / "names.csv").open(encoding="utf-8") as f:
         names = {(int(r["year"]), r["when"], r["title"]): r["name"] for r in csv.DictReader(f)}

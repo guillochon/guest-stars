@@ -1,0 +1,90 @@
+[
+ {
+  "designation": "C/2020 F3",
+  "name": "Comet NEOWISE of 2020",
+  "seen": 2020,
+  "year": -2456.9,
+  "sigma": 36.8,
+  "formal": true
+ },
+ {
+  "designation": "C/1995 O1",
+  "name": "Comet Hale–Bopp of 1997",
+  "seen": 1997,
+  "year": -2259.2,
+  "sigma": 33.5,
+  "formal": true
+ },
+ {
+  "designation": "C/1811 F1",
+  "name": "the great comet of 1811",
+  "seen": 1811,
+  "year": -930.0,
+  "sigma": 43.4,
+  "formal": false
+ },
+ {
+  "designation": "C/2004 F4",
+  "name": "Comet Bradfield of 2004",
+  "seen": 2004,
+  "year": -697.8,
+  "sigma": 22.3,
+  "formal": true
+ },
+ {
+  "designation": "C/1881 K1",
+  "name": "the great comet of 1881",
+  "seen": 1881,
+  "year": -566.5,
+  "sigma": 19.4,
+  "formal": true
+ },
+ {
+  "designation": "C/1769 P1",
+  "name": "Messier's comet of 1769",
+  "seen": 1769,
+  "year": -336.1,
+  "sigma": 27.9,
+  "formal": false
+ },
+ {
+  "designation": "C/1858 L1",
+  "name": "Donati's comet of 1858",
+  "seen": 1858,
+  "year": -107.1,
+  "sigma": 24.9,
+  "formal": false
+ },
+ {
+  "designation": "C/1807 R1",
+  "name": "the great comet of 1807",
+  "seen": 1807,
+  "year": 146.6,
+  "sigma": 18.8,
+  "formal": false
+ },
+ {
+  "designation": "C/1969 Y1",
+  "name": "Comet Bennett of 1970",
+  "seen": 1970,
+  "year": 373.1,
+  "sigma": 6.9,
+  "formal": true
+ },
+ {
+  "designation": "C/2025 A6",
+  "name": "Comet Lemmon of 2025",
+  "seen": 2025,
+  "year": 690.1,
+  "sigma": 5.0,
+  "formal": true
+ },
+ {
+  "designation": "C/1861 J1",
+  "name": "the great comet of 1861",
+  "seen": 1861,
+  "year": 1499.3,
+  "sigma": 1.5,
+  "formal": false
+ }
+]

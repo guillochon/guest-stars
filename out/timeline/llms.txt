@@ -1,6 +1,6 @@
 # Guest stars
 
-> A timeline of comets, guest stars, meteors, aurorae and other sky events recorded between 687 BCE and 1900 in the
+> A timeline of comets, guest stars, meteors, aurorae and other sky events recorded from antiquity to 1900 in the
 > histories, catalogs and oral traditions of Asia, the Near East, India, Africa, Europe, the Americas and Oceania.
 
 The data, one row per recorded event, with every source cited and linked:
@@ -11,7 +11,7 @@ Columns:
 - year: integer year; negative is BCE (-687 is 687 BCE; there is no year 0).
 - year_label: the year as read, e.g. "687 BCE" or "1054 CE".
 - date: month and day or season when known (Julian before 1582, Gregorian after), else empty.
-- type: comet, nova, supernova, meteor, sky (aurora, red or dark sky), planet (seen by day), or uncertain.
+- type: comet, nova, supernova, meteor, sky (aurora, red or dark sky), planet (seen by day, or all five gathered), or uncertain.
 - type_label: the type in words.
 - event: a short title. common_name: the modern name, if any (e.g. Halley's comet, SN 1054).
 - recorded_in: the cultures that recorded it, separated by "; ".
@@ -21,5 +21,6 @@ Columns:
 - sources: the citations, separated by "; ". source_urls: one URL per citation, in the same order, separated by
   " ; ". sources_markdown: the same pairs as Markdown links.
 
-Notes: a record seen in several cultures is one row. Computed returns of periodic comets, shown on the page,
-are not in the CSV. Counts follow what survives and what has been read, not how often the sky changed.
+Notes: the first row with a firm date is 687 BCE; earlier ones are legends, omens told later or undated finds, with a
+nominal year explained in the description. A record seen in several cultures is one row. Events computed from orbits, remnants and tree
+rings, shown on the page, are not in the CSV. Counts follow what survives and what has been read, not how often the sky changed.
