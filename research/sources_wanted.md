@@ -12,7 +12,8 @@ out here, take its row out there too (`tests/test_site.py` checks).
 ## Free in a normal browser (our scripts were stopped by bot checks)
 
 - **Fritz 1873**, *Verzeichniss beobachteter Polarlichter*: the old European aurora catalog, in full view on Google Books. Read to 1716
-  (pp. 14-27); the entries from 1717 on are unread. https://books.google.com/books?id=vD8D_NC3i8QC
+  (pp. 14-27). Angot (1897) reprints the later entries for Europe below 55 degrees north, and we have those; from 1717 on, the
+  entries for the north, America and the sea, and the sources Fritz names for each night, are unread. https://books.google.com/books?id=vD8D_NC3i8QC
 - **Britton 1937**, *A Meteorological Chronology to A.D. 1450*, Geophysical Memoirs 70: possibly in the Met Office
   Digital Library, https://digital.nmla.metoffice.gov.uk (its front page opens for us; the search asks for a browser check)
 - **Sauter 2018**, *All the heavens just and true* (thesis, University of Southern Queensland): sky records in Georgian

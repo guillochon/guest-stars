@@ -112,7 +112,7 @@ a record misdated by our year mapping, or a passage of rhetoric.
 One lead stands: the comet of 210 BCE; see `LEADS.md`. The Assyrian,
 Babylonian and Roman branches gave no new event.
 
-`data/timeline.csv` holds about 4,600 events up to 1900, firmly dated from 687 BCE, and
+`data/timeline.csv` holds about 4,800 events up to 1900, firmly dated from 687 BCE, and
 `out/timeline/index.html` draws them as the page "Guest stars". The 216 events
 before 186 CE were checked one by one (Han treatises, Yau's aurorae, the Greek
 and Latin records in `research/greco_roman.md`, and Ho 1962, Hasegawa 1980,
@@ -139,7 +139,11 @@ one row per catalog entry:
   and `research/solar_cycles_bce.py` and `research/solar_cycles_medieval.py` test
   the records against the 11-year cycle in tree rings;
 - medieval European meteors: Martínez Usó & Marco Castillo (2017), who correct
-  Dall'Olmo's dates.
+  Dall'Olmo's dates;
+- meteorite falls and fireballs of 1719-1899: Bigot de Morogues (1812), Kirkwood (1867), Phipson (1867),
+  Flight (1887) and Farrington (1915), a selection of falls with a good account;
+- aurorae of 1720-1882 over Europe: Angot (1897), only nights seen very widely or far south, dated from the page images;
+  `research/rio_aurorae.py` compares his list with the aurorae noted at Rio de Janeiro.
 
 LEADS.md lists the catalog errors corrected along the way. `FINDINGS.md` tracks the results that are our own:
 records we linked to one another, dates we corrected, and tests we ran.
