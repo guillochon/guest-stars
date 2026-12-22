@@ -20,6 +20,12 @@ out here, take its row out there too (`tests/test_site.py` checks).
 - **Meteoritical Bulletin Database** write-ups: days and circumstances of 14 Japanese falls that rest on a fan-made list
   (inseki-japan.blogspot.com). Years and masses agree with the Society's own table.
   https://www.lpi.usra.edu/meteor/metbull.php
+- **Failler 1980** and **Failler 1981**, "Chronologie et composition dans l'Histoire de Georges Pachymère", *Revue des études byzantines*
+  38 and 39, free on Persée: for the comets of his history. https://www.persee.fr/doc/rebyz_0766-5598_1981_num_39_1_2121
+- **van der Sluijs & Hayakawa 2023**, "A candidate auroral report in the Bamboo Annals", Adv. Space Res.: read only in abstract; the
+  accepted manuscript is free. https://www.sciencedirect.com/science/article/am/pii/S0273117722000229
+- **Hayakawa et al. 2021**, "Three case reports on the cometary plasma tail in the historical documents", J. Space Weather Space
+  Clim. 11, 21 (760, 837, 1577): open access; read only in abstract. https://doi.org/10.1051/swsc/2020045
 
 ## Paywalled articles (institutional login)
 
@@ -39,6 +45,16 @@ out here, take its row out there too (`tests/test_site.py` checks).
 - **Shylaja 2026**, "Astrolabes as records of previous eruptions of the recurrent nova T Coronae Borealis", JApA 47,
   39: star dials that may show T CrB in eruption before 1641 and in the 18th century, near the projected eruptions
   of about 1625 and 1706. https://doi.org/10.1007/s12036-026-10162-3
+- **Park et al. 2022**, "A list of guest-star records in Korean history and their possible counterparts", Astronomische Nachrichten
+  343, e20017: to check our Korean guest stars. https://doi.org/10.1002/asna.20220017
+- **Park et al. 2024**, "What is the unknown 'star' or '~star' recorded in Korean historical books?", Astronomische Nachrichten 345:
+  the same. https://doi.org/10.1002/asna.20240068
+- **Silverman 2005**, "The earliest recorded aurora in North America since European colonization", JASTP 67, 749: we read its sources
+  of 1611, 1662, 1719 and 1735-36, but it has more reports of 1719; read only in abstract. https://doi.org/10.1016/j.jastp.2005.01.002
+- **Yershova 2001**, "Comets and meteors in the beliefs of ancient mayas", Astronomical and Astrophysical Transactions 20, 1017.
+  https://doi.org/10.1080/10556790108221607
+- **McMurry et al. 2007**, "Fire scars reveal source of New England's 1780 Dark Day", International Journal of Wildland Fire 16, 266:
+  read only in abstract. https://doi.org/10.1071/WF05095
 - **Hattori et al. 2021**, PASJ 73, 1367: the 1788 aurora at Mizuhara. https://doi.org/10.1093/pasj/psab079
 
 - **Grekyan**, "Evidence of celestial phenomena in Urartian cuneiform texts?", Aramazd 13(1): a possible comet, which would be
@@ -46,18 +62,8 @@ out here, take its row out there too (`tests/test_site.py` checks).
   https://archaeopresspublishing.com/ojs/index.php/aramazd/article/view/952
 - **Cui et al. 2025**, Icarus 429, 116382: the case for 322P/SOHO as the comet of 254; read only in abstract.
   https://doi.org/10.1016/j.icarus.2024.116382
-- **van der Sluijs & Hayakawa 2023**, Adv. Space Res.: early Chinese candidate aurorae; read only in abstract.
-  https://doi.org/10.1016/j.asr.2022.01.010
-- **Iyengar 2006**, "On some comet observations in ancient India", Journal of the Geological Society of India 67, 289-294:
-  Parashara's 26 comets in full. https://doi.org/10.17491/jgsi/2006/670302
 - **Shiba 2024**, "Geminid meteors in ancient Chinese records", WGN 52, 42-45: Geminids from the 11th to the 15th century; read
   only in abstract. https://ui.adsabs.harvard.edu/abs/2024JIMO...52...42S
-- **Hayakawa et al. 2021**, "Three case reports on the cometary plasma tail in the historical documents", J. Space Weather Space
-  Clim. 11, 21 (760, 837, 1577), and "Graphical evidence for the solar coronal structure during the Maunder minimum", same volume, 1
-  (1706, 1715): both open access, but the site refuses our reader; read only in abstract. https://doi.org/10.1051/swsc/2020045 and
-  https://doi.org/10.1051/swsc/2020035
-- **Hayakawa et al. 2024**, on Matthew Paris's drawings of the eclipse of 1230, MNRAS 530, 3150: read only in abstract.
-  https://doi.org/10.1093/mnras/stad3874
 - **Martínez Usó & Marco Castillo 2022**, "A possible reference to the solar corona in a contemporary report of the AD1239 eclipse",
   JHA 53, 415: read only in abstract; the wording of the report is wanted. https://doi.org/10.1177/00218286221125189
 - **Stephenson et al. 2023**, "Investigation of Shang Dynasty Oracle Bones and Eclipses": read only in abstract.
@@ -91,6 +97,13 @@ out here, take its row out there too (`tests/test_site.py` checks).
   Townsend 2010, *Here in This Year* (Stanford; only the introduction is free); Tena 2012, *Tres crónicas
   mexicanas*; Sepúlveda y Herrera 1995, *Anales mexicanos*; Zapata y Mendoza 1995, *Historia cronológica de
   Tlaxcala*; Quiñones Keber 1995, *Codex Telleriano-Remensis* (her commentary; the codex scans are in papers/processed/).
+- **Arzáns 1965**, *Historia de la villa imperial de Potosí* (Hanke & Mendoza eds., Brown University): the lights seen at Potosí on 20 April 1744
+  would test finding 98.
+- **Esquivel y Navia 1980**, *Noticias cronológicas de la gran ciudad del Cuzco* (Lima): the critical edition of the annals that we read in
+  the print of 1901.
+- **Mugaburu**, *Diario de Lima, 1640-1694* (in English as *Chronicle of Colonial Lima*, 1975): comets at Lima.
+- **Guijo**, *Diario, 1648-1664*, and **Robles**, *Diario de sucesos notables, 1665-1703*: comets at Mexico City.
+- **Henry 1928**, *Ancient Tahiti* (Bishop Museum Bulletin 48): sky lore of the Society Islands.
 - **Raczka 1979**, *Winter count: A history of the Blackfoot people*, for the Bull Plume count.
 
 ## archive.org, print-disability access only
@@ -127,9 +140,6 @@ out here, take its row out there too (`tests/test_site.py` checks).
 
 - **Stephenson & Willis 2008**, "Vapours like fire light" are Korean aurorae, *Astronomy & Geophysics* 49, 3.34 (doi 10.1111/j.1468-4004.2008.49334.x): the
   published case against finding 72.
-- **Martínez Usó & Marco 2019** (doi 10.1177/0021828619845950): read only in abstract.
-- **Church 2020**, *Notes & Queries* 67, 315-323 (doi 10.1093/notesj/gjaa072).
-- **Failler 1980** and **Failler 1981**, the chronology of Pachymeres, *Revue des études byzantines* 38 and 39: for the comets of his history.
 - **van Dieten 1975** (ed.), *Nicetae Choniatae Historia*, and **Magoulias 1984**, the English translation: only their notes on the omens at the revolt of Branas (finding 75).
 
 ## Regions still thin: India, Oceania, Africa, the Caucasus, Southeast Asia, the Maya
@@ -146,7 +156,8 @@ Sources for regions with few or no records, from a search on 2026-12-21.
 - **Giorgobiani & Ramishvili 2002**, "Comets in ancient Georgian sources", and **Giorgobiani 1986** on a Georgian
   inscription at Lykhni tied to Halley's comet. The first is in the proceedings of the conference *Nasiraddin Tusi and
   Modern Astronomy* (Shamakhy, 2001), 57-65; the second in Istoriko-astronomicheskie issledovaniya 18, 61-64. They are the way into the *Kartlis Tskhovreba*.
-- **Green & Orchiston 2004**, on Mahutonga as a possible Māori record of a supernova. We use it only as Hamacher
+- **Green & Orchiston 2004**, "In search of Mahutonga: a possible supernova recorded in Maori astronomical traditions?",
+  Archaeoastronomy 18, 110. We use it only as Hamacher
   reports it; Wade (2019, open) quotes some of the same sources.
 - **Mousavi 2000**, "Science and superstition under Akbar and Jahangir", in Habib (ed.), *Akbar and His India*
   (Oxford): the Mughal sky records together.

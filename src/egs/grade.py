@@ -26,7 +26,8 @@ for lane, cs in {
     "near": ["Assyria", "Babylonia", "Hittites", "Judah", "Islamic world", "Syria", "Armenia", "Persia", "Egypt", "India", "West Africa"],
     "china": ["China", "Vietnam", "Burma"], "korea": ["Korea"], "japan": ["Japan", "Ryukyu"],
     "west": ["Greece", "Rome", "Judea", "Byzantium", "Europe", "Ireland", "England", "Francia", "Rus"],
-    "oceania": ["Aboriginal Australia", "Boorong", "Ngarrindjeri", "Bindal", "Māori"],
+    "oceania": ["Aboriginal Australia", "Boorong", "Ngarrindjeri", "Bindal", "Whadjuk", "Dieri", "Aboriginal Tasmania",
+                "Society Islands", "Māori"],
 }.items():
     for c in cs:
         LANE[c] = lane

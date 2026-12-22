@@ -583,7 +583,7 @@ Vanden Broecke 2006) not read.*
 - **Evidence.** Venus and Jupiter stood 0.56° apart in the evening sky of 24 December 1167, 3.0° on the 27th and 6.8° on the 31st. No other Christmas Eve from 1100 to 1200 fits.
 - **Use.** The next sentence in Robert is the birth of King John, whose year (1166 or 1167) is debated. The stars fix the year of the first sentence only.
 - **Also.** Pingré gave these stars "under 1167 or a later year", and Hasegawa's comet no. 651 (December 1171) seems to rest on them.
-- **Could be wrong.** Church (2020) on John's birth is unread and may mention the stars.
+- **John's birth.** Church (2020) puts it at Christmas 1166-67, from the travels of Queen Eleanor, and does not mention the stars. So Robert's two sentences seem to belong to different years.
 - **Register and code.** 1167 Dec 24; 1171 Dec; `research/ephemeris.py`.
 
 ### 52. Martin of Troppau's star that entered the Moon, tied to the supernova of 1054, is Venus on 17 February 1086
@@ -675,6 +675,34 @@ Vanden Broecke 2006) not read.*
   Xiyin died on 3 November 1140. The story puts the second star in the 9th month, or in the 7th; in the 9th month Kang was lost in the Sun's glare for most of 1139 and 1140. So it is no proof that the star lasted from March.
 - **A caution.** Mars crossed the lodge Lou in June and July 1138, about 11° south of its stars. Astronomers knew Mars, but a report passed on by laymen might not.
 - **Register and code.** 1138 Jun-Jul and 1139 Mar 23; `research/auspicious_stars.py`.
+
+### 98. The "northern lights" of Cuzco in 1683, 1720 and 1744 were probably not auroras
+*Likely. Checked 2026-12-21. Not found in SciX*
+- **Text.** The Anales del Cuzco tell of sparks and pillars of fire on 31 March 1683, plumes on 26 July 1720 and flames on 20 and 24 April 1744, and call them all *auroras boreales*.
+- **The dates hold.** Every weekday that the text names fits, once 1720 is read as the 26th (another passage has the 16th). On 20 April 1744 the Moon, said to be near the zenith, stood 54° up.
+- **Claim.** Cuzco lies near the magnetic equator, where even the greatest storms rarely reach, and 1683 falls in the Maunder Minimum. The text itself has lightning in 1744. Distant storms over the Andes and the Amazon fit better.
+- **Could be wrong.** A letter from Potosí, 600 km away, reported the same lights on 20 April 1744. One storm is not easily seen from both.
+- **Register and code.** 1683 Mar 31; 1720 Jul 26; 1744 Apr 20; `research/oceania_americas.py`.
+
+### 99. The white comet of August 1700 at Cuzco may be the zodiacal light
+*Suggestive. Checked 2026-12-21. Not found in SciX*
+- **Text.** A white comet in the northwest, from the horizon to the zenith, for fifteen nights after 2 August 1700, from six in the evening until after midnight.
+- **Claim.** We know of no comet that month. At seven the zodiac stood steeply in the west at Cuzco, 43° high at 60° from the Sun, and the Moon was gone from the evening sky for about two weeks around new Moon on 14 August.
+- **Could be wrong.** The zodiacal light sets well before midnight, comes back every year, and stood nearer west than northwest. A comet missed elsewhere is possible.
+- **Register and code.** 1700 Aug; `research/oceania_americas.py`.
+
+### 100. Cuzco may have watched the great comet of 1744 longer than Europe did
+*Suggestive. Checked 2026-12-21. We have not checked the last dates in Kronk*
+- **Text.** A reddish comet in the south before dawn, from three or four until near five, for over fifteen days, "from the beginning of April or the end of May".
+- **Claim.** By our rough orbit C/1743 X1 rose in the southeast 1.0 hour before the Sun on 1 April, 1.7 hours on 1 May and 3.0 hours on 30 May.
+- **Could be wrong.** The hours fit May, but by then it should have been near magnitude 4 or 5, faint for a sight that alarmed a city.
+- **Register and code.** 1744 Feb; `research/oceania_americas.py`.
+
+### 101. Smaller dates from the Americas
+*Likely. Checked 2026-12-21. Not searched*
+- The comet at Cuzco "on Sunday 2 March 1668" was seen on Sunday 4 March; the 2nd was a Friday.
+- The white comet of "Sunday 16 February 1702" was seen on Sunday the 19th, and is the great comet of that month.
+- The two comets that the Anales put under 1617, from Diego de Mendoza's chronicle of Charcas, are probably those of November and December 1618.
 
 ## Texts: copies, readings and translations
 
