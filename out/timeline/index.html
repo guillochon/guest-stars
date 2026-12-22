@@ -268,12 +268,14 @@ details.centtable tbody tr:hover td { background: none; }
    probe is an unseen table whose rows decide the column widths (see drawRows). */
 #tablewrap tbody.pad td { padding: 0; border: 0; }
 .probe { position: absolute; height: 0; overflow: hidden; visibility: hidden; contain: strict; }
-.vbar { flex: none; width: 24px; position: relative; border-left: 3px double var(--ink); cursor: pointer; touch-action: none;
+.vbar { flex: none; width: 24px; position: relative; border-left: 3px double var(--ink); cursor: pointer; touch-action: none; user-select: none; -webkit-user-select: none;
   background: repeating-linear-gradient(0deg, transparent 0 9px, color-mix(in srgb, var(--rule) 55%, transparent) 9px 10px), var(--paper); }
 .vbar[hidden] { display: none; }
 .vbar .thumb { position: absolute; left: 4px; right: 4px; top: 0; min-height: 40px; border-radius: 9px; cursor: grab;
   background-color: var(--accent); background-image: repeating-linear-gradient(0deg, transparent 0 4px, color-mix(in srgb, var(--panel) 38%, transparent) 4px 5px);
   box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink) 35%, transparent); }
+/* The grab area: the whole width of the channel, past the rounded corners and the outline. */
+.vbar .thumb::before { content: ""; position: absolute; inset: -3px -4px -3px -7px; }
 .vbar:hover .thumb { background-color: color-mix(in srgb, var(--accent) 80%, var(--ink)); }
 .vbar.drag .thumb { background-color: var(--lead); cursor: grabbing; }
 th button { font: inherit; letter-spacing: inherit; color: inherit; background: none; border: 0; border-bottom: 1px solid transparent; padding: 1px 0; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
@@ -1025,6 +1027,7 @@ drawRows();
   thumb.addEventListener("pointermove", ev => { if (grab) wrap.scrollTop = grab.top + toScroll(ev.clientY - grab.y); });
   const drop = () => { grab = null; bar.classList.remove("drag"); };
   thumb.addEventListener("pointerup", drop); thumb.addEventListener("pointercancel", drop);
+  bar.addEventListener("mousedown", ev => ev.preventDefault());  // no text selection from a press on the bar
   bar.addEventListener("pointerdown", ev => { const r = thumb.getBoundingClientRect();
     wrap.scrollBy({top: (ev.clientY < r.top ? -1 : 1) * wrap.clientHeight * .9, behavior: "smooth"}); });
   wrap.addEventListener("scroll", place, {passive: true});
