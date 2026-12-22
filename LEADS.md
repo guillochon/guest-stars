@@ -543,3 +543,11 @@ the 1400s or 1500s that is about lightning; falls of dust, ash and slime. He dat
 **Displays with no text found:** 1188 Dec 20, 1195 Sep 10 and 1387 Oct 14 in England are known from lists only. Coggeshall,
 Gervase, Diceto, Howden vol. 3, Newburgh, Torigni, the Melrose chronicle, the annals of Luard vols. 1, 2 and 4, Knighton and
 the Polychronicon continuation do not seem to have them (searched by word in scanned text, so a misread word could hide one).
+
+## Checked with computed positions (2026-12-21)
+
+- **1377, al-Maqrizi's comet (18-22 Jumada I AH 779).** Not Halley's comet a year late: on the same days of AH 780 (12-16 September 1378) it was still at about magnitude 6.
+- **1131, Goryeosa: Venus by day for over 100 days, entered at 26 June.** It works only if 26 June is the end: Venus was 39 to 45 degrees from the Sun from March to May, and passed the Sun on about 8 July.
+- **Goryeosa, Venus by day 1123 Jul, 1199 Aug, 1201 Mar and Aug, 1382 Jun.** Venus stood only 7 to 18 degrees from the Sun. A lost month heading would explain it, but Venus is well placed most of the time, so no new date can be proved.
+- **1155 May 5, Admont.** The "comet" may be Venus, the evening star at -4.6 and 43 degrees from the Sun; the text does not say.
+- **1386 Sep 27, Flanders.** Moved to 1385 after Meyer et al. (2020).

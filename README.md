@@ -131,6 +131,11 @@ one row per catalog entry:
   `research/hven_aurorae.py` tests the aurora nights of Tycho Brahe's weather diary,
   `research/comet_1585.py` places the comet of 1585 on the night his student first saw it,
   `research/planets_named.py` finds the planets behind the "new star" of 1136 at Prague,
+  `research/day_stars.py` does the same for unnamed stars seen by day,
+  `research/ephemeris.py` checks every planet position in `FINDINGS.md` with the Swiss Ephemeris,
+  `research/fire_vapors.py` tests whether the "vapors like fire" of the Joseon annals were spring fires,
+  `research/fire_vapors_dry.py` whether dry days came before them,
+  `research/periodic_comets.py` takes four periodic comets back to 100 CE and compares them with the register,
   and `research/solar_cycles_bce.py` and `research/solar_cycles_medieval.py` test
   the records against the 11-year cycle in tree rings;
 - medieval European meteors: Martínez Usó & Marco Castillo (2017), who correct

@@ -123,6 +123,15 @@ out here, take its row out there too (`tests/test_site.py` checks).
   bsb10251825–29).
 - Unpublished Babylonian diary fragments in the British Museum.
 
+## Needed to test our own findings (2026-12-21)
+
+- **Stephenson & Willis 2008**, "Vapours like fire light" are Korean aurorae, *Astronomy & Geophysics* 49, 3.34 (doi 10.1111/j.1468-4004.2008.49334.x): the
+  published case against finding 72.
+- **Martínez Usó & Marco 2019** (doi 10.1177/0021828619845950): read only in abstract.
+- **Church 2020**, *Notes & Queries* 67, 315-323 (doi 10.1093/notesj/gjaa072).
+- **Failler 1980** and **Failler 1981**, the chronology of Pachymeres, *Revue des études byzantines* 38 and 39: for the comets of his history.
+- **van Dieten 1975** (ed.), *Nicetae Choniatae Historia*, and **Magoulias 1984**, the English translation: only their notes on the omens at the revolt of Branas (finding 75).
+
 ## Regions still thin: India, Oceania, Africa, the Caucasus, Southeast Asia, the Maya
 
 Sources for regions with few or no records, from a search on 2026-12-21.

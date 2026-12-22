@@ -1760,6 +1760,8 @@ CITATIONS: list[tuple[str, str]] = [
     ('Nuremberg Chronicle', 'https://archive.org/details/LiberChronicarum'),  # 1: Schedel, Liber chronicarum (1493)
     ('Pachymeres, History', 'https://archive.org/details/bub_gb_0-YPAAAAQAAJ'),  # 1: Bekker, Pachymeres (Bonn 1835)
     ('Petrarch', 'https://en.wikipedia.org/wiki/Petrarch'),  # 4: Wikipedia on Petrarch; work not named
+    ('Imaeda & Kiang 1980', 'https://adsabs.harvard.edu/full/1980JHA....11...77I'),  # 1: ADS scan
+    ('Stephenson & Yau 1986', 'https://adsabs.harvard.edu/full/1986QJRAS..27..559S'),  # 1: ADS scan
     ('Pingré 1783', 'https://archive.org/details/comtographieou01ping'),  # 1: Pingré, Cométographie vol. 1
     ('Pingré 1783, p\\. (?P<p>\\d+)', 'https://archive.org/details/comtographieou01ping/page/{p}'),  # 1: Pingré, Cométographie vol. 1, page
     ('Polydore Vergil, Anglica historia \\d+', 'https://philological.cal.bham.ac.uk/polverg/intro.html'),  # 1: Sutton's hypertext edition (Philological Museum); not reachable from here
@@ -2137,6 +2139,42 @@ CITATIONS += [
     (r"Tycho Brahe, Observationes septem cometarum \(1867\)", "https://archive.org/details/tychonisbraheob00brahgoog"),
     (r"David Fabricius, Calendarium historicum \(Emden yearbook 6\), p\. \d+", "https://archive.org/details/Jahrbuch_der_Gesellschaft_fr_Bildende-6"),
     (r"David Fabricius to Kepler, 1607 \(Emden yearbook 7\), p\. \d+", "https://archive.org/details/Jahrbuch_der_Gesellschaft_fr_Bildende-7"),
+    (r"Caesarius of Heisterbach, Dialogus miraculorum X\.\d+", "https://archive.org/details/caesariiheister02stragoog"),
+    (r"Martin of Troppau, Chronicon", "https://www.dmgh.de/mgh_ss_22/"),
+    (r"Annales Cavenses", "https://www.dmgh.de/mgh_ss_3/"),
+    (r"Robert of Auxerre, Chronicon", "https://www.dmgh.de/mgh_ss_26/"),
+    (r"Annals of Weihenstephan 1275", "https://www.dmgh.de/mgh_ss_9/"),
+    (r"Cosmae chronica, continuatio canonicorum Pragensium", "https://www.dmgh.de/mgh_ss_9/"),
+    (r"Pietro Cantinelli, Chronicon", "https://archive.org/details/petricantinelli00cantgoog"),
+    (r"Stefano Infessura, Diario.*", "https://archive.org/details/diariodellacitt01infeuoft"),
+    (r"Chronicle of Oliva", "https://archive.org/details/scriptoresrerum00stregoog"),
+    (r"Monumenta historiae Danicae 2\.II.*", "https://archive.org/details/monumentahistori02rr"),
+    (r"Raynaldus & Laderchi, Annales ecclesiastici 35", "https://archive.org/details/annalesecclesias35barouoft"),
+    (r"Neuhäuser et al\. 2016", "https://arxiv.org/abs/1607.05032"),
+    (r"Martínez Usó & Marco 2019", "https://doi.org/10.1177/0021828619845950"),
+    (r"Annales Corbeienses \d+", "https://www.dmgh.de/mgh_ss_3/"),
+    ("Gesta Trevirorum", "https://archive.org/details/bub_gb_4d8-AAAAcAAJ"),  # Wyttenbach & Müller ed., vol. 2 (1838)
+    ("Flores historiarum", "https://archive.org/details/floreshistoriaru03pari"),  # Luard ed., vol. 3 (1890)
+    (r"Sanudo, Diarii, vol\. 7", "https://archive.org/details/idiariidimarinos07sanu"),
+    (r"Sanudo, Diarii, vol\. 11", "https://archive.org/details/idiariidimarinos11sanu"),
+    (r"Sanudo, Diarii, vol\. 12", "https://archive.org/details/idiariidimarinos12sanu"),
+    (r"Sanudo, Diarii, vol\. 34", "https://archive.org/details/idiariidimarinos34sanu"),
+    (r"Sanudo, Diarii, vol\. 37", "https://archive.org/details/idiariidimarinos37sanu"),
+    (r"Sanudo, Diarii, vol\. 49", "https://archive.org/details/idiariidimarinos49sanu"),
+    (r"Sanudo, Diarii, vol\. 52", "https://archive.org/details/idiariidimarinos52sanu"),
+    (r"Knebel, Diarium \(Basler Chroniken 3\)", "https://archive.org/details/baslerchroniken03unse"),
+    (r"Ryff, Chronik \(Basler Chroniken 1\)", "https://archive.org/details/baslerchroniken01unse"),
+    (r"Wassenberch, Chronik", "https://archive.org/details/diechronikender14kommgoog"),
+    (r"Annales de Wigornia", "https://archive.org/details/rerumbritannicar0004henr"),
+    (r"Annales de Wintonia", "https://archive.org/details/rerumbritannicar0002henr"),
+    (r"Chronicle of Saint-Denis, book 17", "https://archive.org/details/chroniquedurelig12dionuoft"),
+    (r"Cronaca malatestiana", "https://archive.org/details/p2rerumitalicarums15card"),
+    (r"Matthaeus de Griffonibus, Memoriale", "https://archive.org/details/p2rerumitalicarums18card"),
+    (r"Chronicon Tolosanum", "https://archive.org/details/recueildeshistor19bouq"),
+    (r"Majus chronicon Lemovicense", "https://archive.org/details/recueildeshistor21bouq"),
+    (r"A Chronicle of London 1089-1483", "https://archive.org/details/achroniclelondo00tyrrgoog"),
+    (r"Annales ecclesiastici, vol\. 26", "https://archive.org/details/annalesecclesias26barouoft"),
+    (r"Appenwiler, Chronik \(Basler Chroniken 4\)", "https://archive.org/details/baslerchroniken04unse"),
     (r"Ahn 2005", "https://doi.org/10.5140/JASS.2005.22.3.293"),
     (r"Zizhi tongjian 209", "https://zh.wikisource.org/wiki/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7209"),
     (r"Nithard, Histories", "https://www.thelatinlibrary.com/nithardus.html"),

@@ -12,6 +12,9 @@ possible. *Suggestive*: worth following, could be chance. *Null*: we tested it a
 **Is it new?** "Not found in SciX" means that a full-text search on 2026-12-21 found no paper that says it. "Not searched" means
 only that our sources do not say it. Neither proves that a claim is new. None of this has been reviewed by anyone outside the project.
 
+**Planet positions.** Every planet position quoted here was checked on 2026-12-21 with the Swiss Ephemeris, a standard package
+(`research/ephemeris.py`), except the Saturn measurements used for the comet of 1585 in no. 29. Five numbers were corrected; no conclusion changed.
+
 **An entry** has a number that is never reused, the claim, the evidence, what could be wrong, and where it is in the register.
 
 ## Records linked to one another
@@ -172,6 +175,36 @@ Vanden Broecke 2006) not read.*
 | Yeonsangun ilgi, daylight fireball at Yeongchun, 1495 | The star falling by day in Kim Il-son's memorial, 4 March (likely) | Same month, both by day |
 | Bare catalog auroras of 396, 512 and 560 in Italy | Marcellinus Comes 396.3 and 512.1 or Agnellus 39; Agnellus's red sign of 11 November 560 (likely) | Same year and place, and in 560 the same day |
 
+### 55. The star over the Moon's horn at Prague and "Saturn at midday" at Constantinople, April 1283, are both Venus
+*Strong for the astronomy. Checked 2026-12-21. The Prague star as Venus is known (Martínez Usó & Marco 2019); Constantinople and the link not found in SciX or on the web*
+- **Claim.** Pachymeres (Andronikos I.16) reports a star seen at midday about Easter 1283, which experts said was Saturn. It was Venus, the star that the
+  Prague annals put over a horn of the Moon at the start of that April.
+- **Evidence.** Saturn was at magnitude 0.5 and below the horizon at noon all through April. Venus was at -4.6, 38° to 44° east of the Sun and more than 50° high at noon. At
+  Prague the Moon came within 0.3° of Venus on the evening of 2 April; by 5 April, the day in the text, it was 41° away.
+- **Also.** Pingré has the Prague star under 1285 and doubted it, because the Moon was new then. The year is 1283.
+- **Could be wrong.** Failler's edition and chronology of Pachymeres are unread; they may discuss the star.
+- **Register and code.** 1283 Apr 2; 1283 Apr; 1285 Apr 5; `research/ephemeris.py`.
+
+### 57. The star that Caesarius of Heisterbach's Jews took for a sign of the Messiah was probably Halley's comet in 1222
+*Likely. Checked 2026-12-21. Not found in SciX or on the web*
+- **Text.** Dialogus miraculorum X.26: "similarly this year", for two weeks after sunset, a star so large that it gave light like a fire.
+- **Claim.** Pingré put it under 1208 and could not rule out Venus; Hasegawa's comet no. 665 rests partly on it. The year is 1222.
+- **Evidence.** The same book, chapter 48, says "in the present year, which is 1222". Halley's comet was an evening object in the west from about 5 September 1222, and at
+  its best for the next two weeks.
+- **Could be wrong.** Venus was a brilliant evening star too from about April to July 1222. But it stays for months, not two weeks, and comes back every 19 months, so nobody would take it for a new sign.
+  The work grew over several years (about 1219-1223), so "this year" in one chapter need not be the year of another.
+- **Left for 1208.** One chronicle's bare comet.
+- **Register.** 1222 Sep 10; 1208.
+
+### 60. The French comet of July 1223 may be Halley's comet of 1222
+*Suggestive. Checked 2026-12-21. Not found in SciX.*
+- **Claim.** Pingré held the comet that "foretold" the death of Philip Augustus to be distinct from Halley's. The two may be one.
+- **Evidence.** The canon of Tours (Recueil 18, p. 303) has the comet "in those days", eight evenings running, directly after the crowning of the boy king Henry, which was in May
+  1222 although he tells it under 1223. He gives no month. The date "early July" first stands in Nangis, who repeats him decades later. Several
+  annals have the comet of 1222 and the king's death side by side, and the Recueil's own index files the Tours passage under autumn 1222.
+- **Could be wrong.** The canon was a contemporary. A Japanese chronicle has a comet in August 1223, although Ho counts that too as Halley's.
+- **Register.** 1223 Jul; 1222 Sep 10.
+
 ## Dates corrected
 
 ### 8. Two of Matteo Villani's lights belong to later years than the catalogs give
@@ -222,18 +255,164 @@ Vanden Broecke 2006) not read.*
 - **Evidence.** Angelo de Tummulillis says that the Moon was two days old. It was 22 days old on 8 January 1466 and about 3 in 1467.
 - **Register.** 1466 Jan 8 (left under 1466, with a note).
 
+### 59. The "comet" of 1 May 1184 was the solar eclipse of 1 May 1185, and it had been foretold
+*Strong. Checked 2026-12-21. Not found in SciX.*
+- **Text.** The annals of Anchin (continuation of Sigebert, SS 6, p. 422) have a sign in the Sun on 1 May about the sixth hour: the lower part dark, a beam across the middle, the rest
+  pale. "A certain master Odo" had foretold it in a letter to the archbishop of Reims.
+- **Claim.** Pingré wondered about a comet before the Sun, and Hasegawa lists comet no. 655 of 1184. It is the eclipse of 1 May 1185.
+- **Evidence.** That eclipse hid 78% of the Sun's width near Anchin, from 1:20 to 3:35 pm. There was none on 1 May 1184. The annalist runs one year into the next.
+- **Why it matters.** Someone near Reims could announce an eclipse in the 1180s. But the text also speaks of a coming wind, so the letter may be a copy of the "Toledo letter" of those years,
+  which foretold storms for 1186.
+- **Register.** 1185 May 1 (moved from 1184).
+
+### 61. The European comet of March 1214 belongs to 1215
+*Likely. Checked 2026-12-21. Not found in SciX. Pingré knew that the eclipse belongs to 1215 but kept 1214*
+- **Evidence.** The Cologne annals have the comet on 6 March and a lunar eclipse on 17 March under 1214. The Moon was eclipsed on 17 March 1215 (total, before dawn), not in 1214. Their next
+  year opens with 1 May, as if the year began at Easter; then both notices fall in 1215 by our count.
+- **Register.** 1215 Mar 6 (moved from 1214).
+
+### 62. Smaller corrections
+*Strong unless marked. Checked 2026-12-21.*
+- **Soissons, 29 March 1000.** The dragon in a cloud stood in the register twice, under 996 after Martínez Usó & Marco Castillo and under 1000 as an aurora with fiery lances. The chronicle has the
+  year 1000, when 29 March was Good Friday, and no lances: those are from Sens.
+- **Thang Long, 1284.** The Moon and Venus were 2° apart by day on 14 October, not 13 October.
+- **Vietnam, 11 October 1772.** The "eclipse of the Sun" at full Moon was an eclipse of the Moon (日 for 月).
+
+### 67. The comet of "869" at Xanten is that of January-February 868
+*Strong. Checked 2026-12-21. Not found in SciX*
+- **Text.** Annals of Xanten, year 869: "on 15 February, that is, on the holy night of Septuagesima", a comet in the north and west; then storm, flood, and a famine worst in Burgundy and Gaul.
+- **Evidence.** Septuagesima fell on 15 February in 868; in 869 it was 30 January. China saw a comet from 29 January 868, and the annals of Sens have it from about that day for 25 days, moving to
+  the Triangle, with a famine worst in Aquitaine and Burgundy in the same year.
+- **Could be wrong.** Editors of the annals may have noted the year; we have read only the text.
+- **Register.** 868 Jan 29 (the row of 869 is merged into it).
+
+### 68. The European comet of October 942 is probably that of 941
+*Likely. Checked 2026-12-21. Not found in SciX*
+- **Claim.** The register had three October comets, 937, 941 and 942. They are one.
+- **Evidence.** Widukind (II.32) has comets from 18 October to 1 November, then a cattle plague, in the year when a plot against Otto I failed at Easter: 941. The annals with 942 have "a star like a comet for 14
+  nights" and the same plague. The annals of Corvey, Widukind's own house, and of Prague have a comet in 941. China watched one for 70 days from August or September 941, and Cordoba saw one in the
+  west from about 16 to 23 October 941. No court in Asia has a comet in October 942. The date 937 came from a modern list.
+- **Could be wrong.** One annalist with 942, the continuator of Regino, lived at the time and puts the plot in 941.
+- **Register.** 941 Aug-Sep; 942 Oct 18.
+
+### 69. Two more comets one year late
+*Likely for 1265, suggestive for 1269. Checked 2026-12-21. Not found in SciX. Struyck, in Pingré, tied the comet of 1269 to 1264*
+- **Arabic, July 1265.** A star with a tail in the east from the 8th of Shawwal AH 663. Two other writers have the great comet of 1264 in the east from the end of Ramadan to the start of Dhu al-Qa'da
+  AH 662, the same weeks of the Muslim year. Nobody else has a comet in the summer of 1265.
+- **Morocco, 1263.** Hasegawa already moved the Rawd al-qirtas's comet of Tuesday 12 Sha'ban AH 661 to 1264. The weekday supports him: the day was a Thursday in 1263, but a Tuesday, to within a day, in Sha'ban and Ramadan of
+  AH 662 (10 June, 8 July 1264). A random date would pass this 3 times in 7.
+- **Scotland, August-September 1269.** Boece dates it to the 20th year of Alexander III, which ran from July 1268 to July 1269. That makes it 1268, when Japan logged a comet on 27 August.
+- **Register.** 1265 Jul 25; 1269 Aug.
+
+### 73. The "comet of 1298" is that of January-March 1299
+*Strong for England, likely for Trier. Checked 2026-12-21. Not found in SciX.*
+- **England.** The Flores historiarum (Merton copy) has the comet under 1298, for three days after sunset, with rays toward the east. It stands between an earthquake on the eve of Epiphany and the
+  second Sunday of Lent, so in January-March 1299; the English year ran to 24 March. Worcester has the same comet on 1 February with rays pointing east.
+- **Trier.** A comet for twelve nights at the third hour of the night, "in the year before" Archbishop Boemund died, on 9 December 1299. The chronicle says elsewhere that it writes dates in the Trier manner, in which
+  the year also began on 25 March.
+- **Could be wrong.** Both say north, though the comet began far south; it was moving north. "The year before" at Trier could mean any month of 1298.
+- **Register.** 1299 Jan 6 (the row of 1298 is merged into it).
+
+### 74. A comet in Virgo in January 1313, seen from Henry VII's camp in Tuscany
+*Strong for the date. Checked 2026-12-21. Not found in SciX; Pingré knew only later compilers, under 1312.*
+- **Text.** Gesta Trevirorum: "in this year on Epiphany and many days after" a comet "as if set in Virgo", and an eclipse of the Moon. The archbishop of Trier was with the emperor near Florence.
+- **Evidence.** The passage follows a letter of 8 December 1312 and comes before 15 January "in the same year", "in the Trier manner". The Moon was totally eclipsed on the evening of 14 December 1312,
+  34° high in Tuscany; the eclipse of the winter before was partial and below the horizon there. No planet was in Virgo in January 1313.
+- **Why it matters.** It gives a day and a place for a comet that had neither, three months before China, Korea and Japan saw one in Gemini on 13 April 1313. We have not tested whether one orbit fits both.
+- **Register.** 1313 Jan 6 (moved from 1312).
+
+### 75. The omens at Branas's revolt were probably the solar eclipse of 4 September 1187
+*Likely. Checked 2026-12-21. Not found in SciX, OpenAlex or by one web search; the notes of the modern editions (van Dieten, Magoulias) are not checked.*
+- **Text.** Niketas Choniates (Bonn edition): "at that time" stars appeared by day, the air looked disturbed, and things happened around the Sun "which they call halos", so that its disk gave
+  not a clear and untroubled light but a paler one.
+- **Evidence.** The eclipse hid 96% of the Sun's width at Constantinople in the early afternoon, with the Sun 48° high and Venus 27° up in the west. It is the only eclipse of 1186-1188 that hid more
+  than half the Sun there.
+- **Could be wrong.** Conrad of Montferrat, who helped to beat Branas, reached Tyre in mid-July, so the eclipse came after the revolt. Niketas would have moved it back as an omen. He does not
+  call it an eclipse. Venus by day in spring and a real halo remain possible.
+- **Register.** 1187 spring.
+
+### 76. Baghdad fireballs of 999, 1002, 1010 and 1032, dated by weekday and lunar date together
+*Strong to a day. Checked 2026-12-21. Differs from Al-Trabulsy (1993) and, where he dates the day, Cook (1999).*
+- **Dates.** 12 March 999 (they give 2 and 11 March), night of 13 September 1002 (12), 5 October 1010 (6 and 4), night of 10 September 1032 (12 and 9).
+- **Method.** The chroniclers give a weekday and a day of the lunar month. We take the day within two days of the tabular calendar that has the right weekday, and start the day at sunset. No published date of these four
+  has the weekday of the text. For 916 (28 March), 1051 (19 June) and 1060 (5 July) the same method agrees with Al-Trabulsy against Cook.
+- **Could be wrong.** We read the weekdays in Al-Trabulsy's translations, not in the Arabic.
+- **Register.** All seven rows.
+
+### 77. Romuald of Salerno's comet of 990 is Halley's comet of 989
+*Likely. Checked 2026-12-21. Pingré already set a Chinese comet of autumn 989 beside it, before anyone knew that one was Halley's.*
+- **Evidence.** A star in the north, then after a few days in the west with its tail to the east. In August 989 Halley's comet was in the north-east at dawn and then in the north-west at dusk (Songshi). China's
+  guest star of February 990 does not move this way.
+- **Could be wrong.** We have the text only through Pingré. Romuald's year may be right and the comet otherwise unknown.
+- **Register.** 989 Aug 13 (the row of 990 is merged into it).
+
+### 78. The comet of 9 December 1524, which Pingré could not trace, was a light of one hour in a storm
+*Strong for the date, open for what it was. Checked 2026-12-21. Not found in SciX, OpenAlex or a web search. From Marin Sanudo's Diarii, vol. 37*
+- **Evidence.** Later lists have a comet on the night of 9-10 December 1524. Pingré looked for their source, Luther, in several editions and did not find it. A letter from Zara of 12 December 1524 tells of a violent
+  storm at the seventh hour of the night on "Friday just past". The 9th was a Friday. That night a large bright comet, almost like a cart, went from east to west in an hour.
+- **Could be wrong.** The German report may be of something else seen that night. The Moon was a day from full and high up; seen through racing clouds it may be all there was.
+- **Register.** 1524 Dec 9.
+
+### 79. The two long stars of 1529 in China were also seen from Italy and the Levant
+*Likely for August, suggestive for February. Checked 2026-12-21. Not found in SciX, OpenAlex or a web search. Pingré has the summer comet from later writers. From Sanudo's Diarii, vols. 49 and 52*
+- **August.** The Mingshi has a long star in the 7th month (from 4 August) and Korea a white broom star from 1 September. A letter written in Alexandria in September has a comet like a sword, seen every night for forty days.
+  Pingré's bearded comet of July and August was seen in Italy, Germany and France.
+- **February.** The Mingshi has a long star across the sky on 9 February. A letter from Brescia of about 18 February says a comet had been seen on two nights.
+- **Could be wrong.** None of the letters gives a direction. The Alexandria letter was copied without its day, and part of it is hearsay from Jerusalem. "Long star" can also mean an aurora.
+- **Register.** 1529 Feb 9; 1529 Aug.
+
+### 80. Sanudo's two comets of 2 December 1510 look like an aurora
+*Suggestive. Checked 2026-12-21. Not found in SciX, OpenAlex or a web search. From the Diarii, vol. 11*
+- **Evidence.** Sanudo saw two "comets" side by side, very long, starting from the north, at the second hour of the night; many saw them before dawn. He never mentions them again. The Moon had set.
+- **Why it matters.** This is the middle of the Spörer minimum, when few aurorae are recorded.
+- **Could be wrong.** He gives no color or movement. A friar near Vicenza had seen a comet at midnight a few days before, so a real comet is possible.
+- **Register.** 1510 Dec 2.
+
+### 81. The Arabian comet of 1479 has a contemporary source, with a drawing
+*Likely. Checked 2026-12-21. The edition of 1887 does not mention Lycosthenes. Not found in SciX, OpenAlex or a web search*
+- **Evidence.** Pingré knew this comet only from Lycosthenes (1557) and later writers: seen in Arabia, like a very sharp beam sprinkled with small points, with a sickle. Johannes Knebel's Basel diary has the
+  same picture for the spring of 1479: a body narrowing to a point, half of it filled with small circles, and across it a scythe and two sickles. He adds the date, about carnival (before 24 February).
+- **What it means.** The report was going round Basel, where Lycosthenes later worked, within months. The sickles point to a prodigy sheet rather than an observation.
+- **Register.** 1479, 1478.
+
+### 82. The "great new star" of autumn 1505 was Venus
+*Strong. Checked 2026-12-21. Not found in SciX or a web search; read in Pingré's translation, not the original*
+- **Evidence.** Pingré (p. 480) asks whether this star, from a continuation of Rolewinck's chronicle, was the comet of 1505. It came about 29 September, some four hours before day, lasted into the
+  morning, lit the road for travelers and moved from south toward west. A lesser star went ahead of it, and two smaller ones ahead of that.
+- **Test.** On 29 September 1505 Venus was at magnitude -4.7 and 45 degrees from the Sun. It rose at Cologne four hours before the Sun and stood in the south two hours after sunrise. Regulus was 7
+  degrees ahead of it, Saturn 17 and Mars 30. Venus comes back to the same place every eight years, but of the seven such autumns from 1481 to 1529 only 1505 has two planets close ahead of it.
+- **What it means.** The star says nothing about the comet of 1505, which Trithemius saw in the west.
+- **Register.** 1505 Sep 29 (new row).
+
+### 83. Toulouse saw Venus beside the Sun, and a fire-red crescent, in the total eclipse of 1239
+*The date and Venus: strong. The red crescent as the chromosphere: weak. Checked 2026-12-21. Not found in SciX, OpenAlex or a web search; Martínez Usó et al. (2016) read; Celoria (1875) and Newton (1972) not read*
+- **The slip.** The Latin chronicle of Toulouse (Catel; Recueil, vol. 19) has an eclipse "from the sixth to the ninth hour" on Friday, 3 June 1229. That day was a Sunday without an eclipse. In 1225-1244 the 3rd of June is a Friday
+  in 1233, 1239 and 1244, and 3 June 1239 brought the total eclipse of southern Europe, total at Toulouse at noon. An X was lost. A short Occitan chronicle there has the same eclipse on a Friday, the 3rd, but in July. The editors
+  of the Recueil looked for it in 1228 and 1229.
+- **The star.** The chronicle says that a very bright star stood right beside the Sun, and that Moon and star then drew away from it together. By our own calculation Venus was 1.0 degree from the Sun, at magnitude -3.9, and
+  the next planet 20 degrees off.
+- **What it means.** Martínez Usó et al. (2016) know only one report that names a body beside this eclipse, from Arezzo, which calls it Mercury; Stephenson took it for Venus, and they doubt that Venus could be seen so close to
+  the Sun. Toulouse is a second witness, and it favors Stephenson.
+- **The crescent.** The disk was pale like dead flesh, and in it was the sign of a crescent moon, red as fire. At Cesena the same eclipse showed a fiery hole at the edge of the Sun, which is read as a prominence. Toulouse lay
+  well off the center line, where a red arc of the chromosphere stays in view for longer. But the crescent could also be the last or first sliver of the Sun, reddened by haze. A Limoges chronicle (Recueil, vol. 21) likens the Sun
+  that day to the Moon on its first or second day, and there, by our calculation, the eclipse reached only magnitude 0.93, so its crescent was the uncovered Sun.
+- **Another slip.** A note in the annals of Tortosa (España sagrada, vol. 42) has the same eclipse under 1230: Friday, 3 June, after noon, with stars. The Sunday letter it gives, B, is that of 1239; the letter of 1230 was F. We
+  get magnitude 0.99 at Tortosa, so the note, which claims darkness for as long as the Moon stood before the Sun, could help to place the southern edge of the path. The 2016 list does not have it.
+- **Register.** 1239 Jun 3.
+
 ## Kinds corrected
 
 ### 11. The guest star of January 1399 was probably Saturn
 *Likely. Added before 2026-12-21. Not found in SciX.*
-- **Evidence.** Saturn, at magnitude 0.4, stood within about a degree of the Moon before dawn on 5 January, the day the Korean record says
+- **Evidence.** Saturn, at magnitude 0.6, stood 0.9° from the Moon before dawn on 5 January, the day the Korean record says
   that a guest star trespassed against the Moon. Stephenson & Green (2009) find a nova plausible.
 - **Could be wrong.** Court astronomers should have known Saturn.
 - **Register.** 1399 Jan 5.
 
 ### 12. The guest star of 5 April 1527 was probably Jupiter
 *Likely. Added before 2026-12-21. Not found in SciX.*
-- **Evidence.** The Moon passed about a third of a degree from Jupiter on the evening when a guest star "entered the Moon".
+- **Evidence.** The Moon passed a third of a degree from Jupiter at about 11 pm, as both set, on the evening when a guest star "entered the
+  Moon"; at 8 pm they were 1.6° apart.
 - **Register.** 1527 Apr 5.
 
 ### 13. The bright evening star of March 626 at Constantinople was probably Venus
@@ -268,6 +447,105 @@ Vanden Broecke 2006) not read.*
   day in the text is wrong.
 - **Register and code.** 117 Mar 11; `research/planets_named.py`.
 
+### 45. The "supernova of 437" may be Jupiter
+*Suggestive. Checked 2026-12-21. Not found in SciX or on the web; Chinese studies only searched on the web.*
+- **Text.** Weishu 105: 有星晡前晝見東北,在井左右,色黃,大如橘. "A star was seen by day in the north-east, before the bu hour [3 pm], beside the Well; yellow,
+  as large as an orange." (Our translation.) The Songshu has the same sentence with "yellow-red" and no day. The day is 26 February 437.
+  Chang Yu-che took it for a comet and Shklovsky for a supernova.
+- **Claim.** It may be Jupiter, low in the afternoon sky.
+- **Evidence.** Jupiter was at longitude 98°, about 10° east of the stars of the Well (Dongjing, in Gemini). It rose in the north-east near 1 pm and by 3 pm was
+  some 27° high. It is there on 8% of days. Its color fits. At magnitude -2.4 and 119° from the Sun it was much as on four days when the
+  histories say that Jupiter was seen by day (386, 466, 505 and 581: -2.1 to -2.7, 90° to 148°).
+- **Could be wrong.** The astronomers knew Jupiter: the Songshu follows it to Praesepe three months before, and our positions agree with that. They
+  should have named it. "As large as an orange" is strong for Jupiter, and anything in the Well would have risen at that hour.
+- **Register and code.** 437 Feb 26; `research/day_stars.py`.
+
+### 46. Cardano's star by day at Milan in 1535 was probably Venus
+*Likely. Checked 2026-12-21. Not found in SciX or on the web.*
+- **Claim.** The "somewhat dim" star that Cardano and the whole town saw in full daylight when Francesco II Sforza died was Venus. Pingré ruled
+  that out in 1783 because Venus was "too far from the Earth", and Hasegawa lists a comet (no. 901).
+- **Evidence.** Pingré was mistaken. On 1 November 1535 Venus was 0.55 astronomical units away, 46° east of the Sun and at magnitude -4.7, near its greatest
+  brilliance. It stood in the south at about 3 pm. Pingré's date for the death, 24 October, gives the same answer.
+- **Could be wrong.** Venus was only 17° high. We read Cardano only in Pingré's French.
+- **Register and code.** 1535 Oct; `research/day_stars.py`.
+
+### 47. Other unnamed stars seen by day that fit Venus
+*Checked 2026-12-21. Not found in SciX. Martínez Usó & Marco Castillo (2017) take the three European ones for meteors.*
+- **Cologne, 6 June 1198, about 3 pm** (*likely*). The "very bright star" taken as a sign for Otto IV: Venus was due south, 60° high, 45° from the Sun,
+  at magnitude -4.3. The Goryeosa has Venus seen by day on 6 July. Caesarius of Heisterbach (Dialogus miraculorum X.25) tells it in almost the words of
+  the annals and says that he was there.
+- **Japan, 30 August 1587** (*likely*). "Like a guest star, seen all day": Venus was at -3.9, 28° west of the Sun, with Jupiter 2.8° and the crescent Moon about 21° from it.
+- **Japan, 27 August 867** (*likely*). Venus was at -4.8, 34° east of the Sun.
+- **Cologne, 1 August 1179, midday** (*suggestive*). Venus was at -4.7 and 4° from the crescent Moon, but 41° from the Sun, while the text
+  says "beside the Sun". The Goryeosa has Venus by day on 22 August.
+- **England, 24 April 1194, morning** (*suggestive*). Venus was at -3.9, 33° from the Sun, high in the south-east.
+- **Could be wrong.** Venus is this well placed on 28% of all days (-4.15 or brighter and 30° from the Sun), so each match alone is weak. A fireball needs no planet.
+- **Register and code.** The days above; `research/day_stars.py`.
+
+### 48. The Japanese "guest star" of July 1408 may be Venus meeting Jupiter
+*Suggestive. Checked 2026-12-21. Not found in SciX or on the web, nor in the four studies we read.*
+- **Claim.** Imaeda & Kiang (1980) joined this star to the Chinese one of October as a supernova seen for 102 days, which they linked with Cygnus X-1.
+  Stephenson & Yau (1986) rejected that and left the July star unexplained. It may be the conjunction of Venus and Jupiter that very morning.
+- **Evidence.** Noritoki's diary for 14 July has only hearsay, "the appearance of a guest star etc.", and eight evil signs reported by the astronomers. Venus and
+  Jupiter were 1.4° apart before dawn on the 13th and 0.7° on the 14th, 32° from the Sun. They are so close, and clear of the Sun, on 0.25% of days.
+- **Could be wrong.** We screened about 20 such Japanese entries, so the chance of one match is near 5%. The astronomers knew both planets, and the
+  diary does not give the place.
+- **Register and code.** 1408 Jul 14; `research/day_stars.py`.
+
+### 51. The two fiery stars of Christmas Eve 1167 were Venus and Jupiter
+*Strong. Checked 2026-12-21. Not found in SciX or on the web*
+- **Text.** Robert of Torigni: on the eve of Christmas two stars the color of fire in the west, one large and one small, almost joined, then far apart.
+- **Evidence.** Venus and Jupiter stood 0.56° apart in the evening sky of 24 December 1167, 3.0° on the 27th and 6.8° on the 31st. No other Christmas Eve from 1100 to 1200 fits.
+- **Use.** The next sentence in Robert is the birth of King John, whose year (1166 or 1167) is debated. The stars fix the year of the first sentence only.
+- **Also.** Pingré gave these stars "under 1167 or a later year", and Hasegawa's comet no. 651 (December 1171) seems to rest on them.
+- **Could be wrong.** Church (2020) on John's birth is unread and may mention the stars.
+- **Register and code.** 1167 Dec 24; 1171 Dec; `research/ephemeris.py`.
+
+### 52. Martin of Troppau's star that entered the Moon, tied to the supernova of 1054, is Venus on 17 February 1086
+*Strong. Checked 2026-12-21. Known in the main (Martínez Usó & Marco 2019), who link the annals of Cava with a chronicle of Bologna and Hayton of Corycus; Martin of Troppau is ours*
+- **Evidence.** The annals of Cava and Monte Cassino have the same words for 17 February 1086. The crescent Moon covered Venus there at about 6:15 pm. Of all evenings of 17 February
+  or of the same Roman day in other months from 1040 to 1095, only this one fits. Martin gives no year.
+- **Register and code.** 1086 Feb 17; 1057 May 20; `research/ephemeris.py`.
+
+### 53. Unnamed stars seen by day in medieval Europe were mostly Venus
+*Likely as a group. Checked 2026-12-21. Not found in SciX. Martínez Usó & Marco Castillo (2017) take most of them for meteors*
+- **New cases.** Rohr, 29 June 984: Venus at -4.6, 29° from the Sun, due south at about ten. Quedlinburg, spring 1008: -4.6, 45°. Magdeburg, 7 December 1014: -4.8, 44°. Faenza, 14 January
+  1280: -4.6, 46°. Rome, June 1491: -4.4, 46°, about 6° from the old Moon, as the text says. (Constantinople, spring 1187, was here too; it is now more likely an eclipse, no. 75.)
+- **The test.** We first had eight dated stars (984, 1008, 1014, 1077, 1179, 1194, 1198, 1535). On seven of them Venus was at least 25° from the Sun and at -4.2 or brighter, which
+  holds on 29% of days: about 1 chance in 1,000. Four found afterwards (1180, 1280, 1283, 1491) all pass: 0.7% by chance. Only 1194 fails.
+- **Rohr.** A modern register of the emperors' acts explains the star of 984 as a partial solar eclipse. There was none that day.
+- **Could be wrong.** Some texts may still be fireballs. Later sources (1566, 1275) name Venus themselves, so people did know it.
+- **Register and code.** The days above; `research/ephemeris.py`; `research/day_stars.py`.
+
+### 54. The star that went behind the Moon at Gdansk on 12 March 1529 was Venus
+*Strong. Checked 2026-12-21. Not found in SciX, nor in the list of Martínez Usó & Marco 2019*
+- **Evidence.** The chronicle of Oliva has a bright star meet the Moon that evening and go behind it. The crescent Moon covered Venus there at about 7:25 pm.
+- **Register and code.** 1529 Mar 12; `research/ephemeris.py`.
+
+### 56. The Silla guest star of January 868 that "trespassed on Venus" was probably Saturn
+*Likely. Checked 2026-12-21. Neuhäuser et al. (2016) discuss the record and suggest a comet, Mars, or a wrong month; they do not mention Saturn*
+- **Evidence.** Venus passed Saturn at 1.0° before dawn on 5 and 6 January 868, inside the lunar month of the record. A month picked at random has such a meeting with some planet 9.5% of the time.
+- **Pattern.** It is the third Korean "guest star" that stood where Saturn was, after 1163 and 1399 (no. 11).
+- **Could be wrong.** Court astronomers should have known Saturn, and the Silla annals copy some records from China.
+- **Register and code.** 868 Jan; `research/ephemeris.py`.
+
+### 58. The daylight "comet" of November 1198 was probably Venus
+*Likely. Checked 2026-12-21. Not found in SciX.*
+- **Text.** Ralph of Coggeshall: a comet "appeared by day for 15 days in the month of November", foretelling the death of Richard I. Hasegawa lists it as comet no. 661.
+- **Evidence.** Venus was 47° west of the Sun, its widest, at magnitude -4.4 to -4.6 all month, some 37° high in the south at nine in the morning. The Goryeosa has Venus cross the sky by day
+  for two days from 9 November 1198. No other chronicle we read and no East Asian court has a comet then, though one seen by day would be the brightest of the century.
+- **Could be wrong.** Ralph calls it a comet and was a contemporary.
+- **Register.** 1198 Nov; 1198 Jul 6.
+
+### 63. Pons-Gambart's comet may be the sword of summer 1454, and is not the comet of 1110
+*Suggestive for 1454, likely for 1110. Checked 2026-12-21. Not found in SciX. The papers on its 2012 return are unread*
+- **Claim.** Integrated back from 1827, comet 273P/Pons-Gambart (188 years) passed the Sun about 1645, 1454, 1256, 1064 and 864. So it cannot be the comet of 1110, with which Hasegawa & Nakano (1995) linked it
+  when its period was thought to be about 60 years.
+- **1454.** It came between July and October, within 0.2 to 0.35 AU of the Earth, and could have stood in the western evening sky for two weeks at magnitude 2 to 4. The longer chronicle of Pseudo-Sphrantzes has a
+  sword-shaped comet every evening after sunset that summer.
+- **Could be wrong.** The chronicle is a 16th-century expansion, and we tried 37 returns (no. 65), so one match means little. The comet's brightness is guessed.
+- **Register and code.** 1454 summer; `research/periodic_comets.py`.
+
 ## Texts: copies, readings and translations
 
 ### 42. The early Joseon annals repeat whole sets of meteors
@@ -295,6 +573,45 @@ We know of no English version of these, but have not searched for one, except wh
 - The Joseon Sillok for 1392-1499 (classical Chinese). An official Korean translation exists; we used it as a check.
 - The Kaiyuan zhanjing on 210 BCE (classical Chinese) and the Babylonian tablet BM 45608 (from Oracc's transliteration): no. 5.
 
+### 49. The smoking stars of the Codex Telleriano-Remensis are not Venus at the time of the comet, nor clearly a volcano
+*Strong for Venus, suggestive for the volcano. Checked 2026-12-21. Not found in SciX; the specialist studies of the codex not read.*
+- **The figures.** Under 1533, 1534, 1535, 1537 and 1539 the painter used one sign: a large white star among small ones on a blue disc (a half disc in 1533), with
+  curls of smoke. No mountain is drawn (ff. 44v-45v, seen in the BnF scan).
+- **Venus.** The gloss for 1533 says that the star was Venus. But Venus was within 10° of the Sun from about 25 June to 5 September, while the comet of 1533 was watched from
+  1 July to 16 September. If the sign is that comet, the gloss is wrong.
+- **The volcano.** Volcano lists give Pico de Orizaba, whose Nahuatl name Citlaltepetl means Star Mountain, an uncertain eruption in 1533-1539: the first and last years of this sign.
+  Humboldt had wondered whether the "star that smoked" was this volcano, and noted that the gloss says Venus (in Hamy 1899). The eruption may rest on that idea alone.
+- **Could be wrong.** We could not open the volcano lists' own sources, only a search summary. Comets do not prove the sign either: they were seen in most years of
+  that decade, and none is known for 1535.
+- **Register and code.** 1533, 1534, 1535 and 1539 Apr-May; `research/day_stars.py`.
+
+### 72. Most of Korea's "vapors like fire" were not aurorae; the glow of spring fires fits better
+*That most do not follow the Sun: strong. That fires explain many of them: likely. Checked 2026-12-21. We found no paper that proposes fires (SciX full text; Wang 2021, He 2021 and Yan 2023 read).*
+- **Why it matters.** Stephenson & Willis (2008) read these records of the Joseon court as aurorae. Wang et al. (2021) list 2,013. He et al. (2021, PNAS) take those in the south for "equatorial aurorae" over a weak
+  spot in the Earth's magnetic field, and follow that spot with them; Yan et al. (2023) find in them an 8-year solar cycle during the Maunder Minimum.
+- **They ignore the sunspots.** From 1700 to 1810, when sunspot numbers are known for every year, the yearly count of vapors does not follow them (373 nights, rank correlation -0.03; -0.04 for the south side alone;
+  nothing at lags up to 5 years). Had half of the nights been aurorae in step with the spots, a match this poor would come up in fewer than 1 of 100 simulations. Yan et al. rest the link on two peaks, 1625 and 1639.
+- **They keep the season of fires.** Of Wang's records from 1500 on, 1,137 fall in February-May and 180 in August-November. Aurorae favor both equinoxes: the European ones in our register are 94 and 119. Autumn nights were
+  watched: the court's meteors are 47 and 70. Recorded Joseon forest fires (Kim et al. 2019) are 50 and 0. The rank correlation of the months with those fires is +0.68 for Wang's list and +0.91 for our 368 nights.
+- **North and south behave alike.** Spring leads autumn 107 to 24 on the north side and 403 to 95 on the south side, though the first should be ordinary aurorae and the second something else.
+- **The 8-year cycle is weak.** We get the same peak, 8.2 years, for 1645-1715, but random drift gives one as high in 18% of runs. The period sits in the spring records; those of other months lack it.
+- **A witness.** On the last night of the 12th month (12 January 1507) a red vapor like fire light stood in the north-west. The king's secretaries said that mountain fires had burned for several li that day and that
+  they suspected this was their light. The court historian called that flattery, for explaining away a warning from Heaven (Jungjong sillok, 2nd year, 1st month, day 12). Officials had reason not to give the plain
+  explanation. Wang et al. themselves left out days on which a fire disaster is mentioned, so the overlap was noticed.
+- **They follow dry days, a little.** The Secretariat diary gives the weather of each day. In 24 random spring months, clear nights with a vapor had rain or snow on 3.8% of the three days before, where other clear nights
+  of the same months lead one to expect 7.0% (p = 0.015). We fixed the design and repeated it on 40 other months: 5.6% against 8.0% (p = 0.04). The three days after show nothing. But nights with meteors, our control, lean
+  the same way (all 64 months: 5.9% against 7.6%, p = 0.03; vapors 4.9% against 7.6%, p = 0.004), so part of it is just that fine spells last. Set directly against meteor nights, vapor nights are still drier (p = 0.05 over
+  three days, 0.005 over five), but we chose that comparison after seeing the rest.
+- **They fade through the night.** On moonless nights of February-May (254 in Wang's list), 63% have a vapor in the first of the five night watches, 50, 38, 34 and 34% in the next. Meteors in the same diary do the
+  opposite (29% in the first watch, 48% in the last). Fires lit by day die down like this; aurorae should be commonest near midnight.
+- **A king who took them for fires.** In the 2nd month of 1668 the king said that fire light had been seen from the palace on five or six of the last six or seven days, so many houses must be burning.
+- **Could be wrong.** The vapors peak in March-April, the forest fires in April-May, and Kim's months may be lunar; burning of fields in early spring could fill the gap, but we have not tested it. In the crown prince's
+  diary of 1649-1659 (Bahk et al. 2022) the vapors are 139 and 20, but their months match halos of the Moon (+0.75) better than fires (+0.49, p = 0.11), so clear or hazy spring nights may play a part. The sunspot test
+  assumes that such aurorae rise and fall with the spots. The scarcity near full moon, known since 2008, fits any faint glow. Some of the nights, above all in the north, may still be aurorae, and the red vapors of Goryeo before
+  1392 (95 and 47) look different.
+- **No single fire matched.** The royal tomb at Gimpo burned at midnight on the 28th of the 3rd month of 1639, but it lies west-north-west of the palace and that night's vapor stood in the north-east.
+- **Register and code.** 1507 Jan 12; `research/fire_vapors.py`, `research/fire_vapors_dry.py`.
+
 ## Tests over many records
 
 | No. | Question | Result | Code |
@@ -308,3 +625,9 @@ We know of no English version of these, but have not searched for one, except wh
 | 21 | When did the planets really gather in the years the texts name? | The Han founder's gathering came in May 205 BCE, not 207; that of 1186 was too near the Sun to see. The Songshu's undated gathering under Duke Huan fits best on 10 January 661 BCE. The figures are ours; we have not searched for earlier studies of these two dates. | `research/planet_gatherings.py` |
 | 25 | Do East Asia and the West record glows on the same nights, 300-1770? | *Null.* 7 of 316 western nights have an East Asian glow within a day, against 4.1 by chance; 12 of 80 shifts do as well. A first run without Tycho's diary looked better (2 of 80), so do not lean on it. | `research/glows_two_continents.py` |
 | 28 | Do the 77 aurora nights of Tycho's diary return after 27 days, as the Sun turns? | *Null.* 19 pairs of nights lie 25-29 days apart, against 17.7 by chance. The nights do favor a dark Moon: 28 in the week after new Moon, 11 in the week after full. | `research/hven_aurorae.py` |
+| 50 | Do the Goryeosa's two phrases, Venus "crossed the sky" and "was seen by day", mean different things in the sky? | *Null.* 44 and 64 dated records: the middle distance from the Sun is 44° for both, and the brightness is the same. Of all 108, 71 are evening and 37 morning, as if people looked more in the afternoon. | not kept |
+| 64 | Are other "guest stars" and unnamed stars two planets close together? | *Null.* 30 dated entries, none with two bright planets within 1.5°, against 0.7 by chance. Nos. 48, 51 and 56 are left out, having been found by hand. | not kept |
+| 65 | Does the register hold early returns of the comets Pons-Brooks, Olbers, Brorsen-Metcalf and Pons-Gambart? | *Null.* 37 returns of 110-1660 could be seen by eye; 5 match a dated comet, against 5.1 when the dates are shifted by 4 to 40 years. | `research/periodic_comets.py` |
+| 66 | How good are the dates of the Goryeosa? | Of 212 meetings of the Moon with a planet, 162 fall on the right night, about 12 are off by one, 28 have a day sign that the month lacks. For "trespassed" (犯) the middle distance is 0.6°, and 99% are within 3°. | not kept |
+| 70 | Do comets known only from the West sit a fixed number of years from comets known in East Asia, as slips in dating would make them? | *Suggestive.* Of 124 dated western comets of 300-1650, 22 have an Asian comet at the same season one year earlier, against 13.4 by chance; only one of 76 other shifts does as well. So perhaps nine are dated a year late. No excess at 5 or 10 years, where a lost V or X would show. Nos. 67-69 came from this list. | not kept |
+| 71 | Was Pingré right where he suspected Venus? | He was for the star of January-February 1403 at Bologna (Venus at -4.3 to -4.6 those very weeks) and for that of 10 June 1566 at Turin at ten in the morning (-4.7, 60° high). He was wrong to exclude it in 1535 (no. 46). | `research/ephemeris.py` |

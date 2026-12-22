@@ -208,7 +208,6 @@ year,title,grade,reason
 1157,Comet reported in Nuremberg,uncertain,Known only from Chambers' late list as cited by Hasegawa; no contemporary text in hand.
 1165,Comet in the north reported in Europe,record,The Chronicle of Melrose reports two comets in August before sunrise.
 1188,Comet reported in England,uncertain,Known only from Chambers' late list as cited by Hasegawa; no contemporary text in hand.
-1198,Comet reported in England,record,"Ralph of Coggeshall, a contemporary, reports a comet seen by day in November for fifteen days."
 1202,Broom star in Japan,record,"The European side is only a Pingré listing, so this rests on the one detailed Asian record."
 1204,Comet reported in Constantinople,record,"A contemporary chronicle, Sicard of Cremona, reports a great comet in the year the Latins took Constantinople."
 1211,White vapor across Taiwei and the Dipper,record,Pingré's European entry is only a listing; the dated Korean white vapor across named lodges is a real sighting.
@@ -229,10 +228,9 @@ year,title,grade,reason
 1285,Comet in the east reported in Europe,record,Ptolemy of Lucca and a Bohemian chronicle describe a great comet with its tail.
 1294,Comet reported in Europe,record,The Annals of Flanders and the Chronicon Cavense record comets this year.
 1296,Comet reported in Europe,record,A Leoben chronicler reports a comet seen for a long time; the death link is commentary.
-1298,Comet in the north reported in Europe,record,"The Gesta Treverorum and Matthew of Westminster describe its nights, hour and direction."
 1305,Comet in Europe,record,"The Chronicle of Botho dates a great long-tailed comet around Easter; Halley's return was in 1301, not 1305."
 1307,Broom star at Wei,record,The Goryeosa gives a dated broom star at a named lodge; only Hasegawa's added European record is doubtful.
-1312,Comet in Europe,uncertain,Known only through Pingré and later writers or compilers; no contemporary eyewitness account survives.
+1313,Comet in Virgo from Epiphany,record,"One local chronicle with a day, a constellation and an eclipse that checks."
 1316,Comet in the east,uncertain,Known only through Pingré and later writers or compilers; no contemporary eyewitness account survives.
 1317,Comet in Europe,uncertain,Known only as a European comet that Pingré collected; no text or date detail survives in our sources.
 1333,Comet in Europe,uncertain,Known only through Pingré and later writers or compilers; no contemporary eyewitness account survives.
@@ -243,7 +241,7 @@ year,title,grade,reason
 1375,Broom star at Nandou,record,A dated Chinese broom star at Nandou; only the European record added by Pingré is doubtful.
 1382,Broom star at the east wall of Taiwei,record,"The European side is only a Pingré listing, so this rests on the one detailed Asian record."
 1382,Bushy star in the north,record,"The European side is only a Pingré listing, so this rests on the one detailed Asian record."
-1386,Comet in Europe,uncertain,Known only through Pingré and later writers or compilers; no contemporary eyewitness account survives.
+1385,Comet of many colors in Flanders,uncertain,Known only through Pingré and later writers or compilers; no contemporary eyewitness account survives.
 1390,Comet in Europe,uncertain,Known only through Pingré and later writers or compilers; no contemporary eyewitness account survives.
 1391,"Stars fell scattering, an omen",uncertain,"Stars falling as an omen in a formulaic list of portents, set down in annals compiled two centuries later."
 1394,Comet in Europe,uncertain,Known only through Pingré and later writers or compilers; no contemporary eyewitness account survives.
@@ -255,7 +253,7 @@ year,title,grade,reason
 1458,Comet in Taurus,uncertain,Known only through Pingré and later writers or compilers; no contemporary eyewitness account survives.
 1460,Comet in Scotland,uncertain,Known only through Pingré and later writers or compilers; no contemporary eyewitness account survives.
 1473,Comet in Europe,uncertain,Known only through Pingré and later writers or compilers; no contemporary eyewitness account survives.
-1479,Comet in Arabia,uncertain,Known only through Pingré and later writers or compilers; no contemporary eyewitness account survives.
+1479,Comet in Arabia,record,"Knebel wrote it down and drew it at Basel the same spring, from hearsay."
 1481,A huge stone fell at Genoa,record,"A dated chronicle report of a stone fall at Genoa; the stone was not kept, so nothing physical confirms it."
 1492,Comet in Europe,uncertain,Known only through Pingré and later writers or compilers; no contemporary eyewitness account survives.
 1495,Star beside Tianjiang,record,"The Chinese record is solid, but the European side is only a bare Pingré listing, so one region stands."
@@ -276,7 +274,7 @@ year,title,grade,reason
 1521,Comet in Cancer,uncertain,Known only through Pingré and later writers or compilers; no contemporary eyewitness account survives.
 1522,Comet in the west,uncertain,Known only through Pingré and later writers or compilers; no contemporary eyewitness account survives.
 1523,Comet in Italy,uncertain,Known only through Pingré and later writers or compilers; no contemporary eyewitness account survives.
-1524,Comet in Europe,uncertain,Known only through Pingré and later writers or compilers; no contemporary eyewitness account survives.
+1524,Comet in Europe,uncertain,"A letter of three days later from Zara describes a light of one hour, in a storm; not a comet, and its nature is unknown."
 1525,Comet in Europe,uncertain,Known only from a European record that Pingré collected; no text survives to judge.
 1526,Comet in the east,uncertain,Known only through Pingré and later writers or compilers; no contemporary eyewitness account survives.
 1527,Flames with heads and swords over Westrich,uncertain,"A broadsheet of figures or riders in the sky; possibly an aurora, but the picture is fanciful."
@@ -285,12 +283,11 @@ year,title,grade,reason
 1533,Broom star at Wuche,confirmed,East Asian records carry this comet; Garcilaso's Inca omen merged into it is a later story.
 1533,Smoking star glossed as Venus,uncertain,"The codex's own gloss calls the smoking star Venus, so whether it was a comet is unclear."
 1534,Star at Tengshe,record,"The Chinese record is solid, but the European side is only a bare Pingré listing, so one region stands."
-1535,Comet in Milan,uncertain,Cardan saw a dim star by day at Milan at the duke's death; what it was is unclear.
 1535,"Sky sign of 4 Reed, still smoking in 1537",uncertain,A painted sky sign shown still smoking two years later; whether it was a meteor or comet is unclear.
 1536,Aurora from 6 to 7 in the evening,uncertain,Only cited years later in another broadsheet's list of earlier aurorae; no description of its own.
 1536,Aurora in the early evening,uncertain,Only cited years later in another broadsheet's list of earlier aurorae; no description of its own.
 1536,Star beside Tianbang,record,A Mingshi star with a dated track through named asterisms; the rule flagged 'Milky Way' as milk rain.
-1538,Comet in Europe,record,Apian observed and measured the comet from 17 to 21 January 1538.
+1538,Broom star in the west,record,Apian observed and measured the comet from 17 to 21 January 1538.
 1541,Comet in Europe,uncertain,Known only through Pingré and later writers or compilers; no contemporary eyewitness account survives.
 1543,Armed figures and rays over the Erzgebirge,uncertain,"A broadsheet of figures or riders in the sky; possibly an aurora, but the picture is fanciful."
 1544,Comet in Europe,uncertain,Known only from Chambers's list of a European comet; no text survives to judge.
@@ -474,3 +471,4 @@ year,title,grade,reason
 1650,A hot stone broke a window at Dordrecht,uncertain,"It came with lightning, and the stone is lost."
 1677,Green stones fell near Grossenhain,uncertain,Copper-green stones do not match any known meteorite.
 1738,A hundred cannon shots over Carpentras,uncertain,"Noise and holes, but no stone was found."
+1510,Two long comets from the north over Venice,uncertain,"An eyewitness saw it on one night only; an aurora fits better than a comet, but nobody says so."

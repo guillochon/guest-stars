@@ -10,6 +10,8 @@ dependencies = []
 [project.optional-dependencies]
 # Only needed to rebuild data/eras.csv from Wikipedia.
 eras = ["opencc-python-reimplemented"]
+# Only needed by research/ephemeris.py and research/periodic_comets.py.
+ephemeris = ["pyswisseph", "numpy", "scipy"]
 dev = ["pytest"]
 
 [project.scripts]
