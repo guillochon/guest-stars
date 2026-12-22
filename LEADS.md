@@ -352,9 +352,8 @@ landslide; Joshua's long day, Typhon, Phaethon and the lost Pleiad as datable co
 2191 and 1495 BCE, which rest on late compilers; Indian lists of comets with no year.
 
 **Meteorite craters.** Five with dates inside the register are on the page as computed markers: Kaali, Kamil, Campo del Cielo,
-Whitecourt and Wabar. Only Wabar has records that may tell of the fall. Left out as older than any text: Henbury (about 2200 BCE by Losiak 2023), Morasko
-(about 3000 BCE) and Ilumetsa (about 5100 BCE). To do: read the poems of Tarim behind the fireball of 1704 (al-Saqqaf 1940, cited by Basurah 2003),
-and watch for the full paper on Campo del Cielo, whose new date of 410-540 CE is so far a meeting abstract.
+Whitecourt and Wabar. Only Wabar has records that were proposed as the fall, and neither holds up well (finding 102). Left out as older than any text: Henbury (about 2200 BCE by Losiak 2023), Morasko
+(about 3000 BCE) and Ilumetsa (about 5100 BCE). To do: watch for the full paper on Campo del Cielo, whose new date of 410-540 CE is so far a meeting abstract.
 
 **Comets of long period.** `research/previous_visits.py` takes eleven great comets back one revolution. Control: it puts C/1861 J1
 in 1499, give or take a year and a half, and Hasegawa & Nakano link that comet to the one of April 1500. Of 55

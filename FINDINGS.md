@@ -704,6 +704,24 @@ Vanden Broecke 2006) not read.*
 - The white comet of "Sunday 16 February 1702" was seen on Sunday the 19th, and is the great comet of that month.
 - The two comets that the Anales put under 1617, from Diego de Mendoza's chronicle of Charcas, are probably those of November and December 1618.
 
+### 102. The "Wabar fireball" of 1704 was probably not a fireball
+*Strong that the poems do not describe one and that the published day is wrong; likely that they tell of something else. Checked 2026-12-22. Not found in SciX or on the web; Gnos et al. (2013), who
+discuss the claim, are read only in abstract*
+- **The claim tested.** Basurah (2003) dates the Wabar craters by two poems from Tarim to 1 September 1704. Later papers repeat it, and one website gives the fireball a path from south to north.
+- **Text.** Both poems are in al-Saqqaf, *Tarikh al-shu'ara' al-hadramiyyin*, vol. 2 (1359 AH, 1940), pp. 54 and 68. Our translation:
+  - *'Alawi b. 'Abd Allah Jamal al-Layl:* "On the night of Saturday a wind appeared with fire, a thing that filled us with dread. 'Why?' it was asked. I said: it came to part the wicked from the good. Tarim is
+    like Medina in this sense, like the bellows in the Prophet's saying. It is a sign to frighten us from our Lord, and God has a secret in it, you fool."
+  - *'Umar b. Abi Bakr Ba Yusuf al-Shibami:* "A fire appeared, a warning to the beholder; whoever saw it turned back with a flying heart. On the night of Saturday it was seen in pitch darkness, and
+    twenty-nine of Rabi' II. At Tarim they saw it, on plain evidence. Its year, my friend: date it *bi-Rabi' al-akhir*."
+- **What they do not say.** No sky, star or meteor, no path or direction, no thunder. Al-Saqqaf calls it "a fire like a wind in an outskirt of Tarim" and "the fire that blew in one of its quarters". A fire driven by the wind fits.
+- **What Tarim could have seen.** Wabar is 625 km away, in the north-northeast. A light there must be 31 km up to clear even a flat horizon. Coming from the northwest, as the glass around the craters is
+  usually read, the fireball would have stood under 5° high; from the south, about 11° at most. Tarim lies in a valley between cliffs.
+- **The date.** 1 September 1704 was a Monday. The night of Saturday is Friday evening, so 29 August, if the new crescent was caught on 1 August, when it was barely visible.
+- **Another year.** The letters of *bi-Rabi' al-akhir* add up to 1116, as al-Saqqaf has it. Without the *bi-*, which can be the plain word "by", they give 1114, whose 29 Rabi' II is Saturday 23 September 1702 in the
+  tabular calendar. The crescent speaks against it: it was easy to see a day too early for that.
+- **Could be wrong.** A light far off could have lit the whole valley, and the poets may have left out what everyone knew. The age of the craters (290 ± 38 years) still allows a fall in 1704.
+- **Register and code.** 1704 Aug 29; the Wabar marker; `research/tarim_fire.py`.
+
 ## Texts: copies, readings and translations
 
 ### 42. The early Joseon annals repeat whole sets of meteors

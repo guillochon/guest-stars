@@ -2212,6 +2212,9 @@ CITATIONS += [
     (r"(?:Williams|Gannett) 1785", "https://archive.org/details/mobot31753002119144"),
     (r"Silverman 2005", "https://doi.org/10.1016/j.jastp.2005.01.002"),
     (r"McMurry et al\. 2007", "https://doi.org/10.1071/WF05095"),
+    (r"al-Saqqaf 1940, vol\. 2, pp\. 54, 68", "https://archive.org/details/AAlexandrina-076418"),
+    (r"Basurah, al-I'jaz al-'ilmi 19", "https://www.eajaz.org/index.php/component/content/article/77-Nineteenth-issue/779-History-lint-meteor-crash-in-the-Empty-Quarter"),
+    (r"our calculation \(tarim_fire\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/tarim_fire.py"),
     (r"Ahn 2005", "https://doi.org/10.5140/JASS.2005.22.3.293"),
     (r"Zizhi tongjian 209", "https://zh.wikisource.org/wiki/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7209"),
     (r"Nithard, Histories", "https://www.thelatinlibrary.com/nithardus.html"),
@@ -2507,9 +2510,9 @@ CRATERS = [
      "Charcoal under the thrown-out earth shows that the crater is less than about 1,100 years old. It is 36 meters wide.",
      "Kofman et al. 2010", []),
     ("Wabar", "in the Empty Quarter of Arabia", 1714, 1676, 1752, "1676 to 1752",
-     "The glow stored in shocked sand gives an age of 290 years, give or take 38. Two fireballs have been proposed as the fall: one seen from Tarim "
-     "in 1704, which fits, and one over Riyadh in 1863 or 1891, which is too late.", "Prescott et al. 2004; Basurah 2003",
-     ["Great fireball seen from Tarim", "Fireball over Riyadh toward the south-east"])]
+     "The glow stored in shocked sand gives an age of 290 years, give or take 38. Two sights have been proposed as the fall. The fire at Tarim "
+     "in 1704 has the right date, but the poems that tell of it do not describe a fireball. The fireball over Riyadh in 1863 or 1891 is too late.", "Prescott et al. 2004; Basurah 2003",
+     ["A fire like a wind on the outskirts of Tarim", "Fireball over Riyadh toward the south-east"])]
 
 
 def craters(events: list[dict], track: int) -> list[dict]:
