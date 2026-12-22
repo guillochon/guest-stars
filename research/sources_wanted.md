@@ -24,8 +24,6 @@ out here, take its row out there too (`tests/test_site.py` checks).
   38 and 39, free on Persée: for the comets of his history. https://www.persee.fr/doc/rebyz_0766-5598_1981_num_39_1_2121
 - **van der Sluijs & Hayakawa 2023**, "A candidate auroral report in the Bamboo Annals", Adv. Space Res.: read only in abstract; the
   accepted manuscript is free. https://www.sciencedirect.com/science/article/am/pii/S0273117722000229
-- **Hayakawa et al. 2021**, "Three case reports on the cometary plasma tail in the historical documents", J. Space Weather Space
-  Clim. 11, 21 (760, 837, 1577): open access; read only in abstract. https://doi.org/10.1051/swsc/2020045
 
 ## Paywalled articles (institutional login)
 
