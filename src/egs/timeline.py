@@ -84,6 +84,9 @@ h1 em { font-style: italic; }
 h2 { font-family: var(--display); font-style: italic; font-weight: 400; font-size: 30px; margin: 0; }
 p { margin: 0; max-width: 66ch; }
 .lede::first-letter { font-family: var(--display); font-size: 3.1em; line-height: .82; float: left; padding: 5px 2px 0 0; color: var(--rubric); }
+.byline { font-style: italic; color: var(--muted); }
+.byline a { color: inherit; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 2px; }
+.byline a:hover { color: var(--rubric); text-decoration-color: currentColor; }
 .headgrid { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 18px 40px; align-items: start; }
 .headtext { display: flex; flex-direction: column; gap: 14px; }
 .plate { margin: 4px 0 0; }
@@ -356,6 +359,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <div class="kicker">Annals of the sky from antiquity to 1900</div>
     <h1><em>Guest</em> stars</h1>
     <p class="lede">Comets, guest stars, fireballs and other sky events recorded up to 1900 in the texts and catalogs that we searched. The first with a firm date is a meteor shower of 687 BCE; the few entries before it are legends, omens told long afterwards, and finds with no year of their own, such as two oracle bones. Each icon marks the most likely type of the event, and its color marks the region that recorded it. Select a type in the list below to pick out its events on the timeline. A line joins records of the same year in different cultures, and dashed arcs join the returns of six periodic comets (Halley, Swift–Tuttle, Tempel–Tuttle, Pons–Brooks, Ikeya–Zhang and C/1743 X1) and the eruptions of the recurrent nova T Coronae Borealis, about every 80 years. The band of unrecorded events at the top holds the returns that no record matches, computed from each comet's orbit, the eruptions of T CrB projected from its known ones, with bars for their uncertainty, supernovae dated from their remnants, the last visits of eleven great comets before the modern one, and three solar storms dated from tree rings; a dotted line ties each to any record close to its date. Select an event to read its record and to see the part of the sky that the record names.</p>
+    <p class="byline">by James at <a href="https://astrocrash.net/">astrocrash.net</a></p>
     </div>
     <figure class="plate">
       <button type="button" class="platebtn" id="plate" aria-label="Kepler's chart of the new star of 1604; select to read the record of the supernova of 1604">
