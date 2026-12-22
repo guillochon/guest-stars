@@ -1,6 +1,6 @@
 # Leads
 
-Passages that survived a close reading. None is confirmed.
+Passages that survived a close reading. None is confirmed. Conclusions of our own go in `FINDINGS.md`.
 
 ## 210 BCE: a comet in the last year of Qin Shihuang
 
@@ -272,7 +272,6 @@ cannot be traced back for centuries with any confidence, and they were faint.
   (1096 Oct 7) and the comet of 1097 Oct 4; Rodgers's bare comets of 1029 and 1052 against Pingré's
   1028/1031 and the Korean comet of 1053; the Byzantine aurora of 970 and the row for 971.
 - **Link's aurora of 934 Oct 14:** Dall'Olmo reads it as the Leonid shower of that night.
-- **Sunspots:** the 807 sunspot is filed as a sky glow; a sunspot type may be worth adding.
 - **Arabic meteor duplicates (Basurah 2012):** Rada & Stephenson no. 18 (952) is probably the shower of
   855; no. 20 (1060 Jan 22) and Cook 64 (1059 Dec 15) are probably one event; the 1026 event was a
   single meteor; the 1198 event belongs to 1199. Notes added; rows left in place.
@@ -350,8 +349,12 @@ legends (Yao, Jie, King Wu, Numa). Each has a nominal year and is graded uncerta
 
 **Rejected or left out:** the Tulli Papyrus (a modern fake); the planisphere K 8538 as a report of the Köfels
 landslide; Joshua's long day, Typhon, Phaethon and the lost Pleiad as datable comets; Pingré's comets between
-2191 and 1495 BCE, which rest on late compilers; Indian lists of comets with no year. The Kaali craters in Estonia are real but
-have no text and no agreed date. Henbury and Campo del Cielo have no dated tradition.
+2191 and 1495 BCE, which rest on late compilers; Indian lists of comets with no year.
+
+**Meteorite craters.** Five with dates inside the register are on the page as computed markers: Kaali, Kamil, Campo del Cielo,
+Whitecourt and Wabar. Only Wabar has records that may tell of the fall. Left out as older than any text: Henbury (about 2200 BCE by Losiak 2023), Morasko
+(about 3000 BCE) and Ilumetsa (about 5100 BCE). To do: read the poems of Tarim behind the fireball of 1704 (al-Saqqaf 1940, cited by Basurah 2003),
+and watch for the full paper on Campo del Cielo, whose new date of 410-540 CE is so far a meeting abstract.
 
 **Comets of long period.** `research/previous_visits.py` takes eleven great comets back one revolution. Control: it puts C/1861 J1
 in 1499, give or take a year and a half, and Hasegawa & Nakano link that comet to the one of April 1500. Of 55
@@ -376,7 +379,8 @@ al. 2022), are before any text. A possible excursion about 814-813 BCE is unconf
 years depending on the study; Kes 73, hidden by dust; Vela Junior, whose age is not settled.
 
 **Kreutz sungrazers.** Sekanina's scheme takes the comet of 372 BCE as the parent, with a swarm in 363 and returns in 1106 and
-1138. We cite it in those rows as his view.
+1138. We cite it in those rows as his view. Meyer & Kronk (2026) add a certain member: the first comet of November
+1618, from the Jesuit positions taken in India. It passed the Sun on 8 November at 0.007 au and seems to have broken up.
 
 **Medieval annals read in the Monumenta Germaniae Historica.** Some 25 rows known only as "Aurora listed in ..." now have a
 description. Matching an annal to a catalog entry is by date and place, since Link and Seydl are still unread. Points to settle:
@@ -384,7 +388,27 @@ description. Matching an annal to a catalog entry is by date and place, since Li
 - 923 Feb 1 (Newton) may be the display the Sens annals put under 919.
 - 955 June (Link) may be the headless dragon that the Chronicon Aquitanicum has in 956.
 - 888 Jan 13 may be a deathbed vision in Hermann of Reichenau.
-- No text found for 1105 Dec 23, 1118 Apr 13, 1130 (Jan 6, Aug 26, Oct 1) or 1168 (Jul, Aug).
+- No text found for 1105 Dec 23, 1130 (Jan 6, Aug 26) or 1168 (Jul, Aug).
+
+**Fritz's aurora catalog (1873).** Read to 1716, with new rows from 1571 on where he gives a place, an observer or a description. Up to 1569 it gave a description or a named chronicle for some 20 more of the bare rows, but Fritz
+took much from late compilers (Frobesius, Lycosthenes, Schönning), so these say who his source was. Points to settle:
+- 1309 Feb 26 (Link) is 1307 Feb 26 in Fritz, with the same day and place.
+- Fritz lists some fireballs as auroras: 17 November 1623, and probably 19 July 1686.
+- Tycho Brahe's log (Historia coelestis, 1666) has three nights with "chasmata" that a search of its scanned text can find (1590, 1592,
+  1595). It should be read for more. His weather diary (printed 1876) is in the register in full: 77 nights, matching la Cour's table.
+- David Fabricius's Calendarium historicum (Emden yearbook 6) is in the register. The printed text leaves out most of his daily weather notes,
+  so the manuscript may hold more auroras. Yearbook 7 has his letters to Kepler: in one he says the rays run together about 10° south of
+  the zenith, not at it, which is the direction of the magnetic field. The letters should be read in full.
+- Towns that kept the old calendar need ten days added between 1582 and 1699. Hellmann's Nuremberg and Württemberg dates were wrong for this
+  reason (FINDINGS.md 26 and 27). Fritz had already converted his Kassel dates: the nights he puts at and near new Moon in 1627 fit only the
+  new calendar.
+- 1182 (Link, Silverman) is the snake in the sky of Nicetas Choniates, already here as a possible comet.
+
+**Florentine years.** Florence began its year on 25 March, so a date from January to March is one year later for us. Two of Dall'Olmo's
+dates from Matteo Villani had missed this (1 March 1354, 9 February 1361) and are corrected from Villani's text. Dates that catalogs
+take from Pisa, Siena, Venice or England need the same check.
+
+**The 1117 and 1118 auroras of December.**
 - The 1118 Dec 20 aurora of Guillaume de Nangis repeats the words of the Gembloux chronicle for 16 Dec 1117. The two rows
   could be merged.
 
@@ -444,12 +468,78 @@ would put an eruption near 700; we have no guest star in Puppis or Vela near the
 like Saturn's; it has since turned red. This is a real change in a star seen in antiquity, but a slow one with no date, so it has no
 row. The page would need a type for it.
 
+**Sunspots seen by eye.** The page now has a type for them: 195 records, from Yau & Stephenson (1988) for East Asia (entries of one
+year and one court are folded together) and Simpson (2020) for the West, whose false and doubtful cases are left out. Left out of
+Yau & Stephenson: no. 151 (dated only to 1573-1619), no. 185 (seen during the total eclipse of 1650 Oct 25), and nos. 228 on (after 1900).
+Their no. 224 is the transit of Venus of 1874 Dec 9 (Hayakawa et al. 2019). Two reports from al-Andalus, by Ibn Rushd (perhaps 1068)
+and Ibn Bajja (about 1100-1140), look genuine but have no year. The Königsberg report of 1593 Apr 18 is undecided. Wang & Li (2022)
+have more Chinese records of 1618 that we have not added.
+`research/sunspots_auroras.py` asks whether red glows crowd around the spots. Of 112 spots dated to the day between 300 and 1609, 8 have
+a glow within three days, against about 2.3 when the spots are shifted by whole years, and 10 within a week against about 5. Windows of 15
+and 60 days do no better than shifts of one to three years; 30 days does slightly better. Much of the match may only show that both follow
+active decades. Two good cases are October 1604 (a Korean spot and Fabricius's auroras, FINDINGS.md 30) and December 1590: spots seen from an English ship on the 17th, 18th and 26th, and Tycho Brahe's
+aurora on the 20th, all in the new calendar.
+
+**Records against the 11-year cycle.** Two tests, both run by sliding the records in time and counting how often chance does as well.
+- 960-10 BCE, against the solar modulation of Brehm et al. (2025): no match. The 48 years with a possible aurora in Stothers, Hayakawa
+  or Yau are no closer to the peaks of the cycle than slid ones, and no more often in active decades. The rains of milk and blood fall in
+  slightly more active decades than the fires in the sky, but this was one of many comparisons. Either the dates of the cycle, or
+  the reading of these portents as aurorae, is not good enough (`research/solar_cycles_bce.py`).
+- 976-1441, against the cycles of Usoskin et al. (2021), as a check of the method: a weak match. Sunspots seen by eye fall in cycles
+  with a mean sunspot number of 70 against 44 for slid ones (matched by 10 of 116 slides), and red glows in Europe and Syria 57 against 43
+  (2 of 116). The East Asian glows show little (14 of 116) (`research/solar_cycles_medieval.py`).
+
+**Smaller bursts in tree rings.** Brehm et al. (2021) proposed solar storms in 1052 and 1279. Scifo et al. (2024) could not find either in
+other trees, and Miyake et al. (2026) find a small rise in 1279-1280 whose cause stays open, so neither is marked on the page.
+
+**Medieval European meteors.** Martínez Usó & Marco Castillo (2017) recheck Dall'Olmo's list and give 381 entries. 85 new rows
+came from it, and 21 rows have better dates. Three were in the wrong year: 1040 (Benevento, really 1094), 1468 (really 1456, which
+the height of the Moon in the text confirms) and 1472 (really 1471, from the weekday and an eclipse). They read "fiery battle lines"
+as showers; we keep those as aurorae. Where a sight lasted too long or stood still, we call it uncertain or something else
+(1301, 1347, 1451, and 750, where the Latin says three suns). Vague entries and likely copies were left out, among them 602, 652/654,
+741, 747, 749, 770, 904, 1002, 1019, 1020, 1059, 1088, 1114, 1255, 1285 and 1309.
+
 **Weighed and left out:**
 - Algol's period in the Cairo Calendar, about 1200 BCE (Jetsu et al. 2013, Porceddu et al. 2018): lucky and unlucky days, not a
   sighting on a date.
 - The airburst said to have destroyed Tall el-Hammam about 1650 BCE (Bunch et al. 2021): Scientific Reports retracted the paper in 2025.
+- The airburst said to have ended the Hopewell culture in Ohio between 252 and 383 (Tankersley et al. 2022): retracted in 2023, after
+  Nolan et al. (2023) and Neuhäuser & Neuhäuser (2022) refuted it.
+- The Luna Structure in Gujarat as a crater of Harappan times: Asokan et al. (2026) find slag, probably from copper smelting, and no
+  trace of a meteorite.
+- The rock carvings of Skelnovsky on the Don as a record of the sky (Vodolazhskaya & Nevsky 2013): undated, and the reading is a guess.
 - The Burzahama rock carving in Kashmir as a supernova: no date, and the reading is a guess.
+- The Dinoyo inscription of 760 in Java as a sign of Halley's comet (Imandiharja & Arifyanto 2024): the text names no comet.
 - Park & Chae's extra returns of Pons-Brooks: the positions do not fit.
 
-**Not yet read closely:** Michael the Syrian for 1106-1150, and the English annals for
-1188 Dec 20, 1195 Sep 10 and 1387.
+**India before 500.** Still nothing that can be dated. Parashara's list of 26 comets, and those of Garga, Narada and others, survive
+only as quoted by Varahamihira (about 550) and Ballala Sena (12th century), without years. The comet over the Mahabharata war, and
+the comets read into the Rigveda, the tale of Nahusha or the fish of Vishnu (Das Gupta 2014, Iyengar 2006 and 2010), have no year
+either. The oldest row is a Tamil elegy of the 2nd century on a fireball (Purananuru 229).
+
+**The corona and prominences.** The register leaves eclipses out, but keeps those where someone may have seen the Sun's corona or
+prominences: 709 BCE (Hayakawa et al. 2025; the words are only in the Hanshu, some six centuries later), 96, 968, 1185, 1230, 1239,
+1706, 1715 and 1733. 968 is the first clear one. In the monthly solar curve of Brehm et al. (2025) 709 BCE falls on a peak of the
+11-year cycle. Left out: Plutarch's light around the rim (On the Face in the Moon 19), because the eclipse may be that of 71, 75 or
+83; the "ear-rings" at the ring eclipse of 21 January 1292 (Wang & Siscoe 1980), an ordinary Chinese term for halos; the undated
+omens in the Kaiyuan zhanjing.
+
+**Aurorae and cycles, 1540-1640.** Petrovay et al. (2026) find the minima of eight or ten cycles from aurorae alone. Tested against their
+dates (`research/solar_cycles_1540_1640.py`), our European glows from 1559 fall in the active part of the cycle in 67% of their years,
+against 60% by chance (7 of 80 slides do as well), but they largely share the same sources. Naked-eye sunspots, which they did not
+use, do no better than chance. Neither do the Korean glows, as expected if many are airglow, the reason they leave Korea out.
+
+**Armenian manuscripts.** Barsegian & Parsamian (1990) and Barsegian et al. (2003), free at arar.sci.am, give the texts in Russian. Their
+"supernova of 716" is Samuel of Ani's copy, under a wrong year, of the signs of 744-745 in Michael the Syrian. Their two "novae of 762"
+may be Halley's comet of 760, east and then west, and their two comets of 1625 those of November 1618. These three readings are ours. No
+other record of the comet of 8 March 1483 was found. Vsekhsvyatskij & Tumanyan (1970) have 64 more Armenian texts on comets, still unread.
+
+**Chladni's list of falls (1819).** Read for stones and iron to 1800 and for fireballs to 1700; it quotes the chronicles that Greg's catalog
+only names. Two of its Muslim years come out one year off when converted (AH 285 is 898, AH 411 is 1020), and AH 1028 is 1619, not 1618. Left out:
+cases Chladni himself takes for hail or a building stone; undated temple stones (Pessinus, Emesa, Abydos, Ephesus, Mecca); a Java story of
+the 1400s or 1500s that is about lightning; falls of dust, ash and slime. He dates the Benares fall six days early (Howard 1802). Falls after
+1800 and fireballs after 1700 are not read yet.
+
+**Displays with no text found:** 1188 Dec 20, 1195 Sep 10 and 1387 Oct 14 in England are known from lists only. Coggeshall,
+Gervase, Diceto, Howden vol. 3, Newburgh, Torigni, the Melrose chronicle, the annals of Luard vols. 1, 2 and 4, Knighton and
+the Polychronicon continuation do not seem to have them (searched by word in scanned text, so a misread word could hide one).

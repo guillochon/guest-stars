@@ -11,7 +11,7 @@ Columns:
 - year: integer year; negative is BCE (-687 is 687 BCE; there is no year 0).
 - year_label: the year as read, e.g. "687 BCE" or "1054 CE".
 - date: month and day or season when known (Julian before 1582, Gregorian after), else empty.
-- type: comet, nova, supernova, meteor, sky (aurora, red or dark sky), planet (seen by day, or all five gathered), or uncertain.
+- type: comet, nova, supernova, meteor, sky (aurora, red or dark sky), sunspot (a dark spot seen on the Sun by eye), planet (seen by day, or all five gathered), or uncertain.
 - type_label: the type in words.
 - event: a short title. common_name: the modern name, if any (e.g. Halley's comet, SN 1054).
 - recorded_in: the cultures that recorded it, separated by "; ".

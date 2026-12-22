@@ -11,10 +11,10 @@ out here, take its row out there too (`tests/test_site.py` checks).
 
 ## Free in a normal browser (our scripts were stopped by bot checks)
 
-- **Fritz 1873**, *Verzeichniss beobachteter Polarlichter*: the old European aurora catalog.
-  https://babel.hathitrust.org/cgi/pt?id=wu.89119127843
+- **Fritz 1873**, *Verzeichniss beobachteter Polarlichter*: the old European aurora catalog, in full view on Google Books. Read to 1716
+  (pp. 14-27); the entries from 1717 on are unread. https://books.google.com/books?id=vD8D_NC3i8QC
 - **Britton 1937**, *A Meteorological Chronology to A.D. 1450*, Geophysical Memoirs 70: possibly in the Met Office
-  Digital Library, https://digital.nmla.metoffice.gov.uk
+  Digital Library, https://digital.nmla.metoffice.gov.uk (its front page opens for us; the search asks for a browser check)
 - **Sauter 2018**, *All the heavens just and true* (thesis, University of Southern Queensland): sky records in Georgian
   manuscripts, the best way in to Georgia. https://doi.org/10.26192/5f697128dccd2 (file Sauter_2018_whole.pdf)
 - **Meteoritical Bulletin Database** write-ups: days and circumstances of 14 Japanese falls that rest on a fan-made list
@@ -26,9 +26,6 @@ out here, take its row out there too (`tests/test_site.py` checks).
 - **D'Orazio 2007**, "Meteorite records in the ancient Greek and Latin literature", Geological Society Special Publications 273,
   215-225: a catalog that sorts likely falls from myths; needed to grade Livy's rains of stones.
   https://doi.org/10.1144/gsl.sp.2007.273.01.17
-- **Martínez Usó & Marco Castillo 2017**, "A review of the Dall'Olmo survey of meteors, meteor showers and meteorites in the Middle
-  Ages", Journal for the History of Astronomy 48, 62-120: corrected dates and texts for medieval European meteors.
-  https://doi.org/10.1177/0021828617693081
 - **Yong-Ki et al. 2019**, "Comet 27P/Crommelin observed in ancient Korea", Journal for the History of Astronomy 50, 447-455: a
   periodic comet whose early returns we do not draw. https://doi.org/10.1177/0021828619877965
 - **Köhler 2002**, "Meteors and comets in ancient Mexico", Geological Society of America Special Paper 356: Aztec records.
@@ -49,10 +46,25 @@ out here, take its row out there too (`tests/test_site.py` checks).
   https://archaeopresspublishing.com/ojs/index.php/aramazd/article/view/952
 - **Cui et al. 2025**, Icarus 429, 116382: the case for 322P/SOHO as the comet of 254; read only in abstract.
   https://doi.org/10.1016/j.icarus.2024.116382
-- **Martínez-González 2026**, RNAAS 10, 188 and 215: Maya accessions on the dates of the comets of 770 and 773; read only in
-  abstract. https://doi.org/10.3847/2515-5172/ae8791
 - **van der Sluijs & Hayakawa 2023**, Adv. Space Res.: early Chinese candidate aurorae; read only in abstract.
   https://doi.org/10.1016/j.asr.2022.01.010
+- **Iyengar 2006**, "On some comet observations in ancient India", Journal of the Geological Society of India 67, 289-294:
+  Parashara's 26 comets in full. https://doi.org/10.17491/jgsi/2006/670302
+- **Shiba 2024**, "Geminid meteors in ancient Chinese records", WGN 52, 42-45: Geminids from the 11th to the 15th century; read
+  only in abstract. https://ui.adsabs.harvard.edu/abs/2024JIMO...52...42S
+- **Hayakawa et al. 2021**, "Three case reports on the cometary plasma tail in the historical documents", J. Space Weather Space
+  Clim. 11, 21 (760, 837, 1577), and "Graphical evidence for the solar coronal structure during the Maunder minimum", same volume, 1
+  (1706, 1715): both open access, but the site refuses our reader; read only in abstract. https://doi.org/10.1051/swsc/2020045 and
+  https://doi.org/10.1051/swsc/2020035
+- **Hayakawa et al. 2024**, on Matthew Paris's drawings of the eclipse of 1230, MNRAS 530, 3150: read only in abstract.
+  https://doi.org/10.1093/mnras/stad3874
+- **Martínez Usó & Marco Castillo 2022**, "A possible reference to the solar corona in a contemporary report of the AD1239 eclipse",
+  JHA 53, 415: read only in abstract; the wording of the report is wanted. https://doi.org/10.1177/00218286221125189
+- **Stephenson et al. 2023**, "Investigation of Shang Dynasty Oracle Bones and Eclipses": read only in abstract.
+  https://doi.org/10.1007/978-3-031-29493-8_22
+- **Steele & Ganguli 2022**, "Babylonian records of transient astronomical phenomena", Astronomische Nachrichten 343, e20220031: a
+  catalog of the halos, meteors and comets in the diaries, to check against our reading of the tablets on Oracc.
+  https://doi.org/10.1002/asna.20220031
 - **Winkler 2013**, Revue d'Égyptologie 64: the star of the Gebel Barkal stela. https://doi.org/10.2143/RE.64.0.3011336
 - **Hasegawa 2002**, PASJ 54, 1091: orbits of ten ancient and medieval comets. https://doi.org/10.1093/pasj/54.6.1091
 - **Hasegawa & Nakano 2001**, PASJ 53, 931: possible Kreutz sungrazers in historical records; read only in abstract.

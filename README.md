@@ -112,7 +112,7 @@ a record misdated by our year mapping, or a passage of rhetoric.
 One lead stands: the comet of 210 BCE; see `LEADS.md`. The Assyrian,
 Babylonian and Roman branches gave no new event.
 
-`data/timeline.csv` holds about 4,100 events up to 1900, firmly dated from 687 BCE, and
+`data/timeline.csv` holds about 4,600 events up to 1900, firmly dated from 687 BCE, and
 `out/timeline/index.html` draws them as the page "Guest stars". The 216 events
 before 186 CE were checked one by one (Han treatises, Yau's aurorae, the Greek
 and Latin records in `research/greco_roman.md`, and Ho 1962, Hasegawa 1980,
@@ -125,7 +125,19 @@ one row per catalog entry:
 - meteors and other events: Imoto & Hasegawa (1958), Rada & Stephenson (1992),
   Cook (1999), Dall'Olmo (1978), Yau et al. (1994), and papers on single
   aurorae, dust veils and novae.
-LEADS.md lists the catalog errors corrected along the way.
+- sunspots seen by eye: Yau & Stephenson (1988) and Simpson (2020);
+  `research/sunspots_auroras.py` compares them with the aurorae,
+  `research/glows_two_continents.py` compares the aurorae of East Asia with those of the West,
+  `research/hven_aurorae.py` tests the aurora nights of Tycho Brahe's weather diary,
+  `research/comet_1585.py` places the comet of 1585 on the night his student first saw it,
+  `research/planets_named.py` finds the planets behind the "new star" of 1136 at Prague,
+  and `research/solar_cycles_bce.py` and `research/solar_cycles_medieval.py` test
+  the records against the 11-year cycle in tree rings;
+- medieval European meteors: Martínez Usó & Marco Castillo (2017), who correct
+  Dall'Olmo's dates.
+
+LEADS.md lists the catalog errors corrected along the way. `FINDINGS.md` tracks the results that are our own:
+records we linked to one another, dates we corrected, and tests we ran.
 
 Arcs join the returns of six periodic comets: Halley from 1404 BCE, Swift-Tuttle
 from 1497 BCE, Tempel-Tuttle from 868, Pons-Brooks from 33, Ikeya-Zhang and
@@ -133,7 +145,8 @@ C/1743 X1 (the lists are in `src/egs/timeline.py`, each with its source). The
 previous visits of great comets (`data/visits.json`) are integrated by
 `research/previous_visits.py`, and `research/halley_visibility.py` works out how
 well each early return of Halley could be seen. `research/planet_gatherings.py`
-computes the gatherings of the five planets. A return with no record is a faint
+computes the gatherings of the five planets. Five young meteorite craters
+(`CRATERS` in `src/egs/timeline.py`) have a bar over the range of their dates. A return with no record is a faint
 marker in the band of unrecorded events, and a dotted line ties it to any
 record close to its date. Events with a named asterism or constellation have a
 small sky map: the positions are in `ASTERISMS` and `CONSTELLATIONS`; the stars
@@ -162,4 +175,4 @@ the hand judgments that override it. About 2,500 rows were reviewed by hand on 2
 before 500, everything outside East Asia, and every uncertain or sky row.
 
 Research notes: `research/sources_wanted.md` lists the works we could not reach; `LEADS.md` lists open
-questions; `research/factcheck_2026-12-20.md` is a check of 50 sampled rows against their sources.
+questions and `FINDINGS.md` our own results; `research/factcheck_2026-12-20.md` is a check of 50 sampled rows against their sources.

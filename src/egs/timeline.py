@@ -328,6 +328,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <symbol id="i-meteor" viewBox="0 0 24 24"><path d="M21 3L8 16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M17 3l-7 7M21 8l-6 6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><path d="M6.5 14.5l1.2 2.3 2.3 1.2-2.3 1.2-1.2 2.3-1.2-2.3L3 18l2.3-1.2z" fill="currentColor"/></symbol>
     <symbol id="i-sky" viewBox="0 0 24 24"><path d="M2 9c3-4 5 4 8 0s5 4 8 0 3 1 4 0M2 14c3-4 5 4 8 0s5 4 8 0 3 1 4 0M2 19c3-4 5 4 8 0s5 4 8 0 3 1 4 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
     <symbol id="i-planet" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="currentColor"/><ellipse cx="12" cy="12" rx="10.5" ry="3.6" fill="none" stroke="currentColor" stroke-width="1.5" transform="rotate(-22 12 12)"/></symbol>
+    <symbol id="i-sunspot" viewBox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 1 0 0 19a9.5 9.5 0 1 0 0-19zM14.6 7a2.9 2.9 0 1 1 0 5.8a2.9 2.9 0 1 1 0-5.8zM8.7 13.2a1.9 1.9 0 1 1 0 3.8a1.9 1.9 0 1 1 0-3.8z" fill="currentColor" fill-rule="evenodd"/></symbol>
     <symbol id="i-uncertain" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3.2 2.6"/><path d="M9.2 9.6a2.9 2.9 0 1 1 4.3 2.5c-.9.5-1.5 1.1-1.5 2.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="17.2" r="1.1" fill="currentColor"/></symbol>
     <symbol id="r-china" viewBox="0 0 24 24"><path d="M7.5 7.5V3.5h2.6v4M13.9 7.5v-4h2.6v4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3.5 7.5h17v1.3h-1C19 13 16 16 12 16s-7-3-7.5-7.2h-1z" fill="currentColor"/><path d="M8 14.6l-1.6 6.4M16 14.6l1.6 6.4M12 16v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
     <symbol id="r-meso" viewBox="0 0 24 24"><path d="M2.5 21h19v-3.6h-2.2v-3.6h-2.6v-3.6H14V6.6h-4v3.6H7.3v3.6H4.7v3.6H2.5zM11.2 21v-10h1.6v10z" fill="currentColor" fill-rule="evenodd"/><path d="M10.6 6.6V4h2.8v2.6" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
@@ -427,7 +428,7 @@ for (let b = Y0; b < Y1; b += BLK) {
 const xOf = y => { let x = X0, k = 0; for (let b = Y0; b < Y1; b += BLK, k++) { x += Math.min(Math.max(y - b, 0), BLK) * SCALE[k]; if (y < b + BLK) break; } return x; };
 const yearAt = x => { let b = Y0, x0 = X0; for (const s of SCALE) { if (x <= x0 + BLK * s) return b + (x - x0) / s; x0 += BLK * s; b += BLK; } return Y1; };
 // Tracks above the lanes hold computed markers that no record matches: one per periodic comet,
-// then the supernova remnants, T CrB, and the long-period comets and solar storms. TRACK(k) is the middle of track k.
+// then the supernova remnants, T CrB, the long-period comets and solar storms, and the meteorite craters. TRACK(k) is the middle of track k.
 const NTR = 1 + Math.max(...EVENTS.filter(e => e.computed).map(e => e.track));
 const TRACK = k => 44 + k * 17;
 const W = xOf(Y1) + 30, LH = 84, TOP = TRACK(NTR) - 2, H = TOP + LANES.length * LH + 34;
@@ -631,7 +632,7 @@ drawScrub();
 document.getElementById("legend").innerHTML =
   Object.keys(TYPES).map(t => `<button type="button" data-t="${t}" aria-pressed="false">${icon(t)}${TYPES[t]}</button>`).join("") +
   LANES.map(l => `<span>${region(l[0])}${l[0] === "rome" ? "Europe" : l[1]}</span>`).join("") + `<span>${region("americas")}The Americas</span><span>${region("oceania")}Oceania</span>` +
-  `<span><svg class="ghosticon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-comet"/></svg>Computed return of a periodic comet, projected eruption of the recurrent nova T CrB, supernova dated from its remnant, earlier visit of a great comet, or solar storm dated from tree rings, with no record</span>` +
+  `<span><svg class="ghosticon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-comet"/></svg>Computed return of a periodic comet, projected eruption of the recurrent nova T CrB, supernova dated from its remnant, earlier visit of a great comet, solar storm dated from tree rings, or meteorite crater dated from the ground, with no record</span>` +
   `<span><svg viewBox="0 0 12 12" aria-hidden="true" style="width:13px;height:13px"><circle class="pos" cx="6" cy="6" r="4.6"/><circle class="posdot" cx="6" cy="6" r="1.5"/></svg>Place in the sky named; select for a map</span>`;
 
 const detail = document.getElementById("detail");
@@ -654,6 +655,7 @@ function select(i, fromChart) {
     chart.querySelectorAll(".arc, .arclabel").forEach(x => x.classList.toggle("hot", +x.dataset.a === ai));
     note(a.kind === "comet" ? `Possibly ${a.label}: it passed perihelion on ${a.pts[n].date}, by the computed orbit. The dotted line joins this record to that return.`
       : a.kind === "visit" ? `Possibly the previous visit of ${a.label}, computed for ${a.pts[n].date}. The dotted line joins this record to it.`
+      : a.kind === "crater" ? `Proposed as the fall that made the crater ${a.label}, dated to ${a.pts[n].date} from the ground. The dotted line joins this record to it.`
       : a.kind === "storm" ? `Discussed with the solar storm that tree rings date to ${a.pts[n].date}. The dotted line joins this record to it.`
       : a.kind === "nova" ? `Possibly an eruption of ${a.label}, projected for ${a.pts[n].date}. The dotted line joins this record to it.`
       : `Possibly the supernova that left the remnant ${a.label}, dated to ${a.pts[n].date} from the remnant. The dotted line joins this record to it.`); }
@@ -1083,7 +1085,7 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Elias of Nisibis.*", "https://archive.org/details/LaChronographieDelieBarShinaya"),
     (r"Maden 2020", "https://doi.org/10.5194/angeo-38-889-2020"),
     (r"Broutian 1988", "https://arar.sci.am/Content/110234/file_0.pdf"),
-    (r"Barsegian & Epremian 1989", "https://scixplorer.org/abs/1989CoBAO..61..154B/abstract"),
+    (r"Barsegian & Epremian 1989", "https://arar.sci.am/Content/110258/file_0.pdf"),
     (r"Neuhäuser & Neuhäuser 2015", "https://doi.org/10.1002/asna.201412160"),
     (r"Neuhäuser et al\. 2021", "https://doi.org/10.1016/j.icarus.2020.114278"),
     (r"Gregory of Tours, Historiae.*", "https://www.thelatinlibrary.com/gregorytours.html"),
@@ -1260,7 +1262,7 @@ CITATIONS: list[tuple[str, str]] = [
     ('Cedrenus', 'https://archive.org/details/bub_gb_WM0GAAAAQAAJ'),  # 1: CSHB ed. (Bekker 1838)
     ('Chimalpahin 2006, 228-229', 'https://openlibrary.org/works/OL1737593W'),  # 3: Annals of His Time (2006), Open Library record
     ('Chronica Sancti Benedicti', 'https://www.dmgh.de/mgh_ss_3/'),  # 1: MGH SS 3
-    ('Chronicle of Melrose', 'https://en.wikipedia.org/wiki/Chronicle_of_Melrose'),  # 4: Wikipedia
+    ('Chronicle of Melrose( \\d+)?', 'https://archive.org/details/chronicdemailros00melruoft'),  # 1: Stevenson ed. 1835
     ('Chronicle of Zuqnin', 'https://en.wikipedia.org/wiki/Chronicle_of_Zuqnin'),  # 4: Wikipedia
     ('Chronicon Bremense', 'https://de.wikipedia.org/wiki/Rynesberch-Chronik'),  # 4: German Wikipedia on the Bremen chronicle (Rinesberch-Schene)
     ('Chronicon Parmense', 'https://en.wikipedia.org/wiki/Rerum_italicarum_scriptores'),  # 4: Wikipedia on RIS, where it is edited (RIS 9.9)
@@ -2048,7 +2050,6 @@ CITATIONS += [
     # the comets of the 4th to 9th centuries, from the group at Sormano and Valencia
     (r"Kinsman & Asher 2017", "https://arxiv.org/abs/1707.08246"),
     (r"Kinsman & Asher 2020", "https://arxiv.org/abs/2002.00106"),
-    (r"Martínez-González 2026", "https://doi.org/10.3847/2515-5172/ae8791"),
     (r"Lodders 2024", "https://www.hou.usra.edu/meetings/metsoc2024/pdf/6466.pdf"),
     (r"Papyrus Hermitage 1115", "https://en.wikipedia.org/wiki/Tale_of_the_Shipwrecked_Sailor"),
     (r"Jastrow & Clay 1920", "https://www.gutenberg.org/ebooks/11000"),
@@ -2068,6 +2069,74 @@ CITATIONS += [
     (r"Patterson et al\. 2013", "https://arxiv.org/abs/1212.5836"),
     (r"Kimeswenger et al\. 2021", "https://arxiv.org/abs/2110.03935"),
     (r"Castro Segura et al\. 2021", "https://arxiv.org/abs/2008.07462"),
+    (r"Yau & Stephenson 1988.*", "https://articles.adsabs.harvard.edu/pdf/1988QJRAS..29..175Y"),
+    (r"Simpson 2020", "https://articles.adsabs.harvard.edu/pdf/2020JBAA..130...15S"),
+    (r"Hayakawa et al\. 2019 \(Venus transit\)", "https://arxiv.org/abs/1908.02452"),
+    (r"Wang & Li 2022", "https://doi.org/10.1007/s11207-022-02046-w"),
+    (r"Carrasco et al\. 2020", "https://arxiv.org/abs/2011.00340"),
+    (r"Neuhäuser et al\. 2020", "https://doi.org/10.1002/asna.202013654"),
+    (r"Stephenson & Willis 1999", "https://scixplorer.org/abs/1999A%26G....40f..21S/abstract"),
+    (r"Usoskin et al\. 2021", "https://arxiv.org/abs/2103.15112"),
+    (r"Miyake et al\. 2026", "https://doi.org/10.1098/rsta.2025.0264"),
+    (r"Basurah 2003", "https://repository.arizona.edu/handle/10150/655725"),
+    (r"Philby 1933", "https://en.wikipedia.org/wiki/Wabar_craters"),
+    (r"Wynn & Shoemaker 1997", "https://www.mail-archive.com/meteorite-list@meteoritecentral.com/msg06848.html"),
+    (r"Prescott et al\. 2004", "https://doi.org/10.1029/2003JE002136"),
+    (r"Losiak et al\. 2016", "https://doi.org/10.1111/maps.12616"),
+    (r"Losiak et al\. 2024", "https://www.hou.usra.edu/meetings/lpsc2024/pdf/1499.pdf"),
+    (r"Losiak 2023", "https://doi.org/10.2478/mgrsd-2023-0016"),
+    (r"Sighinolfi et al\. 2015", "https://doi.org/10.1111/maps.12417"),
+    (r"Kofman et al\. 2010", "https://doi.org/10.1111/j.1945-5100.2010.01118.x"),
+    (r"Stow, Annals of England", "https://en.wikipedia.org/wiki/John_Stow"),
+    (r"Martínez Usó & Marco Castillo 2017", "https://riunet.upv.es/bitstreams/588bbf32-9f2d-4e9d-b3c5-3d6659febdda/download"),
+    (r"Hartung 1976", "https://ui.adsabs.harvard.edu/abs/1976Metic..11..187H/abstract"),
+    (r"Withers 2001", "https://ui.adsabs.harvard.edu/abs/2001M%26PS...36..525W/abstract"),
+    (r"Westminster chronicle \(Polychronicon vol\. 9\)", "https://archive.org/details/polychroniconran09higd"),
+    (r"Annales de Oseneia|Annales de Wigornia", "https://archive.org/details/annalesmonastici04luar"),
+    (r"Annales de Theokesberia", "https://archive.org/details/annalesmonastici01luar"),
+    (r"Chronicle of 754", "https://la.wikisource.org/wiki/Chronicon_(Isidorus_Pacensis)"),
+    (r"Martínez-González 2026c", "https://doi.org/10.3847/2515-5172/ae4c8a"),
+    (r"McBeath & Gheorghe 2007", "https://adsabs.harvard.edu/pdf/2007JIMO...35..139M"),
+    (r"Nardi 2023", "https://ui.adsabs.harvard.edu/abs/2023JAHH...26..878N"),
+    (r"Priani Saisó et al\. 2024", "https://ui.adsabs.harvard.edu/abs/2024JAHH...27...73S"),
+    (r"Meyer & Kronk 2026", "https://ui.adsabs.harvard.edu/abs/2026JAHH...29...93M"),
+    (r"Venkateswaran & Kapoor 2026", "https://ui.adsabs.harvard.edu/abs/2026JAHH...29..125V"),
+    (r"Purananuru 229", "https://en.wikipedia.org/wiki/Purananuru"),
+    (r"Fuller & Hamacher 2017", "https://ui.adsabs.harvard.edu/abs/2017JAHH...20..349F"),
+    (r"Vaquero 2026", "https://doi.org/10.3847/2515-5172/ae728a"),
+    (r"Gorelli 2023", "https://ui.adsabs.harvard.edu/abs/2023eMetN...8..149G"),
+    (r"Sears & Sears 1977", "https://doi.org/10.1111/j.1945-5100.1977.tb00330.x"),
+    (r"Hayakawa et al\. 2025", "https://doi.org/10.3847/2041-8213/ae0461"),
+    (r"Chunqiu", "https://zh.wikisource.org/wiki/春秋"),
+    (r"Murata & Hayakawa 2024", "https://doi.org/10.5209/dmae.94559"),
+    (r"Hayakawa et al\. 2021 \(comet tails\)", "https://doi.org/10.1051/swsc/2020045"),
+    (r"Hayakawa et al\. 2021 \(corona\)", "https://doi.org/10.1051/swsc/2020035"),
+    (r"Hayakawa et al\. 2024", "https://doi.org/10.1093/mnras/stad3874"),
+    (r"Hayakawa et al\. 2026", "https://arxiv.org/abs/2604.24503"),
+    (r"Liu, Liu & Ma 2003", "https://ui.adsabs.harvard.edu/abs/2003JAHH....6...53L"),
+    (r"Wang & Siscoe 1980", "https://ui.adsabs.harvard.edu/abs/1980SoPh...66..187W"),
+    (r"Stephenson et al\. 2023", "https://doi.org/10.1007/978-3-031-29493-8_22"),
+    (r"Philostratus, Life of Apollonius 8\.23", "https://www.livius.org/sources/content/philostratus-life-of-apollonius/philostratus-life-of-apollonius-8.21-25/"),
+    (r"Chambers 1902", "https://archive.org/details/storyofeclipses00chamrich"),
+    (r"Leo the Deacon, History 4\.11", "https://archive.org/details/leonisdiaconica00liutgoog"),
+    (r"Martínez Usó & Marco Castillo 2022", "https://doi.org/10.1177/00218286221125189"),
+    (r"Wassenius 1733", "https://doi.org/10.1098/rstl.1733.0027"),
+    (r"Gurzadyan & Vardanyan 2004", "https://arxiv.org/abs/physics/0405073"),
+    (r"Molnar 1997", "https://ui.adsabs.harvard.edu/abs/1997AAS...191.3503M"),
+    (r"Augustine, City of God 21\.8", "https://www.newadvent.org/fathers/120121.htm"),
+    (r"Eusebius, Praeparatio evangelica 10\.10", "https://www.tertullian.org/fathers/eusebius_pe_10_book10.htm"),
+    (r"Barsegian & Parsamian 1990", "https://arar.sci.am/Content/110276/file_0.pdf"),
+    (r"Barsegian et al\. 2003", "https://arar.sci.am/Content/45983/file_0.pdf"),
+    (r"Chladni 1819(?:, pp?\. [\d-]+)?", "https://archive.org/details/bub_gb_X_MRAAAAYAAJ"),
+    (r"Hofmann et al\. 2023", "https://doi.org/10.1016/j.jas.2023.105827"),
+    (r"Howard 1802", "https://archive.org/details/howard_meteorites_1802_english"),
+    (r"Fritz 1873(?:, pp?\. [\d-]+)?", "https://books.google.com/books?id=vD8D_NC3i8QC"),
+    (r"Jean de Roye, Chronique scandaleuse", "https://archive.org/details/journaldejeande02royegoog"),
+    (r"Tycho Brahe, Historia coelestis \(1666\), p\. \d+", "https://archive.org/details/den-kbd-pil-220022001400-001"),
+    (r"Tycho Brahe, Meteorologisk dagbog \(1876\), pp?\. [\d-]+", "https://archive.org/details/meteorologiskeda00brahuoft"),
+    (r"Tycho Brahe, Observationes septem cometarum \(1867\)", "https://archive.org/details/tychonisbraheob00brahgoog"),
+    (r"David Fabricius, Calendarium historicum \(Emden yearbook 6\), p\. \d+", "https://archive.org/details/Jahrbuch_der_Gesellschaft_fr_Bildende-6"),
+    (r"David Fabricius to Kepler, 1607 \(Emden yearbook 7\), p\. \d+", "https://archive.org/details/Jahrbuch_der_Gesellschaft_fr_Bildende-7"),
     (r"Ahn 2005", "https://doi.org/10.5140/JASS.2005.22.3.293"),
     (r"Zizhi tongjian 209", "https://zh.wikisource.org/wiki/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7209"),
     (r"Nithard, Histories", "https://www.thelatinlibrary.com/nithardus.html"),
@@ -2345,6 +2414,44 @@ def storms(events: list[dict], track: int) -> list[dict]:
     return out
 
 
+# Meteorite craters whose dates fall within the span of the register: (name, place, year of the marker, first and last year of
+# the range, words for the date, how it was dated and what may have been seen, source, records discussed with it).
+CRATERS = [
+    ("Kaali", "on the island of Saaremaa, Estonia", -1490, -1530, -1450, "soon after 1530 to 1450 BCE",
+     "Charred wood in the earth thrown out of the crater gives the date; older studies range from about 6400 to 400 BCE. People already lived "
+     "on the island, so the fall was probably seen, but no text tells of it. An arrowhead of meteoritic iron from a lake village of 900 to 800 BCE at "
+     "Mörigen in Switzerland may be a piece of it that was traded across Europe.", "Losiak et al. 2016; Hofmann et al. 2023", []),
+    ("Kamil", "in the desert of southern Egypt", -1000, -1600, -400, "1600 to 400 BCE",
+     "The glow stored in heated sand gives the date; the authors' safe range is 2000 BCE to 500 CE. The crater, 45 meters wide, "
+     "lies far from the Nile, and we know of no Egyptian text that can be tied to it.", "Sighinolfi et al. 2015", []),
+    ("Campo del Cielo", "in the Chaco, Argentina", 475, 410, 540, "410 to 540 CE",
+     "Charcoal in the thrown-out earth gives the date, still a preliminary result; an older one was about 2000 BCE. The iron weighed "
+     "thousands of tons and must have been seen over a wide region, but nobody there kept written records.", "Losiak et al. 2024", []),
+    ("Whitecourt", "in Alberta, Canada", 850, 850, None, "after about 850 CE",
+     "Charcoal under the thrown-out earth shows that the crater is less than about 1,100 years old. It is 36 meters wide.",
+     "Kofman et al. 2010", []),
+    ("Wabar", "in the Empty Quarter of Arabia", 1714, 1676, 1752, "1676 to 1752",
+     "The glow stored in shocked sand gives an age of 290 years, give or take 38. Two fireballs have been proposed as the fall: one seen from Tarim "
+     "in 1704, which fits, and one over Riyadh in 1863 or 1891, which is too late.", "Prescott et al. 2004; Basurah 2003",
+     ["Great fireball seen from Tarim", "Fireball over Riyadh toward the south-east"])]
+
+
+def craters(events: list[dict], track: int) -> list[dict]:
+    """Young meteorite craters, with a bar over the range of their dates, tied to the fireballs proposed as their falls."""
+    out = []
+    for name, place, year, lo, hi, words, note, source, titles in CRATERS:
+        near = [i for i, e in enumerate(events) if not e.get("computed") and e["title"] in titles]
+        assert len(near) == len(titles), (name, titles)
+        events.append({"year": year, "when": "", "type": "meteor", "cultures": [], "computed": True, "track": track,
+                       "lo": lo, "hi": hi, "title": f"Meteorite impact at {name}", "kicker": "Meteorite crater · dated from the ground",
+                       "detail": f"An iron meteorite struck {place}, {words}. {note}"
+                                 + (" The dotted lines join them." if near else ""),
+                       "status": "computed", "source": source, "cites": cite(source), "sky": []})
+        out.append({"name": f"crater {name}", "label": name, "kind": "crater", "track": track,
+                    "pts": [{"i": len(events) - 1, "date": words, "loose": near}]})
+    return out
+
+
 # A record worth weighing against a computed visit: designation -> (year, title, what we make of it).
 VISIT_LEADS = {
     "C/1969 Y1": (374, "Bushy star at Tianshi",
@@ -2578,12 +2685,12 @@ OCEANIA = [c for c, g in LANE.items() if g == "oceania"]
 def region(culture: str) -> str:
     return LANE_KEY.get(LANE.get(culture), "americas")
 TYPE_LABEL = {"comet": "Comet", "nova": "Guest star (nova candidate)", "supernova": "Supernova",
-              "meteor": "Meteor or fireball", "sky": "Sky glow or dimming", "planet": "Planet by day or planets together",
+              "meteor": "Meteor or fireball", "sky": "Sky glow or dimming", "sunspot": "Spot on the Sun", "planet": "Planet by day or planets together",
               "uncertain": "Comet or nova, unclear"}
 CSV_FIELDS = ["year", "year_label", "date", "type", "type_label", "event", "common_name", "recorded_in", "regions",
               "trust", "description", "sources", "source_urls", "sources_markdown"]
 LD = {"@context": "https://schema.org", "@type": "Dataset", "name": "Guest stars: annals of the sky, from antiquity to 1900",
-      "description": "Comets, guest stars (novae and supernovae), meteors and fireballs, aurorae and other sky events "
+      "description": "Comets, guest stars (novae and supernovae), meteors and fireballs, aurorae, sunspots and other sky events "
                      "recorded in the histories, catalogs and oral traditions of Asia, the Near East, India, Africa, "
                      "Europe, the Americas and Oceania, with a citation and a link for every source.",
       "url": SITE, "temporalCoverage": "-2164/1900", "creator": {"@type": "Person", "name": "James Guillochon"},
@@ -2601,7 +2708,7 @@ Columns:
 - year: integer year; negative is BCE (-687 is 687 BCE; there is no year 0).
 - year_label: the year as read, e.g. "687 BCE" or "1054 CE".
 - date: month and day or season when known (Julian before 1582, Gregorian after), else empty.
-- type: comet, nova, supernova, meteor, sky (aurora, red or dark sky), planet (seen by day, or all five gathered), or uncertain.
+- type: comet, nova, supernova, meteor, sky (aurora, red or dark sky), sunspot (a dark spot seen on the Sun by eye), planet (seen by day, or all five gathered), or uncertain.
 - type_label: the type in words.
 - event: a short title. common_name: the modern name, if any (e.g. Halley's comet, SN 1054).
 - recorded_in: the cultures that recorded it, separated by "; ".
@@ -2673,6 +2780,7 @@ def build() -> Path:
     arcs += recurrent(events, 6)
     arcs += visits(events, 7)
     arcs += storms(events, 7)
+    arcs += craters(events, 8)
     # Common names: those in data/names.csv, and the periodic comet of each recorded return.
     with (DATA / "names.csv").open(encoding="utf-8") as f:
         names = {(int(r["year"]), r["when"], r["title"]): r["name"] for r in csv.DictReader(f)}
