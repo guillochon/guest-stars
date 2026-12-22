@@ -397,8 +397,93 @@ Vanden Broecke 2006) not read.*
   well off the center line, where a red arc of the chromosphere stays in view for longer. But the crescent could also be the last or first sliver of the Sun, reddened by haze. A Limoges chronicle (Recueil, vol. 21) likens the Sun
   that day to the Moon on its first or second day, and there, by our calculation, the eclipse reached only magnitude 0.93, so its crescent was the uncovered Sun.
 - **Another slip.** A note in the annals of Tortosa (España sagrada, vol. 42) has the same eclipse under 1230: Friday, 3 June, after noon, with stars. The Sunday letter it gives, B, is that of 1239; the letter of 1230 was F. We
-  get magnitude 0.99 at Tortosa, so the note, which claims darkness for as long as the Moon stood before the Sun, could help to place the southern edge of the path. The 2016 list does not have it.
-- **Register.** 1239 Jun 3.
+  get magnitude 0.99 at Tortosa, so the note, which has stars and the darkest of darkness, probably describes a very deep partial eclipse. The 2016 list does not have it.
+- **What they say about the Earth's rotation.** Toulouse lay near the northern edge and Tortosa near the southern. By our calculation Toulouse was total only if delta T was below about 885 s, and Tortosa only if it was above about
+  1,020 s, so both cannot have been total. The usual value for 1239 is 630 to 730 s. Toulouse, whose text has the whole disk covered, gives nearly the same upper limit as the 900 s that Martínez Usó et al. find from other towns.
+- **The moons of Coimbra.** The chronicle of Santa Cruz has "moons" four or five days old on the choir and wherever sunbeams came through a hole. A Portuguese web page on eclipses already reads them as pinhole images of the crescent
+  Sun; that is not our finding. Ours is the check: the Sun had that shape 13 to 20 minutes after totality ended, so the chronicler described the images correctly.
+- **Register.** 1239 Jun 3 (two rows).
+
+### 84. Two forgotten blue Suns, April 1095 at Angers and May 1270 at Limoges
+*Readings and dates: strong. The cause: open. Checked 2026-12-21. Not found in SciX, OpenAlex or web searches; Bauch's 2017 and German 2023 articles not read*
+- **1095.** The annals of Saint-Aubin at Angers (Recueil, vol. 12) say that eight days after the star shower of Wednesday 4 April the Sun was blue (*caeruleus*) all day, and that the Moon shone the same the next night. The weekday fits.
+  On 11 and 12 April the Moon was 60 to 72 degrees from the Sun and 50 to 60 degrees high at nightfall, so it could well be seen.
+- **1270.** The Limoges chronicle (Recueil, vol. 21) has a Sun blue all Saturday, 17 May, red and dull enough to look at on Sunday morning, blue again by day, blood red in the evening, and weak for four days or more. The lunar eclipse of
+  7 April that opens the passage is real, which confirms the year.
+- **Is it blue?** *Caeruleus* can also mean dark. But the same Limoges chronicle uses it for the color of the sky in the eclipse of 1239, sets it against red here, and at Angers Sun and Moon share it.
+- **Why it matters.** Bauch (2023) knows blue Suns before 1500 only from 1465 and from vague mentions in the decades around it. Cassiodorus calls the dimmed Sun of 536 bluish. These two fall in between, and they have exact days.
+- **A doubtful third.** A note added to the chronicle of Rainald of Angers has a bloody and *caerulea* Moon in the first watch at the end of February 1066. No eclipse fits. The year comes from the weekday of the two false suns
+  before it, Wednesday 1 February; the note gives the Moon's age as 6 where 4 is right.
+  Ademar of Chabannes writes of the Moon around 1023 as now bloody, now *caerulea*, now failing, among eclipses, so the word alone proves little for the Moon.
+- **Cause.** Fine dust of one size, from smoke or an eruption, turns the Sun blue. In September 1950 smoke from Canada did so over Europe for a day or two, which is much like Angers. We have not compared ice cores, and no second
+  witness turned up in about 850 chronicle texts, so neither can be tied to an eruption.
+- **Register.** 1095 Apr 11-12, 1270 May 17-20; 1465 Sep 13-15 was missing and is added from Bauch.
+
+### 85. The solar eclipse of 5 August 1282 at Padua was a forecast
+*Likely. Checked 2026-12-21. Not found in a web search; Newton (1972) not read*
+- The *Liber regiminum Padue* has a solar eclipse on Wednesday 5 August 1282, before terce. The weekday is right, and an eclipse did take place, greatest at 3.4 h UT. By our calculation it was total over
+  the western Pacific, and its western edge at sunrise ran near the 37th meridian east at Padua's latitude, some 25 degrees of longitude away. Changing delta T from 500 to 1,000 s moves that edge by only two degrees.
+- So the writer copied a computed eclipse as if it had been seen. No. 59 is a case of the reverse: a foretold eclipse that was seen, and that a copyist turned into a comet. It is a warning for studies that take a medieval eclipse with a
+  correct day and hour as an observation.
+- **Register.** 1282 Aug 5.
+
+### 86. The burning beam over Cambrai fell on 6 April 1038, not 1039
+*Strong for the year, likely for the eclipse, suggestive for the comet. Checked 2026-12-21 in the texts only*
+- **Claim.** The deeds of the bishops of Cambrai (SS 7, p. 487) list the signs before the death of Emperor Conrad on 4 June 1039. The beam that fell at sunset on 6 April came "in the year before". Sigebert of Gembloux, who
+  copied the passage, put all of it under 1039, and Dall'Olmo and our register followed.
+- **The eclipse beside it.** The text adds a solar eclipse on *pridie Idus Maii*, 14 May, of 1039. There was none, and the MGH editor thought of 22 August 1039. A slip from *XIV Kal. Maii*, 18 April, is easier: an eclipse on that day in 1037 hid
+  78% of the Sun's width at Cambrai, and another chronicle in the Recueil (vol. 11) has it under exactly that day, a year early (1036).
+- **The comet of 1038.** Pingré has a bare comet of 1038 from Alsted, Lubienietzki, Hevelius and Zahn, with no detail. It may be this beam.
+- **Register.** 1038 Apr 6 (moved from 1039).
+
+### 87. One aurora under four years: 1 February 919
+*Strong. Checked 2026-12-21. One web search found nothing*
+- **Claim.** Lists of aurorae have a night of many-colored battle lines on 1 February in France under 917 (Orderic Vitalis, in Martínez Usó & Marco Castillo 2017), 918 (Link), 919 (annals of Sainte-Colombe at Sens) and 923 (Newton). It is one night, and 919 is right.
+- **Evidence.** The words are nearly the same in all the texts we could read (the annals of Sens, SS 1, p. 104, and the Historia Francorum Senonensis, SS 9, p. 365). The history gives no year, but says the quarrel of king and magnates came then and
+  that Duke Richard died in the third year after it. He died on 1 September 921. The annals have 919 outright.
+- **Why it matters.** Counts of aurorae by year took this one as two to four.
+- **Register.** 919 Feb 1 (merged from 918 and 923).
+
+### 88. Hugh of Fleury's comet of "918" is the comet of May 905
+*Strong for the copy. Checked 2026-12-21. One web search found nothing; Newton (1972) known only through the lists*
+- **Claim.** Newton lists a comet of March 918 from Hugh of Fleury and doubts Hugh's dates. The passage comes from the history of Sens, where a star with great rays appears on the north-western side in the middle of March, for 14 days, with famine the next year.
+  The annals of Sainte-Colombe have the same star, the same side and the same famine, but in the middle of May, for about 25 days.
+- **The year.** The MGH editor put "909(?)" in the annals. Two texts in the Recueil (vol. 8), a short chronicle of Fleury (p. 253) and a fragment of a history of the Franks (p. 298), have the same sentence under 905, and China, Japan and Iraq saw a great comet from 18 May 905.
+- **What the text adds.** The star was first seen on a Thursday. In 905 that is 16 May, two days before the first dated sighting in China. The ray between Leo and Gemini, across the zodiac and to the south-east, fits the Chinese path from Gemini past the bowl of the
+  Dipper, and about 25 days fits its end by 18 June.
+- **Register.** 905 May 18 (Hugh's comet of 918 merged into it).
+
+### 89. Italy saw Halley's comet before dawn on 13-15 April 1066
+*Likely. Checked 2026-12-21. Not found in SciX or one web search, nor in Lewis & Portegies Zwart (2025); the wider literature on 1066 not searched*
+- **Claim.** The annals of Niederaltaich (SS 20, year 1066) tell of two things: a star of wondrous size with one ray like a spear, seen through all Italy on the three days before Easter, and a comet after Easter, "in the days of the rogations", seen
+  through the whole kingdom for 14 days. Both are Halley's comet, on the two sides of the Sun.
+- **Evidence.** Easter was 16 April. By our calculation the comet then stood 45 degrees west of the Sun, its greatest distance that spring, and 18 degrees high at dawn in Italy. It passed the Sun on 22-23 April and stood high in the evening from the 24th, as the
+  Chinese, Arabic and English texts have it. The greater litany is 25 April; the Anglo-Saxon Chronicle dates the comet by its eve.
+- **Why it matters.** The dated sightings from western Europe that we know all begin on 24 April. This one is ten days earlier.
+- **Could be wrong.** The text has the ray point east, where a comet west of the Sun should point it west. The three lesser rogation days fell on 22-24 May, which is late for a first sight. The elements are recalled values (perihelion 20.9 March), good to a degree or two.
+- **Register.** 1066 Apr 2.
+
+### 90. The "aurora" of 13 January 888 is a sign of heaven at an emperor's death
+*Strong for the source. Checked 2026-12-21 in the text only*
+- **Claim.** Link lists an aurora on 13 January 888. That is the day Emperor Charles the Fat died. The Bavarian continuation of the Annals of Fulda (SS 1, p. 405) says that many saw "the sky open" from then until his burial at Reichenau, to show that God
+  took him in. It gives no color or light and no single night. An aurora may lie behind it, but it should not be counted as a dated one.
+- **Register.** 888 Jan 13 (now uncertain).
+
+### 91. The aurora of "953" over Brescia was seen on 31 October 970
+*Strong that it is one text, likely for the year. Checked 2026-12-21 in the texts only; Link's own entry not read*
+- **Claim.** Jacopo Malvezzi's fifteenth-century chronicle of Brescia has a white pillar up to the pole star in a flaming, dawn-like sky, in a chapter that opens with Otto I and "about 953". Dall'Olmo and our register had it there. The words come from a note in a
+  Monza manuscript of Paul the Deacon, which Muratori printed in the preface to his edition (RIS 1): 31 October, indiction 14, "in the reign of Otto, father of Otto the younger".
+- **The year.** Otto I was emperor from 962 to 973. Indiction 14 then ran from September 970 to August 971, or through 971 where it began in January. North Italy commonly began it in September, so 970 is likelier. The Moon was nearly new in 970, and had set by cockcrow in 971.
+- **Can the notes be trusted?** Two others stand beside it, and both hold. A comet in August, indiction 3, is the great comet of 975. "On 20 January, indiction 4, the Moon lost its light, about cockcrow": by our calculation it was totally eclipsed on the night of 19-20 January 976, but at
+  21.2 h UT, so the hour is wrong or belongs to the earthquake named with it.
+- **What the text adds.** An exact day for an aurora seen as far south as Lombardy, from a writer of the time.
+- **Register.** 970 Oct 31 (merged from 953).
+
+### 92. The light and thunder of the Novalesa chronicle belong to 4 January 878
+*Likely. Checked 2026-12-21 in the text only*
+- **Claim.** Dall'Olmo (1979) and the register put it in 877. The chronicle first tells of a comet in March of the second year after Charles the Bald came to Italy, of his death that year (6 October 877) and of Carloman's entry, and then of a sign "in the next" one, on 4 January.
+  That is January 878.
+- **Register.** 878 Jan 4 (moved from 877).
 
 ## Kinds corrected
 
