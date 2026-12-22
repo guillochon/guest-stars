@@ -25,6 +25,7 @@ PAGE = r"""<!DOCTYPE html>
 <link rel="alternate" type="text/plain" href="llms.txt" title="A plain-text guide to this page and its data, for agents">
 <script type="application/ld+json">__LD__</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+DW+Pica:ital@0;1&family=IM+Fell+DW+Pica+SC&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
 /* Layout: a plate from a printed annal. Four culture lanes on one scrolling time axis inside a
@@ -118,7 +119,8 @@ svg.region { width: 20px; height: 20px; flex: none; }
 .frame { background: var(--panel); border: 1px solid var(--ink); box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px var(--ink); }
 .scroll { overflow-x: auto; flex: 1; min-width: 0; scrollbar-width: none; }
 .scroll::-webkit-scrollbar { display: none; }
-.scroll { cursor: grab; }
+/* The opaque background, the same as the frame's, lets the browser scroll the chart as a layer of its own. */
+.scroll { cursor: grab; background: var(--panel); will-change: scroll-position; }
 .scroll.panning, .scroll.panning * { cursor: grabbing !important; user-select: none; }
 .lanes .lanelabel { cursor: help; }
 .lanes .lanelabel span { border-bottom: 1px dotted var(--rule); }
@@ -164,11 +166,13 @@ details.centtable tbody tr:hover td { background: none; }
 #scrub:focus { outline: none; }
 #scrub:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
 #scrub svg { display: block; width: 100%; height: 100%; }
+#scrub .winbox { position: absolute; inset: 0; overflow: hidden; }
+#scrub .winlayer { overflow: visible; will-change: transform; }
 #scrub .base { stroke: var(--ink); stroke-width: 1; }
 #scrub .tk { stroke: var(--muted); stroke-width: 1; }
 #scrub .tk.minor { stroke: var(--rule); }
 #scrub .tl { fill: var(--muted); font-family: var(--display); font-style: italic; font-size: 12px; }
-#scrub .dot { opacity: .85; }
+#scrub .dot { fill-opacity: .85; }  /* not opacity, which would make each of the thousands of dots a paint layer */
 #scrub .win { fill: color-mix(in srgb, var(--accent) 14%, transparent); stroke: var(--accent); stroke-width: 1.2; }
 #scrub .winedge { stroke: var(--accent); stroke-width: 3; stroke-linecap: square; }
 #scrub .grip { stroke: var(--accent); stroke-width: 1; }
@@ -183,7 +187,7 @@ details.centtable tbody tr:hover td { background: none; }
 #chart .ev { cursor: pointer; }
 #chart .ev.g-uncertain use { opacity: .45; }
 #chart .ev.g-story use { opacity: .3; filter: grayscale(1); }
-#chart .ev.g-confirmed .conf { fill: none; stroke: currentColor; stroke-width: 1.2; opacity: .55; }
+#chart .ev.g-confirmed .conf { fill: none; stroke: currentColor; stroke-width: 1.2; stroke-opacity: .55; }
 #chart .ev.below, #chart .join.below { display: none; }
 .trust { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; margin-top: 14px; font-size: 15px; font-style: italic; color: var(--muted); }
 .trust .trustlabel { font-family: var(--caps); font-style: normal; letter-spacing: .08em; font-size: 13px; color: var(--ink); margin-right: 2px; }
@@ -274,8 +278,12 @@ details.centtable tbody tr:hover td { background: none; }
 /* The register scrolls in a frame whose scrollbar we draw ourselves: a brass slider in a ruled
    channel. Browsers' own scrollbars are hidden, since Firefox will not draw a wide one. */
 .regframe { display: flex; }
-.tablewrap { flex: 1; min-width: 0; max-height: min(560px, 70vh); overflow: auto; overscroll-behavior: contain; scrollbar-width: none; }
+.tablewrap { flex: 1; min-width: 0; max-height: min(560px, 70vh); overflow: auto; overscroll-behavior: contain; overflow-anchor: none; scrollbar-width: none; }
 .tablewrap::-webkit-scrollbar { display: none; }
+/* Only the rows near the view exist; a padding body above and below stands in for the others. The
+   probe is an unseen table whose rows decide the column widths (see drawRows). */
+#tablewrap tbody.pad td { padding: 0; border: 0; }
+.probe { position: absolute; height: 0; overflow: hidden; visibility: hidden; contain: strict; }
 .vbar { flex: none; width: 24px; position: relative; border-left: 3px double var(--ink); cursor: pointer; touch-action: none;
   background: repeating-linear-gradient(0deg, transparent 0 9px, color-mix(in srgb, var(--rule) 55%, transparent) 9px 10px), var(--paper); }
 .vbar[hidden] { display: none; }
@@ -371,7 +379,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <h2>Register of records</h2>
     <div class="findrow"><label class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" id="search" placeholder="Search the register: a year, name, culture or source" aria-label="Search the register" autocomplete="off" spellcheck="false"></label><span id="found" class="found" aria-live="polite"></span><a class="dl" href="guest-stars.csv" download type="text/csv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10.5l5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Download CSV</a></div>
     <div class="filters" id="filters"></div>
-    <div class="frame regframe"><div class="tablewrap" id="tablewrap"><table><thead><tr><th data-k="year" aria-sort="ascending"><button type="button">Year</button></th><th data-k="type" aria-sort="none"><button type="button" aria-label="Type">Type</button></th><th data-k="title" aria-sort="none"><button type="button">Event</button></th><th data-k="cultures" aria-sort="none"><button type="button">Recorded in</button></th><th data-k="source" aria-sort="none"><button type="button">Source</button></th></tr></thead><tbody id="rows"></tbody></table></div><div class="vbar" id="vbar" aria-hidden="true"><div class="thumb"></div></div></div>
+    <div class="frame regframe"><div class="tablewrap" id="tablewrap"><table><thead><tr><th data-k="year" aria-sort="ascending"><button type="button">Year</button></th><th data-k="type" aria-sort="none"><button type="button" aria-label="Type">Type</button></th><th data-k="title" aria-sort="none"><button type="button">Event</button></th><th data-k="cultures" aria-sort="none"><button type="button">Recorded in</button></th><th data-k="source" aria-sort="none"><button type="button">Source</button></th></tr></thead><tbody class="pad" hidden><tr><td colspan="5"></td></tr></tbody><tbody id="rows"></tbody><tbody class="pad" hidden><tr><td colspan="5"></td></tr></tbody></table></div><div class="vbar" id="vbar" aria-hidden="true"><div class="thumb"></div></div></div>
     <p class="note">We assigned each type from the wording of the record: we class an object with a tail or motion as a comet, and a fixed object without a tail as a nova candidate. Korean dates follow the traditional reign years of the Samguk sagi, and many of its early entries are copied from Chinese histories. The time axis stretches where records crowd together, so a span of fifty years takes more room in a busy century than in a quiet one. After 1700 the comets are those that Hasegawa lists as seen by eye, most of them found with telescopes.</p>
   </section>
   <section style="display:flex;flex-direction:column;gap:12px">
@@ -386,8 +394,22 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
 __REQUESTS__
   </section>
 </main>
+<script type="application/json" id="data">__DATA__</script>
 <script>
-const EVENTS = __DATA__;
+// The events, with the citations, trust notes and places in the sky that they share stored once; pack() in timeline.py writes this.
+const EVENTS = (() => {
+  const node = document.getElementById("data"), {events, cites, whys, skies} = JSON.parse(node.textContent);
+  node.remove();
+  const types = __TYPES__, own = cites.map(([text, url]) => ({text, url}));
+  events.forEach(e => {
+    e.cites = e.cites.map(k => own[k]); e.sky = (e.sky || []).map(k => skies[k]);
+    if (e.why != null) e.why = whys[e.why];
+    e.when = e.when || ""; e.name = e.name || ""; e.detail = e.detail || ""; e.status = e.status || "";
+    e.source = e.cites.map(c => c.text).join("; ");
+    e.year_label = e.year < 0 ? -e.year + " BCE" : e.year + " CE"; e.type_label = types[e.type];
+  });
+  return events;
+})();
 const SKY = __SKY__;
 const ARCS = __ARCS__;
 const TYPES = __TYPES__;
@@ -397,10 +419,11 @@ const LANES = __LANES__;
 const OCEANIA = __OCEANIA__;
 const REGIONS = __REGIONS__;
 const isOceania = c => OCEANIA.includes(c);
-const isAmericas = c => !LANES.some(l => l[2].includes(c)) && !isOceania(c);
+const isAmericas = c => !LANE_OF.has(c) && !isOceania(c);
 const kindOf = c => isAmericas(c) ? "americas" : isOceania(c) ? "oceania" : LANES[laneOf(c)][0];
 const tint = (li, e) => li !== LANES.length - 1 || e.cultures.some(c => LANES[li][2].includes(c)) ? LANES[li][0] : e.cultures.some(isAmericas) ? "americas" : e.cultures.some(isOceania) ? "oceania" : LANES[li][0];
-const laneOf = c => { const i = LANES.findIndex(l => l[2].includes(c)); return i < 0 ? LANES.length - 1 : i; };
+const LANE_OF = new Map(LANES.flatMap((l, i) => l[2].map(c => [c, i])));
+const laneOf = c => LANE_OF.get(c) ?? LANES.length - 1;
 const full = e => e.name ? `${e.title} (${e.name})` : e.title;
 // The title, then the common name in parentheses, set in its own span.
 const named = (node, e) => { node.textContent = e.title; if (e.name) { const s = document.createElement("span"); s.className = "aka"; s.textContent = ` (${e.name})`; node.append(s); } };
@@ -485,6 +508,10 @@ for (let y = Math.ceil(Y0 / 50) * 50, lastX = -99; y <= Y1; y += 50) {
   chart.append(el("text", {x, y: H - 10, "text-anchor": "middle", class: "tick"}, yr(y)));
 }
 
+// Parts of the chart, from back to front.
+const layer = () => { const g = el("g"); chart.append(g); return g; };
+const joinLayer = layer(), arcLayer = layer(), evLayer = layer();
+
 // place icons: stagger within a lane when years are close
 const last = LANES.map(() => [-99, -99, -99]);
 const marks = [];
@@ -500,11 +527,10 @@ EVENTS.forEach((e, idx) => {
   });
   marks.push({e, idx, x, pts});
 });
-marks.forEach(m => { if (m.pts.length > 1) chart.append(el("line", {class: "join", "data-i": m.idx, "data-t": m.e.type, x1: m.x, x2: m.x, y1: m.pts[0].y, y2: m.pts[m.pts.length - 1].y, stroke: "var(--muted)", "stroke-width": 1})); });
 // arcs between returns of one object, bowed upward; the label gives the interval in years
 const arcsOf = {};
 ARCS.forEach((a, ai) => a.pts.slice(1).forEach((q, k) => {
-  const p = a.pts[k], m1 = marks.find(m => m.idx === p.i), m2 = marks.find(m => m.idx === q.i);
+  const p = a.pts[k], m1 = marks[p.i], m2 = marks[q.i];
   const yOf = (m, c) => c ? m.pts.find(t => LANES[t.li][2].includes(c)).y : m.pts[0].y;
   const y1 = yOf(m1, p.culture), y2 = yOf(m2, q.culture);
   // a cubic whose two control points sit at the same height, so the arc rises from both ends
@@ -513,54 +539,80 @@ ARCS.forEach((a, ai) => a.pts.slice(1).forEach((q, k) => {
   const apex = Math.max(30, top - Math.min(60, dx * .22));
   const path = el("path", {class: "arc", "data-t": a.kind === "nova" ? "nova" : "comet", "data-a": ai, d: `M${x1},${y1 - 11} C${x1 + dx * .3},${apex} ${x2 - dx * .3},${apex} ${x2},${y2 - 11}`});
   const t = el("title"); t.textContent = `${a.label}: ${yr(m1.e.year)} to ${yr(m2.e.year)}`; path.append(t);
-  chart.append(path);
-  chart.append(el("text", {class: "arclabel", "data-a": ai, "data-t": a.kind === "nova" ? "nova" : "comet", x: (x1 + x2) / 2, y: .25 * (y1 + y2 - 22) / 2 + .75 * apex + 13, "text-anchor": "middle"}, `${m2.e.year - m1.e.year - (m1.e.year < 0 && m2.e.year > 0 ? 1 : 0)} yr`));
+  arcLayer.append(path);
+  arcLayer.append(el("text", {class: "arclabel", "data-a": ai, "data-t": a.kind === "nova" ? "nova" : "comet", x: (x1 + x2) / 2, y: .25 * (y1 + y2 - 22) / 2 + .75 * apex + 13, "text-anchor": "middle"}, `${m2.e.year - m1.e.year - (m1.e.year < 0 && m2.e.year > 0 ? 1 : 0)} yr`));
   [p.i, q.i].forEach(i => (arcsOf[i] = arcsOf[i] || new Set()).add(ai));
 }));
 // loose ties: a dotted line from a computed return to each record within a year of it
 const looseOf = {};
 ARCS.forEach((a, ai) => a.pts.forEach((p, n) => p.loose.forEach(li => {
   looseOf[li] = {ai, n};
-  const g = marks.find(m => m.idx === p.i), r = marks.find(m => m.idx === li);
-  r.pts.forEach(t => chart.append(el("line", {class: "loose", "data-g": p.i, "data-r": li, "data-t": EVENTS[p.i].type, x1: g.x, y1: g.pts[0].y + 7, x2: r.x, y2: t.y - 11})));
+  const g = marks[p.i], r = marks[li];
+  r.pts.forEach(t => arcLayer.append(el("line", {class: "loose", "data-g": p.i, "data-r": li, "data-t": EVENTS[p.i].type, x1: g.x, y1: g.pts[0].y + 7, x2: r.x, y2: t.y - 11})));
 })));
 marks.forEach(m => { if (m.e.computed && m.e.lo != null) {
   const x1 = xOf(m.e.lo), x2 = m.e.hi == null ? Math.min(W - 4, xOf(m.e.lo) + 160) : xOf(m.e.hi), y = m.pts[0].y;
-  chart.append(el("line", {class: "span" + (m.e.hi == null ? " open" : ""), x1, x2, y1: y, y2: y}));
+  arcLayer.append(el("line", {class: "span" + (m.e.hi == null ? " open" : ""), x1, x2, y1: y, y2: y}));
 } });
-marks.forEach(m => m.pts.forEach(p => {
-  if (m.e.computed) {
-    const g = el("g", {class: "ev ghost", "data-t": m.e.type, tabindex: 0, role: "button", "data-i": m.idx, "aria-label": `${yr(m.e.year)}: ${m.e.title}`});
+// The icons and the lines that join them exist only near the span in view: the chart is cut into
+// slices CW wide, which drawChart adds and removes as it scrolls. State that a click can change
+// (the selection, the type filter, the trust level) is applied to a slice when it is made.
+let picked = -1, filter = null, trust = 3;
+const RANK = {confirmed: 0, record: 1, uncertain: 2, story: 3};
+const isBelow = e => !e.computed && RANK[e.grade] > trust;
+const CW = 400, slices = Array.from({length: Math.ceil(W / CW)}, () => []), live = new Map();
+marks.forEach(m => slices[Math.floor(m.x / CW)].push(m));
+const stateOf = m => (filter === m.e.type ? " match" : "") + (isBelow(m.e) ? " below" : "");
+function iconOf(m, p) {
+  const ghost = m.e.computed, name = `${yr(m.e.year)}: ${ghost ? m.e.title : full(m.e)}`;
+  const g = el("g", {class: (ghost ? "ev ghost" : "ev g-" + m.e.grade) + stateOf(m) + (m.idx === picked ? " on" : ""), "data-t": m.e.type, tabindex: 0, role: "button", "data-i": m.idx, "aria-label": name});
+  if (ghost) {
     g.append(el("circle", {class: "hit", cx: m.x, cy: p.y, r: 10}));
     g.append(el("use", {href: `#i-${m.e.type}`, x: m.x - 7.5, y: p.y - 7.5, width: 15, height: 15}));
-    const t = el("title"); t.textContent = `${yr(m.e.year)}: ${m.e.title}`; g.append(t);
-    g.addEventListener("click", () => select(m.idx, true));
-    g.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); select(m.idx, true); } });
-    chart.append(g); return;
+    g.append(el("title", {}, name)); return g;
   }
-  const g = el("g", {class: "ev g-" + m.e.grade, "data-t": m.e.type, tabindex: 0, role: "button", "data-i": m.idx, "aria-label": `${yr(m.e.year)}: ${full(m.e)}`});
   g.append(el("circle", {class: "hit", cx: m.x, cy: p.y, r: 13}));
   if (m.e.status === "lead") {
     g.append(el("circle", {class: "leadring", cx: m.x, cy: p.y, r: 16}));
     if (p === m.pts[0]) g.append(el("text", {class: "leadlabel", x: m.x + 22, y: p.y - 12}, "possible match, 210 BCE"));
   }
+  const color = `var(--c-${tint(p.li, m.e)})`;
   const u = el("use", {href: `#i-${m.e.type}`, x: m.x - 10, y: p.y - 10, width: 20, height: 20});
-  u.style.color = `var(--c-${tint(p.li, m.e)})`;
+  u.style.color = color;
   g.append(u);
-  if (m.e.grade === "confirmed") { const c = el("circle", {class: "conf", cx: m.x, cy: p.y, r: 12.5}); c.style.color = `var(--c-${tint(p.li, m.e)})`; g.append(c); }
+  if (m.e.grade === "confirmed") { const c = el("circle", {class: "conf", cx: m.x, cy: p.y, r: 12.5}); c.style.color = color; g.append(c); }
   if (m.e.sky.length) { g.append(el("circle", {class: "pos", cx: m.x + 9, cy: p.y - 9, r: 3.4})); g.append(el("circle", {class: "posdot", cx: m.x + 9, cy: p.y - 9, r: 1.1})); }
-  const t = el("title"); t.textContent = `${yr(m.e.year)}: ${full(m.e)}`; g.append(t);
-  g.addEventListener("click", () => select(m.idx, true));
-  g.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); select(m.idx, true); } });
-  chart.append(g);
-}));
+  g.append(el("title", {}, name));
+  return g;
+}
+function drawChart(left, width) {
+  const pad = Math.max(1200, width), a = Math.max(0, Math.floor((left - pad) / CW)), b = Math.min(slices.length - 1, Math.floor((left + width + pad) / CW));
+  live.forEach((s, k) => { if ((k < a || k > b) && !s.ev.contains(document.activeElement)) { s.ev.remove(); s.join.remove(); live.delete(k); } });
+  for (let k = a; k <= b; k++) {
+    if (live.has(k)) continue;
+    const s = {ev: el("g"), join: el("g")};
+    slices[k].forEach(m => {
+      if (m.pts.length > 1) s.join.append(el("line", {class: "join" + stateOf(m) + (m.idx === picked ? " hot" : ""), "data-i": m.idx, "data-t": m.e.type, x1: m.x, x2: m.x, y1: m.pts[0].y, y2: m.pts[m.pts.length - 1].y, stroke: "var(--muted)", "stroke-width": 1}));
+      m.pts.forEach(p => s.ev.append(iconOf(m, p)));
+    });
+    // Slices stay in order, so icons that overlap across an edge stack by year.
+    let next = null, nk = Infinity;
+    live.forEach((o, ok) => { if (ok > k && ok < nk) { nk = ok; next = o; } });
+    evLayer.insertBefore(s.ev, next && next.ev); joinLayer.insertBefore(s.join, next && next.join);
+    live.set(k, s);
+  }
+}
+chart.addEventListener("keydown", ev => {
+  const g = ev.target.closest(".ev");
+  if (g && (ev.key === "Enter" || ev.key === " ")) { ev.preventDefault(); select(+g.dataset.i, true); }
+});
 
 // Scrubber: the whole time axis in miniature, with every event as a dot in its lane and a
 // window that shows, and moves, the span in view.
 const scroller = document.getElementById("scroll"), scrub = document.getElementById("scrub");
-let sk = 1, winEl = null;
+let sk = 1, winEl = null, view = 0;  // view: the width of the chart in view
 function drawScrub() {
-  const SW = scrub.clientWidth, SH = 52; sk = SW / W;
+  const SW = scrub.clientWidth, SH = 52; sk = SW / W; view = scroller.clientWidth;
   const s = el("svg", {viewBox: `0 0 ${SW} ${SH}`, "aria-hidden": "true"});
   const base = 30;
   s.append(el("line", {class: "base", x1: 0, x2: SW, y1: base, y2: base}));
@@ -578,20 +630,32 @@ function drawScrub() {
   winEl = el("g");
   winEl.append(el("rect", {class: "win", y: 1.5, height: base - 1.5}));
   winEl.append(el("line", {class: "winedge", y1: 1, y2: base}), el("line", {class: "winedge", y1: 1, y2: base}));
-  s.append(winEl);
-  scrub.replaceChildren(s);
-  placeWin();
+  const over = el("svg", {class: "winlayer", viewBox: `0 0 ${SW} ${SH}`, "aria-hidden": "true"});
+  over.append(winEl);
+  const box = document.createElement("div"); box.className = "winbox"; box.append(over);
+  scrub.replaceChildren(s, box);
+  placeWin(); restWin();
 }
 function placeWin() {
   if (!winEl) return;
-  const x = scroller.scrollLeft * sk, w = Math.max(14, scroller.clientWidth * sk);
-  const [r, l1, l2] = winEl.children;
+  const left = scroller.scrollLeft;
+  drawChart(left, view);
+  // While the chart scrolls, only the window's layer moves, which repaints nothing.
+  winEl.parentNode.style.transform = `translateX(${left * sk - winX}px)`;
+  clearTimeout(resting); resting = setTimeout(restWin, 200);
+  const first = Math.round(yearAt(left)), lastY = Math.round(yearAt(left + view));
+  scrub.setAttribute("aria-valuenow", Math.round(100 * left / Math.max(1, W - view)));
+  scrub.setAttribute("aria-valuetext", `${yr(first || 1)} to ${yr(lastY || 1)}`);
+}
+scrub.setAttribute("aria-valuemin", 0); scrub.setAttribute("aria-valuemax", 100);
+// At rest the window is drawn at its exact place, so its edges stay sharp.
+let winX = 0, resting = 0;
+function restWin() {
+  clearTimeout(resting);
+  const x = winX = scroller.scrollLeft * sk, w = Math.max(14, view * sk), [r, l1, l2] = winEl.children;
   r.setAttribute("x", x); r.setAttribute("width", w);
   l1.setAttribute("x1", x); l1.setAttribute("x2", x); l2.setAttribute("x1", x + w); l2.setAttribute("x2", x + w);
-  const first = Math.round(yearAt(scroller.scrollLeft)), lastY = Math.round(yearAt(scroller.scrollLeft + scroller.clientWidth));
-  scrub.setAttribute("aria-valuemin", 0); scrub.setAttribute("aria-valuemax", 100);
-  scrub.setAttribute("aria-valuenow", Math.round(100 * scroller.scrollLeft / Math.max(1, scroller.scrollWidth - scroller.clientWidth)));
-  scrub.setAttribute("aria-valuetext", `${yr(first || 1)} to ${yr(lastY || 1)}`);
+  winEl.parentNode.style.transform = "";
 }
 let drag = null;
 scrub.addEventListener("pointerdown", ev => {
@@ -638,7 +702,8 @@ document.getElementById("legend").innerHTML =
 const detail = document.getElementById("detail");
 function select(i, fromChart) {
   const e = EVENTS[i];
-  document.querySelectorAll("#chart .ev").forEach(g => g.classList.toggle("on", +g.dataset.i === i));
+  picked = i;
+  chart.querySelectorAll(".ev").forEach(g => g.classList.toggle("on", +g.dataset.i === i));
   const pill = e.computed ? '<span class="pill unchecked">Computed, not a record</span>' : e.status === "lead" ? '<span class="pill lead">Lead, unconfirmed match</span>' : e.status === "unchecked" ? '<span class="pill unchecked">Not checked against a catalog</span>' : "";
   detail.innerHTML = `${icon(e.type)}<div class="body"><div class="when">${yr(e.year)}${e.when ? ", " + e.when : ""} · ${e.computed ? e.kicker || ({supernova: "Supernova · dated from its remnant", nova: "Recurrent nova · projected from its eruptions"}[e.type] || "Periodic comet · computed from its orbit") : TYPES[e.type] + " · " + e.cultures.join(" and ")}</div><h3></h3><p></p><div class="src"></div></div>`;
   detail.append(skyMap(e));
@@ -665,18 +730,19 @@ function select(i, fromChart) {
   detail.querySelector("p").append(e.detail);
   detail.querySelector(".src").append("Source: ", cites(e));
   if (!fromChart) {
-    const g = document.querySelector(`#chart .ev[data-i="${i}"]`), sc = document.getElementById("scroll");
-    if (g) sc.scrollTo({left: Math.max(0, xOf(e.year) - sc.clientWidth / 2), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+    const sc = document.getElementById("scroll");
+    sc.scrollTo({left: Math.max(0, xOf(e.year) - sc.clientWidth / 2), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
   }
 }
 
 // A click on the chart away from any event clears the selection.
 function deselect() {
+  picked = -1;
   chart.querySelectorAll(".ev.on").forEach(g => g.classList.remove("on"));
   chart.querySelectorAll(".hot").forEach(x => x.classList.remove("hot"));
   detail.innerHTML = '<p class="none">Select an event on the timeline, or a row of the register, to read its record and see where it was in the sky.</p>';
 }
-chart.addEventListener("click", ev => { if (!ev.target.closest(".ev")) deselect(); });
+chart.addEventListener("click", ev => { const g = ev.target.closest(".ev"); if (g) select(+g.dataset.i, true); else deselect(); });
 
 // Sky map: equirectangular, right ascension increasing to the left as on the sky,
 // declination -60 to +90. One unit per degree.
@@ -728,20 +794,19 @@ function skyMap(e) {
   return fig;
 }
 
-let filter = null;
 const rows = document.getElementById("rows");
-const RANK = {confirmed: 0, record: 1, uncertain: 2, story: 3};
-let trust = 3;
 // Sorting the register: each column header is a button; a second press reverses the order.
 // Ties keep the order by year.
 const TORDER = Object.keys(TYPES);
 const bare = s => s.replace(/^[^\p{L}\p{N}]+/u, "").toLocaleLowerCase();
+const collate = new Intl.Collator().compare;
+const keyed = f => { let keys; return (a, b) => { keys = keys || new Map(EVENTS.map(e => [e, f(e)])); return collate(keys.get(a), keys.get(b)); }; };
 const SORTS = {
   year: (a, b) => a.year - b.year,
   type: (a, b) => TORDER.indexOf(a.type) - TORDER.indexOf(b.type),
-  title: (a, b) => bare(full(a)).localeCompare(bare(full(b))),
-  cultures: (a, b) => a.cultures.join(", ").localeCompare(b.cultures.join(", ")),
-  source: (a, b) => bare(a.source).localeCompare(bare(b.source)),
+  title: keyed(e => bare(full(e))),
+  cultures: keyed(e => e.cultures.join(", ")),
+  source: keyed(e => bare(e.source)),
 };
 let sortKey = "year", sortDir = 1;
 document.querySelectorAll("thead th[data-k]").forEach(th => th.querySelector("button").addEventListener("click", () => {
@@ -752,31 +817,123 @@ document.querySelectorAll("thead th[data-k]").forEach(th => th.querySelector("bu
 // The search box keeps the rows whose year, name, cultures, source or record holds every word
 // typed, ignoring case and accents.
 const fold = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
-const HAY = EVENTS.map(e => fold([e.year_label, e.when, e.title, e.name, e.type_label, e.cultures.join(" "), e.source, e.detail].join(" ")));
+let HAY = null;
+const hay = () => HAY = HAY || EVENTS.map(e => fold([e.year_label, e.when, e.title, e.name, e.type_label, e.cultures.join(" "), e.source, e.detail].join(" ")));
 const search = document.getElementById("search"), found = document.getElementById("found");
 let words = [];
-const matches = i => words.every(w => HAY[i].includes(w));
+const matches = i => words.every(w => hay()[i].includes(w));
 search.addEventListener("input", () => { words = fold(search.value).split(/\s+/).filter(Boolean); drawRows(); document.querySelector(".tablewrap").scrollTop = 0; });
 search.addEventListener("keydown", ev => { if (ev.key === "Escape" && search.value) { search.value = ""; search.dispatchEvent(new Event("input")); } });
-function drawRows() {
-  rows.innerHTML = "";
-  let shown = 0;
-  const order = EVENTS.map((e, i) => i).sort((p, q) => sortDir * (SORTS[sortKey](EVENTS[p], EVENTS[q]) || (sortKey === "year" ? 0 : sortDir * (EVENTS[p].year - EVENTS[q].year))));
-  order.forEach(i => { const e = EVENTS[i];
-    if (e.computed || (filter && e.type !== filter) || RANK[e.grade] > trust || !matches(i)) return;
-    shown++;
-    const tr = document.createElement("tr");
-    tr.classList.add("g-" + e.grade);
-    if (e.status === "lead") tr.classList.add("rowlead");
-    tr.innerHTML = `<td class="y">${e.year_label}</td><td class="i">${icon(e.type)}</td><td></td><td></td><td></td>`;
-    named(tr.children[2], e);
-    e.cultures.forEach(c => { const s = document.createElement("span"); s.className = "culture"; s.innerHTML = region(kindOf(c)); s.append(c); tr.children[3].append(s); });
-    tr.children[4].append(cites(e));
-    tr.addEventListener("click", () => { select(i, false); detail.scrollIntoView({block: "nearest"}); });
-    rows.append(tr);
+function rowOf(i) {
+  const e = EVENTS[i], tr = document.createElement("tr");
+  tr.classList.add("g-" + e.grade);
+  if (e.status === "lead") tr.classList.add("rowlead");
+  tr.innerHTML = `<td class="y">${e.year_label}</td><td class="i">${icon(e.type)}</td><td></td><td></td><td></td>`;
+  named(tr.children[2], e);
+  e.cultures.forEach(c => { const s = document.createElement("span"); s.className = "culture"; s.innerHTML = region(kindOf(c)); s.append(c); tr.children[3].append(s); });
+  tr.children[4].append(cites(e));
+  tr.addEventListener("click", () => { select(i, false); detail.scrollIntoView({block: "nearest"}); });
+  return tr;
+}
+// The register holds thousands of rows, so only those near the view exist. A browser sizes the
+// columns of a table from the widest cells of all its rows; to get the same widths, an unseen
+// table (the probe) lays out just the rows with the longest text, and the register copies them.
+const tablewrap = document.getElementById("tablewrap"), table = tablewrap.firstElementChild;
+const [padTop, padBottom] = table.querySelectorAll("tbody.pad");
+const probe = document.createElement("div"); probe.className = "probe"; probe.setAttribute("aria-hidden", "true"); probe.inert = true;
+tablewrap.parentNode.append(probe);
+// Text widths for that choice: the sum of the widths of its characters, each measured once per font.
+const pen = document.createElement("canvas").getContext("2d");
+const ruler = font => { const w = new Map(); pen.font = font; return s => { let n = 0; for (const c of s) { let x = w.get(c); if (x === undefined) { pen.font = font; w.set(c, x = pen.measureText(c).width); } n += x; } return n; }; };
+const longest = (len, parts) => parts.reduce((n, w) => Math.max(n, len(w)), 0), BREAKS = /\s+|(?<=[-\u2010\u2013\u2014])/;
+function measure() {
+  const title = ruler(`18px ${css("--display")}`), body = ruler(`15px ${css("--body")}`), src = ruler(`italic 15px ${css("--body")}`);
+  return EVENTS.map(e => { const t = full(e); return [e.year_label.length, title(t), longest(title, t.split(BREAKS)), e.cultures.reduce((n, c) => n + 34 + body(c), 0),
+    longest(body, e.cultures), src(e.source), longest(src, e.source.split(BREAKS))]; });
+}
+let wide = null;     // for each event, the seven widths above; the web fonts change them
+let order = [];      // the events of the rows, in order
+let heights = [];    // the height of each row: an estimate until it has been drawn, then as measured
+let rowEls = new Map(), from = 0, to = 0, headH = 0;
+function widest() {
+  wide = wide || measure();
+  const keep = new Set();
+  wide[0].forEach((_, k) => {
+    const top = [];  // the 12 rows with the greatest length k
+    for (const i of order) {
+      const n = wide[i][k];
+      if (top.length === 12 && n <= wide[top[11]][k]) continue;
+      let at = top.length; while (at && wide[top[at - 1]][k] < n) at--;
+      top.splice(at, 0, i); if (top.length > 12) top.pop();
+    }
+    top.forEach(i => keep.add(i));
   });
+  return keep;
+}
+function fitColumns() {
+  const copy = document.createElement("table"), body = document.createElement("tbody"), head = table.tHead.cloneNode(true);
+  head.querySelectorAll("th").forEach(th => th.removeAttribute("data-k"));
+  widest().forEach(i => body.append(rowOf(i)));
+  if (!order.length) body.append(noRow());
+  copy.append(head, body); probe.style.width = tablewrap.clientWidth + "px"; probe.replaceChildren(copy);
+  const w = [...head.rows[0].cells].map(c => c.getBoundingClientRect().width), all = copy.getBoundingClientRect().width;
+  probe.replaceChildren();
+  const cols = document.createElement("colgroup");
+  w.forEach(x => { const c = document.createElement("col"); c.style.width = x + "px"; cols.append(c); });
+  table.querySelector("colgroup")?.remove(); table.prepend(cols);
+  table.style.tableLayout = "fixed"; table.style.width = all + "px";
+  // Lines of text in the event, culture and source cells, at the line heights of their fonts, plus the padding.
+  const lines = (n, col) => Math.max(1, Math.ceil(1.04 * n / (w[col] - 28)));
+  heights = order.map(i => { const m = wide[i]; return 15 + Math.max(27 * lines(m[1], 2), 22.5 * lines(m[3], 3), 22.5 * lines(m[5], 4)); });
+}
+const noRow = () => { const tr = document.createElement("tr"); tr.className = "empty"; tr.innerHTML = '<td colspan="5">No record matches. Try fewer words, or another type or trust level.</td>'; return tr; };
+const setPad = (body, h) => { body.hidden = h <= 0; body.rows[0].cells[0].style.height = h + "px"; };
+function placeRows() {
+  if (!order.length) return;
+  // The frame shrinks while it is empty, so count on at least its greatest height.
+  const view = Math.max(tablewrap.clientHeight, Math.min(560, innerHeight * .7)), top = tablewrap.scrollTop;
+  const sum = (a, b) => { let h = 0; for (let k = a; k < b; k++) h += heights[k]; return h; };
+  // Rows from one view above to one view below; nothing to do while half a view is left on each side.
+  const find = y => { let k = 0, h = headH; while (k < order.length && h + heights[k] <= y) h += heights[k++]; return k; };
+  if (rowEls.size && (from === 0 || from <= find(top - view / 2)) && (to === order.length || to > find(top + view * 1.5))) return;
+  const atEnd = top > 0 && top + tablewrap.clientHeight >= tablewrap.scrollHeight - 2;
+  const a = find(top - view), b = Math.min(order.length, find(top + view * 2) + 1), first = find(top), before = sum(a, first);
+  const next = new Map(); for (let k = a; k < b; k++) next.set(k, rowEls.get(k) || rowOf(order[k]));
+  rowEls.forEach((tr, k) => { if (!next.has(k)) tr.remove(); });
+  let at = rows.firstElementChild;
+  next.forEach(tr => { if (tr === at) at = at.nextElementSibling; else rows.insertBefore(tr, at); });
+  rowEls = next; from = a; to = b;
+  // The last row drawn has no rule below it, so its height counts only at the true end.
+  next.forEach((tr, k) => { if (k < b - 1 || b === order.length) heights[k] = tr.getBoundingClientRect().height; });
+  const above = sum(0, a);
+  setPad(padTop, above); setPad(padBottom, sum(b, order.length));
+  // At the end of the register, stay at the end.
+  if (atEnd && b === order.length) { tablewrap.scrollTop = tablewrap.scrollHeight; return; }
+  // Rows just measured above the view may differ from the estimate: keep the view on the same row.
+  const shift = sum(a, first) - before;
+  if (Math.abs(shift) >= 1) tablewrap.scrollTop = top + shift;
+}
+function resetRows() {
+  fitColumns();
+  rows.replaceChildren(); rowEls = new Map(); from = to = 0;
+  setPad(padTop, 0); setPad(padBottom, 0);
+  if (!order.length) rows.append(noRow());
+  headH = table.tHead.offsetHeight;
+  placeRows();
+}
+function drawRows() {
+  order = EVENTS.map((e, i) => i).filter(i => { const e = EVENTS[i]; return !(e.computed || (filter && e.type !== filter) || RANK[e.grade] > trust || !matches(i)); })
+    .sort((p, q) => sortDir * (SORTS[sortKey](EVENTS[p], EVENTS[q]) || (sortKey === "year" ? 0 : sortDir * (EVENTS[p].year - EVENTS[q].year))));
+  resetRows();
+  const shown = order.length;
   found.textContent = words.length ? `${shown.toLocaleString("en")} ${shown === 1 ? "record matches" : "records match"}` : "";
-  if (!shown) rows.innerHTML = '<tr class="empty"><td colspan="5">No record matches. Try fewer words, or another type or trust level.</td></tr>';
+}
+tablewrap.addEventListener("scroll", placeRows, {passive: true});
+// New widths, or the web fonts arriving, change the columns and the heights: lay out again at the same row.
+function refit() {
+  const share = tablewrap.scrollTop / Math.max(1, tablewrap.scrollHeight - tablewrap.clientHeight);
+  resetRows();
+  if (share) { tablewrap.scrollTop = share * (tablewrap.scrollHeight - tablewrap.clientHeight); placeRows(); }
 }
 const fb = document.getElementById("filters");
 [["", "All"], ...Object.entries(TYPES)].forEach(([t, label]) => {
@@ -802,12 +959,17 @@ document.querySelectorAll("#legend button").forEach(b => b.addEventListener("cli
 function setTrust(level) {
   trust = level;
   document.querySelectorAll("#trust button").forEach(b => b.setAttribute("aria-pressed", +b.dataset.g === level));
-  chart.querySelectorAll(".ev[data-i]").forEach(g => { const e = EVENTS[+g.dataset.i]; g.classList.toggle("below", !e.computed && RANK[e.grade] > level); });
+  chart.querySelectorAll(".ev[data-i]").forEach(g => { const e = EVENTS[+g.dataset.i]; g.classList.toggle("below", isBelow(e)); });
   chart.querySelectorAll(".join").forEach(j => j.classList.toggle("below", RANK[EVENTS[+j.dataset.i].grade] > level));
   drawRows();
 }
 document.querySelectorAll("#trust button").forEach(b => b.addEventListener("click", () => setTrust(+b.dataset.g)));
 drawRows();
+{
+  let w = tablewrap.clientWidth;
+  new ResizeObserver(() => { if (tablewrap.clientWidth !== w) { w = tablewrap.clientWidth; refit(); } else placeRows(); }).observe(tablewrap);
+  document.fonts.addEventListener("loadingdone", () => { wide = null; refit(); });
+}
 // The register's drawn scrollbar: the thumb follows the scroll position; dragging it scrolls,
 // and a press on the channel pages up or down.
 {
@@ -2854,6 +3016,42 @@ def requests_html() -> str:
     return "\n".join(out)
 
 
+# Fields that are often empty: the page fills them in when they are missing.
+BLANK = {"when": "", "name": "", "status": "", "detail": ""}
+
+
+def pack(events: list[dict]) -> dict:
+    """The events as the page stores them: shared citations, trust notes and sky places once each,
+    and no field that is empty or follows from another."""
+    cites, whys, skies = {}, {}, {}
+    key = lambda table, v: table.setdefault(json.dumps(v, ensure_ascii=False), len(table))
+    out = []
+    for e in events:
+        r = {k: v for k, v in e.items() if k not in ("source", "year_label", "type_label", "sky") and not (v == "" and k in BLANK)}
+        r["cites"] = [key(cites, [c["text"], c["url"]]) for c in e["cites"]]
+        if e["sky"]:
+            r["sky"] = [key(skies, s) for s in e["sky"]]
+        if "why" in r:
+            r["why"] = key(whys, e["why"])
+        out.append(r)
+    return {"events": out} | {n: [json.loads(k) for k in table] for n, table in (("cites", cites), ("whys", whys), ("skies", skies))}
+
+
+def unpack(d: dict) -> list[dict]:
+    """Undo pack(), as the script on the page does."""
+    out = []
+    for r in d["events"]:
+        e = BLANK | r
+        e["cites"] = [{"text": d["cites"][k][0], "url": d["cites"][k][1]} for k in r["cites"]]
+        e["sky"] = [d["skies"][k] for k in r.get("sky", [])]
+        if "why" in r:
+            e["why"] = d["whys"][r["why"]]
+        e["source"] = "; ".join(c["text"] for c in e["cites"])
+        e["year_label"], e["type_label"] = yr(e["year"]), TYPE_LABEL[e["type"]]
+        out.append(e)
+    return out
+
+
 def build() -> Path:
     events = []
     over = overrides(DATA / "grades.csv")
@@ -2890,7 +3088,7 @@ def build() -> Path:
     stars = json.loads((DATA / "sky.json").read_text(encoding="utf-8"))
     dest = OUT / "timeline" / "index.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
-    page = (PAGE.replace("__DATA__", json.dumps(events, ensure_ascii=False))
+    page = (PAGE.replace("__DATA__", json.dumps(pack(events), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
             .replace("__SKY__", json.dumps({"stars": stars["stars"], "lines": stars["lines"]}, separators=(",", ":")))
             .replace("__ARCS__", json.dumps(arcs))
             .replace("__TYPES__", json.dumps(TYPE_LABEL)).replace("__LANES__", json.dumps(LANES, ensure_ascii=False))

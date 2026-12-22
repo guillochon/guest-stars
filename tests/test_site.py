@@ -4,13 +4,13 @@ import csv
 import json
 import re
 
-from egs.timeline import CSV_FIELDS, TYPE_LABEL, build
+from egs.timeline import CSV_FIELDS, TYPE_LABEL, build, unpack
 
 
 def test_csv_matches_register():
     page_path = build()
     page = page_path.read_text(encoding="utf-8")
-    events = json.loads(re.search(r"^const EVENTS = (.*);$", page, re.M).group(1))
+    events = unpack(json.loads(re.search(r'<script type="application/json" id="data">(.*?)</script>', page, re.S).group(1)))
     records = [e for e in events if not e.get("computed")]
     with (page_path.parent / "guest-stars.csv").open(encoding="utf-8", newline="") as f:
         reader = csv.DictReader(f)
