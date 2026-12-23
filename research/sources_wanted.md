@@ -39,8 +39,6 @@ out here, take its row out there too (`tests/test_site.py` checks).
   the full catalog behind the 2007 summary. We need only the summary table (pp. 29-46) and appendix 1, objects judged not
   to be comets (pp. 191-214), which may hold the 193 and 208 items.
   https://doi.org/10.1353/syl.2006.0004
-- **Jun Yong Hoon 2020**, KJHS 42(1), 29 (Korean): which early Samguk sagi records copy Chinese ones.
-  https://doi.org/10.36092/kjhs.2020.42.1.29 (may be free on KCI, kci.go.kr)
 - **Shylaja 2026**, "Astrolabes as records of previous eruptions of the recurrent nova T Coronae Borealis", JApA 47,
   39: star dials that may show T CrB in eruption before 1641 and in the 18th century, near the projected eruptions
   of about 1625 and 1706. https://doi.org/10.1007/s12036-026-10162-3
@@ -62,17 +60,12 @@ out here, take its row out there too (`tests/test_site.py` checks).
   https://doi.org/10.1016/j.icarus.2024.116382
 - **Shiba 2024**, "Geminid meteors in ancient Chinese records", WGN 52, 42-45: Geminids from the 11th to the 15th century; read
   only in abstract. https://ui.adsabs.harvard.edu/abs/2024JIMO...52...42S
-- **Martínez Usó & Marco Castillo 2022**, "A possible reference to the solar corona in a contemporary report of the AD1239 eclipse",
-  JHA 53, 415: read only in abstract; the wording of the report is wanted. https://doi.org/10.1177/00218286221125189
 - **Stephenson et al. 2023**, "Investigation of Shang Dynasty Oracle Bones and Eclipses": read only in abstract.
   https://doi.org/10.1007/978-3-031-29493-8_22
 - **Steele & Ganguli 2022**, "Babylonian records of transient astronomical phenomena", Astronomische Nachrichten 343, e20220031: a
   catalog of the halos, meteors and comets in the diaries, to check against our reading of the tablets on Oracc.
   https://doi.org/10.1002/asna.20220031
 - **Winkler 2013**, Revue d'Égyptologie 64: the star of the Gebel Barkal stela. https://doi.org/10.2143/RE.64.0.3011336
-- **Hasegawa 2002**, PASJ 54, 1091: orbits of ten ancient and medieval comets. https://doi.org/10.1093/pasj/54.6.1091
-- **Hasegawa & Nakano 2001**, PASJ 53, 931: possible Kreutz sungrazers in historical records; read only in abstract.
-  https://doi.org/10.1093/pasj/53.5.931
 
 ## Books (library, interlibrary loan or purchase)
 
@@ -95,9 +88,10 @@ out here, take its row out there too (`tests/test_site.py` checks).
 - **Arzáns 1965**, *Historia de la villa imperial de Potosí* (Hanke & Mendoza eds., Brown University): the lights seen at Potosí on 20 April 1744
   would test finding 98.
 - **Esquivel y Navia 1980**, *Noticias cronológicas de la gran ciudad del Cuzco* (Lima): the critical edition of the annals that we read in
-  the print of 1901.
+  the print of 1901. Of the critical edition we have read only the entry of August 1700.
 - **Mugaburu**, *Diario de Lima, 1640-1694* (in English as *Chronicle of Colonial Lima*, 1975): comets at Lima.
 - **Guijo**, *Diario, 1648-1664*, and **Robles**, *Diario de sucesos notables, 1665-1703*: comets at Mexico City.
+  Of Robles we have only the two entries on the comet of 1680.
 - **Henry 1928**, *Ancient Tahiti* (Bishop Museum Bulletin 48): sky lore of the Society Islands.
 - **Raczka 1979**, *Winter count: A history of the Blackfoot people*, for the Bull Plume count.
 
@@ -153,9 +147,6 @@ Sources for regions with few or no records, from a search on 2026-12-21.
 - **Giorgobiani & Ramishvili 2002**, "Comets in ancient Georgian sources", and **Giorgobiani 1986** on a Georgian
   inscription at Lykhni tied to Halley's comet. The first is in the proceedings of the conference *Nasiraddin Tusi and
   Modern Astronomy* (Shamakhy, 2001), 57-65; the second in Istoriko-astronomicheskie issledovaniya 18, 61-64. They are the way into the *Kartlis Tskhovreba*.
-- **Green & Orchiston 2004**, "In search of Mahutonga: a possible supernova recorded in Maori astronomical traditions?",
-  Archaeoastronomy 18, 110. We use it only as Hamacher
-  reports it; Wade (2019, open) quotes some of the same sources.
 - **Mousavi 2000**, "Science and superstition under Akbar and Jahangir", in Habib (ed.), *Akbar and His India*
   (Oxford): the Mughal sky records together.
 - **Kirwitzer 1620**, the Latin treatise on the comets of 1618 observed from Goa.

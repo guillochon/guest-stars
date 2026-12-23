@@ -421,8 +421,14 @@ take from Pisa, Siena, Venice or England need the same check.
 - The Armenian date of the comet of 989 (5 August) places it before the Chinese discovery. The conversion rests on the feast of the
   Dormition, which Armenians keep near 15 August, so it needs a check.
 - An Urartian cuneiform text may name a comet (Grekyan, Aramazd 13); it would be the first from Urartu.
-- Jun (2020), by his abstract, finds that all the day-dated records in the Samguk sagi were filled in from Chinese books in 1145. That
-  would weaken Korean rows before about 670 as independent witnesses.
+- **Samguk sagi before 669.** Jun (2020) finds that every star position but two, and every cyclic day but one outside the eclipses, can be
+  matched with a Chinese text. He thinks that the compilers of 1145 added these details to older Korean notes and did not invent the
+  notes; Stephenson takes the same entries for plain copies. Either way they are no second witness to the place or the day.
+- **893.** Is the comet of 6 May 893 (Ho 315, Hasegawa 487) a copy of the one of 12 May 891, as Neuhäuser and co-authors hold? We keep it
+  in the row of 891. The day yiyou fits both years, so it decides nothing. The entry of 893 has its own weather and its own length (37
+  days, over 20 zhang), which speaks for a second comet; the path from Santai to Tianshi is the same.
+- **Kreutz candidates of 1588, 1663 and 1666.** Hasegawa and Nakano (2001) cite Chinese records that our other catalogs lack. We have their
+  table but not the texts, which should be in the Beijing Observatory compilation of 1988.
 - Nogata meteorite: the Meteoritical Society's table has 860, our row 19 May 861.
 
 ## Comets of 400-842 and 1582, from the Sormano-Valencia group (2026-12-21)

@@ -737,6 +737,14 @@ discuss the claim, are read only in abstract*
 - **Could be wrong.** Vavák gives the light of 1805 about two minutes, long for a fireball; he may have counted part of the train.
 - **Register.** 1784 Nov 11; 1805 Oct 21.
 
+### 107. The Japanese comet of January 1266 changed sides of the Sun, so both directions given for it can be right
+*Likely. Added 2026-12-22. Not searched.*
+- **The problem.** The Japanese record has a broom star in the east from 18 January into the next month. Hasegawa's catalog (1980) gives the south-west.
+- **Evidence.** We computed places from the orbit that Hasegawa published in 2002. On 18 January the comet stood 48° west of the Sun, in the
+  south-east before dawn. It passed the Sun between 30 January and 5 February, and by 5 February it was 33° east of it, in the evening west.
+- **Could be wrong.** The orbit rests on the same few records, and we have seen only its table, not how he derived it.
+- **Register and code.** 1266 Jan 18; `research/hasegawa2002_orbits.py`.
+
 ## Texts: copies, readings and translations
 
 ### 42. The early Joseon annals repeat whole sets of meteors

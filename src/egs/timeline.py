@@ -1230,7 +1230,8 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Shoku Nihon koki.*", "https://zh.wikisource.org/wiki/續日本後紀"),
     (r"(Nihon )?Montoku (tenno )?jitsuroku.*", "https://zh.wikisource.org/wiki/日本文德天皇實錄"),
     (r"(Nihon )?Sandai jitsuroku.*", "https://zh.wikisource.org/wiki/日本三代實錄"),
-    (r"Jun 2020", "https://doi.org/10.36092/kjhs.2020.42.1.29"),
+    (r"Jun 2020(?:, pp?\. [\d-]+)?", "https://doi.org/10.36092/kjhs.2020.42.1.29"),
+    (r"Samguk yusa 5", "https://zh.wikisource.org/wiki/三國遺事/卷第五"),
     (r"Yang, Park & Park 2005", "https://doi.org/10.1016/j.icarus.2004.10.007"),
     (r"Hayakawa et al\. 2017b.*", "https://doi.org/10.1093/pasj/psx087"),
     (r"Weiss 2003", "https://doi.org/10.1017/S1047759400013088"),
@@ -1934,7 +1935,7 @@ CITATIONS: list[tuple[str, str]] = [
     ('Gesta Treverorum', 'https://www.dmgh.de/mgh_ss_24/'),  # 1: MGH SS 24 (Gesta Treverorum continuationes)
     ('Giacomo Malvecci, Chronicon', 'https://archive.org/details/RerumItalicarumScriptores14'),  # 1: Muratori, RIS 14 (1729), Chronicon Brixianum
     ('Glycas', 'https://archive.org/details/michaelisglycae00glycgoog'),  # 1: Bekker, Michaelis Glycae Annales (Bonn 1836)
-    ('Green & Orchiston 2004', 'https://ui.adsabs.harvard.edu/abs/2004Arch...18..110G'),  # 2: Archaeoastronomy 18, 110
+    ('Green & Orchiston 2004', 'https://www.researchgate.net/publication/320614698'),  # 2: Archaeoastronomy 18, 110
     ('Guillaume de Nangis', 'https://archive.org/details/chroniquelatined01guiluoft'),  # 1: Géraud, Chronique latine de Guillaume de Nangis vol. 1 (1843)
     ('Hassrick 1964', 'https://www.oupress.com/9780806121406/the-sioux'),  # 3: Univ. of Oklahoma Press page
     ('Helinand of Froidmont', 'https://archive.org/details/patrologiaecursu0212mign'),  # 1: Migne, PL 212 (Helinand, Chronicon)
@@ -2340,7 +2341,7 @@ CITATIONS += [
     (r"Philostratus, Life of Apollonius 8\.23", "https://www.livius.org/sources/content/philostratus-life-of-apollonius/philostratus-life-of-apollonius-8.21-25/"),
     (r"Chambers 1902", "https://archive.org/details/storyofeclipses00chamrich"),
     (r"Leo the Deacon, History 4\.11", "https://archive.org/details/leonisdiaconica00liutgoog"),
-    (r"Martínez Usó & Marco Castillo 2022", "https://doi.org/10.1177/00218286221125189"),
+    (r"Martínez Usó & Marco Castillo 2022", "https://repositori.uji.es/server/api/core/bitstreams/756065b5-e4e1-4221-9199-4879d79d085b/content"),
     (r"Wassenius 1733", "https://doi.org/10.1098/rstl.1733.0027"),
     (r"Gurzadyan & Vardanyan 2004", "https://arxiv.org/abs/physics/0405073"),
     (r"Molnar 1997", "https://ui.adsabs.harvard.edu/abs/1997AAS...191.3503M"),
@@ -2445,6 +2446,7 @@ CITATIONS += [
     (r"Hamacher 2013", "https://arxiv.org/abs/1309.3367"),
     (r"Symeon of Durham, Historia regum", "https://en.wikipedia.org/wiki/Historia_Regum"),
     (r"Malvezzi, Chronicon Brixianum", "https://hdl.handle.net/10234/182855"),
+    (r"our calculation \(hasegawa2002_orbits\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/hasegawa2002_orbits.py"),
     (r"our calculation \(oceania_americas\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/oceania_americas.py"),
     (r"Jesuit Relations 2, pp\. \d+-\d+", "https://archive.org/details/jesuitrelationsa02jesuuoft"),
     (r"Jesuit Relations 68, pp\. \d+-\d+", "https://archive.org/details/jesuitrelationsa68jesuuoft"),
@@ -2466,6 +2468,10 @@ CITATIONS += [
     (r"Sicoli, Cesario & Gorelli 2022", "https://ui.adsabs.harvard.edu/abs/2022JAHH...25..213S"),
     (r"Sicoli & Testa 2025", "https://ui.adsabs.harvard.edu/abs/2025JAHH...28..925S"),
     (r"Hasegawa & Nakano 2001", "https://doi.org/10.1093/pasj/53.5.931"),
+    (r"Hasegawa 2002, no\. \d+", "https://doi.org/10.1093/pasj/54.6.1091"),
+    (r"Esquivel y Navia 1980", "https://openlibrary.org/works/OL6365894W"),
+    (r"Seiner Lizárraga 2009", "https://openlibrary.org/works/OL18786352W"),
+    (r"Robles, Diario de sucesos notables", "https://historicas.unam.mx/comunicacion-publica/proyectos-especiales/gran-cometa-de-1680"),
     # Monumenta Germaniae Historica, Scriptores: scans of the folio volumes
     (r"Annales Sanctae Columbae Senonensis", "https://archive.org/details/gri_33125006186502"),
     (r"Fragmentum chronici Fontanellensis", "https://archive.org/details/gri_33125006186494"),
