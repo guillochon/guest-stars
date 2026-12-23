@@ -87,14 +87,15 @@ p { margin: 0; max-width: 66ch; }
 .byline { font-style: italic; color: var(--muted); }
 .byline a { color: inherit; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 2px; }
 .byline a:hover { color: var(--rubric); text-decoration-color: currentColor; }
-.headgrid { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 18px 40px; align-items: start; }
+.headgrid { display: grid; grid-template-columns: minmax(0, 66ch) minmax(0, 1fr); gap: 18px 40px; align-items: start; }
 .headtext { display: flex; flex-direction: column; gap: 14px; }
-.plate { margin: 4px 0 0; }
+/* The outer frame line, 4px outside the button, meets the top of the letters of the title, 5px down its box. */
+.plate { margin: 9px 4px 0 0; }
 .platebtn { display: block; position: relative; width: 100%; padding: 0; border: 1px solid var(--ink); box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px var(--ink); background: var(--panel); cursor: pointer; line-height: 0; }
 .platebtn img { width: 100%; height: auto; display: block; }
 .platebtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; }
-.plate .ring { position: absolute; left: 48.7%; top: 74.9%; width: 30px; height: 30px; margin: -15px 0 0 -15px; border: 1.6px solid var(--lead); border-radius: 50%; animation: halo 2.8s ease-in-out infinite; }
-.plate .ringlabel { position: absolute; left: calc(48.7% + 20px); top: calc(74.9% + 10px); font-family: var(--display); font-style: italic; font-size: 13px; line-height: 1; color: #7a2a05; background: color-mix(in srgb, #efe4cf 85%, transparent); padding: 2px 5px; opacity: 0; transition: opacity .2s; }
+.plate .ring { position: absolute; left: 48.7%; top: 74.9%; width: 7.9%; aspect-ratio: 1; box-sizing: border-box; translate: -50% -50%; border: 1.6px solid var(--lead); border-radius: 50%; animation: halo 2.8s ease-in-out infinite; }
+.plate .ringlabel { position: absolute; left: 54%; top: 78.5%; font-family: var(--display); font-style: italic; font-size: 13px; line-height: 1; color: #7a2a05; background: color-mix(in srgb, #efe4cf 85%, transparent); padding: 2px 5px; opacity: 0; transition: opacity .2s; }
 .platebtn:hover .ringlabel, .platebtn:focus-visible .ringlabel { opacity: 1; }
 @keyframes halo { 0%, 100% { transform: scale(.85); opacity: .95; } 50% { transform: scale(1.25); opacity: .35; } }
 @media (prefers-reduced-motion: reduce) { .plate .ring { animation: none; } }
@@ -371,9 +372,9 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
 </svg>
 <main>
   <header>
+    <div class="kicker">Annals of the sky from antiquity to 1900</div>
     <div class="headgrid">
     <div class="headtext">
-    <div class="kicker">Annals of the sky from antiquity to 1900</div>
     <h1><em>Guest</em> stars</h1>
     <p class="lede">Comets, guest stars, fireballs and other sky events recorded up to 1900 in the texts and catalogs that we searched. The first with a firm date is a meteor shower of 687 BCE; the few entries before it are legends, omens told long afterwards, and finds with no year of their own, such as two oracle bones. Each icon marks the most likely type of the event, and its color marks the region that recorded it. Select a type in the list below to pick out its events on the timeline. A line joins records of the same year in different cultures, and dashed arcs join the returns of six periodic comets (Halley, Swift–Tuttle, Tempel–Tuttle, Pons–Brooks, Ikeya–Zhang and C/1743 X1) and the eruptions of the recurrent nova T Coronae Borealis, about every 80 years. The band of unrecorded events at the top holds the returns that no record matches, computed from each comet's orbit, the eruptions of T CrB projected from its known ones, with bars for their uncertainty, supernovae dated from their remnants, the last visits of eleven great comets before the modern one, and three solar storms dated from tree rings; a dotted line ties each to any record close to its date. Select an event to read its record and to see the part of the sky that the record names.</p>
     <p class="byline">by James at <a href="https://astrocrash.net/">astrocrash.net</a></p>
