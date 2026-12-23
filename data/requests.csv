@@ -1,11 +1,10 @@
 kind,key,author,year,title,where,need,url
 article,Ramsey 2006,Ramsey,2006,A descriptive catalogue of Greco-Roman comets from 500 B.C. to A.D. 400,Syllecta Classica 17,"the full catalog, with its appendix of non-comets",https://doi.org/10.1353/syl.2006.0004
-article,Hattori et al. 2021,Hattori et al.,2021,The extreme space weather events in October 1788,PASJ 73,the aurora seen at Mizuhara,https://doi.org/10.1093/pasj/psab079
 article,Shylaja 2026,Shylaja,2026,Astrolabes as records of previous eruptions of the recurrent nova T Coronae Borealis,"Journal of Astrophysics and Astronomy 47, 39",star dials that may show T CrB in eruption,https://doi.org/10.1007/s12036-026-10162-3
 article,Jun Yong Hoon 2020,Jun Yong Hoon,2020,Reexamination of the astronomical records in Samguk sagi that depended on Chinese sources,"Korean Journal for the History of Science 42(1), 29",which early Korean records copy Chinese ones,https://doi.org/10.36092/kjhs.2020.42.1.29
 article,Green & Orchiston 2004,Green & Orchiston,2004,In search of Mahutonga: a possible supernova recorded in Maori astronomical traditions?,"Archaeoastronomy 18, 110",the argument in full,https://ui.adsabs.harvard.edu/abs/2004Arch...18..110G
 article,Link 1962 and 1964,Link,1962 and 1964,[the European aurora catalogs],,descriptions for the many auroras we can only list,
-article,Seydl 1955,Seydl,1955,[the aurora catalog cited with Link's],,descriptions of the auroras it lists,
+article,Seydl 1954,Seydl,1954,"A list of 402 northern lights observed in Bohemia, Moravia and Slovakia","Travaux de l'Institut Géophysique 17, 159",the nights that his 1955 article leaves out,
 article,Okazaki & Yokoo 1983,Okazaki & Yokoo,1983,"[on the sky records of the Việt sử lược, 1040–1225]","Journal of Oriental Studies 21, 40-44, Hong Kong",the Vietnamese records,
 article,Okazaki & Tanokura 2011,Okazaki & Tanokura,2011,[on Vietnamese sky records],"Mapping the Oriental Sky (NAOJ), 77-81",occultations and planets,
 article,Vernet 1982,Vernet,1982,[on Andalusian sky records from Ibn Hayyan and Ibn 'Idhari],Revista del Instituto Egipcio de Estudios Islámicos 21,the records and their dates,
@@ -16,8 +15,6 @@ book,Burgess 1993,Burgess,1993,The Chronicle of Hydatius and the Consularia Cons
 book,Vaquero & Vázquez 2009,Vaquero & Vázquez,2009,The Sun Recorded Through History,Springer,the chapter on auroras,https://doi.org/10.1007/978-0-387-92790-9
 book,Townsend 2010,Townsend,2010,Here in This Year,Stanford,the comets of 1577–1680,https://doi.org/10.1515/9780804773478
 book,Croke 1995,Croke,1995,The Chronicle of Marcellinus,Byzantina Australiensia 7,"sky signs, 389–512",https://brill.com/view/title/34770
-book,Mango & Scott 1997,Mango & Scott,1997,The Chronicle of Theophanes Confessor,Oxford,"the signs of 668, 675, 734 and 744",https://openlibrary.org/works/OL3268828W
-book,Harrak 1999,Harrak,1999,"The Chronicle of Zuqnin, Parts III and IV",PIMS,"sky signs, 500–773",https://openlibrary.org/works/OL5055574W
 book,Schreiner,Schreiner,1975–79,"Die byzantinischen Kleinchroniken, 3 vols.",CFHB XII,comets and falling stars,https://openlibrary.org/works/OL3647654W
 book,Sachs & Hunger,Sachs & Hunger,1989,"Astronomical Diaries and Related Texts from Babylonia, vol. II",Vienna,"diary −165 A, reverse",https://openlibrary.org/works/OL2887653W
 book,Telelis 2004,Telelis,2004,Μετεωρολογικά φαινόμενα και κλίμα στο Βυζάντιο,Academy of Athens,"comets, meteors, auroras and red skies",

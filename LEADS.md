@@ -386,12 +386,14 @@ the Moon covering a planet that may hide guest stars; we have not checked them a
 1618, from the Jesuit positions taken in India. It passed the Sun on 8 November at 0.007 au and seems to have broken up.
 
 **Medieval annals read in the Monumenta Germaniae Historica.** Some 25 rows known only as "Aurora listed in ..." now have a
-description. Matching an annal to a catalog entry is by date and place, since Link and Seydl are still unread. Points to settle:
+description. Matching an annal to a catalog entry is by date and place, since Link is still unread. Points to settle:
 - 937: 14 or 24 February. The 14th is the night of the great Chinese aurora.
 - 923 Feb 1 (Newton) may be the display the Sens annals put under 919.
 - 955 June (Link) may be the headless dragon that the Chronicon Aquitanicum has in 956.
 - 888 Jan 13 may be a deathbed vision in Hermann of Reichenau.
-- No text found for 1105 Dec 23, 1130 (Jan 6, Aug 26) or 1168 (Jul, Aug).
+- 1105 Dec 23, 1130 (Jan 6, Aug 26) and 1168 (Jul-Aug): Seydl (1955) quotes only calendars of the 1580s and later. No medieval text found.
+- Left out of Seydl's list as too vague or not of the sky: 1547, 1588 Apr 28, 1593, 1633 and 1657 (signs with no description), and the
+  blood rain at Jičín on 1 and 20 April 1586.
 
 **Fritz's aurora catalog (1873).** Read to 1716, with new rows from 1571 on where he gives a place, an observer or a description. Up to 1569 it gave a description or a named chronicle for some 20 more of the bare rows, but Fritz
 took much from late compilers (Frobesius, Lycosthenes, Schönning), so these say who his source was. Points to settle:

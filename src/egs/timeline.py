@@ -418,6 +418,10 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <p class="note">These works would fill gaps in the record, but we have not been able to get them. If you have access to any of them, please send a direct message on X to <a href="https://x.com/spallingerrer">@spallingerrer</a>. A scan of the part named is enough.</p>
 __REQUESTS__
   </section>
+  <section class="requests" id="acknowledgements">
+    <h2>Acknowledgements</h2>
+    <p>Thank you to <a href="https://x.com/andyglover">@andyglover</a> for his contributions.</p>
+  </section>
 </main>
 <script type="application/json" id="data">__DATA__</script>
 <script>
@@ -1259,6 +1263,9 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Inseki-japan n\.d\.", "https://inseki-japan.blogspot.com"),
     (r"Hattori et al\. 2022", "https://doi.org/10.3389/fspas.2022.832618"),
     (r"Hattori et al\. 2021", "https://doi.org/10.1093/pasj/psab079"),
+    (r"Harrak 1999, pp?\. [\d-]+", "https://openlibrary.org/works/OL5055574W"),
+    (r"Mango & Scott 1997, pp?\. [\d-]+", "https://openlibrary.org/works/OL3268828W"),
+    (r"Seydl 1955, nos?\. [\d-]+", "https://cs.wikipedia.org/wiki/Otto_Seydl"),
     (r"Isobe et al\. 2019", "https://doi.org/10.3847/1538-4357/ab107e"),
     (r"Shima & Murayama 1992", "https://en.wikipedia.org/wiki/Ogi_(meteorite)"),
     (r"Jabarti, Aja'ib al-athar.*", "https://archive.org/details/3219Htm"),

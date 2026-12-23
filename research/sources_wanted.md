@@ -54,7 +54,6 @@ out here, take its row out there too (`tests/test_site.py` checks).
   https://doi.org/10.1080/10556790108221607
 - **McMurry et al. 2007**, "Fire scars reveal source of New England's 1780 Dark Day", International Journal of Wildland Fire 16, 266:
   read only in abstract. https://doi.org/10.1071/WF05095
-- **Hattori et al. 2021**, PASJ 73, 1367: the 1788 aurora at Mizuhara. https://doi.org/10.1093/pasj/psab079
 
 - **Grekyan**, "Evidence of celestial phenomena in Urartian cuneiform texts?", Aramazd 13(1): a possible comet, which would be
   the first record from Urartu; read only in abstract.
@@ -84,9 +83,6 @@ out here, take its row out there too (`tests/test_site.py` checks).
   cite "Hydatius 151".
 - **Croke 1995**, *The Chronicle of Marcellinus* (Byzantina Australiensia 7): https://brill.com/view/title/34770
 - **Whitby & Whitby 1986**, *Theophylact Simocatta* (Oxford).
-- **Mango & Scott 1997**, *The Chronicle of Theophanes Confessor* (Oxford): the 668, 675, 734 and 744 signs
-  (the Greek text of de Boor 1883 is in papers/processed/).
-- **Harrak 1999**, *The Chronicle of Zuqnin, Parts III and IV* (PIMS): the Zuqnin records that have no drawing.
 - **Schreiner**, *Die byzantinischen Kleinchroniken*, 3 vols. (CFHB XII): comets and meteor showers in the short chronicles.
 - **Sachs & Hunger**, *ADART* II (1989): the printed reconstruction of diary −165A, with the restored "torch" line.
 - **Vaquero & Vázquez 2009**, *The Sun Recorded Through History* (Springer): https://doi.org/10.1007/978-0-387-92790-9
@@ -120,9 +116,11 @@ out here, take its row out there too (`tests/test_site.py` checks).
 
 ## Not online anywhere (specialist libraries)
 
-- **Link 1962 and 1964**, the European aurora catalogs, and **Seydl 1955**: 86 rows titled "Aurora listed in …"
+- **Link 1962 and 1964**, the European aurora catalogs: 46 rows titled "Aurora listed in …"
   have no description without them. Link: Travaux de l'Institut Géophysique de l'Académie Tchécoslovaque des Sciences
-  nos. 173 (1962), p. 297, and 212 (1964), p. 501. Seydl: same series no. 17 (1954), p. 159. Czech Academy of Sciences library.
+  nos. 173 (1962), p. 297, and 212 (1964), p. 501. Czech Academy of Sciences library.
+- **Seydl 1954**, "A list of 402 northern lights observed in Bohemia, Moravia and Slovakia", same series no. 17, p. 159: the nights that
+  his article of 1955, which describes 80 of them, leaves out.
 - **Tumanyan 1968**, *History of Armenian astronomy*; **Vsekhsvyatskij & Tumanyan 1971** (Armenian comets;
   other papers cite it as 1970, Uchenye zapiski of Yerevan State University, natural sciences, no. 3, 52-71);
   **Astapovich & Tumanyan 1969** (Armenian meteors; Scientific Works of the same university 111, 40-47): Yerevan State University, National Library of Armenia.

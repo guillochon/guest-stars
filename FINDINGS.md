@@ -94,11 +94,9 @@ only that our sources do not say it. Neither proves that a claim is new. None of
 - **Could be wrong.** The Arabic weekday and date disagree, so the nights may not overlap.
 - **Register.** 1370 Nov 25; 1370 Nov 27.
 
-### 24. The aurora of 6 October 1138 was seen in China, Korea and Bohemia on one night
-*Likely. Added 2026-12-21. Not found in SciX.*
-- **Evidence.** The Songshi and the Goryeosa have a red vapor in the north, and Bohemian annals red shapes on the northern side of the sky, on
-  6 October. John of Worcester has a red northern sky with rays on the 7th, and Michael the Syrian a red sign in the north that month.
-- **Could be wrong.** The Bohemian date reaches us through Seydl and Fritz; the annal we read ourselves has other nights, from 14 October.
+### 24. The aurora of 6 October 1138 was seen in China and Korea on one night, and in England on the next
+*Likely. Added 2026-12-21, corrected 2026-12-22: Bohemia is out (finding 105). Not found in SciX.*
+- **Evidence.** The Songshi and the Goryeosa have a red vapor in the north on 6 October. John of Worcester has a red northern sky with rays on the 7th, and Michael the Syrian a red sign in the north that month.
 - **Register.** 1138 Oct 6; 1138 Oct 7.
 
 ### 30. The great sunspot of October 1604 came with three auroras
@@ -485,6 +483,15 @@ Vanden Broecke 2006) not read.*
   That is January 878.
 - **Register.** 878 Jan 4 (moved from 877).
 
+### 105. The Bohemian aurora of 6 October 1138 is the one of 14 October, misdated
+*Likely. Added 2026-12-22. Not searched.*
+- **Evidence.** The Vyšehrad canon dates red signs in the north to "pridie Idus Octobris", 14 October, at first dusk, with the same again on the
+  second night and at dawn after the third. Seydl's numbers 11 and 12, from Strnad (1790), have red shapes in the north on the evening of 6 October,
+  the same the next night, and again at dawn. The story is the same. "Pridie Nonas" is 6 October, so a slip of Nones for Ides explains the eight days.
+- **What it changes.** The lists count two Bohemian displays that October; there was one, of three nights.
+- **Could be wrong.** We have not seen Strnad, who may have had another annal.
+- **Register.** 1138 Oct 6; 1138 Oct 7.
+
 ## Kinds corrected
 
 ### 11. The guest star of January 1399 was probably Saturn
@@ -721,6 +728,14 @@ discuss the claim, are read only in abstract*
   tabular calendar. The crescent speaks against it: it was easy to see a day too early for that.
 - **Could be wrong.** A light far off could have lit the whole valley, and the poets may have left out what everyone knew. The age of the craters (290 ± 38 years) still allows a fall in 1704.
 - **Register and code.** 1704 Aug 29; the Wabar marker; `research/tarim_fire.py`.
+
+### 106. Two of Vavák's "auroras", in 1784 and 1805, were fireballs
+*Likely. Added 2026-12-22. Not searched.*
+- **Evidence.** Seydl (1955) lists both as auroras. On 11 November 1784 the sky opened at daybreak with a light harder to look at than the Sun, and left
+  a cross that faded arm by arm, the last like a coiled spring. On 21 October 1805 a light at eleven at night showed a needle on the ground, and a
+  blood-red line stayed for five or six minutes. A light that lights the land, then a train that twists and fades in minutes, is a bolide.
+- **Could be wrong.** Vavák gives the light of 1805 about two minutes, long for a fireball; he may have counted part of the train.
+- **Register.** 1784 Nov 11; 1805 Oct 21.
 
 ## Texts: copies, readings and translations
 
