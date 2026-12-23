@@ -178,6 +178,8 @@ Descriptions longer than 1,000 characters are shown as a summary followed by a p
 (`src/egs/paragraphs.py`). The summaries, and corrections to the sorting of the sentences, are in
 `data/paragraphs.json`; a test fails when a correction no longer matches the text.
 
+The text of the page follows [writing-style.md](writing-style.md); `tests/test_style.py` checks the mechanical part.
+
 Papers retrieved through SciX are in `scix_fulltext/`, and papers that the
 user downloaded are in `papers/`; git ignores both.
 

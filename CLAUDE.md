@@ -14,5 +14,11 @@
 
 ## Push after every commit
 - When a commit is made, push it to `origin main` in the same step. A push publishes the site through GitHub Pages, so
-  build the page and run both test files first.
+  build the page and run the test files first.
 - This does not mean commit unasked: commit when the user asks.
+
+## Text on the page follows `writing-style.md`
+- Use it whenever you write or edit text that a reader of the site sees: event titles and descriptions, summaries,
+  captions, notes and headings. `tests/test_style.py` checks the mechanical part.
+
+@writing-style.md

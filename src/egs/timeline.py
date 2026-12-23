@@ -404,7 +404,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
         <img src="kepler-1606-de-stella-nova.jpg" width="1100" height="802" alt="An engraved star chart of Ophiuchus, the serpent-bearer, standing on the Scorpion, with Sagittarius below left and Aquila above; a letter N marks a new star at the serpent-bearer's right foot.">
         <span class="ring" aria-hidden="true"></span><span class="ringlabel" aria-hidden="true">the guest star of 1604</span>
       </button>
-      <figcaption>Kepler, <i>De stella nova in pede Serpentarii</i> (Prague, 1606): the new star of October 1604, marked N at the foot of Ophiuchus. China and Korea logged the same object as a guest star. Public domain; scan from Wikimedia Commons.</figcaption>
+      <figcaption>Kepler, <i>De stella nova in pede Serpentarii</i> (Prague, 1606): the new star of October 1604, marked N at the foot of Ophiuchus. Observers in China and Korea recorded the same object as a guest star. Public domain; scan from Wikimedia Commons.</figcaption>
     </figure>
     </div>
     <div class="legend" id="legend"></div>

@@ -22,7 +22,7 @@ GROUPS = {"summary": "", "china": "China and Southeast Asia", "korea": "Korea", 
 
 # Names that tell where a report comes from.
 CUES = {k: re.compile(r"(?<![\w-])(?:" + v + r")(?![\w-])") for k, v in {
-    "summary": r"First seen in|Its remnant is",
+    "summary": r"It was first seen in|Its remnant is",
     "china": r"China|Chinese|Songshi|Songshu|Mingshi|Ming shilu|Jinshu|Jinshi|Liaoshi|Yuanshi|Weishu|Suishu|Hanshu|Hou Hanshu|Xin Tangshu|Jiu Tangshu|"
              r"Jiu Wudaishi|Nan Tangshu|Tang huiyao|Qing|Qingshi gao|Wenxian tongkao|Peking|Shanghai|Changsha|Zhangzhou|Vietnam|Vietnamese|Toan thu|"
              r"Viet su luoc|Dai Nam thuc luc|Manila|Java|Cambodia|Siam",
@@ -78,7 +78,7 @@ def paragraphs(text: str, by_hand: dict | None = None) -> list[list]:
         own = moved or group(s)
         k = own or last
         parts[k].append((a, b, bool(own)))
-        # "First seen in Leo." stands alone: what follows it belongs with what came before.
+        # "It was first seen in Leo." stands alone: what follows it belongs with what came before.
         if k != "summary" or moved:
             last = k
     out = []
