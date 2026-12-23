@@ -338,8 +338,33 @@ others (2015-2025); eight misdated copies were folded into the records they repe
   planets near a stationary point. Not enough to change the row.
 - **1437:** Shara et al. 2017 tie the nova to a binary beside the nebula HaTr 5; Guerrero et al. 2025 find that
   the nebula is unrelated. Whether the binary is still the right one is open.
-- **1645 "large star in Yugui"** (Korea): Neuhäuser et al. 2025 reject the link with AT Cancri and read it as
-  Mars. Not a row.
+- **1645 "large star in Yugui"** (Korea): it was Mars; the Korean annals say so (finding 140). Not a row.
+
+## Novae and supernovae round, 2026-12-23: open questions
+
+**Stars that vanished, left out because they are doubtful or faint.** Flamsteed's of 1691 and 1696 (Wagman 1987 finds 83 stars of his that
+cannot be placed because of errors); Lalande's of 1793; Bessel's of 1824 and 1828; the stars missing from the Bonn survey of 1853-56;
+U Leonis 1855; V360 Herculis 1892; plate stars in Ophiuchus 1893 and Sagittarius
+1896; LQ Sagittarii 1897; V384 Scorpii 1893; Leavenworth's star of magnitude 11 in the Orion nebula, 1897, probably a young variable.
+
+**Remnants left out of `data/remnants.json`.** Only ages measured from motion, expansion or spin go in.
+- DEM L71 (Ghavamian et al. 2003): about 2360 BCE, and its error runs past the start of the axis at 2500 BCE. Circinus X-1 (Heinz et al. 2013):
+  under 4,600 years, so also mostly before the axis.
+- Sagittarius A East (under 1,500 years, from simulations; hidden behind dust), 3C 397 (about 1,000 years by a model), G310.6-1.6, 3C 58, Teleios.
+- Kes 79: its expansion is seen at 2 sigma only. G15.9+0.2: (4.3 +/- 1.9) x 10^-4 a year (Mayer & Becker 2021), so an age under about 2,300 years,
+  with a large error. A longer Chandra baseline is under way.
+
+**To follow up.**
+- Frederik II wrote to Tycho on 21 September 1578 about a "new star" (Lundmark 1921, p. 237). The letter is not read.
+- Guo et al. (2026) list 17 planets that were not there. They could be guest stars entered as planets (finding 110 found no match).
+- 1057 Oct 3 and 1430 Sep 9, both beside Nanhe: one recurrent nova (Strom et al. 2012)? Neither place is known well enough to pick a star.
+- Tianyi (10 Draconis) missing for three weeks in October 1625: the Seungjeongwon ilgi is online and could show whether the sky was hazy.
+- Other flashes of a star seen by one good observer (Hagen 1903): U Geminorum flickering on 26 March 1856 (Pogson). A dwarf nova, so left out.
+- Perun (G329.9-0.5) may be the youngest remnant in the Galaxy (Smeaton et al. 2024, MNRAS 534, 2918), but its age comes from a model.
+  Add it to `data/remnants.json` if its expansion is measured.
+- 1073, the guest star at Kappa Lupi (finding 129): the diaries of 1072-73 may name it. Not searched beyond the word "guest star".
+- Strom (2002, A&A 387, L17) finds about a dozen Kreutz comets seen by day in Chinese records from 15 CE on. Only the abstract is read.
+- **Mayer's star beside Venus, 20 April 1777.** Dutch papers of 9 and 13 May 1777 say that Christian Mayer at Mannheim found a small new star and took it for a moon of Venus. Probably a field star; his printed account would give the position.
 
 ## Before 687 BCE, and events computed for antiquity (2026-12-21)
 
@@ -471,7 +496,7 @@ raised to a meteorite.
 **776.** The white bands of 12 January 776 are an aurora to Stephenson et al. (2019) and a lunar halo to Neuhäuser. The "comet of
 January 776" (Hasegawa no. 437) is a miscopy of the comet of January 767 (Chapman et al. 2015).
 
-**Old novae with a shell or a known star.** Proposed matches now noted in their rows: Z Cam (77 BCE), BK Lyn (101), Te 11 (483),
+**Old novae with a shell or a known star.** Proposed matches now noted in their rows: Z Cam (369; 77 BCE is now rejected), BK Lyn (101), Te 11 (483),
 U Gem (829), YY Hya (1065) and V341 Ara (1240). None is proved. RX Pup has a shell about 1,300 years old (Ilkiewicz et al. 2024), which
 would put an eruption near 700; we have no guest star in Puppis or Vela near then.
 
@@ -562,3 +587,29 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **Goryeosa, Venus by day 1123 Jul, 1199 Aug, 1201 Mar and Aug, 1382 Jun.** Venus stood only 7 to 18 degrees from the Sun. A lost month heading would explain it, but Venus is well placed most of the time, so no new date can be proved.
 - **1155 May 5, Admont.** The "comet" may be Venus, the evening star at -4.6 and 43 degrees from the Sun; the text does not say.
 - **1386 Sep 27, Flanders.** Moved to 1385 after Meyer et al. (2020).
+- **Was there a star in 1016?** The Chinese court reported the Zhou Bo star seen again on 15 May 1016, with no position.
+  Some copies of the Rawd al-qirtas put a six-month star in AH 406, starting January 1016, and a Japanese diary puts an
+  argument over a star at the General of Cavalry in the reign of Sanjo (1011-1016). The last two are usually moved to 1006.
+  Next: the manuscripts of the Rawd al-qirtas, and European or Arabic annals for spring 1016.
+- **C/1702 H1.** The Korean positions of 22 April to 3 May 1702 do not match the orbit, which rests on five observations.
+  They could give a better one.
+
+**Leads from the research sessions, 2026-12-23.**
+- **1741 star at Krommenie:** the original is Struyck 1753, p. 66. How long was it seen?
+- **1690 (finding 132):** a search of variable-star, X-ray and Gaia catalogs within 0.5° found no old nova. Ultraviolet and
+  hydrogen-light images were not checked. A blue variable at RA 279.38, Dec -34.06, 48' away, looks like an unlisted cataclysmic star.
+- **1798 "auspicious star" in Dahuo:** Liu & Zou (2020, arXiv 2009.12806) tie it to the magnetar Swift J1818.0-1607. The magnetar is now
+  put at 860-2,500 years old, and it lies outside Dahuo. The text's "bright as the full Moon" reads like a fireball. Not a row.
+- **1502 October, guest star in the Pleiades** (Zuiwei lu): no day or duration, and no planet there. Perhaps a garbled copy of the star of
+  28 November in Hydra.
+- **1176 April 11, a star like blood in the east** (Korea): probably Jupiter rising. Not a row.
+- **Provincial gazetteers:** comets of 1584 May-June, 1614-15 winter and 1676 November-December, and vapors of 1673 and 1678, have no second
+  source yet.
+- **Remnants to watch:** Perun (G329.9-0.5) and G15.9+0.2, whose expansion has not been measured; 3C 58, 3,700 to 7,000 years.
+- **Yeokdae yoseong nok** (1665), Kim Ik-ryeom's catalog of historical comets and guest stars: does a copy survive?
+- **Sulayman's treatise on comets, Istanbul 1596** (*Tanwir al-ghayahib bi-ahkam dhawat al-dhawa'ib*): does a manuscript survive? It should give
+  the first positions of the comet of 1596 (finding 143) and explain the second star of 10 July.
+- **Bare comet notices in the Bustan al-jami'** with no month and no match: AH 148 (765-66), 241 (855-56), 328 (939-40) and 457 (1064-65).
+- **W. M.'s deep red star in Serpens, 17 March 1877** (Nature 15, 451): it flashed and went out in ten minutes on the horizon. Probably a fire balloon. Not a row.
+- **Two stars of magnitude 9-10 missing at Christiania, 1898** (NSV 3306 and 3309): probably reflections. Not a row.
+- **T Coronae Borealis, 1865-66:** Gould passes on two claims of earlier sightings, by Knight on 23 September 1865 and Hallowell that winter. Unsupported.

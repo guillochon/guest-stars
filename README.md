@@ -112,7 +112,7 @@ a record misdated by our year mapping, or a passage of rhetoric.
 One lead stands: the comet of 210 BCE; see `LEADS.md`. The Assyrian,
 Babylonian and Roman branches gave no new event.
 
-`data/timeline.csv` holds about 4,800 events up to 1900, firmly dated from 687 BCE, and
+`data/timeline.csv` holds about 5,000 events up to 1900, firmly dated from 687 BCE, and
 `out/timeline/index.html` draws them as the page "Guest stars". The 216 events
 before 186 CE were checked one by one (Han treatises, Yau's aurorae, the Greek
 and Latin records in `research/greco_roman.md`, and Ho 1962, Hasegawa 1980,

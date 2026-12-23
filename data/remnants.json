@@ -18,9 +18,14 @@
         "short": "Borkowski et al. 2014",
         "full": "Borkowski, K. J., Reynolds, S. P., Green, D. A., et al. 2014, ApJL, 790, L18. Nonuniform Expansion of the Youngest Galactic Supernova Remnant G1.9+0.3. doi:10.1088/2041-8205/790/2/L18",
         "url": "https://doi.org/10.1088/2041-8205/790/2/L18"
+      },
+      {
+        "short": "Borkowski et al. 2024",
+        "full": "Borkowski, K. J., et al. 2024, ApJ, 973, 170. Brightening and Fading in the Youngest Galactic Supernova Remnant G1.9+0.3: 13 Years of Monitoring with the Chandra X-Ray Observatory. doi:10.3847/1538-4357/ad65fb",
+        "url": "https://doi.org/10.3847/1538-4357/ad65fb"
       }
     ],
-    "note": "The undecelerated expansion age of 156 years sets the earliest date near 1855, and Carlton et al. estimate an explosion around 1900 once deceleration is included. It lies behind about 30 magnitudes of visual extinction near the Galactic center, so no one could have seen it."
+    "note": "The undecelerated expansion age of 156 years sets the earliest date near 1855, and Carlton et al. estimate an explosion around 1900 once deceleration is included. Thirteen years of Chandra images confirm about 1900 (Borkowski et al. 2024). It lies behind about 30 magnitudes of visual extinction near the Galactic center, so no one could have seen it."
   },
   {
     "name": "Cassiopeia A",
@@ -73,16 +78,21 @@
         "short": "Reynolds et al. 2018",
         "full": "Reynolds, S. P., Borkowski, K. J., & Gwynne, P. H. 2018, ApJ, 856, 133. Expansion and Brightness Changes in the Pulsar-wind Nebula in the Composite Supernova Remnant Kes 75. doi:10.3847/1538-4357/aab3d3",
         "url": "https://doi.org/10.3847/1538-4357/aab3d3"
+      },
+      {
+        "short": "Wang et al. 1986",
+        "full": "Wang, Z. R., Liu, J. Y., Gorenstein, P., & Zombeck, M. V. 1986, Highlights of Astronomy, 7, 583. Some Possible Identification Between Chinese Guest Stars and Supernova Remnants.",
+        "url": "https://adsabs.harvard.edu/full/1986HiA.....7..583W"
       }
     ],
-    "note": "The nebula's expansion gives an age of 480 +/- 50 years as of 2016, which makes its pulsar the youngest known. It is heavily reddened and far away, so no historical sighting is expected."
+    "note": "The nebula's expansion gives an age of 480 +/- 50 years as of 2016, which makes its pulsar the youngest known. It is heavily reddened and far away, so no historical sighting is expected. Wang and colleagues proposed the bushy star of 1523 as its supernova in 1986, before this date was known. The date fits, but the dust makes it very unlikely."
   },
   {
     "name": "G350.1-0.3",
     "ra": 260.227,
     "dec": -37.448,
-    "year": 1420,
-    "year_lo": 1420,
+    "year": 1360,
+    "year_lo": 1360,
     "year_hi": null,
     "limit": "no_earlier_than",
     "method": "X-ray proper motions of ejecta (Chandra 2009-2018)",
@@ -94,12 +104,17 @@
         "url": "https://doi.org/10.3847/2041-8213/abcda7"
       },
       {
+        "short": "Tsuchioka et al. 2021",
+        "full": "Tsuchioka, T., et al. 2021, ApJ, 912, 131. On the Origin of the Asymmetry of the Ejecta Structure and Explosion of G350.1-0.3. doi:10.3847/1538-4357/abf2bd",
+        "url": "https://doi.org/10.3847/1538-4357/abf2bd"
+      },
+      {
         "short": "Lovchinsky et al. 2011",
         "full": "Lovchinsky, I., Slane, P., Gaensler, B. M., et al. 2011, ApJ, 731, 70. A Chandra Observation of Supernova Remnant G350.1-0.3 and Its Central Compact Object. doi:10.1088/0004-637X/731/1/70",
         "url": "https://doi.org/10.1088/0004-637X/731/1/70"
       }
     ],
-    "note": "The expansion shows the remnant is no more than about 600 years old, so the explosion came no earlier than about 1420; the authors adopt 600 years as a nominal age. It is heavily absorbed and was likely invisible to the eye."
+    "note": "Two studies of the same X-ray images limit the age to about 600 years (Borkowski et al., who adopt 600 as a nominal age) and 655 years (Tsuchioka et al.), so the explosion came no earlier than about 1360. It is heavily absorbed and was likely invisible to the eye."
   },
   {
     "name": "G330.2+1.0",
@@ -321,9 +336,14 @@
         "short": "Nugent 1998",
         "full": "Nugent, R. L. 1998, PASP, 110, 831. New Measurements of the Expansion of the Crab Nebula. doi:10.1086/316199",
         "url": "https://doi.org/10.1086/316199"
+      },
+      {
+        "short": "Martin et al. 2025",
+        "full": "Martin, T., et al. 2025, MNRAS, 544, 1. The non-uniform expansion of the Crab Nebula. doi:10.1093/mnras/staf1597",
+        "url": "https://doi.org/10.1093/mnras/staf1597"
       }
     ],
-    "note": "Backward projection of the filaments gives 1130 +/- 16, later than 1054 because the pulsar wind has sped up the nebula's expansion. The link to the guest star of 1054 is secure."
+    "note": "Backward projection of the filaments gives 1130 +/- 16, later than 1054 because the pulsar wind has sped up the nebula's expansion. The link to the guest star of 1054 is secure. A newer study of 19,974 motions finds 1105.5 +/- 0.5 (Martin et al. 2025)."
   },
   {
     "name": "Tycho's SNR (G120.1+1.4)",
@@ -378,12 +398,17 @@
     "name": "SNR 0509-67.5 (LMC)",
     "ra": 77.379,
     "dec": -67.521,
-    "year": 1605,
-    "year_lo": 1485,
+    "year": 1695,
+    "year_lo": 1610,
     "year_hi": 1725,
-    "method": "Light-echo apparent motion",
+    "method": "Hubble proper motions of the shock with a hydrodynamic model; light echo",
     "record": null,
     "refs": [
+      {
+        "short": "Arunachalam et al. 2022",
+        "full": "Arunachalam, P., Hughes, J. P., Hovey, L., & Eriksen, K. 2022, ApJ, 938, 121. A Hydro-based MCMC Analysis of SNR 0509-67.5: Revealing the Explosion Properties from Fluid Discontinuities Alone. doi:10.3847/1538-4357/ac927c",
+        "url": "https://doi.org/10.3847/1538-4357/ac927c"
+      },
       {
         "short": "Rest et al. 2005",
         "full": "Rest, A., Suntzeff, N. B., Olsen, K., et al. 2005, Nature, 438, 1132. Light echoes from ancient supernovae in the Large Magellanic Cloud. doi:10.1038/nature04365",
@@ -400,7 +425,7 @@
         "url": "https://doi.org/10.3847/1538-3881/ac9792"
       }
     ],
-    "note": "The light echoes give an age of about 400 +/- 120 years, and their spectrum shows an overluminous Type Ia supernova. At peak it would have been near magnitude 1 or 2 low in the southern sky, but no record of it is known. Its X-ray expansion gives less than about 600 years."
+    "note": "The motion of the shock between Hubble images taken ten years apart gives an age of about 315 years, so an explosion near 1700. The fit's own error is only 2 years, but other models and choices of data give 315 to 400. The light echoes give about 400 +/- 120 years, and their spectrum shows an overluminous Type Ia supernova. At peak it would have been near magnitude 1 or 2 low in the southern sky, but no record of it is known."
   },
   {
     "name": "SNR 0519-69.0 (LMC)",
@@ -614,5 +639,101 @@
       }
     ],
     "note": "Suherli et al. put it about 4,600 light-years away and 1,600 to 3,300 years old; Allen et al. had allowed up to 5,100 years or more, so the bar understates the doubt. By our estimate it shone roughly as bright as Venus, more or less so depending on the dust in front, and rose 15 to 20 degrees above the southern horizon of China, Babylon and Egypt, yet we know of no record that fits. The guest star of 107 stood about 20 degrees away. The torch-like star of about 181 was in the right part of the sky, but was seen for little more than ten days, too short for a supernova this bright."
+  },
+  {
+    "name": "Kes 73 (G27.4+0.0)",
+    "ra": 280.33,
+    "dec": -4.936,
+    "year": 1,
+    "year_lo": -900,
+    "year_hi": 200,
+    "wide": true,
+    "method": "X-ray expansion of the shell (Chandra, over 15 years)",
+    "record": null,
+    "refs": [
+      {
+        "short": "Borkowski & Reynolds 2017",
+        "full": "Borkowski, K. J., & Reynolds, S. P. 2017, ApJ, 846, 13. Expansion of Kes 73, A Shell Supernova Remnant Containing a Magnetar. doi:10.3847/1538-4357/aa830f",
+        "url": "https://doi.org/10.3847/1538-4357/aa830f"
+      }
+    ],
+    "note": "The remnant holds a magnetar, 1E 1841-045. Its shell grows by 0.023% a year, which gives an age of about 2,000 years: at least 1,800 if it expands into even gas, 2,900 if into the wind of the star, and no more than about 4,000. It lies some 28,000 light-years away behind thick dust and was likely invisible to the eye."
+  },
+  {
+    "name": "G12.82-0.02",
+    "ra": 273.396,
+    "dec": -17.833,
+    "year": 667,
+    "year_lo": -229,
+    "year_hi": 1052,
+    "wide": true,
+    "method": "Radio proper motion of the pulsar PSR J1813-1749 from the center of the shell (VLA, over 12 years)",
+    "record": null,
+    "refs": [
+      {
+        "short": "Dzib & Rodríguez 2021",
+        "full": "Dzib, S. A., & Rodríguez, L. F. 2021, ApJ, 923, 228. Radio Proper Motions of the Energetic Pulsar PSR J1813-1749. doi:10.3847/1538-4357/ac312f",
+        "url": "https://doi.org/10.3847/1538-4357/ac312f"
+      },
+      {
+        "short": "Ho et al. 2020",
+        "full": "Ho, W. C. G., Guillot, S., Saz Parkinson, P. M., et al. 2020, MNRAS, 498, 4396. Proper motion, spectra, and timing of PSR J1813-1749 using Chandra and NICER. doi:10.1093/mnras/staa2653",
+        "url": "https://doi.org/10.1093/mnras/staa2653"
+      }
+    ],
+    "note": "At its measured speed the pulsar left the center of the shell about 1,350 years ago, give or take several hundred. An earlier X-ray measurement would make it only some 300 years, but Dzib and Rodríguez think that it followed changes in the glow around the pulsar. The pulsar could even be standing still within the error, so the date is weak. It lies at least 20,000 light-years away behind very thick dust and was likely invisible to the eye."
+  },
+  {
+    "name": "MSH 15-52 (G320.4-1.2)",
+    "ra": 228.48,
+    "dec": -59.136,
+    "year": 300,
+    "year_lo": 300,
+    "year_hi": null,
+    "limit": "no_earlier_than",
+    "method": "Slowing of the pulsar PSR B1509-58",
+    "record": null,
+    "refs": [
+      {
+        "short": "Borkowski et al. 2020b",
+        "full": "Borkowski, K. J., Reynolds, S. P., & Miltich, W. 2020, ApJL, 895, L32. Fast Blast Wave and Ejecta in the Young Core-collapse Supernova Remnant MSH 15-52/RCW 89. doi:10.3847/2041-8213/ab91c0",
+        "url": "https://doi.org/10.3847/2041-8213/ab91c0"
+      },
+      {
+        "short": "Livingstone & Kaspi 2011",
+        "full": "Livingstone, M. A., & Kaspi, V. M. 2011, ApJ, 742, 31. Long-term X-Ray Monitoring of the Young Pulsar PSR B1509-58. doi:10.1088/0004-637X/742/1/31",
+        "url": "https://doi.org/10.1088/0004-637X/742/1/31"
+      },
+      {
+        "short": "Thorsett 1992",
+        "full": "Thorsett, S. E. 1992, Nature, 356, 690. Identification of the pulsar PSR 1509-58 with the 'guest star' of AD 185. doi:10.1038/356690a0",
+        "url": "https://doi.org/10.1038/356690a0"
+      }
+    ],
+    "note": "A pulsar that slows as this one does cannot be older than about 1,700 years, if it has always slowed by the same rule. Knots of ejecta still fly outward at up to 5,000 km/s. Thorsett proposed it in 1992 as the remnant of the guest star of 185, which most now give to RCW 86. By our calculation the place rose only about 4 degrees above the southern horizon at Luoyang in the year 300, so a supernova there could easily be missed in China."
+  },
+  {
+    "name": "RCW 103 (G332.4-0.4)",
+    "ra": 244.4,
+    "dec": -51.04,
+    "year": -5,
+    "year_lo": -1055,
+    "year_hi": 645,
+    "wide": true,
+    "method": "Optical expansion of the shell (plates of 1970 and 1995)",
+    "record": null,
+    "refs": [
+      {
+        "short": "Carter et al. 1997",
+        "full": "Carter, L. M., Dickel, J. R., & Bomans, D. J. 1997, PASP, 109, 990. Expansion of the Supernova Remnant RCW 103. doi:10.1086/133971",
+        "url": "https://doi.org/10.1086/133971"
+      },
+      {
+        "short": "Suzuki et al. 2023",
+        "full": "Suzuki, H., Tanaka, T., Inoue, T., Uchida, H., & Narita, T. 2023, ApJ, 958, 30. Global Deceleration and Inward Movements of X-Ray Knots and Rims of RCW 103. doi:10.3847/1538-4357/ad00ae",
+        "url": "https://doi.org/10.3847/1538-4357/ad00ae"
+      }
+    ],
+    "note": "Its filaments moved outward by about 2 arcseconds in 25 years. The authors get an age of 1,350 to 3,050 years, depending on how much the shell has slowed, and favor about 2,000. X-ray images since show parts of the rim slowing sharply and even turning inward where they hit dense gas, so the date is rough. A slowly turning magnetar sits at the center."
   }
 ]

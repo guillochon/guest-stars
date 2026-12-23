@@ -483,6 +483,67 @@ Vanden Broecke 2006) not read.*
   That is January 878.
 - **Register.** 878 Jan 4 (moved from 877).
 
+### 112. The yellow star of 396 is told in the words of Cao Cao's yellow star
+*Strong for the copied words, likely for the doubt. Added 2026-12-23. Not found in SciX.*
+- **Claim.** The "large yellow star" of the Weishu, listed as a possible recurrent nova (Stephenson 1976) and as a nova or supernova of
+  magnitude -2 or brighter (Hertzog 1986), cannot carry that weight. Its brightness is a misreading, and the star may be a literary omen.
+- **Evidence.** Weishu 105.3 has an astronomer say 當有真人起於燕代之間…其鋒不可當, and ends 黃星又見，天下莫敵. Sanguozhi 1 tells of
+  the yellow star of Emperor Huan's reign with 當有真人起於梁沛之間，其鋒不可當 and 天下莫敵矣. There the last phrase is about Cao Cao, whom nobody
+  could match after his victory of 200. Hertzog read it, in translation, as the star's brightness. This part of the Weishu is also not the
+  original of 554 but a later replacement, as the editors of the standard edition show.
+- **Planets.** None fits: in 396 Mars crossed from the Pleiades to the Hyades in 21 days of February and Venus in 10 days of June. Jupiter and Saturn were
+  not there at any time from 390 to 397, and no planet was there in the winter of 396-397.
+- **Could be wrong.** A real star may have been seen and then dressed in the old words. The text says only "before this", so its first showing may
+  be earlier than 396.
+- **Register and code.** 396 Dec-Jan; 150; `research/yellow_star_396.py`.
+
+### 113. No known star or planet explains the one Kepler saw beside the Moon on 21 December 1602
+*Open. Added 2026-12-23. Not found in SciX.*
+- **Claim.** Kepler asked in his Optics (1604, ch. 6) whether a small star that he saw in a halo round the half Moon was something new, since he could
+  find none at that place. His search holds up: there was nothing there that he could have known.
+- **Evidence.** Seen from Prague at 17:30 the Moon stood at 0h10m, +5.6 (J2000). He says that one more Moon would fit between the halo and the
+  Moon's edge, so the halo was about 0.8 degree from the Moon's center. No star to magnitude 6.5 was within 2.9 degrees; no planet, Uranus and
+  Neptune included, within 41 degrees; and of nine large or close-coming asteroids, the best placed (Vesta, magnitude 6.5) was in Taurus.
+- **Could be wrong.** Omega Piscium (magnitude 4.0) was 2.9 degrees from the Moon, on the side the Moon had come from. It fits if the halo was
+  about four times as wide as he says. He knew the star from Ptolemy's catalog, but may have compared a wrong place for the Moon.
+- **The dates in later lists.** Riccioli's list (1651) also has a new star in Antinous seen by Jost Bürgi in 1612. That year belongs to the
+  Andromeda Nebula of Simon Marius beside it. In the same chapter Kepler says that Bürgi found the star while he engraved a globe for the
+  Landgrave of Hesse, so before Wilhelm IV died in 1592, and only that Ptolemy had left it out. It is not a new star, and has no row.
+- **Register and code.** 1602 Dec 21; `research/kepler_star_1602.py`.
+
+### 114. The two stars that Montanari lost from Argo were too low to see on the date he gives
+*Open. Added 2026-12-23. Not found in SciX.*
+- **Claim.** Geminiano Montanari's two second-magnitude stars, gone from the stern of Argo by 10 April 1668, need no new or vanished star.
+- **Evidence.** At Bologna Zeta Puppis (magnitude 2.2) never rose above 6.4 degrees in 1668, nor Pi Puppis (2.7) above 9.0. On 10 April both stood
+  below 5 degrees when it was dark, and were setting. So low, the air takes two to three magnitudes from a star. In December 1664, when the
+  comet drew people to that part of the sky, both reached their highest point in full darkness.
+- **Could be wrong.** He says that he looked again after that date, and that stars of the fourth and fifth magnitude around the two had not
+  changed; stars that faint would have been hidden first if they stood as low. He may instead have misread Bayer's map, which draws Argo badly.
+- **Register and code.** 1668 Apr 10; `research/montanari_argo.py`.
+
+### 115. The four Indian and Khmer records of the supernovae of 1054, 1572 and 1604 do not hold up
+*Strong for three, likely for the inscription of 1054. Added 2026-12-23. Not found in SciX.*
+- **Claim.** Shylaja (2019, Current Science 116, 1430) proposed them as the first records from India and Cambodia. Each fails against its own source.
+- **1604, astrolabe.** The pointer Dhanuhsira on the Ahmedabad astrolabe of 25 December 1605 is said to be a name coined for the new star, found on no
+  other. Sarma's catalog (C001) says that the instrument follows Mahendra Suri's manual of 1370, where Dhanuhsaragra, the tip of the arrow, is
+  star 26 of 32, between Lambda Scorpii and Vega. It is on two more astrolabes in the catalog (C006 and C017). The star dial of C001 is, in
+  Sarma's words, clearly a late replacement.
+- **1604, Venur.** Shylaja dates the inscription to 17 March 1605. On that day the Moon was nearly new, not in the 10th day of the bright half as the text says.
+  Saka 1525, Sobhakrit, Phalguna bright 10, Thursday is 11 March 1604 (1 March in the old calendar), as Kielhorn found: seven months before the star.
+- **1572.** The verse on the lotus of the sky Ganges is Candraloka 5.24, by Jayadeva, whom Appayya's book expands. Appayya's gloss on the other verse begins
+  "here the Moon itself", and his commentator calls it the speech of one sick with separation.
+- **1054.** The verse at Phum Da (K. 139) has "sukra-tara-prabhavaya". Bergaigne, Coedes and Chollet all translate it as having the majesty or splendor of the planet
+  Venus, not as making a star. The year does agree, so a hidden meaning cannot be ruled out.
+- **Register and code.** Rows of 1054, 1572 and 1604; `research/venur_1604.py`.
+
+### 116. The guest star of 881 is the guest star of 891
+*Strong. Added 2026-12-23. Not found in SciX.*
+- **Claim.** Hsi's list of ancient novae (1957, no. 51), which later lists built on, has a guest star beside Dongxian on 11 May 881. There was none.
+- **Evidence.** Hsi's own wording is "29th day, 3rd month, 3rd year of K'uan-p'ing". That is Kanpyo 3, or 891, not 881 (Gangyo 5). The 29th of the 3rd month fell on
+  11 May in 891 but on 1 May in 881. The Meigetsuki and Nihon kiryaku have the star in 891, with the same place, a sun east of Dongxian. Lists after
+  Hsi's (Yau 1988, Stephenson & Green 2009) have only 891.
+- **Register.** The row of 881 is removed and noted under 891. The rest of Hsi's list was checked by year against the register and nothing is missing.
+
 ### 105. The Bohemian aurora of 6 October 1138 is the one of 14 October, misdated
 *Likely. Added 2026-12-22. Not searched.*
 - **Evidence.** The Vyšehrad canon dates red signs in the north to "pridie Idus Octobris", 14 October, at first dusk, with the same again on the
@@ -811,6 +872,298 @@ We know of no English version of these, but have not searched for one, except wh
 - **No single fire matched.** The royal tomb at Gimpo burned at midnight on the 28th of the 3rd month of 1639, but it lies west-north-west of the palace and that night's vapor stood in the north-east.
 - **Register and code.** 1507 Jan 12; `research/fire_vapors.py`, `research/fire_vapors_dry.py`.
 
+### 118. The Korean guest star of 19 December 1759 is a misfiled line about a comet
+
+*Likely. Added 2026-12-23. Park et al. (2022) list a record of this date, with something in Cetus near it; we cannot read the
+paper, so we do not know what they say of it. Not found elsewhere in SciX.*
+
+- **Claim.** The annals of King Yeongjo have a guest star "faintly seen above Tianjun" on the first day of the 11th month,
+  19 December 1759. There was no such star. The line belongs one month later, to the great comet C/1760 A1.
+- **Evidence.** The diary of the Royal Secretariat (Seungjeongwon ilgi) has nothing in the sky that day or the three days
+  after. It first has the guest star on 8 January, when observers were appointed as custom required, and two days later a
+  minister calls it unexpected. On 19 and 20 January, in the 12th month, it says "faintly seen above Tianjun" word for word.
+  Both months begin on a day with the same stem (dingwei and dingchou). By our own calculation from its published orbit the comet was
+  in Virgo on 19 December, but the Korean places from 8 January on fit it.
+- **Could be wrong.** The diary was rebuilt after fires, so a line may have been lost from it. Mira stood beside Tianjun
+  about a month past its peak that December, so a real sighting of it cannot be ruled out.
+- **Register and code.** No row of its own; told with Comet 1759 III of January 1760. `research/tianjun_1759.py`.
+
+### 120. The "large star with small stars round it" of 1595 was Venus in the Beehive cluster
+
+*Likely. Added 2026-12-23. Not searched.*
+
+- **Claim.** The Guangdong gazetteer has "a large star in the east, small stars gathered round it" in 1595, with no month.
+  It was Venus inside the Beehive cluster, before dawn on 24 and 25 August.
+- **Evidence.** We looked for any planet within 4.5 degrees of the Beehive or the Pleiades that year. Venus passed 0.6
+  degrees from the middle of the Beehive, 28 degrees from the Sun, in the eastern dawn sky. Mercury came only within
+  3.2 degrees of the Pleiades, close to the Sun, and Mars within 3.3 degrees of them in January 1596, in the evening.
+  The same gazetteer's "star entered the Moon" of the eighth month of 1586 is also Venus, which the Moon covered as seen
+  from Guangzhou at dusk on 15 September.
+- **Could be wrong.** The Beehive's stars are hard to see at dawn beside Venus, and the line could describe a halo or a
+  fireball instead.
+- **Register and code.** 1595 and 1586, type planet. `research/gazetteer_stars.py`.
+
+### 122. The Korean sighting of Tycho's supernova on 6 November 1572 has no real date
+
+*Strong. Added 2026-12-23. Not found in a SciX full-text search.*
+
+- **Claim.** Green and Stephenson (2003) say that the supernova of 1572 was discovered in Korea on 6 November, two days
+  before China. The Korean text gives only the tenth lunar month, 6 November to 4 December. It cannot count as the first
+  sighting.
+- **Evidence.** The revised annals of King Seonjo have the line under the first day of the month, 6 November. The same ten
+  characters stand in the court diary of Yi I (Yulgok), an official of the time, under the tenth month without a day.
+  The entries before and after it are the same in both, in nearly the same order. The annals put the whole month under its
+  first day. One of those entries is the death of the scholar Gi Daeseung, and his biography dates that to the first day
+  of the eleventh month, 5 December.
+- **Could be wrong.** The compilers may have had a dated observatory report as well. We have not read the second Korean
+  report, in the Jeungbo munheon bigo. Stephenson and Green (2002) may discuss the date.
+- **Register.** 1572 Supernova of 1572. The dates in China (8 November) and Europe stand.
+
+### 123. The guest stars in Mibu Takasuke's diary, 1607-1630, are Venus, Jupiter and Mars
+
+*Likely. Added 2026-12-23. Not searched.*
+
+- **Claim.** The court secretary Mibu Takasuke logged "guest stars" in Kyoto for years: two as bright as the Moon in
+  September 1607, one in July 1608, and two that he followed almost nightly from July 1618 into the summer of 1619. They
+  were planets. None is a nova. The guest star of 10 February 1614, for which the shogunate ordered prayers, was very
+  likely Venus.
+- **Evidence.** We read the entries in the Dai Nihon shiryo and computed the sky over Kyoto for each date. In 1607 Jupiter
+  (-2.9) rose in the east while Venus (-4.4) stood in the west. In 1608 Mars (-2.1 to -2.3) rose in the southeast and
+  crossed to the west by late night, as he says. In August 1618 Jupiter was at opposition in the east and Venus low in
+  the west, and he notes that the western one was up only in the evening. He calls the comets of 1607 and 1618 by another
+  name on the same nights. Venus or Jupiter also fits the later history's guest stars of 1617, 1620, 1622 and 1630.
+- **Could be wrong.** With five bright planets one of them is often up, so a single undescribed entry (1617, 1620, 1622,
+  1630) proves little. The strength is in 1607, 1608 and 1618, where direction, hour and motion are given.
+- **Register and code.** 1607, 1608, 1614, 1617, 1618, 1620, 1622 and 1630, type planet. `research/takasuke.py`.
+
+### 124. A Japanese guest star of autumn 1602 may be the star that Kepler could not explain
+
+*Open. Added 2026-12-23. Not searched.*
+
+- **Claim.** A guest star seen in Japan in the 8th and 9th months of 1602, which "before long entered the Moon", could be
+  the small star that Kepler saw beside the Moon on 21 December 1602 (no. 113).
+- **Evidence.** Kepler's place, in Pisces, was in the west before dawn in September and in the east at dusk in late
+  October, as the Japanese line has it. No bright planet was in the eastern evening sky in the 9th month. The Moon passed
+  0.2 degrees from the place on 28 October, within that month.
+- **Could be wrong.** That passage came in daylight, with the Moon below Kyoto's horizon. Venus fits the star in the west,
+  and a comet was seen from Korea in August. The Japanese line is known to us only from a history of the 1850s; we looked
+  for it in two chronicles of the time, and neither has it. The Moon passes some star every hour.
+- **Register and code.** 1602, type uncertain. `research/takasuke.py`, `research/kepler_star_1602.py`.
+
+### 126. Japan first saw the supernova of 1006 on 28 April, and a scholar's memorial of that year proves the day
+
+*Strong. Added 2026-12-23. Not found in SciX full-text searches or one web search; Kanda (1935) and Stephenson & Green (2002) not checked.*
+
+- **Claim.** The first sighting in Japan was on the 28th day of the third month, 28 April 1006. The day cannot be a
+  copying slip, and the alternative of 16 April (Neuhäuser et al. 2017) falls.
+- **Evidence.** The date was known only from the Ichidai yoki, which adds an impossible day name (wuzi), so its day number
+  has been doubted. The Dai Nihon shiryo (series 2, vol. 5, p. 392) prints a second text, from the "Rekizu" in the records
+  of the Yanagihara family: the opinion on the guest star by the court scholar Yoshizumi. He says that from the 23rd to the
+  28th of the third month the hexagram Guai ruled, one line a day; that "it first entered on the 28th"; and that this is
+  Guai's top line, "in the end there is misfortune". The count of six days fixes the 28th by itself. In the calendar that
+  Japan used, Guai rules for 6.087 days, starting as long after the mean solar term Guyu. We computed that start: 23 April
+  1006, which was the 23rd of the month. The court heard these opinions on 21 July (sixth month, day jiawu), so he wrote within
+  three months of the event.
+- **Could be wrong.** "It first entered on the 28th" has no subject in the printed extract; we take it to be the star,
+  as in the Ichidai yoki. Yoshizumi may have used the same astronomer's report, so this secures the date reported, not
+  a second sighting. If the calendar's solstice ran a day late, the hexagram would start on 24 April.
+- **Register and code.** 1006 Supernova of 1006. `research/hexagram_1006.py`.
+
+### 128. Three Japanese stars that "entered the Moon" are planets
+
+*Strong. Added 2026-12-23. Not searched.*
+
+- **Claim.** The strange or guest stars that Kyoto sources put at the Moon on 3 October 1426, 18 May 1561 and 24 May 1563
+  are Venus, Venus and Jupiter.
+- **Evidence.** On each named day, and no other bright planet being near, the planet stood at the Moon while both were up:
+  Venus was covered from 16:33 to 17:50 in 1426; Venus passed 0.30 degrees from the centre of the Moon, whose radius was
+  0.25, at 19:44 in 1561; Jupiter was covered at 20:32 in 1563.
+- **Could be wrong.** The diary of 1426 has the star below the Moon first and inside it later, the reverse of what
+  happened. We read 1426 and 1563 in scanned text, and 1561 on the page.
+- **Register and code.** 1426 Oct 3, 1561 May 18, 1563 May 24, all type planet. `research/star_enters_moon.py`.
+
+### 129. A second "guest star" at Kappa Lupi, about 1073
+
+*Open. Added 2026-12-23. Not found in one SciX full-text search.*
+
+- **Claim.** A diviner of Emperor Go-Sanjo reported a guest star in the Cavalry General (Kappa Lupi), the star beside which
+  the supernova of 1006 had shone. We know no list of guest stars that has it.
+- **Evidence.** Kujo Kanezane's diary for the 10th day of the 4th month of 1169 has the story from the diviner's grandson. A
+  rival said that it was no guest star but the General itself. The story ties it to Go-Sanjo's last illness; he died on 15 June
+  1073, when Kappa Lupi stood 10 degrees high in the south at dusk.
+- **Could be wrong.** It is a family tale told 96 years later to prove an ancestor right. The star may have been the General itself,
+  seen low through thin air, or the tale may borrow the place from the famous star of 1006.
+- **Register.** 1073 May-Jun, type uncertain, graded story.
+
+### 131. The "new stars" of the Dutch newspapers are bright planets
+
+*Strong for 1650, 1654, 1670, 1868 and 1891; Likely for 1660 and 1673. Added 2026-12-23. Not searched.*
+
+- **Claim.** We searched the Dutch newspapers in Delpher from 1618 to 1899 for the words for new star, strange star and
+  unknown star. They hold no unknown nova. Seven new or midday stars they report are Venus (1650, 1654, 1670, 1673),
+  Jupiter (1660), Mercury (1868) and Saturn (1891).
+- **Evidence.** In four of the seven, Venus stood 45 to 47 degrees from the Sun at magnitude -4.5 to -4.7, close to its
+  greatest brightness, and at the hour and in the quarter of the sky given. In 1660 Jupiter was opposite the Sun within
+  days of the letters. In 1868 the finder himself, and in 1891 the newspaper, named the planet.
+- **Could be wrong.** The scanned text of the 17th century is poor, so a search by word misses some reports. The letters of
+  1660 and 1673 give no hour. Two reports stay open: Rome in April 1678 and Tinos in February 1684.
+- **Register and code.** 1650 Dec 14, 1654 Mar 4, 1660 Feb-Mar, 1670 Feb 11, 1673 Aug 29, 1678 Apr, 1684 Feb, 1868 Nov 20,
+  1891 Jan. `research/newspaper_stars.py`.
+
+### 132. The guest star of 1690 was fixed, faded in a week, and was measured correctly
+
+*Strong. Added 2026-12-23. Not found in SciX: no paper on the guest star that we found cites Gerbillon or Schiaparelli's note.*
+
+- **Claim.** The "unusual star" of autumn 1690 is most likely a fast nova in Sagittarius at RA 278.4, dec -34.2 (J2000). It was
+  seen from Sep 28 to at least Oct 4, not for two nights, and the Peking bureau's measured place is sound.
+- **Evidence.** Gerbillon's journal, printed by Du Halde in 1735, says the observatory found a new star in the neck of
+  Sagittarius on Sep 28. He saw it as a fixed star of the fourth magnitude on Sep 30 and noted that it had faded clearly by
+  Oct 4. Schiaparelli drew attention to the passage in 1874, but did not know the Chinese record. The bureau measured 3 deg 18'
+  from chou gong and 34 deg 20' south. Hoffmann & Vogt (2020) read this as counted from the mansion Wei and rejected it. Chou
+  gong is the sign that starts at right ascension 270, as in Yau's 1988 translation. The star is then 2.0 degrees east of
+  Epsilon Sagittarii, the third star of Ji, as the same report says in words. It stood about 11 degrees up at the hour given,
+  which fits the haze that hid it on Oct 1. The Moon was down and no planet was within 40 degrees. Hasegawa's date of Oct 23
+  comes from the day name jiyou in the Qing history; the 8th month has only yiyou, Sep 29.
+- **Could be wrong.** We have the bureau's report only in Yau's translation. No motion was measured after Sep 30, so a slow,
+  tailless comet is not strictly excluded. Of the known outbursting stars, ASASSN-17nd (dwarf nova, about 850 parsecs away) and
+  Gaia20bht lie 0.4 degrees off, but 0.7 such stars are expected that close by chance.
+- **Register and code.** 1690 Sep 28-Oct 4. `research/jesuit_star_1690.py`.
+
+### 133. The "half moon" that Korea saw beside Xuanyuan on 2 July 1604 was Venus near Regulus, but its shape was not visible
+
+*Strong for the place, suggestive for the cause of the shape. Added 2026-12-23. Not searched.*
+
+- **Claim.** The revised annals of King Seonjo say that Venus took the shape of a half moon and joined the stars of Xuanyuan.
+  The place and the phase are right, yet the eye could not have seen the phase.
+- **Evidence.** Venus stood 1.6 degrees from Regulus, 44 degrees from the Sun in the evening sky, 59 percent lit. Its disk
+  was 20 seconds of arc across, about a third of what the eye can make out. The report says that the shape came and went,
+  which points to the air or to glare.
+- **Could be wrong.** A few people have claimed to see the crescent of Venus by eye, but only when it is about three times larger.
+- **Register and code.** 1604 Jul 2. `research/venus_1604.py`.
+
+### 134. Two Korean guest stars, of April 1702 and February 1760, are known comets
+
+*Strong for 1760, likely for 1702. Added 2026-12-23. Not searched.*
+
+- **Claim.** The guest star of 22-23 April 1702 is the comet C/1702 H1, and the one of 9-19 February 1760 is C/1760 B1.
+- **Evidence.** We computed both comets from their published orbits. In 1702 the comet was 0.06 of the Earth's distance away
+  and moved about 10 degrees in a day, from Aquila to Ophiuchus, as the Korean star did. In February 1760 C/1760 B1 climbed
+  from beside Eta Leonis to the north, along Xuanyuan, on the dates of the Korean reports.
+- **Could be wrong.** The Korean place for 22 April 1702 is only a lodge, a strip of the whole sky.
+- **Register and code.** 1702 Apr; 1760 Jan (Comet 1759 II). `research/tianjun_1759.py`. See also no. 118.
+
+### 137. A Korean encyclopedia files Kepler's supernova twice, the second time 60 years late
+
+*Strong. Added 2026-12-23. No earlier study found in SciX.*
+
+- **Claim.** The guest star above Tianjiang that the Jeungbo munheon bigo puts under 1664 is the supernova of 1604. In the same way
+  its guest star at Jiao under 1684 is the tailed star of 17 November 1744.
+- **Evidence.** 1604 and 1664 share the year name jiachen, 1684 and 1744 share jiazi, so a slip of one cycle moves an entry by exactly
+  60 years. The entry of 1664 has the supernova's place, color, twinkling and course: seen from the 9th month, lost, seen again in the
+  east, gone the next year. The annals of King Hyeonjong and the diary of the Royal Secretariat for that autumn have no such star. The
+  entry of 1684 gives the 14th day of the 10th month. In 1744 that was a dingsi day, the day the book gives for the star of 1744.
+- **Could be wrong.** The diary has gaps. A note in Xu, Pankenier & Jiang (2000), which prints the book's entries, was not checked.
+- **Why it matters.** If the copy is sound it adds two details: as large as Jupiter, and last seen in Korea in the 5th month of 1605
+  (mid June to mid July).
+- **Register and code.** 1604 Oct 10; 1744 Nov. Day names in `research/reread_records.py`.
+
+### 138. The guest star of December 1661, a nova candidate, moved 8 degrees in four days
+
+*Strong. Added 2026-12-23. Neuhäuser & Neuhäuser (2021) and Park et al. (2022) not checked.*
+
+- **Claim.** It was a comet. Hasegawa (1980) already listed it as one, but Hoffmann & Vogt (2020) keep it among 24 nova candidates and
+  searched for its remains.
+- **Evidence.** The diary of the Royal Secretariat gives measured places. From 16 to 20 December they go from about RA 312.3, dec -10.5
+  to RA 318.4, dec -5.6 (equator of 1661), steadily northeast, while the star faded.
+- **Could be wrong.** Little. The diary has lost characters, but four places agree.
+- **Register and code.** 1661 Dec 14. `research/reread_records.py`.
+
+### 139. The "sungrazing comet" of 31 October 1663 may be the great comet of 1664, dated a year early
+
+*Open. Added 2026-12-23. No earlier study found in SciX.*
+
+- **Claim.** Hasegawa & Nakano (2001) list it as a possible Kreutz comet. It may be C/1664 W1, whose known orbit does not graze the Sun.
+- **Evidence for.** Both start on the first day of the tenth Chinese month, one year apart, and they last 89 and 94 days. The gazetteer of
+  Fujian has a comet in the tenth month of 1663 in one section and in the tenth month of 1664 in another.
+- **Evidence against.** Annals written at Kovilj in Serbia have a tailed star that lasted many days from 1 December (11 December new
+  style), in the winter after the fall of Uyvar, that is 1663-64 (Stojanović 1927, no. 996). It would be the only witness outside China.
+  But the comet of 1664 was at its best in December a year later, and the annals' next heading is a year off.
+- **Could be wrong.** We have not read the Chinese record behind the 2001 list.
+- **Register.** 1663 Oct 31.
+
+### 140. The Korean annals themselves say that the "large star" of 1645 was Mars
+
+*Strong. Added 2026-12-23. Not in Neuhäuser et al. (2025).*
+
+- **Claim.** The "large star" that entered Yugui in the 2nd month of 1645, once tied to the nova shell of AT Cancri, is Mars, entered two
+  months early. Neuhäuser et al. (2025) had concluded this from the wording and the sky.
+- **Evidence.** The annals of King Injo have, on 17 May 1645, "Mars entered Yugui". Mars was then at longitude 121, in the Ghost; in
+  the 2nd month it was some 25 to 37 degrees away. For the like entry of 4 October 1031 we agree with them too, but find Mars at
+  magnitude +0.7 in 1031 and +1.4 in 1645, not near -1.5 as they give. So its brightness does not explain "large", and a slip of one
+  character (大 for 火) does.
+- **Register and code.** 1031 Oct 4; no row for 1645. `research/reread_records.py`.
+
+### 142. Morocco very probably recorded Tycho's supernova of 1572
+
+*Likely. Added 2026-12-23. No earlier study found in SciX.*
+
+- **Claim.** The "great star" of the reign of the Saadian sultan Abdallah al-Ghalib is the supernova of 1572.
+- **Evidence.** Al-Ifrani (Marrakesh, died in the 1740s or before) lists three signs by reign: a great star not seen in ordinary times, under
+  al-Ghalib, who died in January 1574; a red light in the east under his son (1574-76); a great comet in Scorpius under Abu Marwan
+  (1576-78), which is that of 1577. He calls the third a comet and not the first. Al-Nasiri repeats it: "a star that was not known".
+  The supernova is the only great new star of that reign, and stood from November 1572 to early 1574.
+- **Could be wrong.** No year, month or place is given. Comets were seen in 1558 and 1569, and he wrote about 150 years later.
+- **Follows from it.** The red light, which two aurora catalogs put in 1570-71, belongs to 1574-76. Their year comes from the sentence
+  before it, about locusts.
+- **Register.** 1572 Nov 8; 1575 (1574-76).
+
+### 143. Istanbul saw the comet of 1596 three weeks before Europe and Korea
+
+*Likely. Added 2026-12-23. No earlier study found in SciX.*
+
+- **Claim.** The first known sighting of C/1596 N1 was on the night of Wednesday 26 June 1596 by an Ottoman astronomer, Sulayman.
+- **Evidence.** Katib Chelebi quotes his treatise: a star with a lock at 19 degrees of Taurus on Wednesday, 1 Dhu al-Qa'da 1004. Run back,
+  the comet's orbit puts it at 14 degrees of Taurus that night, 50 degrees from the Sun and rising before dawn. The first sightings
+  known until now are of 18 July in East Frisia and 19 July in Korea.
+- **Could be wrong.** One edition has 11 degrees, not 19. The year is printed with a digit lost, though the words give 1004. He has a
+  second star in the south on 10 July, which nothing explains. The treatise itself has not been read.
+- **Register.** 1596 Aug 5.
+
+### 144. Baghdad watched the supernova of 1006 for about 102 days
+
+*Strong for the text; the dates are in Goldstein (1965). Added 2026-12-23. The reading of the Alfi is ours, not searched.*
+
+- **Claim.** The "fifteen nights" and "as large as the moon" that the Tarikh-i Alfi (1580s) takes from Ibn al-Jawzi are garbled.
+- **Evidence.** Ibn al-Jawzi's own text has a star like Venus with rays on the ground like moonlight, from the eve of Friday 1 Sha'ban
+  (2-3 May) until the middle of Dhu al-Qa'da (about 13 August). The weekday is right. "Until the fifteenth" became "fifteen nights".
+- **Register.** 1006 May 1.
+
+### 145. Four comets in Arabic lists of comets are misdated or not comets
+
+*Likely, each on its own. Added 2026-12-23. No earlier study found in SciX.*
+
+- **1104** (a white star like a second Moon, Ibn al-Dawadari) is the comet of February 1106. An older chronicle, the Bustan al-jami', has the same
+  star in the west, half a sign from the Sun, in Pisces, where the comet of 1106 stood.
+- **1233** (a great elongated light in the east) is the comet of October-December 1232. The text gives only AH 630, which began on 18 October 1232.
+- **1265** is the comet of 1264. Al-Yunini tells it on the same page as a crowning on Thursday 12 Shawwal, which was a Thursday in 1264 and
+  not in 1265. Against this, another weekday on the page fits 1265.
+- **August 1474** lasted ten degrees of the sky's turning, 40 minutes, so it was probably a fireball's train. Ibn Iyas shortened his teacher
+  al-Malati's words, and so made a comet of it.
+- **Could be wrong.** The first two match a year and a place, not a date.
+- **Register.** 1104; 1233 Jun-Jul; 1265 Jul 25; 1474 Aug 14.
+
+### 146. Chacornac's lost star of August 1852 was printed with the wrong sign, and may have been a nova
+
+*Strong for the place, open for the nova. Added 2026-12-23. No later discussion found in SciX.*
+
+- **Claim.** The star of magnitude 7 that Chacornac charted on 7 August 1852 and found gone on the 20th stood at declination -14, not +14 as
+  printed twice. Its place is RA 21h 44.6m, dec -13 53' (J2000).
+- **Evidence.** His charts followed the ecliptic, which runs near -14 at that right ascension. There the Tycho-2 catalog has two stars of
+  magnitude 9.5 to 9.7 on either side of the place and one of 8.7 to measure from, as he describes. At +14 it has none of this. No
+  bright asteroid, nor Uranus or Neptune, was within 4 degrees.
+- **Could be wrong.** A tailless comet or a slip in plotting. He saw it on one night, and it lies 45 degrees from the Milky Way.
+- **Register.** 1852 Aug 8.
+
 ## Tests over many records
 
 | No. | Question | Result | Code |
@@ -833,3 +1186,15 @@ We know of no English version of these, but have not searched for one, except wh
 | 103 | Were Sanches Dorta's aurorae at Rio de Janeiro (1781-88) seen on aurora nights in Europe? | *Null.* 15 of 49 dates are aurora nights in the list of Angot (1897), against 11.7 by chance; 28 of 120 shifts of the dates do as well. Of the four storms that Vaquero & Trigo (2006) single out, only 31 October 1787 has a match, though a wide one, from La Rochelle to Buda. So the list gives no support to the fainter Rio sightings, which they already suspected of being airglow. Not searched for earlier tests. | `research/rio_aurorae.py` |
 | 104 | Is the supernova that left Vela Junior in the register? | *Null.* With the distance and age of Suherli et al. (2026), it exploded between about 1300 BCE and 400 CE, peaked near magnitude -3 to -6 with up to three magnitudes of dust, and culminated 15 to 20 degrees high at Luoyang, Babylon and Memphis. Two southern stars of China fall in the window. The guest star of 107, south-west of Hu, was placed by Stephenson & Green near declination -45 and galactic latitude -20 to -25, about 20 degrees from the remnant, which lies south-east of Hu. The torch-like star of 178-184 stood low in the south-east, where the remnant's place rises, but for little more than ten days, when a supernova this bright would last for months. Most of the window has no surviving systematic watch of the sky, so the silence says little. | `research/vela_junior.py` |
 | 108 | Do comets that nobody has tied to a known one come back at even intervals, on one orbit? | *Null, and a weak test.* 376 records up to 1700 have a season and a named place. The best set, 15 comets 41.7 years apart from 730 to 1314, is no better than chance: 17% of 200 shuffles of the years do as well, and 26% with another set of random orbits. For periods over 100 years 37% do. The records are too loose for this: the 20 usable returns of Halley's comet, taken alone, would not pass the 95% level either, so a lost comet with three to ten returns could be there unseen. | `research/comet_periods.py` |
+| 109 | Were the stars that vanished from the catalogs of 1612-1894 asteroids, or Uranus or Neptune? | *Null.* For 18 vanished stars, from Scheiner's of 1612 to Shackleton's of 1894, none of 148 bright asteroids, nor Uranus or Neptune, was within 3° of the place and bright enough. As a check, the same code puts Neptune 0.02° from the star that Lalande logged in 1795. It could still be wrong where a date is off; comets and fainter asteroids were not tried. Not searched. | `research/vanished_stars.py` |
+| 110 | Do the wrong planets that Guo et al. (2026) list as possible guest stars have a guest star beside them in the register? | *Null.* They count 17 entries (18 dates, 466-1334) where the Moon is said to have hidden a planet that was not there and no copying slip explains it. No comet or guest star of the register was in the same place within about four months. So we have not added them: nothing in the texts says guest star. | not kept |
+| 111 | Was the bushy star of 1523 the supernova that left Kes 75? | *Null.* Wang et al. (1986) paired them, and the expansion of the nebula measured since (Reynolds et al. 2018) dates the remnant to 1486-1586, so the date fits. But at 5.8 kpc, behind the gas they measure, an ordinary supernova would have peaked at magnitude 12 to 17, at least six too faint for the eye, and even a superluminous one at 8 or fainter. The remnant also lies 4° outside the Tianshi enclosure. The match in time is chance. | `research/kes75_1523.py` |
+| 117 | Do the big chronicle volumes of the Monumenta Germaniae Historica hold a "new star" that nobody has noticed? | *Null.* We searched the scanned text of 22 volumes (SS 7, 11-15, 18-24, 26-32 and two half volumes) for a new, strange, unknown or wonderful star, for a star by day, a star near the Moon, and any star or comet that "appeared". All the hits we could judge were comets, falling stars, eclipses, planets or church metaphors; one planet record was new to the register (Mars and Regulus, October 1285). Misread letters in the scans, and wording we did not think of, could hide more. Not searched for earlier studies. | not kept |
+| 119 | Does the diary of Korea's Royal Secretariat (Seungjeongwon ilgi, 1623-1910) hold a nova? | *Null.* We searched the copy on Chinese Wikisource for "guest star" (28 months), for the appointment of special star observers (76 months) and for other names of strange stars. We read every guest-star month and the seven months with observers but no known comet. All were comets or routine; the novae of 1670, 1783 and 1848 do not appear. The copy may lack months, and the hits for "baleful star" were judged from their dates only. Not searched for earlier studies. | not kept |
+| 121 | Do Chinese local gazetteers report the supernovae of 1572 or 1604? | *Null.* We searched the gazetteer division of the Gujin tushu jicheng (1726) on Chinese Wikisource for the two reign years and read the entries for them in the 149 chapters found. None has a star. The encyclopedia's own list of star omens quotes provincial gazetteers for most years around them, and has none for either star. The gazetteers do report the comets of 1577 and 1618. One county history outside the encyclopedia, that of Yifeng, is known to have the star of 1572 (Green & Stephenson 2003). Not searched for earlier studies. | not kept |
+| 125 | Do the printed Japanese sources of 887-1622 hold a guest star that the lists lack? | *No nova.* We searched all 185 digitized volumes of the Dai Nihon shiryo for "guest star" and read the pages found in 22 of them. Outside poems and prayers, every one was in the register already or is a planet (no. 123), except one of 1470 that a single house chronicle has. The scanned text has errors, and the series has gaps in the 12th to 14th and the 16th centuries. | not kept |
+| 127 | Did anyone in Japan record Kepler's supernova of 1604? | *Null.* The two volumes of the Dai Nihon shiryo for 1604 and 1605 (900,000 characters of scanned text) have no guest, new, strange or large star. Mibu Takasuke's diary, which logs Venus and Jupiter as guest stars from 1607 on, is among the sources printed there. The scan has errors, so one line could be missed. | not kept |
+| 130 | Do the printed Japanese diaries and chronicles hold a guest star that the lists lack, or Tycho's supernova? | *No nova.* We searched 725 digitized volumes for "guest star": 433 of diaries, chronicles and histories, and 292 of the Gunsho ruiju collections, and three histories for "strange" and "large" stars as well. Every datable one was in the register, is a planet (no. 128), or is of 1689, with no place or size. The story of 1073 (no. 129) is the one exception. For 1572 we searched the Tamon-in diary, which has entries for every month to the end of the year, for "star" too: it has none in the last four months. The scanned text has errors, so a line could be missed. | not kept |
+| 135 | Was the Korean guest star that trespassed on the Moon on 3 May 1356 a planet? | *Not on that date.* No planet stood within 10° of the Moon that evening, so it stays a nova candidate. But Venus and Mercury were 4° to 5° from the Moon the evening before, and Saturn 4° to 5° the day after, so a slip of one day in the date would make it a planet. The Goryeosa has such slips (no. 66). Not searched. | `research/guest_moon_1356.py` |
+| 136 | Do Norwegian newspapers and books of 1650-1900 report a nova that the lists lack? | *Null.* We searched the scanned text of the Norwegian National Library for "new star" in five spellings and "unknown star": 1,181 items, 875 passages, of which we read those that a word filter marked as astronomy. All were known stars, U Orionis of 1885, the false second star of September 1886 in the Andromeda Nebula, or figures of speech. A book of 1895 has a star seen by the French at Peking in "1780"; that is a misprint for 1690 and led to no. 132. Poor scans could hide more. Not searched for earlier studies. | not kept |
+| 141 | Are other unnamed stars in the register planets? | *Probably two.* Vietnam's bright star of spring 1651 fits Venus at its greatest brightness, and China's red star of 22 May 1621 fits Mars. The star like Venus seen from Krommenie on 30 October 1741, just below Fomalhaut, was no planet: all had set. It stood 2-3° high, so a lamp is possible. Not searched for 1621; nothing in SciX for the others. | `research/reread_records.py` |

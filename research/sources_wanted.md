@@ -25,6 +25,16 @@ out here, take its row out there too (`tests/test_site.py` checks).
   38 and 39, free on Persée: for the comets of his history. https://www.persee.fr/doc/rebyz_0766-5598_1981_num_39_1_2121
 - **van der Sluijs & Hayakawa 2023**, "A candidate auroral report in the Bamboo Annals", Adv. Space Res.: read only in abstract; the
   accepted manuscript is free. https://www.sciencedirect.com/science/article/am/pii/S0273117722000229
+- **Strom 2002**, "Daytime observations of sungrazing comets in Chinese annals", Astronomy & Astrophysics 387, L17: about a dozen Kreutz
+  comets seen beside the Sun from 15 CE on, nearly half of them in the 17th century. Read only in abstract.
+  https://doi.org/10.1051/0004-6361:20020496
+
+## No open copy found
+
+- **Struyck 1753**, *Vervolg van de beschryving der staartsterren* (Amsterdam), p. 66: the original report of the star as large as Venus seen from
+  Krommenie and Haarlem on 30 October 1741. Read only through Pingré. Catalog record: https://data.cerl.org/stcn/186417403
+- **Noël 1710**, *Observationes mathematicae et physicae in India et China factae* (Prague): comets, the zodiacal light and perhaps new stars seen
+  by a Jesuit in Asia.
 
 ## Paywalled articles (institutional login)
 
@@ -40,10 +50,10 @@ out here, take its row out there too (`tests/test_site.py` checks).
   to be comets (pp. 191-214), which may hold the 193 and 208 items.
   https://doi.org/10.1353/syl.2006.0004
 - **Shylaja 2026**, "Astrolabes as records of previous eruptions of the recurrent nova T Coronae Borealis", JApA 47,
-  39: star dials that may show T CrB in eruption before 1641 and in the 18th century, near the projected eruptions
-  of about 1625 and 1706. https://doi.org/10.1007/s12036-026-10162-3
+  39: only the abstract is read. Star dials that may show T CrB in eruption about 1450, about 1570 and after 1650;
+  which astrolabes, and how far the pointers are from Alphecca. https://doi.org/10.1007/s12036-026-10162-3
 - **Park et al. 2022**, "A list of guest-star records in Korean history and their possible counterparts", Astronomische Nachrichten
-  343, e20017: to check our Korean guest stars. https://doi.org/10.1002/asna.20220017
+  343, e20017: to check our Korean guest stars, first of all 19 December 1759 (did they propose Mira?). https://doi.org/10.1002/asna.20220017
 - **Park et al. 2024**, "What is the unknown 'star' or '~star' recorded in Korean historical books?", Astronomische Nachrichten 345:
   the same. https://doi.org/10.1002/asna.20240068
 - **Silverman 2005**, "The earliest recorded aurora in North America since European colonization", JASTP 67, 749: we read its sources
