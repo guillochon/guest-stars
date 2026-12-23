@@ -50,9 +50,14 @@
         "short": "Ashworth 1980",
         "full": "Ashworth, W. B., Jr. 1980, Journal for the History of Astronomy, 11, 1. A Probable Flamsteed Observation of the Cassiopeia A Supernova. doi:10.1177/002182868001100102",
         "url": "https://doi.org/10.1177/002182868001100102"
+      },
+      {
+        "short": "Schaefer 2026",
+        "full": "Schaefer, B. 2026, AAS Meeting 247, 138.04. The Novae Reported From J. D. Cassini in 1671 in Cassiopeia Is Not An Observation of Supernova Cas A",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026AAS...24713804S/abstract"
       }
     ],
-    "note": "The least decelerated knots converge on 1681 +/- 19; with no deceleration the knots give 1671.3 +/- 0.9. Flamsteed's 3 Cas lies about 10 arcminutes from the remnant, and whether he saw the supernova is still argued."
+    "note": "The least decelerated knots converge on 1681 +/- 19; with no deceleration the knots give 1671.3 +/- 0.9. Flamsteed's 3 Cas lies about 10 arcminutes from the remnant, and whether he saw the supernova is still argued. Cassini's report of new stars in Cassiopeia in 1671 has also been proposed, but Schaefer searched the papers of the time and found no observation behind it."
   },
   {
     "name": "Kes 75 (G29.7-0.3)",
@@ -188,9 +193,14 @@
         "short": "Mwaniki et al. 2025",
         "full": "Mwaniki, P. N., Chibueze, J. O., & Wamalwa, D. S. 2025, New Astronomy, 117, 102370. MeerKAT-based multi-wavelength study of supernova remnant G7.7-3.7 (SN386?). doi:10.1016/j.newast.2025.102370",
         "url": "https://doi.org/10.1016/j.newast.2025.102370"
+      },
+      {
+        "short": "Luo et al. 2026",
+        "full": "Luo, T.-X., et al. 2026, ApJ, 1003, 152. The Cocoon from a Massive Star's Death: VLA Radio Polarization Study of Possible Historical Supernova Remnant G7.7-3.7. doi:10.3847/1538-4357/ae6771",
+        "url": "https://doi.org/10.3847/1538-4357/ae6771"
       }
     ],
-    "note": "The radio expansion gives an age of 1636 +/- 115 years as of 2023; Zhou et al. first proposed the link from its position in Nandou and an X-ray shock age of about 1200 years. Its low foreground absorption means a supernova there could have been seen by eye."
+    "note": "The radio expansion gives an age of 1636 +/- 115 years as of 2023; Zhou et al. first proposed the link from its position in Nandou and an X-ray shock age of about 1200 years. Its low foreground absorption means a supernova there could have been seen by eye. Its shape suggests that a massive star exploded inside shells it had shed earlier."
   },
   {
     "name": "RX J1713.7-3946 (G347.3-0.5)",
@@ -383,9 +393,14 @@
         "short": "Rest et al. 2008",
         "full": "Rest, A., Matheson, T., Blondin, S., et al. 2008, ApJ, 680, 1137. Spectral Identification of an Ancient Supernova Using Light Echoes in the Large Magellanic Cloud. doi:10.1086/587158",
         "url": "https://doi.org/10.1086/587158"
+      },
+      {
+        "short": "Guest et al. 2022",
+        "full": "Guest, B. T., et al. 2022, AJ, 164, 231. An X-Ray Proper-motion Study of the Large Magellanic Cloud Supernova Remnant 0509-67.5. doi:10.3847/1538-3881/ac9792",
+        "url": "https://doi.org/10.3847/1538-3881/ac9792"
       }
     ],
-    "note": "The light echoes give an age of about 400 +/- 120 years, and their spectrum shows an overluminous Type Ia supernova. At peak it would have been near magnitude 1 or 2 low in the southern sky, but no record of it is known."
+    "note": "The light echoes give an age of about 400 +/- 120 years, and their spectrum shows an overluminous Type Ia supernova. At peak it would have been near magnitude 1 or 2 low in the southern sky, but no record of it is known. Its X-ray expansion gives less than about 600 years."
   },
   {
     "name": "SNR 0519-69.0 (LMC)",
@@ -406,9 +421,14 @@
         "short": "Williams et al. 2022",
         "full": "Williams, B. J., Ghavamian, P., Seitenzahl, I. R., et al. 2022, ApJ, 935, 78. Evidence for a Dense, Inhomogeneous Circumstellar Medium in the Type Ia SNR 0519-69.0. doi:10.3847/1538-4357/ac81ca",
         "url": "https://doi.org/10.3847/1538-4357/ac81ca"
+      },
+      {
+        "short": "Guest et al. 2023",
+        "full": "Guest, B. T., et al. 2023, ApJ, 946, 44. Rapid Expansion of the Young Type Ia Supernova Remnant 0519-69.0: More Evidence for a Circumstellar Shell. doi:10.3847/1538-4357/acbf4e",
+        "url": "https://doi.org/10.3847/1538-4357/acbf4e"
       }
     ],
-    "note": "The light echoes give about 600 +/- 200 years, and the shock proper motions give an age of at most 670 +/- 70 years as of 2020. No historical record is known."
+    "note": "The light echoes give about 600 +/- 200 years, and the shock proper motions give an age of at most 670 +/- 70 years as of 2020. No historical record is known. Its X-ray expansion gives somewhat less than 750 years."
   },
   {
     "name": "N103B (SNR 0509-68.7, LMC)",
@@ -511,9 +531,14 @@
         "short": "Banovetz et al. 2023",
         "full": "Banovetz, J., Milisavljevic, D., Sravan, N., et al. 2023, ApJ, 948, 33. HST Proper Motion Measurements of Supernova Remnant N132D: Center of Expansion and Age. doi:10.3847/1538-4357/acb8b6",
         "url": "https://doi.org/10.3847/1538-4357/acb8b6"
+      },
+      {
+        "short": "Long et al. 2025",
+        "full": "Long, X., et al. 2025, ApJ, 993, 136. Chandra Large Project Observations of the Supernova Remnant N132D: Measuring the Expansion of the Forward Shock. doi:10.3847/1538-4357/ae07c7",
+        "url": "https://doi.org/10.3847/1538-4357/ae07c7"
       }
     ],
-    "note": "The knots give an explosion age of 2770 +/- 500 years, in line with about 2500 years from 3D models of the ejecta. In the Large Magellanic Cloud, at declination -70, it was below the horizon for every literate culture of the time."
+    "note": "The knots give an explosion age of 2770 +/- 500 years, in line with about 2500 years from 3D models of the ejecta. In the Large Magellanic Cloud, at declination -70, it was below the horizon for every literate culture of the time. The X-ray expansion of its outer shock also fits about 2,500 years."
   },
   {
     "name": "G292.0+1.8 (MSH 11-54)",
@@ -529,9 +554,14 @@
         "short": "Winkler et al. 2009",
         "full": "Winkler, P. F., Twelker, K., Reith, C. N., & Long, K. S. 2009, ApJ, 692, 1489. Expanding Ejecta in the Oxygen-Rich Supernova Remnant G292.0+1.8: Direct Measurement through Proper Motions. doi:10.1088/0004-637X/692/2/1489",
         "url": "https://doi.org/10.1088/0004-637X/692/2/1489"
+      },
+      {
+        "short": "Aslanidou et al. 2026",
+        "full": "Aslanidou, M., et al. 2026, A&A, 712, A154. Expansion rate of the young, oxygen-rich supernova remnant G292.0+1.8. doi:10.1051/0004-6361/202659803",
+        "url": "https://doi.org/10.1051/0004-6361/202659803"
       }
     ],
-    "note": "The knots expand from one point with a kinematic age of 2990 +/- 60 years as of 2008. At declination -59 it never rose far above the horizon for any people then keeping written records."
+    "note": "The knots expand from one point with a kinematic age of 2990 +/- 60 years as of 2008. At declination -59 it never rose far above the horizon for any people then keeping written records. The X-ray expansion gives 2,500 to 4,100 years, depending on the gas around it."
   },
   {
     "name": "Puppis A (G260.4-3.4)",
@@ -555,5 +585,34 @@
       }
     ],
     "note": "The knots give an age of 3,700 +/- 300 years if nothing has slowed them. The motion of the neutron star gives 4,600 years, with an error of 600 to 700, and a model with strong braking of the gas would bring that down to about 1,950, so the bar understates the doubt. By our estimate, for a distance of 1.3 to 2 kiloparsecs, it shone about as bright as Venus, low in the south from Egypt, Mesopotamia and China."
+  },
+  {
+    "name": "Vela Junior (G266.2-1.2)",
+    "ra": 133.0,
+    "dec": -46.33,
+    "year": -450,
+    "year_lo": -1300,
+    "year_hi": 400,
+    "wide": true,
+    "method": "X-ray proper motions of the north-western rim, with a distance from Gaia",
+    "record": null,
+    "refs": [
+      {
+        "short": "Suherli et al. 2026",
+        "full": "Suherli, J., et al. 2026, ApJL, 997, L36. Intertwined Birth and Death: A Herbig-Haro Outflow Resolves the Distance to Vela Junior. doi:10.3847/2041-8213/ae27c4",
+        "url": "https://doi.org/10.3847/2041-8213/ae27c4"
+      },
+      {
+        "short": "Allen et al. 2015",
+        "full": "Allen, G. E., Chow, K., DeLaney, T., et al. 2015, ApJ, 798, 82. On the Expansion Rate, Age, and Distance of the Supernova Remnant G266.2-1.2 (Vela Jr.). doi:10.1088/0004-637X/798/2/82",
+        "url": "https://doi.org/10.1088/0004-637X/798/2/82"
+      },
+      {
+        "short": "Katsuda et al. 2008",
+        "full": "Katsuda, S., Tsunemi, H., & Mori, K. 2008, ApJL, 678, L35. The Slow X-Ray Expansion of the Northwestern Rim of the Supernova Remnant RX J0852.0-4622. doi:10.1086/588499",
+        "url": "https://doi.org/10.1086/588499"
+      }
+    ],
+    "note": "Suherli et al. put it about 4,600 light-years away and 1,600 to 3,300 years old; Allen et al. had allowed up to 5,100 years or more, so the bar understates the doubt. By our estimate it shone roughly as bright as Venus, more or less so depending on the dust in front, and rose 15 to 20 degrees above the southern horizon of China, Babylon and Egypt, yet we know of no record that fits. The guest star of 107 stood about 20 degrees away. The torch-like star of about 181 was in the right part of the sky, but was seen for little more than ten days, too short for a supernova this bright."
   }
 ]

@@ -374,8 +374,12 @@ Kronk 2025). Doubtful, and not drawn as returns:
 **Solar storms.** Tree rings date storms to 664-663 BCE, 774/775 and 992-994. Two older ones, 7176 and 5259 BCE (Brehm et
 al. 2022), are before any text. A possible excursion about 814-813 BCE is unconfirmed.
 
-**Supernova remnants.** Puppis A (about 1700 BCE, with wide doubt) is added. Left out: RCW 103, whose age is 2,000 or 4,400
-years depending on the study; Kes 73, hidden by dust; Vela Junior, whose age is not settled.
+**Supernova remnants.** Puppis A (about 1700 BCE, with wide doubt) is added. Vela Junior is drawn since Suherli et al. (2026) fixed its
+distance, though its bar runs from 1300 BCE to 400 CE. Left out: RCW 103, whose age is 2,000 or 4,400 years depending on the study; Kes 73,
+hidden by dust, 1,800 to 4,400 years old (Borkowski & Reynolds 2017); 3C 58, once tied to 1181, whose slow expansion suggests several thousand
+years (Bietenholz 2006); MSH 15-52, whose pulsar is about 1,700 years old by its spin while the shell looks older. The nearest remnants are
+prehistoric, so they are not on the page: Antlia, the Monogem Ring, Vela, Hoinga, the Cygnus Loop, HB9, CTA 1 and Simeis 147. Guo et al. (2026, arXiv:2611.22800) list 67 wrong Chinese records of
+the Moon covering a planet that may hide guest stars; we have not checked them against remnants.
 
 **Kreutz sungrazers.** Sekanina's scheme takes the comet of 372 BCE as the parent, with a swarm in 363 and returns in 1106 and
 1138. We cite it in those rows as his view. Meyer & Kronk (2026) add a certain member: the first comet of November

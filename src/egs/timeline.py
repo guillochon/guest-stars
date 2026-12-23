@@ -250,6 +250,23 @@ details.centtable tbody tr:hover td { background: none; }
 .skymap .patch { fill: color-mix(in srgb, var(--lead) 30%, transparent); stroke: var(--lead); stroke-width: .8; }
 .skymap .pname { fill: var(--lead); font-family: var(--display); font-style: italic; font-size: 12px; paint-order: stroke; stroke: var(--paper); stroke-width: 3px; }
 .skymap .axis { fill: var(--muted); font-size: 9px; font-family: var(--body); }
+.skymap .enlarge { display: block; width: 100%; margin: 0; padding: 0; border: 0; background: none; font: inherit; cursor: zoom-in; }
+.skymap .enlarge:hover svg { border-color: var(--muted); }
+.skymap .enlarge:focus-visible, #bigmap .close:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
+#bigmap { box-sizing: border-box; width: 100vw; max-width: none; max-height: 100dvh; margin: auto 0; padding: 12px 20px 16px; border: 0; background: var(--panel); color: var(--ink); overflow: auto; }
+#bigmap::backdrop { background: rgb(0 0 0 / .65); }
+#bigmap .bar { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 8px; }
+#bigmap h2 { margin: 0; font-family: var(--display); font-size: 24px; font-weight: 400; line-height: 1.15; }
+#bigmap .close { flex: none; min-height: 40px; padding: 4px 16px; border: 1px solid var(--rule); background: none; color: inherit; font-family: var(--body); font-size: 16px; cursor: pointer; }
+#bigmap .skymap { width: 100%; max-width: none; }
+#bigmap .pan { overflow-x: auto; }
+/* As wide as the window, unless that would make the map taller than the window. */
+#bigmap .skymap svg { width: min(100%, (100dvh - 150px) * 378 / 166); min-width: 820px; margin: 0 auto; }
+#bigmap .axis { font-size: 4.5px; }
+#bigmap .grid, #bigmap .con { stroke-width: .25; }
+#bigmap .eq, #bigmap .ecl { stroke-width: .35; }
+#bigmap .patch { stroke-width: .4; }
+#bigmap .pname { font-size: 7px; stroke-width: 1.8px; }
 @media (max-width: 1100px) { .skymap { width: 100%; max-width: 640px; } #detail { flex-wrap: wrap; } #detail .body { flex-basis: 70%; } }
 #detail .src { color: var(--muted); font-size: 15px; font-style: italic; margin-top: 10px; padding-top: 8px; border-top: 1px dotted var(--rule); }
 .pill { font-family: var(--caps); font-size: 14px; letter-spacing: .06em; margin-right: 8px; }
@@ -394,6 +411,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <details class="centtable"><summary>The counts as a table</summary><div id="centtable"></div></details></div>
     <p class="note">Each column counts the records of one century, split by the region that made them; a record seen in two regions counts in both, so a column can stand taller than its number of events. Computed events are left out, and so are the few entries before 700 BCE, none of which has a firm date. The counts follow what survives and what we have read, not how often the sky changed: the peak in the 1500s comes chiefly from the annals of the Joseon court in Korea, and the drop after 1700 from our use of naked-eye comets only.</p>
   </section>
+  <dialog id="bigmap" aria-labelledby="bigmaptitle"><div class="bar"><h2 id="bigmaptitle"></h2><button class="close" type="button">Close</button></div><div id="bigmapbody"></div></dialog>
   <section class="requests" id="requests">
     <h2>Literature requests</h2>
     <p class="note">These works would fill gaps in the record, but we have not been able to get them. If you have access to any of them, please send a direct message on X to <a href="https://x.com/spallingerrer">@spallingerrer</a>. A scan of the part named is enough.</p>
@@ -793,12 +811,35 @@ function skyMap(e) {
     g.append(el("text", {class: "pname", x: Math.min(MW - 20, Math.max(20, mx(a.ra))), y: Math.max(9, y), "text-anchor": "middle"}, a.name)); });
   for (let h = 0; h < 24; h += 4) s.append(el("text", {class: "axis", x: mx(h * 15), y: MH + 9, "text-anchor": "middle"}, h + "h"));
   [60, 30, 0, -30].forEach(d => s.append(el("text", {class: "axis", x: -2, y: my(d) + 2.5, "text-anchor": "end"}, (d > 0 ? "+" : d < 0 ? "−" : "") + Math.abs(d) + "°")));
-  fig.append(s);
+  const open = document.createElement("button"); open.type = "button"; open.className = "enlarge"; open.title = "Enlarge the map";
+  open.setAttribute("aria-label", `Enlarge the sky map shading ${e.sky.map(a => a.name).join(", ")}`);
+  open.append(s); open.addEventListener("click", () => enlarge(e, fig)); fig.append(open);
   const cap = document.createElement("figcaption");
   cap.textContent = (e.computed ? `Marked: the position of ${e.type === "nova" ? "" : "the remnant "}${e.sky[0].name}.` : `Shaded: the part of the sky that the text names (${e.sky.map(a => a.name).join(", ")}). The patches are approximate and show where the object was, not its path.`) + ` Stars to magnitude 4.5 with the Western constellation figures; east is to the left; dotted line: ecliptic.`;
   fig.append(cap);
   return fig;
 }
+
+// The sky map across the whole window. Escape, the button or a click outside closes it.
+const bigmap = document.getElementById("bigmap");
+function enlarge(e, fig) {
+  const big = document.createElement("figure"), pan = document.createElement("div"), s = fig.querySelector("svg").cloneNode(true);
+  big.className = "skymap"; pan.className = "pan";
+  s.querySelector("clipPath").id = "bigskyclip"; s.querySelector("g").setAttribute("clip-path", "url(#bigskyclip)");
+  s.querySelectorAll(".star").forEach(c => c.setAttribute("r", c.getAttribute("r") * .6));
+  pan.append(s); big.append(pan, fig.querySelector("figcaption").cloneNode(true));
+  named(document.getElementById("bigmaptitle"), e);
+  document.getElementById("bigmapbody").replaceChildren(big);
+  document.documentElement.style.overflow = "hidden";
+  bigmap.showModal();
+  // On a narrow screen the map scrolls sideways: start at the marked place.
+  pan.scrollLeft = (mx(e.sky[0].ra) + 14) / (MW + 18) * pan.scrollWidth - pan.clientWidth / 2;
+}
+bigmap.addEventListener("close", () => { document.documentElement.style.overflow = ""; });
+bigmap.addEventListener("click", ev => {
+  const b = bigmap.getBoundingClientRect(), outside = ev.clientY < b.top || ev.clientY > b.bottom;
+  if (ev.target.closest(".close") || (ev.target === bigmap && outside)) bigmap.close();
+});
 
 const rows = document.getElementById("rows");
 // Sorting the register: each column header is a button; a second press reverses the order.
@@ -2312,6 +2353,16 @@ CITATIONS += [
     (r"Shara et al\. 1984", "https://doi.org/10.1086/162260"),
     (r"Dieball et al\. 2010", "https://arxiv.org/abs/1001.1161"),
     (r"Tappert et al\. 2013", "https://doi.org/10.1093/mnras/stt139"),
+    (r"Thorsett 1992", "https://doi.org/10.1038/356690a0"),
+    (r"Schaefer 1993", "https://doi.org/10.1086/133301"),
+    (r"Strom 1994", "https://doi.org/10.1093/mnras/268.1.L5"),
+    (r"Motizuki et al\. 2009", "https://arxiv.org/abs/0902.3446"),
+    (r"Green & Stephenson 2004", "https://doi.org/10.1016/j.astropartphys.2003.08.002"),
+    (r"Dee et al\. 2017", "https://arxiv.org/abs/1608.02308"),
+    (r"Terrasi et al\. 2020", "https://doi.org/10.1017/RDC.2020.58"),
+    (r"Rakowski et al\. 2026", "https://doi.org/10.1017/RDC.2026.10202"),
+    (r"Liu et al\. 2019", "https://arxiv.org/abs/1909.05714"),
+    (r"Suherli et al\. 2026", "https://arxiv.org/abs/2512.04956"),
     (r"Hofmann et al\. 2023", "https://doi.org/10.1016/j.jas.2023.105827"),
     (r"Howard 1802", "https://archive.org/details/howard_meteorites_1802_english"),
     (r"Fritz 1873(?:, pp?\. [\d-]+)?", "https://books.google.com/books?id=vD8D_NC3i8QC"),
@@ -2540,7 +2591,7 @@ def remnants(events: list[dict], first_track: int) -> list[dict]:
     out = []
     data = json.loads((DATA / "remnants.json").read_text(encoding="utf-8"))
     known = {x["record"]["year"] for x in data if x["record"] and x["record"]["strength"] == "identified"}
-    for k, r in enumerate(x for x in data if x["year_lo"] != x["year_hi"] and (x["year_hi"] is None or x["year_hi"] - x["year_lo"] <= 1000)):
+    for k, r in enumerate(x for x in data if x["year_lo"] != x["year_hi"] and (x["year_hi"] is None or x["year_hi"] - x["year_lo"] <= 1000 or x.get("wide"))):
         lo, hi = r["year_lo"], r["year_hi"]
         rng = f"after about {yr(lo)}" if hi is None else f"between {yr(lo)} and {yr(hi)}"
         near = []
