@@ -1164,6 +1164,87 @@ paper, so we do not know what they say of it. Not found elsewhere in SciX.*
 - **Could be wrong.** A tailless comet or a slip in plotting. He saw it on one night, and it lies 45 degrees from the Milky Way.
 - **Register.** 1852 Aug 8.
 
+### 147. The star that entered the Moon as the Ming fell was Saturn, on 11 February 1644
+
+*Strong. Added 2026-12-23. Not found in SciX, which holds little on local histories.*
+
+- **Claim.** The omen told of the last weeks of the Ming, "a star entered the Moon", was Saturn passing behind the Moon.
+- **Evidence.** The gazetteer extracts for Zhending (Gaoyi) give the 4th of the first month, in the hour from 17:00 to 19:00. The Moon hid Saturn at
+  Peking from 18:22 to 18:50 local time that evening and grazed it at Gaoyi. The 24th, given for Hejian, and the day *guichou* (also the 24th),
+  given for Peking and by Dong Han, had no planet near the Moon.
+- **Could be wrong.** No text names the planet. We tested planets on the 24th, not faint stars.
+- **Register and code.** 1644 Feb 11; `research/daytime_planets.py`.
+
+### 148. The "stars" of 1057 and 1059 are shortened meteor notes, not flashes or a recurrent nova
+
+*Strong. Added 2026-12-23. Strom et al. (2012) list both as possible gamma-ray burst flashes and tie 1057 to the guest star of 1430; no reply found in SciX.*
+
+- **Claim.** Both entries belong to the Songshi's running list of meteors and have only lost their paths.
+- **Evidence.** Nearly every entry in Songshi 57-60 opens with 星出, "a star came out of", and then gives the path. By our count 34 of 1,330 such
+  entries stop after the place, and a looser count gives 47. The ones of 1057 and 1059 stand among ordinary meteors of the same weeks.
+- **Could be wrong.** A bare note cannot prove that the star moved.
+- **Follows.** The guest star of 1430 beside Nanhe loses its only sign of an earlier outburst.
+- **Register.** 1057 Oct 3 and 1059 Dec 3, now typed meteor; 1430 Sep 9.
+
+### 149. The nova candidate of 304 stood where Jupiter was
+
+*Open. Added 2026-12-23. Not searched for in SciX.*
+
+- **Claim.** The "guest star" that guarded Bi in the fifth month of 304 may be a slip of the pen for Jupiter (客星 for 歲星).
+- **Evidence.** Jupiter was in the lodge Bi all that month, close to the first star of the Hyades. The same treatise has Jupiter guarding Dongjing the next year.
+- **Could be wrong.** Jupiter is in the lodge at that season in about 30% of years, so this may be chance.
+- **Register and code.** 304 Jun-Jul; `research/daytime_planets.py`.
+
+### 152. The Persian court saw Kepler's supernova on 10 October 1604 and measured its place
+
+*Strong. Added 2026-12-23. No Persian record of the star found in SciX or on the web; the passage has been in print since 1987, so a Persian study may exist.*
+
+- **Claim.** The journal of Jalal, court astrologer of Shah Abbas, records the supernova of 1604 on the day of the first Chinese record and a
+  day after the first sightings in Italy.
+- **Evidence.** Printed edition, p. 269, read on the page: on the 16th of the month (Jumada I 1013) a star appeared "from the succession of the
+  stars", and "its place was at 18 degrees in Sagittarius". The date is 10 October 1604, and the weekdays given elsewhere in the journal that
+  year fit the calendar used. The supernova stood at 17.7 degrees of Sagittarius. The shah was then camped near Kars.
+- **Not a planet.** Jupiter stood at 19.4 degrees, Mars at 20.1 and Saturn at 11.0. The writer was an astrologer who followed them.
+- **Could be wrong.** The journal was put in order later, so the day may come from notes. It gives no brightness or duration, and one phrase
+  ("it had a shape and a face") is unclear.
+- **Register and code.** 1604 Oct 10; `research/persia_1604.py`.
+
+### 153. The Yemeni report of the supernova of 1006 goes back to a chronicle written at San'a in the same century
+
+*Strong. Added 2026-12-23. Rada & Neuhäuser (2015) and Neuhäuser et al. (2017) know the report only from histories of the 14th and 16th centuries, and suppose a lost source. SciX has nothing on this chronicle.*
+
+- **Claim.** The Tarikh San'a of Ishaq al-Tabari (died about 1058) is that source, or the nearest witness to it.
+- **Evidence.** It has the whole report, with details that the later copies lost or garbled: the star rose between the mansions al-Ghafr and
+  al-Iklil, which is right for the supernova; it was "as big as Venus", where a later copy seems to have made "four times" out of an unclear
+  word nearby; and "its light grew every night" while it stayed in its place.
+- **Follows.** San'a saw the star from about 17 April 1006, before its peak and eleven days before Japan (no. 126). By our calculation it rose there
+  28 to 33 minutes after sunset on 16-17 April, as the text says ("half an hour"), and by 25 April at sunset.
+- **Could be wrong.** The date can slip by a day or two, and a full Moon stood near the star on the first night. The manuscript was not seen.
+- **Register and code.** 1006 May 1; `research/sanaa_1006.py`.
+
+### 154. A Greek chronicle's "cross made of stars" in 1572 is very likely Tycho's supernova
+
+*Suggestive. Added 2026-12-23. Schreiner, who edited the text, leaves it unexplained; nothing in SciX makes the link.*
+
+- **Claim.** The short chronicle of a Cretan, "in 1572 there appeared in the sky a cross made of stars", describes the new star with Cassiopeia.
+- **Evidence.** The supernova and Alpha, Beta and Gamma Cassiopeiae made a cross whose arms, 7.8 and 6.2 degrees long, met at 91 degrees almost
+  exactly in the middle of both. Bayer in 1603 called the same four stars an almost perfect rhombus.
+- **Could be wrong.** No month is given, and the entry stands before one of 8 October 1572, a month before the star was seen elsewhere. Many
+  sets of four stars make a cross, and halos of the Moon are often called crosses, though not "of stars".
+- **Register and code.** 1572 Nov 8; `research/cross_1572.py`.
+
+### 155. Constantinople saw the comet of 1033 before China did
+
+*Strong for the year. Added 2026-12-23. The French editors of Skylitzes (2003) already give 1033; lists of meteors and comets do not.*
+
+- **Claim.** The "meteor with great noise" of 28 February 1031 in lists of meteors is the comet that China first saw on 5 March 1033.
+- **Evidence.** Skylitzes says that the star was seen from 20 February until 15 March, with a bow above it, and has an earthquake on Tuesday
+  6 March. That was a Tuesday in 1033, a Saturday in 1031. Cedrenus, who copies him, has 28 February.
+- **Follows.** Two fireballs from the same author also move: Friday 28 July is 1032, not 1031, and the Sunday after Easter under Michael IV is
+  21 April 1034, not 29 April 1033. His supposed comet of 1029 is probably that year's falling star.
+- **Could be wrong.** We read translations, not the Greek. The noise does not suit a comet.
+- **Register.** 1033 Mar 5, 1032 Jul 28, 1034 Apr 21, 1029.
+
 ## Tests over many records
 
 | No. | Question | Result | Code |
@@ -1198,3 +1279,5 @@ paper, so we do not know what they say of it. Not found elsewhere in SciX.*
 | 135 | Was the Korean guest star that trespassed on the Moon on 3 May 1356 a planet? | *Not on that date.* No planet stood within 10° of the Moon that evening, so it stays a nova candidate. But Venus and Mercury were 4° to 5° from the Moon the evening before, and Saturn 4° to 5° the day after, so a slip of one day in the date would make it a planet. The Goryeosa has such slips (no. 66). Not searched. | `research/guest_moon_1356.py` |
 | 136 | Do Norwegian newspapers and books of 1650-1900 report a nova that the lists lack? | *Null.* We searched the scanned text of the Norwegian National Library for "new star" in five spellings and "unknown star": 1,181 items, 875 passages, of which we read those that a word filter marked as astronomy. All were known stars, U Orionis of 1885, the false second star of September 1886 in the Andromeda Nebula, or figures of speech. A book of 1895 has a star seen by the French at Peking in "1780"; that is a misprint for 1690 and led to no. 132. Poor scans could hide more. Not searched for earlier studies. | not kept |
 | 141 | Are other unnamed stars in the register planets? | *Probably two.* Vietnam's bright star of spring 1651 fits Venus at its greatest brightness, and China's red star of 22 May 1621 fits Mars. The star like Venus seen from Krommenie on 30 October 1741, just below Fomalhaut, was no planet: all had set. It stood 2-3° high, so a lamp is possible. Not searched for 1621; nothing in SciX for the others. | `research/reread_records.py` |
+| 150 | Are East Asian guest stars filed 60 or 120 years off, or copies of a known supernova under another cycle? | *Null.* 116 rows: 15 share a season with another row 60 years away and 13 at 120, against 13.9 by chance, and none shares a star name or day as well. Two loose matches to the eight supernovae against 4.6 expected; both are moving comets. It cannot see a copy whose original is not in the register, like those of no. 137. | `research/slip60.py`, `research/slip_sn.py` |
+| 151 | Are more unnamed bright stars in the records planets? | *Yes, most.* Venus fits the new star over Grenoble (26 February 1614), the star seen by day at Stockholm for two months of 1665, that of the eclipse at Jiaocheng (30 April 1688) and the Ryukyu star of spring 1843; Mars fits the large star over Seoul in August 1467. Venus probably fits the star over Paris in August 1348. Chosen by hand, so no chance rate. | `research/daytime_planets.py` |

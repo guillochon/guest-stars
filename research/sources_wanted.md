@@ -86,7 +86,6 @@ out here, take its row out there too (`tests/test_site.py` checks).
   cite "Hydatius 151".
 - **Croke 1995**, *The Chronicle of Marcellinus* (Byzantina Australiensia 7): https://brill.com/view/title/34770
 - **Whitby & Whitby 1986**, *Theophylact Simocatta* (Oxford).
-- **Schreiner**, *Die byzantinischen Kleinchroniken*, 3 vols. (CFHB XII): comets and meteor showers in the short chronicles.
 - **Sachs & Hunger**, *ADART* II (1989): the printed reconstruction of diary −165A, with the restored "torch" line.
 - **Vaquero & Vázquez 2009**, *The Sun Recorded Through History* (Springer): https://doi.org/10.1007/978-0-387-92790-9
 - **Telelis 2004**, *Μετεωρολογικά φαινόμενα και κλίμα στο Βυζάντιο* (Academy of Athens): the published catalog

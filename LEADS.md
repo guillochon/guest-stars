@@ -613,3 +613,15 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **W. M.'s deep red star in Serpens, 17 March 1877** (Nature 15, 451): it flashed and went out in ten minutes on the horizon. Probably a fire balloon. Not a row.
 - **Two stars of magnitude 9-10 missing at Christiania, 1898** (NSV 3306 and 3309): probably reflections. Not a row.
 - **T Coronae Borealis, 1865-66:** Gould passes on two claims of earlier sightings, by Knight on 23 September 1865 and Hallowell that winter. Unsupported.
+- **August 1347, a star with hair near Algol** (Villani): no motion told and no planet near. Does any other witness give a motion?
+- **881, strange star at Yugui:** no month or duration. Do the annals of the Tang or a private history say more?
+- **Hunan 1648 or 1649:** if the yellow daytime star was of 1648, no planet explains it. An older gazetteer of Changsha would settle the year.
+- **Winter 1614 or 1618, Zhending:** a "banner of Chi You" in the southeast, its light like a tree of fireworks, for seven days. "Year 42" may be a slip for 46, the great comet.
+- **Qing fallen stones:** the 16 from Qingshi gao 40 have not been compared with the list of Yau et al. (1994).
+- **Persia 1604 (finding 152):** do other Safavid chronicles, or a Persian study of the journal, mention the star? What does "a shape and a face" mean?
+- **San'a 1006 (finding 153):** the manuscript of the Tarikh San'a, and the editor's notes 8 and 9 on this line.
+- **Al-Kindi's lost treatise** on "the star that appeared and that he observed for days until it faded away", listed apart from his book on comets: a nova, or the comet of 837?
+- **Chacornac's faint stars of 1854-57** (six places in Cosmos 12, 415): probably red variables. A check against a variable-star catalog would settle it.
+- **Siam, about October 1529:** a white band in the west before the king's death; the Thai text may mean a white rainbow.
+- **Georgia, about 1298-99:** a spear-shaped star in the north for four months. The comet of January 1299 fits only in part.
+- **Maghribi comets** of 975, 998, 1381 and 1456 in Bekli et al. 2019 (doi 10.1017/s0957423918000103), read only in abstract.
