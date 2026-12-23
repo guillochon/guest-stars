@@ -247,7 +247,7 @@ details.centtable tbody tr:hover td { background: none; }
 #detail .where::after { content: "."; }
 #detail .returns { margin-top: 8px; font-style: italic; color: var(--accent); font-size: 15px; }
 .skymap { flex: none; width: 570px; margin: 0; }
-.skymap svg { width: 100%; height: auto; display: block; border: 1px solid var(--rule); background: var(--paper); }
+.skymap .enlarge svg, .skymap .pan svg { width: 100%; height: auto; display: block; border: 1px solid var(--rule); background: var(--paper); }
 .skymap figcaption, .skymap .none { font-size: 14px; font-style: italic; color: var(--muted); margin-top: 6px; line-height: 1.35; }
 .skymap .none { border: 1px dotted var(--rule); padding: 14px; margin: 0; }
 .skymap .grid { stroke: var(--rule); stroke-width: .4; fill: none; }
@@ -265,9 +265,13 @@ details.centtable tbody tr:hover td { background: none; }
 .maps { float: right; width: 570px; margin: 0 0 16px 26px; display: flex; flex-direction: column; gap: 18px; }
 .maps .skymap { width: 100%; }
 .worldmap .land { fill: color-mix(in srgb, var(--muted) 26%, var(--paper)); stroke: var(--muted); stroke-linejoin: round; }
-.worldmap .leader { stroke: var(--lead); opacity: .85; }
-.worldmap .mark { fill: var(--lead); stroke: var(--paper); }
-.worldmap .mark.hollow { fill: var(--paper); stroke: var(--lead); }
+.worldmap .leader { stroke: var(--c); opacity: .85; }
+.worldmap .mark circle { fill: var(--c); stroke: var(--paper); }
+.worldmap .mark .half { fill: var(--c); }
+.worldmap .mark.hollow circle { fill: var(--paper); stroke: var(--c); }
+.worldmap .mark.hollow .half { fill: none; stroke: var(--c); }
+.worldmap .mapkey { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-bottom: 4px; font-style: normal; color: var(--ink); }
+.worldmap .mapkey svg, .observers svg { width: 1.15em; height: 1.15em; vertical-align: -.2em; margin-right: 5px; }
 .worldmap .mdate { fill: var(--ink); font-family: var(--body); paint-order: stroke; stroke: var(--paper); stroke-linejoin: round; }
 .worldmap .mdate.loose { fill: var(--muted); font-style: italic; }
 .observers { list-style: none; margin: 10px 0 0; padding: 0; columns: 3 260px; column-gap: 30px; font-size: 15px; line-height: 1.4; }
@@ -281,8 +285,8 @@ details.centtable tbody tr:hover td { background: none; }
 #bigmap .skymap { width: 100%; max-width: none; }
 #bigmap .pan { overflow-x: auto; }
 /* As wide as the window, unless that would make the map taller than the window. */
-#bigmap .skymap svg { width: min(100%, (100dvh - 150px) * 378 / 166); min-width: 820px; margin: 0 auto; }
-#bigmap .worldmap svg { width: min(100%, (100dvh - 170px) * 360 / 144); }
+#bigmap .skymap .pan svg { width: min(100%, (100dvh - 150px) * 378 / 166); min-width: 820px; margin: 0 auto; }
+#bigmap .worldmap .pan svg { width: min(100%, (100dvh - 170px) * 360 / 144); }
 #bigmap .axis { font-size: 4.5px; }
 #bigmap .grid, #bigmap .con { stroke-width: .25; }
 #bigmap .eq, #bigmap .ecl { stroke-width: .35; }
@@ -881,6 +885,11 @@ function observersOf(e) {
   return [...at.values()].map(list => { const first = list.find(o => o.date) || list[0];
     return {lat: first.lat, lon: first.lon, sure: list.some(o => o.k === NAMED), date: first.date, label: first.date || e.when || e.year_label, list}; });
 }
+// The colors of the timeline: the region of an observer's cultures or, for one who belongs to none of the
+// event's cultures, that of the culture whose usual place is nearest.
+const nearestCulture = (o, year) => Object.keys(PLACES).map(c => [c, usualPlace(c, year)]).filter(([, p]) => p)
+  .reduce((b, [c, p]) => { const d = Math.hypot(p[2] - o.lat, p[3] - o.lon); return d < b[0] ? [d, c] : b; }, [Infinity, ""])[1];
+const kindsOf = (o, year) => [...new Set((o.cultures.length ? o.cultures : [nearestCulture(o, year)]).map(kindOf))];
 const overlaps = (a, b) => a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3];
 const PLACE_NOTE = [o => o.place, o => `probably ${o.place}`, o => `place not known, shown at ${o.place}`];
 const dateOf = (e, o) => o.date || `${e.when || e.year_label} (the event's date)`;
@@ -922,10 +931,14 @@ function drawWorld(e, px) {
       }
     }
     const hollow = m.o.sure ? "" : " hollow", tip = m.o.list.map(o => told(e, o)).join("\n");
-    const dot = el("circle", {class: "mark" + hollow, cx: m.x, cy: m.y, r: hollow ? r * .9 : r, "stroke-width": (hollow ? 1.8 : 1) * px}); dot.append(el("title", {}, tip)); dots.append(dot);
+    const kinds = [...new Set(m.o.list.flatMap(o => kindsOf(o, e.year)))], style = `--c: var(--c-${kinds[0]})`, R = hollow ? r * .9 : r;
+    const dot = el("g", {class: "mark" + hollow, style}); dot.append(el("circle", {cx: m.x, cy: m.y, r: R, "stroke-width": (hollow ? 1.8 : 1) * px}), el("title", {}, tip));
+    // observers from two regions at one place: the right half takes the second color
+    if (kinds[1]) dot.append(el("path", {class: "half", style: `--c: var(--c-${kinds[1]})`, d: `M${m.x},${m.y - R}A${R},${R} 0 0 1 ${m.x},${m.y + R}${hollow ? "" : "Z"}`, "stroke-width": (hollow ? 1.8 : 0) * px}));
+    dots.append(dot);
     if (!best) return;  // no room at all: the marker, its title and the list still give the date
     taken.push(best.box);
-    if (best.ring) { lines.append(el("line", {class: "leader", x1: m.x, y1: m.y, x2: best.end[0], y2: best.end[1], "stroke-width": .9 * px})); drawnLines.push([[m.x, m.y], best.end]); }
+    if (best.ring) { lines.append(el("line", {class: "leader", style, x1: m.x, y1: m.y, x2: best.end[0], y2: best.end[1], "stroke-width": .9 * px})); drawnLines.push([[m.x, m.y], best.end]); }
     const t = el("text", {class: "mdate" + (m.o.date ? "" : " loose"), x: best.cx, y: best.cy + size * .34, "text-anchor": "middle", "font-size": size, "stroke-width": 2.5 * px}, m.o.label); t.append(el("title", {}, tip)); names.append(t);
   });
   s.append(lines, dots, names);
@@ -941,6 +954,9 @@ function worldMap(e) {
     + (hollow ? "Hollow marker: the text we have gives no exact place, so the marker stands in for a region, at its capital or another usual place of the time, or at the observer's likely home. " : "")
     + (own ? "Upright date: the observer's own. " : "") + (loose ? "Slanted date: that of the event as a whole, since we have no separate one for this observer. " : "")
     + "Coastlines are those of today, from Natural Earth.";
+  const here = new Set(obs.flatMap(o => o.list).flatMap(o => kindsOf(o, e.year))), key = document.createElement("div");
+  key.className = "mapkey"; key.innerHTML = Object.keys(REGIONS).filter(k => here.has(k)).map(k => `<span>${region(k)}${REGIONS[k]}</span>`).join("");
+  cap.prepend(key);
   fig.append(open, cap);
   return fig;
 }
@@ -984,6 +1000,7 @@ function enlargeWorld(e, fig) {
   redrawBig();
   const list = document.createElement("ul"); list.className = "observers";
   obs.flatMap(o => o.list).sort((a, b) => a.k - b.k).forEach(o => { const li = document.createElement("li"), i = document.createElement("i");
+    li.innerHTML = kindsOf(o, e.year).map(region).join("");
     li.append(dateOf(e, o), ": ", o.who, ", "); i.append(PLACE_NOTE[o.k](o)); li.append(i); list.append(li); });
   pan.after(list);
   const xs = obs.map(o => (o.lon + 180) / WW).sort((a, b) => a - b);
