@@ -11,3 +11,8 @@
 - The register and the CSV (`out/timeline/guest-stars.csv`) come from the same code; `tests/test_site.py` checks
   they match and that every citation has a URL. A new source needs a pattern in `CITATIONS` in
   `src/egs/timeline.py`: an open full text first, then a DOI or ADS page, then a catalog record, then Wikipedia.
+
+## Push after every commit
+- When a commit is made, push it to `origin main` in the same step. A push publishes the site through GitHub Pages, so
+  build the page and run both test files first.
+- This does not mean commit unasked: commit when the user asks.
