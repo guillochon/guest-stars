@@ -1,0 +1,440 @@
+[
+ {
+  "year": 185,
+  "when": "Dec",
+  "title": "Guest star in Nanmen: SN 185",
+  "summary": "Chinese astronomers recorded a guest star in Nanmen, in the far southern sky, in December 185.",
+  "move": {}
+ },
+ {
+  "year": 676,
+  "when": "Sep 4",
+  "title": "Broom star at Dongjing for 58 days",
+  "summary": "A comet seen from China, Korea, Japan, Syria, Ireland and the rest of Europe in the autumn of 676, for about two months.",
+  "move": {}
+ },
+ {
+  "year": 760,
+  "when": "May 16",
+  "title": "Halley's comet",
+  "summary": "Halley's comet, seen before dawn in the spring of 760 and then after sunset, from China to Syria and Constantinople.",
+  "move": {
+   "Hayakawa et al. (2021) read": "meso"
+  }
+ },
+ {
+  "year": 770,
+  "when": "May 26",
+  "title": "White broom star near Wuche for two months",
+  "summary": "A white comet in the northern sky, seen from China, Korea, Japan and Syria for about two months in the summer of 770.",
+  "move": {
+   "The Chronicle of Zuqnin": "meso",
+   "The mural of the 96": "americas",
+   "Martínez-González": "americas"
+  }
+ },
+ {
+  "year": 837,
+  "when": "Mar 22",
+  "title": "Halley's comet",
+  "summary": "Halley's comet, at the return that brought it closest to the Earth in the historical period. Its tail grew to 8 zhang and for one night was split in two.",
+  "move": {
+   "The tail was split": "china",
+   "Hayakawa et al. (2021) compute": "china"
+  }
+ },
+ {
+  "year": 891,
+  "when": "May 12",
+  "title": "Broom star from Santai into Taiwei",
+  "summary": "A great comet of the spring and early summer of 891, seen in China, Japan, Iraq and England. A Japanese guest star of the same year may be the same comet.",
+  "move": {
+   "Stephenson and Green took": "japan",
+   "Neuhäuser, Neuhäuser and Chapman take": "china",
+   "The day alone": "china",
+   "Hasegawa (2002) worked": "china"
+  }
+ },
+ {
+  "year": 905,
+  "when": "May 18",
+  "title": "Blood-red star with rays across the sky",
+  "summary": "A comet of May and June 905 whose light stretched across the sky, seen in China, Japan, Iraq, North Africa and France.",
+  "move": {
+   "Regino of Prüm": "rome",
+   "Thursday was 16 May": "rome",
+   "Hugh of Fleury": "rome"
+  }
+ },
+ {
+  "year": 912,
+  "when": "May 15",
+  "title": "Halley's comet",
+  "summary": "Halley's comet returned in the summer of 912, but more than one comet was seen that year, and the reports are hard to tell apart.",
+  "move": {}
+ },
+ {
+  "year": 941,
+  "when": "Aug-Sep",
+  "title": "Bushy star at Tianshi for 70 days",
+  "summary": "A comet of the autumn of 941, seen for 70 days in China and also from Iraq, Cordoba and Saxony.",
+  "move": {
+   "The comet that Widukind": "rome"
+  }
+ },
+ {
+  "year": 975,
+  "when": "Aug 3",
+  "title": "Broom star at Liu for 83 days",
+  "summary": "A great comet seen before dawn from August 975 for about 80 days, from Japan and China to Egypt, Constantinople and England.",
+  "move": {}
+ },
+ {
+  "year": 989,
+  "when": "Aug 13",
+  "title": "Halley's comet",
+  "summary": "Halley's comet, seen in August 989 before dawn in the east and then after sunset in the west.",
+  "move": {
+   "The Bustan al-jami'": "meso"
+  }
+ },
+ {
+  "year": 1006,
+  "when": "May 1",
+  "title": "Supernova of 1006",
+  "summary": "A new star as bright as Venus or brighter, low in the south, first reported in April 1006 and seen for months from Japan and China to Yemen, Iraq, Egypt and Switzerland.",
+  "move": {
+   "The Ichidai yoki": "japan",
+   "A court scholar": "japan",
+   "By our calculation that hexagram": "japan",
+   "Worried scholars": "japan"
+  }
+ },
+ {
+  "year": 1016,
+  "when": "May 15",
+  "title": "The Zhou Bo star seen again, ten years after the supernova",
+  "summary": "In May 1016 the Chinese court reported the star Zhou Bo, their name for the supernova of 1006, seen again. The supernova itself should by then have been far too faint for the eye.",
+  "move": {
+   "Goldstein and Ho": "study",
+   "Jiang and Zhao": "study",
+   "The supernova itself": "study",
+   "Two other texts": "study",
+   "A Japanese diary": "study",
+   "Some copies of the Moroccan": "study",
+   "Both are usually": "study"
+  }
+ },
+ {
+  "year": 1054,
+  "when": "Jul 4",
+  "title": "Supernova of 1054",
+  "summary": "A new star near Tianguan, in Taurus, seen by day for 23 days in the summer of 1054 and by night for more than a year. China and Japan recorded it; the claims from Europe and the Americas are disputed.",
+  "move": {
+   "He was then in Constantinople": "meso",
+   "They also reject the idea": "meso",
+   "Stephenson and Green examine": "rome",
+   "All three published French": "china",
+   "Two more proposals": "americas",
+   "Martins and colleagues": "americas",
+   "Filipović": "americas"
+  }
+ },
+ {
+  "year": 1066,
+  "when": "Apr 2",
+  "title": "Halley's comet",
+  "summary": "Halley's comet in the spring of 1066, seen before dawn in early April and then, brighter, after sunset, from Japan to Ireland.",
+  "move": {
+   "Cook reads the Coptic": "meso",
+   "From these sightings": "meso",
+   "By our own calculation": "rome"
+  }
+ },
+ {
+  "year": 1106,
+  "when": "Feb 10",
+  "title": "Broom star 60 chi long in the west",
+  "summary": "A great comet with a very long tail, seen in the western evening sky in February 1106 across Asia and Europe. It may have been seen in daylight near the Sun before that.",
+  "move": {
+   "Sekanina (2025)": "study"
+  }
+ },
+ {
+  "year": 1145,
+  "when": "Apr 15",
+  "title": "Halley's comet",
+  "summary": "Halley's comet in the spring of 1145, seen in the east before dawn and from the middle of May in the west after sunset.",
+  "move": {}
+ },
+ {
+  "year": 1181,
+  "when": "Aug 6",
+  "title": "Supernova of 1181",
+  "summary": "A new star in Cassiopeia, seen in China and Japan for about half a year from August 1181 and praised in a poem at Cairo.",
+  "move": {
+   "Hasegawa also lists Korea": "summary",
+   "Ritter et al.": "study",
+   "The star was still there": "japan",
+   "Kanezane's diary": "japan"
+  }
+ },
+ {
+  "year": 1217,
+  "when": "autumn",
+  "title": "Comet in the southwest reported in Europe",
+  "summary": "A star low in the southwest that brightened for several evenings in the autumn of 1217 and then faded back. It was long listed as a comet; it may well have been an eruption of the recurrent nova T Coronae Borealis.",
+  "move": {}
+ },
+ {
+  "year": 1222,
+  "when": "Sep 10",
+  "title": "Halley's comet",
+  "summary": "Halley's comet in the autumn of 1222, seen in the east at dawn and then in the west at nightfall.",
+  "move": {
+   "Caesarius of Heisterbach": "rome"
+  }
+ },
+ {
+  "year": 1264,
+  "when": "Jul 26",
+  "title": "Broom star at Liu, a hundred chi long",
+  "summary": "One of the great comets of the Middle Ages, seen in the summer and autumn of 1264 from Japan to England, its tail over 100 chi long.",
+  "move": {
+   "Grigor of Akner": "meso",
+   "Mkhitar of Ayrivank": "meso"
+  }
+ },
+ {
+  "year": 1299,
+  "when": "Jan 6",
+  "title": "Comet in the south",
+  "summary": "A comet of January and February 1299, seen across Asia, in Egypt and in Europe. Some chroniclers put it under 1298, because their year began in March.",
+  "move": {}
+ },
+ {
+  "year": 1402,
+  "when": "Feb 8",
+  "title": "Broom star east of Kui",
+  "summary": "A great comet of February and March 1402, bright enough to be seen by day, reported from Korea and Japan to Egypt and Russia.",
+  "move": {}
+ },
+ {
+  "year": 1431,
+  "when": "Jan 4",
+  "title": "Star like a pellet beside Jiuyou",
+  "summary": "A bright star seen in China for 15 days from January 1431 and again in April. The Ming court took it for a lucky sign, and scholars disagree over whether it was a comet or a nova.",
+  "move": {}
+ },
+ {
+  "year": 1433,
+  "when": "Sep 15",
+  "title": "Broom star at Guansuo",
+  "summary": "A comet of the autumn of 1433, seen in China, Korea, Japan, Vietnam, Egypt and Poland.",
+  "move": {}
+ },
+ {
+  "year": 1454,
+  "when": "summer",
+  "title": "Comet in the west",
+  "summary": "A comet like a long sword, said to have been seen each evening in the summer of 1454. The report rests on a chronicle that was expanded in the 16th century.",
+  "move": {
+   "The Maius reports": "rome"
+  }
+ },
+ {
+  "year": 1456,
+  "when": "May 27",
+  "title": "Halley's comet",
+  "summary": "Halley's comet, seen from late May to early July 1456 from Japan to Egypt, Greece and Serbia.",
+  "move": {}
+ },
+ {
+  "year": 1468,
+  "when": "Sep 18",
+  "title": "Star at Xing that became a broom star",
+  "summary": "A comet of the autumn of 1468, seen from September to December, with a tail about 30 chi long.",
+  "move": {
+   "A Japanese record has it": "korea"
+  }
+ },
+ {
+  "year": 1471,
+  "when": "Dec 25",
+  "title": "Broom star at Tiantian",
+  "summary": "The great comet of the winter of 1471-72. It was seen from Korea and Japan to Egypt and Russia, and in China at midday.",
+  "move": {}
+ },
+ {
+  "year": 1490,
+  "when": "Dec 31",
+  "title": "Broom star south of Tianjin",
+  "summary": "A comet seen from the last day of 1490 until February 1491. Korean scholars measured its place night after night.",
+  "move": {}
+ },
+ {
+  "year": 1531,
+  "when": "Jul",
+  "title": "Halley's comet",
+  "summary": "Halley's comet in the summer of 1531, seen in China, Korea, Japan, Kashmir, Armenia, Russia, Italy and Mexico.",
+  "move": {
+   "The Voskresensk chronicle under": "rome"
+  }
+ },
+ {
+  "year": 1533,
+  "when": "Jul 1",
+  "title": "Broom star at Wuche",
+  "summary": "A comet of the summer of 1533, seen from China to Russia. In Peru the captive Atahualpa took it for a sign of his death.",
+  "move": {}
+ },
+ {
+  "year": 1533,
+  "when": "Oct 24-25",
+  "title": "Leonid storm of 1533",
+  "summary": "A storm of Leonid meteors on the nights of 24 and 25 October 1533, recorded in Korea, Japan and Russia, and probably in Kashmir.",
+  "move": {
+   "Imoto and Hasegawa": "study",
+   "A memoir quoted by Wang": "china"
+  }
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "summary": "A new star in Cassiopeia, as bright as Venus or brighter, that appeared in November 1572, could be seen by day and faded from sight in 1574. It was seen from Korea and China to Yemen, Italy, Germany and Spain.",
+  "move": {
+   "A short chronicle kept": "rome",
+   "It is very likely this star": "rome",
+   "The revised annals": "korea"
+  }
+ },
+ {
+  "year": 1577,
+  "when": "Nov 1",
+  "title": "Great comet of 1577",
+  "summary": "A great comet with a long tail, seen after sunset from early November 1577 for about two months, from Japan to Mexico. Tycho Brahe showed that it lay far beyond the Moon.",
+  "move": {
+   "At Safed in Galilee": "study",
+   "Hayakawa et al. (2021) match": "study",
+   "At Leuven": "study"
+  }
+ },
+ {
+  "year": 1604,
+  "when": "Oct 10",
+  "title": "Supernova of 1604",
+  "summary": "A new star, first seen in Italy on 9 October 1604 beside Mars and Jupiter and followed into 1605. It was recorded in Europe, Persia, Yemen, China and Korea.",
+  "move": {
+   "A guest star the size": "summary",
+   "The same book files": "korea",
+   "That entry has": "korea",
+   "The court's own annals": "korea",
+   "The first to see it": "rome",
+   "Many people were watching": "rome",
+   "It gives the month Rabi": "meso",
+   "By our calculation the supernova": "meso",
+   "Jupiter was at 19.4": "meso"
+  }
+ },
+ {
+  "year": 1618,
+  "when": "Nov 10",
+  "title": "White vapor in the east",
+  "summary": "A comet known mostly by its long tail, which stood in the morning sky like a spear in November 1618. The great comet of the same month followed it.",
+  "move": {
+   "Found in Europe": "summary",
+   "Also recorded in China": "summary"
+  }
+ },
+ {
+  "year": 1618,
+  "when": "Nov 16",
+  "title": "Great comet of 1618",
+  "summary": "The great comet of the winter of 1618, seen before dawn from the middle of November for about two months, from Japan and Java to Moscow and the Andes.",
+  "move": {
+   "Comet 1618 II": "summary"
+  }
+ },
+ {
+  "year": 1671,
+  "when": "",
+  "title": "Cassini's new stars in Cassiopeia",
+  "summary": "New stars that Giovanni Domenico Cassini was said to have found in Cassiopeia. The report cannot be confirmed.",
+  "move": {
+   "Soria and colleagues": "study",
+   "Schaefer then": "study",
+   "The same report gives": "rome"
+  }
+ },
+ {
+  "year": 1680,
+  "when": "Nov",
+  "title": "Great comet of 1680 (Kirch)",
+  "summary": "The great comet of 1680, seen before dawn in November and, after it had passed the Sun, in the evening from late December, with a very long tail.",
+  "move": {
+   "Seen in Europe": "summary"
+  }
+ },
+ {
+  "year": 1690,
+  "when": "Sep 28-Oct 4",
+  "title": "New star in the neck of the Archer, 1690",
+  "summary": "A yellow star without a tail that appeared in Sagittarius on 28 September 1690 and faded within a week. The Peking observatory measured it, and it was most likely a fast nova.",
+  "move": {
+   "The bureau's own report": "china",
+   "A starlike object": "study",
+   "No remnant has been": "study",
+   "Hsi listed it": "study"
+  }
+ },
+ {
+  "year": 1833,
+  "when": "Nov 13",
+  "title": "The great Leonid storm of 1833",
+  "summary": "A storm of Leonid meteors before dawn on 13 November 1833. Many peoples of the Plains named the winter for it.",
+  "move": {
+   "Over North America": "summary",
+   "Denison Olmsted": "study"
+  }
+ },
+ {
+  "year": 1843,
+  "when": "Feb",
+  "title": "Great March comet of 1843",
+  "summary": "A great comet of February and March 1843, bright enough for its tail to be seen in daylight.",
+  "move": {
+   "Brightest near": "summary",
+   "Also recorded in Japan": "summary",
+   "Its tail could": "summary"
+  }
+ },
+ {
+  "year": 1843,
+  "when": "Mar",
+  "title": "Great eruption of Eta Carinae",
+  "summary": "",
+  "move": {
+   "Eta Carinae, in": "summary",
+   "It had erupted": "study",
+   "From the motions": "study",
+   "Teames proposed": "study",
+   "That date came": "study"
+  }
+ },
+ {
+  "year": 1866,
+  "when": "May 12",
+  "title": "T Coronae Borealis, the Blaze Star",
+  "summary": "A star that flares up about every 80 years. In May 1866 it reached the second magnitude and was seen from Ireland, Maryland and Canada.",
+  "move": {
+   "A recurrent nova": "summary",
+   "John Herschel believed": "rome",
+   "Schaefer found his own": "rome",
+   "Monck passes": "meso",
+   "Shylaja (2026)": "study",
+   "That is hard": "study",
+   "William Barker": "americas"
+  }
+ }
+]

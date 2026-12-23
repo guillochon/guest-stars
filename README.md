@@ -174,6 +174,10 @@ an event that is renamed or redated needs the same change in
 for the columns). The coastlines in `data/land.json` are Natural Earth's 1:110m
 land (public domain), simplified by `research/coastlines.py`.
 
+Descriptions longer than 1,000 characters are shown as a summary followed by a paragraph for each region
+(`src/egs/paragraphs.py`). The summaries, and corrections to the sorting of the sentences, are in
+`data/paragraphs.json`; a test fails when a correction no longer matches the text.
+
 Papers retrieved through SciX are in `scix_fulltext/`, and papers that the
 user downloaded are in `papers/`; git ignores both.
 

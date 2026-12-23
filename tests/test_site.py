@@ -94,3 +94,24 @@ def test_observers_match_events():
                 assert [r["place"], r["lat"], r["lon"]] == usual_place(table, r["cultures"][0], key[0])[1:], r
         spots = [(r["lat"], r["lon"]) for r in rows]
         assert len(set(spots)) == len(spots), f"{key}: two rows at one place; the map shows one date a place"
+
+
+def test_paragraphs_keep_the_text():
+    """The paragraphs of a long description hold each of its sentences once, and the hand corrections still fit."""
+    from egs import DATA
+    from egs.paragraphs import GROUPS, LONG, arrangements, paragraphs, sentences
+    by_hand = arrangements()
+    with (DATA / "timeline.csv").open(encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            text, hand = r["detail"], by_hand.pop((int(r["year"]), r["when"], r["title"]), {})
+            assert max(map(ord, text), default=0) < 0x10000, r["title"]  # the page counts UTF-16 units
+            starts = [text[a:b] for a, b in sentences(text)]
+            for start, group in hand.get("move", {}).items():
+                assert group in GROUPS and sum(s.startswith(start) for s in starts) == 1, (
+                    f"paragraphs.json, {r['year']} {r['title']}: {start!r} should start one sentence")
+            paras = paragraphs(text, hand)
+            assert bool(paras) == (len(text) > LONG)
+            if paras:
+                runs = sorted(tuple(ends[i:i + 2]) for _, *ends in paras for i in range(0, len(ends), 2))
+                assert " ".join(text[a:b] for a, b in runs) == " ".join(text.split()) or [w for a, b in runs for w in text[a:b].split()] == text.split()
+    assert not by_hand, f"paragraphs.json entries that match no event: {list(by_hand)}"

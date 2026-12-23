@@ -13,6 +13,7 @@ from pathlib import Path
 
 from . import DATA, OUT, ROOT
 from .grade import LANE, grade, overrides
+from .paragraphs import GROUPS, arrangements, paragraphs
 from .places import land, observers, packed, places
 
 PAGE = r"""<!DOCTYPE html>
@@ -234,11 +235,16 @@ details.centtable tbody tr:hover td { background: none; }
 #chart .posdot, .legend .posdot { fill: var(--ink); }
 #chart .leadring { fill: none; stroke: var(--lead); stroke-width: 1.5; stroke-dasharray: 2 3; }
 #chart .leadlabel { fill: var(--lead); font-family: var(--display); font-style: italic; font-size: 15px; }
-#detail { padding: 22px 26px; display: flex; gap: 20px; align-items: flex-start; min-height: 120px; }
-#detail > svg { width: 46px; height: 46px; flex: none; color: var(--rubric); }
+/* The maps float at the right, so that a long text runs on below them at the full width. */
+#detail { padding: 22px 26px; display: flow-root; min-height: 120px; }
+#detail > svg { float: left; width: 46px; height: 46px; color: var(--rubric); }
 #detail .when { font-family: var(--caps); font-size: 14px; letter-spacing: .08em; color: var(--muted); }
 #detail h3 { font-family: var(--display); font-size: 30px; line-height: 1.1; margin: 4px 0 10px; font-weight: 400; text-wrap: balance; }
-#detail .body { flex: 1; min-width: 0; }
+#detail .body { margin-left: 66px; }
+#detail .body p { max-width: none; text-wrap: pretty; }
+#detail .body p + p { margin-top: .75em; }
+#detail .where { font-family: var(--caps); font-weight: normal; letter-spacing: .06em; color: var(--rubric); margin-right: .2em; }
+#detail .where::after { content: "."; }
 #detail .returns { margin-top: 8px; font-style: italic; color: var(--accent); font-size: 15px; }
 .skymap { flex: none; width: 570px; margin: 0; }
 .skymap svg { width: 100%; height: auto; display: block; border: 1px solid var(--rule); background: var(--paper); }
@@ -256,7 +262,7 @@ details.centtable tbody tr:hover td { background: none; }
 .skymap .enlarge:hover svg { border-color: var(--muted); }
 .skymap .enlarge:focus-visible, #bigmap .close:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
 /* The sky map and, below it, the world map of the observers. */
-.maps { flex: none; width: 570px; display: flex; flex-direction: column; gap: 18px; }
+.maps { float: right; width: 570px; margin: 0 0 16px 26px; display: flex; flex-direction: column; gap: 18px; }
 .maps .skymap { width: 100%; }
 .worldmap .land { fill: color-mix(in srgb, var(--muted) 26%, var(--paper)); stroke: var(--muted); stroke-linejoin: round; }
 .worldmap .leader { stroke: var(--lead); opacity: .85; }
@@ -282,7 +288,7 @@ details.centtable tbody tr:hover td { background: none; }
 #bigmap .eq, #bigmap .ecl { stroke-width: .35; }
 #bigmap .patch { stroke-width: .4; }
 #bigmap .pname { font-size: 7px; stroke-width: 1.8px; }
-@media (max-width: 1100px) { .maps { width: 100%; max-width: 640px; } #detail { flex-wrap: wrap; } #detail .body { flex-basis: 70%; } }
+@media (max-width: 1100px) { #detail { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; } #detail .body { margin: 0; flex: 1 1 70%; min-width: 0; } .maps { order: 1; float: none; margin: 0; width: 100%; max-width: 640px; } }
 #detail .src { color: var(--muted); font-size: 15px; font-style: italic; margin-top: 10px; padding-top: 8px; border-top: 1px dotted var(--rule); }
 .pill { font-family: var(--caps); font-size: 14px; letter-spacing: .06em; margin-right: 8px; }
 .pill::after { content: "."; }
@@ -464,6 +470,8 @@ const REGIONS = __REGIONS__;
 // For the world map: each culture's usual places, [from year, place, latitude, longitude], and the coastlines.
 const PLACES = __PLACES__;
 const LAND = "__LAND__";
+// The headings of the paragraphs of a long description; see paragraphs.py.
+const GROUPS = __GROUPS__;
 const isOceania = c => OCEANIA.includes(c);
 const isAmericas = c => !LANE_OF.has(c) && !isOceania(c);
 const kindOf = c => isAmericas(c) ? "americas" : isOceania(c) ? "oceania" : LANES[laneOf(c)][0];
@@ -753,7 +761,7 @@ function select(i, fromChart) {
   chart.querySelectorAll(".ev").forEach(g => g.classList.toggle("on", +g.dataset.i === i));
   const pill = e.computed ? '<span class="pill unchecked">Computed, not a record</span>' : e.status === "lead" ? '<span class="pill lead">Lead, unconfirmed match</span>' : e.status === "unchecked" ? '<span class="pill unchecked">Not checked against a catalog</span>' : "";
   detail.innerHTML = `${icon(e.type)}<div class="body"><div class="when">${yr(e.year)}${e.when ? ", " + e.when : ""} · ${e.computed ? e.kicker || ({supernova: "Supernova · dated from its remnant", nova: "Recurrent nova · projected from its eruptions"}[e.type] || "Periodic comet · computed from its orbit") : TYPES[e.type] + " · " + e.cultures.join(" and ")}</div><h3></h3><p></p><div class="src"></div></div>`;
-  const maps = document.createElement("div"); maps.className = "maps"; maps.append(skyMap(e)); detail.append(maps);
+  const maps = document.createElement("div"); maps.className = "maps"; maps.append(skyMap(e)); detail.prepend(maps);
   drawn = null;
   if (!e.computed) { const w = worldMap(e); maps.append(w); drawn = {e, fig: w}; fitWorld(); }
   const hot = arcsOf[i] || new Set();
@@ -774,9 +782,22 @@ function select(i, fromChart) {
       : a.kind === "nova" ? `Possibly an eruption of ${a.label}, projected for ${a.pts[n].date}. The dotted line joins this record to it.`
       : `Possibly the supernova that left the remnant ${a.label}, dated to ${a.pts[n].date} from the remnant. The dotted line joins this record to it.`); }
   named(detail.querySelector("h3"), e);
-  detail.querySelector("p").innerHTML = pill;
+  detail.querySelector(".body p").innerHTML = pill;
   if (!e.computed) { const t = document.createElement("div"); t.className = "trustline"; t.innerHTML = `<b>${{confirmed: "Confirmed", record: "Record", uncertain: "Uncertain", story: "Story"}[e.grade]}.</b> `; t.append(e.why); detail.querySelector(".body").append(t); }
-  detail.querySelector("p").append(e.detail);
+  // A long description comes as a summary, then a paragraph or more for each region.
+  const text = detail.querySelector(".body p");
+  if (!e.paras) text.append(e.detail);
+  else {
+    let at = text, was = 0;
+    if (e.gist) text.append(e.gist + (e.paras[0][0] ? "" : " "));
+    e.paras.forEach(([k, ...ends]) => {
+      if (k !== was || at !== text || (!e.gist && text.dataset.used)) { const p = document.createElement("p"); at.after(p); at = p; }
+      if (k !== was) { const b = document.createElement("b"); b.className = "where"; b.textContent = GROUPS[k]; at.append(b, " "); }
+      was = k; text.dataset.used = 1;
+      const runs = []; for (let i = 0; i < ends.length; i += 2) runs.push(e.detail.slice(ends[i], ends[i + 1]));
+      at.append(runs.join(" "));
+    });
+  }
   detail.querySelector(".src").append("Source: ", cites(e));
   if (!fromChart) {
     const sc = document.getElementById("scroll");
@@ -3577,10 +3598,13 @@ def build() -> Path:
     # Common names: those in data/names.csv, and the periodic comet of each recorded return.
     with (DATA / "names.csv").open(encoding="utf-8") as f:
         names = {(int(r["year"]), r["when"], r["title"]): r["name"] for r in csv.DictReader(f)}
-    seen_by = observers()
+    seen_by, by_hand = observers(), arrangements()
     for e in events:
         if not e.get("computed") and (rows := seen_by.get((e["year"], e["when"], e["title"]))):
             e["obs"] = packed(rows)
+        hand = by_hand.get((e["year"], e["when"], e["title"]), {})
+        if not e.get("computed") and (paras := paragraphs(e["detail"], hand)):
+            e["paras"], e["gist"] = paras, hand.get("summary", "")
     for e in events:
         e["name"] = names.pop((e["year"], e["when"], e["title"]), "")
     assert not names, f"names.csv rows that match no event: {list(names)}"
@@ -3603,6 +3627,7 @@ def build() -> Path:
             .replace("__OCEANIA__", json.dumps(OCEANIA, ensure_ascii=False))
             .replace("__REGIONS__", json.dumps(REGIONS))
             .replace("__PLACES__", json.dumps(places(), ensure_ascii=False, separators=(",", ":"))).replace("__LAND__", land())
+            .replace("__GROUPS__", json.dumps(list(GROUPS.values())))
             .replace("__REQUESTS__", requests_html())
 )
     page = page.replace("__LD__", json.dumps(LD, ensure_ascii=False).replace("</", "<\\/"))
