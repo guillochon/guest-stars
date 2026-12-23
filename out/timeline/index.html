@@ -175,7 +175,7 @@ details.centtable tbody tr:hover td { background: none; }
 #chart .ev { cursor: pointer; }
 #chart .ev.g-uncertain use { opacity: .45; }
 #chart .ev.g-story use { opacity: .3; filter: grayscale(1); }
-#chart .ev.g-confirmed .conf { fill: none; stroke: currentColor; stroke-width: 1.2; stroke-opacity: .55; }
+#chart .ev .conf { fill: none; stroke: currentColor; stroke-width: 1.2; stroke-opacity: .55; }
 #chart .ev.below, #chart .join.below { display: none; }
 .trust { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; margin-top: 14px; font-size: 15px; font-style: italic; color: var(--muted); }
 .trust .trustlabel { font-family: var(--caps); font-style: normal; letter-spacing: .08em; font-size: 13px; color: var(--ink); margin-right: 2px; }
@@ -378,7 +378,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
       <button type="button" data-g="2" aria-pressed="false"><i class="sw g-uncertain"></i>Uncertain and better</button>
       <button type="button" data-g="1" aria-pressed="false"><i class="sw g-record"></i>Records and better</button>
       <button type="button" data-g="0" aria-pressed="false"><i class="sw g-confirmed"></i>Confirmed only</button>
-      <p class="trustnote">Solid icons are observations: <b>confirmed</b> ones were seen by observers in more than one region or are tied to physical evidence, such as a remnant, a comet's orbit, a meteor stream or a meteorite; a <b>record</b> is a dated sighting in a contemporary text. Faded icons are <b>uncertain</b>: vague, second-hand or disputed. The faintest are <b>stories</b>: legends, portents told after the fact, and modern proposals that an image shows the event. Choose a level to hide everything below it.</p>
+      <p class="trustnote">Solid icons are observations: <b>confirmed</b> ones were seen by observers in more than one region or are tied to physical evidence, such as a remnant, a comet's orbit, a meteor stream or a meteorite; a <b>record</b> is a dated sighting in a contemporary text. Faded icons are <b>uncertain</b>: vague, second-hand or disputed. The faintest are <b>stories</b>: legends, portents told after the fact, and modern proposals that an image shows the event. A ring marks the confirmed ones, and any record identified as a return of a known comet or an eruption of a recurrent nova. Choose a level to hide everything below it.</p>
     </div>
   </header>
   <section class="frame"><div class="chartrow"><div class="lanes" id="lanes" aria-hidden="true"></div><div class="scroll" id="scroll"><svg id="chart" role="group" aria-label="Timeline of events by culture"></svg></div></div><div class="scrubrow"><div class="scrublabel" aria-hidden="true">All years</div><div id="scrub" role="scrollbar" tabindex="0" aria-controls="scroll" aria-orientation="horizontal" aria-label="Years shown on the timeline"></div></div></section>
@@ -638,7 +638,8 @@ function iconOf(m, p) {
   const u = el("use", {href: `#i-${m.e.type}`, x: m.x - 10, y: p.y - 10, width: 20, height: 20});
   u.style.color = color;
   g.append(u);
-  if (m.e.grade === "confirmed") { const c = el("circle", {class: "conf", cx: m.x, cy: p.y, r: 12.5}); c.style.color = color; g.append(c); }
+  // The ring: a confirmed record, or one joined by arcs to the other returns of a comet or eruptions of a nova.
+  if (m.e.grade === "confirmed" || arcsOf[m.idx]) { const c = el("circle", {class: "conf", cx: m.x, cy: p.y, r: 12.5}); c.style.color = color; g.append(c); }
   if (m.e.sky.length) { g.append(el("circle", {class: "pos", cx: m.x + 9, cy: p.y - 9, r: 3.4})); g.append(el("circle", {class: "posdot", cx: m.x + 9, cy: p.y - 9, r: 1.1})); }
   g.append(el("title", {}, name));
   return g;

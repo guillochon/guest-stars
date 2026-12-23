@@ -136,6 +136,7 @@ one row per catalog entry:
   `research/fire_vapors.py` tests whether the "vapors like fire" of the Joseon annals were spring fires,
   `research/fire_vapors_dry.py` whether dry days came before them,
   `research/periodic_comets.py` takes four periodic comets back to 100 CE and compares them with the register,
+  `research/comet_periods.py` looks for unidentified comets that could be one comet coming back,
   and `research/solar_cycles_bce.py` and `research/solar_cycles_medieval.py` test
   the records against the 11-year cycle in tree rings;
 - medieval European meteors: Martínez Usó & Marco Castillo (2017), who correct
@@ -167,7 +168,8 @@ user downloaded are in `papers/`; git ignores both.
 
 ### Trust grades
 
-Every record carries one of four grades, shown on the chart (a ring for confirmed, faded icons for
+Every record carries one of four grades, shown on the chart (a ring for confirmed, and for
+any record joined to the returns of a known comet or the eruptions of a recurrent nova; faded icons for
 uncertain, the faintest for stories) and in the detail panel with a one-line reason. The Trust control
 hides everything below a chosen grade.
 
