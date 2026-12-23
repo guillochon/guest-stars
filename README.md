@@ -163,6 +163,17 @@ small sky map: the positions are in `ASTERISMS` and `CONSTELLATIONS`; the stars
 and constellation lines in `data/sky.json` come from d3-celestial (Olaf Frohn,
 BSD-3-Clause), after the Yale Bright Star Catalog.
 
+Below the sky map, every recorded event has a world map of its observers, each
+with a date. `data/observers.csv` lists the observers that the text names, with
+place, coordinates and date, for the supernovae, the novae and the
+best-recorded comets. Every other culture in an event's list stands at its
+usual place for that year, from `data/places.csv`, as a hollow marker with the
+event's own date in italics. A new culture needs a row in `data/places.csv`;
+an event that is renamed or redated needs the same change in
+`data/observers.csv` (`tests/test_site.py` checks both; see `src/egs/places.py`
+for the columns). The coastlines in `data/land.json` are Natural Earth's 1:110m
+land (public domain), simplified by `research/coastlines.py`.
+
 Papers retrieved through SciX are in `scix_fulltext/`, and papers that the
 user downloaded are in `papers/`; git ignores both.
 

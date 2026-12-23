@@ -56,3 +56,41 @@ def test_requests_are_still_wanted():
         assert r["key"].replace("**", "") in wanted.replace("**", ""), f"{r['key']} is not in sources_wanted.md"
         assert not r["url"] or r["url"].startswith("https://"), r
     assert requests_html().count("<li>") == len(rows)
+
+
+def test_every_culture_has_a_place():
+    """The world map needs a usual place for each culture: add one to data/places.csv for a new culture."""
+    from egs import DATA
+    from egs.places import places, usual_place
+    table = places()
+    for rows in table.values():
+        assert all(place and -90 <= lat <= 90 and -180 <= lon <= 180 for _, place, lat, lon in rows), rows
+        assert len({r[0] for r in rows}) == len(rows), rows
+    with (DATA / "timeline.csv").open(encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            for c in r["cultures"].split("|"):
+                assert c in table, f"{c} ({r['year']}, {r['title']}) has no place in data/places.csv"
+                assert table[c][0][0] <= int(r["year"]), f"{c} has no place as early as {r['year']}"
+                usual_place(table, c, int(r["year"]))
+
+
+def test_observers_match_events():
+    """Each row of data/observers.csv names one event and a valid place, and a region's row its usual place."""
+    from egs import DATA
+    from egs.places import CERTAINTY, observers, places, usual_place
+    table = places()
+    with (DATA / "timeline.csv").open(encoding="utf-8", newline="") as f:
+        events = {}
+        for r in csv.DictReader(f):
+            events.setdefault((int(r["year"]), r["when"], r["title"]), []).append(r["cultures"].split("|"))
+    for key, rows in observers().items():
+        assert len(events.get(key, [])) == 1, f"observers.csv: {key} matches {len(events.get(key, []))} events"
+        for r in rows:
+            assert None not in r and None not in r.values(), r
+            assert r["place"] and r["observer"] and r["certainty"] in CERTAINTY, r
+            assert -90 <= r["lat"] <= 90 and -180 <= r["lon"] <= 180, r
+            assert set(r["cultures"]) <= set(events[key][0]), r
+            if r["certainty"] == "region":
+                assert [r["place"], r["lat"], r["lon"]] == usual_place(table, r["cultures"][0], key[0])[1:], r
+        spots = [(r["lat"], r["lon"]) for r in rows]
+        assert len(set(spots)) == len(spots), f"{key}: two rows at one place; the map shows one date a place"

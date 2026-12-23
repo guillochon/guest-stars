@@ -13,6 +13,7 @@ from pathlib import Path
 
 from . import DATA, OUT, ROOT
 from .grade import LANE, grade, overrides
+from .places import land, observers, packed, places
 
 PAGE = r"""<!DOCTYPE html>
 <html lang="en">
@@ -254,6 +255,18 @@ details.centtable tbody tr:hover td { background: none; }
 .skymap .enlarge { display: block; width: 100%; margin: 0; padding: 0; border: 0; background: none; font: inherit; cursor: zoom-in; }
 .skymap .enlarge:hover svg { border-color: var(--muted); }
 .skymap .enlarge:focus-visible, #bigmap .close:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
+/* The sky map and, below it, the world map of the observers. */
+.maps { flex: none; width: 570px; display: flex; flex-direction: column; gap: 18px; }
+.maps .skymap { width: 100%; }
+.worldmap .land { fill: color-mix(in srgb, var(--muted) 26%, var(--paper)); stroke: var(--muted); stroke-linejoin: round; }
+.worldmap .leader { stroke: var(--lead); opacity: .85; }
+.worldmap .mark { fill: var(--lead); stroke: var(--paper); }
+.worldmap .mark.hollow { fill: var(--paper); stroke: var(--lead); }
+.worldmap .mdate { fill: var(--ink); font-family: var(--body); paint-order: stroke; stroke: var(--paper); stroke-linejoin: round; }
+.worldmap .mdate.loose { fill: var(--muted); font-style: italic; }
+.observers { list-style: none; margin: 10px 0 0; padding: 0; columns: 3 260px; column-gap: 30px; font-size: 15px; line-height: 1.4; }
+.observers li { break-inside: avoid; padding: 0 0 5px; }
+.observers i { color: var(--muted); }
 #bigmap { box-sizing: border-box; width: 100vw; max-width: none; max-height: 100dvh; margin: auto 0; padding: 12px 20px 16px; border: 0; background: var(--panel); color: var(--ink); overflow: auto; }
 #bigmap::backdrop { background: rgb(0 0 0 / .65); }
 #bigmap .bar { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 8px; }
@@ -263,12 +276,13 @@ details.centtable tbody tr:hover td { background: none; }
 #bigmap .pan { overflow-x: auto; }
 /* As wide as the window, unless that would make the map taller than the window. */
 #bigmap .skymap svg { width: min(100%, (100dvh - 150px) * 378 / 166); min-width: 820px; margin: 0 auto; }
+#bigmap .worldmap svg { width: min(100%, (100dvh - 170px) * 360 / 144); }
 #bigmap .axis { font-size: 4.5px; }
 #bigmap .grid, #bigmap .con { stroke-width: .25; }
 #bigmap .eq, #bigmap .ecl { stroke-width: .35; }
 #bigmap .patch { stroke-width: .4; }
 #bigmap .pname { font-size: 7px; stroke-width: 1.8px; }
-@media (max-width: 1100px) { .skymap { width: 100%; max-width: 640px; } #detail { flex-wrap: wrap; } #detail .body { flex-basis: 70%; } }
+@media (max-width: 1100px) { .maps { width: 100%; max-width: 640px; } #detail { flex-wrap: wrap; } #detail .body { flex-basis: 70%; } }
 #detail .src { color: var(--muted); font-size: 15px; font-style: italic; margin-top: 10px; padding-top: 8px; border-top: 1px dotted var(--rule); }
 .pill { font-family: var(--caps); font-size: 14px; letter-spacing: .06em; margin-right: 8px; }
 .pill::after { content: "."; }
@@ -447,6 +461,9 @@ const LANES = __LANES__;
 // goes to the last lane, where its icons keep a color and symbol of their own.
 const OCEANIA = __OCEANIA__;
 const REGIONS = __REGIONS__;
+// For the world map: each culture's usual places, [from year, place, latitude, longitude], and the coastlines.
+const PLACES = __PLACES__;
+const LAND = "__LAND__";
 const isOceania = c => OCEANIA.includes(c);
 const isAmericas = c => !LANE_OF.has(c) && !isOceania(c);
 const kindOf = c => isAmericas(c) ? "americas" : isOceania(c) ? "oceania" : LANES[laneOf(c)][0];
@@ -736,7 +753,9 @@ function select(i, fromChart) {
   chart.querySelectorAll(".ev").forEach(g => g.classList.toggle("on", +g.dataset.i === i));
   const pill = e.computed ? '<span class="pill unchecked">Computed, not a record</span>' : e.status === "lead" ? '<span class="pill lead">Lead, unconfirmed match</span>' : e.status === "unchecked" ? '<span class="pill unchecked">Not checked against a catalog</span>' : "";
   detail.innerHTML = `${icon(e.type)}<div class="body"><div class="when">${yr(e.year)}${e.when ? ", " + e.when : ""} · ${e.computed ? e.kicker || ({supernova: "Supernova · dated from its remnant", nova: "Recurrent nova · projected from its eruptions"}[e.type] || "Periodic comet · computed from its orbit") : TYPES[e.type] + " · " + e.cultures.join(" and ")}</div><h3></h3><p></p><div class="src"></div></div>`;
-  detail.append(skyMap(e));
+  const maps = document.createElement("div"); maps.className = "maps"; maps.append(skyMap(e)); detail.append(maps);
+  drawn = null;
+  if (!e.computed) { const w = worldMap(e); maps.append(w); drawn = {e, fig: w}; fitWorld(); }
   const hot = arcsOf[i] || new Set();
   chart.querySelectorAll(".arc, .arclabel").forEach(a => a.classList.toggle("hot", hot.has(+a.dataset.a)));
   chart.querySelectorAll(".join").forEach(j => j.classList.toggle("hot", +j.dataset.i === i));
@@ -770,7 +789,7 @@ function deselect() {
   picked = -1;
   chart.querySelectorAll(".ev.on").forEach(g => g.classList.remove("on"));
   chart.querySelectorAll(".hot").forEach(x => x.classList.remove("hot"));
-  detail.innerHTML = '<p class="none">Select an event on the timeline, or a row of the register, to read its record and see where it was in the sky.</p>';
+  detail.innerHTML = '<p class="none">Select an event on the timeline, or a row of the register, to read its record and see where it was in the sky and who saw it.</p>'; drawn = null;
 }
 chart.addEventListener("click", ev => { const g = ev.target.closest(".ev"); if (g) select(+g.dataset.i, true); else deselect(); });
 
@@ -796,7 +815,7 @@ function skyMap(e) {
   const fig = document.createElement("figure"); fig.className = "skymap";
   if (e.sky.length && e.sky.every(s => s.dec < -58)) { fig.innerHTML = `<p class="none">${e.sky[0].name} lies at declination ${Math.round(e.sky[0].dec)}\u00b0, south of this map and below the horizon of China, Korea, Japan and Europe.</p>`; return fig; }
   if (e.computed && !e.sky.length) { fig.innerHTML = '<p class="none">Computed, not recorded: we show no place in the sky.</p>'; return fig; }
-  if (!e.sky.length) { fig.innerHTML = '<p class="none">The record names no place in the sky, so we show no map.</p>'; return fig; }
+  if (!e.sky.length) { fig.innerHTML = '<p class="none">The record names no place in the sky, so we show no sky map.</p>'; return fig; }
   const s = el("svg", {viewBox: `-14 -4 ${MW + 18} ${MH + 16}`, role: "img", "aria-label": `Sky map shading ${e.sky.map(a => a.name).join(", ")}`});
   const cp = el("clipPath", {id: "skyclip"}); cp.append(el("rect", {x: 0, y: 0, width: MW, height: MH})); s.append(cp);
   const g = el("g", {"clip-path": "url(#skyclip)"}); s.append(g);
@@ -819,29 +838,138 @@ function skyMap(e) {
   [60, 30, 0, -30].forEach(d => s.append(el("text", {class: "axis", x: -2, y: my(d) + 2.5, "text-anchor": "end"}, (d > 0 ? "+" : d < 0 ? "−" : "") + Math.abs(d) + "°")));
   const open = document.createElement("button"); open.type = "button"; open.className = "enlarge"; open.title = "Enlarge the map";
   open.setAttribute("aria-label", `Enlarge the sky map shading ${e.sky.map(a => a.name).join(", ")}`);
-  open.append(s); open.addEventListener("click", () => enlarge(e, fig)); fig.append(open);
+  open.append(s); open.addEventListener("click", () => enlargeSky(e, fig)); fig.append(open);
   const cap = document.createElement("figcaption");
   cap.textContent = (e.computed ? `Marked: the position of ${e.type === "nova" ? "" : "the remnant "}${e.sky[0].name}.` : `Shaded: the part of the sky that the text names (${e.sky.map(a => a.name).join(", ")}). The patches are approximate and show where the object was, not its path.`) + ` Stars to magnitude 4.5 with the Western constellation figures; east is to the left; dotted line: ecliptic.`;
   fig.append(cap);
   return fig;
 }
 
-// The sky map across the whole window. Escape, the button or a click outside closes it.
+// World map: equirectangular, 84 N to 60 S, one unit per degree. A marker for each observer that
+// data/observers.csv lists, and one at the usual place of every other culture that recorded the event.
+const WW = 360, WN = 84, WH = 144;
+const NAMED = 0, REGION = 2;
+const usualPlace = (c, year) => (PLACES[c] || []).filter(p => p[0] <= year).pop();
+// The observers of an event, with those at one place joined: {place, lat, lon, sure, date, who}.
+function observersOf(e) {
+  const own = (e.obs || []).map(([place, lat, lon, k, date, who, cultures]) => ({place, lat, lon, k, date, who, cultures}));
+  const covered = new Set(own.flatMap(o => o.cultures));
+  e.cultures.filter(c => !covered.has(c)).forEach(c => { const p = usualPlace(c, e.year); if (p) own.push({place: p[1], lat: p[2], lon: p[3], k: REGION, date: "", who: c, cultures: [c]}); });
+  const at = new Map();
+  own.forEach(o => { const key = o.lat + "," + o.lon; at.has(key) ? at.get(key).push(o) : at.set(key, [o]); });
+  return [...at.values()].map(list => { const first = list.find(o => o.date) || list[0];
+    return {lat: first.lat, lon: first.lon, sure: list.some(o => o.k === NAMED), date: first.date, label: first.date || e.when || e.year_label, list}; });
+}
+const overlaps = (a, b) => a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3];
+const PLACE_NOTE = [o => o.place, o => `probably ${o.place}`, o => `place not known, shown at ${o.place}`];
+const dateOf = (e, o) => o.date || `${e.when || e.year_label} (the event's date)`;
+const told = (e, o) => `${o.who[0].toUpperCase() + o.who.slice(1)}, ${PLACE_NOTE[o.k](o)}: ${dateOf(e, o)}`;
+// Draw the map for a width on the page: px is the size of a pixel in degrees, so that text and markers keep their size.
+function drawWorld(e, px) {
+  const obs = observersOf(e), size = 12.5 * px, r = 4 * px, h = size * 1.02, gap = 2.5 * px;
+  const s = el("svg", {viewBox: `0 0 ${WW} ${WH}`, role: "img", "aria-label": "World map of the observers. " + obs.flatMap(o => o.list).map(o => told(e, o)).join(". ")});
+  for (let x = 30; x < 360; x += 30) s.append(el("line", {class: "grid", x1: x, x2: x, y1: 0, y2: WH}));
+  for (let lat = -30; lat <= 60; lat += 30) s.append(el("line", {class: lat ? "grid" : "eq", x1: 0, x2: WW, y1: WN - lat, y2: WN - lat}));
+  const g = el("g", {transform: `translate(0 ${WN - 90}) scale(.1)`}); g.append(el("path", {class: "land", d: LAND, "fill-rule": "evenodd", "stroke-width": 7 * px})); s.append(g);
+  pen.font = `20px ${css("--body")}`;
+  const marks = obs.map(o => ({o, x: o.lon + 180, y: WN - o.lat, w: pen.measureText(o.label).width / 20 * size * 1.04}));
+  const taken = marks.map(m => [m.x - r, m.y - r, m.x + r, m.y + r]), lines = el("g"), dots = el("g"), names = el("g");
+  // Labels sit above their markers. Where they would run into each other, each looks for the nearest
+  // free place, upward first, and a thin line leads to it.
+  const crowd = m => marks.reduce((n, k) => n + (Math.hypot(k.x - m.x, k.y - m.y) < 30 * px), 0);
+  // How many marker-to-label lines a new line would cross, so that crossed lines are a last resort.
+  const drawnLines = [], side = (a, b, c) => Math.sign((b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0]));
+  const crosses = (a, b) => drawnLines.filter(([c, d]) => side(a, b, c) !== side(a, b, d) && side(c, d, a) !== side(c, d, b)).length;
+  const strikes = (a, b) => { let n = 0; for (const t of taken) for (let k = 1; k < 12; k++) { const x = a[0] + (b[0] - a[0]) * k / 12, y = a[1] + (b[1] - a[1]) * k / 12; if (Math.hypot(x - a[0], y - a[1]) > r * 1.3 && x > t[0] && x < t[2] && y > t[1] && y < t[3]) { n++; break; } } return n; };
+  // Whether a label would stand nearer to another marker than to its own, and so be read as that one's.
+  const off = (k, box) => Math.hypot(Math.max(box[0] - k.x, 0, k.x - box[2]), Math.max(box[1] - k.y, 0, k.y - box[3]));
+  const strays = (m, box) => { const own = off(m, box); return marks.some(k => k !== m && off(k, box) < own + .3 * h); };
+  marks.slice().sort((a, b) => crowd(a) - crowd(b) || a.y - b.y).forEach(m => {
+    let best = null;
+    for (let ring = 0; ring < 26; ring++) {
+      const d = ring * h * .7;
+      if (best && d > best.cost) break;
+      for (let a = 0; a < (ring ? 24 : 1); a++) {
+        const th = Math.PI / 12 * (a % 2 ? (a + 1) / 2 : -a / 2), up = Math.cos(th);
+        const cx = Math.min(WW - m.w / 2 - px, Math.max(m.w / 2 + px, m.x + Math.sin(th) * (d + (ring ? m.w / 2 : 0))));
+        const cy = up >= 0 ? m.y - r - gap - h / 2 - up * d : m.y + r + gap + h / 2 - up * d;
+        const box = [cx - m.w / 2 - px, cy - h / 2, cx + m.w / 2 + px, cy + h / 2];
+        if (box[1] < 0 || box[3] > WH || taken.some(t => overlaps(box, t))) continue;
+        const end = [Math.min(box[2] - px, Math.max(box[0] + px, m.x)), Math.min(box[3], Math.max(box[1], m.y))];
+        const cost = d + (1 - up) * h * 1.2 + (ring ? (crosses([m.x, m.y], end) + strikes([m.x, m.y], end)) * h * 5 : 0) + (strays(m, box) ? h * 2.5 : 0);
+        if (!best || cost < best.cost) best = {cost, cx, cy, box, end, ring};
+      }
+    }
+    const hollow = m.o.sure ? "" : " hollow", tip = m.o.list.map(o => told(e, o)).join("\n");
+    const dot = el("circle", {class: "mark" + hollow, cx: m.x, cy: m.y, r: hollow ? r * .9 : r, "stroke-width": (hollow ? 1.8 : 1) * px}); dot.append(el("title", {}, tip)); dots.append(dot);
+    if (!best) return;  // no room at all: the marker, its title and the list still give the date
+    taken.push(best.box);
+    if (best.ring) { lines.append(el("line", {class: "leader", x1: m.x, y1: m.y, x2: best.end[0], y2: best.end[1], "stroke-width": .9 * px})); drawnLines.push([[m.x, m.y], best.end]); }
+    const t = el("text", {class: "mdate" + (m.o.date ? "" : " loose"), x: best.cx, y: best.cy + size * .34, "text-anchor": "middle", "font-size": size, "stroke-width": 2.5 * px}, m.o.label); t.append(el("title", {}, tip)); names.append(t);
+  });
+  s.append(lines, dots, names);
+  return s;
+}
+function worldMap(e) {
+  const fig = document.createElement("figure"), open = document.createElement("button"), cap = document.createElement("figcaption"), obs = observersOf(e);
+  fig.className = "skymap worldmap";
+  open.type = "button"; open.className = "enlarge"; open.title = "Enlarge the map"; open.setAttribute("aria-label", "Enlarge the world map of the observers");
+  open.addEventListener("click", () => enlargeWorld(e, fig));
+  const sure = obs.some(o => o.sure), hollow = obs.some(o => !o.sure), own = obs.some(o => o.date), loose = obs.some(o => !o.date);
+  cap.textContent = "Who saw it, and when. " + (sure ? "Solid marker: a place that the text names. " : "")
+    + (hollow ? "Hollow marker: the text we have gives no exact place, so the marker stands in for a region, at its capital or another usual place of the time, or at the observer's likely home. " : "")
+    + (own ? "Upright date: the observer's own. " : "") + (loose ? "Slanted date: that of the event as a whole, since we have no separate one for this observer. " : "")
+    + "Coastlines are those of today, from Natural Earth.";
+  fig.append(open, cap);
+  return fig;
+}
+// The map in the panel is drawn for its width, and again when that changes.
+let drawn = null;
+function fitWorld() {
+  if (!drawn) return;
+  const open = drawn.fig.querySelector(".enlarge"), w = open.clientWidth;
+  if (w && w !== drawn.w) { drawn.w = w; open.replaceChildren(drawWorld(drawn.e, WW / w * (w < 420 ? .82 : 1))); }
+}
+addEventListener("resize", fitWorld);
+document.fonts?.ready.then(() => { if (drawn) { drawn.w = 0; fitWorld(); } });
+
+// A map across the whole window. Escape, the button or a click outside closes it.
 const bigmap = document.getElementById("bigmap");
-function enlarge(e, fig) {
-  const big = document.createElement("figure"), pan = document.createElement("div"), s = fig.querySelector("svg").cloneNode(true);
-  big.className = "skymap"; pan.className = "pan";
-  s.querySelector("clipPath").id = "bigskyclip"; s.querySelector("g").setAttribute("clip-path", "url(#bigskyclip)");
-  s.querySelectorAll(".star").forEach(c => c.setAttribute("r", c.getAttribute("r") * .6));
+let redrawBig = null;
+function enlarge(e, fig, cls, s) {
+  const big = document.createElement("figure"), pan = document.createElement("div");
+  big.className = cls; pan.className = "pan";
   pan.append(s); big.append(pan, fig.querySelector("figcaption").cloneNode(true));
   named(document.getElementById("bigmaptitle"), e);
   document.getElementById("bigmapbody").replaceChildren(big);
   document.documentElement.style.overflow = "hidden";
   bigmap.showModal();
-  // On a narrow screen the map scrolls sideways: start at the marked place.
-  pan.scrollLeft = (mx(e.sky[0].ra) + 14) / (MW + 18) * pan.scrollWidth - pan.clientWidth / 2;
+  bigmap.scrollTop = 0;
+  return pan;
 }
-bigmap.addEventListener("close", () => { document.documentElement.style.overflow = ""; });
+// On a narrow screen the map scrolls sideways: start at the marked place, a fraction of the way across.
+const panTo = (pan, part) => { pan.scrollLeft = part * pan.scrollWidth - pan.clientWidth / 2; };
+function enlargeSky(e, fig) {
+  const s = fig.querySelector("svg").cloneNode(true);
+  s.querySelector("clipPath").id = "bigskyclip"; s.querySelector("g").setAttribute("clip-path", "url(#bigskyclip)");
+  s.querySelectorAll(".star").forEach(c => c.setAttribute("r", c.getAttribute("r") * .6));
+  panTo(enlarge(e, fig, "skymap", s), (mx(e.sky[0].ra) + 14) / (MW + 18));
+}
+// The world map is drawn anew for the larger size, with a list of the observers below it.
+function enlargeWorld(e, fig) {
+  const pan = enlarge(e, fig, "skymap worldmap", drawWorld(e, WW / 1000)), obs = observersOf(e);
+  let w = 0;
+  redrawBig = () => { const n = pan.firstChild.getBoundingClientRect().width; if (n && n !== w) { w = n; pan.replaceChildren(drawWorld(e, WW / n * 1.2)); } };
+  redrawBig();
+  const list = document.createElement("ul"); list.className = "observers";
+  obs.flatMap(o => o.list).sort((a, b) => a.k - b.k).forEach(o => { const li = document.createElement("li"), i = document.createElement("i");
+    li.append(dateOf(e, o), ": ", o.who, ", "); i.append(PLACE_NOTE[o.k](o)); li.append(i); list.append(li); });
+  pan.after(list);
+  const xs = obs.map(o => (o.lon + 180) / WW).sort((a, b) => a - b);
+  panTo(pan, xs[xs.length >> 1]);
+}
+addEventListener("resize", () => redrawBig?.());
+bigmap.addEventListener("close", () => { redrawBig = null; document.documentElement.style.overflow = ""; });
 bigmap.addEventListener("click", ev => {
   const b = bigmap.getBoundingClientRect(), outside = ev.clientY < b.top || ev.clientY > b.bottom;
   if (ev.target.closest(".close") || (ev.target === bigmap && outside)) bigmap.close();
@@ -3449,6 +3577,10 @@ def build() -> Path:
     # Common names: those in data/names.csv, and the periodic comet of each recorded return.
     with (DATA / "names.csv").open(encoding="utf-8") as f:
         names = {(int(r["year"]), r["when"], r["title"]): r["name"] for r in csv.DictReader(f)}
+    seen_by = observers()
+    for e in events:
+        if not e.get("computed") and (rows := seen_by.get((e["year"], e["when"], e["title"]))):
+            e["obs"] = packed(rows)
     for e in events:
         e["name"] = names.pop((e["year"], e["when"], e["title"]), "")
     assert not names, f"names.csv rows that match no event: {list(names)}"
@@ -3470,6 +3602,7 @@ def build() -> Path:
             .replace("__TYPES__", json.dumps(TYPE_LABEL)).replace("__LANES__", json.dumps(LANES, ensure_ascii=False))
             .replace("__OCEANIA__", json.dumps(OCEANIA, ensure_ascii=False))
             .replace("__REGIONS__", json.dumps(REGIONS))
+            .replace("__PLACES__", json.dumps(places(), ensure_ascii=False, separators=(",", ":"))).replace("__LAND__", land())
             .replace("__REQUESTS__", requests_html())
 )
     page = page.replace("__LD__", json.dumps(LD, ensure_ascii=False).replace("</", "<\\/"))
