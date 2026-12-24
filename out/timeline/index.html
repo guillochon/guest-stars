@@ -188,7 +188,13 @@ details.centtable tbody tr:hover td { background: none; }
 #scrub .winedge { stroke: var(--accent); stroke-width: 3; stroke-linecap: square; }
 #scrub .grip { stroke: var(--accent); stroke-width: 1; }
 #scrub .shade { fill: color-mix(in srgb, var(--paper) 55%, transparent); }
-.chartrow { display: flex; }
+.chartrow { display: flex; position: relative; }
+.compact { position: absolute; left: 0; bottom: 0; box-sizing: border-box; width: 144px; height: 33px; padding: 0 6px 0 12px; display: flex; align-items: center; gap: 8px; font-family: var(--caps); font-size: 13px; letter-spacing: .04em; color: var(--muted); cursor: pointer; white-space: nowrap; }
+.compact i { font-style: normal; }
+.compact input { width: 14px; height: 14px; margin: 0; flex: none; accent-color: var(--accent); cursor: pointer; }
+.compact:hover { color: var(--ink); }
+.compact input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 520px) { .compact { width: 44px; padding: 0; flex-direction: column; justify-content: center; gap: 2px; font-size: 9.5px; letter-spacing: 0; line-height: 1; } .compact i { display: none; } .compact input { width: 13px; height: 13px; } }
 .lanes { flex: none; width: 144px; border-right: 1px solid var(--ink); position: relative; font-family: var(--caps); font-size: 14px; letter-spacing: .04em; color: var(--ink); }
 .lanes div { position: absolute; left: 12px; right: 6px; display: flex; gap: 8px; align-items: center; line-height: 1.15; }
 @media (max-width: 520px) { .lanes, .scrublabel { width: 44px; font-size: 11px; } .lanes div { left: 9px; } .lanes div span { display: none; } .scrublabel { font-size: 0; } }
@@ -523,7 +529,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <p class="folded" id="trust1"><b>Records and better.</b> Adds the dated sightings in a contemporary text, as solid icons.</p>
     <p class="folded" id="trust0"><b>Confirmed only.</b> Seen by observers in more than one region or tied to physical evidence, such as a remnant, a comet's orbit, a meteor stream or a meteorite. A ring marks these, and any record identified as a return of a known comet or an eruption of a recurrent nova.</p>
   </div>
-  <section class="frame"><div class="chartrow"><div class="lanes" id="lanes" aria-hidden="true"></div><div class="scroll" id="scroll"><svg id="chart" role="group" aria-label="Timeline of events by culture"></svg></div></div><div class="scrubrow"><div class="scrublabel" aria-hidden="true">All years</div><div id="scrub" role="scrollbar" tabindex="0" aria-controls="scroll" aria-orientation="horizontal" aria-label="Years shown on the timeline"></div></div></section>
+  <section class="frame"><div class="chartrow"><div class="lanes" id="lanes" aria-hidden="true"></div><div class="scroll" id="scroll"><svg id="chart" role="group" aria-label="Timeline of events by culture"></svg></div><label class="compact" title="Close up the timeline around the events that the filters leave"><input type="checkbox" id="compact" checked autocomplete="off"><span>Compact<i> hidden</i></span></label></div><div class="scrubrow"><div class="scrublabel" aria-hidden="true">All years</div><div id="scrub" role="scrollbar" tabindex="0" aria-controls="scroll" aria-orientation="horizontal" aria-label="Years shown on the timeline"></div></div></section>
   <section class="frame" id="detail" aria-live="polite"></section>
   <section style="display:flex;flex-direction:column;gap:14px">
     <h2>Symbology</h2>
@@ -533,7 +539,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <h2>Register of records</h2>
     <div class="findrow"><label class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" id="search" placeholder="Search the register: a year, name, culture or source" aria-label="Search the register" autocomplete="off" spellcheck="false"></label><span id="found" class="found" aria-live="polite"></span><a class="dl" href="guest-stars.csv" download type="text/csv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10.5l5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Download CSV</a></div>
     <div class="frame regframe"><div class="tablewrap" id="tablewrap"><table><thead><tr><th data-k="year" aria-sort="ascending"><button type="button">Year</button></th><th data-k="type" aria-sort="none"><button type="button" aria-label="Type">Type</button></th><th data-k="title" aria-sort="none"><button type="button">Event</button></th><th data-k="cultures" aria-sort="none"><button type="button">Recorded in</button></th><th data-k="source" aria-sort="none"><button type="button">Source</button></th></tr></thead><tbody class="pad" hidden><tr><td colspan="5"></td></tr></tbody><tbody id="rows"></tbody><tbody class="pad" hidden><tr><td colspan="5"></td></tr></tbody></table></div><div class="vbar" id="vbar" aria-hidden="true"><div class="thumb"></div></div></div>
-    <p class="note">We assigned each type from the wording of the record: we class an object with a tail or motion as a comet, a guest star that stayed in one place as a nova candidate, and a bare “guest star” without more detail as uncertain. Korean dates follow the traditional reign years of the Samguk sagi, and many of its early entries are copied from Chinese histories. The time axis stretches where records crowd together, so a span of fifty years takes more room in a busy century than in a quiet one. After 1700 the comets are those that Hasegawa lists as seen by eye, most of them found with telescopes.</p>
+    <p class="note">We assigned each type from the wording of the record: we class an object with a tail or motion as a comet, a guest star that stayed in one place as a nova candidate, and a bare “guest star” without more detail as uncertain. Korean dates follow the traditional reign years of the Samguk sagi, and many of its early entries are copied from Chinese histories. The time axis stretches where records crowd together, so a span of fifty years takes more room in a busy century than in a quiet one. While “Compact hidden” is checked, the years that a filter leaves empty are drawn closer together. After 1700 the comets are those that Hasegawa lists as seen by eye, most of them found with telescopes.</p>
   </section>
   <section style="display:flex;flex-direction:column;gap:12px">
     <h2>Records by century</h2>
@@ -649,14 +655,34 @@ const icon = (type, cls) => `<svg class="${cls || ""}" viewBox="0 0 24 24" aria-
 // The time axis. A year is at least 0.75 pixels wide before 1100 BCE, 1 from there to 250 BCE and 5.4 after.
 // A year with more records than the three rows of a lane can hold is made wide enough to set them side by side,
 // so no icon covers another. AT[k] is where the year Y0 + k begins.
-const Y0 = -2500, Y1 = 1900, X0 = 30, STEP = 26, AT = [X0], SPOT = new Map();
-{
-  const byYear = new Map();
-  EVENTS.forEach((e, i) => { if (!e.computed) byYear.has(e.year) ? byYear.get(e.year).push(i) : byYear.set(e.year, [i]); });
+// While "Compact hidden" is checked, the events that a filter hides take no room, and a stretch of years that they
+// leave empty shrinks to GAP pixels. A stretch that was empty anyway keeps its width.
+const Y0 = -2500, Y1 = 1900, X0 = 30, STEP = 26, GAP = 44, SPOT = new Map();
+const compactBox = document.getElementById("compact");
+let AT = [X0], W = 0, picked = -1, filter = null, trust = 3;
+const RANK = {confirmed: 0, record: 1, uncertain: 2, story: 3};
+const isBelow = e => !e.computed && RANK[e.grade] > trust;
+const isHidden = e => compactBox.checked && (isBelow(e) || (filter !== null && e.type !== filter));
+function setAxis() {
+  const byYear = new Map(), wide = [], shown = new Set(), emptied = new Set();
+  EVENTS.forEach((e, i) => {
+    const hid = isHidden(e);
+    (hid ? emptied : shown).add(Math.floor(e.year));
+    if (!e.computed && !hid) byYear.has(e.year) ? byYear.get(e.year).push(i) : byYear.set(e.year, [i]);
+  });
+  for (let y = Y0; y <= Y1; y++) wide.push(y < -1100 ? .75 : y < -250 ? 1 : 5.4);
+  if (emptied.size) for (let a = Y0; a <= Y1; a++) {
+    if (shown.has(a)) continue;
+    let b = a, sum = 0, hides = false;
+    for (; b <= Y1 && !shown.has(b); b++) { sum += wide[b - Y0]; hides ||= emptied.has(b); }
+    if (hides && sum > GAP) for (let y = a; y < b; y++) wide[y - Y0] *= GAP / sum;
+    a = b;
+  }
+  AT = [X0]; SPOT.clear();
   const last = LANES.map(() => [-99, -99, -99]);  // the last icon in each row of each lane
   for (let y = Y0; y <= Y1; y++) {
     const x0 = AT[y - Y0];
-    let end = x0 + (y < -1100 ? .75 : y < -250 ? 1 : 5.4);
+    let end = x0 + wide[y - Y0];
     (byYear.get(y) || []).forEach(i => {
       const lanes = [...new Set(EVENTS[i].cultures.map(laneOf))].sort();
       const x = Math.max(x0, ...lanes.map(li => Math.min(...last[li]) + STEP));
@@ -665,6 +691,13 @@ const Y0 = -2500, Y1 = 1900, X0 = 30, STEP = 26, AT = [X0], SPOT = new Map();
     });
     AT.push(end);
   }
+  // A few events could leave part of the frame empty: spread them over its width.
+  const room = document.getElementById("scroll").clientWidth, end = AT[AT.length - 1];
+  if (end + 30 < room) {
+    const k = (room - 30 - X0) / (end - X0), wider = x => X0 + (x - X0) * k;
+    AT = AT.map(wider); SPOT.forEach(p => { p.x = wider(p.x); });
+  }
+  W = AT[AT.length - 1] + 30;
 }
 const xOf = y => { const t = Math.min(Math.max(y - Y0, 0), Y1 - Y0), k = Math.floor(t); return AT[k] + (t - k) * (AT[k + 1] - AT[k]); };
 const yearAt = x => { let a = 0, b = Y1 - Y0; while (b - a > 1) { const m = (a + b) >> 1; AT[m] <= x ? a = m : b = m; } return Y0 + Math.min(Y1 - Y0, Math.max(0, a + (x - AT[a]) / (AT[a + 1] - AT[a]))); };
@@ -672,15 +705,14 @@ const yearAt = x => { let a = 0, b = Y1 - Y0; while (b - a > 1) { const m = (a +
 // then the supernova remnants, T CrB, the long-period comets and solar storms, and the meteorite craters. TRACK(k) is the middle of track k.
 const NTR = 1 + Math.max(...EVENTS.filter(e => e.computed).map(e => e.track));
 const TRACK = k => 44 + k * 17;
-const W = AT[AT.length - 1] + 30, LH = 84, TOP = TRACK(NTR) - 2, H = TOP + LANES.length * LH + 34;
+const LH = 84, TOP = TRACK(NTR) - 2, H = TOP + LANES.length * LH + 34;
 
 const chart = document.getElementById("chart");
-chart.setAttribute("width", W); chart.setAttribute("height", H); chart.setAttribute("viewBox", `0 0 ${W} ${H}`);
+chart.setAttribute("height", H);
 const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 
 LANES.forEach((l, i) => {
   const y = TOP + i * LH;
-  chart.append(el("line", {x1: 0, x2: W, y1: y, y2: y, stroke: "var(--rule)"}));
   const d = document.createElement("div");
   d.style.top = y + "px"; d.style.height = LH + "px";
   d.className = "lanelabel"; d.dataset.li = i;
@@ -712,65 +744,76 @@ LANES.forEach((l, i) => {
   addEventListener("scroll", hide, {passive: true});
   document.addEventListener("click", hide);
 }
-chart.append(el("line", {x1: 0, x2: W, y1: TOP + LANES.length * LH, y2: TOP + LANES.length * LH, stroke: "var(--rule)"}));
 { const d = document.createElement("div"); d.className = "tracklabel"; d.style.top = (TRACK(0) - 10) + "px"; d.style.height = (TRACK(NTR - 1) - TRACK(0) + 20) + "px";
   d.innerHTML = `<svg class="region ghosticon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-comet"/></svg><span>Unrecorded events</span>`;
   document.getElementById("lanes").append(d); }
-for (let y = Math.ceil(Y0 / 50) * 50, lastX = -99; y <= Y1; y += 50) {
-  if (y === 0) continue;
-  const x = xOf(y);
-  if (x - lastX < 70 || (y % 100 && xOf(y + 50) - x < 70)) continue;
-  lastX = x;
-  chart.append(el("line", {x1: x, x2: x, y1: TOP, y2: TOP + LANES.length * LH, stroke: "var(--rule)", "stroke-dasharray": "2 4"}));
-  chart.append(el("text", {x, y: 24, "text-anchor": "middle", class: "tick"}, yr(y)));
-  chart.append(el("text", {x, y: H - 10, "text-anchor": "middle", class: "tick"}, yr(y)));
-}
-
 // Parts of the chart, from back to front.
 const layer = () => { const g = el("g"); chart.append(g); return g; };
-const joinLayer = layer(), arcLayer = layer(), evLayer = layer();
+const axisLayer = layer(), joinLayer = layer(), arcLayer = layer(), evLayer = layer();
 
-// place icons: in the rows and at the places worked out with the time axis
-const marks = EVENTS.map((e, idx) => {
-  if (e.computed) return {e, idx, x: xOf(e.year), pts: [{li: -1, y: TRACK(e.track)}]};
-  const {x, rows} = SPOT.get(idx);
-  return {e, idx, x, pts: rows.map(([li, row]) => ({li, y: TOP + li * LH + 17 + row * 25}))};
-});
-// arcs between returns of one object, bowed upward; the label gives the interval in years
-const arcsOf = {};
-ARCS.forEach((a, ai) => a.pts.slice(1).forEach((q, k) => {
-  const p = a.pts[k], m1 = marks[p.i], m2 = marks[q.i];
-  const yOf = (m, c) => c ? m.pts.find(t => LANES[t.li][2].includes(c)).y : m.pts[0].y;
-  const y1 = yOf(m1, p.culture), y2 = yOf(m2, q.culture);
-  // a cubic whose two control points sit at the same height, so the arc rises from both ends
-  // without overshooting; it stays below the year labels at the top
-  const x1 = m1.x, x2 = m2.x, top = Math.min(y1, y2) - 11, dx = x2 - x1;
-  const apex = Math.max(30, top - Math.min(60, dx * .22));
-  const path = el("path", {class: "arc", "data-t": a.kind === "nova" ? "nova" : "comet", "data-a": ai, d: `M${x1},${y1 - 11} C${x1 + dx * .3},${apex} ${x2 - dx * .3},${apex} ${x2},${y2 - 11}`});
-  const t = el("title"); t.textContent = `${a.label}: ${yr(m1.e.year)} to ${yr(m2.e.year)}`; path.append(t);
-  arcLayer.append(path);
-  arcLayer.append(el("text", {class: "arclabel", "data-a": ai, "data-t": a.kind === "nova" ? "nova" : "comet", x: (x1 + x2) / 2, y: .25 * (y1 + y2 - 22) / 2 + .75 * apex + 13, "text-anchor": "middle"}, `${m2.e.year - m1.e.year - (m1.e.year < 0 && m2.e.year > 0 ? 1 : 0)} yr`));
-  [p.i, q.i].forEach(i => (arcsOf[i] = arcsOf[i] || new Set()).add(ai));
-}));
-// loose ties: a dotted line from a computed return to each record within a year of it
-const looseOf = {};
-ARCS.forEach((a, ai) => a.pts.forEach((p, n) => p.loose.forEach(li => {
-  looseOf[li] = {ai, n};
-  const g = marks[p.i], r = marks[li];
-  r.pts.forEach(t => arcLayer.append(el("line", {class: "loose", "data-g": p.i, "data-r": li, "data-t": EVENTS[p.i].type, x1: g.x, y1: g.pts[0].y + 7, x2: r.x, y2: t.y - 11})));
-})));
-marks.forEach(m => { if (m.e.computed && m.e.lo != null) {
-  const x1 = xOf(m.e.lo), x2 = m.e.hi == null ? Math.min(W - 4, xOf(m.e.lo) + 160) : xOf(m.e.hi), y = m.pts[0].y;
-  arcLayer.append(el("line", {class: "span" + (m.e.hi == null ? " open" : ""), x1, x2, y1: y, y2: y}));
-} });
+// The place of each icon: in the rows and at the places worked out with the time axis.
+const marks = EVENTS.map((e, idx) => ({e, idx, x: 0, pts: [], hid: false}));
+const arcsOf = {}, looseOf = {};
+function layOut() {
+  setAxis();
+  chart.setAttribute("width", W); chart.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  axisLayer.replaceChildren(); arcLayer.replaceChildren();
+  for (let i = 0; i <= LANES.length; i++) axisLayer.append(el("line", {x1: 0, x2: W, y1: TOP + i * LH, y2: TOP + i * LH, stroke: "var(--rule)"}));
+  for (let y = Math.ceil(Y0 / 50) * 50, lastX = -99; y <= Y1; y += 50) {
+    if (y === 0) continue;
+    const x = xOf(y);
+    if (x - lastX < 70 || (y % 100 && xOf(y + 50) - x < 70)) continue;
+    lastX = x;
+    axisLayer.append(el("line", {x1: x, x2: x, y1: TOP, y2: TOP + LANES.length * LH, stroke: "var(--rule)", "stroke-dasharray": "2 4"}));
+    axisLayer.append(el("text", {x, y: 24, "text-anchor": "middle", class: "tick"}, yr(y)));
+    axisLayer.append(el("text", {x, y: H - 10, "text-anchor": "middle", class: "tick"}, yr(y)));
+  }
+  marks.forEach(m => {
+    const at = SPOT.get(m.idx);
+    m.hid = isHidden(m.e);
+    m.x = at ? at.x : xOf(m.e.year);
+    m.pts = m.e.computed ? [{li: -1, y: TRACK(m.e.track)}] : at ? at.rows.map(([li, row]) => ({li, y: TOP + li * LH + 17 + row * 25})) : [];
+  });
+  // arcs between returns of one object, bowed upward; the label gives the interval in years
+  ARCS.forEach((a, ai) => a.pts.slice(1).forEach((q, k) => {
+    const p = a.pts[k], m1 = marks[p.i], m2 = marks[q.i];
+    [p.i, q.i].forEach(i => (arcsOf[i] = arcsOf[i] || new Set()).add(ai));
+    if (m1.hid || m2.hid) return;
+    const yOf = (m, c) => c ? m.pts.find(t => LANES[t.li][2].includes(c)).y : m.pts[0].y;
+    const y1 = yOf(m1, p.culture), y2 = yOf(m2, q.culture);
+    // a cubic whose two control points sit at the same height, so the arc rises from both ends
+    // without overshooting; it stays below the year labels at the top
+    const x1 = m1.x, x2 = m2.x, top = Math.min(y1, y2) - 11, dx = x2 - x1;
+    const apex = Math.max(30, top - Math.min(60, dx * .22));
+    const path = el("path", {class: "arc", "data-t": a.kind === "nova" ? "nova" : "comet", "data-a": ai, d: `M${x1},${y1 - 11} C${x1 + dx * .3},${apex} ${x2 - dx * .3},${apex} ${x2},${y2 - 11}`});
+    const t = el("title"); t.textContent = `${a.label}: ${yr(m1.e.year)} to ${yr(m2.e.year)}`; path.append(t);
+    arcLayer.append(path);
+    arcLayer.append(el("text", {class: "arclabel", "data-a": ai, "data-t": a.kind === "nova" ? "nova" : "comet", x: (x1 + x2) / 2, y: .25 * (y1 + y2 - 22) / 2 + .75 * apex + 13, "text-anchor": "middle"}, `${m2.e.year - m1.e.year - (m1.e.year < 0 && m2.e.year > 0 ? 1 : 0)} yr`));
+  }));
+  // loose ties: a dotted line from a computed return to each record within a year of it
+  ARCS.forEach((a, ai) => a.pts.forEach((p, n) => p.loose.forEach(li => {
+    looseOf[li] = {ai, n};
+    const g = marks[p.i], r = marks[li];
+    if (g.hid || r.hid) return;
+    r.pts.forEach(t => arcLayer.append(el("line", {class: "loose", "data-g": p.i, "data-r": li, "data-t": EVENTS[p.i].type, x1: g.x, y1: g.pts[0].y + 7, x2: r.x, y2: t.y - 11})));
+  })));
+  marks.forEach(m => { if (m.e.computed && m.e.lo != null && !m.hid) {
+    const x1 = xOf(m.e.lo), x2 = m.e.hi == null ? Math.min(W - 4, xOf(m.e.lo) + 160) : xOf(m.e.hi), y = m.pts[0].y;
+    arcLayer.append(el("line", {class: "span" + (m.e.hi == null ? " open" : ""), x1, x2, y1: y, y2: y}));
+  } });
+}
+layOut();
 // The icons and the lines that join them exist only near the span in view: the chart is cut into
 // slices CW wide, which drawChart adds and removes as it scrolls. State that a click can change
 // (the selection, the type filter, the trust level) is applied to a slice when it is made.
-let picked = -1, filter = null, trust = 3;
-const RANK = {confirmed: 0, record: 1, uncertain: 2, story: 3};
-const isBelow = e => !e.computed && RANK[e.grade] > trust;
-const CW = 400, slices = Array.from({length: Math.ceil(W / CW)}, () => []), live = new Map();
-marks.forEach(m => slices[Math.floor(m.x / CW)].push(m));
+const CW = 400, live = new Map();
+let slices = [];
+function slice() {
+  slices = Array.from({length: Math.ceil(W / CW)}, () => []);
+  marks.forEach(m => { if (!m.hid) slices[Math.floor(m.x / CW)].push(m); });
+  live.clear(); evLayer.replaceChildren(); joinLayer.replaceChildren();
+}
+slice();
 const stateOf = m => (filter === m.e.type ? " match" : "") + (isBelow(m.e) ? " below" : "");
 function iconOf(m, p) {
   const ghost = m.e.computed, name = `${yr(m.e.year)}: ${ghost ? m.e.title : full(m.e)}`;
@@ -836,7 +879,7 @@ function drawScrub() {
   s.append(el("line", {class: "tk", x1: x0, x2: x0, y1: base - 4, y2: base + 9}));
   s.append(el("text", {class: "tl", x: x0 - 5, y: base + 19, "text-anchor": "end"}, "BCE"));
   s.append(el("text", {class: "tl", x: x0 + 5, y: base + 19}, "CE"));
-  marks.forEach(m => m.pts.forEach(p => p.li >= 0 && s.append(el("rect", {class: "dot", x: m.x * sk - 1.2, y: 3 + p.li * 4.4, width: 2.4, height: 3.2, fill: `var(--c-${tint(p.li, m.e)})`}))));
+  marks.forEach(m => m.hid || m.pts.forEach(p => p.li >= 0 && s.append(el("rect", {class: "dot", x: m.x * sk - 1.2, y: 3 + p.li * 4.4, width: 2.4, height: 3.2, fill: `var(--c-${tint(p.li, m.e)})`}))));
   winEl = el("g");
   winEl.append(el("rect", {class: "win", y: 1.5, height: base - 1.5}));
   winEl.append(el("line", {class: "winedge", y1: 1, y2: base}), el("line", {class: "winedge", y1: 1, y2: base}));
@@ -900,8 +943,25 @@ scroller.addEventListener("pointerup", endPan);
 scroller.addEventListener("pointercancel", endPan);
 scroller.addEventListener("click", ev => { if (panned) { ev.stopPropagation(); panned = false; } }, true);
 scroller.addEventListener("scroll", placeWin, {passive: true});
-addEventListener("resize", drawScrub);
 drawScrub();
+// Lay the chart out again after the events shown have changed. What the reader was looking at stays in place:
+// the selected event if it is in view, or else the year in the middle.
+let isCompact = false;
+function relayOut() {
+  const left = scroller.scrollLeft, m = marks[picked], keep = m && !m.hid && !isHidden(m.e) && m.x > left && m.x < left + view;
+  const at = keep ? m.x - left : view / 2, year = yearAt(left + at);
+  layOut(); slice(); drawScrub(); heat(picked);
+  chart.querySelectorAll("[data-t]").forEach(n => n.classList.toggle("match", n.dataset.t === filter));
+  scroller.scrollLeft = (keep ? m.x : xOf(year)) - at;
+  isCompact = marks.some(m => m.hid);
+}
+// With nothing hidden before or after a change, the axis stays as it is.
+const refresh = () => { if (isCompact || EVENTS.some(isHidden)) relayOut(); };
+compactBox.addEventListener("change", refresh);
+{
+  let was = view;
+  addEventListener("resize", () => { if (isCompact && scroller.clientWidth !== was) relayOut(); else drawScrub(); was = scroller.clientWidth; });
+}
 
 // Every mark that the chart can draw besides the types and regions, with a short label.
 const glyph = (type, size, cls = "") => `<use class="${cls}" href="#i-${type}" x="${12 - size / 2}" y="${12 - size / 2}" width="${size}" height="${size}"/>`;
@@ -994,6 +1054,13 @@ function recSection(e, list) {
 }
 
 const detail = document.getElementById("detail");
+// The arcs and lines that belong to the selected event stand out.
+function heat(i) {
+  const hot = looseOf[i] ? new Set([looseOf[i].ai]) : arcsOf[i] || new Set();
+  chart.querySelectorAll(".arc, .arclabel").forEach(a => a.classList.toggle("hot", hot.has(+a.dataset.a)));
+  chart.querySelectorAll(".join").forEach(j => j.classList.toggle("hot", +j.dataset.i === i));
+  chart.querySelectorAll(".loose").forEach(l => l.classList.toggle("hot", +l.dataset.g === i || +l.dataset.r === i));
+}
 function select(i, fromChart) {
   const e = EVENTS[i];
   picked = i;
@@ -1004,17 +1071,14 @@ function select(i, fromChart) {
   drawn = null;
   if (!e.computed) { const w = worldMap(e); maps.append(w); drawn = {e, fig: w}; fitWorld(); if (e.lc) { drawn.curve = lightCurve(e); maps.append(drawn.curve); fitCurve(); } }
   if (e.x) recLoad(e.x).then(d => { const list = d[[e.year, e.when, e.title].join("|")]; if (list && maps.isConnected) { const s = recSection(e, list); maps.append(s); } });
+  heat(i);
   const hot = arcsOf[i] || new Set();
-  chart.querySelectorAll(".arc, .arclabel").forEach(a => a.classList.toggle("hot", hot.has(+a.dataset.a)));
-  chart.querySelectorAll(".join").forEach(j => j.classList.toggle("hot", +j.dataset.i === i));
-  chart.querySelectorAll(".loose").forEach(l => l.classList.toggle("hot", +l.dataset.g === i || +l.dataset.r === i));
   const note = text => { const r = document.createElement("div"); r.className = "returns"; r.textContent = text;
     detail.querySelector(".body").insertBefore(r, detail.querySelector(".src")); };
   hot.forEach(ai => { const a = ARCS[ai], n = a.pts.findIndex(p => p.i === i); if (a.kind === "nova") { note(`Eruption ${n + 1} of the ${a.pts.length} known or projected eruptions of ${a.label} between ${yr(EVENTS[a.pts[0].i].year)} and ${yr(EVENTS[a.pts[a.pts.length - 1].i].year)}: ${a.pts[n].date}. The dashed arcs join them; the eruptions of 1217 and 1787 are identifications by Schaefer (2023), the others projections.`); return; }
     if (a.kind !== "comet") return;
     note(`Return ${n + 1} of the ${a.pts.length} returns of ${a.label} between ${yr(EVENTS[a.pts[0].i].year)} and ${yr(EVENTS[a.pts[a.pts.length - 1].i].year)}; perihelion ${a.pts[n].date}. The dashed arcs join them.`); });
   if (looseOf[i]) { const {ai, n} = looseOf[i], a = ARCS[ai];
-    chart.querySelectorAll(".arc, .arclabel").forEach(x => x.classList.toggle("hot", +x.dataset.a === ai));
     note(a.kind === "comet" ? `Possibly ${a.label}: it passed perihelion on ${a.pts[n].date}, by the computed orbit. The dotted line joins this record to that return.`
       : a.kind === "visit" ? `Possibly the previous visit of ${a.label}, computed for ${a.pts[n].date}. The dotted line joins this record to it.`
       : a.kind === "crater" ? `Proposed as the fall that made the crater ${a.label}, dated to ${a.pts[n].date} from the ground. The dotted line joins this record to it.`
@@ -1516,6 +1580,7 @@ function setType(t) {
   fb.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x.dataset.t === (t || "")));
   chart.classList.toggle("focus", !!t);
   chart.querySelectorAll("[data-t]").forEach(n => n.classList.toggle("match", n.dataset.t === t));
+  refresh();
   drawRows();
 }
 // The trust level hides every record graded below it, on the chart and in the register.
@@ -1524,6 +1589,7 @@ function setTrust(level) {
   document.querySelectorAll("#trust button").forEach(b => b.setAttribute("aria-pressed", +b.dataset.g === level));
   chart.querySelectorAll(".ev[data-i]").forEach(g => { const e = EVENTS[+g.dataset.i]; g.classList.toggle("below", isBelow(e)); });
   chart.querySelectorAll(".join").forEach(j => j.classList.toggle("below", RANK[EVENTS[+j.dataset.i].grade] > level));
+  refresh();
   drawRows();
 }
 document.querySelectorAll("#trust button").forEach(b => b.addEventListener("click", () => setTrust(+b.dataset.g)));
