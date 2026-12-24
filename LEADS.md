@@ -703,3 +703,6 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **Comet of 25 December 1885 in Vietnam (finding 224):** no known comet fits. The page of the annals has not been seen.
 - **Great comet in a sheep year in Abu'l-Ghazi's genealogy of the Turks:** perhaps 1595. Not read.
 - **Pillar of fire in the Hebrew list (finding 226):** Kronk's entry for 418 has not been read.
+- **Day of Leverger's meteor of 1846 over Paraguay:** a blog gives 5 July and cites the Gazeta Official of 26 November 1846. Neither that issue nor Leverger's journal has been seen.
+- **Argelander's steps for Nova Ophiuchi 1848:** they would give points for May and June 1848 once two comparison stars (Weisse XVII 3 and XVI 931) have modern magnitudes (AN 28, 33 and 393).
+- **Broom stars of early 1737 and the 11th month of 1743 in Ota Nanpo's list** (https://dl.ndl.go.jp/pid/993339/1/179), and a comet of 6 September 1622 in Nihon saiishi: not compared with the register.

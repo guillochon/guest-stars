@@ -151,8 +151,6 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1612,Mar 30,Scheiner's fifth moon of Jupiter,Europe,Ingolstadt,48.76,11.42,inferred,Mar 30,Christoph Scheiner
 1618,Aug 25,Comet 1618 I,Korea,Seoul,37.57,126.98,region,Aug 28,Korean records
 1618,Aug 25,Comet 1618 I,West Africa,Timbuktu,16.77,-3.01,named,Sep 21-30,al-Sa'di's Tarikh al-Sudan
-1618,Oct 22,Comet at Jiao and Kang,Korea,Seoul,37.57,126.98,region,Oct 22,Korean records
-1618,Oct 22,Comet at Jiao and Kang,China,Beijing,39.91,116.4,region,Nov 14,Chinese records
 1618,Nov 10,White vapor in the east,Europe,Rome,41.89,12.49,region,Nov 10,observers in Europe
 1618,Nov 10,White vapor in the east,Korea,Seoul,37.57,126.98,region,Nov 16,Korean records
 1618,Nov 10,White vapor in the east,India,"Ramgarh, on the road from Dohad to Ujjain",22.9,74.6,inferred,Nov 10,the emperor Jahangir
@@ -560,3 +558,45 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1885,Aug 20,"S Andromedae, supernova in M31",Europe,Leipzig,51.34,12.39,named,Aug 16,"Engelmann, who saw no star"
 1881,Jul,Great comet of 1881 (Tebbutt),China,Shanghai,31.23,121.47,named,"Jul 1",Wei Jianren and Dong Zishan
 1882,Sep,Great September comet of 1882,China,Shanghai,31.23,121.47,named,"Oct 9",Wei Jianren
+1848,Apr 27,Nova Ophiuchi 1848,Europe,Twickenham,51.45,-0.34,named,"May 15, 1866",John Russell Hind
+1866,May 12,"T Coronae Borealis, the Blaze Star",Europe,Rochefort,45.94,-0.96,named,May 13,Courbebaisse
+1866,May 12,"T Coronae Borealis, the Blaze Star",Europe,Greenwich,51.48,0.0,named,May 17,"Carpenter, E. J. Stone and observers with the transit circle"
+1866,May 12,"T Coronae Borealis, the Blaze Star",Europe,Haddenham,51.77,-0.93,named,May 18,W. R. Dawes
+1866,May 12,"T Coronae Borealis, the Blaze Star",Europe,Brussels,50.85,4.35,named,May 19,Ernest Quetelet
+1866,May 12,"T Coronae Borealis, the Blaze Star",Europe,Sydenham,51.43,-0.05,named,May 21,G. F. Chambers
+1866,May 12,"T Coronae Borealis, the Blaze Star",Europe,Altona,53.55,9.94,named,May 23,C. A. F. Peters
+1866,May 12,"T Coronae Borealis, the Blaze Star",Europe,Vienna,48.21,16.37,named,May 23,Edmund Weiss
+1866,May 12,"T Coronae Borealis, the Blaze Star",Americas,"Clinton, New York",43.05,-75.38,named,May 23,C. H. F. Peters
+1866,May 12,"T Coronae Borealis, the Blaze Star",Europe,Göttingen,51.53,9.94,named,May 24,Carl Behrmann
+1876,Nov 24,Nova Cygni 1876,Europe,Vienna,48.21,16.37,named,Dec 1,Edmund Weiss and Johann Holetschek
+1876,Nov 24,Nova Cygni 1876,Europe,Paris,48.85,2.35,named,Dec 2,"Henry, Cornu and Cazin"
+1876,Nov 24,Nova Cygni 1876,Europe,Berlin,52.52,13.4,named,Dec 5,Ernst Becker and H. C. Vogel
+1876,Nov 24,Nova Cygni 1876,Europe,Twickenham,51.45,-0.34,named,Dec 13,John Russell Hind
+1876,Nov 24,Nova Cygni 1876,Europe,Dun Echt,57.16,-2.36,named,"Jan 2, 1877",Ralph Copeland
+1876,Nov 24,Nova Cygni 1876,Europe,Rome,41.89,12.49,named,"Jan 8, 1877",Angelo Secchi
+1876,Nov 24,Nova Cygni 1876,Europe,Sunderland,54.91,-1.38,named,"Jan 8, 1880",T. W. Backhouse
+1892,Feb 1,Nova Aurigae 1892,Europe,Heidelberg,49.41,8.69,named,"Dec 8, 1891",Max Wolf
+1892,Feb 1,Nova Aurigae 1892,Europe,Greenwich,51.48,0.0,named,Feb 1,the Royal Observatory
+1892,Feb 1,Nova Aurigae 1892,Europe,Kiel,54.32,10.14,named,Feb 2,A. Krueger and F. Kroeger
+1892,Feb 1,Nova Aurigae 1892,Europe,Tow Law,54.75,-1.81,named,Feb 3,T. E. Espin
+1892,Feb 1,Nova Aurigae 1892,Europe,Pulkovo,59.77,30.33,named,Feb 6,E. Lindemann and F. Renz
+1892,Feb 1,Nova Aurigae 1892,Europe,Birkdale,53.63,-3.02,named,Feb 6,J. Baxendell the younger
+1892,Feb 1,Nova Aurigae 1892,Europe,Hamburg,53.55,9.97,named,Feb 6,W. Luther
+1892,Feb 1,Nova Aurigae 1892,Americas,Princeton,40.35,-74.65,named,Feb 6,C. A. Young and T. Reed
+1892,Feb 1,Nova Aurigae 1892,Europe,Strasbourg,48.58,7.77,named,Feb 8,Karl Schwarzschild
+1892,Feb 1,Nova Aurigae 1892,Europe,Berlin,52.52,13.4,named,Feb 8,"F. S. Archenhold, L. Arndt and F. Koerber"
+1892,Feb 1,Nova Aurigae 1892,Europe,Gotha,50.95,10.71,named,Feb 9,C. Rohrbach
+1892,Feb 1,Nova Aurigae 1892,Europe,Moscow,55.75,37.62,named,Feb 9,W. Ceraski
+1892,Feb 1,Nova Aurigae 1892,Europe,Bordeaux,44.84,-0.53,named,Feb 10,G. Rayet
+1892,Feb 1,Nova Aurigae 1892,Europe,Warendorf,51.95,7.99,named,Feb 13,J. Plassmann
+1892,Feb 1,Nova Aurigae 1892,Europe,Ballysodare,54.21,-8.51,named,Feb 14,J. E. Gore
+1892,Feb 1,Nova Aurigae 1892,Europe,Breslau,51.11,17.04,named,Feb 14,A. Reichwein
+1892,Feb 1,Nova Aurigae 1892,Europe,Leipzig,51.34,12.39,named,Feb 15,J. Hartmann
+1892,Feb 1,Nova Aurigae 1892,Europe,Potsdam,52.38,13.06,named,Feb 15,G. Müller and P. Kempf
+1892,Feb 1,Nova Aurigae 1892,Europe,Vienna,48.21,16.37,named,Feb 18,J. Holetschek
+1892,Feb 1,Nova Aurigae 1892,Europe,Karlsruhe,49.01,8.4,named,Feb 18,F. Ristenpart
+1892,Feb 1,Nova Aurigae 1892,Europe,Bonn,50.73,7.1,named,Feb 20,F. Deichmüller and F. Küstner
+1892,Feb 1,Nova Aurigae 1892,Europe,Dresden,51.05,13.74,named,Mar 5,B. von Engelhardt
+1892,Feb 1,Nova Aurigae 1892,Europe,Rome,41.89,12.49,named,Mar 5,E. Millosevich and F. Denza
+1892,Feb 1,Nova Aurigae 1892,Americas,"Dorchester, Massachusetts",42.3,-71.07,named,Mar 13,P. S. Yendell
+1892,Feb 1,Nova Aurigae 1892,Europe,Bothkamp,54.2,10.13,named,Sep 6,J. Möller

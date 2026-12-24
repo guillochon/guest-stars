@@ -6186,5 +6186,773 @@
   "text": "二十年十二月丁卯，==彗見于室宿，尾長尺許，色蒼白==。",
   "en": "In the 20th year [of Gojong], 12th month, day dingmao [18 January 1884], ==a broom star was seen in the lunar lodge Shi [in Pegasus]. Its tail was about 1 chi long and bluish white==.",
   "gap": 24
+ },
+ {
+  "year": -49,
+  "when": "Apr-May",
+  "title": "Guest star at Wangliang",
+  "rank": 1,
+  "image": "-49-korea-samguksagi",
+  "w": 95,
+  "h": 900,
+  "box": [
+   [
+    0.189,
+    0.458,
+    0.611,
+    0.503
+   ]
+  ],
+  "who": "Kim Busik",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "short": "Samguk sagi, 1145",
+  "work": "Samguk sagi, chapter 1",
+  "gap": 1194,
+  "lang": "zh",
+  "text": "九年，春三月。==有星孛于王良==。",
+  "en": "In the 9th year [of King Hyeokgeose of Silla], spring, 3rd month [April to May 49 BCE], ==there was a bushy star at Wangliang== [in Cassiopeia].",
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/10",
+  "at": "Korea",
+  "note": "Stephenson compares this entry with the annals of the Hanshu and judges that it was copied from China. It may not be a sighting made in Korea."
+ },
+ {
+  "year": -4,
+  "when": "Apr-May",
+  "title": "Bushy star at Hegu",
+  "rank": 1,
+  "image": "-4-korea-samguksagi",
+  "w": 76,
+  "h": 900,
+  "box": [
+   [
+    0.184,
+    0.639,
+    0.658,
+    0.328
+   ]
+  ],
+  "who": "Kim Busik",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "short": "Samguk sagi, 1145",
+  "work": "Samguk sagi, chapter 1",
+  "gap": 1149,
+  "lang": "zh",
+  "text": "五十四年。春二月己酉，==星孛于河鼓==。",
+  "en": "In the 54th year [of King Hyeokgeose of Silla], spring, 2nd month, day jiyou, ==a star was bushy at Hegu== [Altair and its neighbors].",
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/10",
+  "at": "Korea",
+  "note": "The 2nd month of 4 BCE had no day jiyou. The Hanshu reports the same star on a day jiyou of the 3rd month, which was 24 April. Stephenson therefore judges that this entry was copied from China, with the month one too early."
+ },
+ {
+  "year": 158,
+  "when": "spring",
+  "title": "Bushy star at the Northern Dipper",
+  "rank": 1,
+  "image": "158-korea-samguksagi",
+  "w": 110,
+  "h": 900,
+  "box": [
+   [
+    0.309,
+    0.55,
+    0.618,
+    0.414
+   ]
+  ],
+  "who": "Kim Busik",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "short": "Samguk sagi, 1145",
+  "work": "Samguk sagi, chapter 15",
+  "gap": 987,
+  "lang": "zh",
+  "text": "十三年春二月。==星孛于北斗==。",
+  "en": "In the 13th year [of King Chadae of Goguryeo], spring, 2nd month [March to April 158], ==a star was bushy at the Northern Dipper== [the Big Dipper].",
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/84",
+  "at": "Korea"
+ },
+ {
+  "year": 838,
+  "when": "Nov 11",
+  "title": "Broom star above Antares across the sky",
+  "rank": 3,
+  "image": "838-korea-samguksagi",
+  "w": 76,
+  "h": 900,
+  "box": [
+   [
+    0.105,
+    0.083,
+    0.684,
+    0.648
+   ]
+  ],
+  "who": "Kim Busik",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "short": "Samguk sagi, 1145",
+  "work": "Samguk sagi, chapter 44",
+  "gap": 307,
+  "lang": "zh",
+  "text": "冬。==彗孛見西方。芒角指東==。衆賀曰……",
+  "en": "In winter ==a bushy broom star was seen in the west. Its pointed rays pointed to the east==. The people congratulated him and said: …",
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/223",
+  "at": "Korea",
+  "note": "The entry is from the life of the general Kim Yang, who was then at war for the throne of Silla. The next column gives the words of the people: the star sweeps away the old and spreads the new, a good sign for avenging a wrong and wiping out a shame. The entry gives no day."
+ },
+ {
+  "year": 1123,
+  "when": "Aug 11",
+  "title": "Bushy star at the Northern Dipper",
+  "rank": 1,
+  "image": "1123-korea-goryeosa",
+  "w": 132,
+  "h": 900,
+  "box": [
+   [
+    0.167,
+    0.478,
+    0.318,
+    0.253
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "short": "Goryeosa, finished 1451",
+  "work": "Goryeosa, chapter 47",
+  "gap": 328,
+  "lang": "zh",
+  "text": "仁宗元年二月壬寅，西京留守奏老人星見。六月戊申，太白晝見。七月壬戌亦如之。己巳，==有星孛于北斗==。",
+  "en": "In the 1st year of King Injong, 2nd month, day renyin, the governor of the Western Capital reported that the Old Man Star [Canopus] was seen. In the 6th month, day wushen, Venus was seen by day. In the 7th month, day renxu, it was the same. On day jisi [11 August 1123] ==there was a bushy star at the Northern Dipper== [the Big Dipper].",
+  "url": "https://dl.ndl.go.jp/pid/991069/1/14",
+  "at": "Korea"
+ },
+ {
+  "year": 1444,
+  "when": "Aug 6",
+  "title": "Broom star at the east wall of Taiwei",
+  "rank": 2,
+  "image": "1444-korea-sillok",
+  "w": 108,
+  "h": 900,
+  "box": [
+   [
+    0.241,
+    0.294,
+    0.741,
+    0.237
+   ]
+  ],
+  "who": "Historians of the Korean court",
+  "how": "Compiled by 1454 from the daily drafts of the court historians.",
+  "print": "A copy that was kept in the royal archives. Kyujanggak Institute for Korean Studies, Seoul National University.",
+  "work": "Sejong sillok (Veritable Records of King Sejong), 26th year, 7th month",
+  "short": "Sejong sillok, 1454",
+  "gap": 10,
+  "lang": "zh",
+  "text": "丙子，==慧星見==。",
+  "en": "On day bingzi [12 August 1444] ==a broom star was seen==.",
+  "url": "https://kyudb.snu.ac.kr/pf01/rendererImg.do?item_cd=JWS&book_cd=GK12722_00&vol_no=0096&page_no=012a",
+  "at": "Korea",
+  "note": "This copy writes the character 慧 (wise) for 彗 (broom), a common slip. The entry says no more about the star."
+ },
+ {
+  "year": 1457,
+  "when": "Oct 26",
+  "title": "Broom star at Jiao",
+  "rank": 2,
+  "image": "1457-korea-sillok",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.0,
+    0.52,
+    0.805,
+    0.216
+   ]
+  ],
+  "who": "Historians of the Korean court",
+  "how": "Compiled by 1471 from the daily drafts of the court historians.",
+  "print": "A copy that was kept in the royal archives. Kyujanggak Institute for Korean Studies, Seoul National University.",
+  "work": "Sejo sillok (Veritable Records of King Sejo), 3rd year, 10th month",
+  "short": "Sejo sillok, 1471",
+  "gap": 14,
+  "at": "Seoul",
+  "lang": "zh",
+  "text": "庚子，==彗星見==。",
+  "en": "On day gengzi [27 October 1457] ==a broom star was seen==.",
+  "url": "https://kyudb.snu.ac.kr/pf01/rendererImg.do?item_cd=JWS&book_cd=GK12725_00&vol_no=0009&page_no=016b",
+  "note": "The entry says no more about the star."
+ },
+ {
+  "year": 1506,
+  "when": "Jul 31",
+  "title": "Star outside the west wall of Ziwei",
+  "rank": 2,
+  "image": "1506-korea-sillok",
+  "w": 61,
+  "h": 900,
+  "box": [
+   [
+    0.59,
+    0.722,
+    0.41,
+    0.278
+   ],
+   [
+    0.082,
+    0.0,
+    0.492,
+    0.391
+   ]
+  ],
+  "who": "Historians of the Korean court",
+  "how": "Compiled by 1509 from the daily drafts of the court historians.",
+  "print": "A copy that was kept in the royal archives. Kyujanggak Institute for Korean Studies, Seoul National University.",
+  "work": "Yeonsangun ilgi (Diary of Prince Yeonsan), 12th year, 7th month",
+  "short": "Yeonsangun ilgi, 1509",
+  "gap": 3,
+  "lang": "zh",
+  "text": "==彗星見紫薇垣內，長數丈許，尾指東南，向西而沒，經旬乃滅==。",
+  "en": "==A broom star was seen inside the Purple Forbidden Enclosure [the sky around the pole]. It was several zhang long and its tail pointed to the southeast. It set toward the west. After ten days it was gone==.",
+  "url": "https://kyudb.snu.ac.kr/pf01/rendererImg.do?item_cd=JWS&book_cd=GK12728_00&vol_no=0046&page_no=005a",
+  "at": "Korea",
+  "note": "The entry stands under day bingshen of the 7th month, 7 August 1506. One zhang was about 10 degrees on the sky."
+ },
+ {
+  "year": 1576,
+  "when": "Sep",
+  "title": "Broom star",
+  "rank": 1,
+  "image": "1576-korea-sillok",
+  "w": 89,
+  "h": 900,
+  "box": [
+   [
+    0.045,
+    0.529,
+    0.854,
+    0.269
+   ]
+  ],
+  "who": "Historians of the Korean court",
+  "how": "Compiled by 1616 from the daily drafts of the court historians.",
+  "print": "A copy that was kept in the royal archives. Kyujanggak Institute for Korean Studies, Seoul National University.",
+  "work": "Seonjo sillok (Veritable Records of King Seonjo), 9th year, 8th month",
+  "short": "Seonjo sillok, 1616",
+  "gap": 40,
+  "lang": "zh",
+  "text": "==彗星出==。",
+  "en": "[On day gengwu, 2 September 1576,] ==a broom star came out==.",
+  "url": "https://kyudb.snu.ac.kr/pf01/rendererImg.do?item_cd=JWS&book_cd=GK12732_00&vol_no=0009&page_no=014b",
+  "at": "Korea",
+  "note": "The entry says no more about the star. A reader pasted a slip above it with the words 星變, “change in the stars”."
+ },
+ {
+  "year": 1618,
+  "when": "Aug 25",
+  "title": "Comet 1618 I",
+  "rank": 3,
+  "image": "1618-korea-aug-ilgi",
+  "w": 42,
+  "h": 900,
+  "box": [
+   [
+    0.071,
+    0.187,
+    0.833,
+    0.776
+   ]
+  ],
+  "who": "Historians of the Korean court",
+  "how": "Compiled by 1633 from the daily drafts of the court historians.",
+  "print": "The fair copy, written by hand by 1653. Kyujanggak Institute for Korean Studies, Seoul National University.",
+  "short": "Gwanghaegun ilgi, 1633",
+  "at": "Seoul",
+  "gap": 15,
+  "work": "Gwanghaegun ilgi (Diary of Prince Gwanghae), 10th year, 7th month",
+  "lang": "zh",
+  "text": "==夜五更，彗星出中台星下，尾長一丈餘，色白==。",
+  "en": "==At night, in the fifth watch [before dawn], a broom star came out below the stars of Zhongtai [in Ursa Major]. Its tail was more than one zhang long and its color was white==.",
+  "url": "https://kyudb.snu.ac.kr/pf01/rendererImg.do?item_cd=JWS&book_cd=GK12734_00&vol_no=0031&page_no=022b",
+  "note": "The entry is dated to the 9th day of the 7th month, 28 August 1618. One zhang was about 10 degrees on the sky."
+ },
+ {
+  "year": 1618,
+  "when": "Dec 7",
+  "title": "Blue-white vapor across Shangtai",
+  "rank": 1,
+  "image": "1618-korea-dec-ilgi",
+  "w": 162,
+  "h": 900,
+  "box": [
+   [
+    0.765,
+    0.631,
+    0.222,
+    0.356
+   ],
+   [
+    0.506,
+    0.0,
+    0.235,
+    0.987
+   ],
+   [
+    0.259,
+    0.0,
+    0.235,
+    0.987
+   ],
+   [
+    0.012,
+    0.0,
+    0.222,
+    0.364
+   ]
+  ],
+  "who": "Historians of the Korean court",
+  "how": "Compiled by 1633 from the daily drafts of the court historians.",
+  "print": "The fair copy, written by hand by 1653. Kyujanggak Institute for Korean Studies, Seoul National University.",
+  "short": "Gwanghaegun ilgi, 1633",
+  "at": "Seoul",
+  "gap": 15,
+  "work": "Gwanghaegun ilgi (Diary of Prince Gwanghae), 10th year, 10th month",
+  "lang": "zh",
+  "text": "夜月光明盛，蚩尤旗不得看候。==有蒼白氣，連亘若銀河狀，掩太尊，犯上台，過五諸侯之帝師==。四更，==彗星光芒與蒼白氣相連==，其廣本尺餘，中末則可四五尺許。",
+  "en": "At night the light of the moon was strong, and the Banner of Chiyou could not be observed. ==There was a blue-white vapor that stretched on without a break like the Milky Way. It covered Taizun, trespassed on Shangtai [both in Ursa Major] and passed Dishi in Wuzhuhou [in Gemini]==. In the fourth watch ==the rays of the broom star were joined to the blue-white vapor==. It was more than one chi wide at its root, and four or five chi wide from the middle to the end.",
+  "url": "https://kyudb.snu.ac.kr/pf01/rendererImg.do?item_cd=JWS&book_cd=GK12734_00&vol_no=0032&page_no=052a",
+  "note": "The entry is dated to the 21st day of the 10th month, 7 December 1618. It says that the vapor was joined to the rays of the broom star, so it was probably the tail of the great comet of that winter. The Banner of Chiyou is the name that the diary gives to the other comet of that season, which it reports from November."
+ },
+ {
+  "year": 1665,
+  "when": "Mar 26",
+  "title": "Comet of 1665",
+  "rank": 3,
+  "image": "1665-korea-sjw",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.709,
+    0.909,
+    0.252,
+    0.069
+   ],
+   [
+    0.384,
+    0.02,
+    0.258,
+    0.958
+   ],
+   [
+    0.026,
+    0.02,
+    0.278,
+    0.422
+   ]
+  ],
+  "who": "Secretaries of the Korean king",
+  "work": "Seungjeongwon ilgi (Diary of the Royal Secretariat)",
+  "print": "The manuscript of the diary. Kyujanggak Institute for Korean Studies, Seoul National University.",
+  "how": "The secretaries kept the diary day by day. The early volumes burned in 1744, and they were written again later from other papers.",
+  "short": "Seungjeongwon ilgi, 9 April 1665",
+  "gap": 0,
+  "lang": "zh",
+  "text": "==五更，彗星移在於室宿六度，去極六十五度，尾迹丈餘，指天津宿下，形體與前無異，色白==。",
+  "en": "==In the fifth watch [before dawn] the broom star had moved to the 6th degree of the lunar lodge Shi [in Pegasus], 65 degrees from the pole. The trace of its tail was more than one zhang long and pointed below the stars of Tianjin [in Cygnus]. Its form did not differ from before, and its color was white==.",
+  "url": "https://kyudb.snu.ac.kr/pf01/rendererImg.do?item_cd=SJW&book_cd=GK12788_00&vol_no=0187&page_no=096a",
+  "at": "Korea",
+  "note": "The entry is dated to the 24th day of the 2nd month, 9 April 1665. The diary reports the comet from 5 to 14 April. By our calculation it stood about 67 degrees from the pole on this morning."
+ },
+ {
+  "year": 1689,
+  "when": "Dec",
+  "title": "Comet of 1689",
+  "rank": 2,
+  "image": "1689-korea-sjw",
+  "w": 150,
+  "h": 900,
+  "box": [
+   [
+    0.667,
+    0.464,
+    0.327,
+    0.508
+   ],
+   [
+    0.367,
+    0.0,
+    0.293,
+    0.972
+   ],
+   [
+    0.06,
+    0.0,
+    0.293,
+    0.317
+   ]
+  ],
+  "who": "Secretaries of the Korean king",
+  "work": "Seungjeongwon ilgi (Diary of the Royal Secretariat)",
+  "print": "The manuscript of the diary. Kyujanggak Institute for Korean Studies, Seoul National University.",
+  "how": "The secretaries kept the diary day by day. The early volumes burned in 1744, and they were written again later from other papers.",
+  "short": "Seungjeongwon ilgi, 10 December 1689",
+  "gap": 0,
+  "lang": "zh",
+  "text": "==夜五更罷漏後，白氣一道，自巽方直指軫宿下，長三四丈，廣尺許，似有偏指之尾，而根柢星體，未出天際==，且有淡雲，不得詳候。",
+  "en": "==At night, after the fifth watch had ended, one band of white vapor pointed from the southeast straight to the place below the lunar lodge Zhen [in Corvus]. It was three or four zhang long and about one chi wide. It looked like a tail pointing to one side, but the body of the star at its root had not come out above the horizon==. There were also thin clouds, and it could not be observed in detail.",
+  "url": "https://kyudb.snu.ac.kr/pf01/rendererImg.do?item_cd=SJW&book_cd=GK12788_00&vol_no=0337&page_no=157a",
+  "at": "Korea",
+  "note": "The entry is dated to the 29th day of the 10th month, 10 December 1689."
+ },
+ {
+  "year": 1766,
+  "when": "Apr",
+  "title": "Comet Helfenzrieder",
+  "rank": 2,
+  "image": "1766-korea-sjw",
+  "w": 95,
+  "h": 900,
+  "box": [
+   [
+    0.126,
+    0.203,
+    0.737,
+    0.75
+   ]
+  ],
+  "who": "Secretaries of the Korean king",
+  "work": "Seungjeongwon ilgi (Diary of the Royal Secretariat)",
+  "print": "The manuscript of the diary. Kyujanggak Institute for Korean Studies, Seoul National University.",
+  "how": "The secretaries kept the diary day by day.",
+  "short": "Seungjeongwon ilgi, 9 April 1766",
+  "gap": 0,
+  "lang": "zh",
+  "text": "==有星見於西方胃宿度內，似有尾跡==。",
+  "en": "==A star was seen in the west, within the degrees of the lunar lodge Wei [in Aries]. It seemed to have the trace of a tail==.",
+  "url": "https://kyudb.snu.ac.kr/pf01/rendererImg.do?item_cd=SJW&book_cd=GK12788_00&vol_no=1253&page_no=001a",
+  "at": "Korea",
+  "note": "The entry is dated to the 1st day of the 3rd month, 9 April 1766. The diary reports on the 18th day of the month, 26 April, that the star was gone."
+ },
+ {
+  "year": 1811,
+  "when": "Oct",
+  "title": "Great comet of 1811 (Flaugergues)",
+  "rank": 5,
+  "image": "1811-korea-ilseongnok",
+  "w": 379,
+  "h": 900,
+  "box": [
+   [
+    0.343,
+    0.006,
+    0.116,
+    0.156
+   ],
+   [
+    0.174,
+    0.064,
+    0.116,
+    0.911
+   ],
+   [
+    0.011,
+    0.064,
+    0.116,
+    0.044
+   ]
+  ],
+  "who": "Royal library of the Korean court",
+  "work": "Ilseongnok (Record of Daily Reflection)",
+  "how": "The daily record of the king’s government, compiled at the time from the papers of the court.",
+  "print": "The manuscript of the record. Kyujanggak Institute for Korean Studies, Seoul National University.",
+  "gap": 0,
+  "short": "Ilseongnok, 6 October 1811",
+  "lang": "zh",
+  "text": "==彗星見==。==初昏見戌方，尾長三尺許，三更北沈，五更復見丑方==。",
+  "en": "==A broom star was seen. At nightfall it was seen in the west-northwest, with a tail about three chi long. In the third watch [about midnight] it set in the north, and in the fifth watch [before dawn] it was seen again in the north-northeast==.",
+  "url": "https://kyudb.snu.ac.kr/ImageServlet.do?imgFileNm=KYIL003_0295_0033.jpg&path=/data01/stream/ILS/IMG/GK12813_00/GK12813_00_0295/KYIL003_0295_0033.jpg",
+  "at": "Korea",
+  "note": "The entry is dated to the 19th day of the 8th month, 6 October 1811. The two columns to the right report rain, measured with the rain gauge."
+ },
+ {
+  "year": 1821,
+  "when": "Mar",
+  "title": "Comet 1821",
+  "rank": 2,
+  "image": "1821-korea-ilseongnok",
+  "w": 259,
+  "h": 900,
+  "box": [
+   [
+    0.347,
+    0.0,
+    0.232,
+    0.193
+   ],
+   [
+    0.012,
+    0.069,
+    0.228,
+    0.882
+   ]
+  ],
+  "who": "Royal library of the Korean court",
+  "work": "Ilseongnok (Record of Daily Reflection)",
+  "how": "The daily record of the king’s government, compiled at the time from the papers of the court.",
+  "print": "The manuscript of the record. Kyujanggak Institute for Korean Studies, Seoul National University.",
+  "gap": 0,
+  "short": "Ilseongnok, 24 February 1821",
+  "lang": "zh",
+  "text": "==彗星見==。==昏見室宿度內，尾長尺許，一更西沈==。",
+  "en": "==A broom star was seen. At dusk it was seen within the degrees of the lunar lodge Shi [in Pegasus], with a tail about one chi long. In the first watch [the early evening] it set in the west==.",
+  "url": "https://kyudb.snu.ac.kr/ImageServlet.do?imgFileNm=KYIL003_0442_0097.jpg&path=/data01/stream/ILS/IMG/GK12813_00/GK12813_00_0442/KYIL003_0442_0097.jpg",
+  "at": "Korea",
+  "note": "The entry is dated to the 22nd day of the 1st month, 24 February 1821."
+ },
+ {
+  "year": 1825,
+  "when": "Oct",
+  "title": "Great comet of 1825 (Pons)",
+  "rank": 3,
+  "image": "1825-korea-ilseongnok",
+  "w": 216,
+  "h": 900,
+  "box": [
+   [
+    0.333,
+    0.0,
+    0.264,
+    0.172
+   ],
+   [
+    0.0,
+    0.056,
+    0.245,
+    0.902
+   ]
+  ],
+  "who": "Royal library of the Korean court",
+  "work": "Ilseongnok (Record of Daily Reflection)",
+  "how": "The daily record of the king’s government, compiled at the time from the papers of the court.",
+  "print": "The manuscript of the record. Kyujanggak Institute for Korean Studies, Seoul National University.",
+  "gap": 0,
+  "short": "Ilseongnok, 19 September 1825",
+  "lang": "zh",
+  "text": "==彗星見==。==四更見於畢宿度內，色白，距極八十七度==。",
+  "en": "==A broom star was seen. In the fourth watch [after midnight] it was seen within the degrees of the lunar lodge Bi [in Taurus]. Its color was white, and it stood 87 degrees from the pole==.",
+  "url": "https://kyudb.snu.ac.kr/ImageServlet.do?imgFileNm=KYIL003_0511_0019.jpg&path=/data01/stream/ILS/IMG/GK12813_00/GK12813_00_0511/KYIL003_0511_0019.jpg",
+  "at": "Korea",
+  "note": "The entry is dated to the 8th day of the 8th month, 19 September 1825."
+ },
+ {
+  "year": 1835,
+  "when": "Oct",
+  "title": "Halley's comet",
+  "rank": 5,
+  "image": "1835-korea-ilseongnok",
+  "w": 258,
+  "h": 900,
+  "box": [
+   [
+    0.527,
+    0.0,
+    0.178,
+    0.152
+   ],
+   [
+    0.279,
+    0.056,
+    0.182,
+    0.927
+   ],
+   [
+    0.035,
+    0.056,
+    0.19,
+    0.394
+   ]
+  ],
+  "who": "Royal library of the Korean court",
+  "work": "Ilseongnok (Record of Daily Reflection)",
+  "how": "The daily record of the king’s government, compiled at the time from the papers of the court.",
+  "print": "The manuscript of the record. Kyujanggak Institute for Korean Studies, Seoul National University.",
+  "gap": 0,
+  "short": "Ilseongnok, 13 October 1835",
+  "lang": "zh",
+  "text": "==彗星見==。==初昏見於紫微垣天槍星傍，色白，尾長二尺，距極三十二度，四更西沈==。",
+  "en": "==A broom star was seen. At nightfall it was seen beside the stars of Tianqiang [in Boötes], in the Purple Forbidden Enclosure [the sky around the pole]. Its color was white, its tail was two chi long, and it stood 32 degrees from the pole. In the fourth watch [after midnight] it set in the west==.",
+  "url": "https://kyudb.snu.ac.kr/ImageServlet.do?imgFileNm=KYIL004_0019_0015.jpg&path=/data01/stream/ILS/IMG/GK12814_00/GK12814_00_0019/KYIL004_0019_0015.jpg",
+  "at": "Korea",
+  "note": "The entry is dated to the 22nd day of the 8th month, 13 October 1835."
+ },
+ {
+  "year": 1843,
+  "when": "Feb",
+  "title": "Great March comet of 1843",
+  "rank": 5,
+  "image": "1843-korea-ilseongnok",
+  "w": 323,
+  "h": 900,
+  "box": [
+   [
+    0.628,
+    0.0,
+    0.127,
+    0.294
+   ],
+   [
+    0.424,
+    0.053,
+    0.142,
+    0.934
+   ],
+   [
+    0.226,
+    0.053,
+    0.146,
+    0.934
+   ],
+   [
+    0.04,
+    0.053,
+    0.149,
+    0.491
+   ]
+  ],
+  "who": "Royal library of the Korean court",
+  "work": "Ilseongnok (Record of Daily Reflection)",
+  "how": "The daily record of the king’s government, compiled at the time from the papers of the court.",
+  "print": "The manuscript of the record. Kyujanggak Institute for Korean Studies, Seoul National University.",
+  "gap": 0,
+  "short": "Ilseongnok, 21 March 1843",
+  "lang": "zh",
+  "text": "==白氣見於西方==。==初昏起自昴宿度內天苑第五星傍，直指參宿下天廁星上，長可六七丈，廣尺餘，狀如彗星之尾，距極一百二度，三更後西沈==。",
+  "en": "==A white vapor was seen in the west. At nightfall it rose from beside the fifth star of Tianyuan [in Eridanus], within the degrees of the lunar lodge Mao, and pointed straight to the place above the star Tiance [in Lepus], below the lunar lodge Shen [Orion]. It was some six or seven zhang long and more than one chi wide. It looked like the tail of a broom star. It stood 102 degrees from the pole, and after the third watch [about midnight] it set in the west==.",
+  "url": "https://kyudb.snu.ac.kr/ImageServlet.do?imgFileNm=KYIL004_0116_0071.jpg&path=/data01/stream/ILS/IMG/GK12814_00/GK12814_00_0116/KYIL004_0116_0071.jpg",
+  "at": "Korea",
+  "note": "The entry is dated to the 21st day of the 2nd month, 21 March 1843. By our calculation the head of the comet was about 99 degrees from the pole that evening."
+ },
+ {
+  "year": 1853,
+  "when": "Aug",
+  "title": "Comet 1853 III",
+  "rank": 5,
+  "image": "1853-korea-ilseongnok",
+  "w": 255,
+  "h": 900,
+  "box": [
+   [
+    0.514,
+    0.0,
+    0.169,
+    0.142
+   ],
+   [
+    0.267,
+    0.051,
+    0.18,
+    0.922
+   ],
+   [
+    0.012,
+    0.051,
+    0.184,
+    0.243
+   ]
+  ],
+  "who": "Royal library of the Korean court",
+  "work": "Ilseongnok (Record of Daily Reflection)",
+  "how": "The daily record of the king’s government, compiled at the time from the papers of the court.",
+  "print": "The manuscript of the record. Kyujanggak Institute for Korean Studies, Seoul National University.",
+  "gap": 0,
+  "short": "Ilseongnok, 23 August 1853",
+  "lang": "zh",
+  "text": "==彗星見==。==初昏見翼宿度內，尾長尺許，色蒼白，距極六十七度，一更西沈==。",
+  "en": "==A broom star was seen. At nightfall it was seen within the degrees of the lunar lodge Yi [in Crater], with a tail about one chi long. Its color was blue-white, and it stood 67 degrees from the pole. In the first watch [the early evening] it set in the west==.",
+  "url": "https://kyudb.snu.ac.kr/ImageServlet.do?imgFileNm=KYIL005_0065_0089.jpg&path=/data01/stream/ILS/IMG/GK12815_00/GK12815_00_0065/KYIL005_0065_0089.jpg",
+  "at": "Korea",
+  "note": "The entry is dated to the 19th day of the 7th month, 23 August 1853. The lunar lodge gives only the position from west to east. The distance from the pole places the comet in Leo, north of Crater, and by our calculation it was about 64 degrees from the pole that evening."
+ },
+ {
+  "year": 1862,
+  "when": "Aug",
+  "title": "Comet Swift-Tuttle",
+  "rank": 12,
+  "image": "1862-korea-ilseongnok",
+  "w": 256,
+  "h": 900,
+  "box": [
+   [
+    0.559,
+    0.0,
+    0.16,
+    0.142
+   ],
+   [
+    0.312,
+    0.051,
+    0.176,
+    0.943
+   ],
+   [
+    0.059,
+    0.051,
+    0.191,
+    0.943
+   ]
+  ],
+  "who": "Royal library of the Korean court",
+  "work": "Ilseongnok (Record of Daily Reflection)",
+  "how": "The daily record of the king’s government, compiled at the time from the papers of the court.",
+  "print": "The manuscript of the record. Kyujanggak Institute for Korean Studies, Seoul National University.",
+  "gap": 0,
+  "short": "Ilseongnok, 19 August 1862",
+  "at": "Seoul",
+  "lang": "zh",
+  "text": "==彗星見==。==初昏彗星見於紫微垣內後宮星傍，距極十度强，尾長尺許，色蒼白==，五更以後雲氣所蔽，不得看候。",
+  "en": "==A broom star was seen. At nightfall the broom star was seen beside the star Hougong [in Ursa Minor], in the Purple Forbidden Enclosure [the sky around the pole]. It stood a little more than 10 degrees from the pole, its tail was about one chi long, and its color was blue-white==. After the fifth watch it was covered by clouds and could not be observed.",
+  "url": "https://kyudb.snu.ac.kr/ImageServlet.do?imgFileNm=KYIL005_0201_0081.jpg&path=/data01/stream/ILS/IMG/GK12815_00/GK12815_00_0201/KYIL005_0201_0081.jpg",
+  "note": "The entry is dated to the 24th day of the 7th month, 19 August 1862."
+ },
+ {
+  "year": 1863,
+  "when": "Nov",
+  "title": "Comet 1863 IV",
+  "rank": 2,
+  "image": "1863-korea-ilseongnok",
+  "w": 311,
+  "h": 900,
+  "box": [
+   [
+    0.206,
+    0.006,
+    0.138,
+    0.142
+   ],
+   [
+    0.013,
+    0.053,
+    0.148,
+    0.913
+   ]
+  ],
+  "who": "Royal library of the Korean court",
+  "work": "Ilseongnok (Record of Daily Reflection)",
+  "how": "The daily record of the king’s government, compiled at the time from the papers of the court.",
+  "print": "The manuscript of the record. Kyujanggak Institute for Korean Studies, Seoul National University.",
+  "gap": 0,
+  "short": "Ilseongnok, 22 November 1863",
+  "lang": "zh",
+  "text": "==彗星見==。==開東見於右攝提第三星傍，尾長四五寸，色蒼白==。",
+  "en": "==A broom star was seen. At daybreak it was seen beside the third star of Right Sheti [in Boötes]. Its tail was four or five cun long and its color was blue-white==.",
+  "url": "https://kyudb.snu.ac.kr/ImageServlet.do?imgFileNm=KYIL005_0218_0053.jpg&path=/data01/stream/ILS/IMG/GK12815_00/GK12815_00_0218/KYIL005_0218_0053.jpg",
+  "at": "Korea",
+  "note": "The entry is dated to the 12th day of the 10th month, 22 November 1863. By our calculation Tempel’s comet stood near these stars that morning. The columns to the right report that Venus was seen by day."
  }
 ]

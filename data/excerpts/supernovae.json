@@ -2703,5 +2703,127 @@
   "gap": 28,
   "at": "Cambridge, Massachusetts",
   "note": "The first column gives the day and the telescope: 3543 is 15 December 1895, 3544 is 16 December and 3546 is 18 December; c is the 11-inch and i the 8-inch Draper telescope. A magnitude in italics (12.1, 12.3 and 12.4) means that the star was not visible and was fainter than that. F stands for Williamina Fleming, who found the star, and A for Mary Applegate Beach."
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 25,
+  "image": "1572-korea-yulgok",
+  "w": 171,
+  "h": 900,
+  "box": [
+   [
+    0.351,
+    0.794,
+    0.292,
+    0.203
+   ],
+   [
+    0.006,
+    0.004,
+    0.298,
+    0.398
+   ]
+  ],
+  "who": "Yi I (Yulgok), scholar and official",
+  "how": "From Yi I’s diary of the Korean court, which covers the years 1565 to 1581.",
+  "gap": 9,
+  "at": "Seoul",
+  "work": "Yulgok seonsaeng jeonseo (Collected works of Yi I), chapter 29",
+  "short": "Yi I, court diary, 1572",
+  "print": "An old Korean printing. National Library of Korea, by way of Wikimedia Commons.",
+  "lang": "zh",
+  "text": "○十月。大司諫許曄請設鄕約。上以爲迂闊駭俗。不聽。○==客星現於策星之側。大於金星==。",
+  "en": "10th month [6 November to 4 December 1572]. The censor-general Heo Yeop asked that village compacts be set up. The king thought that this was impractical and would shock people, and he did not agree. ==A guest star appeared beside the star Ce [in Cassiopeia]. It was larger than Venus==.",
+  "url": "https://commons.wikimedia.org/wiki/File:CNTS-00047979042_25_%E6%A0%97%E8%B0%B7%E5%85%88%E7%94%9F%E5%85%A8%E6%9B%B8._1-38-_%E6%9D%8E%E7%8F%A5_%E8%91%97.pdf",
+  "note": "The entry gives the month but no day. Another version of the diary, the Seokdam ilgi, says “as large as Venus”. The page is number 16 of the file at the link."
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 26,
+  "image": "1572-korea-seokdam",
+  "w": 129,
+  "h": 900,
+  "box": [
+   [
+    0.093,
+    0.08,
+    0.357,
+    0.644
+   ]
+  ],
+  "who": "Yi I (Yulgok), scholar and official",
+  "how": "From Yi I’s diary of the Korean court, which covers the years 1565 to 1581.",
+  "gap": 9,
+  "at": "Seoul",
+  "work": "Seokdam ilgi (Diary of Seokdam), part 1, in the collection Daedong yaseung",
+  "short": "Yi I, Seokdam ilgi, 1572",
+  "print": "Printed in Seoul in 1910. National Diet Library.",
+  "lang": "zh",
+  "text": "○十月。大司諫許曄請設鄕約。上以爲迂濶駭俗。不聽。○==客星見於策星之側。大如金星==。",
+  "en": "10th month [6 November to 4 December 1572]. The censor-general Heo Yeop asked that village compacts be set up. The king thought that this was impractical and would shock people, and he did not agree. ==A guest star was seen beside the star Ce [in Cassiopeia]. It was as large as Venus==.",
+  "url": "https://dl.ndl.go.jp/pid/987715/1/222",
+  "note": "This is the same entry in another version of the diary. One character differs from the version in Yi I’s collected works, which says “larger than Venus”. The picture leaves out the words between the two columns."
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 27,
+  "image": "1572-korea-seonjo",
+  "w": 129,
+  "h": 900,
+  "box": [
+   [
+    0.566,
+    0.533,
+    0.419,
+    0.36
+   ]
+  ],
+  "who": "King Seonjo of Korea, quoted by Yi I",
+  "how": "From an edict in which the king asked for advice. Yi I quotes it at the head of the memorial with which he answered in 1574.",
+  "gap": 1,
+  "at": "Seoul",
+  "work": "Yulgok seonsaeng jeonseo (Collected works of Yi I), chapter 5, the Ten-thousand-word memorial",
+  "short": "King Seonjo, edict of early 1574",
+  "print": "An old Korean printing. National Library of Korea, by way of Wikimedia Commons.",
+  "lang": "zh",
+  "text": "寸效未著。衆怪沓臻。==妖星經歲而不滅==。太白當晝而肆曜。雷發非時。地震不一。",
+  "en": "Not the least result has shown, and strange things come one upon another. ==The ominous star has not gone out for over a year==. Venus blazes in full day. Thunder comes out of season, and the earth has quaked more than once.",
+  "url": "https://commons.wikimedia.org/wiki/File:CNTS-00047979042_4_%E6%A0%97%E8%B0%B7%E5%85%88%E7%94%9F%E5%85%A8%E6%9B%B8._1-38-_%E6%9D%8E%E7%8F%A5_%E8%91%97.pdf",
+  "note": "The edict does not say where the star stood. The page is number 23 of the file at the link."
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 28,
+  "image": "1572-korea-donggang",
+  "w": 145,
+  "h": 900,
+  "box": [
+   [
+    0.531,
+    0.576,
+    0.469,
+    0.367
+   ]
+  ],
+  "who": "Kim U-ong, official of the Office of Special Advisors",
+  "how": "From a memorial to the king that Kim U-ong and other officials handed in at the end of 1573.",
+  "gap": 1,
+  "at": "Seoul",
+  "work": "Donggang seonsaeng munjip (Collected works of Kim U-ong), chapter 7",
+  "short": "Kim U-ong, end of 1573",
+  "print": "An old Korean printing. National Library of Korea, by way of Wikimedia Commons.",
+  "lang": "zh",
+  "text": "方今臣等上察天象。則==客星示異。經歲不滅==。太白晝見。白虹貫日。其他危亂之象。不一而足。",
+  "en": "Now we look up at the signs in the sky: ==a guest star shows a strange sign and has not gone out for over a year==. Venus is seen by day, and a white rainbow has pierced the Sun. The other signs of danger and disorder are more than one can count.",
+  "url": "https://commons.wikimedia.org/wiki/File:CNTS-00047971091_3_%E6%9D%B1%E5%B2%A1%E5%85%88%E7%94%9F%E6%96%87%E9%9B%86._1-10-_%E9%87%91%E5%AE%87%EC%98%B9_%E8%91%97.pdf",
+  "note": "The memorial is dated to the 12th month of the year guiyou, 24 December 1573 to 22 January 1574. The page is number 22 of the file at the link."
  }
 ]
