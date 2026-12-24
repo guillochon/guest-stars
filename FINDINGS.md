@@ -1773,6 +1773,41 @@ the first Persian identification is not ours. Iranian journals were not searched
 - **925.** Eutychius gives sunset on Wednesday, 5 Rabi' II of AH 313, which is 29 June. Cook's 1 July was a Friday.
 - **1618.** Arakel's month Nawasard of 1068 ran from 28 October to 26 November 1618 in the old Armenian year of 365 days. That fits the comets of November; the translator's note puts it in August and September. Code: `research/calendar_checks.py`.
 
+### 223. The bright star over Vietnam in spring 1651 was written down as a broom star
+
+*Strong for the word. Added 2026-12-24.*
+
+- The woodblock print of the Toan thu (book 18, leaf 41, read on the page image) has 彗星, "broom star". The modern text on Wikisource has 著, "conspicuous", which led us to propose Venus (question 141). Ho Peng Yoke (1964) already read a comet.
+- Venus did stand in the east before dawn, so a mistake by the observers cannot be excluded.
+
+### 224. Day names in the Vietnamese annals fix the dates of nine comet records
+
+*Strong for the days, fair for what follows from them. Added 2026-12-24.*
+
+- **1884.** The Dai Nam thuc luc puts a dim comet below the lunar mansion Bi in the southwest on 25 January. Comet Pons-Brooks stood there that evening. Okazaki's list of 2023 does not have this record.
+- **1701.** The day jiayin, given without a month, is 31 October: the comet of 1701 then stood between Yi and Zhen, as the annals say.
+- **1723.** The comet crossed the mansion Nü between 16 and 25 October, the two days of the record.
+- **1882-83.** The comet stood 8 degrees from Sirius on 3 February 1883. The end of the record is therefore 29 January to 7 February, not 9 to 18 January as in Okazaki.
+- **1885.** The comet of 25 December was not Barnard's, as Okazaki has it, nor Fabry's or Brooks's: none stood in the southeast before dawn. Venus was 46 degrees from the Sun, as the same entry says, so the day is right.
+- **1681.** The broom star at Zhen on 18 April was not the great comet of 1680, which was then near the border of Perseus and Auriga.
+- **1680-81.** The entry for the great comet has lost its month: the comet was in the west on 4 January 1681, not on 5 November 1680.
+- The texts were read in transcription, not on the page. No search in the literature was made for each day. Code: `research/vietnam_comets.py`.
+
+### 225. The star that pierced the Moon in July 1580 was Saturn
+
+*Strong. Added 2026-12-24.*
+
+- A chronicle of the Tsugaru domain reports a star piercing the Moon on 26 July 1580, "not seen in this land". The Moon's center passed 0.08 degrees from Saturn at Kyoto at about 8:40 p.m., and 0.11 degrees at Hirosaki. The Moon's radius was 0.28 degrees.
+- For three guest stars at the Moon the nearest planet was off: Mars in 154 (a week earlier), Jupiter in 299 (3 degrees, on 15 October) and Jupiter in 642 (4 degrees, two evenings earlier). None is solved. Code: `research/moon_meetings.py`.
+
+### 226. A pillar of fire in a Hebrew list may be the comet of 418
+
+*A possibility. Added 2026-12-24.*
+
+- A list of the heads of the Babylonian academies (Neubauer 1895, p. 246) reports that "the dragon swallowed the Sun" and stars were seen by day under Seleucid 730, and a pillar of fire for thirty days under 735. The eclipse of 19 July 418 covered 96% of the Sun's diameter at Sura. Western writers join the comet of 418 to the same eclipse, and Italian annals also give it 30 days.
+- **Against it:** the list puts five years between the two, its years are out of order there, and another version puts the pillar in the 4th century.
+- We found nobody who makes the link, but Kronk's entry for 418 has not been read. Do not call it new.
+
 ## Tests over many records
 
 | No. | Question | Result | Code |
@@ -1806,7 +1841,7 @@ the first Persian identification is not ours. Iranian journals were not searched
 | 130 | Do the printed Japanese diaries and chronicles hold a guest star that the lists lack, or Tycho's supernova? | *No nova.* We searched 725 digitized volumes for "guest star": 433 of diaries, chronicles and histories, and 292 of the Gunsho ruiju collections, and three histories for "strange" and "large" stars as well. Every datable one was in the register, is a planet (no. 128), or is of 1689, with no place or size. The story of 1073 (no. 129) is the one exception. For 1572 we searched the Tamon-in diary, which has entries for every month to the end of the year, for "star" too: it has none in the last four months. The scanned text has errors, so a line could be missed. | not kept |
 | 135 | Was the Korean guest star that trespassed on the Moon on 3 May 1356 a planet? | *Not on that date.* No planet stood within 10° of the Moon that evening, so it stayed a nova candidate until no. 179. But Venus and Mercury were 4° to 5° from the Moon the evening before, and Saturn 4° to 5° the day after, so a slip of one day in the date would make it a planet. The Goryeosa has such slips (no. 66). Not searched. | `research/guest_moon_1356.py` |
 | 136 | Do Norwegian newspapers and books of 1650-1900 report a nova that the lists lack? | *Null.* We searched the scanned text of the Norwegian National Library for "new star" in five spellings and "unknown star": 1,181 items, 875 passages, of which we read those that a word filter marked as astronomy. All were known stars, U Orionis of 1885, the false second star of September 1886 in the Andromeda Nebula, or figures of speech. A book of 1895 has a star seen by the French at Peking in "1780"; that is a misprint for 1690 and led to no. 132. Poor scans could hide more. Not searched for earlier studies. | not kept |
-| 141 | Are other unnamed stars in the register planets? | *Probably two.* Vietnam's bright star of spring 1651 fits Venus at its greatest brightness, and China's red star of 22 May 1621 fits Mars. The star like Venus seen from Krommenie on 30 October 1741, just below Fomalhaut, was no planet: all had set. It stood 2-3° high, so a lamp is possible. Not searched for 1621; nothing in SciX for the others. | `research/reread_records.py` |
+| 141 | Are other unnamed stars in the register planets? | *Probably one.* Vietnam's bright star of spring 1651 fits Venus, but the woodblock print calls it a broom star (finding 223). China's red star of 22 May 1621 fits Mars. The star like Venus seen from Krommenie on 30 October 1741, just below Fomalhaut, was no planet: all had set. It stood 2-3° high, so a lamp is possible. Not searched for 1621; nothing in SciX for the others. | `research/reread_records.py` |
 | 150 | Are East Asian guest stars filed 60 or 120 years off, or copies of a known supernova under another cycle? | *Null.* 116 rows: 15 share a season with another row 60 years away and 13 at 120, against 13.9 by chance, and none shares a star name or day as well. Two loose matches to the eight supernovae against 4.6 expected; both are moving comets. It cannot see a copy whose original is not in the register, like those of no. 137. | `research/slip60.py`, `research/slip_sn.py` |
 | 151 | Are more unnamed bright stars in the records planets? | *Yes, most.* Venus fits the new star over Grenoble (26 February 1614), the star seen by day at Stockholm for two months of 1665, that of the eclipse at Jiaocheng (30 April 1688) and the Ryukyu star of spring 1843; Mars fits the large star over Seoul in August 1467. Venus probably fits the star over Paris in August 1348. Chosen by hand, so no chance rate. | `research/daytime_planets.py` |
 | 163 | Has a known old nova or dwarf nova been overlooked at the places of 15 one-night stars of 1612-1892? | *Null.* Catalogs of variable, X-ray and ultraviolet stars and all odd stars in Gaia: none has a known candidate, and the counts match the surroundings. Firm for the stars of 1877 and 1892 that reached magnitude 4.5 to 6.3, weak for those of ninth magnitude, whose remains may be too faint. | not kept |
@@ -1815,3 +1850,5 @@ the first Persian identification is not ours. Iranian journals were not searched
 | 166 | Do the southern star catalogs of 1603-1900 hold a bright star that is now lost? | *Null.* Published comparisons of de Houtman, Halley and Lacaille with modern catalogs explain nearly every missing star as an error. The colonial newspapers could not be searched. | not kept |
 | 169 | Did Indian writers of the time report Tycho's supernova, or Persian writers of the 11th century that of 1006? | *Null.* Ten histories of Mughal India, the Deccan, Gujarat and Kashmir, and seven of Ghazna and Khurasan, some in poor scans: nothing. | not kept |
 | 170 | Is an old nova at the place of Hevelius's star of 1678 (V529 Orionis) or of the plate star of 1893 in Ophiuchus? | *Null.* An object that Gaia's software calls a cataclysmic star lies 0.8' from Hevelius's place, but it is very red and bright in the infrared, which does not suit one. No spectrum is needed now: the place itself was a mistake (finding 192). | not kept |
+| 171 | Do Japanese local chronicles report the supernovae of 1572 or 1604, or Vietnamese annals any of the five supernovae of 1006-1604? | *Null.* About 1,100 digitized Japanese volumes, by word search. The Toan thu and Kham dinh Viet su for all five; the books of 1572 and 1604 read on the page. | not kept |
+| 172 | Do Armenian and Syriac chronicles report the stars of 1054 or 1181? | *Null.* Ten chronicles, the years read whole in most. Michael the Syrian, who recorded other signs of the sky until 1195, has no star in 1180-83. | not kept |

@@ -124,7 +124,8 @@
    "A document of the same month": "china",
    "It says that a large yellow": "china",
    "By our calculation it rose no higher": "rome",
-   "Stephenson, Clark and Crawford (1977)": "rome"
+   "Stephenson, Clark and Crawford (1977)": "rome",
+   "Elias of Nisibis, who lived": "meso"
   }
  },
  {
@@ -226,7 +227,8 @@
   "summary": "This great comet, with a tail over 100 chi long, was seen from Japan to England in the summer and autumn of 1264.",
   "move": {
    "Grigor of Akner": "meso",
-   "Mkhitar of Ayrivank": "meso"
+   "Mkhitar of Ayrivank": "meso",
+   "Kirakos puts": "meso"
   }
  },
  {
@@ -290,7 +292,9 @@
   "when": "Dec 25",
   "title": "Broom star at Tiantian",
   "summary": "This great comet of the winter of 1471-72 was seen from Korea and Japan to Egypt and Russia, and in China at midday.",
-  "move": {}
+  "move": {
+   "The Myohoji": "japan"
+  }
  },
  {
   "year": 1490,
@@ -349,7 +353,9 @@
    "Two Hungarian texts": "rome",
    "Farkas and Zsoldos": "rome",
    "In Korea the scholar Kim": "korea",
-   "By our calculation the star never set": "meso"
+   "By our calculation the star never set": "meso",
+   "Early in 1574 King": "korea",
+   "Another version of Yi I": "korea"
   }
  },
  {
@@ -360,7 +366,8 @@
   "move": {
    "At Safed in Galilee": "study",
    "Hayakawa et al. (2021) match": "study",
-   "At Leuven": "study"
+   "At Leuven": "study",
+   "A history of Aizu": "japan"
   }
  },
  {
@@ -415,7 +422,8 @@
    "It was found in Europe on": "summary",
    "It was also recorded in China.": "summary",
    "Richard Cocks, head": "japan",
-   "It rose so near the Sun": "japan"
+   "It rose so near the Sun": "japan",
+   "The Vietnamese ministers": "china"
   }
  },
  {
@@ -426,7 +434,9 @@
   "move": {
    "This is Comet 1618 II, which": "summary",
    "Richard Cocks, head": "japan",
-   "By our calculation the Armenian month": "meso"
+   "By our calculation the Armenian month": "meso",
+   "The woodblock print": "china",
+   "Ho Peng Yoke dates": "china"
   }
  },
  {
@@ -448,7 +458,9 @@
   "move": {
    "It was seen in Europe, China,": "summary",
    "By our calculation it had passed": "china",
-   "In Arakan": "china"
+   "In Arakan": "china",
+   "The entry stands under the 10th": "china",
+   "The comet was in the west only": "china"
   }
  },
  {
@@ -537,7 +549,8 @@
   "move": {
    "It was also recorded in China": "china",
    "By our calculation this comet then": "americas",
-   "Meyer and Kronk": "study"
+   "Meyer and Kronk": "study",
+   "The Toan thu gives": "china"
   }
  },
  {
@@ -550,7 +563,8 @@
    "The comet did pass": "china",
    "It was also recorded in China": "china",
    "Tupaia, the navigator": "oceania",
-   "At Newport, Rhode Island": "americas"
+   "At Newport, Rhode Island": "americas",
+   "In the south of Vietnam": "china"
   }
  },
  {
@@ -580,7 +594,8 @@
   "summary": "This comet was seen before dawn in December 1689, low in the southern sky. Most reports are from Asia and Africa.",
   "move": {
    "It was seen in Europe and Japan": "summary",
-   "Dutch church visitors": "china"
+   "Dutch church visitors": "china",
+   "By our calculation the comet's head": "china"
   }
  },
  {
@@ -588,7 +603,11 @@
   "when": "Sep 15",
   "title": "Broom star west of Taiwei",
   "summary": "This comet was seen in China from the middle of September 418. Its tail was more than 10 zhang long and swept the Northern Dipper. Writers in the Roman world also report a comet in that year.",
-  "move": {}
+  "move": {
+   "A Hebrew list": "meso",
+   "By our calculation the first": "meso",
+   "The pillar may": "meso"
+  }
  },
  {
   "year": 1437,
@@ -602,7 +621,10 @@
   "when": "Sep 21",
   "title": "Halley's comet",
   "summary": "Halley's comet was seen from September to November 1607 in China, Korea, Japan, Europe and Mexico.",
-  "move": {}
+  "move": {
+   "A chronicle of the Tsugaru": "japan",
+   "We know of no comet": "japan"
+  }
  },
  {
   "year": 1885,
@@ -658,7 +680,9 @@
   "when": "Jul",
   "title": "Great comet of 1861 (Tebbutt)",
   "summary": "In the summer of 1861 a bright comet with a very long tail stood in the northern sky. It was seen from Europe, East Asia, Siam and Australia.",
-  "move": {}
+  "move": {
+   "On 5 July it was": "china"
+  }
  },
  {
   "year": 1895,
@@ -672,6 +696,18 @@
    "Campbell thought": "americas",
    "In 1923 Arville": "study",
    "J. M. Thome": "study"
+  }
+ },
+ {
+  "year": 1882,
+  "when": "Sep",
+  "title": "Great September comet of 1882",
+  "summary": "A very bright comet with a long tail stood in the morning sky from September 1882 and was seen until the first weeks of 1883. It was seen in Europe, Ethiopia and East Asia.",
+  "move": {
+   "It was red below": "china",
+   "After more than a month": "china",
+   "It moved as far": "china",
+   "By our calculation it stood 8": "china"
   }
  }
 ]

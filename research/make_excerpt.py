@@ -8,12 +8,14 @@ PAGE counts from 0. `cut` prints w and h for the data file. Tall cuts (columns o
 others up to 1,000 pixels wide; the picture is never changed otherwise.
 """
 import json
+import os
 import sys
 from pathlib import Path
 
 from PIL import Image, ImageDraw
 
-OUT = Path(__file__).resolve().parents[1] / "out" / "timeline" / "excerpts"
+# EXCERPT_DIR sends the images to another folder, for work that is not ready for the site
+OUT = Path(os.environ.get("EXCERPT_DIR") or Path(__file__).resolve().parents[1] / "out" / "timeline" / "excerpts")
 
 
 def load(source, page=None):

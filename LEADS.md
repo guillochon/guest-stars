@@ -697,3 +697,9 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **Guest star of 19 August 722 (Shoku Nihongi):** five days in Gedao, in Cassiopeia. No planet can stand there. It is still a fair candidate for a fast nova or a comet without a tail.
 - **SN 1604 in Ethiopia and Turkey:** the chronicle of Susenyos, the Ottoman court calendars and the Fezleke for AH 1013 have not been read.
 - **SN 1604 and the stars of 1592 in Korea:** the diaries Swaemirok, Godae illok and Gyeam illok are on sites that refuse scripts.
+- **Broom star of autumn 1605 in the Tsugaru chronicle:** seven nights in the 8th lunar month. It is probably Halley's comet of 1607 under the wrong year. A second copy of the Eiroku nikki would settle it (https://dl.ndl.go.jp/pid/2532530/1/15).
+- **Broom star of 27 March to 2 April 1664 in the Tsugaru chronicle:** in the southwest. No comet is known then; it may be the great comet of that winter under the wrong month (frame 30 of the same volume).
+- **A star at Jishi in Perseus before the war of 1592 (Yi Jeong-am):** a Korean list of omens says that it did not go out for over a year. It may only be a stock omen. The sentences before it have not been read (https://db.itkc.or.kr/dir/node?dataId=ITKC_MO_0221A_0090_000_0020).
+- **Comet of 25 December 1885 in Vietnam (finding 224):** no known comet fits. The page of the annals has not been seen.
+- **Great comet in a sheep year in Abu'l-Ghazi's genealogy of the Turks:** perhaps 1595. Not read.
+- **Pillar of fire in the Hebrew list (finding 226):** Kronk's entry for 418 has not been read.

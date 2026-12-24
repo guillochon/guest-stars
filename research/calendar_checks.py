@@ -1,4 +1,4 @@
-"""Dates behind four records: the red star of 925, the pillar of light of 1034, the eclipse of 1433 and the comet of 1618.
+"""Dates behind six records: the eclipse of 418, the comet of 947, the red star of 925, the pillar of light of 1034, the eclipse of 1433 and the comet of 1618.
 
 Julian dates before 15 October 1582. The Islamic dates use the tabular calendar, whose months can begin a day earlier or later
 than the month that people saw. Needs pyswisseph (its built-in Moshier ephemeris).
@@ -30,6 +30,10 @@ def phase(jd, target):
 
 
 def main():
+    sura = (44.3, 32.05, 30)
+    _, t, a = swe.sol_eclipse_when_loc(swe.julday(418, 7, 1, 0, swe.JUL_CAL), sura, swe.FLG_MOSEPH)
+    print("eclipse of 418 in Babylonia:", day(t[0] + 44.3 / 360).replace("UT", "local"), f"{a[0]:.0%} of the Sun's diameter covered")
+    print("10 September 947:", day(swe.julday(947, 9, 10, 12, swe.JUL_CAL)), " 20 Safar 336:", day(islamic(336, 2, 20)))
     print("5 Rabi' II 313:", day(islamic(313, 4, 5)), "(the day begins at the sunset before)")
     print("23 Dhu al-Qa'da 425:", day(islamic(425, 11, 23)))
     for m in (1, 9):
