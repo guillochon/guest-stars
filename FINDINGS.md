@@ -1351,6 +1351,75 @@ the first Persian identification is not ours. Iranian journals were not searched
 - **Could be wrong.** The supernova appeared two months after the eclipse, and Mao is the next lodge to its own. That the two were run together is our guess.
 - **Register and code.** 1054 Jul 4; `research/sn1572_persia_mexico.py`.
 
+### 171. An Ottoman historian probably reports Tycho's supernova, and Hammer took it for a comet
+
+*Likely. Added 2026-12-23.*
+
+- Ibrahim Peçevi (born 1574) reports under AH 980 (14 May 1572 to 2 May 1573) a very large and shining star in the north,
+  which the astrologers took for a sign of rain and floods. The passage describes no tail, and we know of no comet in that year.
+- Against it: the heading calls it a tailed star, and Peçevi copied an older source that we have not found. There is no month.
+- Hammer-Purgstall (1835) took it for a comet. Nobody whom we found connects it with the supernova (SciX and two web searches).
+- With no. 142, 154, 156 and 167 this is another literary tradition for the star outside Europe and East Asia.
+
+### 172. Winterthur saw the supernova of 1572 four days before Tycho, and other lay witnesses
+
+*Likely. Added 2026-12-23.*
+
+- The annals of Bernhard Lindauer, pastor at Winterthur, date the star to 7 November (old calendar). Wolf printed the sentence in
+  1865, so the record is not new, but the register lacked it. It reaches us through a copy.
+- New for the register: Haecht at Antwerp, Wedel in Pomerania (color by month), Kronstadt, Holinshed, Kim U-ong in Korea.
+- The court chronicle of Manipur has a "python" that flew in the sky in 1572-73. It may be the star, or the comet of 1577 five years early.
+
+### 173. Transylvania's three great stars of 1604 may be Jupiter, Mars and the supernova
+
+*Possible. Added 2026-12-23.*
+
+- Farkas Bethlen reports three unusual stars as bright as the evening star. The smallest leapt between the other two and then
+  went ahead of them for some days. By our calculation Mars passed between the supernova and Jupiter about 7 to 9 October
+  1604 and then drew away. The third star could also be Saturn. Script: `research/annal_planets.py`.
+- Not found in the literature (one SciX and one web search).
+
+### 174. Two officials wrote of a guest star in Scorpius in 1225, which no list has
+
+*Likely. Added 2026-12-23.*
+
+- Wei Liaoweng puts it in the lodge Wei in the fifth month (8 June to 6 July 1225), and Zhang Zhongshu mentions a guest star too.
+- The Songshi has a guest star in the same lodge on the day *jichou* of the sixth month of 1224. The day *jichou* also
+  falls on 6 July 1225, the last day of the fifth month. So the Songshi may have put one star a year early; by chance a day name fits a
+  given month about half the time.
+- SciX has no paper that names Wei Liaoweng beside a guest star. Work in Chinese was not searched.
+
+### 175. The congratulation of May 1006 survives, and gives the day of the supernova as 1 May
+
+*Strong. Added 2026-12-23.*
+
+- Yang Yi drafted it for the chief minister in the same month. It gives the second of the month, 1 May; the Songshi's day name is 6 May.
+  It also says that the star had grown brighter since, which agrees with the San'a chronicle (no. 153).
+- It repeats the report of the astronomical bureau, so it is not an independent sighting. SciX has no paper on the star that names Yang Yi.
+
+### 176. A private Korean diary supports the guest star of 1592 at Tiancang
+
+*Likely. Added 2026-12-23.*
+
+- It ties the star to the comet of August 1593, so it was not a misplaced note on the supernova of 1572 or 1604, as Hoffmann and Vogt
+  suspect for the Korean guest stars of 1592. It says nothing about the other three. Its writer may have heard of the star at court.
+
+### 177. Baghdad may have seen the aurora of 6 December 1193 that China recorded
+
+*Possible. Added 2026-12-23.*
+
+- Sibt ibn al-Jawzi reports a fire on the eastern horizon all night and a pillar from sky to ground on the eve of 10 Dhu al-Hijja 589. By the
+  tabular calendar that is the evening of 6 December. The Songshi has an aurora on that night and a sunspot from 3 to 12 December.
+- A burning building is possible, and the date can be off by a day.
+
+### 178. The diary of the astrologers of Siam keeps good dates, and so does the chronicle of Manipur
+
+*Strong. Added 2026-12-23.*
+
+- Siam: Saturn behind the Moon on 29 November 1774 and Venus on 20 February 1811, Saturn beside the eclipsed Moon on 14 December 1796: each fits our
+  calculation for the day given. Manipur: the star that went behind the Moon on 13 January 1740 was Saturn, not Jupiter as the editor suggests.
+- Stars by day at Paris (about June 1569) and Moscow (20 June 1604), and the new star over Paris after Easter 1606, fit Venus. Script: `research/annal_planets.py`.
+
 ## Tests over many records
 
 | No. | Question | Result | Code |

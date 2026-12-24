@@ -25,14 +25,14 @@ CUES = {k: re.compile(r"(?<![\w-])(?:" + v + r")(?![\w-])") for k, v in {
     "summary": r"It was first seen in|Its remnant is",
     "china": r"China|Chinese|Songshi|Songshu|Mingshi|Ming shilu|Jinshu|Jinshi|Liaoshi|Yuanshi|Weishu|Suishu|Hanshu|Hou Hanshu|Xin Tangshu|Jiu Tangshu|"
              r"Jiu Wudaishi|Nan Tangshu|Tang huiyao|Qing|Qingshi gao|Wenxian tongkao|Peking|Shanghai|Changsha|Zhangzhou|Vietnam|Vietnamese|Toan thu|"
-             r"Viet su luoc|Dai Nam thuc luc|Manila|Java|Cambodia|Siam",
+             r"Viet su luoc|Dai Nam thuc luc|Manila|Java|Cambodia|Siam|Laos|Mongolia|Makassar",
     "korea": r"Korea|Koreans?|Goryeosa|sillok|Sejong|Silla|Paekche|Samguk sagi|Jeungbo munheon bigo",
     "japan": r"Japan|Japanese|Dai Nihon shiryo|Dainihonshi|Azuma kagami|Kyoto|Nara|Kamakura|Meigetsuki|Nihon shoki|Shoku Nihongi|Ryukyu|Kanda",
     "meso": r"Egypt|Egyptian|Cairo|Iraq|Baghdad|Syria|Syrian|Syriac|Damascus|Yemen|Yemeni|San'a|Persian?|Iranian|Istanbul|Ottoman|Edirne|Mecca|Muslim|Arabic|"
-            r"India|Indian|Kashmir|Kashmiri|Sanskrit|Mughal|Akbar|Akbarnama|Assam|Goa|Jahangir|Iqbalnama-i|Morocco|Moroccan|Armenian?|Timbuktu|Ethiopia|Cape of Good Hope|"
+            r"India|Indian|Manipur|Kashmir|Kashmiri|Sanskrit|Mughal|Akbar|Akbarnama|Assam|Goa|Jahangir|Iqbalnama-i|Morocco|Moroccan|Armenian?|Timbuktu|Ethiopia|Cape of Good Hope|"
             r"Ibn(?: \w+| al-[\w']+)?|[Aa]l-[A-Z][\w']+|Al-Trabulsy|Tarikh|Junabadi|Safed|Matthew of Edessa|Kirakos|Samuel of Ani|Stephen of Taron|Arakel|Bar Hebraeus|Agapius|"
             r"Rawd al-qirtas|Modi|Kapoor|Alfi|Herat|Bombay",
-    "rome": r"Europe|European|Roman?|Rome|Ital(?:y|ian)|German[sy]?|France|French|Frankish|England|English|Anglo-Saxon|Irish|Ireland|Annals of (?:Ulster|Clonmacnoise|Loch Cé|Xanten)|"
+    "rome": r"Europe|European|Transylvania|Pomeranian?|Bohemia|Antwerp|Switzerland|Spanish|Winterthur|Roman?|Rome|Ital(?:y|ian)|German[sy]?|France|French|Frankish|England|English|Anglo-Saxon|Irish|Ireland|Annals of (?:Ulster|Clonmacnoise|Loch Cé|Xanten)|"
             r"Byzantine|Constantinople|Greek|Pingré|Tycho|Kepler|Galileo|Russian|Novgorod|Pskov|Hypatian|Laurentian|Gustyn|Nikon|Moscow|Serbian|Skylitzes|Scylitzes|"
             r"Cedrenus|Zonaras|Glycas|Theophanes|Leo the Deacon|Pachymeres|Gregoras|annals of|Paris|London|Athens|Danzig",
     "americas": r"Mexico|America|American|Nahua|Tecamachalco|Codex|Chimalpahin|Maya|Puebla-Tlaxcala|Quebec|Boston|New England|Cuzco|Lima|Peru|Brazil|Hohokam|Mimbres|Chaco|Peñasco Blanco|"

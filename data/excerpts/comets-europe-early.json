@@ -1,0 +1,865 @@
+[
+ {
+  "year": -426,
+  "when": "Gamelion",
+  "title": "Comet in the north at the winter solstice",
+  "rank": 1,
+  "image": "cee--426-aristotle",
+  "w": 1000,
+  "h": 244,
+  "box": [
+   [
+    0.106,
+    0.421,
+    0.868,
+    0.332
+   ],
+   [
+    0.021,
+    0.631,
+    0.78,
+    0.332
+   ]
+  ],
+  "url": "https://archive.org/details/b24878546/page/n19",
+  "who": "Aristotle",
+  "work": "Meteorologica, book 1, chapter 6",
+  "short": "Aristotle, about 340 BCE",
+  "lang": "el",
+  "how": "Written about 90 years later, for a study of what comets are.",
+  "gap": 90,
+  "text": "Ἐπὶ δ’ ἄρχοντος Ἀθήνῃσιν Εὐκλέους τοῦ Μόλωνος, ἐγένετο ==κομήτης ἀστὴρ πρὸς ἄρκτον, μηνὸς γαμηλιῶνος, περὶ τροπὰς ὄντος τοῦ ἡλίου χειμερινάς==.",
+  "en": "Again in the archonship of Euclees, son of Molon, at Athens there appeared ==a comet in the north in the month Gamelion, the sun being about the winter solstice==.",
+  "print": "Printed in Leipzig in 1871 (Tauchnitz edition).",
+  "by": "E. W. Webster, Meteorologica (Oxford, 1923)",
+  "by_url": "https://archive.org/details/meteorologica00aris/page/n30"
+ },
+ {
+  "year": -372,
+  "when": "winter",
+  "title": "Great comet at the fall of Helice",
+  "rank": 1,
+  "image": "cee--372-aristotle",
+  "w": 1000,
+  "h": 474,
+  "box": [
+   [
+    0.624,
+    0.017,
+    0.266,
+    0.165
+   ],
+   [
+    0.269,
+    0.126,
+    0.713,
+    0.119
+   ],
+   [
+    0.008,
+    0.227,
+    0.971,
+    0.125
+   ],
+   [
+    0.049,
+    0.363,
+    0.074,
+    0.076
+   ],
+   [
+    0.051,
+    0.622,
+    0.833,
+    0.161
+   ]
+  ],
+  "url": "https://archive.org/details/b24878546/page/n20",
+  "who": "Aristotle",
+  "work": "Meteorologica, book 1, chapter 6",
+  "short": "Aristotle, about 340 BCE",
+  "lang": "el",
+  "how": "Aristotle was a boy when this comet was seen, and wrote about 30 years later.",
+  "gap": 30,
+  "text": "Ἐπεὶ καὶ ==ὁ μέγας ἀστὴρ==, περὶ οὗ πρότερον ἐμνήσθημεν, ==ἐφάνη μὲν χειμῶνος ἐν πάγοις καὶ αἰθρίαις ἀφ’ ἑσπέρας, ἐπὶ Ἀρισταίου ἄρχοντος==. Καὶ τῇ μὲν πρώτῃ οὐκ ὤφθη, ὡς προδεδυκὼς τοῦ ἡλίου· τῇ δ’ ὑστεραίᾳ ὤφθη, ὅσον ἐνδέχεται· ἐλάχιστον γὰρ ὑπελείφθη, καὶ εὐθὺς ἔδυ· τὸ δὲ φέγγος ==ἀπέτεινε μέχρι τοῦ τρίτου μέρους τοῦ οὐρανοῦ==, οἷον ἅλμα· διὸ καὶ ἐκλήθη ὁδός. Ἐπανῆλθε δὲ μέχρι τῆς ζώνης τοῦ Ὠρίωνος, καὶ ἐνταῦθα διελύθη.",
+  "en": "For instance ==the great comet== we mentioned before ==appeared to the west in winter in frosty weather when the sky was clear, in the archonship of Asteius==. On the first day it set before the sun and was then not seen. On the next day it was seen, being ever so little behind the sun and immediately setting. But its light ==extended over a third part of the sky== like a leap, so that people called it a ‘path’. This comet receded as far as Orion’s belt and there dissolved.",
+  "print": "Printed in Leipzig in 1871 (Tauchnitz edition).",
+  "note": "This old edition spells the name of the archon Aristaios; the translator reads Asteius.",
+  "by": "E. W. Webster, Meteorologica (Oxford, 1923)",
+  "by_url": "https://archive.org/details/meteorologica00aris/page/n31"
+ },
+ {
+  "year": -341,
+  "when": "",
+  "title": "Comet near the equator for a few days",
+  "rank": 1,
+  "image": "cee--341-aristotle",
+  "w": 1000,
+  "h": 281,
+  "box": [
+   [
+    0.027,
+    0.316,
+    0.973,
+    0.3
+   ]
+  ],
+  "url": "https://archive.org/details/b24878546/page/n23",
+  "who": "Aristotle",
+  "work": "Meteorologica, book 1, chapter 7",
+  "short": "Aristotle, about 340 BCE",
+  "lang": "el",
+  "how": "Aristotle lived when this comet was seen and wrote a few years later.",
+  "gap": 5,
+  "text": "Ἔτι δ’ ἐπὶ ἄρχοντος ἐγένετο Νικομάχου Ἀθήνῃσιν ==ὀλίγας ἡμέρας κομήτης, περὶ τὸν ἰσημερινὸν κύκλον==, οὐκ ἀφ’ ἑσπέρας ποιησάμενος τὴν ἀνατολήν, ἐφ’ ᾧ τὸ περὶ Κόρινθον πνεῦμα γενέσθαι συνέπεσε.",
+  "en": "Again in the archonship of Nicomachus ==a comet appeared for a few days about the equinoctial circle== (this one had not risen in the west), and simultaneously with it there happened the storm at Corinth.",
+  "print": "Printed in Leipzig in 1871 (Tauchnitz edition).",
+  "by": "E. W. Webster, Meteorologica (Oxford, 1923)",
+  "by_url": "https://archive.org/details/meteorologica00aris/page/n34"
+ },
+ {
+  "year": -147,
+  "when": "",
+  "title": "Comet as large as the sun",
+  "rank": 1,
+  "image": "cee--147-seneca",
+  "w": 1000,
+  "h": 137,
+  "box": [
+   [
+    0.361,
+    0.661,
+    0.624,
+    0.294
+   ]
+  ],
+  "url": "https://archive.org/details/lannaeisenecaeo04senegoog/page/n302",
+  "who": "Seneca",
+  "work": "Natural Questions, book 7, chapter 15",
+  "short": "Seneca, about 63",
+  "lang": "la",
+  "how": "Written about 210 years later from older Greek accounts.",
+  "gap": 210,
+  "text": "Post mortem Demetrii Syriae regis, cuius Demetrius et Antiochus liberi fuere, paulo ante Achaicum bellum ==cometes effulsit non minor sole==.",
+  "en": "After the death of Demetrius, king of Syria, whose kingdom was divided by his sons Demetrius and Antiochus, a little before the Achaean War, ==a comet blazed forth not inferior to the sun in size==.",
+  "print": "Printed in Leipzig in 1907, in the edition of Alfred Gercke.",
+  "note": "The text goes on: its disk was at first fiery red and bright enough to dispel the night; then it slowly shrank and went out.",
+  "by": "John Clarke, Physical Science in the Time of Nero (London, 1910)",
+  "by_url": "https://archive.org/details/physicalsciencei00seneiala/page/n347"
+ },
+ {
+  "year": -137,
+  "when": "",
+  "title": "Comet at the start of Attalus's reign",
+  "rank": 1,
+  "image": "cee--137-seneca",
+  "w": 1000,
+  "h": 216,
+  "box": [
+   [
+    0.851,
+    0.028,
+    0.105,
+    0.173
+   ],
+   [
+    0.044,
+    0.213,
+    0.672,
+    0.218
+   ],
+   [
+    0.358,
+    0.396,
+    0.598,
+    0.21
+   ],
+   [
+    0.044,
+    0.577,
+    0.914,
+    0.216
+   ],
+   [
+    0.044,
+    0.766,
+    0.543,
+    0.204
+   ]
+  ],
+  "url": "https://archive.org/details/lannaeisenecaeo04senegoog/page/n303",
+  "who": "Seneca",
+  "work": "Natural Questions, book 7, chapter 15",
+  "short": "Seneca, about 63",
+  "lang": "la",
+  "how": "Written about 200 years later from older Greek accounts.",
+  "gap": 200,
+  "text": "==Attalo regnante initio cometes modicus apparuit==, deinde sustulit se diffuditque et ==usque in aequinoctialem circulum venit, ita ut illam plagam caeli, cui lactea nomen est, in immensum extentus aequaret==.",
+  "en": "==In the reign of Attalus a comet appeared, moderately small in size to begin with.== By and by it mounted up and spread out and ==moved as far as the equator, equalling in the extent of its immense length the whole quarter of the sky which we call the Milky Way==.",
+  "print": "Printed in Leipzig in 1907, in the edition of Alfred Gercke.",
+  "by": "John Clarke, Physical Science in the Time of Nero (London, 1910)",
+  "by_url": "https://archive.org/details/physicalsciencei00seneiala/page/n347"
+ },
+ {
+  "year": -104,
+  "when": "Jul 19",
+  "title": "Comet seen during a solar eclipse",
+  "rank": 1,
+  "image": "cee--104-seneca",
+  "w": 1000,
+  "h": 181,
+  "box": [
+   [
+    0.841,
+    0.261,
+    0.145,
+    0.254
+   ],
+   [
+    0.045,
+    0.48,
+    0.638,
+    0.262
+   ]
+  ],
+  "url": "https://archive.org/details/lannaeisenecaeo04senegoog/page/n307",
+  "who": "Seneca, quoting Posidonius",
+  "work": "Natural Questions, book 7, chapter 20",
+  "short": "Seneca, about 63",
+  "lang": "la",
+  "how": "Seneca wrote about 170 years later, but he quotes Posidonius, a Greek scholar who was alive at the time.",
+  "gap": 170,
+  "text": "Multos cometas non videmus, quia obscurantur radiis solis: ==quo deficiente quondam cometen apparuisse==, quem sol vicinus obtexerat, Posidonius tradit.",
+  "en": "Many comets, too, we cannot see because they are obscured by the sun’s rays. Posidonius, in fact, tells us that ==during an eclipse of the sun a comet once appeared== which the sun’s proximity had hitherto concealed.",
+  "print": "Printed in Leipzig in 1907, in the edition of Alfred Gercke.",
+  "by": "John Clarke, Physical Science in the Time of Nero (London, 1910)",
+  "by_url": "https://archive.org/details/physicalsciencei00seneiala/page/n352"
+ },
+ {
+  "year": -49,
+  "when": "Apr-May",
+  "title": "Comet in the civil war of Caesar and Pompey",
+  "rank": 1,
+  "image": "cee--49-dio",
+  "w": 1000,
+  "h": 237,
+  "box": [
+   [
+    0.226,
+    0.441,
+    0.774,
+    0.321
+   ],
+   [
+    0.023,
+    0.635,
+    0.121,
+    0.313
+   ]
+  ],
+  "url": "https://archive.org/details/diosromanhistory04cassuoft/page/n37",
+  "who": "Cassius Dio",
+  "work": "Roman History, book 41, chapter 14",
+  "short": "Cassius Dio, about 225",
+  "lang": "el",
+  "how": "Written about 270 years later from older Roman histories.",
+  "gap": 270,
+  "text": "λύκοι τε καὶ βύαι πολλοὶ ἐν αὐτῷ τῷ ἄστει ὤφθησαν, καὶ σεισμοὶ συνεχεῖς μετὰ μυκηθμῶν ἐγένοντο, ==πῦρ τε ἀπὸ δυσμῶν πρὸς ἀνατολὰς διῇξε==",
+  "en": "Hence many wolves and owls were seen in the city itself and continual earthquakes with bellowings took place, ==fire darted across from the west to the east==.",
+  "print": "Greek text printed in London in 1916 (Loeb Classical Library).",
+  "by": "Earnest Cary, Dio's Roman History (Loeb Classical Library)",
+  "by_url": "https://archive.org/details/diosromanhistory04cassuoft/page/n38"
+ },
+ {
+  "year": -49,
+  "when": "Apr-May",
+  "title": "Comet in the civil war of Caesar and Pompey",
+  "rank": 2,
+  "image": "cee--49-lucan",
+  "w": 1000,
+  "h": 235,
+  "box": [
+   [
+    0.534,
+    0.502,
+    0.395,
+    0.235
+   ],
+   [
+    0.016,
+    0.759,
+    0.877,
+    0.213
+   ]
+  ],
+  "url": "https://archive.org/details/lucancivilwarboo00lucauoft/page/n59",
+  "who": "Lucan",
+  "work": "The Civil War, book 1, lines 526-529",
+  "short": "Lucan, about 62",
+  "lang": "la",
+  "how": "A poem on the war, written about 110 years later.",
+  "gap": 110,
+  "text": "Ignota obscurae viderunt sidera noctes / Ardentemque polum flammis caeloque volantes / Obliquas per inane faces ==crinemque timendi / Sideris et terris mutantem regna cometen==.",
+  "en": "The darkness of night saw stars before unknown, the sky blazing with fire, lights shooting athwart the void of heaven, and ==the hair of the baleful star, the comet which portends change to monarchs==.",
+  "print": "Latin text printed in London in 1928 (Loeb Classical Library).",
+  "by": "J. D. Duff, Lucan: The Civil War (Loeb Classical Library)",
+  "by_url": "https://archive.org/details/lucancivilwarboo00lucauoft/page/n60"
+ },
+ {
+  "year": -32,
+  "when": "Feb-Mar",
+  "title": "Torch rose over the sea for many days",
+  "rank": 1,
+  "image": "cee--32-dio",
+  "w": 1000,
+  "h": 140,
+  "box": [
+   [
+    0.099,
+    0.064,
+    0.879,
+    0.515
+   ],
+   [
+    0.02,
+    0.368,
+    0.96,
+    0.568
+   ]
+  ],
+  "url": "https://archive.org/details/diosromanhistor05cass/page/n463",
+  "who": "Cassius Dio",
+  "work": "Roman History, book 50, chapter 8",
+  "short": "Cassius Dio, about 225",
+  "lang": "el",
+  "how": "Written about 255 years later from older Roman histories.",
+  "gap": 255,
+  "text": "καὶ ==λαμπὰς ἐπὶ πολλὰς ἡμέρας ὑπὲρ τῆς Ἑλληνικῆς θαλάσσης αἰωρηθεῖσα ἐς τὸν αἰθέρα ἀνέδραμε==.",
+  "en": "and ==for many days a torch would rise over the sea toward Greece and dart up into the sky==.",
+  "print": "Greek text printed in London in 1917 (Loeb Classical Library).",
+  "by": "Earnest Cary, Dio's Roman History (Loeb Classical Library)",
+  "by_url": "https://archive.org/details/diosromanhistor05cass/page/n464"
+ },
+ {
+  "year": -30,
+  "when": "",
+  "title": "Comets after Cleopatra's death",
+  "rank": 1,
+  "image": "cee--30-dio",
+  "w": 1000,
+  "h": 400,
+  "box": [
+   [
+    0.271,
+    0.455,
+    0.709,
+    0.174
+   ],
+   [
+    0.021,
+    0.561,
+    0.176,
+    0.188
+   ]
+  ],
+  "url": "https://archive.org/details/diosromanhistor06cass/page/n59",
+  "who": "Cassius Dio",
+  "work": "Roman History, book 51, chapter 17",
+  "short": "Cassius Dio, about 225",
+  "lang": "el",
+  "how": "Written about 250 years later from older Roman histories.",
+  "gap": 250,
+  "text": "καὶ σαλπίγγων ἐγίγνετο, καί τις δράκων ὑπερμεγέθης ἐξαίφνης σφίσιν ὀφθεὶς ἀμήχανον ὅσον ἐξεσύρισε. ==κἀν τούτῳ καὶ ἀστέρες κομῆται ἑωρῶντο==, καὶ νεκρῶν εἴδωλα ἐφαντάζετο, τά τε ἀγάλματα ἐσκυθρώπασε, καὶ ὁ Ἆπις ὀλοφυρτικόν τι ἐμυκήσατο καὶ κατεδάκρυσε.",
+  "en": "... flutes and trumpets, and a serpent of huge size suddenly appeared to them and uttered an incredibly loud hiss. ==Meanwhile comets were seen== and dead men’s ghosts appeared, the statues frowned, and Apis bellowed a note of lamentation and burst into tears.",
+  "print": "Greek text printed in London in 1917 (Loeb Classical Library).",
+  "note": "The scene is Egypt after its capture by the Romans.",
+  "by": "Earnest Cary, Dio's Roman History (Loeb Classical Library)",
+  "by_url": "https://archive.org/details/diosromanhistor06cass/page/n60"
+ },
+ {
+  "year": 9,
+  "when": "",
+  "title": "Many comets after the Varus disaster",
+  "rank": 1,
+  "image": "cee-9-dio",
+  "w": 1000,
+  "h": 185,
+  "box": [
+   [
+    0.414,
+    0.317,
+    0.562,
+    0.385
+   ],
+   [
+    0.059,
+    0.499,
+    0.268,
+    0.446
+   ]
+  ],
+  "url": "https://archive.org/details/diosromanhistory0007earn_e1y4/page/n61",
+  "who": "Cassius Dio",
+  "work": "Roman History, book 56, chapter 24",
+  "short": "Cassius Dio, about 225",
+  "lang": "el",
+  "how": "Written about 215 years later from older Roman histories.",
+  "gap": 215,
+  "text": "καὶ ὁ οὐρανὸς πολλαχῇ φλέγεσθαι ἐῴκει, ==ἀστέρες τε κομῆται συχνοὶ ἅμα κατεφαίνοντο==",
+  "en": "the sky in many places seemed ablaze and ==numerous comets appeared at one and the same time==",
+  "print": "Greek text printed in London in 1924 (Loeb Classical Library).",
+  "by": "Earnest Cary, Dio's Roman History (Loeb Classical Library)",
+  "by_url": "https://archive.org/details/diosromanhistory0007earn_e1y4/page/n62"
+ },
+ {
+  "year": 13,
+  "when": "Nov-Dec",
+  "title": "Blood-red comets before Augustus died",
+  "rank": 1,
+  "image": "cee-13-dio",
+  "w": 1000,
+  "h": 217,
+  "box": [
+   [
+    0.019,
+    0.686,
+    0.963,
+    0.278
+   ]
+  ],
+  "url": "https://archive.org/details/diosromanhistory0007earn_e1y4/page/n75",
+  "who": "Cassius Dio",
+  "work": "Roman History, book 56, chapter 29",
+  "short": "Cassius Dio, about 225",
+  "lang": "el",
+  "how": "Written about 210 years later from older Roman histories.",
+  "gap": 210,
+  "text": "ὅ τε γὰρ ἥλιος ἅπας ἐξέλιπε, καὶ τοῦ οὐρανοῦ τὸ πολὺ καίεσθαι ἔδοξε, ξύλα τε διάπυρα ἀπ’ αὐτοῦ πίπτοντα ἐφαντάσθη, ==καὶ ἀστέρες κομῆται καὶ αἱματώδεις ὤφθησαν==.",
+  "en": "Thus, the sun suffered a total eclipse and most of the sky seemed to be on fire; glowing embers appeared to be falling from it ==and blood-red comets were seen==.",
+  "print": "Greek text printed in London in 1924 (Loeb Classical Library).",
+  "by": "Earnest Cary, Dio's Roman History (Loeb Classical Library)",
+  "by_url": "https://archive.org/details/diosromanhistory0007earn_e1y4/page/n76"
+ },
+ {
+  "year": 54,
+  "when": "",
+  "title": "Comet before Claudius died",
+  "rank": 1,
+  "image": "cee-54-seneca",
+  "w": 1000,
+  "h": 143,
+  "box": [
+   [
+    0.261,
+    0.33,
+    0.726,
+    0.334
+   ],
+   [
+    0.013,
+    0.615,
+    0.709,
+    0.344
+   ]
+  ],
+  "url": "https://archive.org/details/lannaeisenecaeo04senegoog/page/n308",
+  "who": "Seneca",
+  "work": "Natural Questions, book 7, chapter 21",
+  "short": "Seneca, about 63",
+  "lang": "la",
+  "how": "Seneca saw the comet himself and wrote within ten years.",
+  "gap": 9,
+  "text": "in diversum illi Claudiano circumactus. ==Ille enim a septentrione in verticem surgens orientem petiit semper obscurior==",
+  "en": "... revolving in the opposite direction to the former one in Claudius’ time. ==That one rising from the north up toward the zenith made for the east, always growing dimmer.==",
+  "print": "Printed in Leipzig in 1907, in the edition of Alfred Gercke.",
+  "by": "John Clarke, Physical Science in the Time of Nero (London, 1910)",
+  "by_url": "https://archive.org/details/physicalsciencei00seneiala/page/n353"
+ },
+ {
+  "year": 54,
+  "when": "",
+  "title": "Comet before Claudius died",
+  "rank": 2,
+  "image": "cee-54-suetonius",
+  "w": 1000,
+  "h": 262,
+  "box": [
+   [
+    0.015,
+    0.213,
+    0.971,
+    0.187
+   ]
+  ],
+  "url": "https://archive.org/details/suetonius02suetuoft/page/n92",
+  "who": "Suetonius",
+  "work": "Life of Claudius, chapter 46",
+  "short": "Suetonius, about 121",
+  "lang": "la",
+  "how": "Written about 65 years later by a secretary of the emperor Hadrian.",
+  "gap": 65,
+  "text": "Praesagia mortis eius praecipua fuerunt: ==exortus crinitae stellae, quam cometen vocant==, tactumque de caelo monumentum Drusi patris, et quod eodem anno ex omnium magistratuum genere plerique mortem obierant.",
+  "en": "The principal omens of his death were the following: ==the rise of a long-haired star, commonly called a comet==; the striking of his father Drusus’s tomb by lightning; and the fact that many magistrates of all ranks had died that same year.",
+  "print": "Latin text printed in London in 1914 (Loeb Classical Library).",
+  "by": "J. C. Rolfe, Suetonius (Loeb Classical Library)",
+  "by_url": "https://archive.org/details/suetonius02suetuoft/page/n91"
+ },
+ {
+  "year": 54,
+  "when": "",
+  "title": "Comet before Claudius died",
+  "rank": 3,
+  "image": "cee-54-dio",
+  "w": 1000,
+  "h": 72,
+  "box": [
+   [
+    0.016,
+    0.098,
+    0.89,
+    0.804
+   ]
+  ],
+  "url": "https://archive.org/details/diosromanhistory08cassuoft_201706/page/n41",
+  "who": "Cassius Dio",
+  "work": "Roman History, book 61, chapter 35",
+  "short": "Cassius Dio, about 225",
+  "lang": "el",
+  "how": "Written about 170 years later from older Roman histories.",
+  "gap": 170,
+  "text": "==ὅ τε ἀστὴρ ὁ κομήτης ἐπὶ πλεῖστον ὀφθείς==",
+  "en": "==the comet, which was seen for a very long time==",
+  "print": "Greek text printed in London in 1925 (Loeb Classical Library).",
+  "note": "Dio names it first among the signs that seemed to point to the death of Claudius.",
+  "by": "Earnest Cary, Dio's Roman History (Loeb Classical Library)",
+  "by_url": "https://archive.org/details/diosromanhistory08cassuoft_201706/page/n42"
+ },
+ {
+  "year": 60,
+  "when": "",
+  "title": "Comet for six months under Nero",
+  "rank": 1,
+  "image": "cee-60-seneca",
+  "w": 1000,
+  "h": 287,
+  "box": [
+   [
+    0.632,
+    0.02,
+    0.324,
+    0.132
+   ],
+   [
+    0.035,
+    0.138,
+    0.921,
+    0.183
+   ],
+   [
+    0.037,
+    0.299,
+    0.417,
+    0.161
+   ],
+   [
+    0.716,
+    0.573,
+    0.239,
+    0.13
+   ],
+   [
+    0.038,
+    0.71,
+    0.917,
+    0.163
+   ],
+   [
+    0.038,
+    0.848,
+    0.567,
+    0.132
+   ]
+  ],
+  "url": "https://archive.org/details/lannaeisenecaeo04senegoog/page/n308",
+  "who": "Seneca",
+  "work": "Natural Questions, book 7, chapter 21",
+  "short": "Seneca, about 63",
+  "lang": "la",
+  "how": "Seneca saw the comet himself and wrote about three years later.",
+  "gap": 3,
+  "text": "==Sex enim mensibus hic, quem nos Neronis principatu laetissimo vidimus, spectandum se praebuit== in diversum illi Claudiano circumactus. Ille enim a septentrione in verticem surgens orientem petiit semper obscurior, ==hic ab eadem parte coepit sed in occidentem tendens ad meridiem flexit et ibi se subduxit oculis==.",
+  "en": "For the recent one ==which we saw during this joyous reign of Nero displayed itself to view for six months==, revolving in the opposite direction to the former one in Claudius’ time. That one rising from the north up toward the zenith made for the east, always growing dimmer. ==This one began in the same quarter, but making toward the west, turned finally toward the south, where it withdrew from view.==",
+  "print": "Printed in Leipzig in 1907, in the edition of Alfred Gercke.",
+  "by": "John Clarke, Physical Science in the Time of Nero (London, 1910)",
+  "by_url": "https://archive.org/details/physicalsciencei00seneiala/page/n353"
+ },
+ {
+  "year": 64,
+  "when": "late",
+  "title": "Comet at the end of the year",
+  "rank": 1,
+  "image": "cee-64-suetonius",
+  "w": 1000,
+  "h": 349,
+  "box": [
+   [
+    0.305,
+    0.017,
+    0.678,
+    0.148
+   ],
+   [
+    0.014,
+    0.156,
+    0.973,
+    0.144
+   ],
+   [
+    0.014,
+    0.291,
+    0.439,
+    0.144
+   ]
+  ],
+  "url": "https://archive.org/details/suetonius02suetuoft/page/n162",
+  "who": "Suetonius",
+  "work": "Life of Nero, chapter 36",
+  "short": "Suetonius, about 121",
+  "lang": "la",
+  "how": "Written about 55 years later by a secretary of the emperor Hadrian.",
+  "gap": 55,
+  "text": "==Stella crinita, quae summis potestatibus exitium portendere vulgo putatur, per continuas noctes oriri coeperat.== Anxius ea re, ut ex Balbillo astrologo didicit, solere reges talia ostenta caede aliqua illustri expiare atque a semet in capita procerum depellere, nobilissimo cuique exitium destinavit;",
+  "en": "It chanced that ==a comet had begun to appear on several successive nights, a thing which is commonly believed to portend the death of great rulers==. Worried by this, and learning from the astrologer Balbillus that kings usually averted such omens by the death of some distinguished man, thus turning them from themselves upon the heads of the nobles, he resolved on the death of all the eminent men of the State;",
+  "print": "Latin text printed in London in 1914 (Loeb Classical Library).",
+  "by": "J. C. Rolfe, Suetonius (Loeb Classical Library)",
+  "by_url": "https://archive.org/details/suetonius02suetuoft/page/n163"
+ },
+ {
+  "year": 69,
+  "when": "",
+  "title": "Comet under Vitellius",
+  "rank": 1,
+  "image": "cee-69-dio",
+  "w": 1000,
+  "h": 310,
+  "box": [
+   [
+    0.355,
+    0.026,
+    0.502,
+    0.225
+   ]
+  ],
+  "url": "https://archive.org/details/diosromanhistory08cassuoft_201706/page/n241",
+  "who": "Cassius Dio",
+  "work": "Roman History, book 64, chapter 8",
+  "short": "Cassius Dio, about 225",
+  "lang": "el",
+  "how": "Written about 155 years later from older Roman histories.",
+  "gap": 155,
+  "text": "καὶ γὰρ ==κομήτης ἀστὴρ ἐφαντάσθη== καὶ ἡ σελήνη παρὰ τὸ καθεστηκὸς δὶς ἐκλελοιπέναι ἔδοξε· καὶ γὰρ τεταρταία καὶ ἑβδομαία ἐσκιάσθη. καὶ ἡλίους δύο ἅμα, ἔκ τε τῶν ἀνατολῶν καὶ ἐκ τῶν δυσμῶν, τοῦτον μὲν ἀσθενῆ καὶ ὠχρὸν ἐκεῖνον δὲ λαμπρὸν καὶ ἰσχυρόν, εἶδον.",
+  "en": "==A comet was seen==, and the moon, contrary to precedent, appeared to suffer two eclipses, being obscured on the fourth and on the seventh day. Also people saw two suns at once, one in the west weak and pale, and one in the east brilliant and powerful.",
+  "print": "Greek text printed in London in 1925 (Loeb Classical Library).",
+  "by": "Earnest Cary, Dio's Roman History (Loeb Classical Library)",
+  "by_url": "https://archive.org/details/diosromanhistory08cassuoft_201706/page/n242"
+ },
+ {
+  "year": 79,
+  "when": "",
+  "title": "Comet before Vespasian died",
+  "rank": 1,
+  "image": "cee-79-suetonius",
+  "w": 1000,
+  "h": 369,
+  "box": [
+   [
+    0.115,
+    0.387,
+    0.672,
+    0.129
+   ]
+  ],
+  "url": "https://archive.org/details/suetonius02suetuoft/page/n330",
+  "who": "Suetonius",
+  "work": "Life of Vespasian, chapter 23",
+  "short": "Suetonius, about 121",
+  "lang": "la",
+  "how": "Suetonius was a boy when Vespasian died, and wrote about 40 years later.",
+  "gap": 42,
+  "text": "Ac ne in metu quidem ac periculo mortis extremo abstinuit iocis. Nam cum inter cetera prodigia Mausoleum derepente patuisset et ==stella crinita in caelo apparuisset==, alterum ad Iuniam Calvinam e gente Augusti pertinere dicebat, alterum ad Parthorum regem qui capillatus esset; prima quoque morbi accessione: “Vae,” inquit, “puto deus fio.”",
+  "en": "He did not cease his jokes even when in apprehension of death and in extreme danger; for when among other portents the Mausoleum opened on a sudden and ==a comet appeared in the heavens==, he declared that the former applied to Junia Calvina of the family of Augustus, and the latter to the king of the Parthians, who wore his hair long; and as death drew near, he said: “Woe’s me. Methinks I’m turning into a god.”",
+  "print": "Latin text printed in London in 1914 (Loeb Classical Library).",
+  "by": "J. C. Rolfe, Suetonius (Loeb Classical Library)",
+  "by_url": "https://archive.org/details/suetonius02suetuoft/page/n331"
+ },
+ {
+  "year": 79,
+  "when": "",
+  "title": "Comet before Vespasian died",
+  "rank": 2,
+  "image": "cee-79-dio",
+  "w": 1000,
+  "h": 223,
+  "box": [
+   [
+    0.052,
+    0.231,
+    0.929,
+    0.343
+   ],
+   [
+    0.052,
+    0.426,
+    0.926,
+    0.339
+   ]
+  ],
+  "url": "https://archive.org/details/diosromanhistory08cassuoft_201706/page/n303",
+  "who": "Cassius Dio",
+  "work": "Roman History, book 66, chapter 17",
+  "short": "Cassius Dio, about 225",
+  "lang": "el",
+  "how": "Written about 145 years later from older Roman histories.",
+  "gap": 145,
+  "text": "καὶ πρὸς τοὺς περὶ τοῦ ==κομήτου τι διαλαλοῦντας “οὐκ ἔμοιγε” εἶπεν “ἀλλὰ τῷ τῶν Πάρθων βασιλεῖ προσημαίνει==· ἐκεῖνος μὲν γὰρ κομᾷ, ἐγὼ δὲ φαλακρός εἰμι.”",
+  "en": "To those who said anything to him ==about the comet he said: “This is an omen, not for me, but for the Parthian king==; for he has long hair, whereas I am bald.”",
+  "print": "Greek text printed in London in 1925 (Loeb Classical Library).",
+  "note": "The speaker is the emperor Vespasian. A little earlier Dio says that the comet was visible for a long time.",
+  "by": "Earnest Cary, Dio's Roman History (Loeb Classical Library)",
+  "by_url": "https://archive.org/details/diosromanhistory08cassuoft_201706/page/n304"
+ },
+ {
+  "year": 117,
+  "when": "Jan",
+  "title": "Comet that threatened Armenia and Parthia",
+  "rank": 1,
+  "image": "cee-117-juvenal",
+  "w": 1000,
+  "h": 201,
+  "box": [
+   [
+    0.018,
+    0.039,
+    0.891,
+    0.326
+   ],
+   [
+    0.019,
+    0.368,
+    0.267,
+    0.317
+   ]
+  ],
+  "url": "https://archive.org/details/juvenalpersiuswi00juveuoft/page/n201",
+  "who": "Juvenal",
+  "work": "Satire 6, lines 407-409",
+  "short": "Juvenal, about 117",
+  "lang": "la",
+  "how": "Written within a few years of the comet, by a poet who lived in Rome.",
+  "gap": 2,
+  "text": "==instantem regi Armenio Parthoque cometen / prima videt==, famam rumoresque illa recentis / excipit ad portas, quosdam facit;",
+  "en": "==She is the first to notice the comet threatening the kings of Armenia and Parthia==; she picks up the latest rumours at the city gates, and invents some herself.",
+  "print": "Latin text printed in London in 1918 (Loeb Classical Library).",
+  "by": "G. G. Ramsay, Juvenal and Persius (Loeb Classical Library)",
+  "by_url": "https://archive.org/details/juvenalpersiuswi00juveuoft/page/n202"
+ },
+ {
+  "year": 193,
+  "when": "Apr-May",
+  "title": "Roman comet listed by Pingré",
+  "rank": 1,
+  "image": "cee-193-dio",
+  "w": 1000,
+  "h": 212,
+  "box": [
+   [
+    0.365,
+    0.041,
+    0.607,
+    0.28
+   ],
+   [
+    0.021,
+    0.255,
+    0.775,
+    0.274
+   ]
+  ],
+  "url": "https://archive.org/details/diosromanhistory09cassuoft/page/n159",
+  "who": "Cassius Dio",
+  "work": "Roman History, book 74, chapter 14",
+  "short": "Cassius Dio, about 225",
+  "lang": "el",
+  "how": "Dio was a senator and stood there when the stars were seen.",
+  "gap": 0,
+  "text": "καὶ τούτους ἄρα ==οἱ ἀστέρες οἱ τρεῖς οἱ ἐξαίφνης φανέντες καὶ τὸν ἥλιον περισχόντες==, ὅτε τὰ ἐσιτήρια πρὸ τοῦ βουλευτηρίου ἔθυεν ὁ Ἰουλιανὸς παρόντων ἡμῶν, ὑπῃνίττοντο.",
+  "en": "These, then, were the three men portended by ==the three stars that suddenly came to view surrounding the sun== when Julianus in our presence was offering the Sacrifices of Entrance in front of the senate-house.",
+  "print": "Greek text printed in London in 1927 (Loeb Classical Library).",
+  "by": "Earnest Cary, Dio's Roman History (Loeb Classical Library)",
+  "by_url": "https://archive.org/details/diosromanhistory09cassuoft/page/n160"
+ },
+ {
+  "year": 375,
+  "when": "Oct-Nov",
+  "title": "Comets before the death of Valentinian",
+  "rank": 1,
+  "image": "cee-375-ammianus",
+  "w": 1000,
+  "h": 133,
+  "box": [
+   [
+    0.684,
+    0.348,
+    0.304,
+    0.251
+   ],
+   [
+    0.048,
+    0.687,
+    0.173,
+    0.251
+   ]
+  ],
+  "url": "https://archive.org/details/ammianimarcelli00marcgoog/page/n496",
+  "who": "Ammianus Marcellinus",
+  "work": "Roman History, book 30, chapter 5",
+  "short": "Ammianus, about 390",
+  "lang": "la",
+  "how": "Written about 15 years later by a historian who lived at the time.",
+  "gap": 15,
+  "text": "namque diebus ante paucissimis ruinas fortunarum indicantia celsarum, ==arsere crinita sidera cometarum==, quorum originem supra docuimus.",
+  "en": "For a very few days before some of ==those comets==, which ever give token of the ruins of lofty fortunes, and of which we have already explained the origin, ==appeared in the heavens==.",
+  "print": "Printed in Berlin in 1871, in the edition of Franz Eyssenhardt.",
+  "by": "C. D. Yonge, The Roman History of Ammianus Marcellinus (London, 1862; this printing 1902)",
+  "by_url": "https://archive.org/details/romanhistoryofam00ammiuoft/page/n574"
+ },
+ {
+  "year": 402,
+  "when": "",
+  "title": "Roman comet listed by Pingré",
+  "rank": 1,
+  "image": "cee-402-claudian",
+  "w": 1000,
+  "h": 290,
+  "box": [
+   [
+    0.713,
+    0.035,
+    0.184,
+    0.139
+   ]
+  ],
+  "url": "https://archive.org/details/claudianwithengl02clauuoft/page/n153",
+  "who": "Claudian",
+  "work": "The Gothic War, lines 243-248",
+  "short": "Claudian, 402",
+  "lang": "la",
+  "how": "A poem by a poet of the imperial court, written about a year or two later.",
+  "gap": 1,
+  "text": "et numquam caelo spectatum impune ==cometem==, / qui primum roseo Phoebi prolatus ab ortu, / qua micat astrigera senior cum coniuge Cepheus; / inde Lycaoniam paulatim expulsus ad Arcton / ==crine vago Getici foedavit sidera Plaustri, / donec in exiguum moriens vanesceret ignem==.",
+  "en": "==a comet==, ne’er seen in heaven without disaster, which first rose where Phoebus lifts his rosy morning beam and old Cepheus shines together with starry Andromeda, his spouse; then it withdrew little by little to the constellation of Lycaon’s daughter [the Great Bear] and ==with its errant tail dimmed the stars of the Getic Wain until at last its dying fires grew feeble and vanished==.",
+  "print": "Latin text printed in London in 1922 (Loeb Classical Library).",
+  "by": "Maurice Platnauer, Claudian (Loeb Classical Library)",
+  "by_url": "https://archive.org/details/claudianwithengl02clauuoft/page/n154"
+ }
+]

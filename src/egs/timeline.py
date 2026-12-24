@@ -43,6 +43,7 @@ PAGE = r"""<!DOCTYPE html>
   --muted: #4a5a58;
   --rule: #9daca3;
   --accent: #8a5f12;
+  --link: #c07c00;
   --rubric: #243f86;
   --lead: #b0490c;
   --c-china: #b4271b;
@@ -60,14 +61,14 @@ PAGE = r"""<!DOCTYPE html>
   :root:not([data-theme="light"]) {
     color-scheme: dark;
     --paper: #0b1716; --panel: #10211f; --ink: #e2e9da; --muted: #93a69c; --rule: #2c4641;
-    --accent: #dcb15c; --rubric: #9fb8f5; --lead: #f0a15a;
+    --accent: #dcb15c; --link: #ffd23c; --rubric: #9fb8f5; --lead: #f0a15a;
     --c-china: #ff8466; --c-korea: #5fd0a5; --c-meso: #86aaf7; --c-rome: #d79be3; --c-japan: #4fcfe4; --c-americas: #bfd46a; --c-oceania: #e0a878;
   }
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
   --paper: #0b1716; --panel: #10211f; --ink: #e2e9da; --muted: #93a69c; --rule: #2c4641;
-  --accent: #dcb15c; --rubric: #9fb8f5; --lead: #f0a15a;
+  --accent: #dcb15c; --link: #ffd23c; --rubric: #9fb8f5; --lead: #f0a15a;
   --c-china: #ff8466; --c-korea: #5fd0a5; --c-meso: #86aaf7; --c-rome: #d79be3; --c-japan: #4fcfe4; --c-americas: #bfd46a; --c-oceania: #e0a878;
 }
 * { box-sizing: border-box; }
@@ -266,9 +267,9 @@ details.centtable tbody tr:hover td { background: none; }
 .maps .skymap { width: 100%; }
 .worldmap .land { fill: color-mix(in srgb, var(--muted) 26%, var(--paper)); stroke: var(--muted); stroke-linejoin: round; }
 .worldmap .leader { stroke: var(--c); opacity: .85; }
-.worldmap .mark circle { fill: var(--c); stroke: var(--paper); }
+.worldmap .mark circle:not(.ring, .hit) { fill: var(--c); stroke: var(--paper); }
 .worldmap .mark .half { fill: var(--c); }
-.worldmap .mark.hollow circle { fill: var(--paper); stroke: var(--c); }
+.worldmap .mark.hollow circle:not(.ring, .hit) { fill: var(--paper); stroke: var(--c); }
 .worldmap .mark.hollow .half { fill: none; stroke: var(--c); }
 .worldmap .mapkey { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-bottom: 4px; font-style: normal; color: var(--ink); }
 .worldmap .mapkey svg, .observers svg { width: 1.15em; height: 1.15em; vertical-align: -.2em; margin-right: 5px; }
@@ -380,7 +381,13 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
 .recs .tall .shot { width: auto; }
 .recs .shot img, .bigshot img { display: block; width: 100%; height: auto; }
 .recs .tall .shot img { width: auto; height: 460px; }
-.recs .shot:focus-visible, .recs .other:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
+.recs .shot:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
+/* An excerpt and its marker on the world map share one highlight: the chosen excerpt always, another while the pointer is on either. */
+.recs .other[aria-pressed=true], .recs .other.hot, .recs .other:focus-visible { outline: 3px solid var(--link); outline-offset: 0; border-color: transparent; }
+.recs .open.hot .shot, .recs .open.hot .held { outline: 3px solid var(--link); outline-offset: 2px; }
+.worldmap .ring { fill: none; stroke: none; }
+.worldmap .mark.on .ring, .worldmap .mark.hot .ring { stroke: var(--link); }
+.worldmap .hit { fill: transparent; stroke: none; }
 .recs .shot i, .bigshot i { position: absolute; background: #ffd23c; opacity: .42; mix-blend-mode: multiply; border-radius: 2px; pointer-events: none; }
 .recs .words > * { margin: 0 0 9px; max-width: none; }
 .recs .open:not(.tall) .words { margin-top: 10px; }
@@ -391,14 +398,15 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
 .recs .lab { font-family: var(--caps); font-size: 13px; letter-spacing: .06em; color: var(--rubric); margin-right: 6px; }
 .recs .cred { font-size: 14px; line-height: 1.4; color: var(--muted); border-top: 1px dotted var(--rule); padding-top: 7px; }
 .recs .cred b { color: var(--ink); }
-.recs .others { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-top: 12px; }
+.recs .others { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin: 0 0 16px; }
 .recs .other { display: flex; flex-direction: column; text-align: left; padding: 0; border: 1px solid var(--rule); background: var(--panel); color: var(--ink); font: inherit; font-size: 14px; line-height: 1.3; cursor: pointer; }
-.recs .other:hover { border-color: var(--ink); }
 .recs .other span { display: block; padding: 6px 8px; }
 .recs .other div { width: 100%; height: 74px; background: #fff no-repeat; border-bottom: 1px solid var(--rule); }
 .recs .foot { font-size: 14px; color: var(--muted); }
 .recs .held { border: 1px dotted var(--rule); padding: 12px 14px; font-size: 15px; line-height: 1.45; }
-.recs .other .noimg { display: grid; place-items: center; padding: 6px; background: none; color: var(--muted); font-style: italic; text-align: center; }
+.recs .other .noimg { display: grid; place-items: center; background: color-mix(in srgb, var(--muted) 14%, var(--paper)); color: var(--muted); }
+.recs .noimg svg { height: 58px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.recs .noimg .sheet { fill: var(--paper); }
 .bigshot { position: relative; margin: 0 auto; line-height: 0; background: #fff; }
 @media (max-width: 480px) { .recs .open.tall { gap: 12px; } .recs .tall .shot img { height: 400px; } .recs .others { grid-template-columns: 1fr 1fr; } }
 </style>
@@ -803,13 +811,21 @@ function recBig(e, r) {
   document.getElementById("bigmapbody").replaceChildren(d);
   document.documentElement.style.overflow = "hidden"; bigmap.showModal(); bigmap.scrollTop = 0;
 }
+// Stands in for the picture of a record that we cannot show: a written sheet, struck through.
+const NOSCAN = '<svg viewBox="0 0 64 58" role="img" aria-label="No picture"><path class="sheet" d="M15 4h26l9 9v41H15z"/><path d="M41 4v9h9M22 20h20M22 27h20M22 34h20M22 41h12"/><path d="M8 52L56 7" stroke-width="2.4"/></svg>';
+const atOf = r => r.at.join(",");
+// Outline the marker and the excerpts of one place, or of none.
+function hotPlace(place) {
+  drawn?.fig.querySelectorAll(".mark").forEach(m => m.classList.toggle("hot", !!place && m.dataset.at === place));
+  detail.querySelectorAll(".recs [data-at]").forEach(x => x.classList.toggle("hot", !!place && x.dataset.at === place));
+}
 function recSection(e, list) {
   const s = document.createElement("section"); s.className = "recs";
   const draw = (n, focus) => {
     const r = list[n], tall = r.image && r.h > 1.6 * r.w;
     const h = document.createElement("h4"); h.append("The record itself ");
     if (list.length > 1) { const c = document.createElement("small"); c.textContent = `${n + 1} of ${list.length} excerpts`; h.append(c); }
-    const o = document.createElement("div"); o.className = "open" + (tall ? " tall" : "");
+    const o = document.createElement("div"); o.className = "open" + (tall ? " tall" : ""); if (list.length === 1) o.dataset.at = atOf(r);
     let b;
     if (r.image) { b = document.createElement("button"); b.type = "button"; b.className = "shot"; b.title = "Enlarge"; b.append(recImg(r), ...recBoxes(r)); b.onclick = () => recBig(e, r); }
     else { b = document.createElement("div"); b.className = "held"; b.tabIndex = -1; b.textContent = r.held; const m = document.createElement("a"); m.href = "#requests"; m.textContent = "How to contribute"; b.append(" ", m, "."); }
@@ -825,11 +841,13 @@ function recSection(e, list) {
     }
     o.append(b, w);
     const g = document.createElement("div"); g.className = "others";
-    list.forEach((q, i) => { if (i === n) return; const x = document.createElement("button"); x.type = "button"; x.className = "other";
-      const p = document.createElement("div"), z = (q.box || [])[0] || [0, 0, 0, 0]; if (!q.image) { p.className = "noimg"; p.textContent = "Text only"; } else p.style.backgroundImage = `url(excerpts/${q.image}.webp)`;
+    list.forEach((q, i) => { const x = document.createElement("button"); x.type = "button"; x.className = "other"; x.dataset.at = atOf(q); x.setAttribute("aria-pressed", i === n);
+      const p = document.createElement("div"), z = (q.box || [])[0] || [0, 0, 0, 0]; if (!q.image) { p.className = "noimg"; p.innerHTML = NOSCAN; } else p.style.backgroundImage = `url(excerpts/${q.image}.webp)`;
       const wide = q.h <= 1.6 * q.w; if (q.image) p.style.backgroundSize = wide ? "240% auto" : "100% auto"; p.style.backgroundPosition = `${Math.min(100, Math.max(0, z[0] * 130))}% ${Math.min(100, (z[1] + z[3] / 2) * 100)}%`;
-      const l = document.createElement("span"); l.textContent = q.short; x.append(p, l); x.onclick = () => draw(i, true); g.append(x); });
-    s.replaceChildren(h, o); if (list.length > 1) s.append(g); if (focus) b.focus({preventScroll: true});
+      const l = document.createElement("span"); l.textContent = q.short; x.append(p, l); x.onclick = () => draw(i, true); g.append(x);
+      x.onpointerenter = x.onfocus = () => hotPlace(atOf(q)); x.onpointerleave = x.onblur = () => hotPlace(); });
+    s.replaceChildren(h, o); if (list.length > 1) { h.after(g); if (focus) g.children[n].focus({preventScroll: true}); }
+    if (drawn) { drawn.on = atOf(r); drawn.w = 0; fitWorld(); }
   };
   draw(0); return s;
 }
@@ -844,7 +862,7 @@ function select(i, fromChart) {
   const maps = document.createElement("div"); maps.className = "maps"; maps.append(skyMap(e)); detail.prepend(maps);
   drawn = null;
   if (!e.computed) { const w = worldMap(e); maps.append(w); drawn = {e, fig: w}; fitWorld(); }
-  if (e.x) recLoad(e.x).then(d => { const list = d[[e.year, e.when, e.title].join("|")]; if (list && maps.isConnected) maps.append(recSection(e, list)); });
+  if (e.x) recLoad(e.x).then(d => { const list = d[[e.year, e.when, e.title].join("|")]; if (list && maps.isConnected) { const s = recSection(e, list); maps.append(s); } });
   const hot = arcsOf[i] || new Set();
   chart.querySelectorAll(".arc, .arclabel").forEach(a => a.classList.toggle("hot", hot.has(+a.dataset.a)));
   chart.querySelectorAll(".join").forEach(j => j.classList.toggle("hot", +j.dataset.i === i));
@@ -972,15 +990,17 @@ const PLACE_NOTE = [o => o.place, o => `probably ${o.place}`, o => `place not kn
 const dateOf = (e, o) => o.date || `${e.when || e.year_label} (the event's date)`;
 const told = (e, o) => `${o.who[0].toUpperCase() + o.who.slice(1)}, ${PLACE_NOTE[o.k](o)}: ${dateOf(e, o)}`;
 // Draw the map for a width on the page: px is the size of a pixel in degrees, so that text and markers keep their size.
-function drawWorld(e, px) {
+// on: the marker of the chosen excerpt, "lat,lon", drawn larger and with a ring.
+function drawWorld(e, px, on) {
   const obs = observersOf(e), size = 12.5 * px, r = 4 * px, h = size * 1.02, gap = 2.5 * px;
   const s = el("svg", {viewBox: `0 0 ${WW} ${WH}`, role: "img", "aria-label": "World map of the observers. " + obs.flatMap(o => o.list).map(o => told(e, o)).join(". ")});
   for (let x = 30; x < 360; x += 30) s.append(el("line", {class: "grid", x1: x, x2: x, y1: 0, y2: WH}));
   for (let lat = -30; lat <= 60; lat += 30) s.append(el("line", {class: lat ? "grid" : "eq", x1: 0, x2: WW, y1: WN - lat, y2: WN - lat}));
   const g = el("g", {transform: `translate(0 ${WN - 90}) scale(.1)`}); g.append(el("path", {class: "land", d: LAND, "fill-rule": "evenodd", "stroke-width": 7 * px})); s.append(g);
   pen.font = `20px ${css("--body")}`;
-  const marks = obs.map(o => ({o, x: o.lon + 180, y: WN - o.lat, w: pen.measureText(o.label).width / 20 * size * 1.04}));
-  const taken = marks.map(m => [m.x - r, m.y - r, m.x + r, m.y + r]), lines = el("g"), dots = el("g"), names = el("g");
+  const marks = obs.map(o => ({o, at: o.lat + "," + o.lon, r: o.lat + "," + o.lon === on ? r * 1.45 : r, x: o.lon + 180, y: WN - o.lat, w: pen.measureText(o.label).width / 20 * size * 1.04}));
+  const reach = m => m.r + (m.at === on ? 3 * px : 0);
+  const taken = marks.map(m => [m.x - reach(m), m.y - reach(m), m.x + reach(m), m.y + reach(m)]), lines = el("g"), dots = el("g"), names = el("g");
   // Labels sit above their markers. Where they would run into each other, each looks for the nearest
   // free place, upward first, and a thin line leads to it.
   const crowd = m => marks.reduce((n, k) => n + (Math.hypot(k.x - m.x, k.y - m.y) < 30 * px), 0);
@@ -999,7 +1019,7 @@ function drawWorld(e, px) {
       for (let a = 0; a < (ring ? 24 : 1); a++) {
         const th = Math.PI / 12 * (a % 2 ? (a + 1) / 2 : -a / 2), up = Math.cos(th);
         const cx = Math.min(WW - m.w / 2 - px, Math.max(m.w / 2 + px, m.x + Math.sin(th) * (d + (ring ? m.w / 2 : 0))));
-        const cy = up >= 0 ? m.y - r - gap - h / 2 - up * d : m.y + r + gap + h / 2 - up * d;
+        const cy = up >= 0 ? m.y - reach(m) - gap - h / 2 - up * d : m.y + reach(m) + gap + h / 2 - up * d;
         const box = [cx - m.w / 2 - px, cy - h / 2, cx + m.w / 2 + px, cy + h / 2];
         if (box[1] < 0 || box[3] > WH || taken.some(t => overlaps(box, t))) continue;
         const end = [Math.min(box[2] - px, Math.max(box[0] + px, m.x)), Math.min(box[3], Math.max(box[1], m.y))];
@@ -1008,15 +1028,15 @@ function drawWorld(e, px) {
       }
     }
     const hollow = m.o.sure ? "" : " hollow", tip = m.o.list.map(o => told(e, o)).join("\n");
-    const kinds = [...new Set(m.o.list.flatMap(o => kindsOf(o, e.year)))], style = `--c: var(--c-${kinds[0]})`, R = hollow ? r * .9 : r;
-    const dot = el("g", {class: "mark" + hollow, style}); dot.append(el("circle", {cx: m.x, cy: m.y, r: R, "stroke-width": (hollow ? 1.8 : 1) * px}), el("title", {}, tip));
+    const kinds = [...new Set(m.o.list.flatMap(o => kindsOf(o, e.year)))], style = `--c: var(--c-${kinds[0]})`, R = hollow ? m.r * .9 : m.r;
+    const dot = el("g", {class: "mark" + hollow + (m.at === on ? " on" : ""), style, "data-at": m.at}); dot.append(el("circle", {class: "hit", cx: m.x, cy: m.y, r: r * 2.2}), el("circle", {class: "ring", cx: m.x, cy: m.y, r: m.r + 2 * px, "stroke-width": 2 * px}), el("circle", {cx: m.x, cy: m.y, r: R, "stroke-width": (hollow ? 1.8 : 1) * px}), el("title", {}, tip));
     // observers from two regions at one place: the right half takes the second color
     if (kinds[1]) dot.append(el("path", {class: "half", style: `--c: var(--c-${kinds[1]})`, d: `M${m.x},${m.y - R}A${R},${R} 0 0 1 ${m.x},${m.y + R}${hollow ? "" : "Z"}`, "stroke-width": (hollow ? 1.8 : 0) * px}));
-    dots.append(dot);
+    m.at === on ? dots.append(dot) : dots.prepend(dot);
     if (!best) return;  // no room at all: the marker, its title and the list still give the date
     taken.push(best.box);
     if (best.ring) { lines.append(el("line", {class: "leader", style, x1: m.x, y1: m.y, x2: best.end[0], y2: best.end[1], "stroke-width": .9 * px})); drawnLines.push([[m.x, m.y], best.end]); }
-    const t = el("text", {class: "mdate" + (m.o.date ? "" : " loose"), x: best.cx, y: best.cy + size * .34, "text-anchor": "middle", "font-size": size, "stroke-width": 2.5 * px}, m.o.label); t.append(el("title", {}, tip)); names.append(t);
+    const t = el("text", {class: "mdate" + (m.o.date ? "" : " loose"), x: best.cx, y: best.cy + size * .34, "text-anchor": "middle", "font-size": size, "stroke-width": 2.5 * px, "data-at": m.at}, m.o.label); t.append(el("title", {}, tip)); names.append(t);
   });
   s.append(lines, dots, names);
   return s;
@@ -1026,6 +1046,8 @@ function worldMap(e) {
   fig.className = "skymap worldmap";
   open.type = "button"; open.className = "enlarge"; open.title = "Enlarge the map"; open.setAttribute("aria-label", "Enlarge the world map of the observers");
   open.addEventListener("click", () => enlargeWorld(e, fig));
+  open.addEventListener("pointerover", ev => hotPlace(ev.target.closest?.("[data-at]")?.dataset.at));
+  open.addEventListener("pointerleave", () => hotPlace());
   const sure = obs.some(o => o.sure), hollow = obs.some(o => !o.sure), own = obs.some(o => o.date), loose = obs.some(o => !o.date);
   cap.textContent = "Who saw it, and when. " + (sure ? "Solid marker: a place that the text names. " : "")
     + (hollow ? "Hollow marker: the text we have gives no exact place, so the marker stands in for a region, at its capital or another usual place of the time, or at the observer's likely home. " : "")
@@ -1042,7 +1064,7 @@ let drawn = null;
 function fitWorld() {
   if (!drawn) return;
   const open = drawn.fig.querySelector(".enlarge"), w = open.clientWidth;
-  if (w && w !== drawn.w) { drawn.w = w; open.replaceChildren(drawWorld(drawn.e, WW / w * (w < 420 ? .82 : 1))); }
+  if (w && w !== drawn.w) { drawn.w = w; open.replaceChildren(drawWorld(drawn.e, WW / w * (w < 420 ? .82 : 1), drawn.on)); }
 }
 addEventListener("resize", fitWorld);
 document.fonts?.ready.then(() => { if (drawn) { drawn.w = 0; fitWorld(); } });
@@ -1071,9 +1093,9 @@ function enlargeSky(e, fig) {
 }
 // The world map is drawn anew for the larger size, with a list of the observers below it.
 function enlargeWorld(e, fig) {
-  const pan = enlarge(e, fig, "skymap worldmap", drawWorld(e, WW / 1000)), obs = observersOf(e);
+  const pan = enlarge(e, fig, "skymap worldmap", drawWorld(e, WW / 1000, drawn?.on)), obs = observersOf(e);
   let w = 0;
-  redrawBig = () => { const n = pan.firstChild.getBoundingClientRect().width; if (n && n !== w) { w = n; pan.replaceChildren(drawWorld(e, WW / n * 1.2)); } };
+  redrawBig = () => { const n = pan.firstChild.getBoundingClientRect().width; if (n && n !== w) { w = n; pan.replaceChildren(drawWorld(e, WW / n * 1.2, drawn?.on)); } };
   redrawBig();
   const list = document.createElement("ul"); list.className = "observers";
   obs.flatMap(o => o.list).sort((a, b) => a.k - b.k).forEach(o => { const li = document.createElement("li"), i = document.createElement("i");
@@ -1381,8 +1403,47 @@ WIKISOURCE = "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%9
 # Literature goes to the DOI where there is one, otherwise to its SciX record;
 # primary texts go to the edition the project searched.
 CITATIONS: list[tuple[str, str]] = [
-    (r"Couto, Da Asia 12, pp\. 194-195", "https://archive.org/details/daasiadejoodeb1278barr"),
-    (r"Swope 1936", "https://ui.adsabs.harvard.edu/abs/1936BHarO.902....5S/abstract"),
+    (r"Peçevi, Tarih 1(?:[, ].*)?", "https://archive.org/details/tarihipeevi01peuoft"),
+    (r"Cheitharon Kumpapa(?:[, ].*)?", "https://archive.org/details/cheitharol-kumbaba"),
+    (r"Makassar Annals(?:[, ].*)?", "https://library.oapen.org/handle/20.500.12657/38171"),
+    (r"Kim U-ong, Donggang jip 6(?:[, ].*)?", "https://db.itkc.or.kr/dir/node?dataId=ITKC_MO_0218A_0070_010_0030"),
+    (r"Frey 1868(?:[, ].*)?", "https://www.zobodat.at/pdf/Verh-naturf-Ver-Bruenn_06_0087-0135.pdf"),
+    (r"Haecht, Kroniek(?:[, ].*)?", "https://www.dbnl.org/tekst/haec002kron01_01/haec002kron01_01_0096.php"),
+    (r"Wedel, Hausbuch(?:[, ].*)?", "https://archive.org/details/hausbuchdesherr00bohgoog"),
+    (r"Farkas & Zsoldos 2007(?:[, ].*)?", "https://doi.org/10.1177/002182860703800405"),
+    (r"Holinshed, Chronicles \(1587\)(?:[, ].*)?", "https://archive.org/details/10225169bsb"),
+    (r"Jo Ik, Gongsan ilgi(?:[, ].*)?", "https://db.itkc.or.kr/dir/node?dataId=ITKC_MO_0734A_0110_010_0320"),
+    (r"Cabrera de Córdoba, Relaciones(?:[, ].*)?", "https://archive.org/details/relacionesdelasc00cabr"),
+    (r"Dačický, Paměti 1(?:[, ].*)?", "https://archive.org/details/pamtimikuledaic02rezegoog"),
+    (r"Bielz 1862(?:[, ].*)?", "https://www.zobodat.at/pdf/VerhMittNaturwissHermannstadt_13_0129-0134.pdf"),
+    (r"our calculation \(annal_planets\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/annal_planets.py"),
+    (r"Yang Yi, Wuyi xinji 15(?:[, ].*)?", "https://zh.wikisource.org/wiki/%E6%AD%A6%E5%A4%B7%E6%96%B0%E9%9B%86_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B715"),
+    (r"Lidai mingchen zouyi 307(?:[, ].*)?", "https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E5%90%8D%E8%87%A3%E5%A5%8F%E8%AD%B0_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7307"),
+    (r"Wei Liaoweng, Heshan ji 17(?:[, ].*)?", "https://zh.wikisource.org/wiki/%E9%B6%B4%E5%B1%B1%E9%9B%86_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7017"),
+    (r"Fang Hui, in Zuoshi jiancao(?:[, ].*)?", "https://zh.wikisource.org/wiki/%E5%B7%A6%E5%8F%B2%E8%AB%AB%E8%8D%89_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)"),
+    (r"Heo Seong, Angnok jip(?:[, ].*)?", "https://db.itkc.or.kr/dir/node?dataId=ITKC_MO_0240A_0030_020_0010"),
+    (r"Li Shimian, Gulian wenji 1(?:[, ].*)?", "https://zh.wikisource.org/wiki/%E5%8F%A4%E3%A2%98%E6%96%87%E9%9B%86_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B701"),
+    (r"Sibt ibn al-Jawzi, Mir'at al-zaman(?:[, ].*)?", "https://raw.githubusercontent.com/OpenITI/0675AH/master/data/0654SibtIbnJawzi/0654SibtIbnJawzi.MiratZaman/0654SibtIbnJawzi.MiratZaman.Sham19Y0023644-ara1.completed"),
+    (r"Willis et al\. 2005(?:[, ].*)?", "https://doi.org/10.5194/angeo-23-945-2005"),
+    (r"Michael the Syrian, Chronicle \(tr\. Chabot 1905\)(?:[, ].*)?", "https://archive.org/details/MichelLeSyrien3"),
+    (r"Vardan, Historical Compilation \(tr\. Thomson 1989\)(?:[, ].*)?", "https://archive.org/details/ThomsonVardanAreweltsi"),
+    (r"Paerle \(ed\. Ustryalov 1859\)(?:[, ].*)?", "https://archive.org/details/skazanijasovremennikovodimitriisamozvant62"),
+    (r"Bussow, Moscow chronicle \(ed\. Ustryalov 1859\)(?:[, ].*)?", "https://archive.org/details/skazanijasovremennikovodimitriisamozvant62"),
+    (r"Haton, Mémoires 2(?:[, ].*)?", "https://archive.org/details/mmoiresdeclaudeh02hato"),
+    (r"Kraus, Tractat \(Deutsche Fundgruben 1, 1839\)(?:[, ].*)?", "https://archive.org/details/deutschefundgrub01kem"),
+    (r"L'Estoile, Mémoires-journaux 8(?:[, ].*)?", "https://archive.org/details/lestoile-memoires-journaux-de-pierre-de-lestoile-v-8-1602-1607"),
+    (r"Chotmaihet hon \(Prachum phongsawadan 8, no\. 1\)(?:[, ].*)?", "https://th.wikisource.org/wiki/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%9E%E0%B8%87%E0%B8%A8%E0%B8%B2%E0%B8%A7%E0%B8%94%E0%B8%B2%E0%B8%A3/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%97%E0%B8%B5%E0%B9%88_8/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88_1"),
+    (r"Chotmaihet hon of Chamuen Kongsin \(Prachum phongsawadan 8, no\. 2\)(?:[, ].*)?", "https://th.wikisource.org/wiki/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%9E%E0%B8%87%E0%B8%A8%E0%B8%B2%E0%B8%A7%E0%B8%94%E0%B8%B2%E0%B8%A3/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%97%E0%B8%B5%E0%B9%88_8/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88_2"),
+    (r"Prachum phongsawadan 65(?:[, ].*)?", "https://th.wikisource.org/wiki/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%9E%E0%B8%87%E0%B8%A8%E0%B8%B2%E0%B8%A7%E0%B8%94%E0%B8%B2%E0%B8%A3/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%97%E0%B8%B5%E0%B9%88_65/%E0%B8%9E%E0%B8%87%E0%B8%A8%E0%B8%B2%E0%B8%A7%E0%B8%94%E0%B8%B2%E0%B8%A3"),
+    (r"Prachum phongsawadan 5, no\. 4(?:[, ].*)?", "https://th.wikisource.org/wiki/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%9E%E0%B8%87%E0%B8%A8%E0%B8%B2%E0%B8%A7%E0%B8%94%E0%B8%B2%E0%B8%A3/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%97%E0%B8%B5%E0%B9%88_5/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88_4"),
+    (r"Prachum phongsawadan 1, no\. 4(?:[, ].*)?", "https://th.wikisource.org/wiki/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%9E%E0%B8%87%E0%B8%A8%E0%B8%B2%E0%B8%A7%E0%B8%94%E0%B8%B2%E0%B8%A3/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%97%E0%B8%B5%E0%B9%88_1/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88_4"),
+    (r"Mission Pavie 2 \(1898\)(?:[, ].*)?", "https://archive.org/details/missionpavieind02paviuoft"),
+    (r"Leclère 1914(?:[, ].*)?", "https://archive.org/details/in.ernet.dli.2015.280671"),
+    (r"Sagang Sechen, Erdeni-yin tobci(?:[, ].*)?", "https://archive.org/details/geschichtederost00ssan"),
+    (r"Raffles, History of Java 2(?:[, ].*)?", "https://archive.org/details/b22012382_0002"),
+    (r"al-Nasiri, al-Istiqsa \(OpenITI\)(?:[, ].*)?", "https://raw.githubusercontent.com/OpenITI/1325AH/master/data/1315Salawi/1315Salawi.IstiqsaLiAhkbar/1315Salawi.IstiqsaLiAhkbar.JK001325-ara1.completed"),
+    (r"Couto, Da Asia 12, pp\. 194-195(?:[, ].*)?", "https://archive.org/details/daasiadejoodeb1278barr"),
+    (r"Swope 1936(?:[, ].*)?", "https://ui.adsabs.harvard.edu/abs/1936BHarO.902....5S/abstract"),
     (r"Swope 1940", "https://ui.adsabs.harvard.edu/abs/1940BHarO.913...11S/abstract"),
     (r"Woods 1926", "https://ui.adsabs.harvard.edu/abs/1926BHarO.835....3W/abstract"),
     (r"Pickering & Fleming 1896", "https://ui.adsabs.harvard.edu/abs/1896ApJ.....4..142P/abstract"),

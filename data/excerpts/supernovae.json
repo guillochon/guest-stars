@@ -24,7 +24,8 @@
   "en": "In the 2nd year of Zhongping, 10th month, day guihai [7 December 185], ==a guest star came out within Nanmen==. It was as large as half a mat. It showed the five colors, now pleased and now angry. It grew slowly smaller, and in the 6th month of the following year it vanished.",
   "note": "Some scholars read “the following year” as the year after next.",
   "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
-  "url": "https://archive.org/details/06079830.cn/page/n15"
+  "url": "https://archive.org/details/06079830.cn/page/n15",
+  "gap": 100
  },
  {
   "year": 386,
@@ -50,7 +51,8 @@
   "text": "太元十一年三月，==客星在南斗==，至六月乃沒。占曰：有兵。",
   "en": "In the 11th year of Taiyuan, 3rd month [April-May 386], ==there was a guest star at Nandou== [in Sagittarius]. It went out of sight only in the 6th month. The reading of the omen: there will be war.",
   "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
-  "url": "https://archive.org/details/06079141.cn/page/n132"
+  "url": "https://archive.org/details/06079141.cn/page/n132",
+  "gap": 110
  },
  {
   "year": 393,
@@ -76,7 +78,8 @@
   "text": "太元十八年二月，==有客星在尾中==，至九月乃滅。占曰：燕有兵喪。",
   "en": "In the 18th year of Taiyuan, 2nd month [February-March 393], ==there was a guest star within Wei== [the tail of Scorpius]. It went out only in the 9th month. The reading of the omen: in Yan there will be war and mourning.",
   "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
-  "url": "https://archive.org/details/06079141.cn/page/n136"
+  "url": "https://archive.org/details/06079141.cn/page/n136",
+  "gap": 100
  },
  {
   "year": 1006,
@@ -102,7 +105,9 @@
   "text": "1006. ==Nova stella apparuit insolitae magnitudinis==, aspectu fulgurans, et oculos verberans, non sine terrore. Quae mirum in modum aliquando contractior, aliquando diffusior, et iam extinguebatur interdum. Visa est autem per tres menses in intimis finibus austri, ultra omnia signa quae videntur in coelo.",
   "en": "1006. ==A new star of unusual size appeared==. It glittered and struck the eyes, and caused terror. In a strange way it was sometimes drawn together, sometimes spread out, and at times even went out. It was seen for three months in the farthest limits of the south, beyond all the constellations that are seen in the sky.",
   "print": "Printed in Hanover in 1826 (Monumenta Germaniae Historica, Scriptores 1, p. 81).",
-  "url": "https://archive.org/details/gri_33125006186502/page/n118"
+  "url": "https://archive.org/details/gri_33125006186502/page/n118",
+  "gap": 5,
+  "at": "St. Gallen"
  },
  {
   "year": 1006,
@@ -128,7 +133,9 @@
   "print": "Printed in Tokyo in 1912. National Diet Library.",
   "how": "Copied into the diary in 1230 with other old reports of guest stars.",
   "text": "一條院寛弘三年四月二日癸酉，夜以降，==騎官中有大客星==，如熒惑，光明動耀，連夜正見南方。或云，騎陣將軍星變本體增光歟。",
-  "en": "In the reign of Ichijo, 3rd year of Kanko, 4th month, 2nd day, guiyou [1 May 1006], from nightfall on, ==there was a large guest star within Qiguan== [in Lupus]. It was like Mars; its bright light moved and flashed. Night after night it was seen due south. Some said: has the star Qizhen Jiangjun changed its form and grown brighter?"
+  "en": "In the reign of Ichijo, 3rd year of Kanko, 4th month, 2nd day, guiyou [1 May 1006], from nightfall on, ==there was a large guest star within Qiguan== [in Lupus]. It was like Mars; its bright light moved and flashed. Night after night it was seen due south. Some said: has the star Qizhen Jiangjun changed its form and grown brighter?",
+  "gap": 224,
+  "at": "Kyoto"
  },
  {
   "year": 1006,
@@ -160,7 +167,9 @@
   "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
   "text": "景德三年四月戊寅，==周伯星見，出氐南，騎官西一度==，狀如半月，有芒角，煌煌然可以鑒物，歷庫樓東。八月，隨天輪入濁。十一月復見在氐。自是，常以十一月辰見東方，八月西南入濁。",
   "en": "In the 3rd year of Jingde, 4th month, day wuyin [6 May 1006], ==a Zhoubo star was seen. It came out south of Di, one degree west of Qiguan==. It was shaped like a half moon and had pointed rays, and it was so bright that one could see things by it. It passed east of Kulou. In the 8th month it followed the turning of the sky into the haze of the horizon. In the 11th month it was seen again at Di. From then on it was always seen in the east in the 11th month and went into the haze in the southwest in the 8th.",
-  "url": "https://archive.org/details/06060924.cn/page/n49"
+  "url": "https://archive.org/details/06060924.cn/page/n49",
+  "gap": 339,
+  "at": "China"
  },
  {
   "year": 1054,
@@ -193,7 +202,9 @@
   "text": "至和元年五月==己丑，出天關東南，可數寸==，歲餘稍沒。",
   "en": "In the 1st year of Zhihe, 5th month, ==day jichou [4 July 1054], [a guest star] came out southeast of Tianguan [zeta Tauri], perhaps several cun away==. After more than a year it slowly went out of sight.",
   "note": "The words “guest star” stand at the head of the list from which these lines come.",
-  "url": "https://archive.org/details/06060924.cn/page/n59"
+  "url": "https://archive.org/details/06060924.cn/page/n59",
+  "gap": 291,
+  "at": "China"
  },
  {
   "year": 1054,
@@ -226,7 +237,9 @@
   "how": "Copied into the diary in 1230 with other old reports of guest stars.",
   "text": "後冷泉院天喜二年四月中旬以後，丑時，==客星==出觜參度，見東方，孛==天關星，大如歲星==。",
   "en": "In the reign of Go-Reizei, 2nd year of Tengi, after the middle ten days of the 4th month, at the hour of the ox [about 1-3 a.m.], ==a guest star== came out in the degrees of Zi and Shen [in Orion]. It was seen in the east and shone at ==Tianguan [zeta Tauri], as large as Jupiter==.",
-  "note": "The crop begins inside the name of the reign, which starts at the foot of the line before."
+  "note": "The crop begins inside the name of the reign, which starts at the foot of the line before.",
+  "gap": 176,
+  "at": "Kyoto"
  },
  {
   "year": 1181,
@@ -252,7 +265,9 @@
   "print": "Printed in Tokyo in 1912. National Diet Library.",
   "how": "Copied into the diary in 1230. The author was a young man in Kyoto when the star shone.",
   "text": "高倉院治承五年六月廿五日庚午，戌時，==客星見北方==，近王良星，守傳舍星。",
-  "en": "In the reign of Takakura, 5th year of Jisho, 6th month, 25th day, gengwu [7 August 1181], at the hour of the dog [about 7-9 p.m.], ==a guest star was seen in the north==, near Wangliang, keeping to Chuanshe [in Cassiopeia]."
+  "en": "In the reign of Takakura, 5th year of Jisho, 6th month, 25th day, gengwu [7 August 1181], at the hour of the dog [about 7-9 p.m.], ==a guest star was seen in the north==, near Wangliang, keeping to Chuanshe [in Cassiopeia].",
+  "gap": 49,
+  "at": "Kyoto"
  },
  {
   "year": 1181,
@@ -279,7 +294,9 @@
   "en": "25th day, gengwu [7 August 1181]. At the hour of the dog [about 7-9 p.m.] ==a guest star was seen in the northeast==. It was like Saturn, bluish red in color, with pointed rays. They say that there has been no such case since the one seen in the 3rd year of Kanko [1006].",
   "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one line and the head of the next.",
   "print": "Printed in Tokyo in 1903. National Diet Library.",
-  "url": "https://dl.ndl.go.jp/pid/991111/1/35"
+  "url": "https://dl.ndl.go.jp/pid/991111/1/35",
+  "gap": 120,
+  "at": "Kamakura"
  },
  {
   "year": 1181,
@@ -312,7 +329,9 @@
   "text": "淳熙八年六月己巳，==出奎宿，犯傳舍星==，至明年正月癸酉，==凡一百八十五日==始滅。",
   "en": "In the 8th year of Chunxi, 6th month, day jisi [6 August 1181], ==[a guest star] came out in Kui and trespassed against Chuanshe==. It lasted until day guiyou of the 1st month of the next year [6 February 1182]. ==After 185 days in all== it went out.",
   "note": "The words “guest star” stand at the head of the list from which these lines come.",
-  "url": "https://archive.org/details/06060924.cn/page/n60"
+  "url": "https://archive.org/details/06060924.cn/page/n60",
+  "gap": 164,
+  "at": "China"
  },
  {
   "year": 1572,
@@ -347,7 +366,9 @@
   "print": "First edition, Copenhagen, 1573. Royal Danish Library, scan by ProQuest.",
   "url": "https://archive.org/details/den-kbd-pil-130018153239-001/page/n25",
   "by": "John H. Walden (1928), in Shapley and Howarth, A Source Book in Astronomy (1929)",
-  "by_url": "https://archive.org/details/bwb_T5-CVQ-944"
+  "by_url": "https://archive.org/details/bwb_T5-CVQ-944",
+  "gap": 0,
+  "at": "Herrevad Abbey, Scania"
  },
  {
   "year": 1572,
@@ -380,7 +401,9 @@
   "text": "==I Nova stella==.",
   "en": "==I, the new star==. The other letters mark the stars of Cassiopeia, among them A, the head; B, Schedir in the breast; and G, the top of the chair.",
   "print": "First edition, Copenhagen, 1573. Royal Danish Library, scan by ProQuest.",
-  "url": "https://archive.org/details/den-kbd-pil-130018153239-001/page/n34"
+  "url": "https://archive.org/details/den-kbd-pil-130018153239-001/page/n34",
+  "gap": 0,
+  "at": "Herrevad Abbey, Scania"
  },
  {
   "year": 1572,
@@ -413,7 +436,9 @@
   "en": "In the month of Rajab of that year [November-December 1572], when the Sun was in Sagittarius, near the Bear and beside the north pole, ==a fire appeared in the sky, equal to Venus== or even larger than it. It lasted for nine months and vanished from sight.",
   "print": "A manuscript. The white line marks where two photographs of one page meet.",
   "url": "https://archive.org/details/KhulasaTut-Tawarikh-QaziAhmadMunshiQumiFarsi",
-  "whole": "See the whole manuscript"
+  "whole": "See the whole manuscript",
+  "gap": 19,
+  "at": "Qazvin"
  },
  {
   "year": 1572,
@@ -440,7 +465,9 @@
   "en": "At that time too ==a star was seen==, toward Acolhuacan, as if it were burning.",
   "note": "The French beside it is the editor's translation. Acolhuacan is the country around Texcoco.",
   "print": "Printed in Paris in 1889, edited by Rémi Siméon.",
-  "url": "https://archive.org/details/annalesdedoming00simgoog/page/n62"
+  "url": "https://archive.org/details/annalesdedoming00simgoog/page/n62",
+  "gap": 40,
+  "at": "Amecameca"
  },
  {
   "year": 1572,
@@ -467,7 +494,9 @@
   "en": "There are also stars that did not exist in old times and exist now: ==beside the star Ce there is a guest star==. It newly came out in the 1st year of Wanli [1573]; it was large at first and is small now.",
   "note": "The year 1573 is one year late.",
   "print": "A manuscript copy of the Qing period.",
-  "url": "https://archive.org/details/nlc-892-cbm0194-367262/page/n5"
+  "url": "https://archive.org/details/nlc-892-cbm0194-367262/page/n5",
+  "gap": 167,
+  "at": "China"
  },
  {
   "year": 1572,
@@ -493,7 +522,9 @@
   "text": "==Hubo este año un cometa que duró seis meses== y cayó un rayo en la capilla mayor de Axixic y la quemó.",
   "en": "==This year there was a comet that lasted six months==, and lightning struck the main chapel of Ajijic and burned it.",
   "print": "Printed in Guadalajara in 1891.",
-  "url": "https://archive.org/details/librosegundodel00rojagoog/page/614"
+  "url": "https://archive.org/details/librosegundodel00rojagoog/page/614",
+  "gap": 80,
+  "at": "Jalisco"
  },
  {
   "year": 1604,
@@ -521,7 +552,9 @@
   "en": "The new star is ==the one marked N==, at the foot of Ophiuchus, the serpent-bearer.",
   "print": "First edition, Prague, 1606. Scan from Wikimedia Commons.",
   "url": "kepler-1606-de-stella-nova.jpg",
-  "whole": "See the whole chart"
+  "whole": "See the whole chart",
+  "gap": 0,
+  "at": "Prague"
  },
  {
   "year": 1604,
@@ -547,7 +580,9 @@
   "text": "El año passado de mil y seiscientos y quatro, en los primeros dias del mes de Otubre, ==pareciò en esta nueva España un Cometa== algo mayor, que la mayor estrella de primer grandeza, y de la misma forma muy centellante, durò mas de un año antes que se acabase de consumir, pareciò cerca del lugar donde entonces se hizo la conjuncion de Iupiter y Marte, que fue casi en diez y nueve grados de Sagitario...",
   "en": "In the past year of 1604, in the first days of the month of October, ==there appeared in this New Spain a comet== somewhat larger than the largest star of first magnitude, of the same shape, and very sparkling. It lasted more than a year before it was used up. It appeared near the place where Jupiter and Mars then met, which was at almost 19 degrees of Sagittarius...",
   "print": "First edition, Mexico City, 1606.",
-  "url": "https://archive.org/details/reportoriodelost00mart/page/215"
+  "url": "https://archive.org/details/reportoriodelost00mart/page/215",
+  "gap": 0,
+  "at": "Mexico City"
  },
  {
   "year": 1604,
@@ -563,7 +598,9 @@
   "en": "On the 16th of this month [10 October 1604] ==a star appeared, outside the regular order of the stars==. In the opinion of Jalal the astrologer it had a form and a face, and its place was at 18 degrees of Sagittarius.",
   "print": "We read it in a modern printed edition.",
   "url": "https://archive.org/details/TarikhEAbbasiYaRoznamaEMullaJalal-MullaJalaluddinMuhammadMunajjimYazdiFarsi/page/n270",
-  "held": "An image of this page is available at the link below, but its copyright status is uncertain, so we do not show it. The Bodleian Library in Oxford keeps a manuscript of the work that was copied in 1643 (MS. Elliott 367). A photograph of this passage in it would very probably be free to show, and a reader could contribute one."
+  "held": "An image of this page is available at the link below, but its copyright status is uncertain, so we do not show it. The Bodleian Library in Oxford keeps a manuscript of the work that was copied in 1643 (MS. Elliott 367). A photograph of this passage in it would very probably be free to show, and a reader could contribute one.",
+  "gap": 0,
+  "at": "Kars"
  },
  {
   "year": 1604,
@@ -589,7 +626,9 @@
   "text": "三十二年九月乙丑，==尾分有星如彈丸，色赤==黃，見西南方，至十月而隱。十二月辛酉，轉出東南方，仍尾分。明年二月漸暗，八月丁卯始滅。",
   "en": "In the 32nd year [of Wanli], 9th month, day yichou [10 October 1604], ==in the region of Wei there was a star like a pellet, reddish== yellow in color. It was seen in the southwest, and in the 10th month it was hidden. In the 12th month, day xinyou [3 February 1605], it came round and appeared in the southeast, still in the region of Wei. In the 2nd month of the next year it slowly grew dim, and in the 8th month, day dingmao [7 October 1605], it went out.",
   "print": "A manuscript copy of the Qing period.",
-  "url": "https://archive.org/details/nlc-892-cbm0194-367262/page/n58"
+  "url": "https://archive.org/details/nlc-892-cbm0194-367262/page/n58",
+  "gap": 135,
+  "at": "China"
  },
  {
   "year": 1885,
@@ -621,7 +660,9 @@
   "text": "Le 17. — M. Ludovic Gully, à Rouen, dirigeant un télescope Foucault de 0m20 sur la nébuleuse, constata, à son plus vif étonnement, ==qu'une étoile se montrait à la place du noyau==. Très surpris d'un pareil événement et n'osant pas y croire, il l'attribua à un défaut du télescope, attendant que l'observation fût confirmée.",
   "en": "The 17th [of August]. Mr. Ludovic Gully, at Rouen, pointed a Foucault telescope of 20 cm at the nebula and found, to his greatest astonishment, ==that a star showed itself in the place of the nucleus==. Very surprised by such an event and not daring to believe it, he put it down to a fault of the telescope and waited for the observation to be confirmed.",
   "print": "L'Astronomie, Paris, 1885. Scan from the NASA Astrophysics Data System.",
-  "url": "https://adsabs.harvard.edu/full/1885LAstr...4..408F"
+  "url": "https://adsabs.harvard.edu/full/1885LAstr...4..408F",
+  "gap": 0,
+  "at": "Rouen"
  },
  {
   "year": 1885,
@@ -647,7 +688,16 @@
   "text": "Dates. Grandeurs. ==Août 30: 6½. 31: 6½.== ... Oct. 15: 11½. On voit que l'étoile nouvelle diminue rapidement d'éclat.",
   "en": "Dates and magnitudes. ==30 August: 6½. 31 August: 6½.== The last line is for 15 October: 11½. One sees that the new star quickly loses its brightness.",
   "print": "L'Astronomie, Paris, 1885. Scan from the NASA Astrophysics Data System.",
-  "url": "https://adsabs.harvard.edu/full/1885LAstr...4..408F"
+  "url": "https://adsabs.harvard.edu/full/1885LAstr...4..408F",
+  "gap": 0,
+  "at": {
+   "place": "Paris",
+   "lat": 48.86,
+   "lon": 2.35,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Europe"
+  }
  },
  {
   "year": 1895,
@@ -673,7 +723,9 @@
   "text": "Variabilis (? Nova) 94.1925 Virginis. Von M. Wolf. Auf der Sechszölleraufnahme A 1011 der Gegend von 20 Virg. von 1895 April 15.4 ==fand ich einen Stern 10.-11.== Größe im Ende des östlichen Armes des kleinen Spiralnebels NGC 4424, der später nicht mehr nachgewiesen werden konnte.",
   "en": "Variable (nova?) 94.1925 in Virgo. By M. Wolf. On the photograph A 1011, taken with the six-inch lens on 15.4 April 1895 in the region of 20 Virginis, ==I found a star of magnitude 10 to 11== at the end of the eastern arm of the small spiral nebula NGC 4424. It could not be found later.",
   "print": "Printed in 1925. Scan from the NASA Astrophysics Data System.",
-  "url": "https://adsabs.harvard.edu/full/1925AN....226...75W"
+  "url": "https://adsabs.harvard.edu/full/1925AN....226...75W",
+  "gap": 30,
+  "at": "Heidelberg"
  },
  {
   "year": 1895,
@@ -699,7 +751,9 @@
   "text": "1895 März 16.4: v fehlt ... <9.5. ==März 17.5: d>v>e, 10.5.== April 14.4: v=e, 11.0. April 15.4: v=e, 11.0. 1897 April 27.4: v fehlt ... <14.",
   "en": "16.4 March 1895: the star is missing, fainter than 9.5. ==17.5 March: between stars d and e, magnitude 10.5.== 14.4 April: equal to e, 11.0. 15.4 April: equal to e, 11.0. 27.4 April 1897: the star is missing, fainter than 14.",
   "print": "Printed in 1925. Scan from the NASA Astrophysics Data System.",
-  "url": "https://adsabs.harvard.edu/full/1925AN....226...75W"
+  "url": "https://adsabs.harvard.edu/full/1925AN....226...75W",
+  "gap": 30,
+  "at": "Heidelberg"
  },
  {
   "year": 1895,
@@ -725,6 +779,8 @@
   "text": "==A new star in the constellation Centaurus== was found by Mrs. Fleming on December 12, 1895, from an examination of the Draper Memorial photographs. ... No trace of it can be found on 55 plates taken from May 21, 1889, to June 14, 1895, inclusive. On July 8, 1895, it appeared on a chart plate, B 13965, and its magnitude was 7.2.",
   "en": "",
   "print": "Printed in the Astrophysical Journal 3, 162 (1896). Scan from the NASA Astrophysics Data System.",
-  "url": "https://adsabs.harvard.edu/full/1896ApJ.....3..162P"
+  "url": "https://adsabs.harvard.edu/full/1896ApJ.....3..162P",
+  "gap": 0,
+  "at": "Arequipa"
  }
 ]

@@ -365,6 +365,12 @@ U Leonis 1855; V360 Herculis 1892; plate stars in Ophiuchus 1893 and Sagittarius
 - 1073, the guest star at Kappa Lupi (finding 129): the diaries of 1072-73 may name it. Not searched beyond the word "guest star".
 - Strom (2002, A&A 387, L17) finds about a dozen Kreutz comets seen by day in Chinese records from 15 CE on. Only the abstract is read.
 - **Mayer's star beside Venus, 20 April 1777.** Dutch papers of 9 and 13 May 1777 say that Christian Mayer at Mannheim found a small new star and took it for a moon of Venus. Probably a field star; his printed account would give the position.
+- **Kengtung (Shan State), 1574:** the chronicle reports a "strange star" in the hot season of Chula Sakarat 936, which began just after the supernova of 1572 faded. The full translation is unread.
+- **Zhu Xi before the emperor, 3 January 1182:** signs in the sky that "have gone wrong", and a star that "has now withdrawn". Probably the supernova of 1181, but the star is not named.
+- **21 August 1096, Japan:** "a strange star appeared" (diary Chuyuki, by way of the Shiryo soran); the diary is unread.
+- **Siam, 1751-52:** a comet that nobody else reports.
+- **Baghdad, autumn 1077:** a round redness like half a circle, in a storm; China saw a dark green vapor in the north on 2 October.
+- **Iskandar Beg on the comets of 1618:** a sword-shaped light and then a fiery comet; the page of the translation is to be checked.
 
 ## Before 687 BCE, and events computed for antiquity (2026-12-21)
 

@@ -107,7 +107,9 @@
    "The Ichidai yoki": "japan",
    "A court scholar": "japan",
    "By our calculation that hexagram": "japan",
-   "Worried scholars": "japan"
+   "Worried scholars": "japan",
+   "A document of the same month": "china",
+   "It says that a large yellow": "china"
   }
  },
  {
@@ -181,7 +183,9 @@
    "Hasegawa also lists Korea": "summary",
    "Ritter et al.": "study",
    "The star was still there": "japan",
-   "Kanezane's diary": "japan"
+   "Kanezane's diary": "japan",
+   "The Song official Zhao": "china",
+   "Those who knew the stars": "china"
   }
  },
  {
@@ -319,7 +323,14 @@
    "That is between about": "meso",
    "It lasted for nine months": "meso",
    "Hasan Rumlu,": "meso",
-   "By our calculation the new star": "meso"
+   "By our calculation the new star": "meso",
+   "A heading in Pe": "meso",
+   "The court chronicle of Manipur": "meso",
+   "Its editor takes": "meso",
+   "Some people, Wedel says": "rome",
+   "Two Hungarian texts": "rome",
+   "Farkas and Zsoldos": "rome",
+   "In Korea the scholar Kim": "korea"
   }
  },
  {
@@ -350,7 +361,7 @@
   "year": 1604,
   "when": "Oct 10",
   "title": "Supernova of 1604",
-  "summary": "A new star appeared beside Mars and Jupiter. It was first seen in Italy on 9 October 1604 and was followed into 1605, and it was recorded in Europe, Persia, Yemen, China and Korea.",
+  "summary": "A new star appeared beside Mars and Jupiter. It was first seen in Italy on 9 October 1604 and was followed into 1605, and it was recorded in Europe from Spain to Bohemia, in Persia, Yemen, China and Korea.",
   "move": {
    "A guest star the size": "china",
    "The Jeungbo munheon bigo files the supernova": "korea",
@@ -360,7 +371,12 @@
    "Many people were watching": "rome",
    "It gives the month Rabi": "meso",
    "By our calculation the supernova": "meso",
-   "Jupiter was at 19.4": "meso"
+   "Jupiter was at 19.4": "meso",
+   "By December Cabrera": "rome",
+   "It may have been seen in Transylvania": "rome",
+   "Farkas Bethlen's": "rome",
+   "By our calculation Mars passed": "rome",
+   "The third star could": "rome"
   }
  },
  {
@@ -471,6 +487,66 @@
    "Shylaja (2026)": "study",
    "These are hard to prove: many": "study",
    "William Barker": "americas"
+  }
+ },
+ {
+  "year": 1592,
+  "when": "Nov 28",
+  "title": "Guest star in Tiancang",
+  "summary": "Korean astronomers followed a guest star in Tiancang (in Cetus) from November 1592 to February 1594. It hardly moved, and it was probably a slow nova.",
+  "move": {
+   "Stephenson and Green count": "study",
+   "Stephenson and Yau": "study",
+   "It was first noted": "korea",
+   "One dwarf nova": "study",
+   "A star of that kind": "study",
+   "A private diary": "korea",
+   "The diary gives": "korea",
+   "This speaks against": "study"
+  }
+ },
+ {
+  "year": 1664,
+  "when": "Nov 17",
+  "title": "Great comet of 1664",
+  "summary": "A bright comet was seen from November 1664 across Europe, East Asia, the Near East, India and the Americas.",
+  "move": {
+   "The Jesuits at Quebec": "americas",
+   "Seen across Europe": "summary",
+   "The court chronicle of Manipur": "meso"
+  }
+ },
+ {
+  "year": 1744,
+  "when": "Feb",
+  "title": "De Chéseaux's comet of 1744",
+  "summary": "A very bright comet with a long tail was seen across the world from December 1743 to spring 1744.",
+  "move": {
+   "It was also recorded in China": "china",
+   "By our calculation this comet then": "americas",
+   "Meyer and Kronk": "study"
+  }
+ },
+ {
+  "year": 1769,
+  "when": "Sep",
+  "title": "Great comet of 1769 (Messier)",
+  "summary": "A comet with a tail of about 100 degrees was seen across the world from August to October 1769.",
+  "move": {
+   "The annals of Chiang Mai": "china",
+   "The comet did pass": "china",
+   "It was also recorded in China": "china",
+   "Tupaia, the navigator": "oceania"
+  }
+ },
+ {
+  "year": 1811,
+  "when": "Oct",
+  "title": "Great comet of 1811 (Flaugergues)",
+  "summary": "A bright comet with a long tail was seen in autumn 1811 in Europe, Egypt, India, East and Southeast Asia and North America.",
+  "move": {
+   "John Warren observed": "meso",
+   "The astrologers' diary of Siam": "china"
   }
  }
 ]

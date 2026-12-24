@@ -1,7 +1,7 @@
 # Excerpts of the records
 
 Each `*.json` file here is a list of excerpts, which the page shows below the maps of an event. The images are in
-`out/timeline/excerpts/`. `src/egs/excerpts.py` checks every excerpt when the page is built.
+`out/timeline/excerpts/`. `src/egs/excerpts.py` checks every excerpt when the page is built, and `python -m egs.excerpts FILE.json` checks one file.
 `research/make_excerpt.py` makes the images.
 
 ## What to show
@@ -26,7 +26,8 @@ Each `*.json` file here is a list of excerpts, which the page shows below the ma
 | Field | Content |
 |---|---|
 | `year`, `when`, `title` | the event, exactly as in `data/timeline.csv` |
-| `rank` | order within the event, from 1 |
+| `rank`, `gap` | order within the event in this file, from 1; and about how many years after the event the writer wrote (0 for an eyewitness). When several files have excerpts of one event, the page orders them by rank, then by gap |
+| `at` | the marker of the witness on the world map: a `place` from the event's rows in `data/observers.csv`, or one of its `cultures`. If the witness has no marker, an object `{"place", "lat", "lon", "certainty", "date", "culture"}`, and the page draws one. It may be left out if the event has one culture and no row there; files named `comets-china*`, `comets-korea*` and `comets-japan*` have their country by default |
 | `image`, `w`, `h` | name of the image without `.webp`, and its size in pixels |
 | `box` | places to highlight: a list of `[x, y, width, height]`, as fractions of the image |
 | `who`, `work` | author (or "Court history of the Song dynasty") and the work with its chapter or page |
@@ -39,7 +40,7 @@ Each `*.json` file here is a list of excerpts, which the page shows below the ma
 | `en` | the translation, `==` around the same words; explain names in square brackets. Empty for English |
 | `by`, `by_url` | a published translation: who made it, where it was printed, and a link |
 | `map` | true if the picture is a map or a drawing: `en` then says what it shows |
-| `held` | why no picture is shown, and where a free one may be |
+| `held` | for an excerpt without a picture: why none is shown (copyright uncertain, or no scan found), and where a free one may be. The page shows a placeholder in the list |
 | `note` | one more sentence that a reader needs |
 
 `how`, `print`, `note`, `held` and our own translations follow `writing-style.md`.

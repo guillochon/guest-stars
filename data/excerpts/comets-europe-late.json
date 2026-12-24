@@ -1,0 +1,1011 @@
+[
+ {
+  "year": 1672,
+  "when": "Mar 2",
+  "title": "Comet of 1672",
+  "rank": 1,
+  "image": "cel-1672-hevelius",
+  "w": 1000,
+  "h": 387,
+  "box": [
+   [
+    0.817,
+    0.115,
+    0.097,
+    0.067
+   ],
+   [
+    0.012,
+    0.207,
+    0.801,
+    0.082
+   ],
+   [
+    0.432,
+    0.596,
+    0.482,
+    0.098
+   ],
+   [
+    0.012,
+    0.696,
+    0.37,
+    0.103
+   ]
+  ],
+  "url": "https://archive.org/details/jstor-100917/page/n1",
+  "lang": "en",
+  "who": "Johannes Hevelius",
+  "work": "Philosophical Transactions 7, no. 81",
+  "short": "Hevelius, Danzig, 1672",
+  "how": "A letter that the observer wrote in March 1672. The journal printed it in English.",
+  "print": "Printed in London in 1672 (Philosophical Transactions 7, p. 4017).",
+  "text": "I shall not excuse my long silence, but acquaint you in brief with a New Appearance in the Heavens. ==There hath been seen here a New Comet from the 2d of March== 1672; which I my self, being some daies absent from home and from my instruments, could not observe till March 6th in the evening. It is seen both mornings and evenings. It is but little, having at the present ==a train not above a degree or a degree and an half long==: which would doubtless appear bigger, if it were not for the twy-light, and the Moon were absent. It is now about the Stars in the right Arm of Andromeda",
+  "gap": 0
+ },
+ {
+  "year": 1699,
+  "when": "Feb",
+  "title": "Comet of February 1699",
+  "rank": 1,
+  "image": "cel-1699-paris",
+  "w": 1000,
+  "h": 470,
+  "box": [
+   [
+    0.88,
+    0.222,
+    0.107,
+    0.075
+   ],
+   [
+    0.011,
+    0.312,
+    0.975,
+    0.105
+   ],
+   [
+    0.013,
+    0.409,
+    0.164,
+    0.089
+   ]
+  ],
+  "url": "https://archive.org/details/jstor-102598/page/n1",
+  "lang": "la",
+  "who": "Observers at the Royal Observatory in Paris",
+  "work": "Philosophical Transactions 21, no. 250",
+  "short": "Paris Observatory, 1699",
+  "how": "A report of the observers, printed in the same year.",
+  "print": "Printed in London in 1699 (Philosophical Transactions 21, p. 79).",
+  "text": "Nocte sequente diem 19 Februarii, anni hujus 1699, in Observatorio Regio Parisiensi inter hiatus nubium quae à diebus aliquot Coelum obduxerant, ==videri coepit exiguus Cometa instar stellae nebulosae tertiae magnitudinis==, illi persimilis quae mense Septembri 1698. fuit observatus. Situs erat inter stellas informes Sextae magnitudinis prope circulum polarem arcticum supra caput Aurigae, aequali ferè intervallo inter cubitum occidentalem Persei & caput majoris ursae, illas adscribit Tycho informibus",
+  "en": "On the night after 19 February of this year 1699, at the Royal Observatory in Paris, through gaps in the clouds that had covered the sky for several days, ==a small comet began to be seen, like a nebulous star of the third magnitude==, very like the one that was observed in September 1698. It stood among unformed stars of the sixth magnitude near the arctic polar circle, above the head of Auriga, at almost equal distance between the western elbow of Perseus and the head of the Great Bear; Tycho counts these among the unformed stars [stars outside the figures].",
+  "gap": 0
+ },
+ {
+  "year": 1718,
+  "when": "Jan",
+  "title": "Comet 1718",
+  "rank": 1,
+  "image": "cel-1718-kirch",
+  "w": 1000,
+  "h": 507,
+  "box": [
+   [
+    0.392,
+    0.016,
+    0.596,
+    0.097
+   ],
+   [
+    0.103,
+    0.462,
+    0.883,
+    0.1
+   ],
+   [
+    0.014,
+    0.58,
+    0.072,
+    0.063
+   ],
+   [
+    0.183,
+    0.908,
+    0.794,
+    0.092
+   ]
+  ],
+  "url": "https://archive.org/details/jstor-103609/page/n1",
+  "lang": "la",
+  "who": "Christfried Kirch",
+  "work": "Philosophical Transactions 32, no. 375",
+  "short": "Christfried Kirch, Berlin, 1718",
+  "how": "A letter of the discoverer to Edmond Halley, printed four years later.",
+  "print": "Printed in London in 1722 (Philosophical Transactions 32, p. 238).",
+  "text": "Monere hic debeo ==observationes Cometae à me inventi==, in Novis Literariis Lipsiens. non esse accuratas; primo quidem, cum eas tantum amico cuidam festinanter transmiserim, ut etiam ille Cometam quaereret; deinde, cum etiam vitium typographicum irrepserit; nam ==die 23 Januarii mane, Cometa cum θ & φ Cassiopeae== (non vero δ & φ) construebat triangulum aequicrurum; & vesperi φ Persei, Cometa & θ Cassiopeae ad sensum erant in linea recta. Pleniorem Cometae historiam jam paratam habeo, ex qua haec breviter attingam. ==Observavi eum a die 18 Jan. ad 5 Februarii==.",
+  "en": "I must warn here that ==the observations of the comet that I found== are not accurate in the Leipzig literary news: first, because I sent them in haste only to a friend, so that he too might look for the comet; then, because a printer’s error slipped in as well. For ==on the morning of 23 January the comet made with θ and φ Cassiopeiae== (and not δ and φ) a triangle with two equal sides, and in the evening φ Persei, the comet and θ Cassiopeiae were to the eye in a straight line. I have a fuller history of the comet ready, from which I touch on these points briefly. ==I observed it from 18 January to 5 February==.",
+  "gap": 0
+ },
+ {
+  "year": 1757,
+  "when": "Oct",
+  "title": "Comet 1757",
+  "rank": 1,
+  "image": "cel-1757-bradley",
+  "w": 1000,
+  "h": 297,
+  "box": [
+   [
+    0.772,
+    0.013,
+    0.214,
+    0.161
+   ],
+   [
+    0.013,
+    0.168,
+    0.976,
+    0.172
+   ],
+   [
+    0.013,
+    0.347,
+    0.201,
+    0.161
+   ],
+   [
+    0.44,
+    0.507,
+    0.546,
+    0.159
+   ],
+   [
+    0.012,
+    0.669,
+    0.974,
+    0.161
+   ],
+   [
+    0.011,
+    0.841,
+    0.066,
+    0.117
+   ]
+  ],
+  "url": "https://archive.org/details/jstor-105277/page/n1",
+  "lang": "en",
+  "who": "James Bradley",
+  "work": "Philosophical Transactions 50, no. 52",
+  "short": "Bradley, Greenwich, 1757",
+  "how": "An eyewitness, the Astronomer Royal, in print within a year.",
+  "print": "Printed in London in 1758 (Philosophical Transactions 50, p. 408).",
+  "text": "When I first discovered this Comet, ==it appeared to the naked eye like a dull star of the 5th or 6th magnitude==; but viewing it thro’ a seven-foot Telescope, I could perceive ==a small Nucleus (surrounded, as usual, with a nebulous atmosphere), and a short tail== extended in a direction opposite to the sun.",
+  "gap": 0
+ },
+ {
+  "year": 1764,
+  "when": "Jan",
+  "title": "Comet 1764",
+  "rank": 1,
+  "image": "cel-1764-messier",
+  "w": 1000,
+  "h": 346,
+  "box": [
+   [
+    0.713,
+    0.028,
+    0.27,
+    0.137
+   ],
+   [
+    0.055,
+    0.158,
+    0.926,
+    0.145
+   ],
+   [
+    0.055,
+    0.296,
+    0.927,
+    0.142
+   ],
+   [
+    0.056,
+    0.415,
+    0.583,
+    0.157
+   ]
+  ],
+  "url": "https://archive.org/details/jstor-105543/page/n1",
+  "lang": "en",
+  "who": "Charles Messier",
+  "work": "Philosophical Transactions 54, no. 27",
+  "short": "Messier, Paris, 1764",
+  "how": "The discoverer’s own report, sent to London within months.",
+  "print": "Printed in London in 1764 (Philosophical Transactions 54).",
+  "text": "XXVII. A Table of the Places of the ==Comet of 1764 discovered at the Observatory of the Marine at Paris, the 3d of January, about 8 o’clock in the Evening, in the Constellation of the Dragon==, concluded from its Situation observed with regard to the Stars: By Monsieur Charles Messier, Astronomer at the Depot of the Plans of the Marine of France, at Paris.",
+  "gap": 0
+ },
+ {
+  "year": 1766,
+  "when": "Mar",
+  "title": "Comet 1766 I",
+  "rank": 1,
+  "image": "cel-1766-messier",
+  "w": 1000,
+  "h": 670,
+  "box": [
+   [
+    0.013,
+    0.224,
+    0.552,
+    0.062
+   ],
+   [
+    0.279,
+    0.855,
+    0.705,
+    0.075
+   ],
+   [
+    0.014,
+    0.929,
+    0.968,
+    0.071
+   ]
+  ],
+  "url": "https://archive.org/details/jstor-105481/page/n1",
+  "lang": "en",
+  "who": "Charles Messier",
+  "work": "Philosophical Transactions 56, no. 9, translated by Matthew Maty",
+  "short": "Messier, Paris, March 1766",
+  "how": "The discoverer’s own report, printed in English within about a year.",
+  "print": "Printed in London in 1767 (Philosophical Transactions 56, p. 57).",
+  "text": "On the 8th of March 1766, the sky having been clear the whole day, I had a mind to make use of this fine weather to ==look for the satellite of Venus==, which for some years has been talked of. I employed, for this purpose, an excellent Gregorian telescope, of 30 inches focus; the great speculum of which, being six inches diameter, magnified objects about 109 times. I could discover nothing with this instrument, the planet appearing only surrounded with small telescopic stars. I likewise made use of a very good achromatic telescope of 5 feet, constructed at Paris, and belonging to the Pr. of S. with which ==I discovered at about 7 o’clock, and at some distance of Venus, a nebulosity of a small extent,==",
+  "note": "On the next page Messier tells how he found on the following days that the nebulosity was a comet. The satellite of Venus does not exist.",
+  "gap": 0
+ },
+ {
+  "year": 1786,
+  "when": "Aug",
+  "title": "Comet 1786 II",
+  "rank": 1,
+  "image": "cel-1786-herschel",
+  "w": 1000,
+  "h": 382,
+  "box": [
+   [
+    0.01,
+    0.142,
+    0.973,
+    0.107
+   ],
+   [
+    0.02,
+    0.267,
+    0.965,
+    0.103
+   ],
+   [
+    0.019,
+    0.392,
+    0.967,
+    0.101
+   ],
+   [
+    0.023,
+    0.513,
+    0.962,
+    0.104
+   ],
+   [
+    0.021,
+    0.637,
+    0.866,
+    0.1
+   ]
+  ],
+  "url": "https://archive.org/details/jstor-106702/page/n2",
+  "lang": "en",
+  "who": "Caroline Herschel",
+  "work": "Philosophical Transactions 77, no. 1",
+  "short": "Caroline Herschel, 1786",
+  "how": "The discoverer’s own letter, written on the day after the discovery.",
+  "print": "Printed in London in 1787 (Philosophical Transactions 77, p. 2).",
+  "text": "I have taken the opportunity of his absence to ==sweep in the neighbourhood of the sun, in search of comets; and last night, the 1st of August, about 10 o’clock, I found an object very much resembling in colour and brightness the 27th nebula of the Connoissance des Temps, with the difference however of being round. I suspected it to be a comet==; but a haziness coming on, it was not possible intirely to satisfy myself as to its motion till this evening.",
+  "note": "“His” is her brother William, who was traveling in Germany.",
+  "gap": 0
+ },
+ {
+  "year": 1792,
+  "when": "Jan",
+  "title": "Comet 1792 II",
+  "rank": 1,
+  "image": "cel-1792-gregory",
+  "w": 1000,
+  "h": 682,
+  "box": [
+   [
+    0.515,
+    0.095,
+    0.469,
+    0.049
+   ],
+   [
+    0.014,
+    0.161,
+    0.185,
+    0.043
+   ],
+   [
+    0.411,
+    0.445,
+    0.569,
+    0.055
+   ],
+   [
+    0.013,
+    0.513,
+    0.852,
+    0.056
+   ]
+  ],
+  "url": "https://archive.org/details/jstor-106805/page/n1",
+  "lang": "en",
+  "who": "Edward Gregory",
+  "work": "Philosophical Transactions 83, no. 13",
+  "short": "Gregory, Langar, January 1793",
+  "how": "A letter of the discoverer, written two days after the discovery.",
+  "print": "Printed in London in 1793 (Philosophical Transactions 83, p. 50).",
+  "text": "I trouble you with this letter to communicate to you such observations as I have made of ==a comet, which I saw on the 8th instant==. The evening of the 8th being very clear, I was employed in my observatory, in taking differences of right ascension and declination between the planet Venus and Aquarii, when, happening to look towards the north-west part of the hemisphere, ==I saw a star of a hazy appearance, and about the size of a star of the second magnitude==, in the space between the flexure of the Dragon and the foot of Hercules, larger and brighter than I had before remarked in that part of the heavens;",
+  "note": "The letter is dated 10 January 1793. The comet has the number 1792 II because it passed the Sun at the end of December 1792.",
+  "gap": 0
+ },
+ {
+  "year": 1793,
+  "when": "Oct",
+  "title": "Comet 1793 I",
+  "rank": 1,
+  "image": "cel-1793-herschel",
+  "w": 1000,
+  "h": 682,
+  "box": [
+   [
+    0.011,
+    0.494,
+    0.911,
+    0.07
+   ]
+  ],
+  "url": "https://archive.org/details/jstor-106883/page/n1",
+  "lang": "en",
+  "who": "Caroline Herschel",
+  "work": "Philosophical Transactions 84, no. 1",
+  "short": "Caroline Herschel, October 1793",
+  "how": "A letter written by an observer who found the comet for herself on the night before.",
+  "print": "Printed in London in 1794 (Philosophical Transactions 84, p. 1).",
+  "text": "An Account of the Discovery of a Comet. In a Letter from Miss Caroline Herschel, to Joseph Planta, Esq. Sec. R. S. Read November 7, 1793. Sir, ==Last night I discovered a comet near 1st (δ) Ophiuchi==, but clouds covering the part of the heavens where it was, its place could not be obtained. My brother has just now (7 o’clock) determined its situation, as follows. The comet precedes the 1st (δ) Ophiuchi 6′ 34″ in time, and is 1° 25′ more north than that star.",
+  "gap": 0
+ },
+ {
+  "year": 1795,
+  "when": "Nov",
+  "title": "Comet Encke",
+  "rank": 1,
+  "image": "cel-1795-herschel",
+  "w": 1000,
+  "h": 813,
+  "box": [
+   [
+    0.01,
+    0.537,
+    0.973,
+    0.05
+   ],
+   [
+    0.014,
+    0.599,
+    0.736,
+    0.045
+   ]
+  ],
+  "url": "https://archive.org/details/jstor-106999/page/n1",
+  "lang": "en",
+  "who": "Caroline Herschel",
+  "work": "Philosophical Transactions 86, no. 6",
+  "short": "Caroline Herschel, 1795",
+  "how": "The discoverer’s own letter, written on the day after the discovery.",
+  "print": "Printed in London in 1796 (Philosophical Transactions 86, p. 131).",
+  "text": "Account of the Discovery of a new Comet. By Miss Caroline Herschel. In a Letter to Sir Joseph Banks, Bart. K. B. P. R. S. Read November 12, 1795. Sir, Slough, November 8, 1795. ==Last night, in sweeping over a part of the heavens with my 5-feet reflector, I met with a telescopic comet.== To point out its situation I transcribe my Brother’s observations upon it from his Journal. November 7, 1795. 0h 33′ Sidereal time. Place of the comet 2° 20′ np. 37 (γ) Cygni, in a line continued from 66 (υ) through γ nearly.",
+  "gap": 0
+ },
+ {
+  "year": 1846,
+  "when": "Mar",
+  "title": "Biela's comet, split in two",
+  "rank": 1,
+  "image": "cel-1846-challis",
+  "w": 1000,
+  "h": 446,
+  "box": [
+   [
+    0.492,
+    0.105,
+    0.281,
+    0.056
+   ],
+   [
+    0.663,
+    0.827,
+    0.326,
+    0.06
+   ],
+   [
+    0.013,
+    0.909,
+    0.841,
+    0.081
+   ]
+  ],
+  "url": "https://archive.org/details/paper-doi-10_1093_mnras_7_5_73/page/n0",
+  "lang": "en",
+  "who": "James Challis",
+  "work": "Monthly Notices of the Royal Astronomical Society 7",
+  "short": "Challis, Cambridge, January 1846",
+  "how": "A letter of the observer, written within days.",
+  "print": "Printed in London in 1846 (Monthly Notices 7, p. 73). Scan by the Astrophysics Data System.",
+  "text": "On the evening of January 15, when I first sat down to observe it, I said to my assistant, ==‘I see two comets.’== However, on altering the focus of the eyeglass and letting in a little illumination, the smaller of the two comets appeared to resolve itself into a minute star with some haze about it. I observed the comet that evening but a short time, being in a hurry to proceed to observations of the new planet. On first catching sight of it on this evening (Jan. 23), I again saw two comets. Clouds immediately after obscured the comet for half an hour. On resuming my observations, I suspected at first sight that both comets had moved. This suspicion was afterwards confirmed: ==the two comets have moved in equal degree, retaining their relative positions.==",
+  "note": "",
+  "gap": 0
+ },
+ {
+  "year": 1847,
+  "when": "Mar",
+  "title": "Comet 1847 I",
+  "rank": 1,
+  "image": "cel-1847-hind",
+  "w": 1000,
+  "h": 762,
+  "box": [
+   [
+    0.314,
+    0.06,
+    0.668,
+    0.046
+   ],
+   [
+    0.012,
+    0.106,
+    0.587,
+    0.045
+   ],
+   [
+    0.229,
+    0.435,
+    0.51,
+    0.035
+   ]
+  ],
+  "url": "https://archive.org/details/paper-doi-10_1093_mnras_7_14_256a/page/n0",
+  "lang": "en",
+  "who": "John Russell Hind",
+  "work": "Monthly Notices of the Royal Astronomical Society 7",
+  "short": "Hind, London, March 1847",
+  "how": "A letter of the discoverer, written on the day after the observation.",
+  "print": "Printed in London in 1847 (Monthly Notices 7, p. 256). Scan by the Astrophysics Data System.",
+  "text": "I take the liberty to send you two positions of the comet discovered here Feb. 6, ==obtained yesterday in full daylight, and about five hours before the perihelion passage==. The visibility of a comet in the daytime, and within 2° distance from the sun, is a phenomenon of so rare occurrence, that it may in some measure interest you if I give very briefly the particulars of our observations. I had determined, by theory, that the intensity of light on March 30 ought to be 100 times stronger than that of a star of fourth magnitude, and was induced to make preparations for a daylight observation. ==I first saw the comet about 11 A.M.== When the sky was perfectly cloudless about the sun, it had a whitish appearance, which rendered it a matter of no little difficulty to see the comet, but during the passage of some cumuli clouds over the sun, and between the breaks, I obtained some excellent views of the comet, and several observations, which will no doubt be of great assistance in the accurate determination of the elements. The nucleus was nearly, if not perfectly, round, beautifully defined and planetary, the diameter 8″ or 10″. Two faint branches of light formed a divided tail, extending about 40″ from the head, like two longish erect ears or horns rising from each side of the disc. At times I felt certain that the nucleus twinkled.",
+  "gap": 0
+ },
+ {
+  "year": 1847,
+  "when": "Oct",
+  "title": "Comet 1847 VI",
+  "rank": 1,
+  "image": "cel-1847-mitchell",
+  "w": 1000,
+  "h": 154,
+  "box": [
+   [
+    0.066,
+    0.055,
+    0.917,
+    0.229
+   ],
+   [
+    0.015,
+    0.3,
+    0.133,
+    0.192
+   ]
+  ],
+  "url": "https://archive.org/details/paper-doi-10_1093_mnras_8_1_9/page/n0",
+  "lang": "en",
+  "who": "Editors of the Monthly Notices, on the discovery by Maria Mitchell",
+  "work": "Monthly Notices of the Royal Astronomical Society 8",
+  "short": "Discovery by Maria Mitchell, 1847",
+  "how": "A report on the discovery, printed in the next month.",
+  "print": "Printed in London in 1847 (Monthly Notices 8, p. 9). Scan by the Astrophysics Data System.",
+  "text": "==This comet was seen in America, on October 1, by Miss Maria Mitchell==, of Nantucket, and was observed at the Observatory of Cambridge, U.S. October 7. It was seen October 3, at Rome, by Father De Vico; October 7, by Mr. Dawes, with the naked eye,",
+  "gap": 0
+ },
+ {
+  "year": 1851,
+  "when": "Oct",
+  "title": "Comet 1851 IV",
+  "rank": 1,
+  "image": "cel-1851-hartnup",
+  "w": 1000,
+  "h": 215,
+  "box": [
+   [
+    0.31,
+    0.174,
+    0.675,
+    0.128
+   ],
+   [
+    0.013,
+    0.308,
+    0.232,
+    0.122
+   ],
+   [
+    0.646,
+    0.439,
+    0.339,
+    0.125
+   ],
+   [
+    0.014,
+    0.568,
+    0.862,
+    0.126
+   ]
+  ],
+  "url": "https://archive.org/details/paper-doi-10_1093_mnras_12_1_1b/page/n1",
+  "lang": "en",
+  "who": "Observer at the Liverpool Observatory",
+  "work": "Monthly Notices of the Royal Astronomical Society 12",
+  "short": "Liverpool Observatory, 1851",
+  "how": "An eyewitness, in print within weeks.",
+  "print": "Printed in London in 1851 (Monthly Notices 12, p. 2). Scan by the Astrophysics Data System.",
+  "text": "On the 12th further observation was prevented by clouds. The comet was very faint on the 17th. ==The nucleus on the 12th was steadily seen, generally as a very minute star==, but occasionally, for intervals of a few seconds, it appeared quite bright, and had a rather large planetary disc. ==The tail was about 40′ long, and about 2′ broad in the widest part; it was directed from the sun==, and was formed by the curvilinear rays of light proceeding from the nucleus and meeting at the end of the tail, which terminated in a point.",
+  "gap": 0
+ },
+ {
+  "year": 1852,
+  "when": "Oct",
+  "title": "Comet Westphal",
+  "rank": 1,
+  "image": "cel-1852-westphal",
+  "w": 1000,
+  "h": 468,
+  "box": [
+   [
+    0.12,
+    0.095,
+    0.863,
+    0.077
+   ],
+   [
+    0.014,
+    0.172,
+    0.541,
+    0.06
+   ],
+   [
+    0.824,
+    0.619,
+    0.161,
+    0.052
+   ],
+   [
+    0.016,
+    0.697,
+    0.73,
+    0.07
+   ]
+  ],
+  "url": "https://archive.org/details/paper-doi-10_1093_mnras_13_3_81/page/n1",
+  "lang": "en",
+  "who": "Editors of the Monthly Notices, from the reports of Fearnley, Hind and Reslhuber",
+  "work": "Monthly Notices of the Royal Astronomical Society 13",
+  "short": "Fearnley, Hind and others, 1852",
+  "how": "A summary of the observers’ reports, printed within months.",
+  "print": "Printed in London in 1853 (Monthly Notices 13, p. 82). Scan by the Astrophysics Data System.",
+  "text": "On the 11th of October M. Fearnley perceived ==a short ray of light, about 1′ in length, issuing from the nucleus in the direction of the tail==. It is worthy of remark, that, this singular appearance was witnessed on the same night by Mr. Hind, at the observatory of Mr. Bishop, Regent’s Park. (Ast. Nach. No. 839, p. 371). It may be mentioned, also, that phenomena of the same nature were perceived by Kepler in the great comet of 1618 (De Cometis, p. 103), and by Sir John Herschel in Halley’s Comet (Ast. Obs. at the Cape of Good Hope, p. 396). ==The comet at one time was distinctly visible to the naked eye.== It was so seen by M. Reslhuber on the 7th of October. It ceased to be generally visible even in telescopes before the middle of December.",
+  "gap": 0
+ },
+ {
+  "year": 1853,
+  "when": "Apr",
+  "title": "Comet 1853 II",
+  "rank": 1,
+  "image": "cel-1853-vine",
+  "w": 1000,
+  "h": 329,
+  "box": [
+   [
+    0.59,
+    0.028,
+    0.396,
+    0.1
+   ],
+   [
+    0.015,
+    0.134,
+    0.682,
+    0.103
+   ],
+   [
+    0.73,
+    0.244,
+    0.254,
+    0.101
+   ],
+   [
+    0.014,
+    0.347,
+    0.7,
+    0.103
+   ]
+  ],
+  "url": "https://archive.org/details/paper-doi-10_1093_mnras_13_9_272/page/n1",
+  "lang": "en",
+  "who": "W. W. Vine",
+  "work": "Monthly Notices of the Royal Astronomical Society 13",
+  "short": "Vine, at sea off Africa, 1853",
+  "how": "An eyewitness, master’s assistant on H.M. sloop Waterwitch, who was the first on board to see the comet.",
+  "print": "Printed in London in 1853 (Monthly Notices 13, p. 273). Scan by the Astrophysics Data System.",
+  "text": "On April 30, 1853, about 7 P.M., ==I observed a comet bearing W. by S. (true), about 10° above the horizon.== Its distance from Sirius, 37° 41′ 15″; from Aldebaran, 28° 38′ 0″. ==Its tail was 3° 15′ long, and pointed in the direction of Canopus.== Our latitude at the time of observation was 8° 40′ S.; longitude, 12° 38′ E. On May 1st, comet visible, but not so bright as on the previous night, but its altitude about 13° higher. Distance from Sirius, 24° 45′ 20″; Canopus, 39° 50′ 30″; tail 3° long, and pointing in the same direction as before at St. Paul’s de Loando.",
+  "note": "The ship lay off Luanda in Angola.",
+  "gap": 0
+ },
+ {
+  "year": 1853,
+  "when": "Oct",
+  "title": "Comet 1853 IV",
+  "rank": 1,
+  "image": "cel-1853-bruhns",
+  "w": 1000,
+  "h": 232,
+  "box": [
+   [
+    0.067,
+    0.239,
+    0.916,
+    0.147
+   ],
+   [
+    0.015,
+    0.39,
+    0.833,
+    0.154
+   ]
+  ],
+  "url": "https://archive.org/details/paper-doi-10_1093_mnras_13_9_276/page/n1",
+  "lang": "en",
+  "who": "Editors of the Monthly Notices, on the discovery by Bruhns",
+  "work": "Monthly Notices of the Royal Astronomical Society 13",
+  "short": "Discovery by Bruhns, 1853",
+  "how": "The notice of the discovery, printed within weeks.",
+  "print": "Printed in London in 1853 (Monthly Notices 13, p. 277). Scan by the Astrophysics Data System.",
+  "text": "Discovery of a New Comet. By M. Brühns. ==On the night of the 11th September, M. Brühns, of the Berlin Observatory, discovered in the constellation of the Lynx== a pretty large nebulous object, having some resemblance to a cluster of stars, but which from its proper motion he soon recognised to be a comet.",
+  "gap": 0
+ },
+ {
+  "year": 1854,
+  "when": "Jun",
+  "title": "Comet 1854 III",
+  "rank": 1,
+  "image": "cel-1854-klinkerfues",
+  "w": 1000,
+  "h": 361,
+  "box": [
+   [
+    0.069,
+    0.025,
+    0.913,
+    0.096
+   ],
+   [
+    0.015,
+    0.139,
+    0.196,
+    0.058
+   ],
+   [
+    0.7,
+    0.512,
+    0.282,
+    0.091
+   ],
+   [
+    0.014,
+    0.606,
+    0.969,
+    0.097
+   ],
+   [
+    0.014,
+    0.704,
+    0.972,
+    0.1
+   ],
+   [
+    0.014,
+    0.806,
+    0.209,
+    0.071
+   ]
+  ],
+  "url": "https://archive.org/details/paper-doi-10_1093_mnras_14_8_214/page/n0",
+  "lang": "en",
+  "who": "Friedrich Argelander",
+  "work": "Monthly Notices of the Royal Astronomical Society 14",
+  "short": "Argelander on Klinkerfues’s comet, 1854",
+  "how": "A letter written soon after the discovery.",
+  "print": "Printed in London in 1854 (Monthly Notices 14, p. 214). Scan by the Astrophysics Data System.",
+  "text": "==On the 4th of June Herr Klinkerfues, in Göttingen, discovered a new comet.== As I have just learned that the discoverer has not himself made this appearance known to you, I do myself the honour of informing you; and I add at the same time the positions obtained by the discoverer himself, as well as the only ones which the weather has until now allowed us to make. ==The comet is very bright, and could be seen very well in the finder the day before yesterday, very near to the horizon, notwithstanding the light of the full moon.== It has a remarkable thickening near the middle, but neither a defined nucleus nor a tail.",
+  "gap": 0
+ },
+ {
+  "year": 1877,
+  "when": "Apr",
+  "title": "Comet 1877 II",
+  "rank": 1,
+  "image": "cel-1877-pritchard",
+  "w": 1000,
+  "h": 286,
+  "box": [
+   [
+    0.281,
+    0.033,
+    0.705,
+    0.117
+   ],
+   [
+    0.014,
+    0.153,
+    0.973,
+    0.116
+   ],
+   [
+    0.014,
+    0.275,
+    0.278,
+    0.115
+   ],
+   [
+    0.823,
+    0.518,
+    0.161,
+    0.088
+   ],
+   [
+    0.014,
+    0.637,
+    0.537,
+    0.117
+   ]
+  ],
+  "url": "https://archive.org/details/paper-doi-10_1093_mnras_37_6_360/page/n1",
+  "lang": "en",
+  "who": "Charles Pritchard",
+  "work": "Monthly Notices of the Royal Astronomical Society 37",
+  "short": "Pritchard, Oxford, April 1877",
+  "how": "An eyewitness, in print within weeks.",
+  "print": "Printed in London in 1877 (Monthly Notices 37, p. 360). Scan by the Astrophysics Data System.",
+  "text": "This comet as ==first seen here on the 7th inst. was tolerably conspicuous, with considerable condensation, approaching to a planetary nucleus==, the whole nebularity, in early twilight, having a diameter of about a minute and a half. On the 11th inst., without apparent alteration in form or brightness, ==it was distinctly visible in a 2-inch telescope==, and from the character of its orbit may probably become visible to the naked eye about the end of the month.",
+  "gap": 0
+ },
+ {
+  "year": 1881,
+  "when": "Aug",
+  "title": "Comet 1881 IV (Schaeberle)",
+  "rank": 1,
+  "image": "cel-1881-maling",
+  "w": 1000,
+  "h": 415,
+  "box": [
+   [
+    0.31,
+    0.022,
+    0.677,
+    0.086
+   ],
+   [
+    0.015,
+    0.139,
+    0.173,
+    0.076
+   ],
+   [
+    0.455,
+    0.362,
+    0.531,
+    0.084
+   ],
+   [
+    0.014,
+    0.457,
+    0.716,
+    0.088
+   ]
+  ],
+  "url": "https://archive.org/details/paper-doi-10_1093_mnras_42_1_47/page/n2",
+  "lang": "en",
+  "who": "Irwin Maling",
+  "work": "Monthly Notices of the Royal Astronomical Society 42",
+  "short": "Maling, Grenada, July 1881",
+  "how": "An eyewitness, Colonial Secretary of Grenada in the West Indies.",
+  "print": "Printed in London in 1881 (Monthly Notices 42, p. 49). Scan by the Astrophysics Data System.",
+  "text": "I first observed ==a Comet of considerable magnitude on July 14 at 8 P.M.== At that time it seemed to be about 20° from the horizon directly under the Pole star, and to be travelling a course from N.N.W. to S.W. It was passing through the constellation Camelopardus. ==The nucleus was bright, about the size of the most northerly star in Camelopardus.== The nebulosity round the nucleus was very bright, and of a distinctly oval form; the tail brush-shaped, and pointing to the N.E. A bright star was visible south of the nucleus, and another at the lower extremity of the tail. On the 15th, at the same hour, I took advantage of a clear sky and night, and sketched the Comet,",
+  "gap": 0
+ },
+ {
+  "year": 1886,
+  "when": "Apr",
+  "title": "Comet 1886 I",
+  "rank": 1,
+  "image": "cel-1886-fabry",
+  "w": 1000,
+  "h": 117,
+  "box": [
+   [
+    0.418,
+    0.077,
+    0.566,
+    0.302
+   ],
+   [
+    0.016,
+    0.391,
+    0.97,
+    0.306
+   ],
+   [
+    0.015,
+    0.723,
+    0.071,
+    0.199
+   ]
+  ],
+  "url": "https://archive.org/details/paper-doi-10_1093_mnras_46_8_457/page/n1",
+  "lang": "en",
+  "who": "X1886",
+  "work": "Monthly Notices of the Royal Astronomical Society 46",
+  "short": "x",
+  "how": "x",
+  "print": "Printed in London in 1886 (Monthly Notices 46, p. 458). Scan by the Astrophysics Data System.",
+  "text": "Altitude of nucleus 11°. ==Tail about 2° long, like a partially closed fan. Brightness about equal to a second-magnitude star.==",
+  "gap": 0
+ },
+ {
+  "year": 1888,
+  "when": "Apr",
+  "title": "Comet 1888 I",
+  "rank": 1,
+  "image": "cel-1888-eddie",
+  "w": 1000,
+  "h": 472,
+  "box": [
+   [
+    0.675,
+    0.168,
+    0.307,
+    0.073
+   ],
+   [
+    0.02,
+    0.244,
+    0.582,
+    0.07
+   ],
+   [
+    0.315,
+    0.39,
+    0.669,
+    0.07
+   ],
+   [
+    0.02,
+    0.468,
+    0.202,
+    0.066
+   ]
+  ],
+  "url": "https://archive.org/details/paper-doi-10_1093_mnras_48_6_310/page/n1",
+  "lang": "en",
+  "who": "L. A. Eddie",
+  "work": "Monthly Notices of the Royal Astronomical Society 48",
+  "short": "Eddie, Graham’s Town, March 1888",
+  "how": "An eyewitness in South Africa, in print within weeks.",
+  "print": "Printed in London in 1888 (Monthly Notices 48, p. 311). Scan by the Astrophysics Data System.",
+  "text": "March 19.—The comet is still visible, and was last seen by myself on the 17th, when it appeared to be still equal to a 4th mag. star, and when viewed in the 9-inch Calver, ==a very bright object, with a tail of highly condensed matter== which bore well a power of 100. The nucleus appeared to be slightly diffused on the preceding border. ==The tail was 6° in length before Venus-rise on March 13==, when I obtained a favourable view of the comet; but after Venus-rise it could not be traced further than 2½° or 3° beyond the head. When viewed in the reflector the tail could be seen as sharply defined on both borders to about 2°, where it suddenly narrowed to about half its width, the northern half only being continued with sharp outline on its exterior, but rugged on the interior.",
+  "gap": 0
+ },
+ {
+  "year": 1892,
+  "when": "Apr",
+  "title": "Comet 1892 I",
+  "rank": 1,
+  "image": "cel-1892-barnard",
+  "w": 1000,
+  "h": 364,
+  "box": [
+   [
+    0.067,
+    0.221,
+    0.914,
+    0.097
+   ],
+   [
+    0.014,
+    0.32,
+    0.964,
+    0.092
+   ],
+   [
+    0.072,
+    0.704,
+    0.912,
+    0.099
+   ],
+   [
+    0.02,
+    0.802,
+    0.575,
+    0.091
+   ]
+  ],
+  "url": "https://archive.org/details/paper-doi-10_1093_mnras_59_6_354/page/n1",
+  "lang": "en",
+  "who": "Edward Emerson Barnard",
+  "work": "Monthly Notices of the Royal Astronomical Society 59",
+  "short": "Barnard, photographs of April 1892",
+  "how": "The photographer’s own account, written seven years later.",
+  "print": "Printed in London in 1899 (Monthly Notices 59, p. 355). Scan by the Astrophysics Data System.",
+  "text": "Swift’s Comet of 1892. ==This was the first comet to show to the photographic plate the extraordinary changes to which these bodies are subject.== Indeed, if it had not been for the photographic plate we should have known nothing of the extraordinary changes that occurred in this comet and several that have since appeared. ==Photographs taken April 4 and 5 showed that very rapid changes were taking place in the comet==; these changes seemed to culminate in the extraordinary phenomenon of April 7.",
+  "gap": 7
+ },
+ {
+  "year": 1892,
+  "when": "Dec",
+  "title": "Comet Holmes",
+  "rank": 1,
+  "image": "cel-1892-holmes-barnard",
+  "w": 1000,
+  "h": 363,
+  "box": [
+   [
+    0.797,
+    0.59,
+    0.189,
+    0.071
+   ],
+   [
+    0.016,
+    0.679,
+    0.969,
+    0.102
+   ],
+   [
+    0.02,
+    0.774,
+    0.702,
+    0.095
+   ]
+  ],
+  "url": "https://archive.org/details/paper-doi-10_1093_mnras_59_6_354/page/n3",
+  "lang": "en",
+  "who": "Edward Emerson Barnard",
+  "work": "Monthly Notices of the Royal Astronomical Society 59",
+  "short": "Barnard on comet Holmes, 1892-93",
+  "how": "An eyewitness account, written six years later.",
+  "print": "Printed in London in 1899 (Monthly Notices 59, p. 357). Scan by the Astrophysics Data System.",
+  "text": "In some of the stages of its existence, however, its appearance was perfectly cometary. I have a photograph of it on December 10, when its diameter was about ½ degree. It was a well developed comet then, with a nucleus and central brightness and a diffusion of the head away from the Sun. This is a beautiful picture, and the stars shine through the comet everywhere. A month later, ==after it had become excessively faint and diffused, it suddenly (1893 January 16) assumed the form of a bright nebulous star==, and again underwent a process of expanding and diffusion, and finally disappeared.",
+  "gap": 6
+ }
+]

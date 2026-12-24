@@ -160,3 +160,6 @@ Sources for regions with few or no records, from a search on 2026-12-21.
 - **Pankhurst**, on a light in the sky at an Ethiopian church founding in 1456, perhaps Halley's comet. We found it
   only through a blog and have not traced the printed source.
 - Tibet and Mongolia: no source found.
+- **Sao Saimong Mangrai 1981**, *The Padaeng Chronicle and the Jengtung State Chronicle Translated* (University of Michigan): a "strange star" at Kengtung
+  in 1574, perhaps the supernova of 1572. https://doi.org/10.3998/mpub.19301
+- **Mustafa Ali**, *Künhü'l-ahbar*, reign of Selim II: probably the source of Peçevi's great star of AH 980 (the supernova of 1572), perhaps with a month and a place.

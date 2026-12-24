@@ -120,11 +120,8 @@ def test_paragraphs_keep_the_text():
 def test_excerpts_are_shown_as_the_rules_say():
     """data/excerpts/README.md: a picture or the reason why there is none, and the source of each translation."""
     from egs import OUT
-    from egs.excerpts import century, check, rows
+    from egs.excerpts import century, main, rows
     images = OUT / "timeline" / "excerpts"
-    seen = {}
-    for r in rows():
-        assert not check(r, images), (r["file"], r["year"], r["short"], check(r, images))
-        seen.setdefault((r["year"], r["when"], r["title"]), []).append(r["rank"])
-    assert all(len(set(ranks)) == len(ranks) and 1 in ranks for ranks in seen.values()), seen
+    assert not {p.stem for p in images.glob("*.webp")} - {r.get("image") for r in rows()}, "images that no excerpt uses"
+    assert not main(sorted({r["file"] for r in rows()})), "see the list above"
     assert [century(y) for y in (-134, -100, 1, 100, 101, 1572)] == ["bce2", "bce1", "ce1", "ce1", "ce2", "ce16"]

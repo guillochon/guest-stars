@@ -1,0 +1,956 @@
+[
+ {
+  "year": -47,
+  "when": "Jun-Jul",
+  "title": "Guest star east of Juanshe",
+  "rank": 1,
+  "image": "nova-bce47-hanshu",
+  "w": 78,
+  "h": 900,
+  "box": [
+   [
+    0,
+    0.18,
+    0.997,
+    0.56
+   ]
+  ],
+  "who": "Ban Gu and Ma Xu",
+  "work": "Treatise on astronomy, in the Hanshu, chapter 26",
+  "short": "Hanshu, about 110",
+  "lang": "zh",
+  "how": "Written later from the records of the Han court.",
+  "text": "二年五月，==客星見昴分，居卷舌東可五尺==，青白色，炎長…",
+  "en": "In the 2nd year [of Chuyuan], 5th month, ==a guest star was seen in the part of Mao [the Pleiades], about 5 chi east of Juanshe [in Perseus]==. It was bluish-white and its rays were … long.",
+  "note": "The sentence ends on the next page, which gives the length of the rays as 3 cun (0.3 chi).",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06073042.cn/page/n146",
+  "gap": 155
+ },
+ {
+  "year": 29,
+  "when": "",
+  "title": "Guest star invaded Dizuo",
+  "rank": 1,
+  "image": "nova-29-houhanshu",
+  "w": 149,
+  "h": 900,
+  "box": [
+   [
+    0.49,
+    0.341,
+    0.51,
+    0.321
+   ]
+  ],
+  "who": "Fan Ye",
+  "work": "Life of the hermit Yan Guang, in the Hou Hanshu, chapter 113 (83 in modern editions)",
+  "short": "Hou Hanshu, about 440",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories of the Han dynasty.",
+  "text": "…腹上。明日，太史奏==客星犯御座甚急==。帝笑曰：朕故人嚴子陵共臥耳。",
+  "en": "[Yan Guang put a foot on the emperor’s] belly. The next day the grand astrologer reported that ==a guest star had pressed hard against the Emperor’s Seat==. The emperor laughed and said: “It was only that my old friend Yan Ziling and I slept side by side.”",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06064191.cn/page/n68",
+  "gap": 410
+ },
+ {
+  "year": 70,
+  "when": "Dec",
+  "title": "Guest star in Xuanyuan for 48 days",
+  "rank": 1,
+  "image": "nova-70-houhanshu",
+  "w": 157,
+  "h": 900,
+  "box": [
+   [
+    0.517,
+    0.69,
+    0.482,
+    0.295
+   ],
+   [
+    0,
+    0.02,
+    0.517,
+    0.553
+   ]
+  ],
+  "who": "Liu Zhao, who quotes the Gujin zhu",
+  "work": "Treatise on astronomy, in the Hou Hanshu, chapter 21",
+  "short": "Gujin zhu, quoted about 510",
+  "lang": "zh",
+  "how": "A lost book of the 2nd or 3rd century, quoted in a note that Liu Zhao added to the treatise about 510.",
+  "text": "古今注曰：十一月，==客星出軒轅，四十八日==。",
+  "en": "The Gujin zhu says: in the 11th month [of the 13th year of Yongping, November-December 70], ==a guest star came out in Xuanyuan [in Leo and Lynx], for 48 days==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079829.cn/page/n94",
+  "gap": 230
+ },
+ {
+  "year": 101,
+  "when": "Dec",
+  "title": "Small guest star in Xuanyuan",
+  "rank": 1,
+  "image": "nova-101-houhanshu",
+  "w": 149,
+  "h": 900,
+  "box": [
+   [
+    0.497,
+    0.885,
+    0.503,
+    0.11
+   ],
+   [
+    0,
+    0.0,
+    0.497,
+    0.505
+   ]
+  ],
+  "who": "Sima Biao",
+  "work": "Treatise on astronomy, in the Hou Hanshu, chapter 21",
+  "short": "Hou Hanshu, about 300",
+  "lang": "zh",
+  "how": "Written about 200 years later from the records of the Han court.",
+  "text": "十三年…十一月乙丑，==軒轅第四星間有小客星，色青黃==。軒轅為後宮，星出之，為失…",
+  "en": "In the 13th year [of Yongyuan], 11th month, day yichou [30 December 101], ==there was a small guest star at the fourth star of Xuanyuan, bluish-yellow in color==. Xuanyuan is the palace of the empress. When a star comes out there, it stands for a loss …",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079829.cn/page/n108",
+  "gap": 200
+ },
+ {
+  "year": 107,
+  "when": "Sep",
+  "title": "Guest star south-west of Hu",
+  "rank": 1,
+  "image": "nova-107-houhanshu",
+  "w": 148,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.61,
+    0.499,
+    0.385
+   ],
+   [
+    0,
+    0.002,
+    0.499,
+    0.046
+   ]
+  ],
+  "who": "Sima Biao",
+  "work": "Treatise on astronomy, in the Hou Hanshu, chapter 21",
+  "short": "Hou Hanshu, about 300",
+  "lang": "zh",
+  "how": "Written about 200 years later from the records of the Han court.",
+  "text": "八月戊申，==客星在東井、弧星西南==。",
+  "en": "In the 8th month, day wushen [13 September 107], ==a guest star was south-west of Dongjing [in Gemini] and the star Hu [in Canis Major and Puppis]==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079829.cn/page/n111",
+  "gap": 195
+ },
+ {
+  "year": 125,
+  "when": "Dec",
+  "title": "Guest star at Tianshi",
+  "rank": 1,
+  "image": "nova-125-houhanshu",
+  "w": 175,
+  "h": 900,
+  "box": [
+   [
+    0,
+    0.335,
+    1,
+    0.57
+   ]
+  ],
+  "who": "Sima Biao",
+  "work": "Treatise on astronomy, in the Hou Hanshu, chapter 21",
+  "short": "Hou Hanshu, about 300",
+  "lang": "zh",
+  "how": "Written about 200 years later from the records of the Han court.",
+  "text": "十一月，==客星見天市==。",
+  "en": "In the 11th month [of the 4th year of Yanguang, December 125 to January 126], ==a guest star was seen in Tianshi [the Heavenly Market, around Hercules and Ophiuchus]==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079829.cn/page/n118",
+  "gap": 175
+ },
+ {
+  "year": 304,
+  "when": "Jun-Jul",
+  "title": "Guest star guarding Bi",
+  "rank": 1,
+  "image": "nova-304-jinshu",
+  "w": 101,
+  "h": 900,
+  "box": [
+   [
+    0,
+    0.392,
+    0.998,
+    0.277
+   ]
+  ],
+  "who": "Li Chunfeng",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 13",
+  "short": "Jinshu, 648",
+  "lang": "zh",
+  "how": "Compiled in the 640s from older histories of the Jin dynasty.",
+  "text": "永興元年五月，==客星守畢==。",
+  "en": "In the 1st year of the epoch Yung Hing, the 5th moon, ==there was a strange star in S. D. Peih==.",
+  "by": "John Williams, Observations of Comets (1871)",
+  "by_url": "https://archive.org/details/observationsofco00will/page/n68",
+  "note": "Williams writes “strange star” for “guest star”, and “S. D.” for a stellar division, one of the 28 lunar lodges. Peih, now written Bi, is in Taurus. The Chinese says more exactly that the star “guarded” Bi, a word for an object that stays in place.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06058785.cn/page/n94",
+  "gap": 340
+ },
+ {
+  "year": 369,
+  "when": "Mar-Apr",
+  "title": "Guest star at the western wall of Ziwei",
+  "rank": 1,
+  "image": "nova-369-jinshu",
+  "w": 75,
+  "h": 900,
+  "box": [
+   [
+    0,
+    0.395,
+    1,
+    0.35
+   ]
+  ],
+  "who": "Li Chunfeng",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 13",
+  "short": "Jinshu, 648",
+  "lang": "zh",
+  "how": "Compiled in the 640s from older histories of the Jin dynasty.",
+  "text": "海西太和四年二月，==客星見紫宮西垣==，至七月乃滅。",
+  "en": "In the reign of Te Yih, the 4th year of the epoch Tae Ho, the 2nd moon, ==a strange star was seen in Tsze Kung, near its western boundary==. In the 7th moon it disappeared.",
+  "by": "John Williams, Observations of Comets (1871)",
+  "by_url": "https://archive.org/details/observationsofco00will/page/n70",
+  "note": "Williams writes “strange star” for “guest star”. Tsze Kung, now written Zigong, is the Purple Palace, the region around the celestial pole.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06058785.cn/page/n98",
+  "gap": 280
+ },
+ {
+  "year": 437,
+  "when": "Feb 26",
+  "title": "Yellow star by day beside Dongjing",
+  "rank": 1,
+  "image": "nova-437-weishu",
+  "w": 150,
+  "h": 900,
+  "box": [
+   [
+    0.494,
+    0.305,
+    0.506,
+    0.624
+   ],
+   [
+    0.494,
+    0.929,
+    0.506,
+    0.066
+   ],
+   [
+    0,
+    0.002,
+    0.494,
+    0.127
+   ]
+  ],
+  "who": "Wei Shou",
+  "work": "Treatise on the signs in the sky, in the Weishu, chapter 105",
+  "short": "Weishu, 554",
+  "lang": "zh",
+  "how": "Written about 120 years later from the records of the Northern Wei court.",
+  "text": "三年正月壬午，==有星晡前晝見東北，在井左右，色黃，大如橘==。",
+  "en": "In the 3rd year [of Taiyan], 1st month, day renwu [26 February 437], ==there was a star, seen by day in the northeast before the late afternoon. It was beside Jing [in Gemini], yellow in color and as large as an orange==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079233.cn/page/n41",
+  "gap": 117
+ },
+ {
+  "year": 722,
+  "when": "Aug 19",
+  "title": "Guest star beside Gedao for five days",
+  "rank": 1,
+  "image": "nova-722-shokunihongi",
+  "w": 100,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.8,
+    0.5,
+    0.173
+   ],
+   [
+    0,
+    0.005,
+    0.5,
+    0.227
+   ]
+  ],
+  "who": "Court history of Japan",
+  "work": "Shoku Nihongi, book 9",
+  "short": "Shoku Nihongi, 797",
+  "lang": "zh",
+  "how": "Finished in 797 from the records of the Japanese court.",
+  "text": "秋七月壬申，==有客星見閣道邊，凡五日==。",
+  "en": "In autumn, 7th month, day renshen [19 August 722], ==there was a guest star, seen beside Gedao [in Cassiopeia], for five days in all==.",
+  "print": "Printed in Tokyo in 1883. National Diet Library.",
+  "url": "https://dl.ndl.go.jp/pid/772323/1/91",
+  "gap": 75
+ },
+ {
+  "year": 829,
+  "when": "Nov",
+  "title": "Guest star at Shuiwei",
+  "rank": 1,
+  "image": "nova-829-tangshu",
+  "w": 152,
+  "h": 900,
+  "box": [
+   [
+    0,
+    0.41,
+    0.999,
+    0.578
+   ]
+  ],
+  "who": "Ouyang Xiu and others",
+  "work": "Treatise on astronomy, in the Xin Tangshu, chapter 32",
+  "short": "Xin Tangshu, 1060",
+  "lang": "zh",
+  "how": "Compiled about 220 years later from the records of the Tang court.",
+  "text": "三年十月，==客星見于水位==。",
+  "en": "In the 3rd year of the same epoch, the 10th moon, ==a strange star was seen in Shwuy Wei==.",
+  "by": "John Williams, Observations of Comets (1871)",
+  "by_url": "https://archive.org/details/observationsofco00will/page/n87",
+  "note": "Williams writes “strange star” for “guest star”. The epoch is Taihe. Shwuy Wei, now written Shuiwei, is in Cancer and Canis Minor.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06060821.cn/page/n141",
+  "gap": 230
+ },
+ {
+  "year": 837,
+  "when": "Apr 29",
+  "title": "Guest star below Dongjing",
+  "rank": 1,
+  "image": "nova-837a-tangshu",
+  "w": 146,
+  "h": 900,
+  "box": [
+   [
+    0.514,
+    0.34,
+    0.486,
+    0.315
+   ],
+   [
+    0,
+    0.485,
+    0.514,
+    0.275
+   ]
+  ],
+  "who": "Ouyang Xiu and others",
+  "work": "Treatise on astronomy, in the Xin Tangshu, chapter 32",
+  "short": "Xin Tangshu, 1060",
+  "lang": "zh",
+  "how": "Compiled about 220 years later from the records of the Tang court.",
+  "text": "甲申，==客星出于東井下==。…四月丙午，==東井下客星沒==。",
+  "en": "In the same moon, day Kea Shin, ==a strange star was seen in the lower part of S. D. Tsing, to the east==. … In the 4th moon of the same year, day Ping Woo, ==the strange star seen in the lower part of S. D. Tsing, to the east, disappeared==.",
+  "by": "John Williams, Observations of Comets (1871)",
+  "by_url": "https://archive.org/details/observationsofco00will/page/n88",
+  "note": "Williams writes “strange star” for “guest star”, and “S. D.” for a stellar division, one of the 28 lunar lodges. “Tsing, to the east” is Dongjing, the Eastern Well, in Gemini. The two days are 29 April and 21 May 837.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06060821.cn/page/n142",
+  "gap": 223
+ },
+ {
+  "year": 837,
+  "when": "May 3",
+  "title": "Guest star in Duanmen near Pingxing",
+  "rank": 1,
+  "image": "nova-837b-tangshu",
+  "w": 220,
+  "h": 900,
+  "box": [
+   [
+    0.676,
+    0.74,
+    0.324,
+    0.258
+   ],
+   [
+    0.333,
+    0.003,
+    0.343,
+    0.286
+   ],
+   [
+    0,
+    0,
+    0.333,
+    0.24
+   ]
+  ],
+  "who": "Ouyang Xiu and others",
+  "work": "Treatise on astronomy, in the Xin Tangshu, chapter 32",
+  "short": "Xin Tangshu, 1060",
+  "lang": "zh",
+  "how": "Compiled about 220 years later from the records of the Tang court.",
+  "text": "戊子，==客星別出于端門內，近屏星==。…五月癸酉，==端門內客星沒==。",
+  "en": "On the day Woo Tsze ==a strange star was seen within Twan Mun, near the star Ping==. … In the 5th moon, day Kwei Yew, ==the strange star seen in Twan Mun disappeared==.",
+  "by": "John Williams, Observations of Comets (1871)",
+  "by_url": "https://archive.org/details/observationsofco00will/page/n89",
+  "note": "Williams writes “strange star” for “guest star”. Twan Mun, now written Duanmen, is a gate in the south of the Supreme Palace, in Virgo. The two days are 3 May and 17 June 837.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06060821.cn/page/n142",
+  "gap": 223
+ },
+ {
+  "year": 1011,
+  "when": "Feb 8",
+  "title": "Guest star before the head of Nandou",
+  "rank": 1,
+  "image": "nova-1011-songshi",
+  "w": 146,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.909,
+    0.5,
+    0.091
+   ],
+   [
+    0,
+    0,
+    0.5,
+    0.152
+   ]
+  ],
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 56",
+  "short": "Songshi, finished 1345",
+  "lang": "zh",
+  "how": "Compiled in 1343-1345 from the records of the Song court astronomers.",
+  "text": "大中祥符四年正月丁丑，==見南斗魁前==。",
+  "en": "In the 4th year of Dazhong Xiangfu, 1st month, day dingchou [8 February 1011], ==one was seen before the head of Nandou== [the Southern Dipper, in Sagittarius].",
+  "note": "The words “guest star” stand at the head of the list from which these lines come.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06060924.cn/page/n58",
+  "gap": 334
+ },
+ {
+  "year": 1073,
+  "when": "Sep 10",
+  "title": "Guest star south of Dongbi",
+  "rank": 1,
+  "image": "nova-1073-goryeosa",
+  "w": 157,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.856,
+    0.5,
+    0.138
+   ],
+   [
+    0,
+    0.017,
+    0.5,
+    0.233
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "lang": "zh",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "text": "八月丁丑，太白晝見，==客星見于東璧星南==。",
+  "en": "In the 8th month, day dingchou [10 September 1073], Venus was seen by day and ==a guest star was seen south of the star Dongbi== [in Pegasus].",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "url": "https://dl.ndl.go.jp/pid/991069/1/11",
+  "gap": 378
+ },
+ {
+  "year": 1074,
+  "when": "Aug 19",
+  "title": "Guest star as large as a melon at Dongbi",
+  "rank": 1,
+  "image": "nova-1074-goryeosa",
+  "w": 133,
+  "h": 900,
+  "box": [
+   [
+    0,
+    0.287,
+    1,
+    0.698
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "lang": "zh",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "text": "七月庚申，==客星見東璧星南，大如木瓜==。",
+  "en": "In the 7th month, day gengshen [19 August 1074], ==a guest star was seen south of the star Dongbi [in Pegasus], as large as a quince==.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "url": "https://dl.ndl.go.jp/pid/991069/1/11",
+  "gap": 377
+ },
+ {
+  "year": 1138,
+  "when": "Jun-Jul",
+  "title": "Guest star guarding Lou",
+  "rank": 1,
+  "image": "nova-1138-songshi",
+  "w": 156,
+  "h": 900,
+  "box": [
+   [
+    0,
+    0.516,
+    1,
+    0.194
+   ]
+  ],
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 56",
+  "short": "Songshi, finished 1345",
+  "lang": "zh",
+  "how": "Compiled in 1343-1345 from the records of the Song court astronomers.",
+  "text": "…興八年五月，==守婁==，魯分也。",
+  "en": "In the 8th year of Shaoxing, 5th month [June-July 1138], ==one guarded Lou== [in Aries], which stands for the land of Lu.",
+  "note": "The words “guest star” stand at the head of the list from which these lines come.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06060924.cn/page/n59",
+  "gap": 207
+ },
+ {
+  "year": 1139,
+  "when": "Mar 23",
+  "title": "Guest star guarding Kang",
+  "rank": 1,
+  "image": "nova-1139-songshi",
+  "w": 139,
+  "h": 900,
+  "box": [
+   [
+    0,
+    0.535,
+    1,
+    0.2
+   ]
+  ],
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 56",
+  "short": "Songshi, finished 1345",
+  "lang": "zh",
+  "how": "Compiled in 1343-1345 from the records of the Song court astronomers.",
+  "text": "九年二月壬申，==守亢==，陳分也。",
+  "en": "In the 9th year [of Shaoxing], 2nd month, day renshen [23 March 1139], ==one guarded Kang== [in Virgo], which stands for the land of Chen.",
+  "note": "The words “guest star” stand at the head of the list from which these lines come.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06060924.cn/page/n59",
+  "gap": 206
+ },
+ {
+  "year": 1203,
+  "when": "Jul 28",
+  "title": "Guest star in the lodge of Wei",
+  "rank": 1,
+  "image": "nova-1203-songshi",
+  "w": 144,
+  "h": 900,
+  "box": [
+   [
+    0,
+    0,
+    0.515,
+    0.63
+   ]
+  ],
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 56",
+  "short": "Songshi, finished 1345",
+  "lang": "zh",
+  "how": "Compiled in 1343-1345 from the records of the Song court astronomers.",
+  "text": "嘉泰三年六月乙卯，==出東南尾宿間，色青白，大如填星==。甲子，守尾。",
+  "en": "In the 3rd year of Jiatai, 6th month, day yimao [28 July 1203], ==one came out in the southeast in the lodge Wei [the tail of Scorpius], bluish-white in color and as large as Saturn==. On day jiazi [6 August] it guarded Wei.",
+  "note": "The words “guest star” stand at the head of the list from which these lines come.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06060924.cn/page/n60",
+  "gap": 142
+ },
+ {
+  "year": 1224,
+  "when": "Jul 11",
+  "title": "Guest star guarding Wei",
+  "rank": 1,
+  "image": "nova-1224-songshi",
+  "w": 144,
+  "h": 900,
+  "box": [
+   [
+    0,
+    0.244,
+    0.515,
+    0.149
+   ]
+  ],
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 56",
+  "short": "Songshi, finished 1345",
+  "lang": "zh",
+  "how": "Compiled in 1343-1345 from the records of the Song court astronomers.",
+  "text": "嘉定十七年六月己丑，==犯尾宿==。",
+  "en": "In the 17th year of Jiading, 6th month, day jichou [11 July 1224], ==one trespassed against the lodge Wei== [the tail of Scorpius].",
+  "note": "The words “guest star” stand at the head of the list from which these lines come.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06060924.cn/page/n60",
+  "gap": 121
+ },
+ {
+  "year": 1240,
+  "when": "Aug 17",
+  "title": "Guest star in the lodge of Wei",
+  "rank": 1,
+  "image": "nova-1240-songshi",
+  "w": 142,
+  "h": 900,
+  "box": [
+   [
+    0,
+    0.714,
+    1,
+    0.275
+   ]
+  ],
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 56",
+  "short": "Songshi, finished 1345",
+  "lang": "zh",
+  "how": "Compiled in 1343-1345 from the records of the Song court astronomers.",
+  "text": "嘉熙四年七月庚寅，==出尾宿==。",
+  "en": "In the 4th year of Jiaxi, 7th month, day gengyin [17 August 1240], ==one came out in the lodge Wei== [the tail of Scorpius].",
+  "note": "The words “guest star” stand at the head of the list from which these lines come.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06060924.cn/page/n60",
+  "gap": 105
+ },
+ {
+  "year": 1356,
+  "when": "May 3",
+  "title": "Guest star near the moon",
+  "rank": 1,
+  "image": "nova-1356-goryeosa",
+  "w": 247,
+  "h": 900,
+  "box": [
+   [
+    0,
+    0.494,
+    1,
+    0.506
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "lang": "zh",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "text": "四月癸丑，==客星犯月==。",
+  "en": "In the 4th month [of the 5th year of King Gongmin], day guichou [3 May 1356], ==a guest star trespassed against the moon==.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "url": "https://dl.ndl.go.jp/pid/991069/1/33",
+  "gap": 95
+ },
+ {
+  "year": 1408,
+  "when": "Oct 24",
+  "title": "Star like a lamp near Niandao",
+  "rank": 1,
+  "image": "nova-1404-mingshi",
+  "w": 117,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.673,
+    0.499,
+    0.327
+   ],
+   [
+    0,
+    0.01,
+    0.499,
+    0.709
+   ]
+  ],
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 27",
+  "short": "Mingshi, finished 1739",
+  "lang": "zh",
+  "how": "Compiled from the late 17th century to 1739 from the records of the Ming court.",
+  "text": "==永樂二年十月庚辰，輦道東南有星如盞，黃色，光潤而不行==。",
+  "en": "==In the 2nd year of Yongle, 10th month, day gengchen [14 November 1404], there was a star southeast of Niandao [in Lyra and Cygnus], like a lamp cup, yellow, bright and smooth, and it did not move==.",
+  "note": "This history puts the star in 1404, probably by an error in copying. The daily record of the Ming court has the same words under 24 October 1408.",
+  "print": "A manuscript copy of the Qing period.",
+  "url": "https://archive.org/details/nlc-892-cbm0194-367262/page/n57",
+  "gap": 330
+ },
+ {
+  "year": 1430,
+  "when": "Sep 9",
+  "title": "Guest star beside Nanhe",
+  "rank": 1,
+  "image": "nova-1430-mingshi",
+  "w": 128,
+  "h": 900,
+  "box": [
+   [
+    0.494,
+    0.376,
+    0.501,
+    0.624
+   ],
+   [
+    0,
+    0.01,
+    0.494,
+    0.233
+   ]
+  ],
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 27",
+  "short": "Mingshi, finished 1739",
+  "lang": "zh",
+  "how": "Compiled from the late 17th century to 1739 from the records of the Ming court.",
+  "text": "宣德五年八月庚寅，==有星見南河旁，如彈丸大，色青黑，凡二十六日滅==。",
+  "en": "In the reign of Seuen Tsung, the 5th year of epoch Seuen Tih, the 8th moon, day Kang Yin, ==a star was seen near Nan Ho. It resembled a large round ball. Its colour was a dark blue. It was seen altogether for 26 days, and then disappeared==.",
+  "by": "John Williams, Observations of Comets (1871)",
+  "by_url": "https://archive.org/details/observationsofco00will/page/n129",
+  "note": "Nan Ho, now written Nanhe, is the Southern River, in Canis Minor.",
+  "print": "A manuscript copy of the Qing period.",
+  "url": "https://archive.org/details/nlc-892-cbm0194-367262/page/n57",
+  "gap": 309
+ },
+ {
+  "year": 1437,
+  "when": "Mar 11",
+  "title": "Guest star in Wei",
+  "rank": 1,
+  "image": "nova-1437-sejong",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.511,
+    0.53,
+    0.489,
+    0.47
+   ],
+   [
+    0,
+    0.002,
+    0.511,
+    0.384
+   ]
+  ],
+  "who": "Court record of King Sejong",
+  "work": "Sejong sillok, book 76",
+  "short": "Sejong sillok, 1454",
+  "lang": "zh",
+  "how": "Compiled by 1454 from the daily records of the Joseon court.",
+  "text": "==客星始見尾第二、三星間，近第三星，隔半尺許，凡十四日==。",
+  "en": "==A guest star was first seen between the second and the third star of Wei [the tail of Scorpius], near the third star, about half a chi away. It lasted 14 days in all==.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kda_11902005_001",
+  "gap": 17
+ },
+ {
+  "year": 1469,
+  "when": "Feb-Mar",
+  "title": "Guest star",
+  "rank": 1,
+  "image": "nova-1469-hiromitsu",
+  "w": 101,
+  "h": 900,
+  "box": [
+   [
+    0.504,
+    0.846,
+    0.496,
+    0.15
+   ],
+   [
+    0,
+    0.024,
+    0.504,
+    0.206
+   ]
+  ],
+  "who": "Machi Hiromitsu",
+  "work": "Diary of Machi Hiromitsu, quoted in the Dai Nihon shiryo, part 8, volume 2, p. 669",
+  "short": "Machi Hiromitsu, court noble, 1469",
+  "lang": "zh",
+  "how": "A court noble who copied the edict that changed the name of the era.",
+  "text": "應仁三年四月改元事…詔書…==去二月，既見異星之變==。",
+  "en": "On the change of the era name in the 4th month of the 3rd year of Onin [1469] … The edict: … ==in the 2nd month of this year the strange sight of an unusual star was already seen==.",
+  "print": "Printed in Tokyo in 1915. National Diet Library.",
+  "url": "https://dl.ndl.go.jp/pid/3450584/1/380",
+  "gap": 0
+ },
+ {
+  "year": 1469,
+  "when": "Feb-Mar",
+  "title": "Guest star",
+  "rank": 2,
+  "image": "nova-1469-tsutsui",
+  "w": 92,
+  "h": 900,
+  "box": [
+   [
+    0.496,
+    0.426,
+    0.504,
+    0.248
+   ]
+  ],
+  "who": "Chronicle of the Tsutsui family of Nara",
+  "work": "Zoho Tsutsui kaki, quoted in the Dai Nihon shiryo, part 8, volume 2, p. 669",
+  "short": "Chronicle of the Tsutsui family",
+  "lang": "ja",
+  "how": "A later chronicle of a family of warriors in Nara.",
+  "text": "文明元年==三月五日ヨリ客星==出タリ、順盛於春日社中臣祓ヲ讀シメ、其月ノ中ニ光リ消ル",
+  "en": "In the 1st year of Bunmei [1469], ==from the 5th day of the 3rd month, a guest star== came out. Junsei had the Nakatomi purification read at the Kasuga shrine, and within that month its light went out.",
+  "note": "The editors of 1915 think that “the 5th day of the 3rd month” is probably an error.",
+  "print": "Printed in Tokyo in 1915. National Diet Library.",
+  "url": "https://dl.ndl.go.jp/pid/3450584/1/380",
+  "gap": 100
+ },
+ {
+  "year": 1592,
+  "when": "Nov 28",
+  "title": "Guest star in Tiancang",
+  "rank": 1,
+  "image": "nova-1592a-seonjo",
+  "w": 109,
+  "h": 900,
+  "box": [
+   [
+    0,
+    0.379,
+    1,
+    0.614
+   ]
+  ],
+  "who": "Court record of King Seonjo",
+  "work": "Seonjo sillok, book 31",
+  "short": "Seonjo sillok, 1616",
+  "lang": "zh",
+  "how": "Compiled by 1616 from the daily records of the Joseon court.",
+  "text": "夜一更，==客星見於天倉星==。",
+  "en": "In the first watch of the night ==a guest star was seen at the star Tiancang== [in Cetus].",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kna_12510025_005",
+  "gap": 24
+ },
+ {
+  "year": 1592,
+  "when": "Nov 30",
+  "title": "Guest star east of Wangliang",
+  "rank": 1,
+  "image": "nova-1592b-seonjo",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0,
+    0.105,
+    0.5,
+    0.23
+   ]
+  ],
+  "who": "Court record of King Seonjo",
+  "work": "Seonjo sillok, book 31",
+  "short": "Seonjo sillok, 1616",
+  "lang": "zh",
+  "how": "Compiled by 1616 from the daily records of the Joseon court.",
+  "text": "夜一更，客星見於天倉星，==客星見於王良東==。",
+  "en": "In the first watch of the night a guest star was seen at the star Tiancang [in Cetus], and ==a guest star was seen east of Wangliang== [in Cassiopeia].",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kna_12510027_004",
+  "gap": 24
+ },
+ {
+  "year": 1592,
+  "when": "Dec 4",
+  "title": "Guest star west of Wangliang",
+  "rank": 1,
+  "image": "nova-1592c-seonjo",
+  "w": 88,
+  "h": 900,
+  "box": [
+   [
+    0,
+    0.5,
+    0.508,
+    0.245
+   ]
+  ],
+  "who": "Court record of King Seonjo",
+  "work": "Seonjo sillok, book 32",
+  "short": "Seonjo sillok, 1616",
+  "lang": "zh",
+  "how": "Compiled by 1616 from the daily records of the Joseon court.",
+  "text": "十一月朔丁巳…客星見於天倉星內，客星見於王良東，==客星見於西第一星==。",
+  "en": "On the first day of the 11th month, day dingsi [4 December 1592] … a guest star was seen within the star Tiancang [in Cetus], a guest star was seen east of Wangliang [in Cassiopeia], and ==a guest star was seen at the first star from the west==.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kna_12511001_002",
+  "gap": 24
+ },
+ {
+  "year": 1592,
+  "when": "Dec 12",
+  "title": "Guest star above Kui",
+  "rank": 1,
+  "image": "nova-1592d-seonjo",
+  "w": 88,
+  "h": 900,
+  "box": [
+   [
+    0,
+    0.182,
+    0.507,
+    0.224
+   ]
+  ],
+  "who": "Court record of King Seonjo",
+  "work": "Seonjo sillok, book 32",
+  "short": "Seonjo sillok, 1616",
+  "lang": "zh",
+  "how": "Compiled by 1616 from the daily records of the Joseon court.",
+  "text": "乙丑，夜一更，客星見於天倉東，又見於王良東，又見於西第一星之內，==又見於奎星上==。",
+  "en": "Day yichou [12 December 1592]. In the first watch of the night a guest star was seen east of Tiancang [in Cetus]. One was also seen east of Wangliang [in Cassiopeia], one within the first star from the west, and ==one above the star Kui== [in Andromeda and Pisces].",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kna_12511009_001",
+  "gap": 24
+ }
+]

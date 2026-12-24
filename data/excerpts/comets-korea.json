@@ -1,0 +1,3116 @@
+[
+ {
+  "year": -44,
+  "when": "summer",
+  "title": "Caesar's comet",
+  "rank": 1,
+  "image": "ck--44-0-samguksagi",
+  "w": 75,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.542,
+    0.802,
+    0.45
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 1",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "十四年夏四月。==有星孛于參==。",
+  "en": "In the 14th year [of King Hyeokgeose of Silla], summer, 4th month [May 44 BCE], ==there was a bushy star at Shen== [in Orion].",
+  "gap": 1189,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/10"
+ },
+ {
+  "year": 46,
+  "when": "winter",
+  "title": "Bushy star in the south for twenty days",
+  "rank": 1,
+  "image": "ck-46-1-samguksagi",
+  "w": 40,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.62,
+    0.806,
+    0.376
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 14",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "三年秋七月。王東狩獲白獐。冬十一月。==星孛于南。二十日而滅==。",
+  "en": "In the 3rd year [of King Minjung of Goguryeo], autumn, 7th month, the king hunted in the east and caught a white deer. In winter, the 11th month [46], ==a star was bushy in the south. After 20 days it went out==.",
+  "gap": 1099,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/80"
+ },
+ {
+  "year": 54,
+  "when": "spring",
+  "title": "Bushy star at Zigong",
+  "rank": 1,
+  "image": "ck-54-2-samguksagi",
+  "w": 72,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.561,
+    0.812,
+    0.431
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 1",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "三十一年春二月。==星孛于紫宮==。",
+  "en": "In the 31st year [of King Yuri of Silla], spring, 2nd month [54], ==a star was bushy at Zigong== [the region around the pole].",
+  "gap": 1091,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/12"
+ },
+ {
+  "year": 59,
+  "when": "summer",
+  "title": "Bushy star at Tianchuan",
+  "rank": 1,
+  "image": "ck-59-3-samguksagi",
+  "w": 105,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.239,
+    0.812,
+    0.75
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 1",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "六月。==有星孛于天船==。",
+  "en": "[In the 3rd year of King Talhae of Silla,] 6th month [59], ==there was a bushy star at Tianchuan== [in Perseus].",
+  "gap": 1086,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/12"
+ },
+ {
+  "year": 79,
+  "when": "spring",
+  "title": "Broom star in the east then north for twenty days",
+  "rank": 1,
+  "image": "ck-79-4-samguksagi",
+  "w": 44,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.323,
+    0.8,
+    0.672
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 1",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "二十三年春二月。==彗星見東方。又見北方。二十日乃滅==。",
+  "en": "In the 23rd year [of King Talhae of Silla], spring, 2nd month [79], ==a broom star was seen in the east. It was seen again in the north. It went out only after 20 days==.",
+  "gap": 1066,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/13"
+ },
+ {
+  "year": 85,
+  "when": "May-Jun",
+  "title": "Guest star entered Zigong",
+  "rank": 1,
+  "image": "ck-85-5-samguksagi",
+  "w": 123,
+  "h": 900,
+  "box": [
+   [
+    0.098,
+    0.379,
+    0.814,
+    0.609
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 1",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "夏四月。==客星入紫微==。",
+  "en": "[In the 6th year of King Pasa of Silla,] summer, 4th month [85], ==a guest star entered Ziwei== [the region around the pole].",
+  "gap": 1060,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/13"
+ },
+ {
+  "year": 128,
+  "when": "autumn",
+  "title": "Long star across the sky",
+  "rank": 1,
+  "image": "ck-128-6-samguksagi",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.619,
+    0.807,
+    0.371
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 1",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "十七年秋八月。==長星竟天==。",
+  "en": "In the 17th year [of King Jima of Silla], autumn, 8th month [128], ==a long star stretched across the sky==.",
+  "gap": 1017,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/14"
+ },
+ {
+  "year": 149,
+  "when": "autumn",
+  "title": "Bushy star at Tianshi",
+  "rank": 1,
+  "image": "ck-149-7-samguksagi",
+  "w": 98,
+  "h": 900,
+  "box": [
+   [
+    0.098,
+    0.339,
+    0.814,
+    0.649
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 1",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "秋八月。==有星孛于天市==。",
+  "en": "[In the 16th year of King Ilseong of Silla,] autumn, 8th month [149], ==there was a bushy star at Tianshi== [in Ophiuchus and Serpens].",
+  "gap": 996,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/15"
+ },
+ {
+  "year": 153,
+  "when": "Nov-Dec",
+  "title": "Broom star in the east then the north-east",
+  "rank": 1,
+  "image": "ck-153-8-samguksagi",
+  "w": 45,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.463,
+    0.807,
+    0.532
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 1",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "二十年冬十月。宮門災。==彗星見東方。又見東北方==。",
+  "en": "In the 20th year [of King Ilseong of Silla], winter, 10th month [153], the palace gate burned. ==A broom star was seen in the east. It was seen again in the northeast==.",
+  "gap": 992,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/15"
+ },
+ {
+  "year": 182,
+  "when": "autumn",
+  "title": "Bushy star at Taiwei after a red vapor",
+  "rank": 1,
+  "image": "ck-182-9-samguksagi",
+  "w": 47,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.79,
+    0.8,
+    0.205
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 16",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "四年春三月甲寅夜。赤氣貫於大微、如蛇。秋七月。==星孛于大微==。",
+  "en": "In the 4th year [of King Gogukcheon of Goguryeo], spring, 3rd month, in the night of day jiayin [182], a red vapor ran through Taiwei like a snake. In autumn, the 7th month, ==a star was bushy at Taiwei== [in Leo and Virgo].",
+  "gap": 963,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/85"
+ },
+ {
+  "year": 186,
+  "when": "Nov",
+  "title": "Bushy star in the northwest",
+  "rank": 1,
+  "image": "ck-186-10-samguksagi",
+  "w": 42,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.526,
+    0.812,
+    0.469
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 23",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "二十一年冬十月。無雪而雷。==星孛于西北。二十日而滅==。",
+  "en": "In the 21st year [of King Chogo of Baekje], winter, 10th month [186], there was no snow, but there was thunder. ==A star was bushy in the northwest. After 20 days it went out==.",
+  "gap": 959,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/119"
+ },
+ {
+  "year": 191,
+  "when": "Oct",
+  "title": "White Chiyou banner south of Jiao and Kang",
+  "rank": 1,
+  "image": "ck-191-11-samguksagi",
+  "w": 73,
+  "h": 900,
+  "box": [
+   [
+    0.098,
+    0.42,
+    0.814,
+    0.572
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 2",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "八年秋九月。==蚩尤旗見于角亢==。",
+  "en": "In the 8th year [of King Beolhyu of Silla], autumn, 9th month [191], ==a Chiyou banner [a comet with a curved tail] was seen at Jiao and Kang== [in Virgo].",
+  "gap": 954,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/16"
+ },
+ {
+  "year": 204,
+  "when": "Dec-Jan",
+  "title": "Bushy star at Dongjing and Yugui",
+  "rank": 1,
+  "image": "ck-204-13-samguksagi",
+  "w": 141,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.376,
+    0.804,
+    0.609
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 23",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "冬十月。==星孛于東井==。",
+  "en": "[In the 39th year of King Chogo of Baekje,] winter, 10th month [204], ==a star was bushy at Dongjing== [in Gemini].",
+  "gap": 941,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/119"
+ },
+ {
+  "year": 217,
+  "when": "Nov-Dec",
+  "title": "Bushy star in the northeast",
+  "rank": 1,
+  "image": "ck-217-14-samguksagi",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.552,
+    0.806,
+    0.439
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 16",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "冬十月。雷。地震。==星孛于東北==。",
+  "en": "[In the 21st year of King Sansang of Goguryeo,] winter, 10th month [217], there were thunder and an earthquake. ==A star was bushy in the northeast==.",
+  "gap": 928,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/87"
+ },
+ {
+  "year": 260,
+  "when": "Jul-Aug",
+  "title": "Bushy star in the east",
+  "rank": 1,
+  "image": "ck-260-15-samguksagi",
+  "w": 62,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.208,
+    0.812,
+    0.785
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 2",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "秋七月。==星孛于東方。二十五日而滅==。",
+  "en": "[In the 14th year of King Cheomhae of Silla,] autumn, 7th month [260], ==a star was bushy in the east. After 25 days it went out==.",
+  "gap": 885,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/18"
+ },
+ {
+  "year": 269,
+  "when": "Oct-Nov",
+  "title": "Bushy star in Ziwei",
+  "rank": 1,
+  "image": "ck-269-16-samguksagi",
+  "w": 71,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.564,
+    0.81,
+    0.428
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 24",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "三十六年秋九月。==星孛于紫宮==。",
+  "en": "In the 36th year [of King Goi of Baekje], autumn, 9th month [269], ==a star was bushy at Zigong== [the region around the pole].",
+  "gap": 876,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/122"
+ },
+ {
+  "year": 300,
+  "when": "Dec-Jan",
+  "title": "Broom star west of Qianniu",
+  "rank": 1,
+  "image": "ck-300-17-samguksagi",
+  "w": 40,
+  "h": 900,
+  "box": [
+   [
+    0.098,
+    0.771,
+    0.814,
+    0.225
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 17",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "十一月。風從西北來。飛沙走石六日。十二月。==星孛于東方==。",
+  "en": "[In the 1st year of King Micheon of Goguryeo,] 11th month, a wind came from the northwest and drove sand and stones for six days. In the 12th month [December 300-January 301] ==a star was bushy in the east==.",
+  "gap": 845,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/91"
+ },
+ {
+  "year": 302,
+  "when": "May-Jun",
+  "title": "Broom star seen in daylight",
+  "rank": 1,
+  "image": "ck-302-18-samguksagi",
+  "w": 92,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.557,
+    0.805,
+    0.433
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 24",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "五年夏四月。==彗星晝見==。",
+  "en": "In the 5th year [of King Bunseo of Baekje], summer, 4th month [302], ==a broom star was seen in daylight==.",
+  "gap": 843,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/122"
+ },
+ {
+  "year": 315,
+  "when": "Sep-Oct",
+  "title": "Bushy star in the northeast",
+  "rank": 1,
+  "image": "ck-315-19-samguksagi",
+  "w": 40,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.781,
+    0.8,
+    0.215
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 17",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "十六年春二月。攻破玄菟城。殺獲甚衆。秋八月。==星孛于東北==。",
+  "en": "In the 16th year [of King Micheon of Goguryeo], spring, 2nd month, [the army] took the fortress of Xuantu and killed or captured very many. In autumn, the 8th month [315], ==a star was bushy in the northeast==.",
+  "gap": 830,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/91"
+ },
+ {
+  "year": 336,
+  "when": "Feb 16",
+  "title": "Broom star within Kui at dusk",
+  "rank": 1,
+  "image": "ck-336-20-samguksagi",
+  "w": 59,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.643,
+    0.802,
+    0.351
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 24",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "三十三年春正月辛巳。==彗星見于奎==。",
+  "en": "In the 33rd year [of King Biryu of Baekje], spring, 1st month, day xinsi [February 336], ==a broom star was seen at Kui== [in Andromeda and Pisces].",
+  "gap": 809,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/122"
+ },
+ {
+  "year": 383,
+  "when": "Oct-Nov",
+  "title": "Bushy star in the northwest",
+  "rank": 1,
+  "image": "ck-383-21-samguksagi",
+  "w": 73,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.546,
+    0.797,
+    0.445
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 18",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "十三年秋九月。==星孛于西北==。",
+  "en": "In the 13th year [of King Sosurim of Goguryeo], autumn, 9th month [383], ==a star was bushy in the northwest==.",
+  "gap": 762,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/93"
+ },
+ {
+  "year": 390,
+  "when": "Aug 7",
+  "title": "White bushy star at Beihe",
+  "rank": 1,
+  "image": "ck-390-22-samguksagi",
+  "w": 95,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.518,
+    0.8,
+    0.472
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 25",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "六年秋七月。==星孛于北河==。",
+  "en": "In the 6th year [of King Jinsa of Baekje], autumn, 7th month [390], ==a star was bushy at Beihe== [in Gemini].",
+  "gap": 755,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/124"
+ },
+ {
+  "year": 395,
+  "when": "Mar",
+  "title": "Bushy star in the northwest for 20 days",
+  "rank": 1,
+  "image": "ck-395-23-samguksagi",
+  "w": 65,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.326,
+    0.809,
+    0.667
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 25",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "四年春二月。==星孛于西北。二十日而滅==。",
+  "en": "In the 4th year [of King Asin of Baekje], spring, 2nd month [395], ==a star was bushy in the northwest. After 20 days it went out==.",
+  "gap": 750,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/125"
+ },
+ {
+  "year": 400,
+  "when": "Mar 19",
+  "title": "Bushy star at Kui",
+  "rank": 1,
+  "image": "ck-400-24-samguksagi",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.503,
+    0.797,
+    0.489
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 25",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "九年春二月。==星孛于奎婁==。",
+  "en": "In the 9th year [of King Asin of Baekje], spring, 2nd month [400], ==a star was bushy at Kui and Lou== [in Andromeda, Pisces and Aries].",
+  "gap": 745,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/125"
+ },
+ {
+  "year": 400,
+  "when": "Sep",
+  "title": "Bushy star in the east",
+  "rank": 1,
+  "image": "ck-400-25-samguksagi",
+  "w": 35,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.253,
+    0.809,
+    0.176
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 3",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "四十五年秋八月。==星孛于東方==。冬十月。王所嘗御內厩馬。跪膝流淚哀鳴。",
+  "en": "In the 45th year [of King Naemul of Silla], autumn, 8th month [400], ==a star was bushy in the east==. In winter, the 10th month, a horse of the palace stable that the king used to ride knelt down, shed tears and cried sadly.",
+  "gap": 745,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/21"
+ },
+ {
+  "year": 415,
+  "when": "Jun 24",
+  "title": "Broom star leaving Tianshi",
+  "rank": 1,
+  "image": "ck-415-26-samguksagi",
+  "w": 70,
+  "h": 900,
+  "box": [
+   [
+    0.098,
+    0.726,
+    0.816,
+    0.267
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 25",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "十一年夏五月甲申。==彗星見==。",
+  "en": "In the 11th year [of King Jeonji of Baekje], summer, 5th month, day jiashen [24 June 415], ==a broom star was seen==.",
+  "gap": 730,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/125"
+ },
+ {
+  "year": 419,
+  "when": "Feb 17",
+  "title": "Bushy star at the western wall of Taiwei",
+  "rank": 1,
+  "image": "ck-419-27-samguksagi",
+  "w": 72,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.606,
+    0.798,
+    0.386
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 25",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "十五年春正月戊戌。==星孛于大微==。",
+  "en": "In the 15th year [of King Jeonji of Baekje], spring, 1st month, day wuxu [17 February 419], ==a star was bushy at Taiwei== [in Leo and Virgo].",
+  "gap": 726,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/126"
+ },
+ {
+  "year": 454,
+  "when": "",
+  "title": "Bushy star 2 zhang long in the northwest",
+  "rank": 1,
+  "image": "ck-454-28-samguksagi",
+  "w": 56,
+  "h": 900,
+  "box": [
+   [
+    0.08,
+    0.465,
+    0.88,
+    0.47
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 25",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "二十八年。星隕如雨。==星孛于西北。長二丈許==。",
+  "en": "In the 28th year [of King Biyu of Baekje, 454], stars fell like rain. ==A star was bushy in the northwest, about 2 zhang long== [20 chi].",
+  "gap": 691,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/126"
+ },
+ {
+  "year": 579,
+  "when": "Nov",
+  "title": "Long star across the sky",
+  "rank": 1,
+  "image": "ck-579-29-samguksagi",
+  "w": 47,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.397,
+    0.805,
+    0.478
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 27",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "二十六年冬十月。==長星竟天。二十日而滅==。地震。",
+  "en": "In the 26th year [of King Wideok of Baekje], winter, 10th month [579], ==a long star stretched across the sky. After 20 days it went out==. There was an earthquake.",
+  "gap": 566,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/133"
+ },
+ {
+  "year": 594,
+  "when": "579-632",
+  "title": "A song sings a comet away from Antares",
+  "rank": 1,
+  "image": "ck-594-30-samgukyusa",
+  "w": 147,
+  "h": 900,
+  "box": [
+   [
+    0.366,
+    0.103,
+    0.239,
+    0.273
+   ],
+   [
+    0.366,
+    0.959,
+    0.239,
+    0.036
+   ],
+   [
+    0.029,
+    0.021,
+    0.218,
+    0.112
+   ]
+  ],
+  "who": "Iryeon, a Buddhist monk",
+  "work": "Samguk yusa, chapter 5",
+  "short": "Samguk yusa, about 1280",
+  "how": "Collected about 1280 from older books and temple traditions.",
+  "print": "Printed in Tokyo in 1904. National Diet Library.",
+  "lang": "zh",
+  "text": "第五居烈郎、第六實處郎、第七寶同郎等三花之徒，欲遊楓岳。==有彗星犯心大星==，郎徒疑之，欲罷其行。時天師作歌歌之，==星恠即滅==，日本兵還國，反成福慶。",
+  "en": "Three companies of flower youths, under the fifth, Georyeollang, the sixth, Silcheorang, and the seventh, Bodongnang, wished to travel to Mount Pungak. ==There was a broom star that trespassed against the great star of Xin== [Antares]. The youths were troubled by it and wanted to give up the journey. Then Master Yungcheon made a song and sang it. ==The strange star went out at once==. The Japanese soldiers went back to their country, and it turned into a blessing.",
+  "gap": 686,
+  "url": "https://dl.ndl.go.jp/pid/991991/1/41"
+ },
+ {
+  "year": 595,
+  "when": "Jan 9",
+  "title": "Broom star at Xu and Wei",
+  "rank": 1,
+  "image": "ck-595-31-samguksagi",
+  "w": 55,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.666,
+    0.805,
+    0.328
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 27",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "四十一年冬十一月癸未。==星孛于角亢==。",
+  "en": "In the 41st year [of King Wideok of Baekje], winter, 11th month, day guiwei [9 January 595], ==a star was bushy at Jiao and Kang== [in Virgo].",
+  "gap": 550,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/133"
+ },
+ {
+  "year": 639,
+  "when": "Mar 5",
+  "title": "Long star; bushy star in the north-west",
+  "rank": 1,
+  "image": "ck-639-34-samguksagi",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.6,
+    0.8,
+    0.393
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 27",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "四十一年春正月。==星孛于西北==。",
+  "en": "In the 41st year [of King Mu of Baekje], spring, 1st month [640], ==a star was bushy in the northwest==.",
+  "gap": 506,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/135"
+ },
+ {
+  "year": 647,
+  "when": "Sep",
+  "title": "Broom star in the south as stars fell",
+  "rank": 1,
+  "image": "ck-647-35-samguksagi",
+  "w": 64,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.791,
+    0.428,
+    0.205
+   ],
+   [
+    0.051,
+    0.004,
+    0.4,
+    0.167
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 5",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "八月。==彗星出於南方。又衆星北流==。",
+  "en": "[In the 1st year of Queen Jindeok of Silla,] 8th month [647], ==a broom star came out in the south, and a crowd of stars flowed north==.",
+  "gap": 498,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/33"
+ },
+ {
+  "year": 668,
+  "when": "May 18",
+  "title": "Broom star at Wuche",
+  "rank": 1,
+  "image": "ck-668-36-samguksagi",
+  "w": 141,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.313,
+    0.812,
+    0.673
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 6",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "四月。==彗星守天船==。",
+  "en": "[In the 8th year of King Munmu of Silla, summer,] 4th month [668], ==a broom star kept to Tianchuan== [in Perseus].",
+  "gap": 477,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/40"
+ },
+ {
+  "year": 668,
+  "when": "May 18",
+  "title": "Broom star at Wuche",
+  "rank": 2,
+  "image": "ck-668-36-samguksagi-goguryeo",
+  "w": 71,
+  "h": 900,
+  "box": [
+   [
+    0.056,
+    0.041,
+    0.463,
+    0.273
+   ],
+   [
+    0.056,
+    0.487,
+    0.463,
+    0.399
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 22",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "夏四月。==彗星見於畢昂之間==。唐許敬宗曰。==彗見東北。高句麗將滅之兆也==。",
+  "en": "[In the 27th year of King Bojang of Goguryeo,] summer, 4th month [668], ==a broom star was seen between Bi and Mao== [in Taurus]. Xu Jingzong of Tang said: ==“The broom star is seen in the northeast. It is a sign that Goguryeo will soon perish.”==",
+  "note": "The print has 昂 by mistake for 昴, the Pleiades.",
+  "gap": 477,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/114"
+ },
+ {
+  "year": 672,
+  "when": "Oct",
+  "title": "Broom star seen seven times in the north",
+  "rank": 1,
+  "image": "ck-672-37-samguksagi",
+  "w": 121,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.26,
+    0.812,
+    0.727
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 7",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "九月。==彗星七出北方==。",
+  "en": "[In the 12th year of King Munmu of Silla,] 9th month [672], ==a broom star came out seven times in the north==.",
+  "gap": 473,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/46"
+ },
+ {
+  "year": 676,
+  "when": "Sep 4",
+  "title": "Broom star at Dongjing for 58 days",
+  "rank": 1,
+  "image": "ck-676-38-samguksagi",
+  "w": 63,
+  "h": 900,
+  "box": [
+   [
+    0.528,
+    0.651,
+    0.42,
+    0.345
+   ],
+   [
+    0.05,
+    0.004,
+    0.409,
+    0.141
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 7",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "秋七月。==彗星出北河積水之間。長六七許步==。",
+  "en": "[In the 16th year of King Munmu of Silla,] autumn, 7th month [676], ==a broom star came out between Beihe and Jishui [in Gemini]. It was about six or seven paces long==.",
+  "gap": 469,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/47"
+ },
+ {
+  "year": 683,
+  "when": "Oct-Nov",
+  "title": "Broom star at Wuche",
+  "rank": 1,
+  "image": "ck-683-40-samguksagi",
+  "w": 57,
+  "h": 900,
+  "box": [
+   [
+    0.05,
+    0.169,
+    0.389,
+    0.183
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 8",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "冬十月。徵報德王安勝爲蘇判。賜姓金氏。留京都。賜甲第良田。==彗星出五車==。",
+  "en": "[In the 3rd year of King Sinmun of Silla,] winter, 10th month [683], the king called Anseung, king of Bodeok, to be a minister. He gave him the family name Kim, kept him in the capital, and gave him a mansion and good fields. ==A broom star came out at Wuche== [in Auriga].",
+  "gap": 462,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/49"
+ },
+ {
+  "year": 693,
+  "when": "Jul 20",
+  "title": "Comet in Korea",
+  "rank": 1,
+  "image": "ck-693-43-samgukyusa",
+  "w": 118,
+  "h": 900,
+  "box": [
+   [
+    0.098,
+    0.419,
+    0.812,
+    0.568
+   ]
+  ],
+  "who": "Iryeon, a Buddhist monk",
+  "work": "Samguk yusa, chapter 3",
+  "short": "Samguk yusa, about 1280",
+  "how": "Collected about 1280 from older books and temple traditions.",
+  "print": "Printed in Tokyo in 1904. National Diet Library.",
+  "lang": "zh",
+  "text": "六月十二日，==有彗星孛于東方==。",
+  "en": "On the 12th day of the 6th month [20 July 693] ==there was a broom star, bushy in the east==.",
+  "gap": 587,
+  "url": "https://dl.ndl.go.jp/pid/991990/1/65"
+ },
+ {
+  "year": 699,
+  "when": "Mar",
+  "title": "White vapor and a bushy star in the east",
+  "rank": 1,
+  "image": "ck-699-44-samguksagi",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.689,
+    0.808,
+    0.303
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 8",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "八年春二月。白氣竟天。==星孛于東==。",
+  "en": "In the 8th year [of King Hyoso of Silla], spring, 2nd month [699], a white vapor stretched across the sky. ==A star was bushy in the east==.",
+  "gap": 446,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/50"
+ },
+ {
+  "year": 701,
+  "when": "Mar-Apr",
+  "title": "Broom star entered the moon",
+  "rank": 1,
+  "image": "ck-701-45-samguksagi",
+  "w": 116,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.553,
+    0.806,
+    0.434
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 8",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "十年春二月。==彗星入月==。",
+  "en": "In the 10th year [of King Hyoso of Silla], spring, 2nd month [701], ==a broom star entered the moon==.",
+  "gap": 444,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/50"
+ },
+ {
+  "year": 744,
+  "when": "winter",
+  "title": "Ominous star in mid-heaven for ten days",
+  "rank": 1,
+  "image": "ck-744-48-samguksagi",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.074,
+    0.802,
+    0.917
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 9",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "冬。==妖星出中天。大如五斗器。浹旬乃滅==。",
+  "en": "[In the 3rd year of King Gyeongdeok of Silla,] in winter [744], ==an ominous star came out in the middle of the sky, as large as a five-peck vessel. It went out only after ten days==.",
+  "gap": 401,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/55"
+ },
+ {
+  "year": 759,
+  "when": "Apr",
+  "title": "Broom star until autumn",
+  "rank": 1,
+  "image": "ck-759-50-samguksagi",
+  "w": 114,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.229,
+    0.802,
+    0.758
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 9",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "三月。==彗星見。至秋乃滅==。",
+  "en": "[In the 18th year of King Gyeongdeok of Silla,] 3rd month [759], ==a broom star was seen. It went out only in autumn==.",
+  "gap": 386,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/56"
+ },
+ {
+  "year": 761,
+  "when": "May-Jun",
+  "title": "Broom star in summer",
+  "rank": 1,
+  "image": "ck-761-51-samguksagi",
+  "w": 49,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.833,
+    0.802,
+    0.162
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 9",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "二十年春正月朔。虹貫日。日有珥。夏四月。==彗星出==。",
+  "en": "In the 20th year [of King Gyeongdeok of Silla], spring, on the first day of the 1st month [761], a rainbow ran through the sun, and the sun had ears. In summer, the 4th month, ==a broom star came out==.",
+  "gap": 384,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/56"
+ },
+ {
+  "year": 764,
+  "when": "Apr-May",
+  "title": "Bushy star in the south-east",
+  "rank": 1,
+  "image": "ck-764-52-samguksagi",
+  "w": 65,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.816,
+    0.429,
+    0.18
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 9",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "三月。==星孛于東南==。龍見楊山下。俄而飛去。",
+  "en": "[In the 23rd year of King Gyeongdeok of Silla,] 3rd month [764], ==a star was bushy in the southeast==. A dragon was seen below Mount Yang and soon flew away.",
+  "gap": 381,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/57"
+ },
+ {
+  "year": 768,
+  "when": "spring",
+  "title": "Broom star in the north-east",
+  "rank": 1,
+  "image": "ck-768-53-samguksagi",
+  "w": 135,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.385,
+    0.81,
+    0.601
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 9",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "四年春。==彗星出東北==。",
+  "en": "In the 4th year [of King Hyegong of Silla], spring [768], ==a broom star came out in the northeast==.",
+  "gap": 377,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/57"
+ },
+ {
+  "year": 770,
+  "when": "May 26",
+  "title": "White broom star near Wuche for two months",
+  "rank": 1,
+  "image": "ck-770-54-samguksagi",
+  "w": 70,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.281,
+    0.802,
+    0.712
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 9",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "五月十一日。==彗星出五車北。至六月十二日滅==。",
+  "en": "[In the 6th year of King Hyegong of Silla,] 5th month, 11th day [June 770], ==a broom star came out north of Wuche [in Auriga]. On the 12th day of the 6th month it went out==.",
+  "gap": 375,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/57"
+ },
+ {
+  "year": 815,
+  "when": "Sep-Oct",
+  "title": "Large star between Yi and Zhen",
+  "rank": 1,
+  "image": "ck-815-56-samguksagi",
+  "w": 59,
+  "h": 900,
+  "box": [
+   [
+    0.548,
+    0.625,
+    0.402,
+    0.372
+   ],
+   [
+    0.048,
+    0.003,
+    0.378,
+    0.207
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 10",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "==大星出翼軫間、指庚。芒長六許尺、廣二許寸==。",
+  "en": "[In the 7th year of King Heondeok of Silla, 8th month, September-October 815,] ==a large star came out between Yi and Zhen [in Crater and Corvus]. It pointed west. Its ray was about 6 chi long and about 2 cun wide==.",
+  "gap": 330,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/61"
+ },
+ {
+  "year": 836,
+  "when": "Jul-Aug",
+  "title": "Bushy star in the east",
+  "rank": 1,
+  "image": "ck-836-58-samguksagi",
+  "w": 60,
+  "h": 900,
+  "box": [
+   [
+    0.047,
+    0.003,
+    0.394,
+    0.137
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 10",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "夏六月。==星孛于東==。秋七月。太白犯月。",
+  "en": "[In the 11th year of King Heungdeok of Silla,] summer, 6th month [836], ==a star was bushy in the east==. In autumn, the 7th month, Venus trespassed against the moon.",
+  "gap": 309,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/63"
+ },
+ {
+  "year": 875,
+  "when": "Mar-Apr",
+  "title": "Bushy star in the east for 20 days",
+  "rank": 1,
+  "image": "ck-875-68-samguksagi",
+  "w": 43,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.602,
+    0.802,
+    0.394
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 11",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "十五年春二月。京都及國東地震。==星孛于東。二十日乃滅==。",
+  "en": "In the 15th year [of King Gyeongmun of Silla], spring, 2nd month [875], there was an earthquake in the capital and the east of the country. ==A star was bushy in the east. It went out only after 20 days==.",
+  "gap": 270,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/68"
+ },
+ {
+  "year": 908,
+  "when": "Mar",
+  "title": "Bushy star in the east",
+  "rank": 1,
+  "image": "ck-908-76-samguksagi",
+  "w": 48,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.32,
+    0.798,
+    0.208
+   ]
+  ],
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 12",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "十二年春二月。==星孛于東==。三月。隕霜。夏四月。雨雹。",
+  "en": "In the 12th year [of King Hyogong of Silla], spring, 2nd month [908], ==a star was bushy in the east==. In the 3rd month frost fell. In summer, the 4th month, it hailed.",
+  "gap": 237,
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/71"
+ },
+ {
+  "year": 989,
+  "when": "Aug 13",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "ck-989-92-goryeosa",
+  "w": 147,
+  "h": 900,
+  "box": [
+   [
+    0.531,
+    0.35,
+    0.421,
+    0.128
+   ],
+   [
+    0.053,
+    0.692,
+    0.44,
+    0.169
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "成宗八年九月甲午，==彗星見==。赦。王責己修行，養老弱，恤孤寒，進用勳舊，褒賞孝子節婦，放逋懸，蠲欠負。==彗不爲灾==。",
+  "en": "In the 8th year of King Seongjong, 9th month, day jiawu [18 October 989], ==a broom star was seen==. There was an amnesty. The king blamed himself and mended his conduct. He cared for the old and weak, pitied the orphaned and poor, promoted men of merit and long service, rewarded dutiful sons and faithful wives, and canceled arrears and debts. ==The broom star did no harm==.",
+  "gap": 462,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/9"
+ },
+ {
+  "year": 1006,
+  "when": "",
+  "title": "Broom star in Korea",
+  "rank": 1,
+  "image": "ck-1006-94-goryeosa",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.849,
+    0.805,
+    0.142
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "穆宗六年二月丁巳，有流星光燭于地。九年，==彗星見==。",
+  "en": "In the 6th year of King Mokjong, 2nd month, day dingsi [1003], there was a shooting star that lit the ground. In the 9th year [1006], ==a broom star was seen==.",
+  "gap": 445,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/9"
+ },
+ {
+  "year": 1014,
+  "when": "Feb 12",
+  "title": "Broom star at Wuche",
+  "rank": 1,
+  "image": "ck-1014-95-goryeosa",
+  "w": 117,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.139,
+    0.807,
+    0.329
+   ],
+   [
+    0.097,
+    0.724,
+    0.807,
+    0.264
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "壬子，==彗見于五車==。二月庚申，==彗入大陵==。",
+  "en": "[In the 5th year of King Hyeonjong, 1st month,] day renzi [27 February 1014], ==a broom star was seen at Wuche== [in Auriga]. In the 2nd month, day gengshen [7 March], ==the broom star entered Daling== [in Perseus].",
+  "gap": 437,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/9"
+ },
+ {
+  "year": 1018,
+  "when": "Aug 3",
+  "title": "Broom star at the Northern Dipper",
+  "rank": 1,
+  "image": "ck-1018-96-goryeosa",
+  "w": 138,
+  "h": 900,
+  "box": [
+   [
+    0.049,
+    0.053,
+    0.409,
+    0.724
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "九年六月丁酉，流星出天市，入北斗。庚戌，==彗出北斗第二星，光射文昌、天牢，長四丈餘==。",
+  "en": "In the 9th year [of King Hyeonjong], 6th month, day dingyou [21 July 1018], a shooting star came out of Tianshi and entered the Northern Dipper. On day gengxu [3 August], ==a broom star came out at the second star of the Northern Dipper. Its light shot toward Wenchang and Tianlao [both in Ursa Major], and it was over 4 zhang long== [40 chi].",
+  "gap": 433,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/9"
+ },
+ {
+  "year": 1019,
+  "when": "Feb 6",
+  "title": "Broom star in Tianshi",
+  "rank": 1,
+  "image": "ck-1019-97-goryeosa",
+  "w": 138,
+  "h": 900,
+  "box": [
+   [
+    0.052,
+    0.051,
+    0.396,
+    0.642
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十二月丁巳，==彗見于天市垣宗正、宗人、市樓閒，指西==。",
+  "en": "[In the 9th year of King Hyeonjong,] 12th month, day dingsi [6 February 1019], ==a broom star was seen in the Tianshi enclosure, between Zongzheng, Zongren and Shilou [in Ophiuchus]. It pointed west==.",
+  "gap": 432,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/9"
+ },
+ {
+  "year": 1020,
+  "when": "Jan 26",
+  "title": "Broom star again in Tianshi",
+  "rank": 1,
+  "image": "ck-1020-98-goryeosa",
+  "w": 138,
+  "h": 900,
+  "box": [
+   [
+    0.05,
+    0.053,
+    0.403,
+    0.387
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十二月辛亥，==彗見宗正、宗人、市樓閒==。",
+  "en": "[In the 10th year of King Hyeonjong,] 12th month, day xinhai [26 January 1020], ==a broom star was seen between Zongzheng, Zongren and Shilou== [in Ophiuchus].",
+  "gap": 431,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/9"
+ },
+ {
+  "year": 1021,
+  "when": "May 25",
+  "title": "Moving guest star at Xuanyuan",
+  "rank": 1,
+  "image": "ck-1021-99-goryeosa",
+  "w": 132,
+  "h": 900,
+  "box": [
+   [
+    0.051,
+    0.608,
+    0.401,
+    0.256
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十二年三月甲申，月犯軒轅大星。四月壬戌，==妖星見於大微==。",
+  "en": "In the 12th year [of King Hyeonjong], 3rd month, day jiashen, the moon trespassed against the large star of Xuanyuan [Regulus]. In the 4th month, day renxu [31 May 1021], ==an ominous star was seen in Taiwei== [in Leo and Virgo].",
+  "gap": 430,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/9"
+ },
+ {
+  "year": 1034,
+  "when": "Sep 20",
+  "title": "Bushy star at Zhang and Yi",
+  "rank": 1,
+  "image": "ck-1034-101-goryeosa",
+  "w": 124,
+  "h": 900,
+  "box": [
+   [
+    0.047,
+    0.094,
+    0.396,
+    0.599
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 54",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "德宗三年八月癸亥，==白氣如彗，從軫西指翼、張，長二丈餘==，二十七日而滅。",
+  "en": "In the 3rd year of King Deokjong, 8th month, day guihai [21 September 1034], ==a white vapor like a broom star pointed from the west of Zhen [in Corvus] to Yi and Zhang [in Crater and Hydra]. It was over 2 zhang long== [20 chi]. After 27 days it went out.",
+  "gap": 417,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/111"
+ },
+ {
+  "year": 1037,
+  "when": "Mar 19",
+  "title": "Five broom stars in Korea",
+  "rank": 1,
+  "image": "ck-1037-102-goryeosa",
+  "w": 133,
+  "h": 900,
+  "box": [
+   [
+    0.554,
+    0.779,
+    0.396,
+    0.215
+   ],
+   [
+    0.048,
+    0.007,
+    0.389,
+    0.174
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "癸酉，==彗星五出，長各五六尺==。",
+  "en": "[In the 3rd year of King Jeongjong, 2nd month,] day guiyou [19 March 1037], ==broom stars came out, five of them, each 5 or 6 chi long==.",
+  "gap": 414,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/10"
+ },
+ {
+  "year": 1041,
+  "when": "Aug-Sep",
+  "title": "Broom star 30 chi long in the east",
+  "rank": 1,
+  "image": "ck-1041-103-goryeosa",
+  "w": 154,
+  "h": 900,
+  "box": [
+   [
+    0.494,
+    0.651,
+    0.452,
+    0.34
+   ],
+   [
+    0.054,
+    0.009,
+    0.446,
+    0.346
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "七年八月，==彗星見東方，長三十尺許，二十餘日乃滅==。",
+  "en": "In the 7th year [of King Jeongjong], 8th month [August-September 1041], ==a broom star was seen in the east, about 30 chi long. It went out only after more than 20 days==.",
+  "gap": 410,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/10"
+ },
+ {
+  "year": 1041,
+  "when": "Oct-Nov",
+  "title": "Second broom star in the east",
+  "rank": 1,
+  "image": "ck-1041-104-goryeosa",
+  "w": 130,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.139,
+    0.804,
+    0.848
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十月，==彗星長三十尺許，出東方，十餘日==。",
+  "en": "[In the 7th year of King Jeongjong,] 10th month [October-November 1041], ==a broom star about 30 chi long came out in the east and stayed for more than 10 days==.",
+  "gap": 410,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/10"
+ },
+ {
+  "year": 1053,
+  "when": "Feb 25",
+  "title": "Broom star at Kulou",
+  "rank": 1,
+  "image": "ck-1053-105-goryeosa",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.316,
+    0.809,
+    0.669
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "二月乙亥，==彗出庫樓，入翼，長丈餘==。",
+  "en": "[In the 7th year of King Munjong,] 2nd month, day yihai [25 February 1053], ==a broom star came out at Kulou [in Centaurus] and entered Yi [in Crater]. It was over 1 zhang long== [10 chi].",
+  "gap": 398,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/10"
+ },
+ {
+  "year": 1066,
+  "when": "Apr 2",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "ck-1066-110-goryeosa",
+  "w": 142,
+  "h": 900,
+  "box": [
+   [
+    0.516,
+    0.949,
+    0.431,
+    0.042
+   ],
+   [
+    0.052,
+    0.008,
+    0.431,
+    0.515
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "三月丁丑，==有星出乾方，大如月，俄變爲彗孛==。",
+  "en": "[In the 20th year of King Munjong,] 3rd month, day dingchou [20 April 1066], ==a star came out in the northwest, as large as the moon. Soon it changed into a broom star==.",
+  "gap": 385,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/11"
+ },
+ {
+  "year": 1075,
+  "when": "Nov 17",
+  "title": "Star like Saturn that grew a tail at Zhen",
+  "rank": 1,
+  "image": "ck-1075-111-goryeosa",
+  "w": 169,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.198,
+    0.798,
+    0.785
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "丙申，==彗見于軫星，長七尺餘==。",
+  "en": "[In the 29th year of King Munjong, 10th month,] day bingshen [18 November 1075], ==a broom star was seen at Zhen [in Corvus], over 7 chi long==.",
+  "gap": 376,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/11"
+ },
+ {
+  "year": 1097,
+  "when": "Oct 2",
+  "title": "Broom star at Di entering Tianshi",
+  "rank": 1,
+  "image": "ck-1097-115-goryeosa",
+  "w": 137,
+  "h": 900,
+  "box": [
+   [
+    0.553,
+    0.563,
+    0.403,
+    0.429
+   ],
+   [
+    0.05,
+    0.008,
+    0.416,
+    0.09
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "丁未，==彗星見氐、房閒，光芒射天市垣==。",
+  "en": "[In the 2nd year of King Sukjong, 8th month,] day dingwei [4 October 1097], ==a broom star was seen between Di and Fang [in Libra and Scorpius]. Its rays shot toward the Tianshi enclosure== [in Ophiuchus and Serpens].",
+  "gap": 354,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/12"
+ },
+ {
+  "year": 1106,
+  "when": "Dec 14",
+  "title": "Broom star in Korea",
+  "rank": 1,
+  "image": "ck-1106-117-goryeosa",
+  "w": 178,
+  "h": 726,
+  "box": [
+   [
+    0.096,
+    0.623,
+    0.802,
+    0.377
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十一月己巳，==彗星見==。",
+  "en": "[In the 1st year of King Yejong,] 11th month, day jisi [November-December 1106], ==a broom star was seen==.",
+  "note": "The 11th month of that year had no day jisi, so the day is probably a copying error.",
+  "gap": 345,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/12"
+ },
+ {
+  "year": 1106,
+  "when": "Feb 10",
+  "title": "Broom star 60 chi long in the west",
+  "rank": 1,
+  "image": "ck-1106-116-goryeosa",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.384,
+    0.81,
+    0.607
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "睿宗元年正月丁酉，==彗見于西南，長十尺許，月餘乃滅==。",
+  "en": "In the 1st year of King Yejong, 1st month, day dingyou [9 February 1106], ==a broom star was seen in the southwest, about 10 chi long. It went out only after more than a month==.",
+  "gap": 345,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/12"
+ },
+ {
+  "year": 1110,
+  "when": "May 29",
+  "title": "Broom star at Kui and Lou",
+  "rank": 1,
+  "image": "ck-1110-118-goryeosa",
+  "w": 266,
+  "h": 900,
+  "box": [
+   [
+    0.749,
+    0.645,
+    0.224,
+    0.212
+   ],
+   [
+    0.504,
+    0.093,
+    0.238,
+    0.597
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "己酉，==彗星入紫微==。乙卯夜二更，==彗星發天將軍、閣道星閒，至曉乃滅==。丁巳夜，彗星發路策星。戊午夜，發于王良星西北。己未夜，發盖傳舍閒。庚申夜，發華盖中。辛酉，發華盖下六甲星北。",
+  "en": "[In the 5th year of King Yejong, 5th month,] day jiyou [31 May 1110], ==a broom star entered Ziwei== [the region around the pole]. In the night of day yimao [6 June], at the second watch, ==the broom star came out between Tianjiangjun and Gedao [in Andromeda and Cassiopeia], and it faded only at dawn==. In the night of dingsi it came out at the star Ce, in the night of wuwu northwest of Wangliang, in the night of jiwei between Huagai and Chuanshe, in the night of gengshen within Huagai, and on xinyou [12 June] below Huagai, north of Liujia.",
+  "gap": 341,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/12"
+ },
+ {
+  "year": 1130,
+  "when": "Dec 30",
+  "title": "Vapor like a broom star at Wuche",
+  "rank": 1,
+  "image": "ck-1130-121-goryeosa",
+  "w": 126,
+  "h": 900,
+  "box": [
+   [
+    0.048,
+    0.095,
+    0.39,
+    0.343
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "丁卯，五車、八穀星閒，==有氣如彗，長六尺許==。",
+  "en": "[In the 8th year of King Injong, 11th month,] day dingmao [30 December 1130], between the stars of Wuche [in Auriga] and Bagu [north of it], ==there was a vapor like a broom star, about 6 chi long==.",
+  "gap": 321,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/15"
+ },
+ {
+  "year": 1132,
+  "when": "Oct 7",
+  "title": "Broom star at Wei and Wenchang",
+  "rank": 1,
+  "image": "ck-1132-122-goryeosa",
+  "w": 77,
+  "h": 900,
+  "box": [
+   [
+    0.098,
+    0.118,
+    0.815,
+    0.437
+   ],
+   [
+    0.098,
+    0.663,
+    0.815,
+    0.328
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "壬子，==彗星見八穀，指東南==。甲寅，==指西北，長三尺==。",
+  "en": "[In the 10th year of King Injong, 8th month,] day renzi [5 October 1132], ==a broom star was seen at Bagu [north of Auriga]. It pointed southeast==. On day jiayin [7 October] ==it pointed northwest and was 3 chi long==.",
+  "gap": 319,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/15"
+ },
+ {
+  "year": 1145,
+  "when": "Apr 15",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "ck-1145-125-goryeosa",
+  "w": 133,
+  "h": 900,
+  "box": [
+   [
+    0.048,
+    0.007,
+    0.389,
+    0.47
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "丙申，==彗星見乾方，十五日，長丈餘==。",
+  "en": "[In the 23rd year of King Injong, 4th month,] day bingshen [14 May 1145], ==a broom star was seen in the northwest for 15 days. It was over 1 zhang long== [10 chi].",
+  "gap": 306,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/16"
+ },
+ {
+  "year": 1156,
+  "when": "Jul 25",
+  "title": "Broom star at Dongjing",
+  "rank": 1,
+  "image": "ck-1156-128-goryeosa",
+  "w": 73,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.109,
+    0.797,
+    0.196
+   ],
+   [
+    0.096,
+    0.501,
+    0.797,
+    0.49
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "丙寅，==彗見東方==。八月丁丑，==以彗星未滅，赦二罪以下==。",
+  "en": "[In the 10th year of King Uijong, 7th month,] day bingyin [14 August 1156], ==a broom star was seen in the east==. In the 8th month, day dingchou [25 August], ==because the broom star had not gone out, all crimes but the gravest were pardoned==.",
+  "gap": 295,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/17"
+ },
+ {
+  "year": 1211,
+  "when": "May",
+  "title": "White vapor across Taiwei and the Dipper",
+  "rank": 1,
+  "image": "ck-1211-137-goryeosa",
+  "w": 131,
+  "h": 900,
+  "box": [
+   [
+    0.047,
+    0.007,
+    0.39,
+    0.599
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 54",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "熈宗七年五月丁巳夜，==白氣從星、張、翼、軫、大微、北斗起而滅==。",
+  "en": "In the 7th year of King Huijong, 5th month, in the night of day dingsi [18 June 1211], ==a white vapor rose through Xing, Zhang, Yi, Zhen [from Hydra to Corvus], Taiwei [in Leo and Virgo] and the Northern Dipper, and went out==.",
+  "gap": 240,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/112"
+ },
+ {
+  "year": 1220,
+  "when": "Feb 6",
+  "title": "Broom star at Gouxing",
+  "rank": 1,
+  "image": "ck-1220-139-goryeosa",
+  "w": 129,
+  "h": 900,
+  "box": [
+   [
+    0.559,
+    0.651,
+    0.388,
+    0.342
+   ],
+   [
+    0.048,
+    0.007,
+    0.403,
+    0.174
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "七年正月壬辰，==彗出鉤星，尾指西北，長三尺許==。",
+  "en": "In the 7th year [of King Gojong], 1st month, day renchen [6 February 1220], ==a broom star came out at Gouxing [near Cepheus]. Its tail pointed northwest and was about 3 chi long==.",
+  "gap": 231,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/23"
+ },
+ {
+  "year": 1220,
+  "when": "Mar 21",
+  "title": "Bushy star at Xuanyuan",
+  "rank": 1,
+  "image": "ck-1220-140-goryeosa",
+  "w": 132,
+  "h": 900,
+  "box": [
+   [
+    0.047,
+    0.31,
+    0.373,
+    0.257
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "二月丙子，熒惑犯五諸侯。==有星孛于軒轅==。",
+  "en": "[In the 7th year of King Gojong,] 2nd month, day bingzi [21 March 1220], Mars trespassed against Wuzhuhou [in Gemini]. ==There was a bushy star at Xuanyuan== [in Leo].",
+  "gap": 231,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/23"
+ },
+ {
+  "year": 1222,
+  "when": "Sep 10",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "ck-1222-141-goryeosa",
+  "w": 270,
+  "h": 900,
+  "box": [
+   [
+    0.519,
+    0.011,
+    0.219,
+    0.553
+   ],
+   [
+    0.273,
+    0.353,
+    0.216,
+    0.639
+   ],
+   [
+    0.026,
+    0.01,
+    0.219,
+    0.429
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "壬申，==彗星出三台中，尾指西，長三尺許==。甲戌，流星出虛，入羽林，大如缶，長三尺許。乙亥，==彗星見西北，長三尺許。八月丁丑，見乾方，長二十尺許。戊寅，晝見==。又太白晝見經天。",
+  "en": "[In the 9th year of King Gojong, 7th month,] day renshen [3 September 1222], ==a broom star came out within Santai [in Ursa Major]. Its tail pointed west and was about 3 chi long==. On day jiaxu a shooting star came out of Xu and entered Yulin, as large as a jar and about 3 chi long. On day yihai [6 September] ==the broom star was seen in the northwest, about 3 chi long. In the 8th month, day dingchou [8 September], it was seen in the northwest, about 20 chi long. On day wuyin [9 September] it was seen in daylight==. Venus too was seen in daylight and crossed the sky.",
+  "gap": 229,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/24"
+ },
+ {
+  "year": 1264,
+  "when": "Jul 26",
+  "title": "Broom star at Liu, a hundred chi long",
+  "rank": 1,
+  "image": "ck-1264-150-goryeosa",
+  "w": 266,
+  "h": 900,
+  "box": [
+   [
+    0.761,
+    0.906,
+    0.216,
+    0.087
+   ],
+   [
+    0.507,
+    0.009,
+    0.216,
+    0.597
+   ],
+   [
+    0.256,
+    0.736,
+    0.216,
+    0.256
+   ],
+   [
+    0.026,
+    0.011,
+    0.206,
+    0.216
+   ],
+   [
+    0.026,
+    0.313,
+    0.206,
+    0.338
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "七月甲戌，==彗星始見于艮方，尾長七八尺，漸分爲五==，向西北方。丙申，熒惑犯鎭星，太白犯軒轅。丁酉，月犯昴星。八月壬寅，==彗星光芒復合爲一而漸長==。壬戌，==彗星光芒益熾竟天==。",
+  "en": "[In the 5th year of King Wonjong,] 7th month, day jiaxu [26 July 1264], ==a broom star was first seen in the northeast. Its tail was 7 or 8 chi long and slowly divided into five==, toward the northwest. On day bingshen Mars trespassed against Saturn, and Venus against Xuanyuan. On day dingyou the moon trespassed against Mao [the Pleiades]. In the 8th month, day renyin [23 August], ==the rays of the broom star joined into one again and slowly grew longer==. On day renxu [12 September] ==the rays of the broom star blazed still more and stretched across the sky==.",
+  "note": "Some lines later the treatise says that the comet went out on 5 October, after 72 days.",
+  "gap": 187,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/27"
+ },
+ {
+  "year": 1273,
+  "when": "Feb 5",
+  "title": "Broom star of February 1273",
+  "rank": 1,
+  "image": "ck-1273-153-goryeosa",
+  "w": 133,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.534,
+    0.805,
+    0.45
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十四年正月壬午，==彗星見于東方==。",
+  "en": "In the 14th year [of King Wonjong], 1st month, day renwu [17 February 1273], ==a broom star was seen in the east==.",
+  "gap": 178,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/28"
+ },
+ {
+  "year": 1277,
+  "when": "Mar 8",
+  "title": "Broom star in the northeast",
+  "rank": 1,
+  "image": "ck-1277-155-goryeosa",
+  "w": 139,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.903,
+    0.42,
+    0.088
+   ],
+   [
+    0.05,
+    0.008,
+    0.407,
+    0.086
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "二月甲子，月犯歲星，熒惑犯建星。庚辰，月犯南斗。丙戌，==蚩尤旗見==。",
+  "en": "[In the 3rd year of King Chungnyeol,] 2nd month, day jiazi, the moon trespassed against Jupiter, and Mars against Jian. On day gengchen the moon trespassed against Nandou. On day bingxu [1 April 1277] ==a Chiyou banner was seen== [a comet with a curved tail like a flag].",
+  "gap": 174,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/28"
+ },
+ {
+  "year": 1293,
+  "when": "Nov 7",
+  "title": "Broom star into Ziwei",
+  "rank": 1,
+  "image": "ck-1293-156-goryeosa",
+  "w": 133,
+  "h": 900,
+  "box": [
+   [
+    0.05,
+    0.05,
+    0.413,
+    0.858
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "八月己酉，晝有星流于西北隅。十月甲辰，==彗見東方。戊申，彗星見于大微左掖門，長尺五寸許==。",
+  "en": "[In the 19th year of King Chungnyeol,] 8th month, day jiyou, a star flowed by day in the northwest corner. In the 10th month, day jiachen [21 November 1293], ==a broom star was seen in the east. On day wushen [25 November] the broom star was seen at the Left Side Gate of Taiwei [in Virgo], about 1 chi 5 cun long==.",
+  "gap": 158,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/29"
+ },
+ {
+  "year": 1297,
+  "when": "Mar 13",
+  "title": "Broom star at Dongjing",
+  "rank": 1,
+  "image": "ck-1297-157-goryeosa",
+  "w": 145,
+  "h": 900,
+  "box": [
+   [
+    0.521,
+    0.567,
+    0.429,
+    0.341
+   ],
+   [
+    0.053,
+    0.094,
+    0.442,
+    0.174
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "辛亥，==彗見東井，六日乃滅==。三月甲子，==彗見東井==。",
+  "en": "[In the 23rd year of King Chungnyeol, 2nd month,] day xinhai [12 March 1297], ==a broom star was seen at Dongjing [in Gemini]. It went out only after six days==. In the 3rd month, day jiazi [25 March], ==a broom star was seen at Dongjing==.",
+  "gap": 154,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/30"
+ },
+ {
+  "year": 1299,
+  "when": "Jan 6",
+  "title": "Comet in the south",
+  "rank": 1,
+  "image": "ck-1299-159-goryeosa",
+  "w": 115,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.728,
+    0.805,
+    0.26
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十二月丁巳，月犯歲星。甲戌，==彗見南方==。",
+  "en": "[In the 24th year of King Chungnyeol,] 12th month, day dingsi [7 January 1299], the moon trespassed against Jupiter. On day jiaxu [24 January] ==a broom star was seen in the south==.",
+  "gap": 152,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/30"
+ },
+ {
+  "year": 1301,
+  "when": "Sep 15",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "ck-1301-161-goryeosa",
+  "w": 207,
+  "h": 900,
+  "box": [
+   [
+    0.672,
+    0.904,
+    0.293,
+    0.088
+   ],
+   [
+    0.347,
+    0.011,
+    0.302,
+    0.258
+   ],
+   [
+    0.347,
+    0.354,
+    0.302,
+    0.17
+   ],
+   [
+    0.347,
+    0.607,
+    0.302,
+    0.34
+   ],
+   [
+    0.036,
+    0.401,
+    0.293,
+    0.296
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "二十七年八月戊寅，==彗星見于北斗、紫微==。壬午，==見于北斗==。乙未，==見于上台，入天市垣==。九月壬寅，月入南斗。癸卯，==彗星見于天市垣==。",
+  "en": "In the 27th year [of King Chungnyeol], 8th month, day wuyin [14 September 1301], ==a broom star was seen at the Northern Dipper and Ziwei==. On day renwu [18 September] ==it was seen at the Northern Dipper==. On day yiwei [1 October] ==it was seen at Shangtai [in Ursa Major] and entered the Tianshi enclosure== [in Ophiuchus and Serpens]. In the 9th month, on day renyin, the moon entered Nandou. On day guimao [9 October] ==the broom star was seen in the Tianshi enclosure==.",
+  "gap": 150,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/30"
+ },
+ {
+  "year": 1304,
+  "when": "Dec 24",
+  "title": "Broom star between Xu and Wei",
+  "rank": 1,
+  "image": "ck-1304-164-goryeosa",
+  "w": 126,
+  "h": 900,
+  "box": [
+   [
+    0.569,
+    0.911,
+    0.39,
+    0.083
+   ],
+   [
+    0.047,
+    0.007,
+    0.382,
+    0.131
+   ],
+   [
+    0.047,
+    0.354,
+    0.382,
+    0.171
+   ],
+   [
+    0.047,
+    0.611,
+    0.382,
+    0.086
+   ],
+   [
+    0.047,
+    0.78,
+    0.382,
+    0.088
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "乙亥，==彗見虛、危閒==。十二月戊寅，==彗星犯虛==。庚辰，==貫虛==。辛巳，==入危==。",
+  "en": "[In the 30th year of King Chungnyeol, 11th month,] day yihai [24 December 1304], ==a broom star was seen between Xu and Wei [in Aquarius]==. In the 12th month, day wuyin [27 December], ==the broom star trespassed against Xu==. On day gengchen [29 December] ==it passed through Xu==. On day xinsi [30 December] ==it entered Wei==.",
+  "gap": 147,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/30"
+ },
+ {
+  "year": 1304,
+  "when": "Feb 3",
+  "title": "Broom star at Yingshi",
+  "rank": 1,
+  "image": "ck-1304-163-goryeosa",
+  "w": 133,
+  "h": 900,
+  "box": [
+   [
+    0.573,
+    0.815,
+    0.387,
+    0.179
+   ],
+   [
+    0.047,
+    0.324,
+    0.394,
+    0.179
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "庚戌，==彗見西方==。三十年正月甲寅，==彗見于奎==。",
+  "en": "[In the 29th year of King Chungnyeol, 12th month,] day gengxu [3 February 1304], ==a broom star was seen in the west==. In the 30th year, 1st month, day jiayin [7 February], ==the broom star was seen at Kui== [in Andromeda and Pisces].",
+  "gap": 147,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/30"
+ },
+ {
+  "year": 1307,
+  "when": "Aug 24",
+  "title": "Broom star at Wei",
+  "rank": 1,
+  "image": "ck-1307-166-goryeosa",
+  "w": 131,
+  "h": 900,
+  "box": [
+   [
+    0.551,
+    0.908,
+    0.397,
+    0.085
+   ],
+   [
+    0.048,
+    0.007,
+    0.39,
+    0.131
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "戊子，==彗星見于尾==。",
+  "en": "[In the 33rd year of King Chungnyeol, 7th month,] day wuzi [24 August 1307], ==a broom star was seen at Wei== [the tail of Scorpius].",
+  "gap": 144,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/30"
+ },
+ {
+  "year": 1313,
+  "when": "Apr 13",
+  "title": "Broom star at Dongjing",
+  "rank": 1,
+  "image": "ck-1313-167-goryeosa",
+  "w": 214,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.404,
+    0.8,
+    0.596
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "三月丁未，==有星彗于東井==。",
+  "en": "[In the 5th year of King Chungseon,] 3rd month, day dingwei [13 April 1313], ==there was a broom star at Dongjing== [in Gemini].",
+  "gap": 138,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/31"
+ },
+ {
+  "year": 1337,
+  "when": "Jun 26",
+  "title": "Broom star at Mao",
+  "rank": 1,
+  "image": "ck-1337-171-goryeosa",
+  "w": 124,
+  "h": 900,
+  "box": [
+   [
+    0.575,
+    0.394,
+    0.383,
+    0.599
+   ],
+   [
+    0.049,
+    0.224,
+    0.406,
+    0.169
+   ],
+   [
+    0.049,
+    0.479,
+    0.406,
+    0.513
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "六年五月丙寅，==彗見，長丈餘，自天船北至王良、閣道==。六月庚午朔，==彗見艮方==。癸酉，==又見紫微西藩、華盖、勾陳、北極==。",
+  "en": "In the 6th year [of King Chungsuk's second reign], 5th month, day bingyin [25 June 1337], ==a broom star was seen, over 1 zhang [10 chi] long, from Tianchuan [in Perseus] north to Wangliang and Gedao [in Cassiopeia]==. In the 6th month, day gengwu, the first of the month [29 June], ==the broom star was seen in the northeast==. On day guiyou [2 July] ==it was seen again at the western wall of Ziwei, Huagai, Gouchen and Beiji== [near the pole].",
+  "note": "The next lines follow the comet to the Tianshi enclosure, where it went out after 40 days.",
+  "gap": 114,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/32"
+ },
+ {
+  "year": 1340,
+  "when": "Mar 24",
+  "title": "Broom star at Fang",
+  "rank": 1,
+  "image": "ck-1340-173-goryeosa",
+  "w": 64,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.436,
+    0.797,
+    0.299
+   ],
+   [
+    0.096,
+    0.823,
+    0.797,
+    0.171
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "忠惠王後元年二月庚戌，==彗見東方，入大微==。甲寅，==又見東方==。",
+  "en": "In the 1st year of King Chunghye's second reign, 2nd month, day gengxu [25 March 1340], ==a broom star was seen in the east. It entered Taiwei== [in Leo and Virgo]. On day jiayin [29 March] ==it was seen again in the east==.",
+  "gap": 111,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/32"
+ },
+ {
+  "year": 1345,
+  "when": "Jul",
+  "title": "Broom star in Ziwei",
+  "rank": 1,
+  "image": "ck-1345-174-goryeosa",
+  "w": 126,
+  "h": 900,
+  "box": [
+   [
+    0.562,
+    0.908,
+    0.397,
+    0.086
+   ],
+   [
+    0.048,
+    0.007,
+    0.39,
+    0.133
+   ],
+   [
+    0.048,
+    0.393,
+    0.39,
+    0.216
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "七月甲申，==彗見紫微垣==。丁亥，太白晝見。==彗見北河北==。",
+  "en": "[In the 1st year of King Chungmok,] 7th month, day jiashen [31 July 1345], ==a broom star was seen in the Ziwei enclosure== [around the pole]. On day dinghai [3 August] Venus was seen in daylight. ==The broom star was seen north of Beihe== [in Gemini].",
+  "gap": 106,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/32"
+ },
+ {
+  "year": 1362,
+  "when": "Jun 29",
+  "title": "Broom star in Ziwei",
+  "rank": 1,
+  "image": "ck-1362-177-goryeosa",
+  "w": 132,
+  "h": 900,
+  "box": [
+   [
+    0.542,
+    0.778,
+    0.408,
+    0.215
+   ],
+   [
+    0.049,
+    0.007,
+    0.401,
+    0.385
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "六月辛巳，==彗見紫微垣華盖下，長尺許，凡三日==。",
+  "en": "[In the 11th year of King Gongmin,] 6th month, day xinsi [29 June 1362], ==a broom star was seen in the Ziwei enclosure below Huagai [in Cassiopeia], about 1 chi long, for three days in all==.",
+  "gap": 89,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/34"
+ },
+ {
+  "year": 1364,
+  "when": "Mar 30",
+  "title": "Broom stars at Taiwei, Dajiao and the Dipper",
+  "rank": 1,
+  "image": "ck-1364-178-goryeosa",
+  "w": 141,
+  "h": 900,
+  "box": [
+   [
+    0.513,
+    0.136,
+    0.434,
+    0.855
+   ],
+   [
+    0.052,
+    0.008,
+    0.414,
+    0.301
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "辛酉，==彗見，一在大微南，一在大角邊，一在北斗東北，一在氐北，色赤，長尺餘==。",
+  "en": "[In the 13th year of King Gongmin, 2nd month,] day xinyou [30 March 1364], ==broom stars were seen: one south of Taiwei [in Leo and Virgo], one beside Dajiao [Arcturus], one northeast of the Northern Dipper, and one north of Di [in Libra], red in color and over 1 chi long==.",
+  "gap": 87,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/34"
+ },
+ {
+  "year": 1366,
+  "when": "Oct 25",
+  "title": "Comet Tempel-Tuttle",
+  "rank": 1,
+  "image": "ck-1366-179-goryeosa",
+  "w": 89,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.127,
+    0.803,
+    0.461
+   ],
+   [
+    0.096,
+    0.702,
+    0.803,
+    0.289
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "辛丑，==有星孛于房、虛上星==。壬寅，==又見于南方==。",
+  "en": "[In the 15th year of King Gongmin, 9th month,] day xinchou [26 October 1366], ==there was a bushy star at Fang and at the upper star of Xu== [in Scorpius and Aquarius]. On day renyin [27 October] ==it was seen again in the south==.",
+  "gap": 85,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/34"
+ },
+ {
+  "year": 1368,
+  "when": "Apr 8",
+  "title": "Broom star north of Mao",
+  "rank": 1,
+  "image": "ck-1368-182-goryeosa",
+  "w": 134,
+  "h": 900,
+  "box": [
+   [
+    0.546,
+    0.136,
+    0.407,
+    0.342
+   ],
+   [
+    0.546,
+    0.646,
+    0.407,
+    0.131
+   ],
+   [
+    0.546,
+    0.86,
+    0.407,
+    0.133
+   ],
+   [
+    0.05,
+    0.007,
+    0.414,
+    0.129
+   ],
+   [
+    0.05,
+    0.221,
+    0.414,
+    0.469
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "己未，==彗見于西方，長丈餘==。三月甲申，==見西方==。庚寅，==出大陵、積屍閒==。辛卯，==出大陵、卷舌閒，射天船九星==。",
+  "en": "[In the 17th year of King Gongmin, 2nd month,] day jiwei [7 March 1368], ==a broom star was seen in the west, over 1 zhang long== [10 chi]. In the 3rd month, day jiashen [1 April], ==it was seen in the west==. On day gengyin [7 April] ==it came out between Daling and Jishi==. On day xinmao [8 April] ==it came out between Daling and Juanshe and shot its rays at the nine stars of Tianchuan== [all in Perseus].",
+  "gap": 83,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/34"
+ },
+ {
+  "year": 1370,
+  "when": "Jan 31",
+  "title": "Broom star in the northeast",
+  "rank": 1,
+  "image": "ck-1370-183-goryeosa",
+  "w": 128,
+  "h": 900,
+  "box": [
+   [
+    0.05,
+    0.18,
+    0.42,
+    0.212
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十九年正月甲午，==彗見東北方==。",
+  "en": "In the 19th year [of King Gongmin], 1st month, day jiawu [31 January 1370], ==a broom star was seen in the northeast==.",
+  "gap": 81,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/34"
+ },
+ {
+  "year": 1374,
+  "when": "Mar 11",
+  "title": "Broom star in the east",
+  "rank": 1,
+  "image": "ck-1374-184-goryeosa",
+  "w": 78,
+  "h": 900,
+  "box": [
+   [
+    0.098,
+    0.228,
+    0.818,
+    0.764
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "二月戊戌，==彗見東方，長丈餘，凡四十五日乃滅==。",
+  "en": "[In the 23rd year of King Gongmin,] 2nd month, day wuxu [March 1374], ==a broom star was seen in the east, over 1 zhang [10 chi] long. It went out only after 45 days in all==.",
+  "gap": 77,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/35"
+ },
+ {
+  "year": 1376,
+  "when": "Jun 22",
+  "title": "Star at Tiancang",
+  "rank": 1,
+  "image": "ck-1376-185-goryeosa",
+  "w": 201,
+  "h": 900,
+  "box": [
+   [
+    0.336,
+    0.01,
+    0.267,
+    0.426
+   ],
+   [
+    0.336,
+    0.777,
+    0.267,
+    0.216
+   ],
+   [
+    0.032,
+    0.007,
+    0.244,
+    0.386
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "戊申，==彗見文昌，光芒射紫微垣==。月暈，有珥。七月甲寅，==彗星現文昌西，隔四五尺，光射斗魁==。",
+  "en": "[In the 2nd year of King U, 6th month,] day wushen [12 July 1376], ==a broom star was seen at Wenchang [in Ursa Major]. Its rays shot into the Ziwei enclosure== [around the pole]. The moon had a halo with ears. In the 7th month, day jiayin [18 July], ==the broom star appeared west of Wenchang, 4 or 5 chi away. Its light shot at the bowl of the Dipper==.",
+  "gap": 75,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/35",
+  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next."
+ },
+ {
+  "year": 1378,
+  "when": "Sep 26",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "ck-1378-186-goryeosa",
+  "w": 133,
+  "h": 900,
+  "box": [
+   [
+    0.046,
+    0.007,
+    0.378,
+    0.896
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "九月己卯，==有星孛于紫微西藩，犯四輔、北極，出東藩，犯天棓、天紀==。",
+  "en": "[In the 4th year of King U,] 9th month, day jimao [1 October 1378], ==there was a bushy star at the western wall of Ziwei. It trespassed against Sifu and Beiji [at the pole], left through the eastern wall, and trespassed against Tianbang [in Draco] and Tianji== [in Hercules].",
+  "gap": 73,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/35"
+ },
+ {
+  "year": 1381,
+  "when": "Nov 7",
+  "title": "Broom star at Di",
+  "rank": 1,
+  "image": "ck-1381-189-goryeosa",
+  "w": 115,
+  "h": 900,
+  "box": [
+   [
+    0.098,
+    0.151,
+    0.816,
+    0.837
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "壬申，==彗見于氐，長丈餘，十五日乃滅==。",
+  "en": "[In the 7th year of King U, 10th month,] day renshen [7 November 1381], ==a broom star was seen at Di [in Libra], over 1 zhang [10 chi] long. It went out only after 15 days==.",
+  "gap": 70,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/36"
+ },
+ {
+  "year": 1382,
+  "when": "Aug 19",
+  "title": "Broom star at the east wall of Taiwei",
+  "rank": 1,
+  "image": "ck-1382-191-goryeosa",
+  "w": 135,
+  "h": 900,
+  "box": [
+   [
+    0.539,
+    0.778,
+    0.414,
+    0.214
+   ],
+   [
+    0.05,
+    0.007,
+    0.414,
+    0.218
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "八月戊子，太白晝見。==彗星見大微東藩，長丈餘==。",
+  "en": "[In the 8th year of King U,] 8th month, day wuzi [19 September 1382], Venus was seen in daylight. ==A broom star was seen at the eastern wall of Taiwei [in Virgo], over 1 zhang long== [10 chi].",
+  "gap": 69,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/36"
+ },
+ {
+  "year": 1382,
+  "when": "Mar 11",
+  "title": "Bushy star in the north",
+  "rank": 1,
+  "image": "ck-1382-190-goryeosa",
+  "w": 165,
+  "h": 761,
+  "box": [
+   [
+    0.098,
+    0.257,
+    0.813,
+    0.723
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "丙子，==有星孛于北方==。",
+  "en": "[In the 8th year of King U, 2nd month,] day bingzi [11 March 1382], ==there was a bushy star in the north==.",
+  "gap": 69,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/36"
+ },
+ {
+  "year": 1391,
+  "when": "May",
+  "title": "Broom star entered Ziwei",
+  "rank": 1,
+  "image": "ck-1391-193-goryeosa",
+  "w": 144,
+  "h": 900,
+  "box": [
+   [
+    0.046,
+    0.186,
+    0.385,
+    0.226
+   ],
+   [
+    0.046,
+    0.771,
+    0.385,
+    0.223
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "三年四月戊午朔，鎭星犯紫微。甲子，==彗見十餘日==。辛未，月犯心星。乙亥，==客星犯紫微==。",
+  "en": "In the 3rd year [of King Gongyang], 4th month, day wuwu, the first of the month [5 May 1391], Saturn trespassed against Ziwei. On day jiazi [11 May] ==a broom star was seen, for over 10 days==. On day xinwei the moon trespassed against Xin [Antares]. On day yihai [22 May] ==a guest star trespassed against Ziwei==.",
+  "gap": 60,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/36",
+  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next."
+ },
+ {
+  "year": 1392,
+  "when": "Mar 18",
+  "title": "Broom star across the sky",
+  "rank": 1,
+  "image": "ck-1392-195-goryeosa",
+  "w": 156,
+  "h": 638,
+  "box": [
+   [
+    0.096,
+    0.285,
+    0.803,
+    0.713
+   ]
+  ],
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "丙子，==彗星見竟天==。",
+  "en": "[In the 4th year of King Gongyang, 2nd month,] day bingzi [18 March 1392], ==a broom star was seen that stretched across the sky==.",
+  "gap": 59,
+  "url": "https://dl.ndl.go.jp/pid/991069/1/36"
+ }
+]

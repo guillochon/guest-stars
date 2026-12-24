@@ -1,0 +1,124 @@
+[
+ {
+  "year": 1003,
+  "when": "Jul",
+  "title": "A large star with a lock of hair in Ramadan",
+  "rank": 1,
+  "image": "cn-1003-athir",
+  "w": 1000,
+  "h": 66,
+  "box": [
+   [
+    0.2,
+    0.05,
+    0.37,
+    0.9
+   ]
+  ],
+  "who": "Ibn al-Athir",
+  "work": "Al-Kamil fi al-tarikh, year 393",
+  "short": "Ibn al-Athir, about 1230",
+  "lang": "ar",
+  "how": "Written about 1230 in Mosul (northern Iraq) from older chronicles.",
+  "text": "فى هذه السنة فى رمضان ==طلع كوكب كبير له ذوابة==",
+  "en": "In this year, in Ramadan [July 1003], ==a large star with a lock of hair rose==.",
+  "print": "From the edition by Carl Johan Tornberg, printed in Leiden between 1851 and 1876 (vol. 9, p. 126).",
+  "url": "https://archive.org/details/kamil-Tornberg/kamil-Tornberg-vol-09/page/n130",
+  "gap": 230
+ },
+ {
+  "year": 1075,
+  "when": "Jul-Aug",
+  "title": "Comet reported in Morocco",
+  "rank": 1,
+  "image": "cn-1075-qirtas",
+  "w": 1000,
+  "h": 95,
+  "box": [
+   [
+    0.35,
+    0.5,
+    0.37,
+    0.5
+   ]
+  ],
+  "who": "Ibn Abi Zar'",
+  "work": "Rawd al-qirtas, a history of the kings of Morocco",
+  "short": "Rawd al-qirtas, 1326",
+  "lang": "ar",
+  "how": "Written in Fez in 1326 from older chronicles.",
+  "text": "وفى شهر ذى حجّة من سنة سبع وستّين ==ظهر النجم المكعك بالمغرب==",
+  "en": "In the month of Dhu al-Hijja of the year [4]67 [July to August 1075] ==the star al-muka'ak appeared in the Maghreb==.",
+  "print": "From the edition by Carl Johan Tornberg, printed in Uppsala in 1843 (p. 109 of the Arabic text).",
+  "url": "https://archive.org/details/annalesregummaur01alibuoft/page/n183",
+  "gap": 250,
+  "note": "The word al-muka'ak is unclear. Tornberg translated it into Latin as “comet”. The word for the Maghreb can also mean “in the west”."
+ },
+ {
+  "year": 1108,
+  "when": "",
+  "title": "A huge star with locks of hair",
+  "rank": 1,
+  "image": "cn-1108-athir",
+  "w": 1000,
+  "h": 120,
+  "box": [
+   [
+    0.11,
+    0.02,
+    0.43,
+    0.46
+   ]
+  ],
+  "who": "Ibn al-Athir",
+  "work": "Al-Kamil fi al-tarikh, year 501",
+  "short": "Ibn al-Athir, about 1230",
+  "lang": "ar",
+  "how": "Written about 1230 in Mosul (northern Iraq) from older chronicles.",
+  "text": "وفيها ==ظهر كوكب عظيم له ذوايب== فبقى ليال كثيرة ثم غاب",
+  "en": "In this year [AH 501: August 1107 to August 1108] ==a great star with locks of hair appeared==. It stayed for many nights and then was gone.",
+  "print": "From the edition by Carl Johan Tornberg, printed in Leiden between 1851 and 1876 (vol. 10, p. 319).",
+  "url": "https://archive.org/details/kamil-Tornberg/kamil-Tornberg-vol-10/page/n331",
+  "gap": 120
+ },
+ {
+  "year": 1108,
+  "when": "",
+  "title": "A huge star with locks of hair",
+  "rank": 2,
+  "image": "cn-1108-michael",
+  "w": 1000,
+  "h": 345,
+  "box": [
+   [
+    0.03,
+    0.2,
+    0.94,
+    0.2
+   ],
+   [
+    0.03,
+    0.4,
+    0.94,
+    0.2
+   ],
+   [
+    0.03,
+    0.6,
+    0.17,
+    0.2
+   ]
+  ],
+  "who": "Michael the Syrian",
+  "work": "Chronicle, vol. 3 of the French translation",
+  "short": "Michael the Syrian, 1190s",
+  "lang": "fr",
+  "how": "Compiled in the 1190s from older Syriac chronicles.",
+  "text": "Au commencement de ḥaziran (juin), ==parut une étoile caudée, dont la queue s’étendait vers l’Orient, comme une lance== : elle resta 15 jours, marchant chaque jour en avant.",
+  "en": "At the beginning of Haziran (June) ==a star with a tail appeared, and its tail stretched toward the east like a lance==. It stayed for 15 days and moved forward every day.",
+  "print": "The picture shows the French translation by Jean-Baptiste Chabot (vol. 3, p. 197), printed in Paris in 1905.",
+  "url": "https://archive.org/details/MichelLeSyrien3/michael_the_syrian3/page/n205",
+  "gap": 85,
+  "note": "The passage belongs to the year 1419 of the Greeks (October 1107 to September 1108)."
+ }
+]
