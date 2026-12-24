@@ -1,4 +1,4 @@
-"""Light curves of the supernovae, shown between the world map and the excerpts of an event.
+"""Light curves of the supernovae and novae, shown between the world map and the excerpts of an event.
 
 ``data/lightcurves.json`` is a list of events (``year``, ``when``, ``title``, as in ``data/timeline.csv``), each with
 a ``note`` for the caption, ``line`` if a curve is drawn through the points to guide the eye (``break`` is a day at which
@@ -7,6 +7,7 @@ it stops and starts again), and its ``points``:
 - ``date``: the evening, in the calendar of the time (Julian before 15 October 1582);
 - ``mag`` and ``err``, or neither when the record only says that the star was seen; ``limit`` is ``fainter`` when the
   star was looked for and not seen, down to ``mag``;
+- ``est``: true when the magnitude is an estimate from the words of a record or from the days that the star was seen;
 - ``until``: the star was seen from ``date`` to this day; ``range``: the sighting falls somewhere from ``date`` to this day;
 - ``who``; ``culture``, which gives the color; ``source``, which may be left out when there is no magnitude and the
   event's own sources hold the record; ``label``, to replace the date shown; ``about``, when the date is not exact;
@@ -27,7 +28,8 @@ from .excerpts import marker
 from .places import places
 
 NEED = {"date", "who", "culture"}
-MAY = {"mag", "err", "limit", "until", "range", "source", "label", "about", "at"}
+MAY = {"mag", "err", "limit", "until", "range", "source", "label", "about", "at", "est"}
+LONG = 1500  # days; a longer curve is drawn on an even scale and marked by years, here and in drawCurve
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 
 
@@ -61,6 +63,8 @@ def check(p: dict) -> str:
         return "needs a source for its magnitude"
     if p.get("limit", "fainter") != "fainter" or ("limit" in p and "mag" not in p):
         return "has a limit without a magnitude, or of an unknown kind"
+    if "est" in p and ("mag" not in p or "limit" in p):
+        return "is an estimate without a magnitude, or of a limit"
     if "mag" in p and ("until" in p or "range" in p) or "until" in p and "range" in p:
         return "has more than one of mag, until and range"
     if day(*parts(p.get("until") or p.get("range") or p["date"])) < day(*parts(p["date"])):
@@ -114,19 +118,22 @@ def build(events: list[dict], cite, region) -> int:
             label = p.get("label") or ("about " if p.get("about") else "") + said(p["date"]) + (f" to {said(end)}" if end else "")
             src = sources.setdefault(p["source"], len(sources)) if p.get("source") else -1
             out.append([day(*parts(p["date"])) - first, day(*parts(end)) - first if end else 0, 1 if "until" in p else 2 if end else 0,
-                        p.get("mag"), p.get("err", 0), int("limit" in p), whos.setdefault(p["who"], len(whos)), src, spot,
+                        p.get("mag"), p.get("err", 0), 1 if "limit" in p else 2 if p.get("est") else 0, whos.setdefault(p["who"], len(whos)), src, spot,
                         region(p["culture"]), label])
         last = max(max(p[0], p[1]) for p in out)
         y, m, _ = parts(min(p["date"] for p in r["points"]))
         ticks = []
         while (d := day(y, m, 1) - first) <= last:
-            if d >= 0:
+            if d >= 0 and (last <= LONG or m == 1):
                 ticks.append([d, m - 1, y])
             y, m = (y, m + 1) if m < 12 else (y + 1, 1)
+        if not ticks:  # all within one month: name it at the first point
+            y, m, _ = parts(min(p["date"] for p in r["points"]))
+            ticks = [[0, m - 1, y]]
         e["lc"] = {"note": r["note"], "who": list(whos), "src": [[c["text"], c["url"]] for s in sources for c in cite(s)],
                    "ticks": ticks, "pts": out}
         if r.get("line"):
-            e["lc"]["line"] = guide([(p[0], p[3]) for p in out if p[3] is not None and not p[5]],
+            e["lc"]["line"] = guide([(p[0], p[3]) for p in out if p[3] is not None and p[5] != 1],
                                     day(*parts(r["break"])) - first if r.get("break") else -1)
         total += len(out)
     return total

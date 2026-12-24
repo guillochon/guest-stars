@@ -1593,6 +1593,16 @@ the first Persian identification is not ours. Iranian journals were not searched
 
 - Winand's almanac for 1606 prints it as the first sight. Tycho's chart of 1573 is drawn for the new Moon before the star, "day 5, hour 7, minute 55", because the moment of its first appearance could not be known.
 
+### 200. How bright the seven nova candidates of 369-1437 were
+
+*Rough estimates. Added 2026-12-23 (`research/nova_magnitudes.py`). Not searched for earlier estimates, except for 1408.*
+
+- **From the days in sight**, with the fading times of 244 novae (Schaefer 2022): 369 about -1.4 (-3.6 to 0.7), 722 about 1.9 (0.8 to 2.3), 837 about 0.2 (-1.7 to 1.7), 1437 about
+  1.3 (-0.3 to 2.2). The ranges hold the middle 68 percent of the draws. The page shows them as rounded values with even error bars.
+- **From the words**: 1203 was "as large as Saturn", which then stood at 0.3. 1430 was "like a pellet", a word used for magnitudes from 0.5 (1604) to about -4 (1572); its 26 days give
+  0.8, and we take 0 +- 2. For 1408 we use the range of Yang, Vogt & Hoffmann (2025), -4 to 0.
+- **Could be wrong.** The method needs a nova that was found at its peak and followed until it faded. The law fits T Coronae Borealis (1866) and Nova Cygni 1876 for only about a week. In 1437 moonlight may have ended the record early.
+
 ## Tests over many records
 
 | No. | Question | Result | Code |

@@ -109,7 +109,21 @@ p { margin: 0; max-width: 66ch; }
 :root[data-theme="dark"] .platebtn img { filter: brightness(.86) contrast(1.04); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .platebtn img { filter: brightness(.86) contrast(1.04); } }
 @media (max-width: 980px) { .headgrid { grid-template-columns: 1fr; } .plate { display: none; } }
-.legend { display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: center; font-size: 15px; font-style: italic; color: var(--muted); clear: both; }
+.legend { display: grid; grid-template-columns: 7.5em 1fr; gap: 14px 24px; font-size: 15px; font-style: italic; color: var(--muted); clear: both; }
+.legend .items { display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: center; }
+.legend .items.types, .legend .items.marks { display: grid; grid-template-columns: repeat(4, 1fr); column-gap: 16px; justify-items: start; }
+.legend .marks svg { width: 24px; height: 24px; margin-left: -2px; flex: none; }
+/* The marks are drawn as on the chart, with the thin lines a little stronger, since each stands alone here. */
+.legend .conf { fill: none; stroke: currentColor; stroke-width: 1.2; stroke-opacity: .7; }
+.legend .faded { opacity: .45; }
+.legend .faint { opacity: .25; }
+.legend .leadring { fill: none; stroke: var(--lead); stroke-width: 1.5; stroke-dasharray: 2 3; }
+.legend .join { stroke: var(--muted); stroke-width: 1.2; }
+.legend .arc { fill: none; stroke: var(--accent); stroke-width: 1.4; stroke-dasharray: 5 3; opacity: .8; }
+.legend .loose { stroke: var(--accent); stroke-width: 1.6; stroke-dasharray: 1 3; stroke-linecap: round; opacity: .8; }
+.legend .span { stroke: var(--muted); stroke-width: 3; stroke-linecap: round; opacity: .5; }
+.legend .span.open { stroke-dasharray: 3 4; }
+@media (max-width: 980px) { .legend { grid-template-columns: 1fr; gap: 4px; } .legend .items:not(:last-child) { margin-bottom: 12px; } .legend .items.types { display: flex; column-gap: 22px; } .legend .items.marks { grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); } }
 .legend span { display: inline-flex; align-items: center; gap: 7px; }
 .legend svg { width: 19px; height: 19px; color: var(--ink); }
 .legend button { font: inherit; font-style: italic; color: inherit; background: none; border: 0; border-bottom: 1px solid transparent; padding: 1px 0; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; }
@@ -199,8 +213,8 @@ details.centtable tbody tr:hover td { background: none; }
 #chart .ev.g-story use { opacity: .3; filter: grayscale(1); }
 #chart .ev .conf { fill: none; stroke: currentColor; stroke-width: 1.2; stroke-opacity: .55; }
 #chart .ev.below, #chart .join.below { display: none; }
-.trust { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; margin-top: 14px; font-size: 15px; font-style: italic; color: var(--muted); }
-.trust .trustlabel { font-family: var(--caps); font-style: normal; letter-spacing: .08em; font-size: 13px; color: var(--ink); margin-right: 2px; }
+.trust { display: grid; grid-template-columns: 7.5em 1.25fr .9fr .9fr 2fr; gap: 12px 24px; margin-top: 14px; font-size: 15px; font-style: italic; color: var(--muted); }
+.legend .legendlabel, .trust .trustlabel { font-family: var(--caps); font-style: normal; letter-spacing: .08em; font-size: 13px; line-height: 26px; color: var(--ink); }
 .trust button { font: inherit; color: inherit; background: none; border: 0; border-bottom: 1px solid transparent; padding: 1px 0; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; }
 .trust button:hover { color: var(--ink); border-bottom-color: var(--rule); }
 .trust button[aria-pressed="true"] { color: var(--rubric); border-bottom-color: var(--rubric); }
@@ -209,8 +223,9 @@ details.centtable tbody tr:hover td { background: none; }
 .trust .sw.g-confirmed { box-shadow: 0 0 0 2px var(--panel), 0 0 0 3.2px var(--ink); }
 .trust .sw.g-uncertain { opacity: .45; }
 .trust .sw.g-story { opacity: .25; }
-.trust .trustnote { flex-basis: 100%; margin: 2px 0 0; font-size: 14px; max-width: 78ch; }
-.trust .trustnote b { font-weight: normal; color: var(--ink); }
+.trust p { margin: 3px 0 0; font-size: 14px; line-height: 1.4; max-width: 66ch; text-wrap: pretty; }
+@media (max-width: 980px) { .trust { grid-template-columns: 1fr 1fr; } .trust .trusthead { grid-column: 1 / -1; } }
+@media (max-width: 520px) { .trust { grid-template-columns: 1fr; } }
 .trustline { margin-top: 10px; font-size: 15px; color: var(--muted); }
 .trustline b { font-family: var(--caps); font-weight: normal; letter-spacing: .06em; color: var(--ink); }
 #rows tr.g-uncertain td { opacity: .7; }
@@ -487,12 +502,11 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     </div>
     <div class="legend" id="legend"></div>
     <div class="trust" id="trust" role="group" aria-label="How far to trust a record">
-      <span class="trustlabel">Trust</span>
-      <button type="button" data-g="3" aria-pressed="true"><i class="sw g-story"></i>Everything, stories too</button>
-      <button type="button" data-g="2" aria-pressed="false"><i class="sw g-uncertain"></i>Uncertain and better</button>
-      <button type="button" data-g="1" aria-pressed="false"><i class="sw g-record"></i>Records and better</button>
-      <button type="button" data-g="0" aria-pressed="false"><i class="sw g-confirmed"></i>Confirmed only</button>
-      <p class="trustnote">Solid icons are observations: <b>confirmed</b> ones were seen by observers in more than one region or are tied to physical evidence, such as a remnant, a comet's orbit, a meteor stream or a meteorite; a <b>record</b> is a dated sighting in a contemporary text. Faded icons are <b>uncertain</b>: vague, second-hand or disputed. The faintest are <b>stories</b>: legends, portents told after the fact, and modern proposals that an image shows the event. A ring marks the confirmed ones, and any record identified as a return of a known comet or an eruption of a recurrent nova. Choose a level to hide everything below it.</p>
+      <div class="trusthead"><span class="trustlabel">Trust</span><p>Choose a level to hide everything below it.</p></div>
+      <div><button type="button" data-g="3" aria-pressed="true" aria-describedby="trust3"><i class="sw g-story"></i>Everything, stories too</button><p id="trust3">Adds the faintest icons, the stories: legends, portents told after the fact, and modern proposals that an image shows the event.</p></div>
+      <div><button type="button" data-g="2" aria-pressed="false" aria-describedby="trust2"><i class="sw g-uncertain"></i>Uncertain and better</button><p id="trust2">Adds the faded icons: records that are vague, second-hand or disputed.</p></div>
+      <div><button type="button" data-g="1" aria-pressed="false" aria-describedby="trust1"><i class="sw g-record"></i>Records and better</button><p id="trust1">Adds the dated sightings in a contemporary text, as solid icons.</p></div>
+      <div><button type="button" data-g="0" aria-pressed="false" aria-describedby="trust0"><i class="sw g-confirmed"></i>Confirmed only</button><p id="trust0">Seen by observers in more than one region or tied to physical evidence, such as a remnant, a comet's orbit, a meteor stream or a meteorite. A ring marks these, and any record identified as a return of a known comet or an eruption of a recurrent nova.</p></div>
     </div>
   </header>
   <section class="frame"><div class="chartrow"><div class="lanes" id="lanes" aria-hidden="true"></div><div class="scroll" id="scroll"><svg id="chart" role="group" aria-label="Timeline of events by culture"></svg></div></div><div class="scrubrow"><div class="scrublabel" aria-hidden="true">All years</div><div id="scrub" role="scrollbar" tabindex="0" aria-controls="scroll" aria-orientation="horizontal" aria-label="Years shown on the timeline"></div></div></section>
@@ -828,11 +842,27 @@ scroller.addEventListener("scroll", placeWin, {passive: true});
 addEventListener("resize", drawScrub);
 drawScrub();
 
+// Every mark that the chart can draw besides the types and regions, with a short label.
+const glyph = (type, size, cls = "") => `<use class="${cls}" href="#i-${type}" x="${12 - size / 2}" y="${12 - size / 2}" width="${size}" height="${size}"/>`;
+const MARKS = [
+  [glyph("comet", 14) + '<circle class="conf" cx="12" cy="12" r="10.5"/>', "Confirmed or known return"],
+  [glyph("comet", 18, "faded"), "Uncertain record"],
+  [glyph("comet", 18, "faint"), "Story or legend"],
+  ['<circle class="pos" cx="12" cy="12" r="5"/><circle class="posdot" cx="12" cy="12" r="1.7"/>', "Place in the sky named"],
+  ['<line class="join" x1="12" x2="12" y1="5" y2="19"/><use href="#i-comet" x="7.5" y="0" width="9" height="9"/><use href="#i-comet" x="7.5" y="15" width="9" height="9"/>', "Same year, several regions"],
+  ['<path class="arc" d="M2,18 C7,4 17,4 22,18"/>', "Returns of one object"],
+  ['<line class="loose" x1="4" y1="20" x2="20" y2="4"/>', "Possible link to a record"],
+  [glyph("comet", 14) + '<circle class="leadring" cx="12" cy="12" r="10.5"/>', "Possible match, unconfirmed"],
+  ['<line class="span" x1="3" x2="21" y1="12" y2="12"/>', "Range of possible dates"],
+  ['<line class="span open" x1="3" x2="21" y1="12" y2="12"/>', "Date range with no known end"],
+  ...[["comet", "Comet visit, computed"], ["nova", "T CrB eruption, projected"], ["supernova", "Supernova, from its remnant"], ["sky", "Solar storm, from tree rings"], ["meteor", "Impact, from its crater"]]
+    .map(([type, label]) => [glyph(type, 18, "faded"), label]),
+];
 document.getElementById("legend").innerHTML =
-  Object.keys(TYPES).map(t => `<button type="button" data-t="${t}" aria-pressed="false">${icon(t)}${TYPES[t]}</button>`).join("") +
-  LANES.map(l => `<span>${region(l[0])}${l[0] === "rome" ? "Europe" : l[1]}</span>`).join("") + `<span>${region("americas")}The Americas</span><span>${region("oceania")}Oceania</span>` +
-  `<span><svg class="ghosticon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-comet"/></svg>Computed return of a periodic comet, projected eruption of the recurrent nova T CrB, supernova dated from its remnant, earlier visit of a great comet, solar storm dated from tree rings, or meteorite crater dated from the ground, with no record</span>` +
-  `<span><svg viewBox="0 0 12 12" aria-hidden="true" style="width:13px;height:13px"><circle class="pos" cx="6" cy="6" r="4.6"/><circle class="posdot" cx="6" cy="6" r="1.5"/></svg>Place in the sky named; select for a map</span>`;
+  [["Type", "types", Object.keys(TYPES).map(t => `<button type="button" data-t="${t}" aria-pressed="false">${icon(t)}${TYPES[t]}</button>`).join("")],
+   ["Region", "regions", LANES.map(l => `<span>${region(l[0])}${l[0] === "rome" ? "Europe" : l[1]}</span>`).join("") + `<span>${region("americas")}The Americas</span><span>${region("oceania")}Oceania</span>`],
+   ["Marks", "marks", MARKS.map(([draw, label]) => `<span><svg viewBox="0 0 24 24" aria-hidden="true">${draw}</svg>${label}</span>`).join("")]]
+  .map(([label, cls, items]) => `<div class="legendlabel" id="legend-${cls}">${label}</div><div class="items ${cls}" role="group" aria-labelledby="legend-${cls}">${items}</div>`).join("");
 
 // Excerpts: the lines of the record itself, best witness first. Words and images load when an event is opened.
 const recFiles = {};
@@ -1109,25 +1139,26 @@ addEventListener("resize", () => { fitWorld(); fitCurve(); });
 document.fonts?.ready.then(() => { if (drawn) { drawn.w = 0; fitWorld(); drawn.cw = 0; fitCurve(); } });
 
 // Light curve: magnitude against time, bright at the top. Time runs as its square root, so that the first weeks get
-// room; below the curve a strip shows sightings without a brightness. A star is an observer who has a marker on the
+// room (a curve of many years has an even scale); below the curve a strip shows sightings without a brightness. A star is an observer who has a marker on the
 // world map, a dot any other.
 const LC = {day: 0, end: 1, kind: 2, mag: 3, err: 4, limit: 5, who: 6, src: 7, at: 8, group: 9, label: 10};
 const REFS = [["Venus", -4.5], ["Jupiter", -2.7], ["Sirius", -1.5], ["Vega", 0], ["the Pole Star", 2], ["limit of the naked eye", 6], ["Neptune", 7.8], ["Pluto", 14]];
 const MONTH = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
 const starPath = (x, y, r) => { let d = ""; for (let k = 0; k < 16; k++) { const a = k * Math.PI / 8 - Math.PI / 2, q = k % 2 ? r * .42 : k % 4 ? r * .68 : r; d += (k ? "L" : "M") + (x + q * Math.cos(a)).toFixed(1) + "," + (y + q * Math.sin(a)).toFixed(1); } return d + "Z"; };
-const magText = p => p[LC.mag] === null ? "" : (p[LC.limit] ? "not seen, so fainter than magnitude " : "magnitude ") + String(p[LC.mag]).replace("-", "\u2212") + (p[LC.err] ? " \u00b1 " + p[LC.err] : "");
+const magText = p => p[LC.mag] === null ? "" : (p[LC.limit] === 1 ? "not seen, so fainter than magnitude " : p[LC.limit] ? "estimated magnitude " : "magnitude ") + String(p[LC.mag]).replace("-", "\u2212") + (p[LC.err] ? " \u00b1 " + p[LC.err] : "");
+const lcLast = lc => Math.max(...lc.pts.map(p => Math.max(p[LC.day], p[LC.end]))), lcRoot = lc => lc.pts.filter(p => p[LC.mag] !== null).length > 3 && lcLast(lc) <= 1500;
 const lcAt = p => p[LC.at] ? p[LC.at].join(",") : "";
 function drawCurve(e, W) {
   const lc = e.lc, known = lc.pts.filter(p => p[LC.mag] !== null), rest = lc.pts.filter(p => p[LC.mag] === null);
-  const last = Math.max(...lc.pts.map(p => Math.max(p[LC.day], p[LC.end]))), L = known.length ? 34 : 14, R = 16, T = 12, PH = known.length ? Math.max(190, Math.min(270, W * .5)) : 0;
-  const warp = known.length > 3 ? Math.sqrt : v => v, x = d => L + 8 + (W - L - R - 8) * warp(d) / warp(last);
+  const last = lcLast(lc), L = known.length ? 34 : 14, R = 16, T = 12, PH = known.length ? Math.max(190, Math.min(270, W * .5)) : 0;
+  const warp = lcRoot(lc) ? Math.sqrt : v => v, x = d => L + 8 + (W - L - R - 8) * (last ? warp(d) / warp(last) : .4);
   // Sightings without a brightness go to the first row of the strip that is free.
   const ends = [], gap = known.length ? 13 : 20, rows = rest.map(p => { const a = x(p[LC.day]) - 8, b = x(Math.max(p[LC.day], p[LC.end])) + 8; let k = ends.findIndex(z => z < a); if (k < 0) k = ends.length; ends[k] = b; return k; });
   const S0 = T + PH, SH = rest.length ? ends.length * gap + 26 : 0, H = S0 + SH + 24;
   const s = el("svg", {viewBox: `0 0 ${W} ${H}`, tabindex: 0, role: "group", "aria-label": `${known.length ? "Light curve" : "Time that it was seen"}, ${lc.pts.length} points. The left and right arrow keys go through them.`});
   let y = () => 0;
   if (known.length) {
-    let top = Math.min(...known.map(p => p[LC.mag] - p[LC.err])), low = Math.max(...known.map(p => p[LC.mag] + p[LC.err])); const pad = Math.max(.35, (low - top) * .07); top -= pad; low += pad * 1.5;
+    let top = Math.min(...known.map(p => p[LC.mag] - p[LC.err])), low = Math.max(...known.map(p => p[LC.mag] + p[LC.err])); const few = Math.max(0, 3 - low + top) / 2; top -= few; low += few; const pad = Math.max(.35, (low - top) * .07); top -= pad; low += pad * 1.5;
     y = m => T + PH * (m - top) / (low - top);
     if (low > 6) s.append(el("rect", {class: "dim", x: L, y: Math.max(T, y(6)), width: W - L, height: S0 - Math.max(T, y(6))}));
     const step = low - top > 9 ? 2 : low - top > 3 ? 1 : .5;
@@ -1141,8 +1172,8 @@ function drawCurve(e, W) {
   if (rest.length) s.append(el("text", {class: "striphead", x: 10, y: S0 + 16}, known.length ? "Seen, with no brightness given" : "Seen"));
   // Months along the time axis, as many as there is room for; the first one and each January carry the year.
   s.append(el("line", {class: "edge", x1: 0, x2: W, y1: H - 24, y2: H - 24}));
-  let free = -9, first = true;
-  lc.ticks.forEach(([d, m, yr]) => { const t = MONTH[m] + (first || m === 0 ? " " + yr : ""), w = t.length * 6.4; if (x(d) - w / 2 < free || x(d) + w / 2 > W - 2 || x(d) - w / 2 < 2) return;
+  let free = -9, first = true; const years = lc.ticks.length > 1 && lc.ticks.every(t => t[1] === 0);
+  lc.ticks.forEach(([d, m, yr]) => { const t = years ? String(yr) : MONTH[m] + (first || m === 0 ? " " + yr : ""), w = t.length * 6.4; if (x(d) - w / 2 < free || x(d) + w / 2 > W - 2 || x(d) - w / 2 < 2) return;
     s.append(el("line", {class: "edge", x1: x(d), x2: x(d), y1: H - 24, y2: H - 19}), el("text", {class: "axis", x: x(d), y: H - 7, "text-anchor": "middle"}, t)); free = x(d) + w / 2 + 9; first = false; });
   // Dots first, so that the stars lie on top.
   const spots = [], mags = known.map(p => p[LC.mag]), bright = Math.min(...mags), range = Math.max(...mags) - bright || 1;
@@ -1152,7 +1183,7 @@ function drawCurve(e, W) {
     if (p[LC.mag] !== null) {
       Y = y(p[LC.mag]); r = own ? 9.5 - 4.5 * (p[LC.mag] - bright) / range : 3.2;
       if (p[LC.err]) g.append(el("line", {class: "err", x1: X, x2: X, y1: y(p[LC.mag] - p[LC.err]), y2: y(p[LC.mag] + p[LC.err])}));
-      g.append(p[LC.limit] ? el("path", {class: "shape", d: `M${X - 6},${Y - 4}H${X + 6}L${X},${Y + 7}Z`}) : own ? el("path", {class: "shape", d: starPath(X, Y, r)}) : el("circle", {class: "shape", cx: X, cy: Y, r}));
+      g.append(p[LC.limit] === 1 ? el("path", {class: "shape", d: `M${X - 6},${Y - 4}H${X + 6}L${X},${Y + 7}Z`}) : own ? el("path", {class: "shape", d: starPath(X, Y, r)}) : el("circle", {class: "shape", cx: X, cy: Y, r}));
     } else {
       Y = S0 + 28 + rows[rest.indexOf(p)] * gap; r = 5.5;
       if (p[LC.kind]) g.append(el("line", {class: "span" + (p[LC.kind] === 2 ? " loose" : ""), x1: X, x2: x(p[LC.end]), y1: Y, y2: Y}));
@@ -1169,7 +1200,7 @@ function lightCurve(e) {
   const known = lc.pts.some(p => p[LC.mag] !== null), stars = lc.pts.some(p => p[LC.at]), dots = lc.pts.some(p => !p[LC.at]);
   fig.className = "skymap lcurve"; tip.className = "tip"; tip.hidden = true; tip.setAttribute("aria-live", "polite"); plot.className = "plot";
   cap.textContent = (known ? "How bright it was. " : "How long it was seen. ") + lc.note + (stars && dots ? " Stars mark observers on the world map above, dots all others." : "")
-    + (lc.line ? " The line only guides the eye." : "") + (lc.pts.some(p => p[LC.limit]) ? " An open arrowhead means that it was looked for and not seen." : "") + (known && lc.pts.filter(p => p[LC.mag] !== null).length > 3 ? " The first weeks are drawn wider than the later months." : "")
+    + (lc.line ? " The line only guides the eye." : "") + (lc.pts.some(p => p[LC.limit] === 1) ? " An open arrowhead means that it was looked for and not seen." : "") + (lc.pts.some(p => p[LC.limit] === 2) ? " An open star or dot is an estimate." : "") + (lcRoot(lc) ? lcLast(lc) > 60 ? " The first weeks are drawn wider than the later months." : " The first days are drawn wider than the later ones." : "")
     + (stars ? " Point to a star to find its observer on the map and in the excerpts; select it to open the excerpt." : "");
   let cur = -1;
   const show = i => {
@@ -1548,6 +1579,7 @@ WIKISOURCE = "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%9
 # primary texts go to the edition the project searched.
 CITATIONS: list[tuple[str, str]] = [
     (r"our calculation \(guest_stars_before_600\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/guest_stars_before_600.py"),
+    (r"our calculation \(nova_magnitudes\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/nova_magnitudes.py"),
     (r"our calculation \(halley_837_1145\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/halley_837_1145.py"),
     (r"our calculation \(mercury_837\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/mercury_837.py"),
     (r"our calculation \(visibility_600_1250\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/visibility_600_1250.py"),
@@ -3149,6 +3181,10 @@ CITATIONS[:0] = [  # novae and supernovae of 1600-1900, 2026-12-23
     (r"Schaefer 2025", "https://ui.adsabs.harvard.edu/abs/2025AAS...24522503S/abstract"),
     (r"Shafter 2026b", "https://arxiv.org/abs/2607.23849"),
     (r"Shafter 2026", "https://arxiv.org/abs/2611.11664"),
+    (r"Pickering 1899", "https://ui.adsabs.harvard.edu/abs/1899HarCi..42....1P/abstract"),
+    (r"Cannon 1911", "https://articles.adsabs.harvard.edu/pdf/1911HarCi.163....1C"),
+    (r"Pritchard 1892", "https://articles.adsabs.harvard.edu/pdf/1892MNRAS..52..367K"),
+    (r"Tebbutt 1878", "https://articles.adsabs.harvard.edu/pdf/1878MNRAS..38..330T"),
     (r"Cannon & Pickering 1905", "https://ui.adsabs.harvard.edu/abs/1905HarCi..99....1C"),
     (r"Tappert et al\. 2016", "https://arxiv.org/abs/1608.00527"),
     (r"Pagnotta et al\. 2009", "https://arxiv.org/abs/0908.2143"),
