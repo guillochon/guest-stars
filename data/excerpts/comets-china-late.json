@@ -8810,5 +8810,2915 @@
   "print": "The first printing, from Peking, 1928.",
   "gap": 157,
   "note": "This printing writes 慧 (“bright”) for 彗 (“broom”) all through."
+ },
+ {
+  "year": 1375,
+  "when": "Oct-Nov",
+  "title": "Broom star at Nandou",
+  "rank": 1,
+  "image": "1375-china-tushu",
+  "w": 69,
+  "h": 900,
+  "box": [
+   [
+    0.047,
+    0.45,
+    0.906,
+    0.446
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 55",
+  "short": "Guangdong tongzhi, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an official gazetteer of the province of Guangdong.",
+  "text": "按《廣東通志》：洪武八年==冬十月，有星孛於南斗==。",
+  "en": "According to the Guangdong tongzhi: In the 8th year of Hongwu, ==in winter, the 10th month [October-November 1375], there was a bushy star at Nandou== [the Southern Dipper, in Sagittarius].",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/33",
+  "gap": 351
+ },
+ {
+  "year": 1384,
+  "when": "Sep-Oct",
+  "title": "Broom star at Yi",
+  "rank": 1,
+  "image": "1384-china-tushu",
+  "w": 69,
+  "h": 900,
+  "box": [
+   [
+    0.047,
+    0.499,
+    0.906,
+    0.397
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 55",
+  "short": "Henan tongzhi, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an official gazetteer of the province of Henan.",
+  "text": "按《河南通志》：洪武十七年==九月夜，彗星掃翼宿==。",
+  "en": "According to the Henan tongzhi: In the 17th year of Hongwu, ==in the 9th month [September-October 1384], at night, a broom star swept the lunar mansion Yi== [in Crater].",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/33",
+  "gap": 342
+ },
+ {
+  "year": 1389,
+  "when": "Jun-Jul",
+  "title": "Broom star beside Ziwei",
+  "rank": 1,
+  "image": "1389-china-tushu",
+  "w": 135,
+  "h": 900,
+  "box": [
+   [
+    0.515,
+    0.745,
+    0.461,
+    0.249
+   ],
+   [
+    0.024,
+    0.007,
+    0.461,
+    0.643
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 55",
+  "short": "Zhejiang tongzhi, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an official gazetteer of the province of Zhejiang.",
+  "text": "按《浙江通志》：洪武二十二年六月辛巳，==彗星見紫微側，在牛度九十分，色白，光長丈餘==。",
+  "en": "According to the Zhejiang tongzhi: In the 22nd year of Hongwu, 6th month [June-July 1389], day xinsi, ==a broom star was seen beside Ziwei [the region around the pole], at 90 hundredths of a degree in Niu [in Capricornus]. It was white, and its light was more than 1 zhang long==.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/33",
+  "gap": 337,
+  "note": "By our calculation the 6th month had no day xinsi. The next one was 6 August, in the 7th month."
+ },
+ {
+  "year": 1415,
+  "when": "Sep",
+  "title": "Broom star at Nandou",
+  "rank": 1,
+  "image": "1415-china-tushu",
+  "w": 69,
+  "h": 900,
+  "box": [
+   [
+    0.047,
+    0.499,
+    0.906,
+    0.446
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 55",
+  "short": "Guangdong tongzhi, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an official gazetteer of the province of Guangdong.",
+  "text": "按《廣東通志》：永樂十三年==秋八月，有星孛於南斗==。",
+  "en": "According to the Guangdong tongzhi: In the 13th year of Yongle, ==in autumn, the 8th month [September 1415], there was a bushy star at Nandou== [the Southern Dipper, in Sagittarius].",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/35",
+  "gap": 311
+ },
+ {
+  "year": 1471,
+  "when": "Mar-Apr",
+  "title": "Broom star at Tiantian",
+  "rank": 1,
+  "image": "1471-china-tushu",
+  "w": 136,
+  "h": 900,
+  "box": [
+   [
+    0.515,
+    0.941,
+    0.461,
+    0.053
+   ],
+   [
+    0.024,
+    0.007,
+    0.461,
+    0.348
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 55",
+  "short": "Dazheng ji, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from the Dazheng ji, a chronicle of the Ming dynasty.",
+  "text": "按《大政紀》：成化七年二月丁卯曉刻，月犯羅堰星。==三月，有星孛於天田==。四月己卯夜，木星入太微垣，守端……",
+  "en": "According to the Dazheng ji: In the 7th year of Chenghua, 2nd month, day dingmao, at dawn, the Moon trespassed against the stars of Luoyan. ==In the 3rd month [March-April 1471] there was a bushy star at Tiantian== [in Virgo]. In the 4th month, on the night of jimao, Jupiter entered the wall of Taiwei and kept close to the Duan…",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/37",
+  "gap": 255,
+  "note": "The next column goes on with the name of the gate, Duanmen, between Leo and Virgo."
+ },
+ {
+  "year": 1489,
+  "when": "",
+  "title": "Broom star",
+  "rank": 1,
+  "image": "1489-china-tushu",
+  "w": 59,
+  "h": 900,
+  "box": [
+   [
+    0.036,
+    0.352,
+    0.927,
+    0.339
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 55",
+  "short": "Ming waishi, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from the biography of the official Peng Shao in the Ming waishi, a draft of the history of the Ming dynasty.",
+  "text": "按《明外史·彭韶傳》：==弘治二年，彗星見==，上言宦官太盛……",
+  "en": "According to the biography of Peng Shao in the Ming waishi: ==In the 2nd year of Hongzhi [1489] a broom star was seen==. He told the emperor that the eunuchs had grown too powerful…",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/40",
+  "gap": 237,
+  "note": "A comet was held to be a warning to the emperor, so officials used it to criticize the government."
+ },
+ {
+  "year": 1555,
+  "when": "Oct-Nov",
+  "title": "Broom star at Mao",
+  "rank": 1,
+  "image": "1555-china-tushu",
+  "w": 136,
+  "h": 900,
+  "box": [
+   [
+    0.515,
+    0.548,
+    0.461,
+    0.446
+   ],
+   [
+    0.024,
+    0.007,
+    0.461,
+    0.2
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 56",
+  "short": "Shanxi tongzhi, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an official gazetteer of the province of Shanxi.",
+  "text": "按《山西通志》：嘉靖三十四年==冬十月，彗星見，出昴北，行漸至斗==。",
+  "en": "According to the Shanxi tongzhi: In the 34th year of Jiajing, ==in winter, the 10th month [October-November 1555], a broom star was seen. It came out north of Mao [the Pleiades] and moved gradually to the Dipper==.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/46",
+  "gap": 171
+ },
+ {
+  "year": 1556,
+  "when": "Aug",
+  "title": "Broom star in the west",
+  "rank": 1,
+  "image": "1556-china-tushu",
+  "w": 136,
+  "h": 900,
+  "box": [
+   [
+    0.515,
+    0.548,
+    0.461,
+    0.446
+   ],
+   [
+    0.024,
+    0.007,
+    0.461,
+    0.151
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 56",
+  "short": "Yunnan tongzhi, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an official gazetteer of the province of Yunnan.",
+  "text": "按《雲南通志》：嘉靖三十五年==七月，彗星見，長數尺，月終乃滅==。",
+  "en": "According to the Yunnan tongzhi: In the 35th year of Jiajing, ==in the 7th month [August 1556], a broom star was seen, several chi long. It went out only at the end of the month==.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/46",
+  "gap": 170
+ },
+ {
+  "year": 1573,
+  "when": "Jul",
+  "title": "Broom star",
+  "rank": 1,
+  "image": "1573-china-tushu",
+  "w": 69,
+  "h": 900,
+  "box": [
+   [
+    0.047,
+    0.45,
+    0.906,
+    0.299
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 56",
+  "short": "Guangdong tongzhi, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an official gazetteer of the province of Guangdong.",
+  "text": "按《廣東通志》：萬曆元年==夏六月，彗星見==。",
+  "en": "According to the Guangdong tongzhi: In the 1st year of Wanli, ==in summer, the 6th month [July 1573], a broom star was seen==.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/46",
+  "gap": 153
+ },
+ {
+  "year": 1576,
+  "when": "Sep",
+  "title": "Broom star",
+  "rank": 2,
+  "image": "1576-china-tushu",
+  "w": 69,
+  "h": 900,
+  "box": [
+   [
+    0.047,
+    0.45,
+    0.906,
+    0.2
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 56",
+  "short": "Guangdong tongzhi, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an official gazetteer of the province of Guangdong.",
+  "text": "按《廣東通志》：萬曆四年==秋，彗星見==。",
+  "en": "According to the Guangdong tongzhi: In the 4th year of Wanli [1576], ==in autumn, a broom star was seen==.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/46",
+  "gap": 150
+ },
+ {
+  "year": 1579,
+  "when": "",
+  "title": "Broom star",
+  "rank": 1,
+  "image": "1579-china-tushu",
+  "w": 69,
+  "h": 900,
+  "box": [
+   [
+    0.047,
+    0.45,
+    0.906,
+    0.151
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 56",
+  "short": "Yunnan tongzhi, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an official gazetteer of the province of Yunnan.",
+  "text": "按《雲南通志》：萬曆七年，==彗星見==。",
+  "en": "According to the Yunnan tongzhi: In the 7th year of Wanli [1579] ==a broom star was seen==.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/47",
+  "gap": 147
+ },
+ {
+  "year": 1581,
+  "when": "Sep",
+  "title": "Broom star in the west",
+  "rank": 1,
+  "image": "1581-china-tushu",
+  "w": 136,
+  "h": 900,
+  "box": [
+   [
+    0.515,
+    0.45,
+    0.461,
+    0.544
+   ],
+   [
+    0.024,
+    0.007,
+    0.461,
+    0.2
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 56",
+  "short": "Yunnan tongzhi, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an official gazetteer of the province of Yunnan.",
+  "text": "按《雲南通志》：萬曆九年==八月，彗見西方，其光燭地，匝三旬乃沒==，後有隴山之變。",
+  "en": "According to the Yunnan tongzhi: In the 9th year of Wanli, ==in the 8th month [August-September 1581], a broom star was seen in the west. Its light shone on the ground. It was gone only after a full 30 days==. Later came the trouble at Longshan.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/47",
+  "gap": 145
+ },
+ {
+  "year": 1582,
+  "when": "Sep-Oct",
+  "title": "Blue broom star across the sky",
+  "rank": 1,
+  "image": "1582-china-tushu",
+  "w": 136,
+  "h": 900,
+  "box": [
+   [
+    0.515,
+    0.45,
+    0.461,
+    0.544
+   ],
+   [
+    0.024,
+    0.007,
+    0.461,
+    0.544
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 56",
+  "short": "Fujian tongzhi, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an official gazetteer of the province of Fujian.",
+  "text": "按《福建通志》：萬曆十年==九月，彗星見，長竟天，其色蒼，尾指西北，凡四十九夜乃滅==。",
+  "en": "According to the Fujian tongzhi: In the 10th year of Wanli, ==in the 9th month [September-October 1582], a broom star was seen, as long as the whole sky. Its color was blue-gray and its tail pointed northwest. It went out only after 49 nights in all==.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/47",
+  "gap": 144
+ },
+ {
+  "year": 1583,
+  "when": "",
+  "title": "Broom star",
+  "rank": 1,
+  "image": "1583-china-tushu",
+  "w": 69,
+  "h": 900,
+  "box": [
+   [
+    0.047,
+    0.499,
+    0.906,
+    0.151
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 56",
+  "short": "Yunnan tongzhi, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an official gazetteer of the province of Yunnan.",
+  "text": "按《雲南通志》：萬曆十一年，==彗星見==。",
+  "en": "According to the Yunnan tongzhi: In the 11th year of Wanli [1583] ==a broom star was seen==.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/47",
+  "gap": 143
+ },
+ {
+  "year": 1590,
+  "when": "Mar 5",
+  "title": "Broom star in the southeast",
+  "rank": 2,
+  "image": "1590-china-tushu",
+  "w": 69,
+  "h": 900,
+  "box": [
+   [
+    0.047,
+    0.499,
+    0.906,
+    0.397
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 56",
+  "short": "Yunnan tongzhi, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an official gazetteer of the province of Yunnan.",
+  "text": "按《雲南通志》：萬曆十八年，==彗見東南，經旬乃沒==。",
+  "en": "According to the Yunnan tongzhi: In the 18th year of Wanli [1590] ==a broom star was seen in the southeast. It was gone only after 10 days==.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/47",
+  "gap": 136
+ },
+ {
+  "year": 1592,
+  "when": "",
+  "title": "Broom star",
+  "rank": 1,
+  "image": "1592-china-tushu",
+  "w": 69,
+  "h": 900,
+  "box": [
+   [
+    0.047,
+    0.499,
+    0.906,
+    0.151
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 56",
+  "short": "Yunnan tongzhi, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an official gazetteer of the province of Yunnan.",
+  "text": "按《雲南通志》：萬曆二十年，==彗星見==。",
+  "en": "According to the Yunnan tongzhi: In the 20th year of Wanli [1592] ==a broom star was seen==.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/47",
+  "gap": 134
+ },
+ {
+  "year": 1607,
+  "when": "Nov-Dec",
+  "title": "Comet at Santai with a red tail",
+  "rank": 2,
+  "image": "1607-china-tushu",
+  "w": 135,
+  "h": 900,
+  "box": [
+   [
+    0.515,
+    0.745,
+    0.461,
+    0.249
+   ],
+   [
+    0.024,
+    0.007,
+    0.461,
+    0.446
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 56",
+  "short": "Yunnan tongzhi, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an official gazetteer of the province of Yunnan.",
+  "text": "按《雲南通志》：萬曆三十五年夏，彗星見。==十一月，彗星見西方，尾東指，其色赤==。",
+  "en": "According to the Yunnan tongzhi: In the 35th year of Wanli [1607], in summer, a broom star was seen. ==In the 11th month [December 1607-January 1608] a broom star was seen in the west. Its tail pointed east and its color was red==.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/49",
+  "gap": 119
+ },
+ {
+  "year": 1615,
+  "when": "Aug-Sep",
+  "title": "Broom-shaped comet in the morning",
+  "rank": 1,
+  "image": "1615-china-tushu",
+  "w": 136,
+  "h": 900,
+  "box": [
+   [
+    0.515,
+    0.548,
+    0.461,
+    0.446
+   ],
+   [
+    0.024,
+    0.007,
+    0.461,
+    0.2
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 56",
+  "short": "Shanxi tongzhi, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an official gazetteer of the province of Shanxi.",
+  "text": "按《山西通志》：萬曆四十三年==秋八月，彗星自五更見，其形如帚==。",
+  "en": "According to the Shanxi tongzhi: In the 43rd year of Wanli, ==in autumn, the 8th month [August-September 1615], a broom star was seen from the fifth watch [the last part of the night]. It was shaped like a broom==.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/49",
+  "gap": 111
+ },
+ {
+  "year": 1618,
+  "when": "Aug 25",
+  "title": "Comet 1618 I",
+  "rank": 4,
+  "image": "1618a-china-tushu",
+  "w": 136,
+  "h": 900,
+  "box": [
+   [
+    0.515,
+    0.548,
+    0.461,
+    0.446
+   ],
+   [
+    0.024,
+    0.007,
+    0.461,
+    0.053
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 56",
+  "short": "Shandong tongzhi, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an official gazetteer of the province of Shandong.",
+  "text": "按《山東通志》：萬曆四十六年==八月，彗見東南，光芒甚長==。",
+  "en": "According to the Shandong tongzhi: In the 46th year of Wanli, ==in the 8th month [September-October 1618], a broom star was seen in the southeast. Its rays were very long==.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/49",
+  "gap": 108
+ },
+ {
+  "year": 1618,
+  "when": "Nov 10",
+  "title": "White vapor in the east",
+  "rank": 4,
+  "image": "1618b-china-tushu",
+  "w": 203,
+  "h": 900,
+  "box": [
+   [
+    0.675,
+    0.597,
+    0.309,
+    0.397
+   ],
+   [
+    0.345,
+    0.007,
+    0.309,
+    0.643
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 56",
+  "short": "Guangdong tongzhi, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an official gazetteer of the province of Guangdong.",
+  "text": "按《廣東通志》：萬曆四十六年秋==九月癸丑，彗星見，出辰分角亢度，其尾衝指奎婁璧度==。先數夜，有白氣自東亙西，如刀形，與彗星並見，鋒芒如帚，兩月乃滅。",
+  "en": "According to the Guangdong tongzhi: In the 46th year of Wanli, in autumn, ==the 9th month, day guichou [14 November 1618], a broom star was seen. It came out in the division chen, in the degrees of Jiao and Kang [in Virgo], and its tail thrust toward the degrees of Kui, Lou and Bi [in Andromeda, Aries and Pegasus]==. Some nights before, a white vapor shaped like a knife had stretched from east to west. It was seen together with the broom star, its point and rays like a broom, and went out only after two months.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/49",
+  "gap": 108
+ },
+ {
+  "year": 1624,
+  "when": "Jul-Aug",
+  "title": "Comet in the south",
+  "rank": 1,
+  "image": "1624-china-tushu",
+  "w": 69,
+  "h": 900,
+  "box": [
+   [
+    0.047,
+    0.45,
+    0.906,
+    0.348
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 56",
+  "short": "Jiangxi tongzhi, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an official gazetteer of the province of Jiangxi.",
+  "text": "按《江西通志》：天啟四年==六月，景星入太陰==。七月，熒惑……",
+  "en": "According to the Jiangxi tongzhi: In the 4th year of Tianqi, ==in the 6th month [July-August 1624], a lucky star entered the Moon==. In the 7th month, Mars…",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/49",
+  "gap": 102,
+  "note": "A lucky star (jingxing) was a bright star held to be a good sign. The text does not call it a comet."
+ },
+ {
+  "year": 1618,
+  "when": "Dec 7",
+  "title": "Blue-white vapor across Shangtai",
+  "rank": 2,
+  "image": "1618c-china-tushu",
+  "w": 132,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.549,
+    0.444,
+    0.437
+   ],
+   [
+    0.032,
+    0.007,
+    0.444,
+    0.411
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 56",
+  "short": "Shanxi tongzhi, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an official gazetteer of the province of Shanxi.",
+  "text": "按《山西通志》：萬曆四十六年==冬，白氣經天，彗星見，出於東南，直沖紫微垣==。",
+  "en": "According to the Shanxi tongzhi: In the 46th year of Wanli [1618], ==in winter, a white vapor crossed the sky and a broom star was seen. It came out in the southeast and thrust straight at the wall of Ziwei== [the region around the pole].",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/49",
+  "gap": 108,
+  "note": "The text gives no day. This is the great comet of that winter."
+ },
+ {
+  "year": 923,
+  "when": "Nov",
+  "title": "Broom star",
+  "rank": 1,
+  "image": "923-china-tushu",
+  "w": 198,
+  "h": 900,
+  "box": [
+   [
+    0.737,
+    0.016,
+    0.211,
+    0.34
+   ],
+   [
+    0.021,
+    0.149,
+    0.253,
+    0.665
+   ]
+  ],
+  "at": "China",
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 45",
+  "short": "Shiguo chunqiu, quoted in 1726",
+  "lang": "zh",
+  "how": "The encyclopedia, printed in 1726, copies this entry from the Shiguo chunqiu, a history of the ten small kingdoms of the 10th century that Wu Renchen wrote in the 1660s.",
+  "text": "==龍德三年，彗星見==。按《五代史梁末帝本紀》：不載。按《十國春秋蜀後主本紀》：==乾德五年十月，彗星見輿鬼，長丈餘==。",
+  "en": "==In the 3rd year of Longde [923] a broom star was seen.== The annals of the last emperor of Liang in the Wudaishi do not mention it. According to the annals of the later ruler of Shu in the Shiguo chunqiu: ==In the 5th year of Qiande [of Shu], 10th month [November-December 923], a broom star was seen at Yugui [in Cancer]. It was more than 1 zhang long==.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_040_(1700-1725).djvu/75",
+  "gap": 803,
+  "note": "Longde was the reign name of the state of Liang in the north, and Qiande that of the state of Shu in Sichuan."
+ },
+ {
+  "year": 1676,
+  "when": "Sep 19",
+  "title": "Comet in the northeast over Vietnam",
+  "rank": 1,
+  "image": "1676-vietnam-thucluc",
+  "w": 95,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.128,
+    0.788,
+    0.822
+   ]
+  ],
+  "at": "Hue",
+  "who": "Court historians of the Nguyen dynasty",
+  "work": "Dai Nam thuc luc, early series, chapter 5",
+  "short": "Dai Nam thuc luc, finished 1844",
+  "lang": "zh",
+  "how": "Compiled at Hue in the 1820s to 1840s from the papers of the Nguyen lords.",
+  "text": "==秋八月壬戌，彗星見東北，至十月乃滅==。",
+  "en": "==In autumn, the 8th month, day renxu [19 September 1676], a broom star was seen in the northeast. It went out only in the 10th month== [November-December].",
+  "print": "This copy is a photographic reprint of the woodblock edition of the court at Hue, published by Keio University in Tokyo.",
+  "url": "https://commons.wikimedia.org/w/index.php?title=File%3A01.%E5%A4%A7%E5%8D%97%E5%AE%9E%E5%BD%95_%E5%A4%A7%E5%8D%97%E5%AF%A6%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%B2_%C4%90%E1%BA%A1i_Nam_th%E1%BB%B1c_l%E1%BB%A5c_T%E1%BA%ADp_01.pdf&page=45",
+  "gap": 168
+ },
+ {
+  "year": 1683,
+  "when": "Dec 28",
+  "title": "Banner star half red and half white",
+  "rank": 1,
+  "image": "1683-vietnam-thucluc",
+  "w": 161,
+  "h": 900,
+  "box": [
+   [
+    0.552,
+    0.11,
+    0.385,
+    0.875
+   ],
+   [
+    0.042,
+    0.169,
+    0.417,
+    0.469
+   ]
+  ],
+  "at": "Hue",
+  "who": "Court historians of the Nguyen dynasty",
+  "work": "Dai Nam thuc luc, early series, chapter 5",
+  "short": "Dai Nam thuc luc, finished 1844",
+  "lang": "zh",
+  "how": "Compiled at Hue in the 1820s to 1840s from the papers of the Nguyen lords.",
+  "text": "==冬十一月戊寅，旗星見東南，色赤白相半，長約三十餘尺，次年乃滅==。",
+  "en": "==In winter, the 11th month, day wuyin [28 December 1683], a banner star was seen in the southeast. Its color was half red and half white, and it was more than 30 chi long. It went out only in the next year==.",
+  "print": "This copy is a photographic reprint of the woodblock edition of the court at Hue, published by Keio University in Tokyo.",
+  "url": "https://commons.wikimedia.org/w/index.php?title=File%3A01.%E5%A4%A7%E5%8D%97%E5%AE%9E%E5%BD%95_%E5%A4%A7%E5%8D%97%E5%AF%A6%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%B2_%C4%90%E1%BA%A1i_Nam_th%E1%BB%B1c_l%E1%BB%A5c_T%E1%BA%ADp_01.pdf&page=47",
+  "gap": 161
+ },
+ {
+  "year": 1811,
+  "when": "Oct",
+  "title": "Great comet of 1811 (Flaugergues)",
+  "rank": 6,
+  "image": "1811-vietnam-thucluc",
+  "w": 93,
+  "h": 900,
+  "box": [
+   [
+    0.164,
+    0.165,
+    0.691,
+    0.261
+   ]
+  ],
+  "at": "Vietnam",
+  "who": "Court historians of the Nguyen dynasty",
+  "work": "Dai Nam thuc luc, main series, first reign, chapter 43",
+  "short": "Dai Nam thuc luc, finished 1848",
+  "lang": "zh",
+  "how": "Compiled at the court in Hue from its daily records and finished 37 years after the comet.",
+  "text": "==彗星見西方==。",
+  "en": "==A broom star was seen in the west==.",
+  "print": "This copy is a photographic reprint of the woodblock edition of the court at Hue, published by Keio University in Tokyo.",
+  "url": "https://commons.wikimedia.org/w/index.php?title=File%3A03.%E5%A4%A7%E5%8D%97%E5%AE%9E%E5%BD%95_%E5%A4%A7%E5%8D%97%E5%AF%A6%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%B2_%C4%90%E1%BA%A1i_Nam_th%E1%BB%B1c_l%E1%BB%A5c_T%E1%BA%ADp_03.pdf&page=107",
+  "gap": 37,
+  "note": "The entry stands under the 8th month (September-October 1811). In the next month the emperor’s mother fell ill. She had slipped out one night to look at the star, and said that it must be meant for her."
+ },
+ {
+  "year": 1825,
+  "when": "Oct",
+  "title": "Great comet of 1825 (Pons)",
+  "rank": 4,
+  "image": "1825-vietnam-thucluc",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.074,
+    0.119,
+    0.759,
+    0.628
+   ]
+  ],
+  "at": "Vietnam",
+  "who": "Court historians of the Nguyen dynasty",
+  "work": "Dai Nam thuc luc, main series, second reign, chapter 34",
+  "short": "Dai Nam thuc luc, finished 1861",
+  "lang": "zh",
+  "how": "Compiled at the court in Hue from its daily records and finished 36 years after the comet.",
+  "text": "==甲戌，彗星見于東南昴分，指西北==。",
+  "en": "==On day jiaxu [1 October 1825] a broom star was seen in the southeast, in the part of the sky of Mao [the Pleiades]. It pointed northwest==.",
+  "print": "This copy is a photographic reprint of the woodblock edition of the court at Hue, published by Keio University in Tokyo.",
+  "url": "https://commons.wikimedia.org/w/index.php?title=File%3A06.%E5%A4%A7%E5%8D%97%E5%AE%9E%E5%BD%95_%E5%A4%A7%E5%8D%97%E5%AF%A6%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%B2_%C4%90%E1%BA%A1i_Nam_th%E1%BB%B1c_l%E1%BB%A5c_T%E1%BA%ADp_06.pdf&page=15",
+  "gap": 36
+ },
+ {
+  "year": 1825,
+  "when": "Oct",
+  "title": "Great comet of 1825 (Pons)",
+  "rank": 5,
+  "image": "1825-vietnam-emperor",
+  "w": 495,
+  "h": 900,
+  "box": [
+   [
+    0.844,
+    0.124,
+    0.119,
+    0.289
+   ],
+   [
+    0.422,
+    0.031,
+    0.147,
+    0.945
+   ]
+  ],
+  "at": "Vietnam",
+  "who": "Court historians of the Nguyen dynasty",
+  "work": "Dai Nam thuc luc, main series, second reign, chapter 34",
+  "short": "Dai Nam thuc luc, finished 1861",
+  "lang": "zh",
+  "how": "Compiled at the court in Hue from its daily records and finished 36 years after the comet.",
+  "text": "==彗星久未滅==，帝深以天戒為念，避正殿，減膳，撤樂，勅禮部行咨諸地方，據所見寔封以聞。一夕，==帝竚立武顯殿庭瞻望，初漏半，雲遮不見，始入內==。及早，御便殿，召廷臣謂曰：天降災戾，宜於朕躬自當之，勿……",
+  "en": "==The broom star had long not gone out==. The emperor took the warning of Heaven to heart. He kept away from the main hall, had fewer dishes and stopped the music, and ordered the Ministry of Rites to write to all the provinces, that they should report under seal what they had truly seen. One evening ==the emperor stood in the court of the Vu Hien hall and looked up at the sky. Halfway through the first watch clouds hid it, and only then did he go in==. Early next day he called the officials to a side hall and said: “When Heaven sends down misfortune, I should bear it myself. Do not…”",
+  "print": "This copy is a photographic reprint of the woodblock edition of the court at Hue, published by Keio University in Tokyo.",
+  "url": "https://commons.wikimedia.org/w/index.php?title=File%3A06.%E5%A4%A7%E5%8D%97%E5%AE%9E%E5%BD%95_%E5%A4%A7%E5%8D%97%E5%AF%A6%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%B2_%C4%90%E1%BA%A1i_Nam_th%E1%BB%B1c_l%E1%BB%A5c_T%E1%BA%ADp_06.pdf&page=15",
+  "gap": 36,
+  "note": "The emperor is Minh Mang. The same chapter says that the broom star grew fainter and went out in the first ten days of the 11th month (10-19 December 1825)."
+ },
+ {
+  "year": 1843,
+  "when": "Feb",
+  "title": "Great March comet of 1843",
+  "rank": 6,
+  "image": "1843-vietnam-thucluc",
+  "w": 159,
+  "h": 900,
+  "box": [
+   [
+    0.56,
+    0.103,
+    0.41,
+    0.527
+   ]
+  ],
+  "at": "Vietnam",
+  "who": "Court historians of the Nguyen dynasty",
+  "work": "Dai Nam thuc luc, main series, third reign, chapter 28",
+  "short": "Dai Nam thuc luc, finished 1877",
+  "lang": "zh",
+  "how": "Compiled at the court in Hue from its daily records and finished 34 years after the comet.",
+  "text": "==壬辰，白氣經天==（一條，自西北孛指東南）。帝避正殿，減膳，撤樂，諭求直言。",
+  "en": "==On day renchen [19 March 1843] a white vapor crossed the sky== (one streak; from the northwest it pointed, like a bushy star, to the southeast). The emperor kept away from the main hall, had fewer dishes and stopped the music, and called for frank advice.",
+  "print": "This copy is a photographic reprint of the woodblock edition of the court at Hue, published by Keio University in Tokyo.",
+  "url": "https://commons.wikimedia.org/w/index.php?title=File%3A13.%E5%A4%A7%E5%8D%97%E5%AE%9E%E5%BD%95_%E5%A4%A7%E5%8D%97%E5%AF%A6%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%B2_%C4%90%E1%BA%A1i_Nam_th%E1%BB%B1c_l%E1%BB%A5c_T%E1%BA%ADp_13.pdf&page=202",
+  "gap": 34,
+  "note": "This was the tail of the comet. The same chapter says that it was seen in the west between Kui and Shen (in Andromeda and Orion), and that it was gone on 28 March."
+ },
+ {
+  "year": 1860,
+  "when": "Jun",
+  "title": "Great comet of 1860",
+  "rank": 2,
+  "image": "1860-vietnam-thucluc",
+  "w": 165,
+  "h": 900,
+  "box": [
+   [
+    0.529,
+    0.112,
+    0.441,
+    0.872
+   ]
+  ],
+  "at": "Vietnam",
+  "who": "Court historians of the Nguyen dynasty",
+  "work": "Dai Nam thuc luc, main series, fourth reign, chapter 22",
+  "short": "Dai Nam thuc luc, finished 1894",
+  "lang": "zh",
+  "how": "Compiled at the court in Hue from its daily records and finished 34 years after the comet.",
+  "text": "==彗星見（見西北方，光芒直指，長約五六尺，每夜稍高==。廣義、平定以奏，敕以北人所共見，已有監臣占候，其奏章宜各擲回）。",
+  "en": "==A broom star was seen (it was seen in the northwest; its rays pointed straight up, about 5 or 6 chi long, and every night it stood a little higher==. Quang Ngai and Binh Dinh reported it. An edict said that people in the north had all seen it too and that the officials of the observatory were already watching it, so their reports should be sent back).",
+  "print": "This copy is a photographic reprint of the woodblock edition of the court at Hue, published by Keio University in Tokyo.",
+  "url": "https://commons.wikimedia.org/w/index.php?title=File%3A16.%E5%A4%A7%E5%8D%97%E5%AE%9E%E5%BD%95_%E5%A4%A7%E5%8D%97%E5%AF%A6%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%B2_%C4%90%E1%BA%A1i_Nam_th%E1%BB%B1c_l%E1%BB%A5c_T%E1%BA%ADp_16.pdf&page=50",
+  "gap": 34,
+  "note": "The entry stands under the 5th month (19 June-17 July 1860). Quang Ngai and Binh Dinh are provinces on the coast south of Hue."
+ },
+ {
+  "year": 1861,
+  "when": "Jul",
+  "title": "Great comet of 1861 (Tebbutt)",
+  "rank": 3,
+  "image": "1861-vietnam-thucluc",
+  "w": 240,
+  "h": 900,
+  "box": [
+   [
+    0.667,
+    0.111,
+    0.32,
+    0.877
+   ],
+   [
+    0.34,
+    0.165,
+    0.32,
+    0.822
+   ],
+   [
+    0.034,
+    0.165,
+    0.299,
+    0.581
+   ]
+  ],
+  "at": "Vietnam",
+  "who": "Court historians of the Nguyen dynasty",
+  "work": "Dai Nam thuc luc, main series, fourth reign, chapter 24",
+  "short": "Dai Nam thuc luc, finished 1894",
+  "lang": "zh",
+  "how": "Compiled at the court in Hue from its daily records and finished 33 years after the comet.",
+  "text": "==長星見（是月二十一日酉牌見西北方，在內階旁，狀如粉絮，體似噴雲，燄長二丈餘，指于紫微垣西藩。每夜進一度，至二十八夜，行抵斗魁之天樞，其芒傍斗杓，直指于七公星。至六月初二夜，抵太乙旁，氣燄漸漸微薄，及七月十七夜滅==）。",
+  "en": "==A long star was seen (on the 21st of this month [28 June 1861], at the hour you [5 to 7 in the evening], it was seen in the northwest beside Neijie [in Ursa Major]. It looked like powdered cotton, and its body like a cloud puffed out; its flame was more than 2 zhang long and pointed to the western wall of Ziwei [the region around the pole]. Every night it moved on by one degree. On the night of the 28th [5 July] it reached Tianshu in the bowl of the Dipper [Dubhe], and its rays ran beside the handle and pointed straight at Qigong [in Hercules and Boötes]. On the 2nd night of the 6th month [9 July] it came beside Taiyi [in Draco], and its flame grew thin little by little. On the 17th night of the 7th month [22 August] it went out==).",
+  "print": "This copy is a photographic reprint of the woodblock edition of the court at Hue, published by Keio University in Tokyo.",
+  "url": "https://commons.wikimedia.org/w/index.php?title=File%3A16.%E5%A4%A7%E5%8D%97%E5%AE%9E%E5%BD%95_%E5%A4%A7%E5%8D%97%E5%AF%A6%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%B2_%C4%90%E1%BA%A1i_Nam_th%E1%BB%B1c_l%E1%BB%A5c_T%E1%BA%ADp_16.pdf&page=73",
+  "gap": 33
+ },
+ {
+  "year": 1881,
+  "when": "Jul",
+  "title": "Great comet of 1881 (Tebbutt)",
+  "rank": 2,
+  "image": "1881-vietnam-jul-a",
+  "w": 72,
+  "h": 900,
+  "box": [
+   [
+    0.043,
+    0.113,
+    0.913,
+    0.43
+   ]
+  ],
+  "at": "Vietnam",
+  "who": "Court historians of the Nguyen dynasty",
+  "work": "Dai Nam thuc luc, main series, fourth reign, chapter 65",
+  "short": "Dai Nam thuc luc, finished 1894",
+  "lang": "zh",
+  "how": "Compiled at the court in Hue from its daily records and finished 13 years after the comet.",
+  "text": "==彗星見（在紫微垣外東，長三尺，六日滅==）。科道阮椿等上言：今年……",
+  "en": "==A broom star was seen (outside the wall of Ziwei [the region around the pole], on the east; it was 3 chi long and went out after six days==). The censor Nguyen Xuan and others wrote to the emperor: This year…",
+  "print": "This copy is a photographic reprint of the woodblock edition of the court at Hue, published by Keio University in Tokyo.",
+  "url": "https://commons.wikimedia.org/w/index.php?title=File%3A18.%E5%A4%A7%E5%8D%97%E5%AE%9E%E5%BD%95_%E5%A4%A7%E5%8D%97%E5%AF%A6%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%B2_%C4%90%E1%BA%A1i_Nam_th%E1%BB%B1c_l%E1%BB%A5c_T%E1%BA%ADp_18.pdf&page=149",
+  "gap": 13,
+  "note": "The entry stands under the 6th month (26 June-25 July 1881). The censors asked the emperor to put off a journey and building works because of the star. He did not agree."
+ },
+ {
+  "year": 1881,
+  "when": "Jul",
+  "title": "Great comet of 1881 (Tebbutt)",
+  "rank": 3,
+  "image": "1881-vietnam-jul-b",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.038,
+    0.116,
+    0.885,
+    0.475
+   ]
+  ],
+  "at": "Vietnam",
+  "who": "Court historians of the Nguyen dynasty",
+  "work": "Dai Nam thuc luc, main series, fourth reign, chapter 65",
+  "short": "Dai Nam thuc luc, finished 1894",
+  "lang": "zh",
+  "how": "Compiled at the court in Hue from its daily records and finished 13 years after the comet.",
+  "text": "==彗星復見（出紫微垣北，長五尺，七日滅==）。",
+  "en": "==The broom star was seen again (it came out north of the wall of Ziwei [the region around the pole]; it was 5 chi long and went out after seven days==).",
+  "print": "This copy is a photographic reprint of the woodblock edition of the court at Hue, published by Keio University in Tokyo.",
+  "url": "https://commons.wikimedia.org/w/index.php?title=File%3A18.%E5%A4%A7%E5%8D%97%E5%AE%9E%E5%BD%95_%E5%A4%A7%E5%8D%97%E5%AF%A6%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%B2_%C4%90%E1%BA%A1i_Nam_th%E1%BB%B1c_l%E1%BB%A5c_T%E1%BA%ADp_18.pdf&page=149",
+  "gap": 13,
+  "note": "This is a second entry under the same month (26 June-25 July 1881)."
+ },
+ {
+  "year": 1881,
+  "when": "Aug",
+  "title": "Comet Schaeberle",
+  "rank": 1,
+  "image": "1881-vietnam-aug",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.071,
+    0.112,
+    0.893,
+    0.519
+   ]
+  ],
+  "at": "Vietnam",
+  "who": "Court historians of the Nguyen dynasty",
+  "work": "Dai Nam thuc luc, main series, fourth reign, chapter 65",
+  "short": "Dai Nam thuc luc, finished 1894",
+  "lang": "zh",
+  "how": "Compiled at the court in Hue from its daily records and finished 13 years after the comet.",
+  "text": "==彗星復見（出北斗魁西，長三尺零，二十三日滅==）。",
+  "en": "==A broom star was seen again (it came out west of the bowl of the Northern Dipper; it was a little over 3 chi long and went out after 23 days==).",
+  "print": "This copy is a photographic reprint of the woodblock edition of the court at Hue, published by Keio University in Tokyo.",
+  "url": "https://commons.wikimedia.org/w/index.php?title=File%3A18.%E5%A4%A7%E5%8D%97%E5%AE%9E%E5%BD%95_%E5%A4%A7%E5%8D%97%E5%AF%A6%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%B2_%C4%90%E1%BA%A1i_Nam_th%E1%BB%B1c_l%E1%BB%A5c_T%E1%BA%ADp_18.pdf&page=150",
+  "gap": 13,
+  "note": "The entry stands under the 7th month (26 July-24 August 1881)."
+ },
+ {
+  "year": 1882,
+  "when": "Sep",
+  "title": "Great September comet of 1882",
+  "rank": 3,
+  "image": "1882-vietnam-thucluc",
+  "w": 178,
+  "h": 900,
+  "box": [
+   [
+    0.573,
+    0.11,
+    0.41,
+    0.881
+   ],
+   [
+    0.145,
+    0.169,
+    0.393,
+    0.203
+   ]
+  ],
+  "at": "Vietnam",
+  "who": "Court historians of the Nguyen dynasty",
+  "work": "Dai Nam thuc luc, main series, fourth reign, chapter 68",
+  "short": "Dai Nam thuc luc, finished 1894",
+  "lang": "zh",
+  "how": "Compiled at the court in Hue from its daily records and finished 12 years after the comet.",
+  "text": "==長星見東方（五更半，見翼、軫分，自下而上，下赤上白，長如絹匹，月餘漸減短，行至天狼星而滅==，十二月下旬）。",
+  "en": "==A long star was seen in the east (halfway through the fifth watch [before dawn] it was seen in the part of the sky of Yi and Zhen [in Crater and Corvus]. It rose from below; it was red below and white above, and as long as a bolt of silk. After more than a month it grew shorter little by little. It moved as far as Tianlang [Sirius] and went out==, in the last ten days of the 12th month [29 January-7 February 1883]).",
+  "print": "This copy is a photographic reprint of the woodblock edition of the court at Hue, published by Keio University in Tokyo.",
+  "url": "https://commons.wikimedia.org/w/index.php?title=File%3A18.%E5%A4%A7%E5%8D%97%E5%AE%9E%E5%BD%95_%E5%A4%A7%E5%8D%97%E5%AF%A6%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%B2_%C4%90%E1%BA%A1i_Nam_th%E1%BB%B1c_l%E1%BB%A5c_T%E1%BA%ADp_18.pdf&page=175",
+  "gap": 12,
+  "note": "The entry stands under the 8th month (12 September-11 October 1882). The next entry says that the emperor’s birthday banquet was canceled because of the war in the north and the sign in the stars."
+ },
+ {
+  "year": 1883,
+  "when": "Jan-Feb",
+  "title": "Comet Brooks-Swift",
+  "rank": 1,
+  "image": "1883-vietnam-thucluc",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.074,
+    0.116,
+    0.87,
+    0.575
+   ]
+  ],
+  "at": "Vietnam",
+  "who": "Court historians of the Nguyen dynasty",
+  "work": "Dai Nam thuc luc, main series, fourth reign, chapter 68",
+  "short": "Dai Nam thuc luc, finished 1894",
+  "lang": "zh",
+  "how": "Compiled at the court in Hue from its daily records and finished 11 years after the comet.",
+  "text": "==彗星見（出室宿分，一尺餘，漸長至二尺餘，三日而滅==）。",
+  "en": "==A broom star was seen (it came out in the part of the sky of the lunar mansion Shi [in Pegasus]. It was more than 1 chi long and grew to more than 2 chi. After three days it went out==).",
+  "print": "This copy is a photographic reprint of the woodblock edition of the court at Hue, published by Keio University in Tokyo.",
+  "url": "https://commons.wikimedia.org/w/index.php?title=File%3A18.%E5%A4%A7%E5%8D%97%E5%AE%9E%E5%BD%95_%E5%A4%A7%E5%8D%97%E5%AF%A6%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%B2_%C4%90%E1%BA%A1i_Nam_th%E1%BB%B1c_l%E1%BB%A5c_T%E1%BA%ADp_18.pdf&page=180",
+  "gap": 11,
+  "note": "The entry stands under the 12th month (9 January-7 February 1883)."
+ },
+ {
+  "year": 1885,
+  "when": "Dec 25",
+  "title": "Broom star in the southeast",
+  "rank": 1,
+  "image": "1885-vietnam-thucluc",
+  "w": 84,
+  "h": 900,
+  "box": [
+   [
+    0.036,
+    0.119,
+    0.9,
+    0.527
+   ]
+  ],
+  "at": "Vietnam",
+  "who": "Court historians of the Nguyen dynasty",
+  "work": "Dai Nam thuc luc, main series, sixth reign, chapter 2",
+  "short": "Dai Nam thuc luc, finished 1909",
+  "lang": "zh",
+  "how": "Compiled at the court in Hue from its daily records and finished 24 years after the comet.",
+  "text": "==彗星出東南方（尾指西北，長約七八尺==）。",
+  "en": "==A broom star came out in the southeast (its tail pointed northwest and was about 7 or 8 chi long==).",
+  "print": "This copy is a photographic reprint of the woodblock edition of the court at Hue, published by Keio University in Tokyo.",
+  "url": "https://commons.wikimedia.org/w/index.php?title=File%3A19.%E5%A4%A7%E5%8D%97%E5%AE%9E%E5%BD%95_%E5%A4%A7%E5%8D%97%E5%AF%A6%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%B2_%C4%90%E1%BA%A1i_Nam_th%E1%BB%B1c_l%E1%BB%A5c_T%E1%BA%ADp_19.pdf&page=182",
+  "gap": 24,
+  "note": "The entry before it is dated 25 December 1885 and says that Venus was seen by day. The emperor then asked the observatory what the signs meant."
+ },
+ {
+  "year": 666,
+  "when": "Feb 15",
+  "title": "Meteor from Taiwei with thunder",
+  "rank": 1,
+  "image": "666-china-xintangshu",
+  "w": 144,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.295,
+    0.448,
+    0.695
+   ],
+   [
+    0.029,
+    0.017,
+    0.457,
+    0.185
+   ]
+  ],
+  "at": "China",
+  "who": "Court history of the Tang dynasty (new version)",
+  "work": "Xin Tangshu, chapter 32",
+  "short": "Xin Tangshu, finished 1060",
+  "how": "Compiled in 1044-1060 from the records of the Tang court.",
+  "lang": "zh",
+  "text": "==乾封元年正月癸酉，有星出太微，東流，有聲如雷==。",
+  "en": "==In the 1st year of Qianfeng, 1st month, day guiyou [15 February 666], there was a star that came out of Taiwei [in Leo and Virgo] and flowed east. It made a sound like thunder==.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06060821.cn/page/n149",
+  "gap": 394,
+  "note": "The passage stands in the section on falling stars. A star that flows and thunders is a fireball, not a comet."
+ },
+ {
+  "year": 837,
+  "when": "Jun 26",
+  "title": "Guest star like a bushy star by Nandou",
+  "rank": 1,
+  "image": "837-china-jun-xintangshu",
+  "w": 144,
+  "h": 900,
+  "box": [
+   [
+    0.029,
+    0.248,
+    0.457,
+    0.556
+   ]
+  ],
+  "at": "China",
+  "who": "Court history of the Tang dynasty (new version)",
+  "work": "Xin Tangshu, chapter 32",
+  "short": "Xin Tangshu, finished 1060",
+  "how": "Compiled in 1044-1060 from the records of the Tang court.",
+  "lang": "zh",
+  "text": "……五月癸酉，端門內客星沒。==壬午，客星如孛，在南斗天籥旁==。",
+  "en": "[In the 2nd year of Kaicheng,] 5th month, day guiyou [17 June 837], the guest star inside Duanmen was gone. ==On renwu [26 June] there was a guest star like a bushy star, beside Tianyue at Nandou== [in Sagittarius].",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06060821.cn/page/n142",
+  "gap": 223
+ },
+ {
+  "year": 904,
+  "when": "Jun 30",
+  "title": "A long star or a bright meteor in the east",
+  "rank": 1,
+  "image": "904-china-xintangshu",
+  "w": 221,
+  "h": 900,
+  "box": [
+   [
+    0.676,
+    0.897,
+    0.306,
+    0.093
+   ],
+   [
+    0.347,
+    0.016,
+    0.306,
+    0.974
+   ],
+   [
+    0.018,
+    0.016,
+    0.306,
+    0.093
+   ]
+  ],
+  "at": "China",
+  "who": "Court history of the Tang dynasty (new version)",
+  "work": "Xin Tangshu, chapter 32",
+  "short": "Xin Tangshu, finished 1060",
+  "how": "Compiled in 1044-1060 from the records of the Tang court.",
+  "lang": "zh",
+  "text": "天祐元年五月戊寅乙夜，雨，晦暝，==有星長二十丈，出東方，西南向，首黑、尾赤、中白，枉矢也。一曰長星==。",
+  "en": "In the 1st year of Tianyou, 5th month, day wuyin [30 June 904], in the second watch of the night, it rained and was dark. ==There was a star 20 zhang long. It came out in the east and faced southwest. Its head was black, its tail red and its middle white. It was a crooked arrow; some say a long star==.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06060821.cn/page/n162",
+  "gap": 156,
+  "note": "The passage stands in the section on falling stars. A crooked arrow (wangshi) was a bright meteor with a winding train; a long star was a comet."
+ },
+ {
+  "year": 1175,
+  "when": "Aug 10",
+  "title": "Bushy star above Qigong",
+  "rank": 1,
+  "image": "1175-china-songshi",
+  "w": 215,
+  "h": 900,
+  "box": [
+   [
+    0.672,
+    0.573,
+    0.309,
+    0.417
+   ],
+   [
+    0.344,
+    0.017,
+    0.302,
+    0.695
+   ]
+  ],
+  "at": "China",
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 56",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 from the records of the Song court astronomers.",
+  "lang": "zh",
+  "text": "==淳熙二年七月辛丑，有星孛于西北方，當紫微垣外七公之上==，小如熒惑，森然蓬孛，至丙午始消。",
+  "en": "==In the 2nd year of Chunxi, 7th month, day xinchou [10 August 1175], there was a bushy star in the northwest, outside the wall of Ziwei and above Qigong== [in Hercules and Boötes]. It was small like Mars, with rays standing out thickly all around. On bingwu [15 August] it was gone.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06060924.cn/page/n56",
+  "gap": 170
+ },
+ {
+  "year": 1221,
+  "when": "Mar 30",
+  "title": "Comet in March 1221",
+  "rank": 1,
+  "image": "1221-china-songshi",
+  "w": 146,
+  "h": 900,
+  "box": [
+   [
+    0.038,
+    0.387,
+    0.467,
+    0.232
+   ]
+  ],
+  "at": "China",
+  "who": "Court history of the Song dynasty",
+  "work": "Annals of Emperor Ningzong, in the Songshi, chapter 40",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 from the records of the Song court.",
+  "lang": "zh",
+  "text": "……丁亥，金人破黃州，淮西提刑、知州事何大節棄城遁死。==庚寅，長星見==。李全自楚州引兵援淮西。",
+  "en": "[In the 14th year of Jiading, 3rd month,] on day dinghai [27 March 1221] the men of Jin broke into Huangzhou. He Dajie, judge of Huaixi and prefect of the town, left the walls, fled and died. ==On gengyin [30 March] a long star was seen==. Li Quan led troops from Chuzhou to the help of Huaixi.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06059079.cn/page/n60",
+  "gap": 124,
+  "note": "The Jin were the Jurchen, who ruled the north of China."
+ },
+ {
+  "year": 1663,
+  "when": "Oct 31",
+  "title": "A possible sungrazing comet seen for 89 days",
+  "rank": 1,
+  "image": "1663-china-fujian",
+  "w": 146,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.02,
+    0.457,
+    0.44
+   ]
+  ],
+  "at": "China",
+  "who": "Hao Yulin and others",
+  "work": "Fujian tongzhi (gazetteer of the province of Fujian), chapter 65",
+  "short": "Fujian tongzhi, finished 1737",
+  "how": "Compiled 74 years later from older gazetteers of the prefecture of Fuzhou.",
+  "lang": "zh",
+  "text": "==康熙二年十月，彗星見==。三年，羅源群虎噬民。……",
+  "en": "==In the 2nd year of Kangxi, 10th month [31 October-29 November 1663], a broom star was seen.== In the 3rd year packs of tigers ate people at Luoyuan. …",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06041773.cn/page/n89",
+  "gap": 74,
+  "note": "The section on another prefecture, Quanzhou, puts a broom star in the 10th month of the next year, 1664, when the great comet of that winter was seen."
+ },
+ {
+  "year": 1676,
+  "when": "Sep 19",
+  "title": "Comet in the northeast over Vietnam",
+  "rank": 2,
+  "image": "1676-china-fujian",
+  "w": 169,
+  "h": 900,
+  "box": [
+   [
+    0.537,
+    0.405,
+    0.438,
+    0.591
+   ],
+   [
+    0.05,
+    0.071,
+    0.421,
+    0.139
+   ]
+  ],
+  "at": "Zhangzhou",
+  "who": "Hao Yulin and others",
+  "work": "Fujian tongzhi (gazetteer of the province of Fujian), chapter 65",
+  "short": "Fujian tongzhi, finished 1737",
+  "how": "Compiled 61 years later from older gazetteers of the prefecture of Zhangzhou.",
+  "lang": "zh",
+  "text": "==十五年十月，彗星見，光芒丈餘，經旬不滅==。",
+  "en": "==In the 15th year [of Kangxi], 10th month [6 November-4 December 1676], a broom star was seen. Its rays were more than 1 zhang long, and for ten days it did not go out==.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06041773.cn/page/n151",
+  "gap": 61,
+  "note": "The entry runs over two pages; their lines stand side by side here."
+ },
+ {
+  "year": 1689,
+  "when": "Dec",
+  "title": "Comet of 1689",
+  "rank": 3,
+  "image": "1689-china-fujian",
+  "w": 148,
+  "h": 900,
+  "box": [
+   [
+    0.519,
+    0.575,
+    0.453,
+    0.416
+   ],
+   [
+    0.028,
+    0.07,
+    0.462,
+    0.564
+   ]
+  ],
+  "at": "Zhangzhou",
+  "who": "Hao Yulin and others",
+  "work": "Fujian tongzhi (gazetteer of the province of Fujian), chapter 65",
+  "short": "Fujian tongzhi, finished 1737",
+  "how": "Compiled 48 years later from older gazetteers of the prefecture of Zhangzhou.",
+  "lang": "zh",
+  "text": "==十月二十九日==申時，虹繞興教寺。==有星吐白氣於東南==。",
+  "en": "[In the 28th year of Kangxi,] ==10th month, 29th day [10 December 1689]==, at the hour shen [3 to 5 in the afternoon], a rainbow went round the temple Xingjiao. ==There was a star in the southeast that gave off a white vapor==.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06041773.cn/page/n155",
+  "gap": 48,
+  "note": "The white vapor was the tail of the comet."
+ },
+ {
+  "year": 1697,
+  "when": "Feb 20",
+  "title": "A star like a broom at Fuzhou",
+  "rank": 1,
+  "image": "1697-china-fujian",
+  "w": 147,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.803,
+    0.457,
+    0.191
+   ],
+   [
+    0.029,
+    0.074,
+    0.467,
+    0.653
+   ]
+  ],
+  "at": "Fuzhou",
+  "who": "Hao Yulin and others",
+  "work": "Fujian tongzhi (gazetteer of the province of Fujian), chapter 65",
+  "short": "Fujian tongzhi, finished 1737",
+  "how": "Compiled 40 years later from older gazetteers of the prefecture of Fuzhou.",
+  "lang": "zh",
+  "text": "==三十六年正月二十九夜，有星如帚，尾向西南==。",
+  "en": "==In the 36th year [of Kangxi], 1st month, on the night of the 29th [20 February 1697], there was a star like a broom. Its tail pointed southwest==.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06041773.cn/page/n92",
+  "gap": 40
+ },
+ {
+  "year": 1858,
+  "when": "Oct",
+  "title": "Donati's comet",
+  "rank": 5,
+  "image": "1858-china-xue",
+  "w": 236,
+  "h": 900,
+  "box": [
+   [
+    0.4,
+    0.009,
+    0.247,
+    0.988
+   ],
+   [
+    0.067,
+    0.009,
+    0.26,
+    0.198
+   ],
+   [
+    0.693,
+    0.883,
+    0.28,
+    0.113
+   ]
+  ],
+  "at": "China",
+  "who": "Xue Fucheng, an official and diplomat, who lived through these years",
+  "work": "Yong'an biji (Notes from Yong'an), chapter 2, \"Strange proofs of changes in the stars\"",
+  "short": "Yong'an biji, about 1890",
+  "how": "He wrote it from memory; he says that he saw these stars himself.",
+  "lang": "zh",
+  "text": "……又==如咸豐八年九月，彗星出西北，其芒掃三台，並及文昌、四輔，月餘乃滅==。余謂三公中必有當其災者。未幾而科場之〔獄興〕……",
+  "en": "… Or again, ==in the 9th month of the 8th year of Xianfeng [7 October-5 November 1858] a broom star came out in the northwest. Its rays swept Santai [the feet of the Great Bear] and reached Wenchang and Sifu, and after more than a month it went out==. I said that one of the three highest ministers would surely meet with the disaster. Not long after, the case of the state examinations [broke out] …",
+  "print": "An old woodblock print, with the mark of the house Yijinglou on the edge of its pages; the scan is on archive.org.",
+  "url": "https://archive.org/details/02097134.cn/page/n33",
+  "note": "By our calculation the comet stood near Santai in early September, so the month he gives is probably one too late."
+ },
+ {
+  "year": 1861,
+  "when": "Jul",
+  "title": "Great comet of 1861 (Tebbutt)",
+  "rank": 4,
+  "image": "1861-china-xue",
+  "w": 220,
+  "h": 900,
+  "box": [
+   [
+    0.683,
+    0.421,
+    0.282,
+    0.576
+   ],
+   [
+    0.345,
+    0.005,
+    0.303,
+    0.991
+   ],
+   [
+    0.035,
+    0.005,
+    0.261,
+    0.287
+   ]
+  ],
+  "at": "China",
+  "who": "Xue Fucheng, an official and diplomat, who lived through these years",
+  "work": "Yong'an biji (Notes from Yong'an), chapter 2, \"Strange proofs of changes in the stars\"",
+  "short": "Yong'an biji, about 1890",
+  "how": "He wrote it from memory; he says that he saw these stars himself.",
+  "lang": "zh",
+  "text": "……天子以秋獮駐蹕熱河。==十一年五月，彗星復出西北，長數十丈，犯紫微垣及四輔。余見其芒燄熊熊，幾及帝座一星，心甚憂之==。至八月而文宗龍馭上賓。",
+  "en": "… the emperor was staying at Rehe for the autumn hunt. ==In the 5th month of the 11th year [8 June-7 July 1861] a broom star came out again in the northwest. It was tens of zhang long and entered the wall of Ziwei [the region around the pole] and Sifu. I saw its rays blaze and almost reach the star of the Emperor's Seat, and my heart was very anxious==. In the 8th month the emperor Wenzong died.",
+  "print": "An old woodblock print, with the mark of the house Yijinglou on the edge of its pages; the scan is on archive.org.",
+  "url": "https://archive.org/details/02097134.cn/page/n34"
+ },
+ {
+  "year": 1882,
+  "when": "Sep",
+  "title": "Great September comet of 1882",
+  "rank": 4,
+  "image": "1882-china-xue",
+  "w": 216,
+  "h": 900,
+  "box": [
+   [
+    0.683,
+    0.281,
+    0.288,
+    0.192
+   ],
+   [
+    0.36,
+    0.005,
+    0.302,
+    0.561
+   ]
+  ],
+  "at": "China",
+  "who": "Xue Fucheng, an official and diplomat, who lived through these years",
+  "work": "Yong'an biji (Notes from Yong'an), chapter 2, \"Strange proofs of changes in the stars\"",
+  "short": "Yong'an biji, about 1890",
+  "how": "He wrote it from memory; he says that he saw these stars himself.",
+  "lang": "zh",
+  "text": "光==緒八年==，法蘭西始謀越南，端倪大露。==是年八月，彗星見於張翼之間==。余謂越南分野在翼軫，而彗所以除舊布新，越其為法所併乎？……",
+  "en": "==In the 8th year of Guangxu [1882]== France began its designs on Vietnam, and the signs of it were plain. ==In the 8th month of that year [12 September-11 October] a broom star was seen between Zhang and Yi [in Hydra and Crater]==. I said that the field of Vietnam lies in Yi and Zhen, and that a broom sweeps away the old and spreads the new: would Vietnam not be swallowed by France? …",
+  "print": "An old woodblock print, with the mark of the house Yijinglou on the edge of its pages; the scan is on archive.org.",
+  "url": "https://archive.org/details/02097134.cn/page/n34"
+ },
+ {
+  "year": 1577,
+  "when": "Nov 1",
+  "title": "Great comet of 1577",
+  "rank": 4,
+  "image": "1577-china-changsha",
+  "w": 115,
+  "h": 900,
+  "box": [
+   [
+    0.518,
+    0.17,
+    0.446,
+    0.824
+   ],
+   [
+    0.024,
+    0.008,
+    0.47,
+    0.054
+   ]
+  ],
+  "at": "Changsha",
+  "who": "Xie Zhaozhe, who saw it as a boy of about 10",
+  "work": "Wu zazu (Five miscellanies), chapter 1",
+  "short": "Wu zazu, about 1616",
+  "how": "He wrote it about 40 years later.",
+  "lang": "zh",
+  "text": "……==萬曆丁丑十月，異星見西南方，光芒亘天==。時余十餘歲，在長沙官邸，亦能看之。無何而張居正以奪情事杖趙用賢、吳中行、艾穆、鄒元標等，編管遠方……",
+  "en": "… ==In the 10th month of the year dingchou of Wanli [November-December 1577] a strange star was seen in the southwest. Its rays spanned the sky.== I was then some ten years old, in the official residence at Changsha, and I too could watch it. Not long after, Zhang Juzheng, over the affair of his mourning leave, had Zhao Yongxian, Wu Zhongxing, Ai Mu, Zou Yuanbiao and others beaten and banished to far places …",
+  "print": "An old woodblock print; the scan is on archive.org.",
+  "url": "https://archive.org/details/02095777.cn/page/n24",
+  "gap": 39
+ },
+ {
+  "year": 1881,
+  "when": "Jul",
+  "title": "Great comet of 1881 (Tebbutt)",
+  "rank": 4,
+  "image": "1881-china-shenbao",
+  "w": 236,
+  "h": 900,
+  "box": [
+   [
+    0.861,
+    0.109,
+    0.134,
+    0.224
+   ],
+   [
+    0.348,
+    0.499,
+    0.134,
+    0.501
+   ],
+   [
+    0.176,
+    0,
+    0.134,
+    0.997
+   ],
+   [
+    0.005,
+    0,
+    0.134,
+    0.366
+   ]
+  ],
+  "at": "Shanghai",
+  "who": "Wei Jianren, a reader who measured the comet",
+  "work": "Shenbao (a Chinese newspaper of Shanghai), 3 July 1881",
+  "short": "Shenbao, 3 July 1881",
+  "how": "A letter written within days of the night that it describes.",
+  "lang": "zh",
+  "text": "==實測彗星經緯==　日前見報章有彗星曉見東南，又改東北；昨日又有昏見於西北一說。聞之鄉人曰，彗有四星，一東南，一東北，一西北，一中夜於極北見有白光云云。因連夜陰雲，未能目睹，聞之殊深詫異。昨晚必不能耐，夜飯後守候良久，==於雲隙中見白光一道，起於亥方西北隅，直冲北極，急用西儀器測得距北極勾陳星二十度，復測距北斗天樞星二十七度二十分==。用弧三角法算得彗距赤道北緯六十九度二……",
+  "en": "==The comet's longitude and latitude, measured.== Some days ago I read in the paper that a comet was seen at dawn in the southeast, and then this was corrected to the northeast. Yesterday there was also talk of one seen at dusk in the northwest. I heard from country people that there are four comets: one in the southeast, one in the northeast, one in the northwest, and one at midnight in the far north, where a white light is seen. Since it was cloudy night after night I could not see it with my own eyes, and I was much astonished at this talk. Last night I could bear it no longer. After supper I watched for a long time, and ==in a gap of the clouds I saw a band of white light that rose in the northwest and went straight toward the north pole. At once I took a Western instrument and measured 20 degrees from Gouchen, the pole star, and then 27 degrees 20 minutes from Tianshu in the Dipper [Dubhe]==. By spherical trigonometry I found that the comet stood at a north declination of 69 degrees 2[9 minutes] …",
+  "print": "The newspaper as printed that day; the scan is on archive.org. The long columns are cut in half here, and the halves stand side by side, to be read from right to left.",
+  "url": "https://archive.org/details/shenbao-1881.07-177/page/n2",
+  "gap": 0,
+  "note": "He goes on to say that the several comets are really one, which stays up all night. By our calculation his distances are right to within half a degree."
+ },
+ {
+  "year": 1882,
+  "when": "Sep",
+  "title": "Great September comet of 1882",
+  "rank": 5,
+  "image": "1882-china-shenbao",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.789,
+    0.106,
+    0.203,
+    0.143
+   ],
+   [
+    0.789,
+    0.317,
+    0.203,
+    0.423
+   ],
+   [
+    0.528,
+    0.108,
+    0.203,
+    0.89
+   ],
+   [
+    0.268,
+    0,
+    0.203,
+    0.406
+   ],
+   [
+    0.268,
+    0.576,
+    0.203,
+    0.424
+   ],
+   [
+    0.008,
+    0,
+    0.203,
+    0.486
+   ]
+  ],
+  "at": "Shanghai",
+  "who": "Wei Jianren, a reader who measured the comet",
+  "work": "Shenbao (a Chinese newspaper of Shanghai), 13 October 1882",
+  "short": "Shenbao, 13 October 1882",
+  "how": "A letter written within days of the night that it describes.",
+  "lang": "zh",
+  "text": "==彗星經緯==　==二十八日早未及五下鐘時，在==寅卯之交，東方未白，==殘月正明，月之南橫出白光一道，形同匹練，即彗星所發之光也。其長十七度，正冲指星宿大星==。用紀限儀細測，==彗距軒轅大星二十三度半，距殘月十四度，其宿度在張翼之間==。現距日約四十度。因太陽每日東行一……",
+  "en": "==The longitude and latitude of the comet.== ==On the morning of the 28th [9 October 1882], before five o'clock==, between the hours yin and mao, the east was not yet white and ==the old moon was bright. South of the moon a band of white light stretched across, like a strip of silk. This was the light that the comet gave off. It was 17 degrees long and pointed straight at the great star of Xing [Alphard]==. I measured it closely with a sextant: ==the comet was 23½ degrees from the great star of Xuanyuan [Regulus] and 14 degrees from the old moon, and its place was between Zhang and Yi [in Hydra and Crater]==. It is now about 40 degrees from the Sun. Since the Sun moves east every day by one …",
+  "print": "The newspaper as printed that day; the scan is on archive.org. The long columns are cut in half here, and the halves stand side by side, to be read from right to left.",
+  "url": "https://archive.org/details/shenbao-1882.10-281/page/n2",
+  "gap": 0,
+  "note": "By our calculation his two distances are right to within half a degree."
+ },
+ {
+  "year": 1742,
+  "when": "Mar",
+  "title": "Comet Grigg-Mellish",
+  "rank": 3,
+  "image": "1742-siam-astrologers",
+  "w": 900,
+  "h": 252,
+  "box": [
+   [
+    0.014,
+    0.06,
+    0.721,
+    0.171
+   ]
+  ],
+  "at": "Siam",
+  "who": "The diary of the astrologers of the court of Siam, in the copy of Phra Thewalok (Yaem Watcharachot)",
+  "work": "Chotmaihet hon (Records of the astrologers), in Prachum phongsawadan, part 8, no. 1",
+  "short": "Diary of the astrologers of Siam, printed 1917",
+  "how": "The astrologers kept the diary year by year; it was printed in 1917 from a later copy.",
+  "lang": "th",
+  "text": "==ปีรกา จ.ศ. ๑๑๐๓  ทำวัดมงคลบพิตร  มีดาวหางปีนี้==",
+  "en": "==Year of the cock, 1103 of the Chula era [April 1741 to April 1742]. The temple of Mongkhon Bophit was built. There was a comet this year.==",
+  "print": "Prachum phongsawadan (Collected chronicles), part 8, Bangkok 1917; the scan is on archive.org.",
+  "url": "https://th.wikisource.org/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%3APrachum_Phongsawadan_%2808%29_2460.djvu/22",
+  "gap": 0,
+  "note": "The diary gives no month. The year ended in April 1742, and the comet of March 1742 is the one that fits."
+ },
+ {
+  "year": 1811,
+  "when": "Oct",
+  "title": "Great comet of 1811 (Flaugergues)",
+  "rank": 7,
+  "image": "1811-siam-astrologers",
+  "w": 900,
+  "h": 250,
+  "box": [
+   [
+    0.278,
+    0.036,
+    0.71,
+    0.195
+   ],
+   [
+    0.278,
+    0.283,
+    0.4,
+    0.18
+   ],
+   [
+    0.688,
+    0.257,
+    0.3,
+    0.206
+   ],
+   [
+    0.278,
+    0.578,
+    0.211,
+    0.164
+   ]
+  ],
+  "at": "Siam",
+  "who": "The diary of the astrologers of the court of Siam, in the copy of Phra Thewalok (Yaem Watcharachot)",
+  "work": "Chotmaihet hon (Records of the astrologers), in Prachum phongsawadan, part 8, no. 1",
+  "short": "Diary of the astrologers of Siam, printed 1917",
+  "how": "The astrologers kept the diary year by year; it was printed in 1917 from a later copy.",
+  "lang": "th",
+  "text": "ปีมแม จ.ศ. ๑๑๗๓  ==ณวัน ๑ ฯ๑๐ ๗ ค่ำ  เวลาย่ำค่ำ  เห็นดาวหางขึ้นทิศพายัพ  หางไปทิศอิสาณ  ณวัน ๑ ฯ๗ ๒ ค่ำ  ดาวหางสูญหายไป==  เวลาทุ่ม ๑ กลาบาตตก",
+  "en": "Year of the goat, 1173 of the Chula era [1811]. ==On Sunday, the 10th of the waning Moon of the 7th month, at nightfall, a comet was seen to rise in the northwest, with its tail to the northeast. On Sunday, the 7th of the waning Moon of the 2nd month [8 December 1811], the comet was gone.== At seven in the evening a meteor fell.",
+  "print": "Prachum phongsawadan (Collected chronicles), part 8, Bangkok 1917; the scan is on archive.org.",
+  "url": "https://th.wikisource.org/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%3APrachum_Phongsawadan_%2808%29_2460.djvu/29",
+  "gap": 0,
+  "note": "The 7th month was June, when the comet stood too near the Sun, so the month of the first day is probably misprinted. In the original the days of the waxing Moon stand above the sign ฯ and those of the waning Moon below it; here they stand before and after it."
+ },
+ {
+  "year": 1825,
+  "when": "Oct",
+  "title": "Great comet of 1825 (Pons)",
+  "rank": 6,
+  "image": "1825-siam-astrologers",
+  "w": 900,
+  "h": 379,
+  "box": [
+   [
+    0.478,
+    0.513,
+    0.507,
+    0.143
+   ],
+   [
+    0.274,
+    0.699,
+    0.711,
+    0.129
+   ],
+   [
+    0.274,
+    0.859,
+    0.204,
+    0.132
+   ]
+  ],
+  "at": "Siam",
+  "who": "The diary of the astrologers of the court of Siam, in the copy of Phra Thewalok (Yaem Watcharachot)",
+  "work": "Chotmaihet hon (Records of the astrologers), in Prachum phongsawadan, part 8, no. 1",
+  "short": "Diary of the astrologers of Siam, printed 1917",
+  "how": "The astrologers kept the diary year by year; it was printed in 1917 from a later copy.",
+  "lang": "th",
+  "text": "ปีรกา จ.ศ. ๑๑๘๗ …… ==ณวัน ๖ ฯ๑ ๑๒ ค่ำ  มีจันทรุปราคา  เวลา ๓ ทุ่ม ๗ บาท  แลมีดาวหาง ๆ เลื้อยแต่ทักษิณไปอุดร==",
+  "en": "Year of the cock, 1187 of the Chula era [1825]. … ==On Friday, the 1st of the waning Moon of the 12th month [25 November 1825], there was an eclipse of the Moon, at 7 bat past nine in the evening. And there was a comet, and the comet crept from south to north.==",
+  "print": "Prachum phongsawadan (Collected chronicles), part 8, Bangkok 1917; the scan is on archive.org.",
+  "url": "https://th.wikisource.org/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%3APrachum_Phongsawadan_%2808%29_2460.djvu/33",
+  "gap": 0,
+  "note": "By our calculation the Moon was in eclipse on the evening of 25 November 1825, and not in October. A bat is six minutes. In the original the days of the waxing Moon stand above the sign ฯ and those of the waning Moon below it; here they stand before and after it."
+ },
+ {
+  "year": 1843,
+  "when": "Feb",
+  "title": "Great March comet of 1843",
+  "rank": 7,
+  "image": "1843-siam-astrologers",
+  "w": 900,
+  "h": 256,
+  "box": [
+   [
+    0.767,
+    0.251,
+    0.223,
+    0.206
+   ],
+   [
+    0.281,
+    0.58,
+    0.707,
+    0.181
+   ],
+   [
+    0.281,
+    0.831,
+    0.104,
+    0.168
+   ]
+  ],
+  "at": "Siam",
+  "who": "The diary of the astrologers of the court of Siam, in the copy of Phra Thewalok (Yaem Watcharachot)",
+  "work": "Chotmaihet hon (Records of the astrologers), in Prachum phongsawadan, part 8, no. 1",
+  "short": "Diary of the astrologers of Siam, printed 1917",
+  "how": "The astrologers kept the diary year by year; it was printed in 1917 from a later copy.",
+  "lang": "th",
+  "text": "ปีขาล จ.ศ. ๑๒๐๔ …… ==ณวัน ๗ ๔ฯ ๔ ค่ำ  มีดาวหาง ๆ เปนควันพุ่งขึ้นทิศปัจจิม  เดือนหนึ่งจึงหาย==",
+  "en": "Year of the tiger, 1204 of the Chula era. … ==On Saturday, the 4th of the waxing Moon of the 4th month [4 March 1843], there was a comet. The comet was like smoke that shot up in the west. After a month it was gone.==",
+  "print": "Prachum phongsawadan (Collected chronicles), part 8, Bangkok 1917; the scan is on archive.org.",
+  "url": "https://th.wikisource.org/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%3APrachum_Phongsawadan_%2808%29_2460.djvu/36",
+  "gap": 0,
+  "note": "The entry runs over two pages. In the original the days of the waxing Moon stand above the sign ฯ and those of the waning Moon below it; here they stand before and after it."
+ },
+ {
+  "year": 1844,
+  "when": "Dec 18",
+  "title": "Great comet of 1844-45",
+  "rank": 2,
+  "image": "1844-siam-astrologers",
+  "w": 900,
+  "h": 514,
+  "box": [
+   [
+    0.911,
+    0.525,
+    0.081,
+    0.08
+   ],
+   [
+    0.281,
+    0.63,
+    0.607,
+    0.115
+   ]
+  ],
+  "at": "Siam",
+  "who": "The diary of the astrologers of the court of Siam, in the copy of Phra Thewalok (Yaem Watcharachot)",
+  "work": "Chotmaihet hon (Records of the astrologers), in Prachum phongsawadan, part 8, no. 1",
+  "short": "Diary of the astrologers of Siam, printed 1917",
+  "how": "The astrologers kept the diary year by year; it was printed in 1917 from a later copy.",
+  "lang": "th",
+  "text": "ปีมโรง จ.ศ. ๑๒๐๖ …… ==ณวัน ๓ ฯ๗ ๑ ค่ำ  เห็นดาวหาง ๆ เปนควันพุ่ง==",
+  "en": "Year of the dragon, 1206 of the Chula era. … ==On Tuesday, the 7th of the waning Moon of the 1st month [31 December 1844], a comet was seen. The comet was like a jet of smoke.==",
+  "print": "Prachum phongsawadan (Collected chronicles), part 8, Bangkok 1917; the scan is on archive.org.",
+  "url": "https://th.wikisource.org/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%3APrachum_Phongsawadan_%2808%29_2460.djvu/37",
+  "gap": 0,
+  "note": "In the original the days of the waxing Moon stand above the sign ฯ and those of the waning Moon below it; here they stand before and after it."
+ },
+ {
+  "year": 1858,
+  "when": "Oct",
+  "title": "Donati's comet",
+  "rank": 6,
+  "image": "1858-siam-astrologers",
+  "w": 900,
+  "h": 184,
+  "box": [
+   [
+    0.278,
+    0.042,
+    0.707,
+    0.293
+   ],
+   [
+    0.278,
+    0.391,
+    0.186,
+    0.258
+   ]
+  ],
+  "at": "Siam",
+  "who": "The diary of the astrologers of the court of Siam, in the copy of Phra Thewalok (Yaem Watcharachot)",
+  "work": "Chotmaihet hon (Records of the astrologers), in Prachum phongsawadan, part 8, no. 1",
+  "short": "Diary of the astrologers of Siam, printed 1917",
+  "how": "The astrologers kept the diary year by year; it was printed in 1917 from a later copy.",
+  "lang": "th",
+  "text": "ปีมเมีย จ.ศ. ๑๒๒๐  ==ณวัน ๕ ฯ๑๕ ๑๐ ค่ำ  ดาวหางขึ้นทิศพายัพ  หางอิสาณ  เร่ไปหายหรดี==",
+  "en": "Year of the horse, 1220 of the Chula era. ==On Thursday, the 15th of the waning Moon of the 10th month [7 October 1858], a comet rose in the northwest, its tail to the northeast. It wandered on and was gone in the southwest.==",
+  "print": "Prachum phongsawadan (Collected chronicles), part 8, Bangkok 1917; the scan is on archive.org.",
+  "url": "https://th.wikisource.org/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%3APrachum_Phongsawadan_%2808%29_2460.djvu/39",
+  "gap": 0,
+  "note": "In the original the days of the waxing Moon stand above the sign ฯ and those of the waning Moon below it; here they stand before and after it."
+ },
+ {
+  "year": 1861,
+  "when": "Jul",
+  "title": "Great comet of 1861 (Tebbutt)",
+  "rank": 5,
+  "image": "1861-siam-astrologers",
+  "w": 900,
+  "h": 379,
+  "box": [
+   [
+    0.281,
+    0.343,
+    0.708,
+    0.149
+   ],
+   [
+    0.281,
+    0.526,
+    0.137,
+    0.109
+   ],
+   [
+    0.281,
+    0.693,
+    0.454,
+    0.136
+   ]
+  ],
+  "at": "Siam",
+  "who": "The diary of the astrologer Chamuen Kongsin",
+  "work": "Chotmaihet hon (Records of the astrologers), in Prachum phongsawadan, part 8, no. 2",
+  "short": "Diary of the astrologers of Siam, printed 1917",
+  "how": "The astrologers kept the diary year by year; it was printed in 1917 from a later copy.",
+  "lang": "th",
+  "text": "ปีรกา จ.ศ. ๑๒๒๓ …… ==ณวัน ๒ ฯ๙ ๘ ค่ำ  ดาวหางขึ้นทิศพายัพ  หางไปอาคเณย์== …… ==ณวัน ๔ ๑ฯ ๙ ค่ำ  ดาวหางหาย==",
+  "en": "Year of the cock, 1223 of the Chula era. … ==On Monday, the 9th of the waning Moon of the 8th month [1 July 1861], a comet rose in the northwest, with its tail to the southeast.== … ==On Wednesday, the 1st of the waxing Moon of the 9th month [7 August 1861], the comet was gone.==",
+  "print": "Prachum phongsawadan (Collected chronicles), part 8, Bangkok 1917; the scan is on archive.org.",
+  "url": "https://th.wikisource.org/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%3APrachum_Phongsawadan_%2808%29_2460.djvu/45",
+  "gap": 0,
+  "note": "Entries on other matters stand between the two. In the original the days of the waxing Moon stand above the sign ฯ and those of the waning Moon below it; here they stand before and after it."
+ },
+ {
+  "year": 1882,
+  "when": "Sep",
+  "title": "Great September comet of 1882",
+  "rank": 6,
+  "image": "1882-siam-astrologers",
+  "w": 900,
+  "h": 245,
+  "box": [
+   [
+    0.243,
+    0.016,
+    0.714,
+    0.23
+   ],
+   [
+    0.243,
+    0.288,
+    0.293,
+    0.189
+   ],
+   [
+    0.243,
+    0.569,
+    0.71,
+    0.168
+   ],
+   [
+    0.243,
+    0.821,
+    0.504,
+    0.178
+   ]
+  ],
+  "at": "Siam",
+  "who": "The diary of the astrologer Chamuen Kongsin",
+  "work": "Chotmaihet hon (Records of the astrologers), in Prachum phongsawadan, part 8, no. 2",
+  "short": "Diary of the astrologers of Siam, printed 1917",
+  "how": "The astrologers kept the diary year by year; it was printed in 1917 from a later copy.",
+  "lang": "th",
+  "text": "==ณวัน ๑ ฯ๔ ๑๐ ค่ำ  เห็นดาวหางขึ้นทิศบูรพ์  หางไปประจิม  เพลา ๓ ยาม== …… ==ณวัน ๔ ๑๐ฯ ๑ ค่ำ  ดาวหางหาย  เมื่อจะหายนั้น  หางเล็กบางสั้นรุบรู่หมดไปจนไม่เห็น==",
+  "en": "==On Sunday, the 4th of the waning Moon of the 10th month [1 October 1882], a comet was seen to rise in the east, with its tail to the west, at the third watch [about three in the morning].== … ==On Wednesday, the 10th of the waxing Moon of the 1st month [20 December 1882], the comet was gone. When it was about to go, its tail was small, thin and short, and it faded until it could not be seen.==",
+  "print": "Prachum phongsawadan (Collected chronicles), part 8, Bangkok 1917; the scan is on archive.org.",
+  "url": "https://th.wikisource.org/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%3APrachum_Phongsawadan_%2808%29_2460.djvu/71",
+  "gap": 0,
+  "note": "The two entries stand on two pages. In the original the days of the waxing Moon stand above the sign ฯ and those of the waning Moon below it; here they stand before and after it."
+ },
+ {
+  "year": 1884,
+  "when": "Jan",
+  "title": "Comet Pons-Brooks",
+  "rank": 2,
+  "image": "1884-siam-astrologers",
+  "w": 900,
+  "h": 183,
+  "box": [
+   [
+    0.255,
+    0.042,
+    0.711,
+    0.253
+   ],
+   [
+    0.255,
+    0.38,
+    0.346,
+    0.267
+   ]
+  ],
+  "at": "Siam",
+  "who": "The diary of the astrologer Chamuen Kongsin",
+  "work": "Chotmaihet hon (Records of the astrologers), in Prachum phongsawadan, part 8, no. 2",
+  "short": "Diary of the astrologers of Siam, printed 1917",
+  "how": "The astrologers kept the diary year by year; it was printed in 1917 from a later copy.",
+  "lang": "th",
+  "text": "==ณวัน ๓ ๒ฯ ๓ ค่ำ  ดาวหางขึ้นทิศหรดีไม่ชัด  หางพอเปนไร ๆ  ยาวศอก ๑==",
+  "en": "==On Tuesday, the 2nd of the waxing Moon of the 3rd month [29 January 1884], a comet rose in the southwest, not clear. Its tail was only just to be made out, and 1 sok [cubit] long.==",
+  "print": "Prachum phongsawadan (Collected chronicles), part 8, Bangkok 1917; the scan is on archive.org.",
+  "url": "https://th.wikisource.org/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%3APrachum_Phongsawadan_%2808%29_2460.djvu/73",
+  "gap": 0,
+  "note": "In the original the days of the waxing Moon stand above the sign ฯ and those of the waning Moon below it; here they stand before and after it."
+ },
+ {
+  "year": 1811,
+  "when": "Oct",
+  "title": "Great comet of 1811 (Flaugergues)",
+  "rank": 8,
+  "image": "1811-cambodia-annals",
+  "w": 900,
+  "h": 257,
+  "box": [
+   [
+    0.467,
+    0.517,
+    0.526,
+    0.207
+   ]
+  ],
+  "at": "Cambodia",
+  "who": "The annals of the kings of Cambodia, in a Thai translation",
+  "work": "Phongsawadan Khamen (Annals of Cambodia), in Prachum phongsawadan, part 1, no. 4",
+  "short": "Annals of Cambodia, in Thai, 1855",
+  "how": "The annals were put into Thai in 1855 and printed in 1914.",
+  "lang": "th",
+  "text": "……ครั้งนั้นสมเด็จพระมหาอุปโยราชลาผนวชออกแล้ว  จะไปคิดจัดแต่งศพสมเด็จพระองค์แก้ว  ณบ้านข้างเหนือปากบึงซาแดก  ==ครั้งนั้นเห็นดาวหางขึ้นอยู่ตรงทิศพายัพ==  ลุณเดือนยี่แรมหกค่ำ  สมเด็จพระธรรมวิปัสนา  พระมหาสังฆราช……",
+  "en": "[Prince Kaeo died in the waning Moon of the 1st month.] … At that time the Maha Uppayorat had left the monkhood and was going to prepare the body of Prince Kaeo, at the village north of the mouth of Bueng Sadaek. ==At that time a comet was seen, which rose straight in the northwest.== On the 6th of the waning Moon of the 2nd month [about 7 December 1811] the prelate Thammawipatsana and the supreme patriarch [took leave of the king] …",
+  "print": "Prachum phongsawadan (Collected chronicles), part 1, Bangkok 1914; the scan is on archive.org.",
+  "url": "https://th.wikisource.org/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%3APrachum_Phongsawadan_%2801%29_2457.djvu/280",
+  "gap": 44,
+  "note": "The annals give no day for the comet itself; the day at the end belongs to the departure of the monks."
+ },
+ {
+  "year": 1211,
+  "when": "",
+  "title": "Comet in the west at Narapatisithu's death",
+  "rank": 1,
+  "image": "1211-burma-glasspalace",
+  "w": 900,
+  "h": 191,
+  "box": [
+   [
+    0.838,
+    0.203,
+    0.151,
+    0.195
+   ],
+   [
+    0.011,
+    0.398,
+    0.978,
+    0.195
+   ],
+   [
+    0.011,
+    0.602,
+    0.545,
+    0.195
+   ]
+  ],
+  "at": "Burma",
+  "who": "The scholars of the Glass Palace, at the court of Burma",
+  "work": "The Glass Palace Chronicle, section 143, on the death of King Narapatisithu",
+  "short": "Glass Palace Chronicle, 1829",
+  "how": "Scholars at the court of Burma compiled the chronicle in 1829 from older chronicles and inscriptions.",
+  "lang": "en",
+  "text": "… ==About the time of his death an ogre showed himself in front of the Mawgun gate; a comet appeared in the west==; the deinnetthè coincided with the thingyan. The day of his birth was Tuesday.",
+  "print": "The Glass Palace Chronicle of the Kings of Burma, translated by Pe Maung Tin and G. H. Luce, London 1923; the scan is on archive.org.",
+  "url": "https://archive.org/details/in.ernet.dli.2015.99723/page/n178",
+  "gap": 618,
+  "note": "The chronicle dates the next reign from the year 573 of Burma, which is 1211. The two Burmese words are terms of the calendar and of the New Year feast."
+ },
+ {
+  "year": 1235,
+  "when": "",
+  "title": "Comet by Saturn at Htilominlo's death",
+  "rank": 1,
+  "image": "1235-burma-glasspalace",
+  "w": 900,
+  "h": 233,
+  "box": [
+   [
+    0.133,
+    0.491,
+    0.858,
+    0.158
+   ],
+   [
+    0.009,
+    0.655,
+    0.55,
+    0.164
+   ]
+  ],
+  "at": "Burma",
+  "who": "The scholars of the Glass Palace, at the court of Burma",
+  "work": "The Glass Palace Chronicle, section 144, on the death of King Zeyyatheinhka",
+  "short": "Glass Palace Chronicle, 1829",
+  "how": "Scholars at the court of Burma compiled the chronicle in 1829 from older chronicles and inscriptions.",
+  "lang": "en",
+  "text": "The king was peaceful and deliberate, master of the ten kingly duties. Thirty-seven years in the nether house, twenty-three years he flourished; he passed at the age of sixty. ==About the time of his death the Saturday star showed a comet; the shadow was reversed.== The day of his birth was Tuesday.",
+  "print": "The Glass Palace Chronicle of the Kings of Burma, translated by Pe Maung Tin and G. H. Luce, London 1923; the scan is on archive.org.",
+  "url": "https://archive.org/details/in.ernet.dli.2015.99723/page/n180",
+  "gap": 594,
+  "note": "The Saturday star is Saturn. The chronicle puts the end of this reign in the year 596 of Burma, which began in the spring of 1234."
+ },
+ {
+  "year": 1577,
+  "when": "Nov 1",
+  "title": "Great comet of 1577",
+  "rank": 5,
+  "image": "1577-laos-pavie",
+  "w": 900,
+  "h": 232,
+  "box": [
+   [
+    0.007,
+    0.832,
+    0.967,
+    0.155
+   ]
+  ],
+  "at": "Laos",
+  "who": "The annals of Lan Chang (Laos), in a French translation",
+  "work": "Chronologie de l'histoire du pays de Lan-Chhang, in Mission Pavie, Études diverses 2",
+  "short": "Annals of Laos, printed 1898",
+  "how": "The annals were translated into French by the mission of Auguste Pavie and printed in 1898.",
+  "lang": "fr",
+  "text": "937 (1575) Quatre chefs Mangs viennent faire la guerre pour Pra Nomuong, fils de Séta qu'ils gardent à Muong Ava. ==939 (1577) Apparition d'une comète qu'on peut voir de tous les pays.==",
+  "en": "937 (1575) Four Mang chiefs come to make war for Pra Nomuong, son of Séta, whom they hold at Muong Ava. ==939 (1577) Appearance of a comet that can be seen from every country.==",
+  "print": "Mission Pavie, Études diverses 2, Paris 1898; the scan is on archive.org.",
+  "url": "https://archive.org/details/missionpavieind02paviuoft/page/n155",
+  "gap": 0,
+  "note": "The first number is the year of the Chula era."
+ },
+ {
+  "year": 1618,
+  "when": "Nov 16",
+  "title": "Great comet of 1618",
+  "rank": 6,
+  "image": "1618-laos-pavie",
+  "w": 900,
+  "h": 237,
+  "box": [
+   [
+    0.008,
+    0.319,
+    0.572,
+    0.167
+   ]
+  ],
+  "at": "Laos",
+  "who": "The annals of Lan Chang (Laos), in a French translation",
+  "work": "Chronologie de l'histoire du pays de Lan-Chhang, in Mission Pavie, Études diverses 2",
+  "short": "Annals of Laos, printed 1898",
+  "how": "The annals were translated into French by the mission of Auguste Pavie and printed in 1898.",
+  "lang": "fr",
+  "text": "979 (1617) Mort du père. ==980 (1618) Apparition de deux comètes.== 981 (1619) Pra Kak Tida meurt.",
+  "en": "979 (1617) Death of the father. ==980 (1618) Appearance of two comets.== 981 (1619) Pra Kak Tida dies.",
+  "print": "Mission Pavie, Études diverses 2, Paris 1898; the scan is on archive.org.",
+  "url": "https://archive.org/details/missionpavieind02paviuoft/page/n157",
+  "gap": 0,
+  "note": "The first number is the year of the Chula era. Two bright comets were seen in November 1618."
+ },
+ {
+  "year": 1825,
+  "when": "Oct",
+  "title": "Great comet of 1825 (Pons)",
+  "rank": 7,
+  "image": "1825-laos-pavie",
+  "w": 900,
+  "h": 201,
+  "box": [
+   [
+    0.006,
+    0.425,
+    0.986,
+    0.181
+   ]
+  ],
+  "at": "Laos",
+  "who": "The annals of Lan Chang (Laos), in a French translation",
+  "work": "Chronologie de l'histoire du pays de Lan-Chhang, in Mission Pavie, Études diverses 2",
+  "short": "Annals of Laos, printed 1898",
+  "how": "The annals were translated into French by the mission of Auguste Pavie and printed in 1898.",
+  "lang": "fr",
+  "text": "==1187 (1825) Apparition d'une comète dont la queue est dirigée vers l'Est.== Tremblement de terre partout, on n'avait jamais vu rien de pareil.",
+  "en": "==1187 (1825) Appearance of a comet whose tail is directed toward the east.== Earthquake everywhere; nothing like it had ever been seen.",
+  "print": "Mission Pavie, Études diverses 2, Paris 1898; the scan is on archive.org.",
+  "url": "https://archive.org/details/missionpavieind02paviuoft/page/n160",
+  "gap": 0,
+  "note": "The first number is the year of the Chula era."
+ },
+ {
+  "year": 1680,
+  "when": "Nov",
+  "title": "Great comet of 1680 (Kirch)",
+  "rank": 5,
+  "image": "1680-batavia-dagregister",
+  "w": 900,
+  "h": 250,
+  "box": [
+   [
+    0.091,
+    0.018,
+    0.901,
+    0.106
+   ],
+   [
+    0.007,
+    0.137,
+    0.985,
+    0.106
+   ],
+   [
+    0.007,
+    0.261,
+    0.623,
+    0.106
+   ],
+   [
+    0.128,
+    0.385,
+    0.865,
+    0.106
+   ],
+   [
+    0.007,
+    0.509,
+    0.53,
+    0.106
+   ]
+  ],
+  "at": "Batavia",
+  "who": "The clerks of the Dutch East India Company at Batavia",
+  "work": "Dagh-register (daily register) of the castle of Batavia, 6 January 1681",
+  "short": "Daily register of Batavia, 6 January 1681",
+  "how": "Written down day by day in the castle.",
+  "lang": "nl",
+  "text": "==Van desen avont tusschen 7 en 8 uuren verthoont sigh alhier een verdonckerde sterre met een grooten en seer langen staart off roede, staande alsdoen omtrent 19 gr. boven den horisont in 't N. W. ten Westen==; 't hooft daervan was nauwlyx sigtbaar: ==de strael van een ongemeene lengte streckte sigh na het Noordoosten, zynde tusschen de 60 en 64 graden lanck== en desselfs eynde, 't welck als een haeck omgekromt was, liep tot onder de klaare in Persei zyde, … Wat nu dit bovennatuurlyck teeken beduyden sal is Godt Almaghtigh alleen bekent.",
+  "en": "==This evening between 7 and 8 o'clock a darkened star shows itself here, with a great and very long tail or rod. It then stood about 19 degrees above the horizon in the northwest by west.== Its head was hardly visible. ==The ray, of uncommon length, stretched to the northeast and was between 60 and 64 degrees long.== Its end, which was bent like a hook, ran to below the bright star in the side of Perseus … What this supernatural sign may mean is known to God Almighty alone.",
+  "print": "Dagh-register gehouden int Casteel Batavia, Anno 1681, Batavia 1919; the scan is on archive.org.",
+  "url": "https://archive.org/details/in.ernet.dli.2015.69796/page/n29",
+  "gap": 0
+ },
+ {
+  "year": 1680,
+  "when": "Nov",
+  "title": "Great comet of 1680 (Kirch)",
+  "rank": 6,
+  "image": "1680-siam-dagregister",
+  "w": 900,
+  "h": 97,
+  "box": [
+   [
+    0.087,
+    0.035,
+    0.908,
+    0.279
+   ],
+   [
+    0.005,
+    0.36,
+    0.99,
+    0.279
+   ],
+   [
+    0.005,
+    0.686,
+    0.99,
+    0.279
+   ]
+  ],
+  "at": "Siam",
+  "who": "Aernout Faa, head of the Dutch post in Siam, in a letter of 26 December 1680",
+  "work": "Dagh-register (daily register) of the castle of Batavia, 2 February 1681, a summary of the letter",
+  "short": "Dutch letter from Siam, 26 December 1680",
+  "how": "The letter was written a week after the second sighting. The register gives a summary of it.",
+  "lang": "nl",
+  "text": "==op den 29 November had men in Siam almede de groote staartstarre beoogt dogh duysterlyck, maar op den 19 December daeraen konde men deselve op den helderen middagh digt aan de sonne en vry onderscheydender als voorheenen sien== etc.",
+  "en": "==On 29 November the great tailed star had been seen in Siam too, but dimly. On 19 December after that, however, it could be seen at bright midday close to the Sun, and much more distinctly than before==, etc.",
+  "print": "Dagh-register gehouden int Casteel Batavia, Anno 1681, Batavia 1919; the scan is on archive.org.",
+  "url": "https://archive.org/details/in.ernet.dli.2015.69796/page/n73",
+  "gap": 0,
+  "note": "The comet passed closest to the Sun on 18 December."
+ },
+ {
+  "year": 1680,
+  "when": "Nov",
+  "title": "Great comet of 1680 (Kirch)",
+  "rank": 7,
+  "image": "1680-tegal-dagregister",
+  "w": 900,
+  "h": 120,
+  "box": [
+   [
+    0.089,
+    0.028,
+    0.906,
+    0.222
+   ],
+   [
+    0.005,
+    0.278,
+    0.99,
+    0.222
+   ],
+   [
+    0.005,
+    0.537,
+    0.079,
+    0.204
+   ]
+  ],
+  "at": "Tegal, Java",
+  "who": "Thomas Grunel and Aernout Grevinck, the Dutch residents at Tegal, in a letter of the end of November 1680",
+  "work": "Dagh-register (daily register) of the castle of Batavia, 4 December 1680, a summary of the letter",
+  "short": "Dutch letter from Tegal, November 1680",
+  "how": "The letter was written within days. The register gives a summary of it.",
+  "lang": "nl",
+  "text": "==voorts had men den 27, 28 en 29 des voorleden maents November tot Tagal 's nags ontrent 2 uyren een groote donckere comeet ofte groote staertsterre gezien==, gelyck dat alles breder by 't aenkomend brieffboeck en verbael onder 't quartier van Japara kan werden beoogt.",
+  "en": "==Further, on the 27th, 28th and 29th of last month, November, a great dark comet or great tailed star had been seen at Tegal at about 2 o'clock at night==, as can all be read at more length in the book of incoming letters and in the report under the quarter of Japara.",
+  "print": "Dagh-register gehouden int Casteel Batavia, Anno 1680, Batavia 1912; the scan is on archive.org.",
+  "url": "https://archive.org/details/in.ernet.dli.2015.69797/page/n805",
+  "gap": 0
+ },
+ {
+  "year": 1618,
+  "when": "Nov 16",
+  "title": "Great comet of 1618",
+  "rank": 7,
+  "image": "1618-mongolia-ssanang",
+  "w": 900,
+  "h": 237,
+  "box": [
+   [
+    0.487,
+    0.13,
+    0.503,
+    0.105
+   ],
+   [
+    0.011,
+    0.25,
+    0.097,
+    0.11
+   ],
+   [
+    0.599,
+    0.505,
+    0.391,
+    0.105
+   ],
+   [
+    0.011,
+    0.63,
+    0.979,
+    0.105
+   ],
+   [
+    0.011,
+    0.755,
+    0.536,
+    0.11
+   ]
+  ],
+  "at": "Mongolia",
+  "who": "Ssanang Ssetsen, a prince of the Ordos Mongols, in a German translation",
+  "work": "Erdeni-yin tobchi (The precious summary), chapter 10",
+  "short": "Ssanang Ssetsen, 1662",
+  "how": "He finished his chronicle in 1662, 44 years later.",
+  "lang": "de",
+  "text": "Sodann zog er im U-Pferde-Jahre (1618) gegen China zu Felde, und eroberte die östliche Provinz des Daiming Chaghan, Looting Pudschin genannt. ==Zu der Zeit erschien ein Comet am Himmel==, und mehrere merkwürdige Zeichen offenbarten sich, weshalb Wadschra Tonmi Gunting Daiwang Gujuschi der Ordus sich folgendergestalt äusserte: „Dieser Taissui ist ein Mensch von göttlicher Natur; ==dieser Comet ist der Stern der Majestät des Schutzgeistes eines grossen und mächtigen Monarchen, der mit keinem gewöhnlichen Menschen zu vergleichen ist.==“",
+  "en": "Then, in the U Horse year (1618), he took the field against China and conquered the eastern province of the emperor of the Ming, called Looting Pudschin [Liaodong]. ==At that time a comet appeared in the sky==, and several remarkable signs showed themselves. So Wadschra Tonmi Gunting Daiwang Gujuschi of the Ordos spoke as follows: \"This Taissui is a man of divine nature; ==this comet is the star of the majesty of the guardian spirit of a great and mighty monarch, who is not to be compared with any common man.==\"",
+  "print": "Geschichte der Ost-Mongolen, translated by Isaac Jacob Schmidt, St. Petersburg 1829; the scan is on archive.org.",
+  "url": "https://archive.org/details/geschichtederost00ssan/page/n314",
+  "gap": 44,
+  "note": "Baghatur Taissui is Nurhaci, the founder of the Manchu state."
+ },
+ {
+  "year": 1689,
+  "when": "Dec",
+  "title": "Comet of 1689",
+  "rank": 4,
+  "image": "1689-china-gerbillon",
+  "w": 913,
+  "h": 1000,
+  "box": [
+   [
+    0.028,
+    0.026,
+    0.952,
+    0.058
+   ],
+   [
+    0.028,
+    0.084,
+    0.94,
+    0.062
+   ],
+   [
+    0.028,
+    0.146,
+    0.94,
+    0.058
+   ],
+   [
+    0.028,
+    0.204,
+    0.94,
+    0.062
+   ],
+   [
+    0.028,
+    0.266,
+    0.24,
+    0.058
+   ],
+   [
+    0.028,
+    0.453,
+    0.94,
+    0.54
+   ]
+  ],
+  "at": "Peking",
+  "who": "Jean-François Gerbillon, a Jesuit at the court of Peking",
+  "work": "His journal, in Du Halde, Description de la Chine, volume 4",
+  "short": "Gerbillon, December 1689, printed 1735",
+  "how": "Gerbillon wrote his journal at the time. Du Halde printed it in 1735.",
+  "lang": "fr",
+  "text": "==Le 11. Décembre vers les cinq heures & demie du matin, on commença à appercevoir de dessus la Tour de Mathématique de Peking, une comete au Sud-Est.== On ne vit qu'environ dix à douze pieds de sa queuë, laquelle paroissoit large d'environ un pied. ==Elle se terminoit presque immédiatement au-dessous des trois étoiles, qui font un petit triangle isocele, dans le repli de la queuë de l'Hydre. Delà elle s'étendoit vers le centaure, & passoit sur les deux étoiles de l'épaule droite; comme le reste de la comete étoit encore caché dans les rayons du Soleil, on ne put pas en voir la tête, ni juger de sa véritable grandeur.==",
+  "en": "==On 11 December, at about half past five in the morning, a comet began to be seen in the southeast from the top of the Mathematical Tower of Peking.== Only some 10 to 12 feet of its tail were seen, which looked about a foot wide. ==It ended almost directly below the three stars that make a small isosceles triangle in the fold of the tail of Hydra. From there it stretched toward the Centaur and passed over the two stars of the right shoulder. As the rest of the comet was still hidden in the rays of the Sun, its head could not be seen, nor its true size judged.==",
+  "print": "Jean-Baptiste Du Halde, Description géographique, historique … de l'empire de la Chine, volume 4, Paris 1735, page 217; the scan is on archive.org.",
+  "url": "https://archive.org/details/gri_descriptiong04duha/page/n278",
+  "gap": 0
+ },
+ {
+  "year": 814,
+  "when": "Apr 17",
+  "title": "Broom star in the east",
+  "rank": 1,
+  "at": "China",
+  "who": "Ennin, a Japanese monk who traveled in China",
+  "work": "Nitto guho junrei koki (Record of a pilgrimage to Tang in search of the Law), chapter 1",
+  "short": "Ennin, 838",
+  "how": "Ennin wrote this in a diary at Yangzhou in November 838, when a later comet was in the sky and a man named Shen Bian told of the earlier one.",
+  "lang": "zh",
+  "text": "廿三日，沈弁來云：彗星出，即國家大衰及兵亂。……==元和九年三月廿三日夜，彗星出東方。到其十月，應宰相反。==",
+  "en": "23rd day: Shen Bian came and said: when a broom star comes out, the state falls into great decline and there is war. … ==In the 9th year of Yuanhe, 3rd month, 23rd day [16 April 814], at night, a broom star came out in the east. In the 10th month of that year it was answered by a revolt of the chief minister.==",
+  "print": "The text as given on Wikisource.",
+  "url": "https://zh.wikisource.org/wiki/%E5%85%A5%E5%94%90%E6%B1%82%E6%B3%95%E5%B7%A1%E7%A6%AE%E8%A1%8C%E8%A8%98/%E5%8D%B7%E4%B8%80",
+  "gap": 24,
+  "held": "No free scan was found in a short search. The text was read on Wikisource."
+ },
+ {
+  "year": 1689,
+  "when": "Dec",
+  "title": "Comet of 1689",
+  "rank": 5,
+  "at": "Shanghai",
+  "who": "Ye Mengzhu, a scholar of Shanghai",
+  "work": "Yueshi bian (A survey of the age), chapter 1",
+  "short": "Ye Mengzhu, about 1690",
+  "how": "Written soon after the event.",
+  "lang": "zh",
+  "text": "（二十八年己巳）……==先是月初，東南有白氣一股，自上下沖，約長數丈，吾鄉見者甚眾，皆言下有三星，星上生芒，至上而漸闊==；但據邸報欽天監所奏，止言白氣，不言三星也。",
+  "en": "[In the 28th year of Kangxi, 1689, 11th month:] ==Before this, at the beginning of the month [from 12 December], there was a white vapor in the southeast that shot down from above, perhaps several zhang long. Very many people of my district saw it. All said that there were three stars below, that rays grew from the stars, and that they slowly widened toward the top.== But the report of the Bureau of Astronomy in the court gazette speaks only of a white vapor and not of three stars.",
+  "print": "The text as given on Wikisource.",
+  "url": "https://zh.wikisource.org/wiki/%E9%96%B1%E4%B8%96%E7%B7%A8",
+  "gap": 1,
+  "held": "No free scan was found. The text was read on Wikisource."
+ },
+ {
+  "year": 1695,
+  "when": "Nov",
+  "title": "Comet of 1695",
+  "rank": 3,
+  "at": "China",
+  "who": "Yao Tinglin of Shanghai",
+  "work": "Linian ji (Record of the years)",
+  "short": "Yao Tinglin, 1695",
+  "how": "Yao wrote up the years of a long life, some of them long afterward, so the days may not be exact.",
+  "lang": "zh",
+  "text": "……十五日后五更时，==有彗星现，自东天起至天河，至天色已明，其影方没，至十月初八夜尚未息==。",
+  "en": "[In the 9th month,] after the 15th day [22 October 1695], at the fifth watch of the night, ==a broom star appeared. It reached from the eastern sky to the River of Heaven [the Milky Way], and its light went out only when the sky was already bright. On the night of the 8th day of the 10th month [14 November] it had not yet ended.==",
+  "print": "The text as given in the open collection Daizhige, in simplified characters.",
+  "url": "https://github.com/garychowcmu/daizhigev20/blob/master/%E5%8F%B2%E8%97%8F/%E5%BF%97%E5%AD%98%E8%AE%B0%E5%BD%95/%E5%8E%86%E5%B9%B4%E8%AE%B0.txt",
+  "gap": 0,
+  "held": "No free scan was found. The text was read in the open collection Daizhige."
+ },
+ {
+  "year": 1862,
+  "when": "Aug",
+  "title": "Comet Swift-Tuttle",
+  "rank": 13,
+  "at": "China",
+  "who": "Historians of the Qing court",
+  "work": "Muzong shilu (Veritable Records of the Tongzhi emperor), 7th month of 1862",
+  "short": "Veritable Records, 1879",
+  "how": "The Veritable Records of an emperor were compiled after his death from the papers of the court. These were finished in 1879.",
+  "lang": "zh",
+  "text": "==乙巳。彗星见西北方==。……戊申。谕内阁……乃于七月十五日夜闲，忽见众星流向西南甚多。==二十五六日夜，复有彗星见于西北==。",
+  "en": "==Day yisi [19 August 1862]: a broom star was seen in the northwest.== … Day wushen [22 August]: an edict to the Grand Secretariat: … In the night of the 15th of the 7th month [10 August] very many stars were suddenly seen to flow toward the southwest. ==In the nights of the 25th and 26th [20 and 21 August] a broom star too was seen in the northwest.==",
+  "print": "The text as given in the open collection Daizhige, in simplified characters.",
+  "url": "https://github.com/garychowcmu/daizhigev20/blob/master/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95%E5%90%8C%E6%B2%BB%E6%9C%9D%E5%AE%9E%E5%BD%95.txt",
+  "gap": 17,
+  "held": "No free scan was found. The text was read in the open collection Daizhige."
+ },
+ {
+  "year": 1874,
+  "when": "Jul",
+  "title": "Coggia's comet of 1874",
+  "rank": 2,
+  "at": "China",
+  "who": "Historians of the Qing court",
+  "work": "Muzong shilu (Veritable Records of the Tongzhi emperor), 5th month of 1874",
+  "short": "Veritable Records, 1879",
+  "how": "The Veritable Records of an emperor were compiled after his death from the papers of the court. These were finished in 1879.",
+  "lang": "zh",
+  "text": "==己未。彗星见。==",
+  "en": "==Day jiwei [1 July 1874]: a broom star was seen.==",
+  "print": "The text as given in the open collection Daizhige, in simplified characters.",
+  "url": "https://github.com/garychowcmu/daizhigev20/blob/master/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95%E5%90%8C%E6%B2%BB%E6%9C%9D%E5%AE%9E%E5%BD%95.txt",
+  "gap": 5,
+  "note": "The entry gives no place in the sky.",
+  "held": "No free scan was found. The text was read in the open collection Daizhige."
+ },
+ {
+  "year": 1769,
+  "when": "Sep",
+  "title": "Great comet of 1769 (Messier)",
+  "rank": 6,
+  "image": "1769-siam-chiangmai",
+  "w": 1000,
+  "h": 217,
+  "box": [
+   [
+    0.302,
+    0.043,
+    0.682,
+    0.283
+   ],
+   [
+    0.013,
+    0.362,
+    0.972,
+    0.297
+   ],
+   [
+    0.013,
+    0.688,
+    0.871,
+    0.283
+   ]
+  ],
+  "at": "Siam",
+  "who": "The annals of Chiang Mai and the northern towns, in a Thai version",
+  "work": "Prachum phongsawadan (Collected chronicles), part 5, no. 4",
+  "short": "Annals of the northern towns, printed 1917",
+  "how": "Later writers put the annals together from older chronicles of the north.",
+  "lang": "th",
+  "text": "==ลุศักราช ๑๑๓๒ ปีฉลูโทศกเดือนสิบเอ็ดขึ้นสี่ค่ำ วันอาทิตย์ ดาวควันฤๅธุมเกตุปรากฏในท้องอากาศทิศบูรพ์ จนถึงวันแรม ๖ ค่ำเดือนอ้าย จึงเปรไปปรากฏเบื้องปัจฉิมทิศ==",
+  "en": "==In the year 1132, a year of the Ox, 11th month, 4th day of the waxing Moon, a Sunday, a smoke star, or dhumaketu [comet], appeared in the sky in the east. It stayed until the 6th day of the waning Moon of the 1st month, when it turned and appeared in the west.==",
+  "print": "Prachum phongsawadan, part 5, printed in Bangkok in 1917. The scan is on Wikimedia Commons.",
+  "url": "https://th.wikisource.org/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%3A%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%9E%E0%B8%87%E0%B8%A8%E0%B8%B2%E0%B8%A7%E0%B8%94%E0%B8%B2%E0%B8%A3%20%28%E0%B8%A0%E0%B8%B2%E0%B8%84%20%E0%B9%95%29%20-%20%E0%B9%92%E0%B9%94%E0%B9%96%E0%B9%90%20reorganised.pdf/215",
+  "gap": 0,
+  "note": "The year of the Ox was 1131 of the Siamese era, or 1769, so the number 1132 is one too high. In the northern calendar the Sunday is 6 August 1769 by our calculation. The Moon of the last date was on the wane about 20 October."
+ },
+ {
+  "year": 1858,
+  "when": "Oct",
+  "title": "Donati's comet",
+  "rank": 7,
+  "image": "1858-cambodia-leclere",
+  "w": 900,
+  "h": 111,
+  "box": [
+   [
+    0.062,
+    0.083,
+    0.918,
+    0.3
+   ],
+   [
+    0.031,
+    0.383,
+    0.949,
+    0.267
+   ]
+  ],
+  "at": "Cambodia",
+  "who": "The annals of Cambodia, reported by Adhémard Leclère",
+  "work": "Histoire du Cambodge, page 446, note 1",
+  "short": "Annals of Cambodia, in Leclère, 1914",
+  "how": "Leclère, a French official in Cambodia, reports what the royal annals say.",
+  "lang": "fr",
+  "text": "==Les Annales ont enregistré la magnifique comète de 1858 qui, disent-elles, parut au nord-ouest et projetait sa queue jusqu'au sud-est.== Cette comète mesurait 90° et fut visible en France pendant tout l'été.",
+  "en": "==The annals recorded the magnificent comet of 1858. They say that it appeared in the northwest and threw its tail as far as the southeast.== This comet measured 90 degrees and was visible in France all summer.",
+  "print": "Leclère, Histoire du Cambodge, Paris 1914; the scan is on archive.org.",
+  "url": "https://archive.org/details/in.ernet.dli.2015.280671/page/n453",
+  "gap": 56,
+  "note": "The last sentence is Leclère's own. The great tail and the summer fit the comet of 1861 better than Donati's comet of 1858."
+ },
+ {
+  "year": 1652,
+  "when": "Dec 14",
+  "title": "Comet in Orion",
+  "rank": 2,
+  "image": "1652-java-raffles",
+  "w": 900,
+  "h": 306,
+  "box": [
+   [
+    0.011,
+    0.659,
+    0.896,
+    0.104
+   ]
+  ],
+  "at": "Java",
+  "who": "Javanese records, put into a table by Thomas Stamford Raffles",
+  "work": "The History of Java, volume 2, page 235",
+  "short": "Javanese table of dates, in Raffles, 1817",
+  "how": "Raffles, who had governed Java for the British, printed the table in 1817 from Javanese records.",
+  "lang": "en",
+  "text": "1574 The second embassy from the Hollanders, with various presents. ==1575 Great inundation at Matárem, and the appearance of a comet.== 1576 The subjection of the Sukadána people (on Borneo).",
+  "print": "Raffles, The History of Java 2, London 1817; the scan is on archive.org.",
+  "url": "https://archive.org/details/historyjava02raffgoog/page/n317",
+  "gap": 165,
+  "note": "The number is the year of the Javanese era. The year 1575 ran from December 1652 to November 1653."
+ },
+ {
+  "year": 1618,
+  "when": "Nov 16",
+  "title": "Great comet of 1618",
+  "rank": 8,
+  "image": "1618-java-coen",
+  "w": 1000,
+  "h": 117,
+  "box": [
+   [
+    0.054,
+    0.049,
+    0.927,
+    0.279
+   ],
+   [
+    0.023,
+    0.361,
+    0.958,
+    0.279
+   ],
+   [
+    0.023,
+    0.656,
+    0.46,
+    0.295
+   ]
+  ],
+  "at": "Java",
+  "who": "Jan Pieterszoon Coen, head of the Dutch East India Company in Asia",
+  "work": "A letter to the directors of the Company, 14 January 1619",
+  "short": "Coen, 14 January 1619",
+  "how": "Coen was at Jacatra, now Jakarta, and wrote two months after the comet.",
+  "lang": "nl",
+  "text": "==Te desen tyde heeft men hier in 't Oosten eenige dagen lanck een seer grote comeet gesien, die onder de Javanen ende Chinesen een grote schrick maecte, ende veel bedenckinge gaff.==",
+  "en": "==At this time a very great comet was seen here in the east for some days. It caused great fright among the Javanese and the Chinese, and gave much to think about.==",
+  "print": "Colenbrander, Jan Pietersz. Coen, Bescheiden omtrent zijn bedrijf in Indië 1, The Hague 1919; the scan is on archive.org.",
+  "url": "https://archive.org/details/janpieterszcoenb01coen/page/n447",
+  "gap": 0,
+  "note": "The sentence follows an account of the burning of Japara by the Dutch on 8 November 1618. It does not say that the comet was seen at Japara."
+ },
+ {
+  "year": 1618,
+  "when": "Nov 10",
+  "title": "White vapor in the east",
+  "rank": 5,
+  "image": "1618-philippines-manila",
+  "w": 900,
+  "h": 278,
+  "box": [
+   [
+    0.051,
+    0.199,
+    0.928,
+    0.13
+   ],
+   [
+    0.017,
+    0.356,
+    0.962,
+    0.13
+   ],
+   [
+    0.017,
+    0.514,
+    0.962,
+    0.13
+   ],
+   [
+    0.017,
+    0.678,
+    0.962,
+    0.13
+   ],
+   [
+    0.017,
+    0.842,
+    0.962,
+    0.13
+   ]
+  ],
+  "at": "Manila",
+  "who": "A Jesuit of Manila, in an English translation",
+  "work": "Relation of events in the Philippine Islands, July 1618 to July 1619",
+  "short": "A Jesuit of Manila, 1619",
+  "how": "Written within a year of the event.",
+  "lang": "en",
+  "text": "==On the eleventh of November, 1618, at three o'clock in the morning, a comet was seen from this city of Manila. It had a tail, was silver-colored, with a slightly ashen tinge, and had an extraordinary form. At first it was like a trumpet, and then like a== catan (which is a weapon peculiar to Japon, resembling the cutlass), with the edge toward the southwest; and at the end it appeared palm-shaped.",
+  "print": "Blair and Robertson, The Philippine Islands 18, Cleveland 1904; the scan is on archive.org.",
+  "url": "https://archive.org/details/philippineisland18blai/page/n227",
+  "gap": 1,
+  "note": "The end of the sentence stands on the next page of text."
+ },
+ {
+  "year": 1664,
+  "when": "Nov 17",
+  "title": "Great comet of 1664",
+  "rank": 7,
+  "at": "Makassar",
+  "who": "The diary of the rulers of Gowa and Talloq at Makassar",
+  "work": "Lontaraq bilang (Makassar annals), page 96 of the edition of William Cummings",
+  "short": "Makassar annals",
+  "how": "The rulers of Gowa and Talloq kept this diary, in which each event stands under its day.",
+  "lang": "mak",
+  "text": "27 Rakr 1075. ==namacciniq bintoeng maraqmaraeng-maraeng Karaengta ri Popoq bintoeng makkidong 2 bulangi 8 banngi nanampa tena niciniq==",
+  "en": "16 Nov (N eve) ==unusual stars seen by Karaeng ri Popoq; the comets lasted 2 months and 8 nights then were no longer seen==",
+  "print": "The text and the translation as printed in Cummings, The Makassar Annals, Leiden 2010. The book is free to read on archive.org.",
+  "url": "https://archive.org/details/oapen-20.500.12657-38171",
+  "gap": 0,
+  "note": "The date in the text is in the Islamic calendar. The translator gives it in ours, with a letter for the day of the week.",
+  "held": "The translation of 2010 may be copied only under a license that does not allow changes, so its page is not shown.",
+  "by": "William Cummings (CC BY-NC-ND 3.0)",
+  "by_url": "https://archive.org/details/oapen-20.500.12657-38171"
+ },
+ {
+  "year": 1665,
+  "when": "Mar 26",
+  "title": "Comet of 1665",
+  "rank": 4,
+  "at": "Makassar",
+  "who": "The diary of the rulers of Gowa and Talloq at Makassar",
+  "work": "Lontaraq bilang (Makassar annals), page 97 of the edition of William Cummings",
+  "short": "Makassar annals",
+  "how": "The rulers of Gowa and Talloq kept this diary, in which each event stands under its day.",
+  "lang": "mak",
+  "text": "15 Ram 1075. ==namacciniq pole taua bintoeng makkidong==",
+  "en": "2 Apr (W eve) ==people again saw a comet==",
+  "print": "The text and the translation as printed in Cummings, The Makassar Annals, Leiden 2010. The book is free to read on archive.org.",
+  "url": "https://archive.org/details/oapen-20.500.12657-38171",
+  "gap": 0,
+  "held": "The translation of 2010 may be copied only under a license that does not allow changes, so its page is not shown.",
+  "by": "William Cummings (CC BY-NC-ND 3.0)",
+  "by_url": "https://archive.org/details/oapen-20.500.12657-38171"
+ },
+ {
+  "year": 1680,
+  "when": "Nov",
+  "title": "Great comet of 1680 (Kirch)",
+  "rank": 8,
+  "at": "Makassar",
+  "who": "The diary of the rulers of Gowa and Talloq at Makassar",
+  "work": "Lontaraq bilang (Makassar annals), page 143 of the edition of William Cummings",
+  "short": "Makassar annals",
+  "how": "The rulers of Gowa and Talloq kept this diary, in which each event stands under its day.",
+  "lang": "mak",
+  "text": "22 Zulh 1091. ==naniaq niciniq bintoeng makkidong==",
+  "en": "12 Jan (S eve) ==a comet was seen==",
+  "print": "The text and the translation as printed in Cummings, The Makassar Annals, Leiden 2010. The book is free to read on archive.org.",
+  "url": "https://archive.org/details/oapen-20.500.12657-38171",
+  "gap": 0,
+  "note": "The day is 12 January 1681.",
+  "held": "The translation of 2010 may be copied only under a license that does not allow changes, so its page is not shown.",
+  "by": "William Cummings (CC BY-NC-ND 3.0)",
+  "by_url": "https://archive.org/details/oapen-20.500.12657-38171"
+ },
+ {
+  "year": 1097,
+  "when": "Oct 2",
+  "title": "Broom star at Di entering Tianshi",
+  "rank": 5,
+  "image": "1098-vietnam-vietsuluoc",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.533,
+    0.023,
+    0.422,
+    0.638
+   ]
+  ],
+  "at": "Vietnam",
+  "who": "An unnamed writer of Vietnam, about 1380",
+  "work": "Viet su luoc (Short history of Viet), chapter 2",
+  "short": "Viet su luoc, about 1380",
+  "how": "A short chronicle from the end of the 14th century, drawn from older annals.",
+  "lang": "zh",
+  "text": "==戊寅，會豐七年，秋八月，地震。彗見==。起陸地鼇山，設競渡禮。",
+  "en": "==Wuyin, 7th year of Hoi Phong, autumn, 8th month [29 August-27 September 1098]: the earth shook. A broom star was seen.== A mountain of lanterns was set up on dry land, and the boat race was held.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://zh.wikisource.org/wiki/Page%3A%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0466%E5%86%8A.djvu/596",
+  "gap": 282,
+  "note": "The record stands a year after the comet of 1097, and no other comet is known in that month, so it may belong here with a wrong year."
+ },
+ {
+  "year": 1460,
+  "when": "Feb-Mar",
+  "title": "Bushy star at Yi",
+  "rank": 1,
+  "image": "1460-vietnam-toanthu",
+  "w": 89,
+  "h": 900,
+  "box": [
+   [
+    0.526,
+    0.56,
+    0.456,
+    0.104
+   ],
+   [
+    0.526,
+    0.919,
+    0.456,
+    0.073
+   ],
+   [
+    0.053,
+    0.005,
+    0.439,
+    0.227
+   ]
+  ],
+  "at": "Vietnam",
+  "who": "Pham Cong Tru",
+  "work": "Dai Viet su ky toan thu, main annals 12",
+  "short": "Dai Viet su ky toan thu, 1665",
+  "how": "From the part of the chronicle that Pham Cong Tru and other court historians finished in 1665.",
+  "lang": "zh",
+  "text": "庚辰，光順元年……==春二月==，宜民議置府縣。○==有孛星見于翼分野==。○宜民分設六部、六科、府縣州官。",
+  "en": "Gengchen, 1st year of Quang Thuan [1460] … ==Spring, 2nd month [22 February-22 March]==: Nghi Dan discussed setting up prefectures and districts. ==There was a bushy star, seen in the field of Yi [in Crater and Hydra].== Nghi Dan set up the six ministries, the six offices of scrutiny and the officials of prefectures and districts.",
+  "print": "The edition of Hikida Toshiaki, printed in Japan in 1884.",
+  "url": "https://archive.org/details/dai-viet-su-ky-toan-thu_202604/%C4%90%E1%BA%A1i%20Vi%E1%BB%87t%20s%E1%BB%AD%20k%C3%BD%20to%C3%A0n%20th%C6%B0%20vol%207/page/n2/mode/1up",
+  "gap": 205
  }
 ]

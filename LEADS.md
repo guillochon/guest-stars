@@ -710,3 +710,9 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **Stars like hail on the 8th of a month in 1866** (Georgian manuscript Q-885, Sauter 2018, pp. 50-51): the note names no month, and 8 November fits the Leonid storm in neither calendar.
 - **A star with a tail beside the Sun at noon, 17 February 1792**, and **a fire-colored star seen in one day from Persia to St. Petersburg, 8 September 1796** (Brosset, Histoire de la Géorgie 2 (1857), pp. 259 and 264-265): the first does not fit Venus, and no meteor takes a day over that path.
 - **Armenian items named without a text** in Sauter 2018, pp. 52-54: a comet of 1094, fireballs of 1023 and 1265, and the Leonids of 902. Semenov 1941 and Astapovich & Toumanian 1971 (*Problems of Cosmic Physics* 6, 158-163) would have them.
+- **Comets met while making the excerpts, not compared with the register:** 17 June, about 1411 (Sanudo, RIS 22); June and July 1456 at Piacenza (RIS 20); Switzerland in May 1552 (Lycosthenes); a "comet" low over Tultitlan in Mexico on Whit Monday 1607 (Torquemada, book 5, ch. 70); the comet of 1680 in the Mughal camp (Manucci, *Storia do Mogor* 2, p. 246); a comet in the year 1113 (1751-52) in the diary of the Siamese astrologers.
+- **Comets of 1609 and January 1758:** no observer is known by name. Both are doubtful.
+- **Comet of 1366 in the Voskresensk chronicle and of 1378 in Rus:** the dates may mean the comets of early 1368 and early 1382.
+- **Comets of 1471 (autumn), March 1472 and January 1473 in Europe:** probably all the great comet of 1471-72.
+- **J. G. Lohse's place in 1892:** the page on Nova Aurigae names none. Perhaps Wigglesworth's observatory at Scarborough, not checked.
+- **More brightness estimates for T Coronae Borealis, Nova Cygni 1876 and Nova Aurigae 1892** are on pages that we have read (`papers/reports/exc-novae2/novae.md`, section 2). Some need markers for Uppsala, Turin, Geneva and Neuchâtel.

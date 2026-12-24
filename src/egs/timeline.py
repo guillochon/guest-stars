@@ -4132,6 +4132,11 @@ CITATIONS += [  # light curves of the supernovae, 2026-12-23
     (r"Cadonau & Leibundgut 1990", "https://ui.adsabs.harvard.edu/abs/1990A%26AS...82..145C/abstract"),
 ]
 CITATIONS[:0] = [  # sources beyond the standard catalogs, 2026-12-24
+    (r"Chronicle of Saint-Maixent", "https://archive.org/details/RecueilDesHistoriensDesGaules71749/page/n375"),
+    (r"William of Malmesbury, Gesta regum 2\.225", "https://archive.org/details/stubdegestisregumanglorum1/page/n433"),
+    (r"Tebbutt 1892", "https://adsabs.harvard.edu/full/1892MNRAS..53...70T"),
+    (r"Krueger 1892", "https://articles.adsabs.harvard.edu/pdf/1892AN....129S..59C"),
+    (r"Courbebaisse 1866", "https://archive.org/details/ComptesRendusAcademieDesSciences0062/page/n1114"),
     (r"Henry 1928, p\. \d+", "https://babel.hathitrust.org/cgi/pt?id=mdp.39015011368456&seq=11"),
     (r"Brosset, Histoire de la Géorgie 1 \(1849\), p\. 332", "https://www.digitale-sammlungen.de/en/view/bsb10359540?page=342"),
     (r"Brosset, Histoire de la Géorgie 2 \(1856\), pp\. 35, 359, 389", "https://www.digitale-sammlungen.de/en/view/bsb10359541?page=43"),

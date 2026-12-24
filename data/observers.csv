@@ -88,7 +88,7 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1531,Jul,Halley's comet,Rus,Moscow,55.75,37.62,region,Aug,the Voskresensk chronicle
 1531,Jul,Halley's comet,Nahua,Tepeaca,18.97,-97.9,named,,the Anales de Tecamachalco
 1531,Jul,Halley's comet,India,"Srinagar, Kashmir",34.09,74.8,inferred,,Suka's chronicle
-1531,Jul,Halley's comet,Armenia,Sebastia (Sivas),39.75,37.02,inferred,Aug,Anania of Sebastia
+1531,Jul,Halley's comet,Armenia,Sebastia (Sivas),39.75,37.02,inferred,Aug,a chronicle of Sebastia
 1532,Sep 2,Broom star at Dongjing,Rus,Moscow,55.75,37.62,region,Oct 1,the Voskresensk and Nikon chronicles
 1532,Sep 2,Broom star at Dongjing,Vietnam,Thang Long (Hanoi),21.03,105.84,region,10th lunar month,the Toan thu
 1533,Jul 1,Broom star at Wuche,Inca,Cajamarca,-7.16,-78.51,named,,"Atahualpa, held prisoner"
@@ -115,7 +115,6 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1577,Nov 1,Great comet of 1577,India,Agra,27.18,78.02,named,Nov 6,'Arif Qandahari
 1577,Nov 1,Great comet of 1577,India,Delhi,28.61,77.21,named,Nov 6,'Arif Qandahari
 1577,Nov 1,Great comet of 1577,India,Lahore,31.55,74.34,named,Nov 6,'Arif Qandahari
-1577,Nov 1,Great comet of 1577,Syria,Damascus,33.51,36.3,named,,Ibn al-'Imad
 1577,Nov 1,Great comet of 1577,Syria,"Safed, Galilee",32.97,35.5,named,Nov 10,Hayyim Vital
 1577,Nov 1,Great comet of 1577,Islamic world,Istanbul,41.01,28.98,named,Nov 12,people watching for the new Moon of Ramadan
 1577,Nov 1,Great comet of 1577,Islamic world,San'a,15.35,44.21,inferred,,the Rawh al-ruh
@@ -134,7 +133,6 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1585,Oct 13,Broom star beside Yulin,Nahua,Tecamachalco,18.88,-97.73,named,Oct 20,the Anales de Tecamachalco
 1585,Oct 13,Broom star beside Yulin,Europe,"Hven, Denmark",55.91,12.7,inferred,Oct 20,Elias Olsen Morsing; Tycho Brahe saw it on Oct 28
 1590,Mar 5,Broom star in the southeast,Europe,"Hven, Denmark",55.91,12.7,inferred,Mar 5,Tycho Brahe
-1590,Mar 5,Broom star in the southeast,Rus,Pskov,57.82,28.33,named,,the Pskov chronicle
 1593,Jul 30,Broom star at Dongjing,Vietnam,Thang Long (Hanoi),21.03,105.84,region,7th lunar month,the Toan thu
 1596,Aug 5,Broom star in the northwest,Korea,Seoul,37.57,126.98,region,Jul 19,Korean records
 1596,Aug 5,Broom star in the northwest,Europe,"Eggelingen, East Frisia",53.62,7.72,named,Jul 18,the pastor
@@ -167,7 +165,7 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1618,Nov 16,Great comet of 1618,Persia,Qazvin,36.27,50.0,inferred,Nov 26,Junabadi
 1618,Nov 16,Great comet of 1618,Vietnam,Thang Long (Hanoi),21.03,105.84,region,Nov 27,"the Toan thu, as Ho Peng Yoke dates it"
 1618,Nov 16,Great comet of 1618,Philippines,Manila,14.59,120.97,named,Nov 24,observers in Manila
-1618,Nov 16,Great comet of 1618,Java,"Japara, Java",-6.59,110.67,named,,people of the burned town
+1618,Nov 16,Great comet of 1618,Java,Jacatra (Jakarta),-6.13,106.81,inferred,,"Jan Pieterszoon Coen, of the Dutch East India Company"
 1618,Nov 16,Great comet of 1618,Rus,Moscow,55.75,37.62,named,,the tsar and the city
 1618,Nov 16,Great comet of 1618,Islamic world,San'a,15.35,44.21,inferred,,a Yemeni history
 1618,Nov 16,Great comet of 1618,Americas,Charcas,-19.05,-65.26,inferred,,a Franciscan chronicle

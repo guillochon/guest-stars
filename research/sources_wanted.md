@@ -171,3 +171,11 @@ Sources for regions with few or no records, from a search on 2026-12-21.
 - **Chen & Lü 2022** on comets in Qing China: whether they use the positions printed in the Shenbao (finding 221). https://doi.org/10.1177/00218286211070275
 - **Warner & Warner 1984**, *Maclear & Herschel: Letters & Diaries at the Cape of Good Hope*: Maclear's letter of 28 January 1838 on Eta Carinae.
 - **Hu Guang's collected works**, chapter 9: the memorial on the star of 1408, in full.
+- **Hevelius 1668**, *Cometographia* (Danzig): the observer's own words on the comets of 1647, 1652 and 1661.
+- **Celoria 1921**, *Sulle osservazioni di comete fatte da Paolo dal Pozzo Toscanelli* (Milan): the drawings of the comets of 1433, 1449, 1456, June 1457 and 1472.
+- **Riccardo de Albis 1653** on the comet of 1652 (Rome).
+- **Cornelius Gemma 1578**, *De prodigiosa specie naturaque cometae* (Antwerp): the comet of 1577 at Leuven.
+- **Donato Bossi 1492**, *Chronica* (Milan): the comet of 1477.
+- **Le Monnier 1741**, *Histoire céleste* (Paris): La Hire on the comet of 1678.
+- **Morrill 1864**, *Sketch of a Residence*, p. 61: the comet of 1861 among the Bindal of Queensland.
+- **Wellington newspapers of March 1843 and January 1845**: the great comets of those years in New Zealand. Papers Past refuses scripts; https://paperspast.natlib.govt.nz/newspapers/NZCPNA18430307.2.7

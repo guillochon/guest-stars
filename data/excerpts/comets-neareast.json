@@ -2476,7 +2476,7 @@
   "lang": "en",
   "how": "Written in Sanskrit by a scholar at the court of the kings of Kashmir.",
   "text": "Then ==there appeared a comet, a sign of calamity, extending over the sky with its tail towards the east==. It was first seen by Vahrāmakhāna. ==Its tail was like the bearded lance of death, and its wide extending form was seen even in the day time==, towards the west.",
-  "at": "India",
+  "at": "Srinagar, Kashmir",
   "print": "The picture shows the English translation by Jogesh Chunder Dutt, Kings of Kashmira, vol. 3, printed in Calcutta in 1898 (p. 195).",
   "url": "https://archive.org/details/kingsofkashmira03kalhuoft/page/n218",
   "gap": 15
@@ -2510,7 +2510,7 @@
   "how": "Written in Arabic by a chronicler of Cairo who was a young man at the time.",
   "text": "وفيه ==ظهر بالسماء نجم له ذنب مستطيل وكان يظهر من جهة الغرب ثم صار يظهر من الشرق==.",
   "en": "In this month ==there appeared in the sky a star with a long, drawn-out tail. It was seen in the direction of the west, and then it came to be seen in the east.==",
-  "at": "Egypt",
+  "at": "Cairo",
   "print": "The picture shows the edition printed at Bulaq in Cairo in 1894 (vol. 2, p. 133).",
   "url": "https://archive.org/details/in.ernet.dli.2015.322928/page/n138",
   "gap": 30,
@@ -2690,7 +2690,7 @@
   "how": "Written in Arabic by a scholar who was born in Timbuktu in 1594.",
   "text": "Durant la première décade du mois de chaoual de cette année (21-30 septembre 1618), ==on vit apparaître une comète==. Tout d’abord elle se leva sur l’horizon au moment de l’aurore, puis, s’élevant peu à peu, ==elle atteignit le milieu du ciel entre le coucher du soleil et la nuit==. Enfin elle disparut.",
   "en": "In the first ten days of the month of Shawwal of this year (21 to 30 September 1618), ==a comet was seen to appear==. At first it rose on the horizon at dawn. Then it climbed little by little, and ==it reached the middle of the sky between sunset and night==. At last it disappeared.",
-  "at": "West Africa",
+  "at": "Timbuktu",
   "print": "The picture shows the French translation by Octave Houdas, printed in Paris in 1900 (p. 341).",
   "url": "https://archive.org/details/tarikhessoudanpa00sadauoft/page/n370",
   "gap": 40
@@ -2747,7 +2747,7 @@
   "lang": "en",
   "how": "Written by the Mughal emperor himself in his diary, while the comet could be seen.",
   "text": "For some nights before this ==there appeared, at three gharīs before sunrise, in the atmosphere, a (luminous) vapour in the shape of a pillar==. At each succeeding night it rose a gharī earlier. When it assumed its full form, ==it took the shape of a spear (ḥarba), thin at the two ends, and thick in the middle. It was curved like a sickle==, and had its back to the south, and its face to the north. It now showed itself a watch (pahar) before sunrise. Astronomers took its shape and size by the astrolabe, and ascertained that with differences of appearance (?) it extended over twenty-four degrees.",
-  "at": "India",
+  "at": "Ramgarh, on the road from Dohad to Ujjain",
   "print": "The picture shows the English translation by Alexander Rogers, edited by Henry Beveridge, printed in London in 1914 (vol. 2, p. 48).",
   "url": "https://archive.org/details/b29352423_0002/page/n59",
   "gap": 0,
@@ -2971,5 +2971,3696 @@
   "gap": 5,
   "held": "We read it in a modern edition. An old printing of the book (Cairo, 1904) is free at archive.org under the name 1297-1880, but we did not find the page there.",
   "note": "The month is Sha‘ban of AH 1226, which is 20 August to 17 September 1811."
+ },
+ {
+  "year": -675,
+  "when": "October",
+  "title": "Comet in the path of Anu",
+  "who": "Bel-le’i, astrologer",
+  "work": "Report to the Assyrian king",
+  "short": "Assyrian report, about 676 BCE",
+  "lang": "akk",
+  "at": "Assyria",
+  "how": "An astrologer wrote this report in Akkadian on a clay tablet and sent it to the king at Nineveh.",
+  "text": "==MUL.ṣal-lum-mu-ú ina <KASKAL> šu-ut da-nu IGI== / ŠUB-tim NIM.MA.KI ina GIŠ.TUKUL GÁL-ši",
+  "en": "==If a comet becomes visible in the path of the stars of Anu==: there will be a fall of Elam in battle.",
+  "by": "Hermann Hunger, Astrological Reports to Assyrian Kings (Oracc, CC BY-SA 3.0)",
+  "by_url": "https://oracc.museum.upenn.edu/saao/saa08/P237796/html",
+  "print": "We read it in the edition by Hermann Hunger (report 456).",
+  "url": "https://oracc.museum.upenn.edu/saao/saa08/P237796/html",
+  "gap": 0,
+  "held": "Photographs of the clay tablet are not free to show. The link below opens the text and the translation of the whole tablet.",
+  "note": "The path of Anu is the middle belt of the sky. The report quotes the omen that fits what was seen. It gives no year.",
+  "rank": 1
+ },
+ {
+  "year": 556,
+  "when": "Nov",
+  "title": "Comet at Constantinople",
+  "image": "556-neareast-jacob",
+  "en": "==A fire appeared in the sky in the north for many days, and in the same way a terrible comet also appeared.==",
+  "who": "Jacob of Edessa",
+  "work": "Chronicle",
+  "short": "Jacob of Edessa, about 692",
+  "lang": "la",
+  "at": "Syria",
+  "gap": 136,
+  "how": "Jacob, the bishop of Edessa, wrote this chronicle in Syriac as a table of years, with notes at the sides.",
+  "print": "The picture shows the Latin translation by Ernest Walter Brooks (Chronica minora, vol. 3, p. 244), printed in 1907.",
+  "note": "The columns count the years of the Persian king Khosrau and of the emperor Justinian. The note stands beside the years 27 to 29 of Justinian, about 553 to 556.",
+  "w": 1000,
+  "h": 455,
+  "box": [
+   [
+    0.045,
+    0.508,
+    0.428,
+    0.089
+   ],
+   [
+    0.017,
+    0.61,
+    0.457,
+    0.089
+   ],
+   [
+    0.017,
+    0.715,
+    0.278,
+    0.089
+   ]
+  ],
+  "text": "==Apparuit ignis in caelo a septentrionibus multos dies: similiter etiam cometa terribilis apparebat.==",
+  "url": "https://archive.org/details/csco-1-6/page/n444",
+  "rank": 2
+ },
+ {
+  "year": 566,
+  "when": "",
+  "title": "European comet listed by Pingré",
+  "image": "566-neareast-stepanos",
+  "en": "In his time death raged among the people, with terrible evils. And (soon) afterward ==a dreadful sign, shining like fire and red as blood, began to appear in the sky. It often moved during the whole night from north-west to east in the form of a pillar. This appearance lasted for eight months.==",
+  "gap": 438,
+  "print": "The picture shows the German translation by Heinrich Gelzer and August Burckhardt, printed in Leipzig in 1907.",
+  "note": "The time is that of Warazdat, a Persian governor of Armenia. The account gives no year; a later Armenian writer puts the sign in 566.",
+  "who": "Stephen of Taron",
+  "work": "Universal History",
+  "short": "Stephen of Taron, about 1004",
+  "lang": "de",
+  "at": "Armenia",
+  "how": "Stephen of Taron, called Asoghik, wrote this history in Armenian about 1004, from older Armenian books.",
+  "w": 1000,
+  "h": 311,
+  "box": [
+   [
+    0.175,
+    0.292,
+    0.813,
+    0.137
+   ],
+   [
+    0.047,
+    0.429,
+    0.941,
+    0.12
+   ],
+   [
+    0.049,
+    0.558,
+    0.941,
+    0.125
+   ],
+   [
+    0.049,
+    0.692,
+    0.94,
+    0.118
+   ],
+   [
+    0.048,
+    0.829,
+    0.473,
+    0.137
+   ]
+  ],
+  "text": "Hause. Zu seiner Zeit wütete der Tod, begleitet von schrecklichen Übeln, unter den Menschen. Und (bald) darauf ==begann ein schreckliches, wie Feuer leuchtendes und blutrotes Zeichen am Himmel zu erscheinen, das öfters während der ganzen Nacht von Nordwesten nach Osten in Gestalt einer Säule sich bewegte; es dauerte diese Erscheinung 8 Monate.==",
+  "url": "https://archive.org/details/desstephanosvont00step/page/n64",
+  "rank": 2
+ },
+ {
+  "year": 574,
+  "when": "Apr 4",
+  "title": "Bluish-white guest star near Wuche",
+  "image": "574-neareast-zuqnin",
+  "box": [
+   [
+    0.896,
+    0.033,
+    0.085,
+    0.579
+   ]
+  ],
+  "en": "In the year 885 ==a great and dreadful lance of fire was seen in the northern region==, in the days of the month of May. … ==For a space of two or three months it rose like this and was seen constantly. Afterward it turned back and was seen again in the southern region.== And so at the death of the emperor Justinian it was veiled and was not seen again.",
+  "note": "The drawing in the margin shows the comet, and the words beside it say “the likeness of that star”. The Seleucid year 885 is 573 to 574, but the emperor Justinian died in November 565. The account may therefore belong to the great comet of 565.",
+  "gap": 200,
+  "lang": "syr",
+  "at": "Syria",
+  "who": "The chronicler of Zuqnin",
+  "work": "Chronicle of Zuqnin",
+  "short": "Chronicle of Zuqnin, about 775",
+  "how": "The writer, a monk of Zuqnin near Amida (Diyarbakır), copied older chronicles for the time before their own and drew what they told of.",
+  "url": "https://digi.vatlib.it/view/MSS_Vat.sir.162",
+  "print": "The picture shows the only manuscript, which was written at the time of the chronicler: Vatican Library, Vat. sir. 162, leaf 121v. The words are the Syriac text in Latin letters, as Hisashi Hayakawa and co-authors read it (2017).",
+  "w": 1000,
+  "h": 398,
+  "text": "šnat tmānemā wa-tmānīn w-ḥammeš ==etḥzī nayzkā d-nūrā rabbā wa-dḥīlā ba-pnītā garbyāytā==. b-yōm īraḥ êyār. … ==wa-hwā zabnā d-yarḥē trēn aw tlātā kad hākannā sāleq-wā w-metḥzē ammīnā’īt. kad bātarkīn hpak w-etḥzī tūb ba-pnītā taymnāytā.== w-hākannā b-mawteh d-yūsṭīnānā malkā etḥappī w-lā tūb etḥzī.",
+  "rank": 2
+ },
+ {
+  "year": 684,
+  "when": "Sep 6",
+  "title": "Halley's comet",
+  "image": "684-neareast-stepanos",
+  "en": "And ==in his first year there appeared a star with hair, which cast rays of light like pillars behind it.== And this was the sign of famine, slaughter by the sword and a great earthquake.",
+  "gap": 320,
+  "print": "The picture shows the German translation by Heinrich Gelzer and August Burckhardt, printed in Leipzig in 1907 (p. 90).",
+  "note": "The year is the first of the Armenian prince Ashot. The older history of Ghewond, from the 8th century, reports the same star.",
+  "who": "Stephen of Taron",
+  "work": "Universal History",
+  "short": "Stephen of Taron, about 1004",
+  "lang": "de",
+  "at": "Armenia",
+  "how": "Stephen of Taron, called Asoghik, wrote this history in Armenian about 1004, from older Armenian books.",
+  "w": 1000,
+  "h": 225,
+  "box": [
+   [
+    0.692,
+    0.051,
+    0.262,
+    0.17
+   ],
+   [
+    0.012,
+    0.225,
+    0.93,
+    0.19
+   ],
+   [
+    0.011,
+    0.424,
+    0.544,
+    0.168
+   ]
+  ],
+  "text": "nannte dieselbe nach dessen Namen. Und ==in seinem ersten Jahre erschien ein haartragender Stern, der hinter sich säulenförmige Lichtstrahlen warf.== Und es war dies das (Vor)zeichen von Hungersnot, Hinschlachtung durchs Schwert und einem großen Erdbeben.",
+  "url": "https://archive.org/details/desstephanosvont00step/page/n95",
+  "rank": 3
+ },
+ {
+  "year": 744,
+  "when": "winter",
+  "title": "Ominous star in mid-heaven for ten days",
+  "lang": "ar",
+  "who": "Agapius of Manbij",
+  "work": "Kitab al-‘unwan (Universal History)",
+  "short": "Agapius, about 940",
+  "at": "Islamic world",
+  "how": "Agapius, the Christian bishop of Manbij in northern Syria, wrote this history of the world in Arabic about 940, from older Syriac chronicles.",
+  "image": "744-neareast-agapius",
+  "en": "In this year ==another sign appeared in January, in the shape of the Moon==, and the air was turbid and dark.",
+  "note": "Agapius puts the sign in the last year of the caliph al-Walid II, who was killed in April 744. Just before it he reports columns of fire in June and a flame from east to west in September.",
+  "gap": 196,
+  "print": "The picture shows the edition by Alexandre Vasiliev in Patrologia Orientalis, vol. 8 (Paris, 1912), p. 511, printed from the manuscript in Florence.",
+  "w": 1000,
+  "h": 77,
+  "box": [
+   [
+    0.308,
+    0.135,
+    0.677,
+    0.729
+   ]
+  ],
+  "text": "==وفيها ظهرت آية أخرى فى كانون الاخر على شكل القمر== وكان الجو كدرا مظلما",
+  "url": "https://archive.org/details/patrologia-orientalis-volume-8/page/n520",
+  "rank": 2
+ },
+ {
+  "year": 745,
+  "when": "",
+  "title": "Star with a tail",
+  "lang": "ar",
+  "who": "Agapius of Manbij",
+  "work": "Kitab al-‘unwan (Universal History)",
+  "short": "Agapius, about 940",
+  "at": "Islamic world",
+  "how": "Agapius, the Christian bishop of Manbij in northern Syria, wrote this history of the world in Arabic about 940, from older Syriac chronicles.",
+  "image": "745-neareast-agapius",
+  "en": "In this year Constantine, the king of the Romans, entered Constantinople, seized the rebel who had risen against him and killed him, and sat on his throne. That was in the year 1040 of Alexander and 127 of the Arabs. Then some desert Arabs called the Kalbites gathered around Sulayman, and they marched to Palmyra, which lies in its desert east of Rusafa. ==In this year the star with a tail appeared.==",
+  "note": "The year 127 of the Arabs ran from October 744 to October 745. The Seleucid year 1040 in the same line is a slip.",
+  "gap": 195,
+  "print": "The picture shows the edition by Alexandre Vasiliev in Patrologia Orientalis, vol. 8 (Paris, 1912), p. 515, printed from the manuscript in Florence.",
+  "w": 1000,
+  "h": 267,
+  "box": [
+   [
+    0.571,
+    0.799,
+    0.374,
+    0.167
+   ]
+  ],
+  "text": "وفيها دخل قسطنطين ملك الروم قسطنطينية واخذ الخارجى الذى كان خرج عليه فقتله وجلس فى ملكه وكان ذلك فى سنة اربعين والف لذى القرنين وسبع وعشرين وماية للعرب فاجتمع الى سليمن قوم فى البرّيّة من العرب يقال لهم الكلبيّة وساروا الى تدمر التى فى برّيّتها من شرقى الرصافة ==وفى هذه السنة ظهر النجم المذنب==",
+  "url": "https://archive.org/details/patrologia-orientalis-volume-8/page/n524",
+  "rank": 1
+ },
+ {
+  "year": 745,
+  "when": "Jan 8",
+  "title": "Bushy star at Tiandajiangjun",
+  "image": "745-neareast-elias",
+  "en": "==In this year [AH 127] a star appeared on the first night of January. It was large and unlike all the other stars. It stayed for eight days and then vanished== (al-Khwarizmi; Daniel the Jacobite).",
+  "who": "Elias of Nisibis, quoting al-Khwarizmi",
+  "work": "Chronography",
+  "short": "Elias of Nisibis, 1019",
+  "lang": "fr",
+  "at": "Islamic world",
+  "gap": 274,
+  "how": "Elias, the bishop of Nisibis, wrote in Syriac and Arabic and named his older sources. This notice comes from the lost history of al-Khwarizmi, a scholar of Baghdad in the 9th century.",
+  "print": "The picture shows the French translation by Louis-Joseph Delaporte, printed in Paris in 1910 (p. 105).",
+  "w": 1000,
+  "h": 187,
+  "box": [
+   [
+    0.144,
+    0.057,
+    0.837,
+    0.207
+   ],
+   [
+    0.018,
+    0.28,
+    0.965,
+    0.179
+   ],
+   [
+    0.017,
+    0.507,
+    0.621,
+    0.214
+   ]
+  ],
+  "text": "ville. — ==En lequel parut une étoile, le première nuit de Kanūn II. Elle était grande et différente de toutes les [autres] étoiles. Elle demeura huit jours et ensuite disparut== (Kuwārazmī’. — Daniel le Jacobite).",
+  "url": "https://archive.org/details/LaChronographieDelieBarShinaya/page/n133",
+  "rank": 2
+ },
+ {
+  "year": 760,
+  "when": "May 16",
+  "title": "Halley's comet",
+  "lang": "ar",
+  "who": "Agapius of Manbij",
+  "work": "Kitab al-‘unwan (Universal History)",
+  "short": "Agapius, about 940",
+  "at": "Islamic world",
+  "how": "Agapius, the Christian bishop of Manbij in northern Syria, wrote this history of the world in Arabic about 940, from older Syriac chronicles.",
+  "image": "760-neareast-agapius",
+  "en": "In this year ==the star with a tail appeared. It was in Aries, ahead of the Sun, while the Sun was in Taurus. It traveled until it came under the rays of the Sun, and then it was behind the Sun, and it stayed for forty days.==",
+  "note": "The words “ahead of the Sun” mean that it rose before dawn, and “behind the Sun” that it set after sunset. Halley’s comet did so in May and June 760. The word in square brackets is restored by the editor.",
+  "gap": 180,
+  "print": "The picture shows the edition by Alexandre Vasiliev in Patrologia Orientalis, vol. 8 (Paris, 1912), p. 542, printed from the manuscript in Florence.",
+  "w": 1000,
+  "h": 116,
+  "box": [
+   [
+    0.016,
+    0.077,
+    0.648,
+    0.414
+   ],
+   [
+    0.015,
+    0.51,
+    0.97,
+    0.414
+   ]
+  ],
+  "text": "[وظهر] فى هذه السنة ==النجم المذنب وكان فى الحمل بين يدى الشمس وكانت الشمس فى الثور فسار حتّى صار تحت شعاع الشمس ثم صار من خلفها ولبث اربعين يوماً==",
+  "url": "https://archive.org/details/patrologia-orientalis-volume-8/page/n551",
+  "rank": 3
+ },
+ {
+  "year": 760,
+  "when": "May 16",
+  "title": "Halley's comet",
+  "image": "760-neareast-zuqnin",
+  "box": [
+   [
+    0.552,
+    0.65,
+    0.183,
+    0.335
+   ]
+  ],
+  "en": "The year 1071. In the month of March ==a white sign was seen in the sky before dawn, in the north-east, in the sign of the zodiac that is called Aries==, north of the three brightest stars in it. ==In its shape it was like a broom.==",
+  "note": "The drawing shows the comet between the lines. The small circles beside it are stars of Aries and the planets Mars and Saturn, with their names. The account goes on: the sign stayed for 15 nights until Pentecost, and then it was seen in the north-west for 25 evenings. The Seleucid year 1071 is 759 to 760.",
+  "gap": 15,
+  "lang": "syr",
+  "at": "Syria",
+  "who": "The chronicler of Zuqnin",
+  "work": "Chronicle of Zuqnin",
+  "short": "Chronicle of Zuqnin, about 775",
+  "how": "The writer, a monk of Zuqnin near Amida (Diyarbakır), finished the chronicle about 775 and probably saw this comet.",
+  "url": "https://digi.vatlib.it/view/MSS_Vat.sir.162",
+  "print": "The picture shows the only manuscript, which was written at the time of the chronicler: Vatican Library, Vat. sir. 162, leaf 136v. The words are the Syriac text in Latin letters, as Hisashi Hayakawa and co-authors read it (2017).",
+  "w": 1000,
+  "h": 415,
+  "text": "šnat alpā w-šab‘īn wa-ḥdā: b-īraḥ ādār: ==etḥazyat ātā ḥewwārtā ba-šmayyā: qdām šaprā. b-garbay madnaḥ. b-malwāšā haw d-metqrē emrā.== l-garbyā men hālēn tlātā kawkbē: d-beh yattīr naṣṣīḥīn. ==w-dāmyā-wāt b-eskīmāh: l-maknaštā.==",
+  "rank": 4
+ },
+ {
+  "year": 762,
+  "when": "",
+  "title": "Beam-shaped comet in the east",
+  "who": "Al-Walid ibn Muslim",
+  "work": "Kitab al-Fitan of Nu‘aym ibn Hammad",
+  "short": "Al-Walid ibn Muslim, before 811",
+  "lang": "ar",
+  "how": "Al-Walid of Damascus tells what they saw. A pupil, Nu‘aym ibn Hammad (died 843), wrote it down in Arabic.",
+  "text": "==ورأيت نجما له ذنب طلع في المحرم سنة خمس وأربعين ومائة مع الفجر من المشرق فكنا نراه بين يدي الفجر بقية المحرم ثم خفي ثم رأيناه بعد مغيب الشمس في الشفق== وبعده فيما بين الجوف والفرات شهرين أو ثلاثة ==ثم خفي سنتين أو ثلاثا== ثم رأينا نجما خفيا له شعلة قدر الذراع رأي العين قريبا من الجدي يستدير حوله بدوران الفلك في جمادين وأياما من رجب ثم خفي.",
+  "en": "==I saw a star with a tail that rose in Muharram of the year 145 with the dawn in the east. We saw it before the dawn for the rest of Muharram, and then it was hidden. Then we saw it after sunset in the twilight== and later, between the Jawf and the Euphrates, for two months or three. ==Then it was hidden for two years or three.== Then we saw a faint star with a flame about a cubit long to the eye, close to the Pole Star. It circled around it as the sky turned, in the two months of Jumada and some days of Rajab, and then it was hidden.",
+  "at": "Islamic world",
+  "print": "We read it in the text of a modern printed edition (vol. 1, p. 229).",
+  "url": "https://github.com/OpenITI/0250AH/tree/master/data/0228IbnHammadKhuzaci",
+  "gap": 60,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the collection that holds the text.",
+  "note": "Muharram of the year 145 began on 1 April 762. The star near the pole came two or three years later.",
+  "rank": 2
+ },
+ {
+  "year": 770,
+  "when": "May 26",
+  "title": "White broom star near Wuche for two months",
+  "image": "770-neareast-zuqnin",
+  "box": [
+   [
+    0.027,
+    0.053,
+    0.147,
+    0.758
+   ]
+  ],
+  "en": "==On the sign in the likeness of a broom that was seen in the sky.== In the year 1080, ==in the month of May, one like a broom was seen in the north-east.== When it was seen in that quarter it rose dark, as if it were sweeping up the dust of a house. And at dawn it was seen bending its lock of hair toward the earth.",
+  "note": "The drawing in the margin shows the comet with its tail. The Seleucid year 1080 is 768 to 769. The years are out of order in this part of the chronicle, and Hayakawa and co-authors take the comet for the one of May 770.",
+  "gap": 5,
+  "lang": "syr",
+  "at": "Syria",
+  "who": "The chronicler of Zuqnin",
+  "work": "Chronicle of Zuqnin",
+  "short": "Chronicle of Zuqnin, about 775",
+  "how": "The writer, a monk of Zuqnin near Amida (Diyarbakır), finished the chronicle about 775 and probably saw this comet.",
+  "url": "https://digi.vatlib.it/view/MSS_Vat.sir.162",
+  "print": "The picture shows the only manuscript, which was written at the time of the chronicler: Vatican Library, Vat. sir. 162, leaf 146r. The words are the Syriac text in Latin letters, as Hisashi Hayakawa and co-authors read it (2017).",
+  "w": 1000,
+  "h": 367,
+  "text": "==‘al ātā d-ba-dmūtā d-maknīštā: d-etḥazyat ba-šmayyā.== ba-šnat alpā wa-tmānīn. ==b-īrah êyār etḥazyat ba-dmūt d-maknīštā: b-garbay madnaḥ.== kad metḥazyā bāh b-gōnyā hādē. kad sālqā w-ḥeššōkā. ak haw d-ḥellā meddem d-baytā kānšā-wāt. ‘am ṣaprā dēn metḥazyā d-marknā ṣōṣītāh l-appay ar‘ā.",
+  "rank": 2
+ },
+ {
+  "year": 838,
+  "when": "Nov 11",
+  "title": "Broom star above Antares across the sky",
+  "image": "838-neareast-patriarchs",
+  "en": "In the seventh year after Abba Joseph’s appointment, namely the year 554 of the Martyrs, ==God showed a great sign in the sky. For a great star appeared in the east and reached to the west, like a gleaming sword; and it remained many days.== And men said: “We have never seen anything like this.”",
+  "by": "B. Evetts, 1915",
+  "by_url": "https://archive.org/details/patrologiaorien10pari/page/n532",
+  "who": "The Lives of the patriarchs of Alexandria",
+  "work": "History of the Patriarchs",
+  "short": "History of the Patriarchs",
+  "lang": "ar",
+  "at": "Egypt",
+  "how": "The Coptic church kept the lives of its patriarchs. This part was written in the 9th century and put into Arabic later.",
+  "print": "The picture shows the edition by B. Evetts in Patrologia Orientalis, vol. 10 (Paris, 1915), p. 517.",
+  "note": "The year 554 of the Martyrs, the era of the Coptic church, ran from August 837 to August 838.",
+  "w": 1000,
+  "h": 171,
+  "box": [
+   [
+    0,
+    0.069,
+    0.061,
+    0.259
+   ],
+   [
+    0,
+    0.367,
+    0.989,
+    0.259
+   ],
+   [
+    0.679,
+    0.672,
+    0.311,
+    0.259
+   ]
+  ],
+  "text": "وفى سابع سنة من بعد تقدمته وهى سنة خمس مائة واربع وخمسين للشهداء ==اظهر الله علامة عظيمة فى السماء وظهر نجم عظيم فى المشرق وينتهى الى المغرب مثل السيف الذى يلمع واقام ايّاما كثيرة== وكانوا الناس يقولون ما راينا مثل هذا قط",
+  "url": "https://archive.org/details/patrologiaorien10pari/page/n532",
+  "rank": 5
+ },
+ {
+  "year": 852,
+  "when": "Mar-Apr",
+  "title": "Broom star at Zui and Shen",
+  "who": "Ibn al-Jawzi",
+  "work": "al-Muntazam",
+  "short": "Ibn al-Jawzi, before 1201",
+  "lang": "ar",
+  "how": "Written in Arabic by a scholar of Baghdad from older histories.",
+  "text": "==طلع شيء مستطيل من ناحية المغرب دقيق الطرفين، عريض الوسط، من بعد وقت المغرب إلى وقت العشاء==، ليس بكوكب الذنب، ولا بضوء كوكب أبيض، … ==فلم يزل يطلع في ذلك الوقت خمس ليال==.",
+  "en": "==A long thing rose in the west, thin at both ends and wide in the middle, from after sunset until the evening prayer.== It was not the star with the tail, nor the light of a white star. … ==It kept rising at that time for five nights.==",
+  "at": "Islamic world",
+  "print": "We read it in the text of a modern printed edition (vol. 11, p. 252).",
+  "url": "https://shamela.ws/book/12406",
+  "gap": 340,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "note": "The year is AH 237 (July 851 to June 852). The text says that it was not a tailed star, so the match with the comet is uncertain.",
+  "rank": 2
+ },
+ {
+  "year": 858,
+  "when": "Dec",
+  "title": "Comet in Sagittarius",
+  "who": "Junabadi",
+  "work": "Tanbihat al-munajjimin",
+  "short": "Junabadi, about 1620",
+  "lang": "en",
+  "how": "Junabadi wrote this handbook for astrologers in Persian for Shah Abbas and copied older reports. The Persian text was not available to us.",
+  "text": "“==a comet appeared in the sign of Sagittarius, in the lunar mansion Shaula==”",
+  "at": "Persia",
+  "gap": 762,
+  "print": "We read it in the English translation by E. S. Kennedy (1980), of which we quote a few words.",
+  "url": "https://doi.org/10.1111/j.1600-0498.1980.tb00373.x",
+  "held": "We found no free picture of a manuscript, and the translation is in copyright. The link below opens the article.",
+  "note": "The month is Ramadan AH 244 (11 December 858 to 9 January 859). The comet went on as far as the stars between Pisces and Andromeda.",
+  "rank": 1
+ },
+ {
+  "year": 891,
+  "when": "May 12",
+  "title": "Broom star from Santai into Taiwei",
+  "who": "Al-Suyuti",
+  "work": "Husn al-muhadara",
+  "short": "Al-Suyuti, before 1505",
+  "lang": "ar",
+  "how": "Al-Suyuti, a scholar of Cairo, copied this into a history of Egypt from Ibn al-Jawzi of Baghdad.",
+  "text": "==لليلتين بقيتا من المحرم طلع نجم ذو جمة، ثم صارت الجمة ذؤابة==. قال: وفي هذه السنة وردت الأخبار أن نيل مصر غار، فلم يبق منه شيء.",
+  "en": "==With two nights left of Muharram a star with a shock of hair rose, and then the shock became a long lock.== He said: In this year the news came that the Nile of Egypt had sunk away, and nothing of it was left.",
+  "at": "Egypt",
+  "print": "We read it in the text of a modern printed edition (vol. 2, p. 276).",
+  "url": "https://shamela.ws/book/3283",
+  "gap": 610,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "note": "The year is AH 278. The night is about 12 May 891. The star itself was reported from Iraq.",
+  "rank": 3
+ },
+ {
+  "year": 905,
+  "when": "May 18",
+  "title": "Blood-red star with rays across the sky",
+  "who": "Ibn Taghribirdi",
+  "work": "al-Nujum al-zahira",
+  "short": "Ibn Taghribirdi, before 1470",
+  "lang": "ar",
+  "how": "Written in Arabic in Cairo from older histories of Egypt.",
+  "text": "==وفيها في ليلة الأحد لإحدى عشرة ليلة خلت من رجب ولتسع عشرة خلت من أيار== وهو بشنس بالقبطي ==طلع كوكب الذنب في الجوزاء==.",
+  "en": "==In this year, on the night of Sunday, when 11 nights of Rajab and 19 of May had passed==, which is Bashans to the Copts, ==the star with the tail rose in Gemini.==",
+  "at": "Egypt",
+  "print": "We read it in the text of a modern printed edition (vol. 3, p. 157).",
+  "url": "https://github.com/OpenITI/0875AH/tree/master/data/0874IbnTaghribirdi",
+  "gap": 540,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the collection that holds the text.",
+  "note": "The year is AH 292. The day is 19 May 905.",
+  "rank": 4
+ },
+ {
+  "year": 975,
+  "when": "Aug 3",
+  "title": "Broom star at Liu for 83 days",
+  "who": "Ibn al-Jawzi",
+  "work": "al-Muntazam",
+  "short": "Ibn al-Jawzi, before 1201",
+  "lang": "ar",
+  "how": "Written in Arabic by a scholar of Baghdad from older histories of the city.",
+  "text": "==وفي ليلة الاثنين لتسع بقين من ذي القعدة: طلع كوكب الذؤابة من ناحية المشرق، وله شبه الذؤابة مستطيلا نحو رمحين في رأي العين==، ولم يزل يطلع في كل ليلة إلى [ليلة] عشر بقين من ذي الحجة.",
+  "en": "==On the night of Monday, with nine nights left of Dhu al-Qa‘da, the star with the lock of hair rose in the east. It had something like a lock, about two spears long to the eye.== It kept rising every night until ten nights were left of Dhu al-Hijja.",
+  "at": "Baghdad",
+  "print": "We read it in the text of a modern printed edition (vol. 14, p. 237).",
+  "url": "https://shamela.ws/book/12406",
+  "gap": 210,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "note": "The year is AH 364. The first night is that of 1 to 2 August 975.",
+  "rank": 5
+ },
+ {
+  "year": 989,
+  "when": "Aug 13",
+  "title": "Halley's comet",
+  "image": "989-neareast-makin",
+  "en": "==A star with a lock of hair appeared in the west on the night of Sunday, 20 Rabi II of the year 379. It stayed for some twenty days and appeared every night.== Then it vanished.",
+  "who": "George al-Makin",
+  "work": "Chronicle",
+  "short": "Al-Makin, about 1270",
+  "lang": "ar",
+  "at": "Egypt",
+  "gap": 280,
+  "how": "Al-Makin, a Christian scholar of Cairo, took this from older Arabic histories.",
+  "print": "The picture shows the first printed edition, by Thomas Erpenius (Leiden, 1625), with the Arabic on the right and a Latin translation on the left.",
+  "note": "The night was that of 27 to 28 July 989.",
+  "w": 1000,
+  "h": 240,
+  "box": [
+   [
+    0.577,
+    0.035,
+    0.103,
+    0.164
+   ],
+   [
+    0.579,
+    0.172,
+    0.391,
+    0.161
+   ],
+   [
+    0.579,
+    0.332,
+    0.391,
+    0.157
+   ],
+   [
+    0.579,
+    0.492,
+    0.391,
+    0.157
+   ],
+   [
+    0.73,
+    0.644,
+    0.24,
+    0.161
+   ]
+  ],
+  "text": "==وظهر كوكب له دوابة فى المغرب ليلة الاحد العشرين من ربيع الاخر سنة تسع وسبعين وثلثماية واقام نيفا وعشرين يوما يظهر كل ليلة== ثم غاب بعد ذلك",
+  "url": "https://archive.org/details/bub_gb_gXT4YnwbyZEC/page/n284",
+  "rank": 5
+ },
+ {
+  "year": 989,
+  "when": "Aug 13",
+  "title": "Halley's comet",
+  "image": "989-neareast-yahya",
+  "en": "==In the night of Sunday, the 19th of the month of Rabi I of the year 379, a comet appeared in the west. It vanished after more than twenty days.==",
+  "who": "Yahya of Antioch",
+  "work": "History",
+  "short": "Yahya of Antioch, before 1066",
+  "lang": "fr",
+  "at": "Syria",
+  "gap": 40,
+  "how": "Yahya, a Christian doctor, lived in Egypt when he was young and wrote this history in Arabic at Antioch.",
+  "print": "The picture shows the French translation by Ignaty Kratchkovsky and Alexander Vasiliev in Patrologia Orientalis, printed in Paris in the 1920s.",
+  "note": "The translators give 27 July 989 for the date. The month should then be Rabi II, as in the chronicle of al-Makin.",
+  "w": 1000,
+  "h": 134,
+  "box": [
+   [
+    0.055,
+    0.071,
+    0.932,
+    0.229
+   ],
+   [
+    0.012,
+    0.358,
+    0.977,
+    0.266
+   ],
+   [
+    0.011,
+    0.658,
+    0.164,
+    0.271
+   ]
+  ],
+  "text": "==Dans la nuit du dimanche dix-neuvième jour du mois de rabi‘ I de l’an 379, du côté de l’occident apparut une comète qui disparut après plus de vingt jours.==",
+  "url": "https://archive.org/details/HistoireDeYahyaDAntioche1Et2/page/n222",
+  "rank": 6
+ },
+ {
+  "year": 989,
+  "when": "Aug 13",
+  "title": "Halley's comet",
+  "who": "Sibt ibn al-Jawzi",
+  "work": "Mir’at al-zaman",
+  "short": "Sibt ibn al-Jawzi, before 1257",
+  "lang": "ar",
+  "how": "Written in Arabic in Damascus from older histories of Baghdad.",
+  "text": "==وفي جمادى الأولى ظهر كوكب الذؤابة ثم اضمحل==.",
+  "en": "==In Jumada al-Ula the star with the lock of hair appeared, and then it faded away.==",
+  "at": "Islamic world",
+  "print": "We read it in the text of a modern printed edition (vol. 18, p. 35).",
+  "url": "https://shamela.ws/book/23644",
+  "gap": 240,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "note": "The year is AH 379. The month ran from early August to early September 989.",
+  "rank": 7
+ },
+ {
+  "year": 1003,
+  "when": "Dec 21",
+  "title": "Broom star at Dongjing and Yugui",
+  "image": "1003-neareast-ibnabizar",
+  "en": "==In the year 394 (it began on 29 October 1003) a burning star, great in body and with much light, rose in the sky.== In the year 396 (it began on 7 October 1005) a great star, a comet, appeared, which put much terror into people.",
+  "who": "Ibn Abi Zar‘",
+  "work": "Rawd al-qirtas (Garden of Pages)",
+  "short": "Ibn Abi Zar‘, about 1326",
+  "lang": "la",
+  "at": "Islamic world",
+  "gap": 323,
+  "how": "Ibn Abi Zar‘ of Fez wrote this history of Morocco in Arabic, from older chronicles.",
+  "print": "The picture shows the Latin translation by Carl Johan Tornberg, printed in Uppsala in 1843 to 1846 (p. 99).",
+  "note": "The second star, of 396, is the supernova of 1006.",
+  "w": 1000,
+  "h": 167,
+  "box": [
+   [
+    0.518,
+    0.059,
+    0.469,
+    0.223
+   ],
+   [
+    0.014,
+    0.28,
+    0.854,
+    0.208
+   ]
+  ],
+  "text": "ben-Atîja Sidjilmâsam expugnavit. — ==Anno 394 (coepit die 29 Oct. 1003) stella ardens magna corpore multæque lucis in coelo orta est.== — Anno 396 (coepit die 7 Oct. 1005) stella magna cometa apparuit, quæ multum hominibus injiciebat terroris.",
+  "url": "https://archive.org/details/annalesregummaur01alibuoft/page/n414",
+  "rank": 2
+ },
+ {
+  "year": 1029,
+  "when": "",
+  "title": "Comet seen at Mosul",
+  "who": "Ibn al-Dahhan of Mosul",
+  "work": "Kanz al-durar of Ibn al-Dawadari",
+  "short": "Ibn al-Dahhan, 1285, in Ibn al-Dawadari",
+  "lang": "ar",
+  "how": "In 1285 the astrologer Ibn al-Dahhan spoke of older comets while people at Mosul watched a new one. A merchant told the story, and Ibn al-Dawadari wrote it down in Egypt.",
+  "text": "«هدا الكوكب، ==ظهر فى سنه عشرين واربع مايه، وله دوابتان فى طول هولاء الدين ترونهم الثلث، فكان فى الثالثه قصر كثير==، فولد فى دلك التاريخ المستنصر، خليفه مصر…»",
+  "en": "“This star ==appeared in the year 420. It had two locks of hair as long as the three that you see, and the third was much shorter.== At that date al-Mustansir was born, the caliph of Egypt …”",
+  "at": "Islamic world",
+  "print": "We read it in the text of a modern printed edition (vol. 8, p. 272).",
+  "url": "https://shamela.ws/book/18147",
+  "gap": 256,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "note": "The year is AH 420 (January 1029 to January 1030). Ibn al-Dahhan took all these comets for one star that comes back.",
+  "rank": 1
+ },
+ {
+  "year": 1034,
+  "when": "Sep 20",
+  "title": "Bushy star at Zhang and Yi",
+  "image": "1034-neareast-barhebraeus",
+  "en": "==In the month of February a pillar of fire was seen in the sign of Virgo, from evening to dawn, on many days, from the new Moon to the full Moon.==",
+  "who": "Bar Hebraeus",
+  "work": "Chronicle",
+  "short": "Bar Hebraeus, before 1286",
+  "lang": "la",
+  "at": "Syria",
+  "gap": 252,
+  "how": "Bar Hebraeus, a bishop of the Syriac Orthodox church, wrote this chronicle in Syriac from older books.",
+  "print": "The picture shows the Latin translation by Paul Jakob Bruns and Georg Wilhelm Kirsch, printed in Leipzig in 1789 (p. 233).",
+  "note": "The year is AH 425 (November 1033 to November 1034). The pillar of light of February may not be the comet of September.",
+  "w": 1000,
+  "h": 149,
+  "box": [
+   [
+    0.893,
+    0.076,
+    0.095,
+    0.285
+   ],
+   [
+    0.012,
+    0.362,
+    0.972,
+    0.285
+   ],
+   [
+    0.018,
+    0.643,
+    0.745,
+    0.281
+   ]
+  ],
+  "text": "==Menſe Februario columna ignea in ſigno virginis, a veſpera ad auroram, multis diebus a novilunio ad plenilunium viſa eſt.==",
+  "url": "https://archive.org/details/bub_gb_1tG3imUVHhwC/page/n307",
+  "rank": 4
+ },
+ {
+  "year": 1050,
+  "when": "",
+  "title": "Comet in the Burhan al-Futuh",
+  "image": "1050-neareast-carli",
+  "en": "==A comet was seen in the year 442.==",
+  "who": "Hajji Khalifa",
+  "work": "Chronological tables (Taqwim al-tawarikh)",
+  "short": "Hajji Khalifa, 1648",
+  "lang": "it",
+  "at": "Islamic world",
+  "gap": 598,
+  "how": "Hajji Khalifa, a scholar of Istanbul, listed the events of each year in Turkish and Persian, from the many histories in his library.",
+  "print": "The picture shows the Italian translation by Gian Rinaldo Carli, printed in Venice in 1697 (p. 71). The year 442 stands at the right.",
+  "note": "The year 442 of the Islamic calendar ran from May 1050 to May 1051.",
+  "w": 1000,
+  "h": 558,
+  "box": [
+   [
+    0.072,
+    0.614,
+    0.584,
+    0.075
+   ]
+  ],
+  "text": "==Si fece veder una Cometa l’anno==",
+  "url": "https://archive.org/details/bub_gb_yfu00hhNOr0C/page/n82",
+  "rank": 1
+ },
+ {
+  "year": 1066,
+  "when": "Apr 2",
+  "title": "Halley's comet",
+  "image": "1066-neareast-patriarchs",
+  "en": "==Great calamities followed, which were foretold, as they think, by the comets that appeared at that time==, and also by the tears that the images of the Virgin Mary, Saint George and Saint Michael shed in several churches, while not only Christians but Muslims looked on.",
+  "who": "The Coptic church of Alexandria",
+  "work": "History of the Patriarchs of Alexandria",
+  "short": "History of the Patriarchs, 11th century",
+  "lang": "la",
+  "at": "Egypt",
+  "gap": 20,
+  "how": "Mawhub, a deacon of Alexandria, wrote this part of the history in Arabic in the late 11th century.",
+  "print": "The picture shows the Latin summary by Eusèbe Renaudot, printed in Paris in 1713 (p. 433).",
+  "note": "The time is that of the patriarch Christodoulos, near the earthquake of Ramla. The Arabic text reports two great stars.",
+  "w": 1000,
+  "h": 192,
+  "box": [
+   [
+    0.054,
+    0.063,
+    0.931,
+    0.237
+   ],
+   [
+    0.014,
+    0.3,
+    0.527,
+    0.237
+   ]
+  ],
+  "text": "==Secutæ ſunt ingentes calamitates à Cometis, ut exiſtimant, qui eo tempore apparuerunt, ſignificatæ==: tum etiam lachrymis quas fuderunt, ſpectantibus non Chriſtianis modò, ſed Muhamedanis, B. Mariæ, S. Georgii & S. Michaelis in diverſis Eccleſiis imagines.",
+  "url": "https://archive.org/details/bub_gb_r5tk9rAzY6AC/page/n484",
+  "rank": 8
+ },
+ {
+  "year": 1066,
+  "when": "Apr 2",
+  "title": "Halley's comet",
+  "image": "1066-neareast-lykhny",
+  "en": "About the comet of the year 1066 there exists a curious testimony, a painted Georgian inscription, which I copied from one of the arches of the gallery in the pretty Byzantine church of Soouk-Sou, the residence of the present prince of Abkhazia. It speaks “==of a star that appeared in the year 6669 of the world (by the Georgian count), 286 of the paschal cycle, the 38th indiction of the reign of Bagrat, son of Giorgi, in the month of April, and that was visible from Palm Sunday until the full moon of Easter.==”",
+  "who": "A painted inscription",
+  "work": "The church of Lykhny",
+  "short": "Church inscription at Lykhny",
+  "lang": "fr",
+  "at": "Lykhny",
+  "gap": 0,
+  "how": "The inscription was painted in Georgian on an arch of the church. Marie-Félicité Brosset copied it, and we read it in Brosset’s French translation.",
+  "print": "The picture shows Brosset, Histoire de la Géorgie, part 1 (Saint Petersburg, 1849), p. 332, note 1.",
+  "url": "https://www.digitale-sammlungen.de/en/view/bsb10359540?page=342",
+  "note": "Soouk-Sou is Lykhny in Abkhazia. In 1066 Palm Sunday was 9 April and Easter was 16 April.",
+  "w": 1000,
+  "h": 143,
+  "box": [
+   [
+    0.569,
+    0.409,
+    0.422,
+    0.181
+   ],
+   [
+    0.009,
+    0.61,
+    0.983,
+    0.181
+   ],
+   [
+    0.009,
+    0.806,
+    0.849,
+    0.181
+   ]
+  ],
+  "text": "Relativement à la comète de l’an 1066, il existe un curieux témoignage, une inscription géorgienne, peinte, que j’ai copiée sur une des arcades de la galerie, dans la jolie église byzantine de Soouk-Sou, résidence du prince actuel d’Aphkhazie; il y est parlé « ==d’un astre qui parut en l’an 6669 du monde (comput géorgien), 286 du cycle pascal, 38e indiction du règne de Bagrat, fils de Giorgi, au mois d’avril, et qui fut visible depuis le dimanche des Rameaux jusqu’à la pleine lune de Pâques.== »",
+  "rank": 9
+ },
+ {
+  "year": 1096,
+  "when": "",
+  "title": "A star with a tail twenty spears long",
+  "who": "A Syrian chronicle",
+  "work": "Bustan al-jami‘",
+  "short": "Syrian chronicle, about 1196",
+  "lang": "ar",
+  "how": "An unknown writer in Syria wrote this short chronicle in Arabic about 1196.",
+  "text": "==وفيها ظهر النجم المذنب==. وفيها خرجت الفرنج.",
+  "en": "==In this year the tailed star appeared.== In this year the Franks set out.",
+  "at": "Syria",
+  "print": "We read it in the text of a modern printed edition (p. 306).",
+  "url": "https://shamela.ws/book/16550",
+  "gap": 100,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "note": "The year is AH 489 (December 1095 to December 1096). The Franks are the armies of the First Crusade.",
+  "rank": 2
+ },
+ {
+  "year": 1097,
+  "when": "Jul-Aug",
+  "title": "A large star with a lock of hair",
+  "image": "1097-neareast-ibnalathir",
+  "en": "In this year, in Sha‘ban, ==a large star with a lock of hair appeared. It kept rising for twenty days, then it vanished and did not appear again.==",
+  "gap": 133,
+  "print": "The picture shows the edition by Carl Johan Tornberg, vol. 10 (Leiden, 1864).",
+  "note": "Sha‘ban of the year 490 ran from 14 July to 11 August 1097.",
+  "who": "Ibn al-Athir",
+  "work": "al-Kamil fi l-ta’rikh (The Complete History)",
+  "short": "Ibn al-Athir, about 1230",
+  "lang": "ar",
+  "at": "Islamic world",
+  "how": "Ibn al-Athir of Mosul drew on many earlier chronicles.",
+  "w": 1000,
+  "h": 161,
+  "box": [
+   [
+    0.012,
+    0.1,
+    0.167,
+    0.375
+   ],
+   [
+    0.092,
+    0.526,
+    0.896,
+    0.375
+   ]
+  ],
+  "text": "وفيها فى شعبان ==ظهر كوكب كبير له ذوابة واقام يطلع عشرين يومًا ثم غاب ولم يظهر==",
+  "url": "https://archive.org/details/kamil-Tornberg/kamil-Tornberg-vol-10/page/n193",
+  "rank": 2
+ },
+ {
+  "year": 1110,
+  "when": "May 29",
+  "title": "Broom star at Kui and Lou",
+  "image": "1110-neareast-ibnalathir",
+  "en": "In this year, ==on 8 Dhu al-Qa‘da, a star appeared in the sky from the east. It had a lock of hair that stretched toward the qibla [the direction of Mecca, here the south]. It kept rising until the end of Dhu al-Hijja, and then it vanished.==",
+  "gap": 120,
+  "print": "The picture shows the edition by Carl Johan Tornberg, vol. 10 (Leiden, 1864).",
+  "note": "The date is 29 May 1110, and the end of Dhu al-Hijja is 20 July.",
+  "who": "Ibn al-Athir",
+  "work": "al-Kamil fi l-ta’rikh (The Complete History)",
+  "short": "Ibn al-Athir, about 1230",
+  "lang": "ar",
+  "at": "Islamic world",
+  "how": "Ibn al-Athir of Mosul drew on many earlier chronicles.",
+  "w": 1000,
+  "h": 230,
+  "box": [
+   [
+    0.011,
+    0.069,
+    0.62,
+    0.26
+   ],
+   [
+    0.011,
+    0.384,
+    0.977,
+    0.26
+   ],
+   [
+    0.751,
+    0.68,
+    0.237,
+    0.251
+   ]
+  ],
+  "text": "وفيها ==فى ثامن ذى القعدة ظهر فى السمآء كوكب من الشرق له ذوابة ممتدّة الى القبلة وبقى يطلع الى آخر ذى الحجّة ثم غاب==",
+  "url": "https://archive.org/details/kamil-Tornberg/kamil-Tornberg-vol-10/page/n348",
+  "rank": 4
+ },
+ {
+  "year": 1110,
+  "when": "May 29",
+  "title": "Broom star at Kui and Lou",
+  "who": "Sibt ibn al-Jawzi",
+  "work": "Mir’at al-zaman",
+  "short": "Sibt ibn al-Jawzi, before 1257",
+  "lang": "ar",
+  "how": "Written in Arabic in Damascus from older histories of Baghdad.",
+  "text": "==ظهر كوكب الذنب، فأقام من ذي القعدة إلى آخر ذي الحجة وغاب، وكانت ذؤابته من المشرق إلى القبلة==.",
+  "en": "==The star with the tail appeared. It stayed from Dhu al-Qa‘da to the end of Dhu al-Hijja and was gone. Its lock of hair reached from the east to the direction of Mecca.==",
+  "at": "Baghdad",
+  "print": "We read it in the text of a modern printed edition (vol. 20, p. 38).",
+  "url": "https://shamela.ws/book/23644",
+  "gap": 145,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "note": "The year is AH 503. The two months ran from late May to mid-July 1110.",
+  "rank": 5
+ },
+ {
+  "year": 1123,
+  "when": "Aug 11",
+  "title": "Bushy star at the Northern Dipper",
+  "image": "1123-neareast-michael",
+  "en": "==In this same year a great star appeared, from the south to the north. It was very long, and as wide as the neck of a horse. It was visible for two months.==",
+  "gap": 70,
+  "print": "The picture shows the French translation by Jean-Baptiste Chabot (vol. 3, p. 221), printed in Paris in 1905.",
+  "note": "Michael puts it in the Seleucid year 1434 (October 1122 to September 1123) or soon after, when Aksungur al-Bursuqi of Mosul fought the Franks.",
+  "who": "Michael the Syrian",
+  "work": "Chronicle",
+  "short": "Michael the Syrian, 1190s",
+  "lang": "fr",
+  "at": "Syria",
+  "how": "Michael, the patriarch of the Syriac Orthodox church, wrote this chronicle in Syriac.",
+  "w": 1000,
+  "h": 371,
+  "box": [
+   [
+    0.264,
+    0.049,
+    0.709,
+    0.184
+   ],
+   [
+    0.027,
+    0.228,
+    0.946,
+    0.184
+   ],
+   [
+    0.027,
+    0.408,
+    0.946,
+    0.184
+   ],
+   [
+    0.027,
+    0.587,
+    0.946,
+    0.184
+   ],
+   [
+    0.027,
+    0.767,
+    0.286,
+    0.184
+   ]
+  ],
+  "text": "[606] ==En cette même année apparut une grande étoile, du sud au nord. Elle était très longue, et large comme le cou d’un cheval. Elle fut visible pendant deux mois.==",
+  "url": "https://archive.org/details/MichelLeSyrien3/michael_the_syrian3/page/n229",
+  "rank": 2
+ },
+ {
+  "year": 1144,
+  "when": "",
+  "title": "Tailed star at Baghdad for ten days",
+  "who": "Sibt ibn al-Jawzi",
+  "work": "Mir’at al-zaman",
+  "short": "Sibt ibn al-Jawzi, before 1257",
+  "lang": "ar",
+  "how": "Written in Arabic in Damascus from older histories of Baghdad.",
+  "text": "وزلزلت الأرض زلزلة عظيمة، ==وظهر كوكب الذنب ببغداد، ودام عشرة أيام==.",
+  "en": "The earth shook with a great earthquake, ==and the star with the tail appeared at Baghdad and lasted for ten days.==",
+  "at": "Islamic world",
+  "print": "We read it in the text of a modern printed edition (vol. 20, p. 343).",
+  "url": "https://shamela.ws/book/23644",
+  "gap": 110,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "note": "The year is AH 538 (July 1143 to July 1144).",
+  "rank": 1
+ },
+ {
+  "year": 1145,
+  "when": "1128-1149",
+  "title": "Comets in the reign of Jayasimha",
+  "image": "1145-neareast-kalhana",
+  "who": "Kalhana",
+  "work": "Rajatarangini (River of Kings), book 8",
+  "short": "Kalhana, about 1149",
+  "lang": "en",
+  "at": "India",
+  "how": "Kalhana, a poet of Kashmir, lived under this king and wrote in Sanskrit verse.",
+  "print": "The picture shows the English translation by M. A. Stein, printed in London in 1900 (vol. 2, p. 192).",
+  "w": 1000,
+  "h": 86,
+  "box": [
+   [
+    0.012,
+    0.52,
+    0.534,
+    0.379
+   ]
+  ],
+  "text": "2450. And a wonder it was that at night were heard voices of demons, and that ==comets and other kinds of portents were seen==, and yet the subjects did not perish.",
+  "url": "https://archive.org/details/dli.pahar.1528/page/n195",
+  "rank": 1
+ },
+ {
+  "year": 1145,
+  "when": "Apr 15",
+  "title": "Halley's comet",
+  "image": "1145-neareast-kirakos",
+  "en": "[The mountain] dammed a stream that crosses it and turned it into a lake, which is there to this day. ==Eight years later there appeared a star with hair, very bright==, which foretold the famine, the massacre and the captivity that befell the country.",
+  "who": "Kirakos of Gandzak",
+  "work": "History of the Armenians",
+  "short": "Kirakos of Gandzak, 1260s",
+  "lang": "fr",
+  "at": "Armenia",
+  "gap": 120,
+  "how": "Kirakos, an Armenian monk of the 13th century, used older chronicles for this time.",
+  "print": "The picture shows the French translation by Marie-Félicité Brosset, printed in St. Petersburg in 1870.",
+  "note": "The eight years are counted from the earthquake that destroyed Gandzak (now Ganja, Azerbaijan) in 1139. That gives about 1147, so the match with the comet of 1145 is not certain.",
+  "w": 1000,
+  "h": 113,
+  "box": [
+   [
+    0.884,
+    0.071,
+    0.104,
+    0.264
+   ],
+   [
+    0.015,
+    0.358,
+    0.5,
+    0.273
+   ]
+  ],
+  "text": "un ruisseau qui la traverse et le changea en un lac, subsistant jusqu’à présent. ==Huit ans après, il parut un astre chevelu, fort brillant==, présageant la faim, le massacre et la captivité qui affligèrent le pays.",
+  "url": "https://archive.org/details/DeuxHistoriensArmeniens/page/n173",
+  "rank": 5
+ },
+ {
+  "year": 1151,
+  "when": "",
+  "title": "A star with a lock from the east",
+  "who": "A Syrian chronicle",
+  "work": "Bustan al-jami‘",
+  "short": "Syrian chronicle, about 1196",
+  "lang": "ar",
+  "how": "An unknown writer in Syria wrote this short chronicle in Arabic about 1196.",
+  "text": "==وفيها طلع (كوكب) ذو ذؤآبة من المشرق==.",
+  "en": "==In this year a (star) with a lock of hair rose from the east.==",
+  "at": "Syria",
+  "print": "We read it in the text of a modern printed edition (p. 369).",
+  "url": "https://shamela.ws/book/16550",
+  "gap": 45,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "note": "The year is AH 546 (April 1151 to April 1152). The editor takes the word in brackets from another manuscript.",
+  "rank": 1
+ },
+ {
+  "year": 1158,
+  "when": "",
+  "title": "Comet seen at Mosul",
+  "who": "Ibn al-Dahhan of Mosul",
+  "work": "Kanz al-durar of Ibn al-Dawadari",
+  "short": "Ibn al-Dahhan, 1285, in Ibn al-Dawadari",
+  "lang": "ar",
+  "how": "In 1285 the astrologer Ibn al-Dahhan spoke of older comets while people at Mosul watched a new one. A merchant told the story, and Ibn al-Dawadari wrote it down in Egypt.",
+  "text": "«… ثم غاب ==فلم يظهر الا فى سنه ثلاث وخمسين وخمسين مايه، فكان دلك مولد الامام الناصر لدين الله==، خليفه بغداد…»",
+  "en": "“… Then it was gone, ==and it did not appear until the year 553. That was the birth of the imam al-Nasir li-Din Allah==, the caliph of Baghdad …”",
+  "at": "Islamic world",
+  "print": "We read it in the text of a modern printed edition (vol. 8, p. 272).",
+  "url": "https://shamela.ws/book/18147",
+  "gap": 127,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "note": "The year is AH 553 (February 1158 to January 1159). Ibn al-Dahhan took all these comets for one star that comes back.",
+  "rank": 1
+ },
+ {
+  "year": 1220,
+  "when": "Jan 25",
+  "title": "Red broom star by Tengshe",
+  "image": "1220-neareast-vardan",
+  "en": "A year before he was consecrated there was a violent earthquake, and the splendid church of Mshkavank fell on 11 January, at the hour of the service of the meal. Three priests who were celebrating the holy mysteries became victims, offered together with the one that was offered on the altar. ==A star, which was seen in all countries, showed itself in the sky during the whole night, in the form of a pike.==",
+  "gap": 47,
+  "who": "Vardan the Great",
+  "work": "Historical Compilation",
+  "short": "Vardan the Great, about 1267",
+  "lang": "fr",
+  "at": "Armenia",
+  "how": "Vardan, an Armenian monk and teacher, was a young man when this comet appeared.",
+  "print": "The picture shows the French translation by Édouard Dulaurier in the Journal asiatique, printed in Paris in 1860 (p. 277).",
+  "note": "The man who was consecrated is the catholicos Constantine, the head of the Armenian church. Vardan puts his consecration in the Armenian year 669 (January 1220 to January 1221).",
+  "w": 1000,
+  "h": 512,
+  "box": [
+   [
+    0.715,
+    0.552,
+    0.262,
+    0.095
+   ],
+   [
+    0.022,
+    0.658,
+    0.955,
+    0.085
+   ],
+   [
+    0.021,
+    0.762,
+    0.955,
+    0.085
+   ],
+   [
+    0.022,
+    0.868,
+    0.152,
+    0.109
+   ]
+  ],
+  "text": "Une année avant son sacre, un violent tremblement de terre se fit sentir, et la magnifique église de Mĕschgavank’ s’écroula le 11 janvier, à l’heure de l’office du repas. Trois prêtres qui célébraient les saints mystères devinrent des victimes offertes avec celle qui s’immolait sur l’autel. ==Un astre, qui fut aperçu dans tous les pays, se montra dans le ciel pendant la nuit entière, sous la forme d’une pique.==",
+  "url": "https://archive.org/details/LesMongolsDapresLesHistoriensArmeniensFragmentsTraduitsSurLesTextes/page/n145",
+  "rank": 2
+ },
+ {
+  "year": 1264,
+  "when": "Jul 26",
+  "title": "Broom star at Liu, a hundred chi long",
+  "image": "1264-neareast-kirakos",
+  "en": "==In 714 of the Armenians [1265] a great sign appeared in the sky. A star showed itself toward the north, the east and the south. Before it long rays of light were seen, in the form of a column.== The star itself was low, moved fast and lasted about a month, and then it disappeared. It was not one of those stars with hair that appear from time to time and go from west to north, but long rays, which became longer each day until they were no longer visible.",
+  "who": "Kirakos of Gandzak",
+  "work": "History of the Armenians",
+  "short": "Kirakos of Gandzak, 1260s",
+  "lang": "fr",
+  "at": "Armenia",
+  "gap": 2,
+  "how": "Kirakos, an Armenian monk, lived through these years.",
+  "print": "The picture shows the French translation by Marie-Félicité Brosset, printed in St. Petersburg in 1870.",
+  "note": "The Armenian year 714 began in January 1265. The death of the Mongol ruler Hulagu, which follows in the text, was in February 1265.",
+  "w": 1000,
+  "h": 212,
+  "box": [
+   [
+    0.07,
+    0.037,
+    0.916,
+    0.141
+   ],
+   [
+    0.013,
+    0.194,
+    0.973,
+    0.14
+   ],
+   [
+    0.013,
+    0.349,
+    0.215,
+    0.141
+   ]
+  ],
+  "text": "==En 714 arm. — 1265, il parut un grand signe dans le ciel; un astre s’y montra, du côté du N., de l’E. et du S. En avant de lui on apercevait de longs rayons de lumière, en forme de colonne==, l’astre lui-même était bas, s’avançait rapidement et dura environ un mois, après quoi il disparut. Ce n’était pas un de ces astres chevelus qui apparaissent de temps en temps et marchent de l’O. au N., mais bien des rayons alongés, qui ne cessèrent de devenir chaque jour plus longs, jusqu’au moment où ils ne furent plus visibles.",
+  "url": "https://archive.org/details/DeuxHistoriensArmeniens/page/n268",
+  "rank": 7
+ },
+ {
+  "year": 1271,
+  "when": "",
+  "title": "A motionless comet in the west at Nakhchivan",
+  "who": "Junabadi",
+  "work": "Tanbihat al-munajjimin",
+  "short": "Junabadi, about 1620",
+  "lang": "en",
+  "how": "Junabadi wrote this handbook for astrologers in Persian for Shah Abbas and copied older reports. The Persian text was not available to us.",
+  "text": "“==a comet … appeared in the west, motionless==”",
+  "at": "Persia",
+  "gap": 349,
+  "print": "We read it in the English translation by E. S. Kennedy (1980), of which we quote a few words.",
+  "url": "https://doi.org/10.1111/j.1600-0498.1980.tb00373.x",
+  "held": "We found no free picture of a manuscript, and the translation is in copyright. The link below opens the article.",
+  "note": "The year is AH 669 (August 1270 to August 1271). Taj al-Din reported the comet from Nakhchivan in the Caucasus.",
+  "rank": 1
+ },
+ {
+  "year": 1356,
+  "when": "May",
+  "title": "A large star with locks over Egypt",
+  "who": "Al-Malati",
+  "work": "Nayl al-amal",
+  "short": "Al-Malati, before 1514",
+  "lang": "ar",
+  "how": "Written in Arabic in Egypt from older histories.",
+  "text": "==وفي جماد الأول ظهر بالسماء كوكب غريب نادر في هيئة له ذوآبة ونور يضيء، وكان كبيرا في مقداره==.",
+  "en": "==In Jumada al-Ula there appeared in the sky a strange star, rare in its form. It had a lock of hair and a shining light, and it was large in size.==",
+  "at": "Egypt",
+  "print": "We read it in the text of a modern printed edition (vol. 1, p. 292).",
+  "url": "https://shamela.ws/book/17097",
+  "gap": 155,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "note": "The year is AH 757. The month is May 1356.",
+  "rank": 1
+ },
+ {
+  "year": 1362,
+  "when": "Apr 25",
+  "title": "Long star between Xu and Wei",
+  "who": "Ba Makhrama",
+  "work": "Qiladat al-nahr",
+  "short": "Ba Makhrama, before 1541",
+  "lang": "ar",
+  "how": "Written in Arabic by a scholar of Aden from older histories of Yemen.",
+  "text": "==ظهر نجم لم ير مثله ذلك الوقت بالمغرب، ورئي كالسلسلة قدر ذراع أو أقل أو أكثر، ثم انتقل إلى ناحية المشرق ليالي==، ثم لم ير بعد ذلك.",
+  "en": "==A star appeared in the west whose like had not been seen at that time. It looked like a chain, about a cubit long, or less or more. Then it moved to the east for some nights==, and after that it was not seen again.",
+  "at": "Islamic world",
+  "print": "We read it in the text of a modern printed edition (vol. 6, p. 323).",
+  "url": "https://shamela.ws/book/29560",
+  "gap": 178,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "note": "The year is AH 763 (October 1361 to October 1362). The star may be this comet or that of March.",
+  "rank": 2
+ },
+ {
+  "year": 1391,
+  "when": "May",
+  "title": "Broom star at Liujia",
+  "who": "Al-Maqrizi",
+  "work": "al-Suluk",
+  "short": "Al-Maqrizi, before 1442",
+  "lang": "ar",
+  "how": "Al-Maqrizi, who wrote in Arabic, lived in Cairo at the time.",
+  "text": "==وفي أخريات هذا الشهر: ظهر كوكب طوله نحو ثلاثة أرماح قليل النور يرى في أول الليل ويغيب نصف الليل== أقام ليالي واختفى.",
+  "en": "==In the last days of this month there appeared a star about three spears long, with little light. It was seen at the beginning of the night and set at midnight.== It stayed for some nights and vanished.",
+  "at": "Islamic world",
+  "print": "We read it in the text of a modern printed edition (vol. 5, p. 306).",
+  "url": "https://shamela.ws/book/6667",
+  "gap": 45,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "note": "The month is Jumada al-Akhira of the year 793, which ended about 3 June 1391.",
+  "rank": 5
+ },
+ {
+  "year": 1483,
+  "when": "Mar 8",
+  "title": "A comet noted by an Armenian scribe",
+  "who": "An Armenian scribe",
+  "work": "Note in a manuscript",
+  "short": "Armenian scribe, 1483",
+  "lang": "ru",
+  "at": "Armenia",
+  "gap": 0,
+  "how": "An Armenian scribe wrote a note in a manuscript. We could read only a Russian translation of it.",
+  "text": "…==Восьмого марта на восточной стороне появилась одна комета. Вечером она перевернулась на западную сторону==",
+  "en": "… ==On the eighth of March a comet appeared on the east side. In the evening it turned over to the west side.==",
+  "print": "We read it as V. S. Barsegian, G. M. Epremian and E. S. Parsamian quote it in Russian (2003).",
+  "url": "https://search.worldcat.org/search?q=%D5%80%D5%AB%D5%B7%D5%A1%D5%BF%D5%A1%D5%AF%D5%A1%D6%80%D5%A1%D5%B6%D5%B6%D5%A5%D6%80%20%D5%B0%D5%A1%D5%B5%D5%A5%D6%80%D5%A5%D5%B6%20%D5%B1%D5%A5%D5%BC%D5%A1%D5%A3%D6%80%D5%A5%D6%80%D5%AB",
+  "held": "We found no picture of the manuscript or of the Armenian edition. The link below opens a library search for the edition.",
+  "note": "The note is dated 932 in the Armenian calendar, which is November 1482 to November 1483.",
+  "rank": 1
+ },
+ {
+  "year": 1529,
+  "when": "Aug",
+  "title": "Long star seen again",
+  "image": "1529-neareast-sanudo",
+  "en": "==In the sky too a comet like a sword, 200 fathoms long, has been seen every night for some forty days.== The wise men of the Moors say that this shows that a great war must come in that country, and that the end of their law has come.",
+  "who": "A Jewish doctor, writing to Venice",
+  "work": "Letter of September 1529, in the Diaries of Marino Sanudo",
+  "short": "Letter from Alexandria, 1529",
+  "lang": "it",
+  "at": "Alexandria",
+  "how": "The writer sent this from Alexandria to Salamon dal Banco in Venice, and Sanudo copied the letter into his diary.",
+  "print": "The picture shows the edition of the diaries, vol. 52, printed in Venice in 1898.",
+  "note": "The letter speaks of signs seen in Jerusalem, so the comet may have been seen there. The Moors are the Muslims of the country.",
+  "w": 1000,
+  "h": 407,
+  "box": [
+   [
+    0.469,
+    0.046,
+    0.506,
+    0.192
+   ],
+   [
+    0.023,
+    0.197,
+    0.955,
+    0.167
+   ],
+   [
+    0.023,
+    0.337,
+    0.646,
+    0.169
+   ]
+  ],
+  "text": "verlo per gran signal. ==Anche in cielo è stà visto ogni nocte, come è quaranta dì di longo, una cometa come una spada, longa 200 braza==, et li savi di mori dicono questa cosa dimostra gran guerra che dia esser in quel paese, et che è venuta la fin de la sua leze.",
+  "url": "https://archive.org/details/idiariidimarinos52sanu/page/n113",
+  "rank": 3
+ },
+ {
+  "year": 1531,
+  "when": "Jul",
+  "title": "Halley's comet",
+  "who": "An unknown writer of Sebastia",
+  "work": "Chronicle of Sebastia",
+  "short": "Chronicle of Sebastia, 16th century",
+  "lang": "hy",
+  "how": "A writer at Sebastia (now Sivas, Turkey) kept this chronicle in Armenian.",
+  "text": "==Ի սոյն ամի ագեոր աստղ երևեցաւ յարևել[ք] յօգոստոսին==։",
+  "en": "==In this same year a star with a tail appeared in the east in August.==",
+  "at": "Sebastia (Sivas)",
+  "gap": 0,
+  "print": "We read it on the page of the edition by V. A. Hakobyan, Minor Chronicles (vol. 1, 1951, p. 170).",
+  "url": "https://archive.org/details/HakobyanManrZham01a",
+  "held": "We found no free picture of the manuscript, and the edition is too recent to show. The link below opens the whole book.",
+  "rank": 6
+ },
+ {
+  "year": 1532,
+  "when": "Sep 2",
+  "title": "Broom star at Dongjing",
+  "who": "An unknown writer of Sebastia",
+  "work": "Chronicle of Sebastia",
+  "short": "Chronicle of Sebastia, 16th century",
+  "lang": "hy",
+  "how": "A writer at Sebastia (now Sivas, Turkey) kept this chronicle in Armenian.",
+  "text": "==Ի թվին ՋՁԱ ագևոր աստղ երևեցաւ ի սեպտեմբերին==։",
+  "en": "==In the year 981 a star with a tail appeared in September.==",
+  "at": "Armenia",
+  "gap": 0,
+  "print": "We read it on the page of the edition by V. A. Hakobyan, Minor Chronicles (vol. 1, 1951, p. 170).",
+  "url": "https://archive.org/details/HakobyanManrZham01a",
+  "held": "We found no free picture of the manuscript, and the edition is too recent to show. The link below opens the whole book.",
+  "note": "The Armenian year 981 is 1532.",
+  "rank": 4
+ },
+ {
+  "year": 1533,
+  "when": "Jul 1",
+  "title": "Broom star at Wuche",
+  "who": "An unknown writer of Sebastia",
+  "work": "Chronicle of Sebastia",
+  "short": "Chronicle of Sebastia, 16th century",
+  "lang": "hy",
+  "how": "A writer at Sebastia (now Sivas, Turkey) kept this chronicle in Armenian.",
+  "text": "==Եւ կրկին ագևոր աստխ երևեցաւ ի սեպտեմբեր==։",
+  "en": "==And again a star with a tail appeared, in September.==",
+  "at": "Armenia",
+  "gap": 0,
+  "print": "We read it on the page of the edition by V. A. Hakobyan, Minor Chronicles (vol. 1, 1951, p. 170).",
+  "url": "https://archive.org/details/HakobyanManrZham01a",
+  "held": "We found no free picture of the manuscript, and the edition is too recent to show. The link below opens the whole book.",
+  "note": "The entry stands under the Armenian year 982, which is 1533.",
+  "rank": 5
+ },
+ {
+  "year": 1538,
+  "when": "Jan 9",
+  "title": "Broom star in the west",
+  "who": "An unknown writer of Sebastia",
+  "work": "Chronicle of Sebastia",
+  "short": "Chronicle of Sebastia, 16th century",
+  "lang": "hy",
+  "how": "A writer at Sebastia (now Sivas, Turkey) kept this chronicle in Armenian.",
+  "text": "==Ի սոյն ամի յունվար, ագևոր աստղ ելաւ հարաւ և յետև յարևմուտս==, մառախուղ եղաւ Ե օր…",
+  "en": "==In this same year, in January, a star with a tail rose in the south and then in the west.== There was fog for five days …",
+  "at": "Armenia",
+  "gap": 0,
+  "print": "We read it on the page of the edition by V. A. Hakobyan, Minor Chronicles (vol. 1, 1951, p. 170).",
+  "url": "https://archive.org/details/HakobyanManrZham01a",
+  "held": "We found no free picture of the manuscript, and the edition is too recent to show. The link below opens the whole book.",
+  "rank": 2
+ },
+ {
+  "year": 1539,
+  "when": "Apr 30",
+  "title": "Broom star at Xuanyuan",
+  "who": "An unknown writer of Sebastia",
+  "work": "Chronicle of Sebastia",
+  "short": "Chronicle of Sebastia, 16th century",
+  "lang": "hy",
+  "how": "A writer at Sebastia (now Sivas, Turkey) kept this chronicle in Armenian.",
+  "text": "==Դարձեալ ագևոր աստղ ելաւ ի մայիս ի կողմն հիւսիսոյ գլուխն յարևմուտք==։",
+  "en": "==Again a star with a tail rose, in May, in the north, with its head to the west.==",
+  "at": "Armenia",
+  "gap": 0,
+  "print": "We read it on the page of the edition by V. A. Hakobyan, Minor Chronicles (vol. 1, 1951, p. 171).",
+  "url": "https://archive.org/details/HakobyanManrZham01a",
+  "held": "We found no free picture of the manuscript, and the edition is too recent to show. The link below opens the whole book.",
+  "rank": 2
+ },
+ {
+  "year": 1564,
+  "when": "May-Jul",
+  "title": "A star smoked for three months",
+  "who": "Nahua scribes at Mexico City",
+  "work": "Anales de Juan Bautista",
+  "short": "Anales de Juan Bautista, 1560s",
+  "lang": "es",
+  "how": "Nahua craftsmen kept these annals in Nahuatl. The text here is the Spanish translation by Luis Reyes García.",
+  "text": "==y también entonces se vio una estrella que humeaba por la muerte del virrey. Durante tres meses humeó la estrella==, empezó en mayo, junio, julio, etc",
+  "en": "==And also then a star was seen that smoked because of the death of the viceroy. For three months the star smoked==; it began in May, June, July, etc.",
+  "at": "Nahua",
+  "gap": 0,
+  "url": "https://doi.org/10.1080/25729861.2026.2651573",
+  "print": "We read these words as Kelly McDonough quotes them in an article of 2026 (Tapuya, CC BY 4.0).",
+  "by": "McDonough 2026 (CC BY 4.0)",
+  "by_url": "https://doi.org/10.1080/25729861.2026.2651573",
+  "held": "We found no free picture of the manuscript. The link below opens the article.",
+  "note": "The viceroy Luis de Velasco died on 31 July 1564.",
+  "rank": 1
+ },
+ {
+  "year": 1570,
+  "when": "",
+  "title": "A comet in the west foretold by an astrologer",
+  "who": "Junabadi",
+  "work": "Tanbihat al-munajjimin",
+  "short": "Junabadi, about 1620",
+  "lang": "en",
+  "how": "Junabadi wrote this handbook for astrologers in Persian for Shah Abbas and copied older reports. The Persian text was not available to us.",
+  "text": "“==In that very year a comet appeared in the west==”",
+  "at": "Persia",
+  "gap": 50,
+  "print": "We read it in the English translation by E. S. Kennedy (1980), of which we quote a few words.",
+  "url": "https://doi.org/10.1111/j.1600-0498.1980.tb00373.x",
+  "held": "We found no free picture of a manuscript, and the translation is in copyright. The link below opens the article.",
+  "note": "The year is AH 978 (June 1570 to May 1571). Junabadi’s father had foretold a comet.",
+  "rank": 1
+ },
+ {
+  "year": 1576,
+  "when": "Mar",
+  "title": "A tailed star in Lent at Tokat",
+  "who": "Andreas of Tokat",
+  "work": "Chronicle",
+  "short": "Andreas of Tokat, about 1590",
+  "lang": "hy",
+  "how": "Andreas, a priest at Tokat, kept this chronicle in Armenian and lived there at the time.",
+  "text": "Ի թվին Ռ և ԻԵ ==աղուհացիցն, մարտի ամսոյն ագևոր աստղ երևեցաւ և Ի աւր կեցաւ, և ագին ընդ արևելս էր==։",
+  "en": "In the year 1025, ==in Lent, in the month of March, a star with a tail appeared. It stayed for 20 days, and its tail was toward the east.==",
+  "at": "Tokat",
+  "gap": 0,
+  "print": "We read it on the page of the edition by V. A. Hakobyan, Minor Chronicles (vol. 1, 1951, p. 159).",
+  "url": "https://archive.org/details/HakobyanManrZham01a",
+  "held": "We found no free picture of the manuscript, and the edition is too recent to show. The link below opens the whole book.",
+  "note": "The Armenian year 1025 is 1576.",
+  "rank": 1
+ },
+ {
+  "year": 1577,
+  "when": "Nov 1",
+  "title": "Great comet of 1577",
+  "image": "1577-neareast-meskhia",
+  "en": "==In the year 266 [1578] there appeared a star with a tail, such as no one living had seen before.== And the Qizilbash killed Shah Ismail II with poison, on the 23rd of the month of the feast of Giorgi (November).",
+  "who": "A family of Meskhia",
+  "work": "The Meskhian Chronicle",
+  "short": "Meskhian Chronicle, 16th century",
+  "lang": "fr",
+  "at": "Meskhia",
+  "how": "Members of a family in Meskhia, in south-western Georgia, wrote down the events of their time in Georgian.",
+  "print": "The picture shows the French translation by Marie-Félicité Brosset, printed in Paris in 1830.",
+  "note": "The year 266 belongs to the Georgian cycle of 532 years. Shah Ismail II died in November 1577, so the comet is that of 1577.",
+  "w": 1000,
+  "h": 218,
+  "box": [
+   [
+    0.052,
+    0.058,
+    0.935,
+    0.221
+   ],
+   [
+    0.011,
+    0.294,
+    0.759,
+    0.178
+   ]
+  ],
+  "text": "==L’an 266 (1578), il parut une étoile à queue, telle qu’on n’en avait point encore vu de mémoire d’homme==; et les QizilBach firent périr par le poison Chah Ismaël-Qaen II, le 23 du mois de la fête de Giorgi (novembre).",
+  "url": "https://archive.org/details/chroniquegorgie00unkngoog/page/n88",
+  "rank": 8
+ },
+ {
+  "year": 1577,
+  "when": "Nov 1",
+  "title": "Great comet of 1577",
+  "image": "1577-neareast-badauni",
+  "who": "Badauni",
+  "work": "Muntakhab al-tawarikh",
+  "short": "Badauni, 1590s",
+  "lang": "en",
+  "at": "India",
+  "gap": 18,
+  "how": "Badauni served at the court of the Mughal emperor Akbar and wrote this history in Persian.",
+  "print": "The picture shows the English translation by W. H. Lowe, printed in Calcutta in 1884 (vol. 2, p. 248).",
+  "note": "Shah Mansur was the finance minister of Akbar.",
+  "w": 1000,
+  "h": 169,
+  "box": [
+   [
+    0.047,
+    0.074,
+    0.937,
+    0.272
+   ],
+   [
+    0.015,
+    0.339,
+    0.206,
+    0.296
+   ]
+  ],
+  "text": "==And among the events of that year was the appearance of a comet in the west.== And, when Sháh Mançúr took to wearing a long tail to the back of his turban, they dubbed him ‘The Star with a tail’.",
+  "url": "https://archive.org/details/in.ernet.dli.2015.48887/page/n266",
+  "rank": 9
+ },
+ {
+  "year": 1577,
+  "when": "Nov 1",
+  "title": "Great comet of 1577",
+  "who": "An unknown writer of Sebastia",
+  "work": "Chronicle of Sebastia",
+  "short": "Chronicle of Sebastia, 16th century",
+  "lang": "hy",
+  "how": "A writer at Sebastia (now Sivas, Turkey) kept this chronicle in Armenian.",
+  "text": "==Ի թվին ՌԻԶ ագևոր աստղ ելաւ յարևմուտ, ծա[յ]րն յարևելք, մեծ և յերկտն== և բազում աւուրք երևէր յարևմտի ցժամանակն։",
+  "en": "==In the year 1026 a star with a tail rose in the west, with its end to the east, great and long==, and for many days it was seen in the west in its time.",
+  "at": "Armenia",
+  "gap": 0,
+  "print": "We read it on the page of the edition by V. A. Hakobyan, Minor Chronicles (vol. 1, 1951, p. 172).",
+  "url": "https://archive.org/details/HakobyanManrZham01a",
+  "held": "We found no free picture of the manuscript, and the edition is too recent to show. The link below opens the whole book.",
+  "note": "The Armenian year 1026 is 1577.",
+  "rank": 10
+ },
+ {
+  "year": 1593,
+  "when": "Jul 30",
+  "title": "Broom star at Dongjing",
+  "who": "Jalal, astrologer to Shah Abbas",
+  "work": "Tarikh-i Abbasi",
+  "short": "Jalal the astrologer, 1593",
+  "lang": "fa",
+  "at": "Qazvin",
+  "gap": 0,
+  "how": "Jalal al-Din Munajjim Yazdi, the court astrologer of Shah Abbas of Persia, tells what they advised.",
+  "text": "==و ستاره‌ای در این ایام پدید آمد که منتج تغییر و تبدیل پادشاه عصر بود== … رای این پیر غلام جلال منجم در علاج آن ستاره بر این قرار گرفت که ==شخصی را پادشاه می‌باید کرد و چون چند روزی پادشاه باشد او را باید کشت تا اثر آن ستاره ظاهر شده باشد==.",
+  "en": "==And in these days a star appeared that would bring about a change of the king of the age.== … The opinion of this old servant, Jalal the astrologer, on the remedy for that star came to this: ==someone must be made king, and when he has been king for a few days he must be killed, so that the effect of that star will have shown itself.==",
+  "print": "We read it on the page of a modern printed edition (p. 122).",
+  "url": "https://archive.org/details/TarikhEAbbasiYaRoznamaEMullaJalal-MullaJalaluddinMuhammadMunajjimYazdiFarsi",
+  "held": "We found no free picture of a manuscript, and the edition is too recent to show. The link below opens the whole book.",
+  "note": "The text goes on to say that Yusufi was made king on Thursday, 7 Dhu al-Qa‘da (5 August 1593).",
+  "rank": 4
+ },
+ {
+  "year": 1596,
+  "when": "",
+  "title": "Comet foretold drought and dearth",
+  "who": "Abu’l Fazl",
+  "work": "Akbarnama",
+  "short": "Abu’l Fazl, about 1600",
+  "lang": "en",
+  "at": "India",
+  "gap": 4,
+  "how": "Abu’l Fazl, a minister of the Mughal emperor Akbar, wrote this history in Persian.",
+  "text": "==In the beginning of the year a comet … appeared, and astrologers predicted that there would be dryness and== …",
+  "print": "We read it in the English translation by Henry Beveridge (vol. 3, p. 1064), of which we quote a few words.",
+  "url": "https://archive.org/details/in.ernet.dli.2015.189291/page/n1103",
+  "held": "The translation was printed in 1939 and may be in copyright. The link below opens the page.",
+  "note": "The year is the 41st of Akbar’s reign, which began in March 1596.",
+  "rank": 1
+ },
+ {
+  "year": 1596,
+  "when": "Aug 5",
+  "title": "Broom star in the northwest",
+  "image": "1596-neareast-sulayman",
+  "en": "“Light in the Darkness, on the Meaning of Stars with Locks of Hair”, by Sulayman the astronomer. It is a treatise that begins “O you who brought forth, among your wonders”, and so on. He says that ==on the night of Wednesday, the first of Dhu al-Qa‘da of the year 1004, the star with the lock of hair appeared at 19 degrees of Taurus.== On the night of Wednesday the 15th ==another star appeared, like the first and of the same shape, except that its lock was shorter.== That was to the south of the direction of Mecca. There was much talk, and he said that these were only signs that pointed to wars between the unbelievers and the sultan Mehmed Khan, and so he wrote.",
+  "who": "Sulayman, astronomer at Istanbul",
+  "work": "Tanwir al-ghayahib, in the book list of Katib Chelebi",
+  "short": "Sulayman of Istanbul, 1596",
+  "lang": "ar",
+  "at": "Istanbul",
+  "how": "Sulayman’s own treatise is quoted here by Katib Chelebi (Hajji Khalifa), in a great list of books that was finished before 1657.",
+  "print": "The picture shows the Arabic text printed by Gustav Flügel in Leipzig in 1837 (vol. 2, p. 455).",
+  "note": "The night is that of 26 June 1596. The degree is written with letters, and one dot is missing in this printing. Flügel reads 11 in the Latin translation.",
+  "w": 1000,
+  "h": 368,
+  "box": [
+   [
+    0.014,
+    0.193,
+    0.301,
+    0.122
+   ],
+   [
+    0.214,
+    0.357,
+    0.772,
+    0.122
+   ],
+   [
+    0.105,
+    0.519,
+    0.606,
+    0.122
+   ]
+  ],
+  "text": "تنوير الغياهب باحكام ذوات الذوآئب لسليمان الفلكى رسالة اولها يا من ابرز من مبتدعاته الخ ذكر انّ ==ليلة الاربعآء اول ذى القعدة سنة اربع والف قد اتّفق فيها ظهور كوكب الذوّابة فى يط من الثور== ولمّا كانت ليلة الاربعآء الخامس عشر منه ==ظهر نجم آخر مثل الاول وعلى شكله الا انّ ذوّابته اقصر== وذلك فى جنوب القبلة ثمّ وثم فكثرت الاقوال وقال وانّما هى آثار دالّة على حروب بين الكفرة والسلطان محمد خان فكتب",
+  "url": "https://archive.org/details/lexiconbibliogr08elgoog/page/n472",
+  "rank": 5
+ },
+ {
+  "year": 1607,
+  "when": "Sep 21",
+  "title": "Halley's comet",
+  "image": "1607-neareast-torquemada",
+  "en": "==And at present, as I write this on the third day of the month of October of the year 1607, there is another [comet] in the sky. It has been appearing for ten or twelve days. Its tail points toward those same parts, and it keeps climbing toward this city of Mexico==, where we are.",
+  "who": "Juan de Torquemada",
+  "work": "Monarquía indiana",
+  "short": "Torquemada, Mexico City, 3 October 1607",
+  "lang": "es",
+  "at": "Mexico City",
+  "how": "Torquemada, a Franciscan friar at Mexico City, broke off a history of the Mexica to note what was in the sky that day.",
+  "print": "The picture shows the printing of Madrid, 1723 (vol. 1, book 2, end of chapter 5).",
+  "note": "The passage before it tells of an older comet that pointed toward the enemies of the Mexica in a war.",
+  "w": 1000,
+  "h": 516,
+  "box": [
+   [
+    0.025,
+    0.035,
+    0.948,
+    0.136
+   ],
+   [
+    0.025,
+    0.148,
+    0.945,
+    0.125
+   ],
+   [
+    0.025,
+    0.257,
+    0.949,
+    0.131
+   ],
+   [
+    0.023,
+    0.375,
+    0.951,
+    0.134
+   ],
+   [
+    0.024,
+    0.492,
+    0.952,
+    0.131
+   ],
+   [
+    0.024,
+    0.607,
+    0.95,
+    0.129
+   ],
+   [
+    0.024,
+    0.717,
+    0.569,
+    0.128
+   ]
+  ],
+  "text": "==Y al preſente, que eſto eſcrivo, que es à tres dias del Mes de Octubre, de mil ſeiſcientos y ſiete Años, ai otra en el Cielo, que ha diez, ò doce dias, que aparece; la qual, coléa àcia aquellas miſmas partes, y ſe viene ſubiendo àcia eſta Ciudad de Mexico==, donde noſotros, eſtamos,",
+  "url": "https://archive.org/details/primeratercerapa01torq/page/n130",
+  "rank": 6
+ },
+ {
+  "year": 1618,
+  "when": "Aug 25",
+  "title": "Comet 1618 I",
+  "who": "Khachatur of Kaffa",
+  "work": "Chronicle",
+  "short": "Khachatur of Kaffa, 1618",
+  "lang": "hy",
+  "how": "Khachatur kept this chronicle in Armenian at Kaffa in the Crimea in these years.",
+  "text": "Սեկտենբերի ամսոյն, լուսնի Բ շարժ ելաւ։ ==Եւ ետ այնորիկ ագևոր աստղն ծնաւ։== Հոգտենբերի թուր ծնաւ։ Դեկտենբերի դարձեալ ագևոր աստղըն ծնաւ։",
+  "en": "In the month of September, on the second day of the Moon, there was an earthquake. ==And after that the star with the tail was born.== In October a sword was born. In December the star with the tail was born again.",
+  "at": "Kaffa, Crimea",
+  "gap": 0,
+  "print": "We read it on the page of the edition by V. A. Hakobyan, Minor Chronicles (vol. 1, 1951, p. 209).",
+  "url": "https://archive.org/details/HakobyanManrZham01a",
+  "held": "We found no free picture of the manuscript, and the edition is too recent to show. The link below opens the whole book.",
+  "note": "The dates are by the old calendar, ten days behind ours.",
+  "rank": 5
+ },
+ {
+  "year": 1618,
+  "when": "Nov 10",
+  "title": "White vapor in the east",
+  "image": "1618-neareast-figueroa-first",
+  "print": "The picture shows the English translation in Samuel Purchas, Purchas his Pilgrimes (1625), in the reprint of 1905 (vol. 9, p. 195).",
+  "who": "García de Silva y Figueroa",
+  "work": "Letter from Isfahan, 1619",
+  "short": "Silva y Figueroa, Isfahan, 1619",
+  "lang": "en",
+  "at": "Isfahan",
+  "how": "The Spanish ambassador to Persia described both comets of 1618 in a letter from Isfahan.",
+  "w": 1000,
+  "h": 399,
+  "box": [
+   [
+    0.931,
+    0.122,
+    0.054,
+    0.105
+   ],
+   [
+    0.036,
+    0.222,
+    0.95,
+    0.106
+   ],
+   [
+    0.036,
+    0.323,
+    0.948,
+    0.117
+   ],
+   [
+    0.038,
+    0.427,
+    0.45,
+    0.091
+   ]
+  ],
+  "text": "The conclusion of these my letters shall be the relation of two Comets, which during this time wee beheld, ==the one, on the tenth of November, began to shine two houres before Sunne-rising; whose appearing was observed betweene East and South.== The colour was like to the fume which ariseth from the flame of the finest Gunpowder. The head of it seemed to me to be in Scorpio: the bignesse, as much as would containe a sixt part of the Zodiake: the forme (as some imagined) like a Cimiter;",
+  "url": "https://archive.org/details/hakluytusposthum09purc/page/n226",
+  "rank": 6
+ },
+ {
+  "year": 1618,
+  "when": "Nov 10",
+  "title": "White vapor in the east",
+  "who": "Khachatur of Kaffa",
+  "work": "Chronicle",
+  "short": "Khachatur of Kaffa, 1618",
+  "lang": "hy",
+  "how": "Khachatur kept this chronicle in Armenian at Kaffa in the Crimea in these years.",
+  "text": "Սեկտենբերի ամսոյն, լուսնի Բ շարժ ելաւ։ Եւ ետ այնորիկ ագևոր աստղն ծնաւ։ ==Հոգտենբերի թուր ծնաւ։== Դեկտենբերի դարձեալ ագևոր աստղըն ծնաւ։",
+  "en": "In the month of September, on the second day of the Moon, there was an earthquake. And after that the star with the tail was born. ==In October a sword was born.== In December the star with the tail was born again.",
+  "at": "Kaffa, Crimea",
+  "gap": 0,
+  "print": "We read it on the page of the edition by V. A. Hakobyan, Minor Chronicles (vol. 1, 1951, p. 209).",
+  "url": "https://archive.org/details/HakobyanManrZham01a",
+  "held": "We found no free picture of the manuscript, and the edition is too recent to show. The link below opens the whole book.",
+  "note": "The old October ended on 10 November by our calendar. The sword may be the bright vapor of that month.",
+  "rank": 7
+ },
+ {
+  "year": 1618,
+  "when": "Nov 16",
+  "title": "Great comet of 1618",
+  "image": "1618-neareast-figueroa-second",
+  "print": "The picture shows the English translation in Samuel Purchas, Purchas his Pilgrimes (1625), in the reprint of 1905 (vol. 9, p. 196).",
+  "note": "The first comet appeared on 10 November, so this one was seen from 22 or 23 November.",
+  "who": "García de Silva y Figueroa",
+  "work": "Letter from Isfahan, 1619",
+  "short": "Silva y Figueroa, Isfahan, 1619",
+  "lang": "en",
+  "at": "Isfahan",
+  "how": "The Spanish ambassador to Persia described both comets of 1618 in a letter from Isfahan.",
+  "w": 1000,
+  "h": 315,
+  "box": [
+   [
+    0.049,
+    0.035,
+    0.94,
+    0.133
+   ],
+   [
+    0.011,
+    0.168,
+    0.977,
+    0.133
+   ],
+   [
+    0.011,
+    0.307,
+    0.977,
+    0.133
+   ],
+   [
+    0.011,
+    0.44,
+    0.909,
+    0.133
+   ]
+  ],
+  "text": "==Twelve or thirteene daies after the rising of this Comet, another appeared with hayrie rayes, of an ordinarie fashion, coloured like the Planet Venus, and much about that bignesse, or a little bigger. It arose directly East.== And though at first it were farre lesse then the former, yet increasing daily more and more, it grew almost as big as the other.",
+  "url": "https://archive.org/details/hakluytusposthum09purc/page/n227",
+  "rank": 11
+ },
+ {
+  "year": 1618,
+  "when": "Nov 16",
+  "title": "Great comet of 1618",
+  "image": "1618-neareast-paez",
+  "en": "==At this time two comets appeared, one on 9 November and the other on the 25th, of 1618. They had the form of a sword and lasted many days.== The pagans outside his realm, when they saw these smoke-colored comets, said that it was a sign that the emperor Seltan Sagad would defeat them.",
+  "who": "The chronicle of the emperor Susenyos",
+  "work": "In Pedro Páez, Historia de Ethiopia",
+  "short": "Chronicle of Susenyos, in Páez, before 1622",
+  "lang": "pt",
+  "at": "Ethiopia",
+  "how": "Páez, a Spanish missionary at the court, put pages of the Ethiopian royal chronicle into Portuguese in his history.",
+  "print": "The picture shows the first printed edition, by Camillo Beccari (Rome, 1906), p. 372.",
+  "note": "Seltan Sagad is the throne name of the emperor Susenyos.",
+  "w": 1000,
+  "h": 226,
+  "box": [
+   [
+    0.053,
+    0.051,
+    0.879,
+    0.19
+   ],
+   [
+    0.013,
+    0.228,
+    0.918,
+    0.19
+   ],
+   [
+    0.013,
+    0.405,
+    0.297,
+    0.19
+   ]
+  ],
+  "text": "==Em este tempo apareceram dous cometas, hum aos nove de novembro e outro a 25 de 1618, que tinham figura de espada e duraram muytos dias== e os gentios de fora de seu reyno, vendo estes cometas de cor de fumo, diseram que era sinal que os avia de vencer o emperador Seltân Çaguêd.",
+  "url": "https://archive.org/details/rerumaethiopica01beccgoog/page/n394",
+  "rank": 12
+ },
+ {
+  "year": 1618,
+  "when": "Nov 16",
+  "title": "Great comet of 1618",
+  "who": "Khachatur of Kaffa",
+  "work": "Chronicle",
+  "short": "Khachatur of Kaffa, 1618",
+  "lang": "hy",
+  "how": "Khachatur kept this chronicle in Armenian at Kaffa in the Crimea in these years.",
+  "text": "Սեկտենբերի ամսոյն, լուսնի Բ շարժ ելաւ։ Եւ ետ այնորիկ ագևոր աստղն ծնաւ։ Հոգտենբերի թուր ծնաւ։ ==Դեկտենբերի դարձեալ ագևոր աստղըն ծնաւ։==",
+  "en": "In the month of September, on the second day of the Moon, there was an earthquake. And after that the star with the tail was born. In October a sword was born. ==In December the star with the tail was born again.==",
+  "at": "Armenia",
+  "gap": 0,
+  "print": "We read it on the page of the edition by V. A. Hakobyan, Minor Chronicles (vol. 1, 1951, p. 209).",
+  "url": "https://archive.org/details/HakobyanManrZham01a",
+  "held": "We found no free picture of the manuscript, and the edition is too recent to show. The link below opens the whole book.",
+  "note": "The old December began on 11 December by our calendar.",
+  "rank": 13
+ },
+ {
+  "year": 1618,
+  "when": "Nov 16",
+  "title": "Great comet of 1618",
+  "who": "Nahua annalists",
+  "work": "Anales mexicanos",
+  "short": "Anales mexicanos, 17th century",
+  "lang": "es",
+  "how": "Nahua writers kept these annals. The words are quoted in Spanish.",
+  "text": "==la vista de los cometas era de admiración y pasmo en España== y no de los indios antiguos de esta América",
+  "en": "==the sight of comets was one of admiration and astonishment in Spain==, but this was not the case for the ancient Indians of America",
+  "at": "Nahua",
+  "gap": 0,
+  "url": "https://doi.org/10.1080/25729861.2026.2651573",
+  "print": "We read these words as Kelly McDonough quotes them in an article of 2026 (Tapuya, CC BY 4.0).",
+  "by": "McDonough 2026 (CC BY 4.0)",
+  "by_url": "https://doi.org/10.1080/25729861.2026.2651573",
+  "held": "We found no free picture of the manuscript. The link below opens the article.",
+  "note": "The annals report two comets in the sky of November.",
+  "rank": 14
+ },
+ {
+  "year": 1618,
+  "when": "Sep",
+  "title": "Whirlwind sign beside Matlalcueye",
+  "who": "Juan Buenaventura Zapata y Mendoza",
+  "work": "Annals of Tlaxcala",
+  "short": "Zapata y Mendoza, before 1689",
+  "lang": "nah",
+  "how": "Zapata y Mendoza, a Nahua nobleman of Tlaxcala, wrote these annals in Nahuatl from older notes.",
+  "text": "==yuhqui in ecamalacotl==",
+  "en": "==like a whirlwind==",
+  "at": "Nahua",
+  "gap": 60,
+  "url": "https://doi.org/10.1080/25729861.2026.2651573",
+  "print": "We read these words as Kelly McDonough quotes them in an article of 2026 (Tapuya, CC BY 4.0).",
+  "by": "McDonough 2026 (CC BY 4.0)",
+  "by_url": "https://doi.org/10.1080/25729861.2026.2651573",
+  "held": "We found no free picture of the manuscript. The link below opens the article.",
+  "note": "Only these words are quoted. The sign stood beside the mountain Matlalcueye for all of September.",
+  "rank": 1
+ },
+ {
+  "year": 1652,
+  "when": "Dec 14",
+  "title": "Comet in Orion",
+  "image": "1652-neareast-guijo",
+  "en": "Comet. ==On that Monday, early in the night, a comet was seen in the sky toward the east, with its ends to the north. It continued until 7 January.==",
+  "who": "Gregorio Martín de Guijo",
+  "work": "Diary",
+  "short": "Guijo, Mexico City, 1652",
+  "lang": "es",
+  "at": "Mexico City",
+  "how": "Guijo, a priest at Mexico City, noted the events of the town day by day.",
+  "print": "The picture shows the edition in Documentos para la historia de Méjico, vol. 1 (Mexico City, 1853).",
+  "w": 1000,
+  "h": 233,
+  "box": [
+   [
+    0.221,
+    0.054,
+    0.769,
+    0.202
+   ],
+   [
+    0.012,
+    0.281,
+    0.953,
+    0.196
+   ],
+   [
+    0.011,
+    0.51,
+    0.956,
+    0.213
+   ],
+   [
+    0.012,
+    0.798,
+    0.121,
+    0.148
+   ]
+  ],
+  "text": "Cometa.—==Dicho dia lunes á prima noche se vió un cometa en el cielo á la parte del Oriente y los extremos al Norte, y se continuó hasta 7 de enero.==",
+  "url": "https://archive.org/details/documentos-para-la-historia-de-mejico-i/page/n242",
+  "rank": 4
+ },
+ {
+  "year": 1652,
+  "when": "Dec 14",
+  "title": "Comet in Orion",
+  "who": "Abdallah al-San‘ani",
+  "work": "Tarikh al-Yaman",
+  "short": "Al-San‘ani, before 1735",
+  "lang": "ar",
+  "how": "Written in Arabic at San‘a in Yemen from the notes of older writers.",
+  "text": "==وفيها ظهر نيزك في المشرق غير مستطيل==.",
+  "en": "==In this year a comet appeared in the east. It was not elongated.==",
+  "at": "San'a",
+  "print": "We read it in the text of a modern printed edition (p. 131).",
+  "url": "https://github.com/OpenITI/1150AH/tree/master/data/1147CabdAllahSancani",
+  "gap": 80,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the collection that holds the text.",
+  "note": "The year is AH 1063, which began on 2 December 1652.",
+  "rank": 5
+ },
+ {
+  "year": 1664,
+  "when": "Nov 17",
+  "title": "Great comet of 1664",
+  "image": "1664-neareast-goa",
+  "who": "An English merchant at Goa",
+  "work": "Letter, December 1664",
+  "short": "English merchant, Goa, 1664",
+  "at": "Goa",
+  "how": "The writer was at Goa when the comet appeared.",
+  "note": "Sevagy is Shivaji, the Maratha ruler, whose army was near.",
+  "lang": "en",
+  "print": "The picture shows the edition by William Foster, The English Factories in India, 1661-64, printed at Oxford in 1923 (p. 351).",
+  "w": 1000,
+  "h": 178,
+  "box": [
+   [
+    0.42,
+    0.048,
+    0.568,
+    0.179
+   ],
+   [
+    0.011,
+    0.231,
+    0.977,
+    0.188
+   ],
+   [
+    0.011,
+    0.418,
+    0.978,
+    0.21
+   ],
+   [
+    0.011,
+    0.603,
+    0.451,
+    0.182
+   ]
+  ],
+  "text": "his nearer approach. . . . ==The blazing starre that hath appeared here these 17 dayes doth as much trouble the minds of some, to know what it should portend, as Sevagy doth them of others, to know what shall be their end==; but all must await Gods time for satisfaction.",
+  "url": "https://archive.org/details/dli.csl.6587/page/n357",
+  "rank": 8
+ },
+ {
+  "year": 1664,
+  "when": "Nov 17",
+  "title": "Great comet of 1664",
+  "image": "1664-neareast-madras",
+  "who": "Edward Winter",
+  "work": "Letter, January 1665",
+  "short": "Winter, Madras, 1665",
+  "at": "Madras",
+  "how": "Winter was the head of the English trading post at Madras.",
+  "note": "4 December in the English calendar of the time is 14 December in ours.",
+  "lang": "en",
+  "print": "The picture shows the edition by William Foster, The English Factories in India, 1661-64, printed at Oxford in 1923 (p. 387).",
+  "w": 1000,
+  "h": 151,
+  "box": [
+   [
+    0.539,
+    0.063,
+    0.451,
+    0.22
+   ],
+   [
+    0.012,
+    0.279,
+    0.977,
+    0.224
+   ],
+   [
+    0.011,
+    0.496,
+    0.976,
+    0.248
+   ],
+   [
+    0.01,
+    0.701,
+    0.23,
+    0.236
+   ]
+  ],
+  "text": "for a heathenish sandhill. . . . ==On the 4 day of December here appeared a blazeing starr. The streame which came from it appeared to bee above two yards in length; and [it] hath continued these 37 nights.== God alone knowes the event thereof.",
+  "url": "https://archive.org/details/dli.csl.6587/page/n393",
+  "rank": 9
+ },
+ {
+  "year": 1664,
+  "when": "Nov 17",
+  "title": "Great comet of 1664",
+  "image": "1664-neareast-josselyn",
+  "who": "John Josselyn",
+  "work": "An Account of Two Voyages to New-England",
+  "short": "Josselyn, New England, 1674",
+  "lang": "en",
+  "at": "Boston",
+  "gap": 10,
+  "how": "Josselyn lived in New England at this time. This page quotes the title of a pamphlet on the comet by Samuel Danforth, printed at Cambridge, Massachusetts.",
+  "print": "The picture shows the first edition, printed in London in 1674.",
+  "note": "The year then began in March, so the ninth month is November and the twelfth is February.",
+  "w": 1000,
+  "h": 527,
+  "box": [
+   [
+    0.727,
+    0.264,
+    0.262,
+    0.127
+   ],
+   [
+    0.012,
+    0.379,
+    0.977,
+    0.127
+   ],
+   [
+    0.012,
+    0.494,
+    0.977,
+    0.127
+   ],
+   [
+    0.012,
+    0.609,
+    0.977,
+    0.127
+   ],
+   [
+    0.012,
+    0.725,
+    0.599,
+    0.127
+   ]
+  ],
+  "text": "A friend of mine shewed me a small Treatise written and printed in the Massachusets-Bay by B. D. Intituled ==An Astronomical description of the late Comet, or BlazingStar, as it appeared in New England in the Ninth, Tenth, Eleventh, and the beginning of the Twelfth moneth, 1664.== printed at Cambridge by Samuel Green 1665.",
+  "url": "https://archive.org/details/accounttwovoyag00Joss/page/n69",
+  "rank": 10
+ },
+ {
+  "year": 1664,
+  "when": "Nov 17",
+  "title": "Great comet of 1664",
+  "image": "1664-neareast-cape",
+  "who": "The Dutch post at the Cape",
+  "work": "Journal of the Cape of Good Hope",
+  "short": "Cape journal, 15 December 1664",
+  "lang": "en",
+  "at": "Cape of Good Hope",
+  "how": "The clerks of the Dutch East India Company wrote this official journal day by day.",
+  "print": "The picture shows the English summary of the Dutch journal by H. C. V. Leibbrandt, printed in Cape Town in 1901.",
+  "w": 1000,
+  "h": 191,
+  "box": [
+   [
+    0.211,
+    0.233,
+    0.777,
+    0.187
+   ],
+   [
+    0.533,
+    0.595,
+    0.456,
+    0.173
+   ],
+   [
+    0.012,
+    0.785,
+    0.799,
+    0.169
+   ]
+  ],
+  "text": "December 15th.—About midnight the sky was cloudy and overcast, and ==a star with a darkish ray or tail was seen by us all==, and which, it was said, showed itself about 3 o’clock in the morning much brighter and clearer. ==The said star had risen in the East, and its tail was turned right towards the North.==",
+  "url": "https://archive.org/details/precisofarchives00cape_6/page/n138",
+  "rank": 11
+ },
+ {
+  "year": 1664,
+  "when": "Nov 17",
+  "title": "Great comet of 1664",
+  "who": "Abdallah al-San‘ani",
+  "work": "Tarikh al-Yaman",
+  "short": "Al-San‘ani, before 1735",
+  "lang": "ar",
+  "how": "Written in Arabic at San‘a in Yemen from the notes of older writers.",
+  "text": "==وفي أول جمادى الأولى ظهر نجم في المشرق له ذنب طويل ونور مستطيل في مقدار سبعة أذرع ثم انتقل إلى وسط السماء واعوج كالقوس ثم عاد إلى الإستقامة== وإبتدأ ظهوره في برج الثور وقت السحر ثم انتقل إلى المغرب ثم عاد إلى المشرق وقبل الفجر ==ثم بعد نحو شهرين إضمحل== وهو من النيازك.",
+  "en": "==At the beginning of Jumada al-Ula a star appeared in the east with a long tail and a stretched light about seven cubits long. Then it moved to the middle of the sky and bent like a bow, and then it became straight again.== It first appeared in the sign of Taurus before dawn. Then it moved to the west, and then back to the east before dawn. ==After about two months it faded away.== It was a comet.",
+  "at": "San'a",
+  "print": "We read it in the text of a modern printed edition (p. 195).",
+  "url": "https://github.com/OpenITI/1150AH/tree/master/data/1147CabdAllahSancani",
+  "gap": 70,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the collection that holds the text.",
+  "note": "The month is about 20 November to 19 December 1664.",
+  "rank": 12
+ },
+ {
+  "year": 1664,
+  "when": "Nov 17",
+  "title": "Great comet of 1664",
+  "who": "An Armenian chronicler",
+  "work": "Minor chronicle",
+  "short": "Armenian chronicle, 17th century",
+  "lang": "hy",
+  "how": "Written in Armenian by a chronicler of the time.",
+  "text": "==գիսաւոր աստղ մի երևեցաւ յերկինս աշնանմտէն մինչև ի զատիկն==.",
+  "en": "==A star with hair appeared in the sky from the beginning of autumn until Easter.==",
+  "at": "Armenia",
+  "gap": 0,
+  "print": "We read it on the page of the edition by V. A. Hakobyan, Minor Chronicles (vol. 1, 1951, p. 243).",
+  "url": "https://archive.org/details/HakobyanManrZham01b",
+  "held": "We found no free picture of the manuscript, and the edition is too recent to show. The link below opens the whole book.",
+  "note": "The entry is dated 1112 in the Armenian calendar, which the editor gives as 1663.",
+  "rank": 13
+ },
+ {
+  "year": 1668,
+  "when": "Mar 5",
+  "title": "Comet of 1668",
+  "image": "1668-neareast-hull",
+  "who": "John Hull",
+  "work": "Diary",
+  "short": "Hull, Boston, 1668",
+  "lang": "en",
+  "at": "Boston",
+  "how": "Hull was the mint-master at Boston and lived there when the comet appeared.",
+  "print": "The picture shows the edition by the American Antiquarian Society, printed at Boston in 1857.",
+  "note": "The twelfth month was February. The date is in the old calendar; it is 28 February 1668 in ours.",
+  "w": 1000,
+  "h": 115,
+  "box": [
+   [
+    0.288,
+    0.095,
+    0.701,
+    0.359
+   ],
+   [
+    0.011,
+    0.572,
+    0.979,
+    0.332
+   ]
+  ],
+  "text": "18th of 12th. ==A comet was seen in the south-west, much like a bundle of twigs or a rod: no star discerned with it.==",
+  "url": "https://archive.org/details/diariesofjohnhul00hull/page/n130",
+  "rank": 3
+ },
+ {
+  "year": 1668,
+  "when": "Mar 5",
+  "title": "Comet of 1668",
+  "image": "1668-neareast-timbuktu",
+  "en": "While Nasir was pasha, in the venerated month of Ramadan, on the evening of Tuesday the 22nd of that month in the year 1078 (6 March 1668), ==a comet was seen to appear in the sky on the western side. It was visible from sunset until nightfall.== It lasted until the 15th of the month of Shawwal (29 March 1668).",
+  "lang": "fr",
+  "at": "West Africa",
+  "print": "The picture shows the French translation by Octave Houdas, printed in Paris in 1901 (p. 256).",
+  "who": "A historian of Timbuktu",
+  "work": "Tadhkirat al-nisyan (Biographies of the pashas of the Sudan)",
+  "short": "Tadhkirat al-nisyan, about 1751",
+  "gap": 83,
+  "how": "The writer, a scholar of Timbuktu whose name is not given, used older records of the town.",
+  "w": 1000,
+  "h": 382,
+  "box": [
+   [
+    0.265,
+    0.433,
+    0.724,
+    0.128
+   ],
+   [
+    0.013,
+    0.571,
+    0.972,
+    0.102
+   ],
+   [
+    0.013,
+    0.705,
+    0.367,
+    0.104
+   ]
+  ],
+  "text": "Pendant le pachalik de Nâṣir dont il est ici question, au mois vénéré de ramaḍan, le mardi soir, 22 de ce mois de l’année ci-dessus indiquée, c’est-à-dire de l’année 1078 (6 mars 1668), ==on vit paraître dans le ciel du côté de l’ouest une comète; elle était visible du coucher du soleil jusqu’à la tombée de la nuit.== Elle dura jusqu’au 15 du mois de chaouâl (29 mars 1668).",
+  "url": "https://archive.org/details/in.ernet.dli.2015.340470/page/n278",
+  "rank": 4
+ },
+ {
+  "year": 1668,
+  "when": "Mar 5",
+  "title": "Comet of 1668",
+  "image": "1668-neareast-maqdisi",
+  "en": "It was the night of Monday, the 21st of Ramadan the exalted, ==when the star with a lock, which is called the tailed star, appeared.== It came out in the 27th degree of the sign of Aquarius, the house of Saturn, ==and that was in the west==, alongside the figure of Scorpius. Then it faded, went away and was hidden. ==It stayed for about twenty days, and there was much talk among the people.==",
+  "url": "https://archive.org/details/AAskZad-1154524",
+  "who": "Abdallah al-Maqdisi",
+  "work": "Tuhfat al-albab",
+  "short": "Al-Maqdisi, 1668",
+  "lang": "ar",
+  "at": "Islamic world",
+  "how": "Al-Maqdisi, a scholar of religious law, wrote this treatise on tailed stars in the year of the comet, because people argued over it.",
+  "print": "The picture shows an old handwritten copy in the National Library of Egypt in Cairo (Miqat 178), from a black and white film.",
+  "note": "The night is that of 4 to 5 March 1668. By our calculation the head stood in Pisces, so the sign is one too early.",
+  "w": 1000,
+  "h": 333,
+  "box": [
+   [
+    0.049,
+    0.054,
+    0.09,
+    0.187
+   ],
+   [
+    0.381,
+    0.218,
+    0.586,
+    0.203
+   ],
+   [
+    0.03,
+    0.407,
+    0.316,
+    0.203
+   ],
+   [
+    0.052,
+    0.57,
+    0.095,
+    0.22
+   ],
+   [
+    0.284,
+    0.743,
+    0.683,
+    0.203
+   ]
+  ],
+  "text": "كانت ليلة الاثنين حادي عشرين رمضان المعظم قدره ==اتفق فيها كوكب الذوابه المسمى بنجم الذنب== وكان ظهوره في الدرجه السابعة والعشرين من برج الدلو بيت زحل ==وذلك في جهة المغرب== على موازات صورة العقرب ثم اضمحل وذهب واختفى ==فمكث نحو العشرين يوما فكثرت بين الناس الاقوال==",
+  "rank": 5
+ },
+ {
+  "year": 1668,
+  "when": "Mar 5",
+  "title": "Comet of 1668",
+  "who": "Al-‘Isami",
+  "work": "Simt al-nujum",
+  "short": "Al-‘Isami of Mecca, before 1699",
+  "lang": "ar",
+  "how": "Al-‘Isami, a scholar of Mecca, wrote this history in Arabic and lived there at the time.",
+  "text": "==ظهر عمود من نور نحو الغرب مهيل طويل وغلظه كطوله غلظ أعظم النخيل وحصل به خوف ورعب للمسلمين== … وظهر في الليلة الثانية والثالثة لكنه في الطول أكثر بحيث إنه امتد إلى ثلث السماء ثم إنه صار يضعف نوره.",
+  "en": "==A pillar of light appeared toward the west, terrible and long, and as thick as the greatest of palm trees. It brought fear and dread to the Muslims.== … It appeared on the second and the third night too, but it was longer, so that it reached across a third of the sky. Then its light grew weak.",
+  "at": "Mecca",
+  "print": "We read it in the text of a modern printed edition (vol. 4, p. 502).",
+  "url": "https://shamela.ws/book/6617",
+  "gap": 0,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "note": "The night is that of 23 Ramadan AH 1078, about 6 March 1668.",
+  "rank": 6
+ },
+ {
+  "year": 1677,
+  "when": "Apr 27",
+  "title": "Comet of 1677",
+  "who": "Abdallah al-San‘ani",
+  "work": "Tarikh al-Yaman",
+  "short": "Al-San‘ani, before 1735",
+  "lang": "ar",
+  "how": "Written in Arabic at San‘a in Yemen from the notes of older writers.",
+  "text": "==ظهر وقت السحر نجم له شعاع من قدامه قدر نصف ذراع من مجر الثريا ومكان طلوعها بقى كذلك قدر ثلاث أيام ثم اضمحل==.",
+  "en": "==Before dawn there appeared a star with a ray in front of it, about half a cubit long, on the path of the Pleiades and at the place where they rise. It stayed like that for about three days and then faded away.==",
+  "at": "San'a",
+  "print": "We read it in the text of a modern printed edition (p. 350).",
+  "url": "https://github.com/OpenITI/1150AH/tree/master/data/1147CabdAllahSancani",
+  "gap": 58,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the collection that holds the text.",
+  "rank": 3
+ },
+ {
+  "year": 1680,
+  "when": "Nov",
+  "title": "Great comet of 1680 (Kirch)",
+  "image": "1680-neareast-sabhasad",
+  "who": "Krishnaji Anant Sabhasad",
+  "work": "Life of Shivaji",
+  "short": "Sabhasad, about 1697",
+  "lang": "en",
+  "at": "Maharashtra",
+  "gap": 17,
+  "how": "Sabhasad had served Shivaji and wrote his life in Marathi for Shivaji’s son.",
+  "print": "The picture shows the English translation by Surendranath Sen, printed at Calcutta in 1920.",
+  "note": "Shivaji died in April 1680, some months before the comet. The writer puts the signs together at his death.",
+  "w": 1000,
+  "h": 281,
+  "box": [
+   [
+    0.282,
+    0.23,
+    0.616,
+    0.171
+   ]
+  ],
+  "text": "On the day of the Rāje’s death there was an earthquake. ==A comet appeared in the sky== and meteors were showered from heaven. At night double rainbows became visible. All the eight directions assumed a fiery appearance.",
+  "url": "https://archive.org/details/sivachhatrapatib00sensuoft/page/n167",
+  "rank": 12
+ },
+ {
+  "year": 1680,
+  "when": "Nov",
+  "title": "Great comet of 1680 (Kirch)",
+  "image": "1680-neareast-hooghly",
+  "en": "==The tailed star had also been seen at Hooghly on the past 28 November, at night, in the east by south, 4 degrees south of the equator, with a rod about 12 degrees long. And on 29 December another, still more terrible and fiery==, showed itself 6 degrees south of the equator (by the description of the council at Hooghly), with a ray over 60 degrees long.",
+  "who": "The Dutch council at Hooghly",
+  "work": "Daily register of Batavia, 17 February 1681",
+  "short": "Dutch post at Hooghly, 1680",
+  "lang": "nl",
+  "at": "Hooghly, Bengal",
+  "how": "The Dutch office at Batavia (Jakarta) copied the news from its posts into a register.",
+  "print": "The picture shows the edition of the register for 1681, printed at Batavia in 1919 (p. 124).",
+  "w": 1000,
+  "h": 198,
+  "box": [
+   [
+    0.095,
+    0.055,
+    0.894,
+    0.206
+   ],
+   [
+    0.011,
+    0.226,
+    0.978,
+    0.206
+   ],
+   [
+    0.011,
+    0.397,
+    0.978,
+    0.206
+   ],
+   [
+    0.011,
+    0.563,
+    0.15,
+    0.206
+   ]
+  ],
+  "text": "==de staartstarre had men den 28 November passado almede tot Ougly ’s nagts in ’t O. ten Z. 4 graeden besuyden den equinoctiael met een roede van omtrent 12 graden langh gesien, en den 29 December een andere nogh vreeselycker en vuuriger== 6 graden besuyden den aequator (volgens de beschryvinge van den raat tot Ougly) sich verthoont met een strael over de 60 graden langh,",
+  "url": "https://archive.org/details/in.gov.ignca.14782/page/n130",
+  "rank": 13
+ },
+ {
+  "year": 1680,
+  "when": "Nov",
+  "title": "Great comet of 1680 (Kirch)",
+  "image": "1680-neareast-zakaria",
+  "en": "Then ==there showed itself, near the earth, a star of frightful size, greater than the others, yellow in color, with a long tail of hair as white as snow, exactly in the direction of the west.== This bright hair looked like a thunderbolt, ready to fall on the earth and terrible to see. It lasted a month.",
+  "who": "Zakaria of Kanaker",
+  "work": "Memoirs",
+  "short": "Zakaria of Kanaker, before 1699",
+  "lang": "fr",
+  "at": "Armenia",
+  "how": "Zakaria, a deacon at the monastery of Hovhannavank near Yerevan, wrote what happened in his own time.",
+  "print": "The picture shows the French translation by Marie-Félicité Brosset, printed in St. Petersburg in 1876.",
+  "note": "The chapter gives no year. It comes after the earthquake of Yerevan, which was in June 1679.",
+  "w": 1000,
+  "h": 192,
+  "box": [
+   [
+    0.12,
+    0.047,
+    0.869,
+    0.177
+   ],
+   [
+    0.012,
+    0.232,
+    0.978,
+    0.184
+   ],
+   [
+    0.012,
+    0.409,
+    0.801,
+    0.163
+   ]
+  ],
+  "text": "Ensuite ==il se montra, du côté de la terre, un astre d’une grandeur effrayante, plus considérable que les autres, de couleur jaune, avec une longue chevelure blanche comme la neige, précisément dans la direction de l’O.== Cette chevelure brillante semblait un foudre, prêt à tomber sur la terre et terrible à voir. Cela dura un mois.",
+  "url": "https://archive.org/details/collectiondhist00arhagoog/page/n139",
+  "rank": 14
+ },
+ {
+  "year": 1680,
+  "when": "Nov",
+  "title": "Great comet of 1680 (Kirch)",
+  "image": "1680-neareast-maqdisi",
+  "en": "[Abdallah al-Maqdisi] the Hanbali [says]: ==on the night of Tuesday, the third of the holy month of Dhu al-Hijja of the year 1091, a white pillar appeared in the west.== It is ascribed to the planet Jupiter, as Ptolemy says.",
+  "url": "https://wellcomecollection.org/works/su7jva58",
+  "who": "Abdallah al-Maqdisi",
+  "work": "Short version of the Tuhfat al-albab",
+  "short": "Al-Maqdisi, January 1681",
+  "lang": "ar",
+  "at": "Islamic world",
+  "how": "Al-Maqdisi finished this short treatise ten days after the white pillar appeared.",
+  "print": "The picture shows a manuscript in the Wellcome Collection in London (MS Arabic 697), which says that the author wrote it out.",
+  "note": "The night is about 23 December 1680. The white pillar is the tail, seen after the comet had passed the Sun.",
+  "w": 739,
+  "h": 301,
+  "box": [
+   [
+    0.037,
+    0.067,
+    0.746,
+    0.25
+   ],
+   [
+    0.219,
+    0.364,
+    0.733,
+    0.25
+   ]
+  ],
+  "text": "الحنبيلى ==قد ظهرت ليلة الثلاثا ثالث شهر الحجّة الحرام سنه ١٠٩١ في جهة المغرب عمود ابيض== وهو منسوب الي كوكب المشتري كما ذكره بطليموس",
+  "rank": 15
+ },
+ {
+  "year": 1680,
+  "when": "Nov",
+  "title": "Great comet of 1680 (Kirch)",
+  "who": "Al-‘Isami",
+  "work": "Simt al-nujum",
+  "short": "Al-‘Isami of Mecca, before 1699",
+  "lang": "ar",
+  "how": "Al-‘Isami, a scholar of Mecca, wrote this history in Arabic and lived there at the time.",
+  "text": "وفي سنة إحدى وتسعين ==أواخر شهر شوال ظهر نجم له ذنب طويل إلى جهة الشرق واستمر إلى آخر السنة ثم اضمحل==.",
+  "en": "In the year [10]91, ==at the end of the month of Shawwal, a star with a long tail appeared toward the east. It went on to the end of the year and then faded away.==",
+  "at": "Mecca",
+  "print": "We read it in the text of a modern printed edition (vol. 4, p. 535).",
+  "url": "https://shamela.ws/book/6617",
+  "gap": 0,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "note": "The month ended about 22 November 1680, and the year about 20 January 1681.",
+  "rank": 16
+ },
+ {
+  "year": 1680,
+  "when": "Nov",
+  "title": "Great comet of 1680 (Kirch)",
+  "who": "An Armenian chronicler of Van",
+  "work": "Minor chronicle",
+  "short": "Armenian chronicle of Van",
+  "lang": "hy",
+  "how": "Written in Armenian at Van by a chronicler.",
+  "text": "Ի սոյն թուին Յակոբ հայրապետ վախճանեցաւ յԸստամպօլ, ==յորոյ աւուրս երևեցաւ յերկինս վարսաւոր աստղ մի, յոյժ մեծ և ահագին. և երևեցաւ աւելի քան զքսան և հինգ օր==։",
+  "en": "In this same year the patriarch Hakob died at Istanbul. ==In those days a star with long hair appeared in the sky, very great and terrible. It was seen for more than 25 days.==",
+  "at": "Van",
+  "gap": 0,
+  "print": "We read it on the page of the edition by V. A. Hakobyan, Minor Chronicles (vol. 2, 1956, p. 414).",
+  "url": "https://archive.org/details/HakobyanManrZham02b",
+  "held": "We found no free picture of the manuscript, and the edition is too recent to show. The link below opens the whole book.",
+  "note": "The Armenian year 1129 is 1680.",
+  "rank": 17
+ },
+ {
+  "year": 1680,
+  "when": "Nov",
+  "title": "Great comet of 1680 (Kirch)",
+  "who": "An annalist of the Puebla-Tlaxcala valley",
+  "work": "Annals",
+  "short": "Nahua annals of Puebla-Tlaxcala, 1680",
+  "lang": "nah",
+  "how": "An unknown Nahua writer kept these annals in Nahuatl year by year.",
+  "text": "==oc se motlali yuhquin tonaltemitl oquistoya tonatiuh ycalaquian auh yn icuitlapil ytztoya tlaxcalancopa huel temamauhti== …",
+  "en": "==another [comet] appeared, like a ray of the sun that issued from the west, and its tail looked toward Tlaxcala. It was really terrifying==",
+  "at": "Tlaxcala",
+  "gap": 0,
+  "url": "https://doi.org/10.1080/25729861.2026.2651573",
+  "print": "We read these words as Kelly McDonough quotes them in an article of 2026 (Tapuya, CC BY 4.0).",
+  "by": "McDonough 2026 (CC BY 4.0)",
+  "by_url": "https://doi.org/10.1080/25729861.2026.2651573",
+  "held": "We found no free picture of the manuscript. The link below opens the article.",
+  "note": "This is the comet of late December 1680. The translation is by Camilla Townsend (2010).",
+  "rank": 18
+ },
+ {
+  "year": 1695,
+  "when": "Nov",
+  "title": "Comet of 1695",
+  "image": "1695-neareast-cape",
+  "who": "The Dutch governor at the Cape",
+  "work": "Letter to the company, 1696",
+  "short": "Cape of Good Hope, 1696",
+  "print": "The picture shows the English summary by H. C. V. Leibbrandt, printed at Cape Town in 1896 (p. 22).",
+  "lang": "en",
+  "at": "Cape of Good Hope",
+  "how": "The Dutch officers at the Cape wrote a journal and letters for their company.",
+  "w": 1000,
+  "h": 160,
+  "box": [
+   [
+    0.047,
+    0.067,
+    0.942,
+    0.22
+   ],
+   [
+    0.013,
+    0.287,
+    0.976,
+    0.253
+   ],
+   [
+    0.011,
+    0.502,
+    0.51,
+    0.263
+   ]
+  ],
+  "text": "==A Comet.—On the 30th October following, about 3 a.m., a comet appeared in the sky, with its head to the S.S.E., having a pale broad tail sloping upwards.== It remained in that form fully three weeks.",
+  "url": "https://archive.org/details/precisofarchives03capeiala/page/n30",
+  "rank": 4
+ },
+ {
+  "year": 1695,
+  "when": "Nov",
+  "title": "Comet of 1695",
+  "image": "1695-neareast-sewall",
+  "who": "Samuel Sewall",
+  "work": "Diary",
+  "short": "Sewall, Boston, 1695",
+  "lang": "en",
+  "at": "Americas",
+  "how": "Sewall, a judge at Boston, saw the comet himself.",
+  "print": "The picture shows the edition by the Massachusetts Historical Society, printed at Boston in 1878.",
+  "note": "The date is in the old calendar; it is 5 November in ours.",
+  "w": 1000,
+  "h": 150,
+  "box": [
+   [
+    0.233,
+    0.066,
+    0.754,
+    0.246
+   ],
+   [
+    0.013,
+    0.383,
+    0.975,
+    0.296
+   ],
+   [
+    0.013,
+    0.691,
+    0.233,
+    0.243
+   ]
+  ],
+  "text": "Oct. 26. ==Mr. Banistar watches, and calls me about break of day to see the Comet, which seems to point from East to West.==",
+  "url": "https://archive.org/details/diasam05sewa/page/n463",
+  "rank": 5
+ },
+ {
+  "year": 1695,
+  "when": "Nov",
+  "title": "Comet of 1695",
+  "who": "An Armenian chronicler of Van",
+  "work": "Minor chronicle",
+  "short": "Armenian chronicle of Van",
+  "lang": "hy",
+  "how": "Written in Armenian at Van by a chronicler.",
+  "text": "Ի թվականիս ՌՃԽԴ ==հոկտեմբեր ամսոյ ԻԵ օրէն մինչ ի նոյեմբերի կէսն ագևոր աստղ մի երևեցաւ յարևելից կողմն և ապա անյայտ եղև==։",
+  "en": "In the year 1144, ==from the 25th day of the month of October until the middle of November, a star with a tail appeared in the east, and then it vanished.==",
+  "at": "Van",
+  "gap": 0,
+  "print": "We read it on the page of the edition by V. A. Hakobyan, Minor Chronicles (vol. 1, 1951, p. 284).",
+  "url": "https://archive.org/details/HakobyanManrZham01b",
+  "held": "We found no free picture of the manuscript, and the edition is too recent to show. The link below opens the whole book.",
+  "note": "The Armenian year 1144 is 1695. The day is 4 November by our calendar.",
+  "rank": 6
+ },
+ {
+  "year": 1695,
+  "when": "Nov",
+  "title": "Comet of 1695",
+  "who": "Ahmad Shalabi",
+  "work": "Awdah al-isharat",
+  "short": "Ahmad Shalabi of Cairo, before 1738",
+  "lang": "ar",
+  "how": "Written in Arabic by a chronicler of Cairo.",
+  "text": "==وفي شهر ربيع أول من السنة المذكورة، طلع نجم له ذنب، وعمود فى السماء، من جهة الشرق==، فاستمر مدة، ثم غاب.",
+  "en": "==In the month of Rabi‘ al-Awwal of the year named, a star with a tail rose, and a pillar in the sky, in the east.== It lasted for a while and then was gone.",
+  "at": "Islamic world",
+  "print": "We read it in the text of a modern printed edition (p. 222).",
+  "url": "https://search.worldcat.org/search?q=%D8%A3%D9%88%D8%B6%D8%AD%20%D8%A7%D9%84%D8%A5%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%A3%D8%AD%D9%85%D8%AF%20%D8%B4%D9%84%D8%A8%D9%8A",
+  "gap": 40,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens a library search for the book.",
+  "note": "The month is Rabi‘ al-Awwal AH 1107 (10 October to 8 November 1695).",
+  "rank": 7
+ },
+ {
+  "year": 1701,
+  "when": "Mar",
+  "title": "Comet of 1701 in Yingshi",
+  "image": "1701-neareast-manucci",
+  "short": "Manucci, Madras, 1701",
+  "at": "Madras",
+  "print": "The picture shows the English translation by William Irvine, vol. 3 (London, 1907), p. 296.",
+  "who": "Niccolao Manucci",
+  "work": "Storia do Mogor",
+  "lang": "en",
+  "how": "Manucci, a doctor from Venice, lived in India for more than fifty years and saw this himself.",
+  "w": 1000,
+  "h": 186,
+  "box": [
+   [
+    0.313,
+    0.057,
+    0.675,
+    0.212
+   ],
+   [
+    0.012,
+    0.281,
+    0.976,
+    0.212
+   ],
+   [
+    0.012,
+    0.506,
+    0.976,
+    0.212
+   ]
+  ],
+  "text": "to extreme misery. ==At the beginning of this very year of 1701 a comet appeared on the coast of Choromandal; it was about a cubit in length, its head to the east and its tail to the west.== All these things foretell nothing but misfortune,",
+  "url": "https://archive.org/details/storiadomogororm03manuuoft/page/n337",
+  "rank": 2
+ },
+ {
+  "year": 1702,
+  "when": "Feb",
+  "title": "Comet 1702a",
+  "image": "1702-neareast-manucci",
+  "short": "Manucci, Madras, 1702",
+  "at": "Madras",
+  "print": "The picture shows the English translation by William Irvine, vol. 3 (London, 1907), p. 384.",
+  "who": "Niccolao Manucci",
+  "work": "Storia do Mogor",
+  "lang": "en",
+  "how": "Manucci, a doctor from Venice, lived in India for more than fifty years and saw this himself.",
+  "w": 1000,
+  "h": 343,
+  "box": [
+   [
+    0.427,
+    0.026,
+    0.56,
+    0.099
+   ],
+   [
+    0.014,
+    0.149,
+    0.973,
+    0.116
+   ],
+   [
+    0.013,
+    0.269,
+    0.974,
+    0.098
+   ],
+   [
+    0.012,
+    0.391,
+    0.216,
+    0.098
+   ],
+   [
+    0.512,
+    0.512,
+    0.475,
+    0.098
+   ],
+   [
+    0.012,
+    0.635,
+    0.733,
+    0.117
+   ]
+  ],
+  "text": "settlements on this coast, ==we have seen the appearance in the heavens, early in the year 1702, of a long tail, which at first led us to the belief that it was a comet, and yet no head to it was visible.== At length, after some days the two ends of this tail showed without any star. ==This celestial sign was visible from February 23 to March 6 following.== The point was directed to the south, and it issued from the west; the head continued to advance towards the east.",
+  "url": "https://archive.org/details/storiadomogororm03manuuoft/page/n429",
+  "rank": 3
+ },
+ {
+  "year": 1726,
+  "when": "May",
+  "title": "A tailed star in May",
+  "who": "Baghdasar Dpir",
+  "work": "Chronicle",
+  "short": "Baghdasar Dpir, 1726",
+  "lang": "hy",
+  "how": "Baghdasar Dpir, a teacher and poet at Constantinople, kept these notes in Armenian.",
+  "text": "==Պոչաւոր աստղն մայիսի ամսոյն==, որ երևեցաւ 1175 Հայոց։",
+  "en": "==The star with a tail in the month of May==, which appeared in the year 1175 of the Armenians.",
+  "at": "Constantinople",
+  "gap": 0,
+  "print": "We read it on the page of the edition by V. A. Hakobyan, Minor Chronicles (vol. 1, 1951, p. 342).",
+  "url": "https://archive.org/details/HakobyanManrZham01b",
+  "held": "We found no free picture of the manuscript, and the edition is too recent to show. The link below opens the whole book.",
+  "note": "The Armenian year 1175 is 1726.",
+  "rank": 1
+ },
+ {
+  "year": 1733,
+  "when": "May 17",
+  "title": "Comet seen from the Cape and from Potosí",
+  "who": "Bartolomé Arzáns",
+  "work": "Historia de la Villa Imperial de Potosí",
+  "short": "Arzáns, Potosí, 1733",
+  "lang": "es",
+  "at": "Potosí",
+  "gap": 0,
+  "how": "Arzáns, who lived at Potosí in Bolivia, wrote this history of the town year by year.",
+  "text": "==Desde el día 17 de mayo a las 6 de la noche se vio un cometa en esta Villa a la parte del poniente, teniendo por cabeza una estrella y la cola no muy larga, de color ceniciento, la cual permaneció 10 noches==, y es cosa experimentada que las tales señales o impresiones siempre son pronósticos de males.",
+  "en": "==From the 17th day of May, at six in the evening, a comet was seen in this town in the west. It had a star for its head, and its tail was not very long and of an ashen color. It stayed for ten nights.== It is a thing known by experience that such signs or impressions always foretell evils.",
+  "print": "We read it in the edition by Lewis Hanke and Gunnar Mendoza (1965, vol. 3, p. 359).",
+  "url": "https://archive.org/details/historiadelavill03arzn",
+  "held": "The edition is too recent to show, and we found no free picture of the manuscript. The link below opens the book, which can be borrowed.",
+  "rank": 1
+ },
+ {
+  "year": 1742,
+  "when": "Mar",
+  "title": "Comet Grigg-Mellish",
+  "who": "An Armenian writer of Akn",
+  "work": "Minor chronicle",
+  "short": "Armenian chronicle of Akn, 18th century",
+  "lang": "hy",
+  "how": "A writer at Akn on the upper Euphrates (now Kemaliye, Turkey) kept these notes in Armenian.",
+  "text": "Թուին փրկչի ՌՉՃԽԱ, թուին Հայոց ՌՃՂԱ ==յարևելից կուսէ գիսաւոր աստղ մի ծագեր է, գիշերն մինչ հաւու խօսուն երևէր, մարտ 1-ին անյայտ եղև==։",
+  "en": "In the year 1741 of the Savior, 1191 of the Armenians, ==a star with hair rose from the east. It was seen at night until the cock crowed. On 1 March it vanished.==",
+  "at": "Armenia",
+  "gap": 0,
+  "print": "We read it on the page of the edition by V. A. Hakobyan, Minor Chronicles (vol. 2, 1956, p. 474).",
+  "url": "https://archive.org/details/HakobyanManrZham02b",
+  "held": "We found no free picture of the manuscript, and the edition is too recent to show. The link below opens the whole book.",
+  "note": "The old 1 March is 12 March 1742 by our calendar.",
+  "rank": 4
+ },
+ {
+  "year": 1744,
+  "when": "Feb",
+  "title": "De Chéseaux's comet of 1744",
+  "image": "1744-neareast-timbuktu",
+  "en": "==a comet. Its direction in the sky was from east to west, and it cast a very strong and very wide light.== Then it took the form of an uneven arc. This extraordinary thing had never been seen until then. It was one of those rare and strange events that happen at times in the course of the centuries. At that moment the gates of discord opened on all sides and in all places. ==I saw this comet appear in that year, which was the year 1156== (25 February 1743 to 15 February 1744).",
+  "lang": "fr",
+  "at": "West Africa",
+  "print": "The picture shows the French translation by Octave Houdas, printed in Paris in 1901 (p. 139).",
+  "who": "A historian of Timbuktu",
+  "work": "Tadhkirat al-nisyan (Biographies of the pashas of the Sudan)",
+  "short": "Tadhkirat al-nisyan, about 1751",
+  "gap": 7,
+  "how": "The writer, a scholar of Timbuktu whose name is not given, saw the comet.",
+  "w": 1000,
+  "h": 540,
+  "box": [
+   [
+    0.014,
+    0.021,
+    0.973,
+    0.077
+   ],
+   [
+    0.015,
+    0.12,
+    0.972,
+    0.073
+   ],
+   [
+    0.014,
+    0.216,
+    0.142,
+    0.078
+   ],
+   [
+    0.381,
+    0.703,
+    0.603,
+    0.07
+   ],
+   [
+    0.011,
+    0.797,
+    0.532,
+    0.08
+   ]
+  ],
+  "text": "==une comète. Sa direction dans l’espace céleste était celle de l’est à l’ouest et elle projetait une clarté très intense et très étendue.== Elle prit ensuite la forme d’un arc irrégulier. Ce phénomène extraordinaire n’avait jamais été vu jusqu’alors. Ce fut un de ces rares et étranges événements qui se produisent parfois au cours des siècles. A ce moment les portes de la discorde s’ouvrirent de tous côtés et en tous lieux. ==J’ai vu cette comète apparaître cette année-là, qui était l’année 1156== (25 février 1743-15 février 1744);",
+  "url": "https://archive.org/details/in.ernet.dli.2015.340470/page/n161",
+  "rank": 6
+ },
+ {
+  "year": 1744,
+  "when": "Feb",
+  "title": "De Chéseaux's comet of 1744",
+  "image": "1744-neareast-pillai",
+  "short": "Pillai, Pondicherry, 1743",
+  "print": "The picture shows the English translation by J. Frederick Price and K. Rangachari, printed at Madras in 1904 (p. 245).",
+  "who": "Ananda Ranga Pillai",
+  "work": "Diary",
+  "lang": "en",
+  "at": "Pondicherry",
+  "how": "Pillai, a merchant and agent of the French at Pondicherry, wrote his diary in Tamil.",
+  "w": 1000,
+  "h": 345,
+  "box": [
+   [
+    0.321,
+    0.193,
+    0.667,
+    0.139
+   ],
+   [
+    0.012,
+    0.349,
+    0.918,
+    0.139
+   ]
+  ],
+  "text": "Sunday, [29th December 1743, or] 18th Mârgazhi of Rudrôtkâri.—==A star with a tail was seen this evening, in the west. People called it a comet.== It does not forebode good times, they say. What evil it portends, it is impossible to divine. Many persons were, in consequence, much alarmed.",
+  "url": "https://archive.org/details/privatediaryofan01ananuoft/page/n294",
+  "rank": 7
+ },
+ {
+  "year": 1744,
+  "when": "Feb",
+  "title": "De Chéseaux's comet of 1744",
+  "image": "1744-neareast-arequipa",
+  "en": "==They write from Arequipa that the comet was seen there with another star at its side.== Here the same was seen with a color that inclined to red, without another star. It was seen in the southern part, from the beginning of April or the end of May, always from three to five in the morning.",
+  "who": "An annalist of Cuzco",
+  "work": "Anales del Cuzco",
+  "short": "Anales del Cuzco, 1744",
+  "lang": "es",
+  "at": "Arequipa",
+  "how": "The writer at Cuzco noted the news of the town and the letters that came in.",
+  "print": "The picture shows the edition by Ricardo Palma, printed in Lima in 1901.",
+  "w": 1000,
+  "h": 201,
+  "box": [
+   [
+    0.088,
+    0.045,
+    0.898,
+    0.168
+   ],
+   [
+    0.013,
+    0.232,
+    0.381,
+    0.168
+   ]
+  ],
+  "text": "—==Escriben de Arequipa haber visto allá el Cometa con otra estrella colateral.== Aquí se vió al mismo con un color que tiraba al rojo, sin otra estrella, viéndosele por la parte austral, desde el principio de Abril ó fines de Mayo, siempre desde las tres á las cinco de la mañana.",
+  "url": "https://archive.org/details/analesdelcuzco1600palm/page/n345",
+  "rank": 8
+ },
+ {
+  "year": 1744,
+  "when": "Feb",
+  "title": "De Chéseaux's comet of 1744",
+  "who": "Ahmad al-Budayri",
+  "work": "Hawadith Dimashq al-yawmiyya",
+  "short": "Al-Budayri, a barber of Damascus, 1744",
+  "lang": "ar",
+  "how": "Al-Budayri, a barber at Damascus, kept a diary in Arabic. Muhammad Sa‘id al-Qasimi revised it before 1900.",
+  "text": "==وفي أوائل ذي الحجة، طلع نجم له ذنب، من جهة الغرب==، ويستمر إلى ما بعد الشتاء بقليل واستقام إلى أن دخلت السنة الجديدة … ==فبقي النجم الذي له ذنب يطلع من جهة الغرب، ثم صار يطلع من جهة الشرق، وذنبه إلى الغرب==.",
+  "en": "==In the first days of Dhu al-Hijja a star with a tail rose in the west.== It lasted until a little after the winter and stayed until the new year came in. … ==The star with the tail kept rising in the west, and then it came to rise in the east, with its tail to the west.==",
+  "at": "Islamic world",
+  "print": "We read it in the text of a modern printed edition (pp. 11 and 12).",
+  "url": "https://github.com/OpenITI/1175AH/tree/master/data/1175AhmadBudayri",
+  "gap": 0,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the collection that holds the text.",
+  "note": "Dhu al-Hijja of the year 1156 began about 16 January 1744.",
+  "rank": 9
+ },
+ {
+  "year": 1744,
+  "when": "Feb",
+  "title": "De Chéseaux's comet of 1744",
+  "image": "1744-neareast-orbeliani",
+  "en": "In this year 432, or 1744, ==on the 1st of December, a marvelous star appeared, such as was never seen. It was as bright as the morning star, and it had shining rays like those that a torch leaves behind it.== This meteor, which caused general wonder, rose at nightfall and moved quickly toward the west, so that all who watched said that it was walking. It ==showed itself in December and could still be seen in Kartli until the middle of February==, after which it was not seen again.",
+  "who": "Papuna Orbeliani",
+  "work": "Chronicle",
+  "short": "Papuna Orbeliani, 18th century",
+  "lang": "fr",
+  "at": "Kartli",
+  "gap": 0,
+  "how": "Papuna Orbeliani wrote this chronicle in Georgian. We read it in the French translation by Marie-Félicité Brosset.",
+  "print": "The picture joins the foot of p. 80 and the head of p. 81 of Brosset, Histoire de la Géorgie, part 2, second instalment (Saint Petersburg, 1857).",
+  "url": "https://www.digitale-sammlungen.de/en/view/bsb10359542?page=90",
+  "note": "The 1st of December must be that of 1743, which is 12 December in our calendar. The chronicle counts it under the year that followed.",
+  "w": 1000,
+  "h": 218,
+  "box": [
+   [
+    0.352,
+    0.026,
+    0.638,
+    0.117
+   ],
+   [
+    0.01,
+    0.18,
+    0.98,
+    0.117
+   ],
+   [
+    0.012,
+    0.335,
+    0.399,
+    0.117
+   ],
+   [
+    0.446,
+    0.705,
+    0.53,
+    0.117
+   ],
+   [
+    0.013,
+    0.855,
+    0.316,
+    0.117
+   ]
+  ],
+  "text": "En cette année 432—1744, ==le 1er décembre, il parut une étoile merveilleuse, comme jamais on n’en a vu. Brillante comme l’astre du matin, elle avait des rayons lumineux comme ceux que laisse après elle une torche.== Ce météore, qui causait une admiration générale, se levait dès l’entrée de la nuit et s’avançait rapidement vers l’occident, de telle manière que tous les spectateurs disaient qu’il marchait. Il ==se montra en décembre et continua d’être visible dans le Karthli jusqu’à la mi-février==, après quoi on ne le vit plus.",
+  "rank": 10
+ },
+ {
+  "year": 1759,
+  "when": "Apr",
+  "title": "Halley's comet",
+  "image": "1759-neareast-vargasjurado",
+  "en": "==On Thursday, 26 April 1759, a comet was seen above La Peña, with its tail toward Guadalupe, very long and spread out. It lasted on the 27th and 28th, and it lasted until 18 May.==",
+  "who": "José Antonio Vargas Jurado",
+  "work": "Tiempos coloniales (Colonial Times)",
+  "short": "Vargas Jurado, Bogotá, 1759",
+  "lang": "es",
+  "at": "Americas",
+  "how": "Vargas Jurado kept a notebook of the events at Santa Fe, now Bogotá.",
+  "print": "The picture shows the first printed edition, in La Patria Boba (Bogotá, 1902).",
+  "note": "La Peña and Guadalupe are hills with chapels, east of the town.",
+  "w": 1000,
+  "h": 144,
+  "box": [
+   [
+    0.091,
+    0.071,
+    0.885,
+    0.26
+   ],
+   [
+    0.024,
+    0.367,
+    0.952,
+    0.267
+   ],
+   [
+    0.024,
+    0.658,
+    0.815,
+    0.271
+   ]
+  ],
+  "text": "==Jueves 26 de Abril de 1759 se vió encima de La Peña un cometa con la cola hacia Guadalupe, muy larga y esparramada; ha durado 27 y 28, y hasta 18 de Mayo duró.==",
+  "url": "https://archive.org/details/vargas-jurado.-la-patria-boba.-tiempos-coloniales-dias-de-independencia.-santa-fe-cautiva/page/n38",
+  "rank": 6
+ },
+ {
+  "year": 1769,
+  "when": "Sep",
+  "title": "Great comet of 1769 (Messier)",
+  "image": "1769-neareast-stiles",
+  "short": "Stiles, Newport, 1769",
+  "print": "The picture shows the edition by Franklin Bowditch Dexter, printed at New York in 1901 (p. 21).",
+  "who": "Ezra Stiles",
+  "work": "Literary Diary",
+  "lang": "en",
+  "at": "Americas",
+  "how": "Stiles, a minister at Newport, Rhode Island, observed the comet himself.",
+  "w": 1000,
+  "h": 168,
+  "box": [
+   [
+    0.104,
+    0.058,
+    0.885,
+    0.216
+   ],
+   [
+    0.011,
+    0.288,
+    0.979,
+    0.188
+   ],
+   [
+    0.012,
+    0.518,
+    0.422,
+    0.216
+   ]
+  ],
+  "text": "30. ==This morning at IIʰ. 45′ I got up and saw the Comet, south of Pleiades & a little S.W. of Aldebaran in Taurus, and a tail ten Degrees long, whitish.== At night watched for the Comet. But at XIʰ at night the Heavens covered with cloud.",
+  "url": "https://archive.org/details/literarydiaryofe01stil/page/n32",
+  "rank": 7
+ },
+ {
+  "year": 1769,
+  "when": "Sep",
+  "title": "Great comet of 1769 (Messier)",
+  "image": "1769-neareast-ahom",
+  "who": "Ahom chroniclers",
+  "work": "Ahom Buranji",
+  "short": "Ahom chronicle of Assam",
+  "lang": "en",
+  "at": "Assam",
+  "how": "The court of the Ahom kings of Assam kept this chronicle in the Ahom language.",
+  "print": "The picture shows the English translation by Golap Chandra Barua, printed in Calcutta in 1930 (p. 293).",
+  "note": "The year is that in which Lakshmi Simha became king. The chronicle counts the comet among other signs.",
+  "w": 1000,
+  "h": 313,
+  "box": [
+   [
+    0.782,
+    0.052,
+    0.195,
+    0.195
+   ],
+   [
+    0.022,
+    0.227,
+    0.669,
+    0.195
+   ]
+  ],
+  "text": "the Holong was completed. ==Then a comet appeared in the sky== and also a fire was seen burning in the air. It rained blood, tortoise, and shells from the sky.",
+  "url": "https://archive.org/details/dli.csl.4028/page/n300",
+  "rank": 8
+ },
+ {
+  "year": 1769,
+  "when": "Sep",
+  "title": "Great comet of 1769 (Messier)",
+  "who": "An Armenian writer of Akn",
+  "work": "Minor chronicle",
+  "short": "Armenian chronicle of Akn, 18th century",
+  "lang": "hy",
+  "how": "A writer at Akn on the upper Euphrates (now Kemaliye, Turkey) kept these notes in Armenian.",
+  "text": "Թուին Հայոց ՌՄԺԸ ==օգոստոսի ամսոյ սկիզբն, յարևելից կուսէ, փոքրիկ և նուազ լուսով, աստղ մի ելաւ և ունէր իւր առաջն ձողանման շառաւիղ մի մինչ արևմտեան մօտն== և ամիսն, որ լմնցաւ նէ անյայտ եղև։",
+  "en": "In the year 1218 of the Armenians, ==at the beginning of the month of August, a star rose from the east, small and with little light. It had in front of it a ray like a rod that reached near to the west.== When the month was over, it vanished.",
+  "at": "Armenia",
+  "gap": 0,
+  "print": "We read it on the page of the edition by V. A. Hakobyan, Minor Chronicles (vol. 2, 1956, p. 475-476).",
+  "url": "https://archive.org/details/HakobyanManrZham02b",
+  "held": "We found no free picture of the manuscript, and the edition is too recent to show. The link below opens the whole book.",
+  "note": "The Armenian year 1218 is 1769. The old August began on 12 August by our calendar.",
+  "rank": 9
+ },
+ {
+  "year": 1770,
+  "when": "Jun",
+  "title": "Comet Lexell",
+  "image": "1770-neareast-stiles",
+  "short": "Stiles, Newport, 1770",
+  "print": "The picture shows the edition by Franklin Bowditch Dexter, printed at New York in 1901 (p. 57).",
+  "note": "The entry is dated 1 July 1770, the day on which this comet passed nearest to the Earth.",
+  "who": "Ezra Stiles",
+  "work": "Literary Diary",
+  "lang": "en",
+  "at": "Americas",
+  "how": "Stiles, a minister at Newport, Rhode Island, observed the comet himself.",
+  "w": 1000,
+  "h": 173,
+  "box": [
+   [
+    0.14,
+    0.053,
+    0.846,
+    0.191
+   ],
+   [
+    0.011,
+    0.286,
+    0.508,
+    0.193
+   ],
+   [
+    0.419,
+    0.74,
+    0.569,
+    0.207
+   ]
+  ],
+  "text": "==This Evening the Comet at IXʰ on the East of Pole star, within six or seven degrees of it==, & in range of Beta Ursa Maj. & pole star. On Saturday Evening at IXʰ it was just East & within five degrees of Alpha Lyræ: ==so has passed 46 degrees in 24 hours.==",
+  "url": "https://archive.org/details/literarydiaryofe01stil/page/n68",
+  "rank": 3
+ },
+ {
+  "year": 1807,
+  "when": "Oct",
+  "title": "Great comet of 1807",
+  "image": "1807-neareast-lima",
+  "en": "==In the month of October, when the sky cleared a little, a comet with a tail was seen.== By the observations of Dr. Paredes it was in the Serpent of Ophiuchus on the 6th.",
+  "short": "Annals of Lima, 1807",
+  "who": "Annals of Lima",
+  "work": "In Odriozola, Documentos literarios del Perú, vol. 7",
+  "lang": "es",
+  "at": "Americas",
+  "how": "The annals list the events of each year at Lima, from the records of the town.",
+  "print": "The picture shows the collection by Manuel de Odriozola, printed in Lima in 1875 (p. 139).",
+  "w": 1000,
+  "h": 184,
+  "box": [
+   [
+    0.533,
+    0.064,
+    0.455,
+    0.204
+   ],
+   [
+    0.162,
+    0.273,
+    0.654,
+    0.25
+   ]
+  ],
+  "text": "gles mandado por Withelock. ==En el mes de Octubre despejando algo el cielo se vió un cometa caudado== que segun observaciones del Dr. Paredes, el 6 se hallaba en la Serpiente de Ofinco.",
+  "url": "https://archive.org/details/coleccindedocume07odri/page/n142",
+  "rank": 2
+ },
+ {
+  "year": 1807,
+  "when": "Oct",
+  "title": "Great comet of 1807",
+  "image": "1807-neareast-georgia",
+  "en": "==On the 1st of November 1807 a star with a tail appeared, long and different from a comet.== The astronomers found that the length of its tail was 500 (?) degrees, one of which holds 119 versts.",
+  "who": "A Georgian chronicle",
+  "work": "Modern history of Georgia",
+  "short": "Georgian chronicle, 1807",
+  "lang": "fr",
+  "at": "Tbilisi",
+  "gap": 0,
+  "how": "A Georgian chronicle tells this among the events of the year. We read it in the French translation by Marie-Félicité Brosset.",
+  "print": "The picture shows Brosset, Histoire de la Géorgie, part 2, second instalment (Saint Petersburg, 1857), p. 289.",
+  "url": "https://www.digitale-sammlungen.de/en/view/bsb10359542?page=299",
+  "note": "The 1st of November is 13 November in our calendar. The question mark is in the printed text. The entries before and after are set in Saint Petersburg, so the star may have been seen there.",
+  "w": 1000,
+  "h": 97,
+  "box": [
+   [
+    0.066,
+    0.018,
+    0.923,
+    0.257
+   ]
+  ],
+  "text": "==Le 1er novembre 1807 il parut une étoile à queue, longue et différente d’une comète.== Les astronomes trouvèrent que la longueur de sa queue était de 500 (?) degrés, dont l’un renferme 119 verstes.",
+  "rank": 3
+ },
+ {
+  "year": 1811,
+  "when": "Oct",
+  "title": "Great comet of 1811 (Flaugergues)",
+  "image": "1811-neareast-lima",
+  "en": "==On 6 November there appeared a comet that is remarkable for its extraordinary duration of six months.== It caused great fright, and so did the earthquake of the 11th of the same month.",
+  "short": "Annals of Lima, 1811",
+  "who": "Annals of Lima",
+  "work": "In Odriozola, Documentos literarios del Perú, vol. 7",
+  "lang": "es",
+  "at": "Americas",
+  "how": "The annals list the events of each year at Lima, from the records of the town.",
+  "print": "The picture shows the collection by Manuel de Odriozola, printed in Lima in 1875 (p. 141).",
+  "w": 1000,
+  "h": 171,
+  "box": [
+   [
+    0.689,
+    0.056,
+    0.299,
+    0.247
+   ],
+   [
+    0.081,
+    0.289,
+    0.907,
+    0.206
+   ],
+   [
+    0.012,
+    0.51,
+    0.422,
+    0.21
+   ]
+  ],
+  "text": "VII. Se reparó el Colegio de Casiques. ==En 6 de Noviembre se dejó ver un cometa notable por su extraordinaria duracion de seis meses== que asustó demasiado, lo mismo que el temblor del dia 11 del mismo.",
+  "url": "https://archive.org/details/coleccindedocume07odri/page/n144",
+  "rank": 9
+ },
+ {
+  "year": 1821,
+  "when": "Mar",
+  "title": "Comet 1821",
+  "image": "1821-neareast-silvaleite",
+  "en": "[He gives the elements of the comet, the] first orbit that was calculated in Buenos Aires, which he had already published in the next year in La Abeja. ==Mr. Senillosa wishes this comet to be entered in the catalogs of comets, for he has not seen it mentioned in any journal of Europe==, from where it was probably not seen.",
+  "who": "Maximiano Antonio da Silva Leite, on Felipe Senillosa",
+  "work": "Revista trimensal of the Brazilian Historical and Geographical Institute",
+  "short": "Silva Leite, 1843, on Buenos Aires, 1821",
+  "lang": "pt",
+  "at": "Americas",
+  "gap": 22,
+  "how": "Silva Leite, at Rio de Janeiro, reports a paper by Senillosa, who had observed the comet at Buenos Aires in April 1821.",
+  "print": "The picture shows p. 408 of the journal. Three places of the comet, on 5, 15 and 25 April 1821, stand lower on the page.",
+  "note": "The comet was in fact seen in Europe as well, from January to March.",
+  "w": 1000,
+  "h": 276,
+  "box": [
+   [
+    0.136,
+    0.34,
+    0.846,
+    0.185
+   ],
+   [
+    0.017,
+    0.484,
+    0.969,
+    0.175
+   ],
+   [
+    0.016,
+    0.632,
+    0.666,
+    0.183
+   ]
+  ],
+  "text": "primeira orbita que se calculou em Buenos-Ayres), os quaes elementos já tinha publicado no anno seguinte em La Abeja. ==O Sr. Senillosa deseja que este Cometa se inscreva nos Catalogos Cometarios; pois não tem visto fazer menção d’elle em algum periodico da Europa==, de onde provavelmente não foi visto,",
+  "url": "https://archive.org/details/revistatrimensa00brasgoog/page/n417",
+  "rank": 3
+ },
+ {
+  "year": 1835,
+  "when": "Oct",
+  "title": "Halley's comet",
+  "who": "Ibn Bishr",
+  "work": "‘Unwan al-majd",
+  "short": "Ibn Bishr of Najd, before 1873",
+  "how": "Ibn Bishr wrote this history of central Arabia in Arabic and lived there at the time.",
+  "url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D9%88%D8%A7%D9%86_%D8%A7%D9%84%D9%85%D8%AC%D8%AF_%D9%81%D9%8A_%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D9%86%D8%AC%D8%AF",
+  "lang": "ar",
+  "text": "==وفيها ظهر نجم له ذنب طويل مع بنات نعش وقت طلوع الفجر==، وكان يسير كل يوم أكثر من منزلة، وسار إلى جهة الجنوب، ثم توسط القبلة عند العشاء الآخرة، ثم غاب، ==وأقام أكثر من شهر==، وكان طلوعه لاثني عشر بقيت من جمادي الآخرة.",
+  "en": "==In this year a star with a long tail appeared beside the Great Bear at daybreak.== Every day it moved by more than one lunar mansion. It went toward the south, then stood in the middle of the direction of Mecca at the time of the night prayer, and then it was gone. ==It stayed for more than a month.== It first rose when 12 days were left of Jumada al-Akhira.",
+  "at": "Islamic world",
+  "gap": 0,
+  "print": "We read it in the text of a modern printed edition.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens an article on the book.",
+  "note": "The year is AH 1251. The day is about 10 October 1835.",
+  "rank": 6
+ },
+ {
+  "year": 1843,
+  "when": "Feb",
+  "title": "Great March comet of 1843",
+  "image": "1843-neareast-silvaleite",
+  "en": "==This comet was seen by day by many people, on 28 February 1843.== One of them, whom I trust, assured me that he had seen it about noon, some one cubit away from the Sun. It looked to him as large as a billiard ball, with a small tail.",
+  "who": "Maximiano Antonio da Silva Leite",
+  "work": "Memoir on the comet seen at Rio de Janeiro in March 1843",
+  "short": "Silva Leite, Rio de Janeiro, 1843",
+  "lang": "pt",
+  "at": "Americas",
+  "how": "Silva Leite watched the comet at Rio de Janeiro in March and asked others about the first days.",
+  "print": "The picture shows p. 220 of the journal of the Brazilian Historical and Geographical Institute.",
+  "w": 1000,
+  "h": 229,
+  "box": [
+   [
+    0.093,
+    0.053,
+    0.887,
+    0.172
+   ],
+   [
+    0.015,
+    0.225,
+    0.427,
+    0.203
+   ]
+  ],
+  "text": "==Este cometa foi visto de dia por muitas pessoas, em 28 de Fevereiro de 1843==; uma d’estas, que me merece fé, assegurou-me que nas visinhanças do meio dia o tinha visto distante do sol cousa de um covado, e se lhe figurára do tamanho de uma bóla de bilhar, tendo uma pequena cauda;",
+  "url": "https://archive.org/details/revistatrimensa00brasgoog/page/n229",
+  "rank": 9
+ },
+ {
+  "year": 1843,
+  "when": "Feb",
+  "title": "Great March comet of 1843",
+  "image": "1843-neareast-waterston",
+  "who": "John James Waterston",
+  "work": "Remarks on the comet",
+  "short": "Waterston, Bombay, 1845",
+  "lang": "en",
+  "at": "Bombay",
+  "gap": 2,
+  "how": "Waterston, at Bombay, remembered the comet of 1843 when the next bright comet came, and wrote this in January 1845.",
+  "print": "The picture shows p. 208 of the Monthly Notices of the Royal Astronomical Society, printed in London in 1845.",
+  "w": 1000,
+  "h": 237,
+  "box": [
+   [
+    0.138,
+    0.186,
+    0.848,
+    0.173
+   ],
+   [
+    0.013,
+    0.337,
+    0.974,
+    0.151
+   ],
+   [
+    0.013,
+    0.486,
+    0.972,
+    0.161
+   ],
+   [
+    0.012,
+    0.636,
+    0.671,
+    0.173
+   ]
+  ],
+  "text": "The great comet of 1843, ==when first seen here, was visible in the midst of bright twilight, half an hour after sunset. It shone with the dull, red light of an ignited coal, and the immense tail seemed like a dense, white cloud, springing up from the horizon==, sharply defined for about 20°, and in a few days it extended to 43°.",
+  "url": "https://archive.org/details/monthly-notices-of-the-royal-astronomical-society_1845-03-14_6_14/page/n6",
+  "rank": 10
+ },
+ {
+  "year": 1843,
+  "when": "Feb",
+  "title": "Great March comet of 1843",
+  "who": "Ibn Bishr",
+  "work": "‘Unwan al-majd",
+  "short": "Ibn Bishr of Najd, before 1873",
+  "how": "Ibn Bishr wrote this history of central Arabia in Arabic and lived there at the time.",
+  "url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D9%88%D8%A7%D9%86_%D8%A7%D9%84%D9%85%D8%AC%D8%AF_%D9%81%D9%8A_%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D9%86%D8%AC%D8%AF",
+  "lang": "ar",
+  "text": "ظهر أول يوم من صفر بعد صلاة المغرب ==في وسط القبلة عمود أبيض مستطيل من الأفق إلى وسط السماء مثل المنارة في رأي العين، وانزعج الناس لذلك== … ولا زال يضمحل شيئا فشيئا.",
+  "en": "On the first day of Safar, after the sunset prayer, there appeared ==in the middle of the direction of Mecca a white pillar, stretched from the horizon to the middle of the sky, like a minaret to the eye, and people were alarmed at it.== … It kept fading little by little.",
+  "at": "Islamic world",
+  "gap": 0,
+  "print": "We read it in the text of a modern printed edition.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens an article on the book.",
+  "note": "The year is AH 1259. The day is about 3 March 1843.",
+  "rank": 11
+ },
+ {
+  "year": 1844,
+  "when": "Dec 18",
+  "title": "Great comet of 1844-45",
+  "image": "1844-neareast-demerara",
+  "who": "The observatory at Georgetown, Demerara",
+  "work": "Monthly Notices of the Royal Astronomical Society 6",
+  "short": "Georgetown, Demerara, January 1845",
+  "lang": "en",
+  "at": "British Guiana",
+  "how": "The observatory sent this report to London on 18 January 1845.",
+  "print": "The picture shows p. 209 of the journal, printed in London in March 1845.",
+  "w": 1000,
+  "h": 407,
+  "box": [
+   [
+    0.93,
+    0.024,
+    0.058,
+    0.09
+   ],
+   [
+    0.013,
+    0.109,
+    0.886,
+    0.079
+   ],
+   [
+    0.067,
+    0.798,
+    0.674,
+    0.083
+   ],
+   [
+    0.612,
+    0.884,
+    0.372,
+    0.092
+   ]
+  ],
+  "text": "“On the 26th December, 1844, about seven o’clock P.M., ==discovered a comet about 5° above the south-west horizon.== Not having any instruments at hand except a compass, took its bearings, and found it to be about 40° south declination. “From this date to the 8th January, 1845, could not obtain an observation, from the density of the atmosphere. “On the 8th January, found, by observation, its position to be in the east wing of Grus or Crane. About 12° in an easterly direction from δ Gruis, and 4° distance from γ Gruis. “==On the 12th January, the tail of the comet== extended a little to the west of the star γ Phenicis, and ==was about 7° in length==;",
+  "url": "https://archive.org/details/monthly-notices-of-the-royal-astronomical-society_1845-03-14_6_14/page/n7",
+  "rank": 3
+ },
+ {
+  "year": 1844,
+  "when": "Dec 18",
+  "title": "Great comet of 1844-45",
+  "image": "1844-neareast-waterston",
+  "who": "John James Waterston",
+  "work": "Remarks on the comet",
+  "short": "Waterston, Bombay, January 1845",
+  "lang": "en",
+  "at": "India",
+  "how": "Waterston sent this letter from Bombay to London on 31 January 1845.",
+  "print": "The picture shows p. 208 of the Monthly Notices of the Royal Astronomical Society, printed in March 1845.",
+  "note": "The sentence begins on the page before: the new year brought “a celestial visitor” that recalled the great comet of March 1843.",
+  "w": 1000,
+  "h": 168,
+  "box": [
+   [
+    0.937,
+    0.274,
+    0.051,
+    0.223
+   ],
+   [
+    0.013,
+    0.481,
+    0.975,
+    0.245
+   ],
+   [
+    0.012,
+    0.701,
+    0.703,
+    0.236
+   ]
+  ],
+  "text": "comet of March 1843. There is the same disproportion between the tail and nucleus, but it is altogether on a reduced scale, ==the tail being only 10° long when first seen, and the nucleus shining with the brightness of a star of the fifth magnitude.==",
+  "url": "https://archive.org/details/monthly-notices-of-the-royal-astronomical-society_1845-03-14_6_14/page/n6",
+  "rank": 4
+ },
+ {
+  "year": 1845,
+  "when": "Jun",
+  "title": "Comet 1845 III",
+  "who": "Al-Fakhiri",
+  "work": "Tarikh",
+  "short": "Al-Fakhiri of Najd, before 1861",
+  "how": "Al-Fakhiri kept these notes in Arabic in central Arabia and lived there at the time.",
+  "url": "https://search.worldcat.org/search?q=%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D8%A7%D9%84%D9%81%D8%A7%D8%AE%D8%B1%D9%8A",
+  "lang": "ar",
+  "text": "… النصف من جمادى الأولى كسف القمر بعد المغرب، ==وفي آخره طلع بالمشرق نجم له شعاع أمامه قدر ذراع فبقي أياما ثم اضمحل==.",
+  "en": "… in the middle of Jumada al-Ula the Moon was eclipsed after sunset, ==and at the end of the month there rose in the east a star with a ray in front of it, about a cubit long. It stayed for some days and then faded away.==",
+  "at": "Islamic world",
+  "gap": 0,
+  "print": "We read it in the text of a modern printed edition.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens a library search for the book.",
+  "note": "The year is AH 1261. The month ended in early June 1845.",
+  "rank": 2
+ },
+ {
+  "year": 1853,
+  "when": "Aug",
+  "title": "Comet 1853 III",
+  "who": "Al-Fakhiri",
+  "work": "Tarikh",
+  "short": "Al-Fakhiri of Najd, before 1861",
+  "how": "Al-Fakhiri kept these notes in Arabic in central Arabia and lived there at the time.",
+  "url": "https://search.worldcat.org/search?q=%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D8%A7%D9%84%D9%81%D8%A7%D8%AE%D8%B1%D9%8A",
+  "lang": "ar",
+  "text": "==وفي ليلة النصف من شهر ذي القعدة طلع بأيمن الأفق الغربي نجم له شعاع، ولم يبق إلا أياما يسيرة نحو أسبوع حتى غاب==.",
+  "en": "==On the night of the middle of the month of Dhu al-Qa‘da there rose on the right side of the western horizon a star with a ray. It stayed only a few days, about a week, until it was gone.==",
+  "at": "Islamic world",
+  "gap": 0,
+  "print": "We read it in the text of a modern printed edition.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens a library search for the book.",
+  "note": "The year is AH 1269. The night is about 20 August 1853.",
+  "rank": 6
+ },
+ {
+  "year": 1858,
+  "when": "Oct",
+  "title": "Donati's comet",
+  "who": "Al-Fakhiri",
+  "work": "Tarikh",
+  "short": "Al-Fakhiri of Najd, before 1861",
+  "how": "Al-Fakhiri kept these notes in Arabic in central Arabia and lived there at the time.",
+  "url": "https://search.worldcat.org/search?q=%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D8%A7%D9%84%D9%81%D8%A7%D8%AE%D8%B1%D9%8A",
+  "lang": "ar",
+  "text": "وفي سنة ١٢٧٥هـ، في صفر، ==طلع بالأفق الشمالي نجم له ذيل ولم يزل يطول ذيله ويسطع ويتقدم ويرتفع نحو جهة القبلة ثم تضاعف واضمحل بعد النصف من ربيع الأول==.",
+  "en": "In the year 1275, in Safar, ==there rose on the northern horizon a star with a tail. Its tail kept growing longer and brighter, and it went forward and climbed toward the direction of Mecca. Then it grew weak and faded away after the middle of Rabi‘ al-Awwal.==",
+  "at": "Islamic world",
+  "gap": 0,
+  "print": "We read it in the text of a modern printed edition.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens a library search for the book.",
+  "note": "Safar began about 10 September 1858, and the middle of the next month was about 23 October.",
+  "rank": 8
+ },
+ {
+  "year": 1880,
+  "when": "Jan 31",
+  "title": "Great southern comet of 1880",
+  "image": "1880-neareast-morris",
+  "who": "S. S. O. Morris",
+  "work": "Observations of the Great Southern Comet 1880",
+  "short": "Morris, off Montevideo, February 1880",
+  "lang": "en",
+  "at": "Americas",
+  "how": "Morris, a clergyman on the British warship Garnet, watched the comet from the harbor of Montevideo.",
+  "print": "The picture shows a page of the Monthly Notices of the Royal Astronomical Society, printed in London in March 1880.",
+  "w": 1000,
+  "h": 264,
+  "box": [
+   [
+    0.065,
+    0.035,
+    0.923,
+    0.127
+   ],
+   [
+    0.013,
+    0.166,
+    0.88,
+    0.133
+   ],
+   [
+    0.514,
+    0.695,
+    0.475,
+    0.16
+   ],
+   [
+    0.011,
+    0.83,
+    0.752,
+    0.135
+   ]
+  ],
+  "text": "==The tail of a comet was observed from H.M.S. ‘Garnet,’ at about 8 P.M. on the evening of Sunday the 1st Feb., 1880.== The ‘Garnet’ was at the time lying in the outer roads at Monte Video. The nucleus of the comet was at the time beneath the horizon. The visible part of the tail cut the horizon at about the S.S.W. point nearly at right angles, and ==the altitude of the extremity of the tail visible to the naked eye was about 30°.==",
+  "url": "https://archive.org/details/monthly-notices-of-the-royal-astronomical-society_1880-03-12_40_5/page/n26",
+  "rank": 2
+ },
+ {
+  "year": 1882,
+  "when": "Sep",
+  "title": "Great September comet of 1882",
+  "who": "Gebre Sellassie",
+  "work": "Chronicle of Menelik II",
+  "short": "Gebre Sellassie, court chronicler",
+  "lang": "fr",
+  "at": "Warra Ilu",
+  "gap": 25,
+  "how": "Gebre Sellassie, the court chronicler of Menelik II, wrote this account in Amharic.",
+  "text": "Le 2 de méskèrèm 1875, année de Luc, Atié Yohannès, quittant Ouarra-Ilou, partit pour Borou-miéda. ==À cette époque apparut à l’orient, comme un signe, une étoile à queue qui fut aperçue jusqu’à la fin du mois de tèssas==.",
+  "en": "On the 2nd of Meskerem 1875, a year of Luke, the emperor Yohannes left Warra Ilu and set out for Boru Meda. ==At this time there appeared in the east, like a sign, a star with a tail, which was seen until the end of the month of Tahsas.==",
+  "print": "We read it in a typed copy of the French translation (Paris, 1930, vol. 1, p. 186).",
+  "url": "https://archive.org/details/chronique-du-regne-de-menelik-ii-roi-des-rois-dethiopie/page/n639",
+  "held": "We found no scan of the printed page. The link below opens the typed copy.",
+  "note": "The 2nd of Meskerem 1875 is 12 September 1882. The month of Tahsas ended in early January 1883.",
+  "rank": 7
  }
 ]

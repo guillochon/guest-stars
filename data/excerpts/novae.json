@@ -4820,5 +4820,2945 @@
     "text": "==6 | 17 57 16 | −26 28.6 | 11.0 | 12.3 | 1.3==",
     "en": "",
     "note": "The sixth star of the list is now called AT Sagittarii. The columns give its place for 1900, its brightest and its faintest magnitude and the range between them. In 1904 the star was thought to be a variable star; Henrietta Swope showed in 1940 that it was a nova."
+  },
+  {
+    "year": 1848,
+    "when": "Apr 27",
+    "title": "Nova Ophiuchi 1848",
+    "rank": 6,
+    "at": "Bonn",
+    "gap": 28,
+    "image": "1848-bonn-schmidt",
+    "w": 1000,
+    "h": 704,
+    "box": [
+      [
+        0.535,
+        0.601,
+        0.027,
+        0.035
+      ],
+      [
+        0.934,
+        0.736,
+        0.027,
+        0.035
+      ]
+    ],
+    "who": "Julius Schmidt",
+    "work": "Light curves of the new stars, plate with Astronomische Nachrichten 89, no. 2115",
+    "short": "Schmidt’s curve, 1848",
+    "how": "The observer’s own graph of his estimates of 1848, printed 28 years later.",
+    "print": "Printed in the Astronomische Nachrichten 89, no. 2115 (1877). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1877AN.....89...37V",
+    "lang": "de",
+    "text": "Lichtcurven der neuen Sterne von 1848. 1866. 1876. nach eigenen Beobachtungen",
+    "en": "Light curves of the new stars of 1848, 1866 and 1876, from my own observations. [The scale at the left gives the magnitude, and the scales at the top give the days. The black stars and the flattest line belong to the star of 1848. The two marked stars stand near magnitude 5.3 on 7 May and near 6.1 on 16 May.]",
+    "map": true
+  },
+  {
+    "year": 1848,
+    "when": "Apr 27",
+    "title": "Nova Ophiuchi 1848",
+    "rank": 7,
+    "at": "Twickenham",
+    "gap": 18,
+    "image": "1866-twickenham-hind",
+    "w": 1000,
+    "h": 223,
+    "box": [
+      [
+        0.568,
+        0.584,
+        0.428,
+        0.133
+      ],
+      [
+        0.009,
+        0.726,
+        0.987,
+        0.133
+      ],
+      [
+        0.009,
+        0.863,
+        0.907,
+        0.133
+      ]
+    ],
+    "who": "John Russell Hind",
+    "work": "Letter to the Times, quoted in The Astronomical Register 4, 164",
+    "short": "Hind on the star in 1866",
+    "how": "The discoverer’s own letter of May 1866, 18 years after the discovery.",
+    "print": "Printed in The Astronomical Register 4, 164 (1866). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1866AReg....4..164C",
+    "lang": "en",
+    "text": "In its entire freedom from colour (on which point my colleague Mr. Wiss agrees with me) this star presents a noteworthy contrast to the one detected at Mr. Bishop’s observatory in the constellation Ophiuchus in April 1848, which exhibited red or orange flashes even at its maximum. ==I may mention that this object has not disappeared, as stated in several of our popular treatises on astronomy, but may still be observed as a star of the eleventh magnitude.==",
+    "en": "",
+    "note": "The letter is about the new star in Corona Borealis, and Hind compares it with his own star of 1848."
+  },
+  {
+    "year": 1860,
+    "when": "May 21",
+    "title": "T Scorpii, a nova in the star cluster M80",
+    "rank": 5,
+    "at": "Königsberg",
+    "gap": 0,
+    "image": "1860-konigsberg-luther",
+    "w": 1000,
+    "h": 360,
+    "box": [
+      [
+        0.315,
+        0.413,
+        0.675,
+        0.126
+      ],
+      [
+        0.009,
+        0.544,
+        0.981,
+        0.126
+      ],
+      [
+        0.009,
+        0.675,
+        0.869,
+        0.126
+      ]
+    ],
+    "who": "Eduard Luther",
+    "work": "Letter of 27 May 1860, Astronomische Nachrichten 53, 294",
+    "short": "Luther’s estimate, 1860",
+    "how": "The observer’s own letter, written six days after the first estimate.",
+    "print": "Printed in the Astronomische Nachrichten 53, 294 (1860). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1860AN.....53..293L",
+    "lang": "de",
+    "text": "Auch Messier und Herschel (M 80 = h 3624) haben den Nebel beobachtet und weder sie, noch Argelander und d’Arrest haben einen besonders hervortretenden Stern in demselben notirt. ==Auwers schätzte ihn am 21sten Mai 7m und ich 6m5; am 22sten Mai war die Helligkeit des Sterns dieselbe; am 25sten Mai erschien sie uns beiden geringer.==",
+    "en": "Messier and Herschel too observed the nebula (M 80 = h 3624), and neither they nor Argelander and d’Arrest noted an especially prominent star in it. ==On 21 May Auwers estimated it at magnitude 7, and I at 6.5. On 22 May the brightness of the star was the same. On 25 May it appeared smaller to both of us.=="
+  },
+  {
+    "year": 1866,
+    "when": "May 12",
+    "title": "T Coronae Borealis, the Blaze Star",
+    "rank": 7,
+    "at": "Rochefort",
+    "gap": 0,
+    "image": "1866-rochefort-courbebaisse",
+    "w": 1000,
+    "h": 360,
+    "box": [
+      [
+        0.249,
+        0.435,
+        0.374,
+        0.109
+      ],
+      [
+        0.622,
+        0.449,
+        0.371,
+        0.116
+      ],
+      [
+        0.008,
+        0.536,
+        0.491,
+        0.109
+      ],
+      [
+        0.499,
+        0.554,
+        0.493,
+        0.127
+      ],
+      [
+        0.008,
+        0.641,
+        0.158,
+        0.101
+      ]
+    ],
+    "who": "Courbebaisse",
+    "work": "Letter to Charles Delaunay, 14 May 1866, Comptes Rendus 62, 1115",
+    "short": "Courbebaisse, 1866",
+    "how": "The observer’s own letter, written on the day after the observation.",
+    "print": "Printed in the Comptes rendus of the Academy of Sciences in Paris 62, 1115 (1866). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/ComptesRendusAcademieDesSciences0062/page/n1114",
+    "lang": "fr",
+    "text": "Hier soir, 13 mai, à 10 heures, étant sur la terrasse de ma maison à regarder les étoiles, suivant mon habitude quand il fait beau, et venant d’admirer dans ma petite lunette la belle étoile double β du Cygne et quelques autres de la Lyre, ==je remarquai avec étonnement dans la Couronne boréale une étoile nouvelle assez brillante, de 3e grandeur au moins, que je n’avais jamais vue==; et je me rappelais avoir regardé cette partie du ciel l’avant-veille, 11 mai, en sortant, à 11h 30m du soir, de la Préfecture maritime, sans avoir fait cette remarque. Le temps avait été couvert le 12 au soir.",
+    "en": "Yesterday evening, 13 May, at 10 o’clock, I was on the terrace of my house looking at the stars, as is my habit in fine weather. I had just admired in my small telescope the beautiful double star Beta Cygni and some others in Lyra, when ==I noticed with astonishment in Corona Borealis a new star, rather bright, at least of the 3rd magnitude, which I had never seen==. And I remembered that I had looked at this part of the sky two days before, on 11 May, as I left the naval prefecture at 11:30 in the evening, without noticing it. The sky had been overcast in the evening of the 12th.",
+    "note": "On the next page the letter says that the star was almost as bright as Alpha, the brightest star of Corona Borealis. In a second letter Courbebaisse reported that it did not seem brighter than the 4th magnitude in the evening of 15 May."
+  },
+  {
+    "year": 1866,
+    "when": "May 12",
+    "title": "T Coronae Borealis, the Blaze Star",
+    "rank": 8,
+    "at": "Athens",
+    "gap": 11,
+    "image": "1866-athens-schmidt",
+    "w": 1000,
+    "h": 704,
+    "box": [
+      [
+        0.272,
+        0.404,
+        0.025,
+        0.035
+      ],
+      [
+        0.407,
+        0.71,
+        0.025,
+        0.038
+      ],
+      [
+        0.496,
+        0.86,
+        0.025,
+        0.038
+      ]
+    ],
+    "who": "Julius Schmidt",
+    "work": "Light curves of the new stars, plate with Astronomische Nachrichten 89, no. 2115",
+    "short": "Schmidt’s curve, 1866",
+    "how": "The observer’s own graph of his estimates of 1866, printed 11 years later.",
+    "print": "Printed in the Astronomische Nachrichten 89, no. 2115 (1877). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1877AN.....89...37V",
+    "lang": "de",
+    "text": "Lichtcurven der neuen Sterne von 1848. 1866. 1876. nach eigenen Beobachtungen",
+    "en": "Light curves of the new stars of 1848, 1866 and 1876, from my own observations. [The scale at the left gives the magnitude, and the scales at the top give the days. The circles with a short stroke and the steepest line belong to the star of 1866. The three marked circles stand near magnitude 4 on 16 May, 6 on 19 May and 7 on 21 May.]",
+    "map": true
+  },
+  {
+    "year": 1866,
+    "when": "May 12",
+    "title": "T Coronae Borealis, the Blaze Star",
+    "rank": 9,
+    "at": "Greenwich",
+    "gap": 0,
+    "image": "1866-greenwich-table",
+    "w": 1000,
+    "h": 892,
+    "box": [
+      [
+        0.425,
+        0.113,
+        0.026,
+        0.144
+      ],
+      [
+        0.402,
+        0.54,
+        0.052,
+        0.033
+      ],
+      [
+        0.41,
+        0.805,
+        0.052,
+        0.032
+      ]
+    ],
+    "who": "James Carpenter",
+    "work": "Table by E. J. Stone, Monthly Notices 26, 293",
+    "short": "Carpenter at Greenwich, 1866",
+    "how": "The estimates of an observer at the Royal Observatory, printed by a colleague in the next month.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 26, 293 (1866). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1866MNRAS..26..292S",
+    "lang": "en",
+    "text": "Estimations of Magnitude. … ==Carpenter. … [May] 17 4·5 … 22 7·2==",
+    "en": "",
+    "note": "The other columns give the estimates of observers in Canada, Ireland, France, Greece and England."
+  },
+  {
+    "year": 1866,
+    "when": "May 12",
+    "title": "T Coronae Borealis, the Blaze Star",
+    "rank": 10,
+    "at": "Greenwich",
+    "gap": 0,
+    "image": "1866-greenwich-stone",
+    "w": 1000,
+    "h": 326,
+    "box": [
+      [
+        0.063,
+        0.321,
+        0.929,
+        0.096
+      ],
+      [
+        0.007,
+        0.435,
+        0.985,
+        0.099
+      ],
+      [
+        0.007,
+        0.549,
+        0.744,
+        0.099
+      ]
+    ],
+    "who": "E. J. Stone",
+    "work": "Observations of the extraordinary Variable lately discovered near ε Coronæ, Monthly Notices 26, 294",
+    "short": "Stone at Greenwich, 1866",
+    "how": "The observer’s own report, printed in the next month.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 26, 294 (1866). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1866MNRAS..26..292S",
+    "lang": "en",
+    "text": "The Greenwich observations are based on Argelander’s magnitudes. On May 24 the sky was not in a good state for observing magnitudes. ==It appears that the diminution of brightness was for some time at the rate of about half a magnitude a-day: towards the end of May the decrease was far less rapid.== I have never noticed any traces of nebulosity in the star; it has always appeared to me to come up quite sharply to focus. This is also the opinion of all the observers at Greenwich.",
+    "en": "",
+    "note": "Stone’s own estimates in the table of this report run from 4.8 on 18 May to 8.9 on 7 June."
+  },
+  {
+    "year": 1866,
+    "when": "May 12",
+    "title": "T Coronae Borealis, the Blaze Star",
+    "rank": 11,
+    "at": "Greenwich",
+    "gap": 0,
+    "image": "1866-greenwich-transit",
+    "w": 1000,
+    "h": 892,
+    "box": [
+      [
+        0.918,
+        0.056,
+        0.072,
+        0.201
+      ],
+      [
+        0.909,
+        0.805,
+        0.052,
+        0.032
+      ],
+      [
+        0.909,
+        0.857,
+        0.052,
+        0.034
+      ],
+      [
+        0.909,
+        0.911,
+        0.052,
+        0.032
+      ]
+    ],
+    "who": "Observers with the transit circle at Greenwich",
+    "work": "Table by E. J. Stone, Monthly Notices 26, 293",
+    "short": "The transit circle, 1866",
+    "how": "The estimates of the observers at the Royal Observatory, printed by a colleague in the next month.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 26, 293 (1866). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1866MNRAS..26..292S",
+    "lang": "en",
+    "text": "Estimations of Magnitude. … ==Observers with Greenwich Transit-Circle. … [May] 22 7·5; 23 7·5; 24 8·5==",
+    "en": "",
+    "note": "A transit circle is a telescope that measures the place of a star as it crosses the meridian. The next page adds 8.5 on 27 May, 8.3 on 28 May and 8.5 on 29 May."
+  },
+  {
+    "year": 1866,
+    "when": "May 12",
+    "title": "T Coronae Borealis, the Blaze Star",
+    "rank": 12,
+    "at": "Haddenham",
+    "gap": 0,
+    "image": "1866-haddenham-dawes",
+    "w": 1000,
+    "h": 198,
+    "box": [
+      [
+        0.036,
+        0.485,
+        0.958,
+        0.158
+      ],
+      [
+        0.006,
+        0.653,
+        0.422,
+        0.149
+      ],
+      [
+        0.036,
+        0.802,
+        0.753,
+        0.158
+      ]
+    ],
+    "who": "William Rutter Dawes",
+    "work": "Letter of 24 May 1866, The Astronomical Register 4, 164-165",
+    "short": "Dawes, 1866",
+    "how": "The observer’s own letter, written on the day after the last estimate.",
+    "print": "Printed in The Astronomical Register 4, 164 (1866). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1866AReg....4..164D",
+    "lang": "en",
+    "text": "Having observed the new star in Corona Borealis on the 18th and several subsequent nights, I beg to forward to you the results, in hopes they may be in time for comparison with the estimations of other observers. ==On the 18th, at 9h. ±, mag. = 4·7, by comparison with ε and δ Coronæ, which I assumed to be of 4 mag. On the 19th, mag. estimated = 5·2. On the 21st, = 6·3.== On the 23rd, …",
+    "en": "",
+    "note": "The next page continues: “I carefully gauged it by limiting apertures, and determined the mag. = 7·2”."
+  },
+  {
+    "year": 1866,
+    "when": "May 12",
+    "title": "T Coronae Borealis, the Blaze Star",
+    "rank": 13,
+    "at": "Brussels",
+    "gap": 0,
+    "image": "1866-brussels-quetelet",
+    "w": 1000,
+    "h": 246,
+    "box": [
+      [
+        0.057,
+        0.786,
+        0.425,
+        0.101
+      ],
+      [
+        0.516,
+        0.203,
+        0.337,
+        0.101
+      ]
+    ],
+    "who": "Ernest Quetelet",
+    "work": "Letter of 20 May 1866, Astronomische Nachrichten 67, 31-32",
+    "short": "Quetelet, 1866",
+    "how": "The observer’s own letter, written on the next day.",
+    "print": "Printed in the Astronomische Nachrichten 67, 31 (1866). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1866AN.....67...31Q",
+    "lang": "fr",
+    "text": "Un article de journal intitulé „une nouvelle étoile“ annonçait qu’un M. Courbebaisse, Ingénieur de ponts et chaussées, à Rochefort, avait observé le 13 dans la couronne une étoile nouvelle. On donnait une position approchée de cet astre qui le 13 devait avoir égalé l’éclat de Gemma, tandis que le 11 le même amateur n’avait rien vu dans cette position. ==Hier Samedi j’ai vu effectivement une étoile assez brillante que j’ai estimé de grandeur 5½.==",
+    "en": "A newspaper article entitled “A new star” reported that a Mr. Courbebaisse, an engineer of bridges and roads at Rochefort, had observed a new star in the Crown on the 13th. It gave an approximate position of this star, which was said to have equaled Gemma [the brightest star of Corona Borealis] on the 13th, while on the 11th the same amateur had seen nothing at this position. ==Yesterday, Saturday, I did indeed see a rather bright star, which I estimated at magnitude 5½.=="
+  },
+  {
+    "year": 1866,
+    "when": "May 12",
+    "title": "T Coronae Borealis, the Blaze Star",
+    "rank": 14,
+    "at": "Altona",
+    "gap": 0,
+    "image": "1866-altona-peters",
+    "w": 1000,
+    "h": 281,
+    "box": [
+      [
+        0.23,
+        0.782,
+        0.48,
+        0.092
+      ]
+    ],
+    "who": "Christian August Friedrich Peters",
+    "work": "Editor’s footnote, Astronomische Nachrichten 67, 32",
+    "short": "Peters at Altona, 1866",
+    "how": "The observer’s own note, printed in the journal that he edited, three days after the observation.",
+    "print": "Printed in the Astronomische Nachrichten 67, 32 (1866). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1866AN.....67...31Q",
+    "lang": "de",
+    "text": "==Am 23sten d. M. war der Stern nur noch schwach 7ter Grösse.== — P.",
+    "en": "==On the 23rd of this month the star was only faintly of the 7th magnitude.== P.",
+    "note": "Peters added this note below a letter of Ernest Quetelet from Brussels. It is signed with the initial of the editor."
+  },
+  {
+    "year": 1866,
+    "when": "May 12",
+    "title": "T Coronae Borealis, the Blaze Star",
+    "rank": 15,
+    "at": "Sydenham",
+    "gap": 0,
+    "image": "1866-sydenham-chambers",
+    "w": 1000,
+    "h": 253,
+    "box": [
+      [
+        0.31,
+        0.624,
+        0.684,
+        0.12
+      ],
+      [
+        0.006,
+        0.744,
+        0.988,
+        0.124
+      ],
+      [
+        0.006,
+        0.868,
+        0.398,
+        0.124
+      ]
+    ],
+    "who": "George Frederick Chambers",
+    "work": "Letter of 23 May 1866, The Astronomical Register 4, 164",
+    "short": "Chambers, 1866",
+    "how": "The observer’s own letter, written two days after the observation.",
+    "print": "Printed in The Astronomical Register 4, 164 (1866). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1866AReg....4..164C",
+    "lang": "en",
+    "text": "May 21. Turned the telescope on to the assigned place of the new star, and found it immediately. Hind speaks of it as free from colour, but to my eye it seemed from the first to have a distinct pale orange tinge. The appearance was peculiarly that of a sharp stellar point, herein conflicting with Talmage’s testimony. ==The magnitude of the stranger was almost exactly equal to that of another star in the field with and south of ε Coronæ, each, I suppose, being about the 6½th.==",
+    "en": ""
+  },
+  {
+    "year": 1866,
+    "when": "May 12",
+    "title": "T Coronae Borealis, the Blaze Star",
+    "rank": 16,
+    "at": "Vienna",
+    "gap": 0,
+    "image": "1866-vienna-weiss",
+    "w": 1000,
+    "h": 359,
+    "box": [
+      [
+        0.93,
+        0.444,
+        0.062,
+        0.133
+      ],
+      [
+        0.007,
+        0.582,
+        0.985,
+        0.133
+      ],
+      [
+        0.007,
+        0.719,
+        0.985,
+        0.133
+      ],
+      [
+        0.007,
+        0.857,
+        0.778,
+        0.133
+      ]
+    ],
+    "who": "Edmund Weiss",
+    "work": "Letter of 24 May 1866, Astronomische Nachrichten 67, 89",
+    "short": "Weiss, 1866",
+    "how": "The observer’s own letter, written on the next day.",
+    "print": "Printed in the Astronomische Nachrichten 67, 89 (1866). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1866AN.....67...89W",
+    "lang": "de",
+    "text": "Director v. Littrow theilte mir gestern aus einem Schreiben des Herrn Stephan aus Paris eine beiläufige Position des Gestirnes mit, das Herr Courbebaisse zu Rochefort am 13. d. M. als Stern zweiter Grösse in der Krone aufleuchten sah. ==Am Abende desselben Tages (23. Mai 11h) bestimmte ich die Grösse dieses Sternes durch Vergleichung mit 4 Nachbarsternen von nahe gleicher Helligkeit zu 8,0==, und seine …",
+    "en": "Yesterday Director von Littrow gave me, from a letter of Mr. Stephan in Paris, the approximate position of the star that Mr. Courbebaisse at Rochefort saw flare up in the Crown on the 13th of this month as a star of the second magnitude. ==On the evening of the same day (23 May, 11 h) I determined the magnitude of this star as 8.0, by comparing it with four neighboring stars of nearly the same brightness==, and its …"
+  },
+  {
+    "year": 1866,
+    "when": "May 12",
+    "title": "T Coronae Borealis, the Blaze Star",
+    "rank": 17,
+    "at": "Clinton, New York",
+    "gap": 0,
+    "image": "1866-clinton-peters",
+    "w": 1000,
+    "h": 500,
+    "box": [
+      [
+        0.232,
+        0.507,
+        0.543,
+        0.482
+      ]
+    ],
+    "who": "Christian Heinrich Friedrich Peters",
+    "work": "Letter of 21 June 1866, Astronomische Nachrichten 67, 203",
+    "short": "Peters at Clinton, 1866",
+    "how": "The observer’s own letter, written on the day after the last estimate.",
+    "print": "Printed in the Astronomische Nachrichten 67, 203 (1866). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1866AN.....67..203S",
+    "lang": "de",
+    "text": "Der merkwürdige Variabilis in der Krone ist zufolge einer Beobachtung von gestern Nacht noch in einem langsamen Abnehmen. Einige Grössenschätzungen sind die folgenden, wobei im Allgemeinen die der „Durchmusterung“ zu Grunde gelegt sind. ==Mai 23 … 8m0; 25 … 8.1; 31 … 8.4; Juni 4 … 8.7; 10 … 8.8; 20 … 9.1==",
+    "en": "According to an observation of last night, the remarkable variable in the Crown is still slowly fading. Some estimates of its magnitude follow, which are in general based on those of the “Durchmusterung” [the Bonn star catalog]: ==23 May, 8.0; 25 May, 8.1; 31 May, 8.4; 4 June, 8.7; 10 June, 8.8; 20 June, 9.1.==",
+    "note": "The middle column of the table gives the hour of each estimate, in mean time."
+  },
+  {
+    "year": 1866,
+    "when": "May 12",
+    "title": "T Coronae Borealis, the Blaze Star",
+    "rank": 18,
+    "at": "Göttingen",
+    "gap": 0,
+    "image": "1866-gottingen-behrmann",
+    "w": 1000,
+    "h": 513,
+    "box": [
+      [
+        0.38,
+        0.21,
+        0.262,
+        0.462
+      ]
+    ],
+    "who": "Carl Behrmann",
+    "work": "Letter of 7 August 1866, Astronomische Nachrichten 67, 302",
+    "short": "Behrmann, 1866",
+    "how": "The observer’s own report, written two months after the last estimate.",
+    "print": "Printed in the Astronomische Nachrichten 67, 302 (1866). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1866AN.....67..301B",
+    "lang": "de",
+    "text": "Hiernach ergeben sich also nachstehende Helligkeiten für den neuen Veränderlichen: ==Mai 24 7.6; Juni 1 8.6; 3 8.85; 7 8.9; 9 8.9.== Ueber die Farbe liess sich nach dem 24. Mai Nichts mehr aussagen.",
+    "en": "From this follow these magnitudes of the new variable: ==24 May, 7.6; 1 June, 8.6; 3 June, 8.85; 7 June, 8.9; 9 June, 8.9.== Nothing more could be said about its color after 24 May.",
+    "note": "Behrmann compared the star with four neighbors, whose magnitudes came from the Bonn star catalog."
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 2,
+    "at": "Vienna",
+    "gap": 0,
+    "image": "1876-vienna-weiss",
+    "w": 1000,
+    "h": 386,
+    "box": [
+      [
+        0.083,
+        0.013,
+        0.717,
+        0.121
+      ]
+    ],
+    "who": "Edmund Weiss",
+    "work": "Letter of 2 December 1876, Astronomische Nachrichten 89, 14",
+    "short": "Weiss, 1876",
+    "how": "The observer’s own letter, written on the next day.",
+    "print": "Printed in the Astronomische Nachrichten 89, 14 (1876). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1876AN.....89...13B",
+    "lang": "de",
+    "text": "==Die Grösse des Sternes schätzte ich 3.4==, und halte diese Angabe trotz der sehr ungünstigen Beschaffenheit der Luft für verhältnissmässig sicher, weil sie aus einer Vergleichung seiner Helligkeit mit der Helligkeit des in demselben Gesichtsfelde stehenden Sternes 75 Cygni abgeleitet wurde.",
+    "en": "==I estimated the magnitude of the star at 3.4==, and I consider this value relatively certain in spite of the very poor state of the air, because it was derived from a comparison of its brightness with that of the star 75 Cygni, which stands in the same field of view.",
+    "note": "The first column says that bad weather hid the star until the evening of 1 December, when it could be seen for a few moments through thin clouds."
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 3,
+    "at": "Paris",
+    "gap": 0,
+    "image": "1876-paris-henry",
+    "w": 1000,
+    "h": 460,
+    "box": [
+      [
+        0.043,
+        0.573,
+        0.945,
+        0.085
+      ],
+      [
+        0.009,
+        0.658,
+        0.225,
+        0.079
+      ]
+    ],
+    "who": "Paul Henry",
+    "work": "Remarks of Urbain Le Verrier, Comptes Rendus 83, 1098",
+    "short": "Henry at Paris, 1876",
+    "how": "The director of the Paris Observatory reports the observations of his staff, within days.",
+    "print": "Printed in the Comptes rendus of the Academy of Sciences in Paris 83, 1098 (1876). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/ComptesRendusAcademieDesSciences0083/page/n1092",
+    "lang": "fr",
+    "text": "Depuis la réception de la Lettre de M. Schmidt, le ciel a été presque constamment couvert à Paris. On a profité de quelques rares et demi-éclaircies pour faire les observations suivantes: M. Paul Henry, en comparant l’étoile à 915 Weisse, Hora XXI, trouve la position approchée: … ==L’étoile lui a paru de 5e grandeur. Elle est de couleur verdâtre, presque bleue==, si on la compare à 42304 Lalande, qui se trouve dans son voisinage. M. Cornu a examiné l’étoile, le samedi 2 décembre, en appliquant un spectroscope sur le grand équatorial de la tour de l’Est, qu’il a restauré.",
+    "en": "Since we received the letter of Mr. Schmidt, the sky at Paris has been overcast almost all the time. A few rare and partial clearings were used for the following observations. Mr. Paul Henry, comparing the star with 915 Weisse, hour XXI, finds the approximate position: … ==The star appeared to him of the 5th magnitude. It is of a greenish color, almost blue==, when it is compared with 42304 Lalande, which is near it. Mr. Cornu examined the star on Saturday, 2 December, with a spectroscope on the large equatorial telescope of the east tower, which he has restored.",
+    "note": "Alfred Cornu and Achille Cazin studied its light with spectroscopes at the same observatory on 2 December. A later note by Cornu puts the star between the 4th and the 5th magnitude."
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 4,
+    "at": "Berlin",
+    "gap": 0,
+    "image": "1876-berlin-becker",
+    "w": 1000,
+    "h": 171,
+    "box": [
+      [
+        0.04,
+        0.698,
+        0.447,
+        0.134
+      ],
+      [
+        0.003,
+        0.837,
+        0.484,
+        0.144
+      ],
+      [
+        0.507,
+        0.035,
+        0.464,
+        0.134
+      ]
+    ],
+    "who": "Ernst Becker",
+    "work": "Letter of 6 December 1876, Astronomische Nachrichten 89, 13-14",
+    "short": "Becker, 1876",
+    "how": "The observer’s own letter, written on the next day.",
+    "print": "Printed in the Astronomische Nachrichten 89, 13 (1876). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1876AN.....89...13B",
+    "lang": "de",
+    "text": "Von dem von J. Schmidt in Athen entdeckten neuen Sterne im Cygnus erhielt ich gestern, Dec. 5, die folgende Meridianbestimmung: … ==Der Stern erschien bei seinem Durchgang durch das Meridianfernrohr 4.5 Grösse; die Schätzung ist aber unsicher, da der Himmel nicht wolkenfrei war.==",
+    "en": "Yesterday, 5 December, I obtained the following measurement on the meridian of the new star in Cygnus that J. Schmidt discovered at Athens: … ==As it passed through the meridian telescope the star appeared of magnitude 4.5, but the estimate is uncertain, because the sky was not free of clouds.=="
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 5,
+    "at": "Berlin",
+    "gap": 0,
+    "image": "1876-berlin-vogel",
+    "w": 1000,
+    "h": 229,
+    "box": [
+      [
+        0.174,
+        0.471,
+        0.318,
+        0.103
+      ],
+      [
+        0.004,
+        0.575,
+        0.487,
+        0.1
+      ],
+      [
+        0.004,
+        0.674,
+        0.071,
+        0.103
+      ]
+    ],
+    "who": "Hermann Carl Vogel",
+    "work": "On Schmidt’s Nova in the Swan, Astronomische Nachrichten 89, 37",
+    "short": "Vogel, 1876",
+    "how": "The observer’s own report, written four days later.",
+    "print": "Printed in the Astronomische Nachrichten 89, 37 (1877). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1877AN.....89...37V",
+    "lang": "de",
+    "text": "Am 3. December erhielt ich die Nachricht von der Entdeckung des neuen Sterns, jedoch erlaubte die Ungunst der Witterung es nicht, den Stern vor dem 5. Dec. aufzusuchen. ==Der Stern erschien an diesem Tage, wo der Himmel sich auf einige Stunden aufhellte, 4.5 Grösse==, er scheint demnach beträchtlich an Helligkeit abgenommen zu haben, da Schmidt den Stern am 24. Nov. 3. Grösse schätzte. Die Farbe des Sterns ist nicht auffallend — gelbroth; das Spectrum ist eins der interessantesten, das ich kenne.",
+    "en": "On 3 December I received the news of the discovery of the new star, but the bad weather did not allow me to look for it before 5 December. ==On that day, when the sky cleared for some hours, the star appeared of magnitude 4.5.== It seems therefore to have faded considerably, since Schmidt estimated it at magnitude 3 on 24 November. The color of the star is not striking, yellowish red. Its spectrum is one of the most interesting that I know.",
+    "note": "Two pages later the report puts the star at the 5th magnitude, or perhaps a little fainter, on 8 December."
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 6,
+    "at": "Vienna",
+    "gap": 0,
+    "image": "1876-vienna-holetschek",
+    "w": 1000,
+    "h": 373,
+    "box": [
+      [
+        0.412,
+        0.493,
+        0.062,
+        0.248
+      ],
+      [
+        0.549,
+        0.117,
+        0.448,
+        0.064
+      ],
+      [
+        0.511,
+        0.181,
+        0.217,
+        0.062
+      ],
+      [
+        0.549,
+        0.245,
+        0.448,
+        0.062
+      ],
+      [
+        0.511,
+        0.307,
+        0.12,
+        0.06
+      ]
+    ],
+    "who": "Johann Holetschek",
+    "work": "Letter of 4 January 1877, Astronomische Nachrichten 89, 61-62",
+    "short": "Holetschek, December 1876",
+    "how": "The observer’s own report, written a month later.",
+    "print": "Printed in the Astronomische Nachrichten 89, 61 (1877). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1877AN.....89...61H",
+    "lang": "de",
+    "text": "Den von J. Schmidt am 24. Nov. 1876 entdeckten neuen Stern habe ich in der ersten Decemberhälfte am Meridiankreise beobachtet, so oft es die Witterung gestattete; … ==Dec. 5 … 4.5; 7 … 5.4; 8 … 5; 12 … 5.6== … ==Am 5. Dec. schätzte ich den Stern so hell wie π² Cygni, also 4.5 Grösse. Am 7. Dec. war er um etwa ⅓ Grösse schwächer als π² Cygni.== Am 8. Dec. bei sehr klarem Himmel war die eigenthümliche tiefgelbe Farbe des Sternes besonders auffallend; an Helligkeit kam er den beiden Sternen g Cygni und 74 Cygni ganz gleich. Am 12. Dec. erschien der Stern nicht viel schwächer als g Cygni und 74 Cygni.",
+    "en": "I observed the new star that J. Schmidt discovered on 24 November 1876 with the meridian circle in the first half of December, as often as the weather allowed. … ==5 December, 4.5; 7 December, 5.4; 8 December, 5; 12 December, 5.6.== … ==On 5 December I estimated the star as bright as Pi-2 Cygni, that is, of magnitude 4.5. On 7 December it was fainter than Pi-2 Cygni by about a third of a magnitude.== On 8 December, in a very clear sky, the peculiar deep yellow color of the star was especially striking. In brightness it was quite equal to the two stars g Cygni and 74 Cygni. On 12 December the star appeared not much fainter than g Cygni and 74 Cygni.",
+    "note": "The magnitudes in the table are in the notation of the German star catalogs: 5.4 lies between 5 and 4, and nearer to 5, and 5.6 lies between 5 and 6, and nearer to 5."
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 7,
+    "at": "Twickenham",
+    "gap": 0,
+    "image": "1876-twickenham-hind",
+    "w": 1000,
+    "h": 175,
+    "box": [
+      [
+        0.161,
+        0.598,
+        0.831,
+        0.189
+      ],
+      [
+        0.008,
+        0.795,
+        0.983,
+        0.197
+      ]
+    ],
+    "who": "John Russell Hind",
+    "work": "Report of the Council, Monthly Notices 37, 200",
+    "short": "Hind on 13 December 1876",
+    "how": "A report of the Royal Astronomical Society, two months later, gives the observation.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 37, 200 (1877). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1877MNRAS..37..200.",
+    "lang": "en",
+    "text": "Principally for this reason, but also in consequence of almost continuous unfavourable weather afterwards, very few observations of the star have been made in this country. ==When seen by Mr. Hind on December 13, it had receded to the sixth magnitude, and was without a trace of colour.==",
+    "en": ""
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 8,
+    "at": "Dun Echt",
+    "gap": 0,
+    "image": "1877-dun-echt-copeland",
+    "w": 1000,
+    "h": 429,
+    "box": [
+      [
+        0.858,
+        0.441,
+        0.135,
+        0.109
+      ],
+      [
+        0.007,
+        0.551,
+        0.986,
+        0.109
+      ],
+      [
+        0.007,
+        0.664,
+        0.708,
+        0.109
+      ]
+    ],
+    "who": "Ralph Copeland",
+    "work": "Letter of 8 January 1877, Astronomische Nachrichten 89, 61",
+    "short": "Copeland, January 1877",
+    "how": "The observer’s own letter, written six days after the observation.",
+    "print": "Printed in the Astronomische Nachrichten 89, 61 (1877). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1877AN.....89...61C",
+    "lang": "en",
+    "text": "Since the receipt of the first account of Dr. Schmidt’s Nova the weather here has generally been of the most unfavourable character, and it was not until January 2nd that the new star could be examined with the 15-in Refractor of this Observatory. ==On the evening of that day the Nova was of about the 7th magnitude and of a decided red colour.== The spectrum, as shown in a Spectroscope of Dr. Vogel’s construction, was of surprising brilliancy, and consisted of a …",
+    "en": "",
+    "note": "On 9 January Copeland again estimated the star at the 7th magnitude, red with a clear tinge of purple."
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 9,
+    "at": "Rome",
+    "gap": 0,
+    "image": "1877-rome-secchi",
+    "w": 1000,
+    "h": 244,
+    "box": [
+      [
+        0.082,
+        0.021,
+        0.915,
+        0.193
+      ],
+      [
+        0.007,
+        0.221,
+        0.99,
+        0.186
+      ],
+      [
+        0.007,
+        0.414,
+        0.777,
+        0.193
+      ]
+    ],
+    "who": "Angelo Secchi",
+    "work": "Letter of 9 January 1877, Astronomische Nachrichten 89, 63",
+    "short": "Secchi, 1877",
+    "how": "The observer’s own letter, written on the next day.",
+    "print": "Printed in the Astronomische Nachrichten 89, 63 (1877). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1877AN.....89...61H",
+    "lang": "fr",
+    "text": "==Hier soir j’ai observé l’étoile de M. Schmidt: elle était de 7ème ou 8ème gr. d’une couleur tendant au verdatre, mais plus jaune que le jour précédent.== Le spectre est formé de deux fortes lignes dont une correspond à l’Hydrogène, l’autre au magnesium.",
+    "en": "==Yesterday evening I observed the star of Mr. Schmidt. It was of the 7th or 8th magnitude, of a color tending to greenish, but yellower than on the day before.== The spectrum is formed of two strong lines, one of which corresponds to hydrogen, the other to magnesium."
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 10,
+    "at": "Athens",
+    "gap": 0,
+    "image": "1877-athens-schmidt",
+    "w": 1000,
+    "h": 391,
+    "box": [
+      [
+        0.534,
+        0.259,
+        0.463,
+        0.123
+      ],
+      [
+        0.009,
+        0.382,
+        0.988,
+        0.123
+      ],
+      [
+        0.009,
+        0.509,
+        0.667,
+        0.123
+      ]
+    ],
+    "who": "Julius Schmidt",
+    "work": "Report of 3 March 1877, Astronomische Nachrichten 89, 159",
+    "short": "Schmidt, March 1877",
+    "how": "The discoverer’s own report on the fading star.",
+    "print": "Printed in the Astronomische Nachrichten 89, 159 (1877). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1877AN.....89..159S",
+    "lang": "de",
+    "text": "Seit meinem letzten Berichte hat der Stern keine Erscheinungen gezeigt, die zu einer wiederholten Mittheilung veranlassen konnten. ==Die Abnahme des Lichtes war im Februar eine sehr langsame, und da der Stern zuletzt nur von der 8ten Grösse war==, und Abends tief am N.W.-Horizonte stand, musste ich die Beobachtungen für diese Zeit beenden. Doch werde ich ihn gelegentlich am Morgenhimmel aufsuchen.",
+    "en": "Since my last report the star has shown nothing that could give occasion for another message. ==In February its light faded very slowly, and since the star was in the end only of the 8th magnitude==, and stood low above the northwest horizon in the evening, I had to end the observations for this season. But I will look for it now and then in the morning sky."
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 11,
+    "at": "Dun Echt",
+    "gap": 0,
+    "image": "1877-dun-echt-copeland-september",
+    "w": 1000,
+    "h": 440,
+    "box": [
+      [
+        0.757,
+        0.119,
+        0.239,
+        0.11
+      ],
+      [
+        0.004,
+        0.229,
+        0.993,
+        0.11
+      ]
+    ],
+    "who": "Ralph Copeland",
+    "work": "On Schmidt’s Nova Cygni, 5 September 1877, Astronomische Nachrichten 90, 351",
+    "short": "Copeland, September 1877",
+    "how": "The observer’s own letter, written three days after the observation.",
+    "print": "Printed in the Astronomische Nachrichten 90, 351 (1877). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1877AN.....90..351C",
+    "lang": "en",
+    "text": "On September 2nd 1877 I examined this star with the 15-inch Refractor of this observatory. ==It was found to be of the 10.5 magnitude and of a decided blue tint==, especially when viewed in the same field with the reddish star B. D. + 42°4184 which it precedes by about 25s. Viewed through a low power eye-piece and a powerful direct vision prism, held between the eye & the eye-piece, the light of the star was found to be absolutely monochromatic.",
+    "en": "",
+    "note": "Copeland concluded from its light that “a star has changed into a planetary nebula of small angular diameter”."
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 12,
+    "at": "Vienna",
+    "gap": 0,
+    "image": "1877-vienna-holetschek",
+    "w": 1000,
+    "h": 489,
+    "box": [
+      [
+        0.662,
+        0.197,
+        0.335,
+        0.102
+      ],
+      [
+        0.004,
+        0.299,
+        0.992,
+        0.102
+      ],
+      [
+        0.004,
+        0.402,
+        0.992,
+        0.102
+      ],
+      [
+        0.004,
+        0.504,
+        0.992,
+        0.098
+      ],
+      [
+        0.004,
+        0.602,
+        0.315,
+        0.098
+      ]
+    ],
+    "who": "Johann Holetschek",
+    "work": "Letter of 2 February 1878, Astronomische Nachrichten 92, 77",
+    "short": "Holetschek, September 1877",
+    "how": "The observer’s own report, written four months later.",
+    "print": "Printed in the Astronomische Nachrichten 92, 77 (1878). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1878AN.....92...77H",
+    "lang": "de",
+    "text": "Ende September 1877 versuchte ich am 4zölligen Meridiankreise der hiesigen Sternwarte noch einige Positionen dieses Sternes zu erhalten. ==Zu diesem Zwecke betrachtete ich ihn am 28. September zunächst bei vollkommen dunklem Gesichtsfelde und schätzte ihn um fast eine Grössenklasse schwächer als B.D. + 42°4184, somit 10. Grösse.== Auch an den folgenden Tagen, dem 29. und 30. Sept., war seine Helligkeit so gering, dass er nur eine ganz geringe Fadenbeleuchtung vertrug, …",
+    "en": "At the end of September 1877 I tried to obtain a few more positions of this star with the 4-inch meridian circle of the observatory here. ==For this purpose I first looked at it on 28 September with a completely dark field of view, and estimated it almost one magnitude fainter than B.D. +42°4184, and so of magnitude 10.== On the following days too, 29 and 30 September, it was so faint that it allowed only very weak light on the threads of the telescope, …",
+    "note": "Holetschek adds that the estimate for 29 and 30 September was also magnitude 10."
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 13,
+    "at": "Sunderland",
+    "gap": 3,
+    "image": "1880-sunderland-backhouse",
+    "w": 1000,
+    "h": 267,
+    "box": [
+      [
+        0.756,
+        0.011,
+        0.234,
+        0.129
+      ],
+      [
+        0.006,
+        0.152,
+        0.984,
+        0.14
+      ],
+      [
+        0.006,
+        0.295,
+        0.142,
+        0.129
+      ],
+      [
+        0.569,
+        0.58,
+        0.421,
+        0.129
+      ],
+      [
+        0.006,
+        0.72,
+        0.765,
+        0.136
+      ]
+    ],
+    "who": "Thomas William Backhouse",
+    "work": "Letter of 8 January 1880, The Astronomical Register 18, 47",
+    "short": "Backhouse, 1880",
+    "how": "The observer’s own letter, three years after the outburst.",
+    "print": "Printed in The Astronomical Register 18, 47 (1880). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1880AReg...18...47B",
+    "lang": "en",
+    "text": "It would be interesting to hear whether ==this star is still visible in powerful telescopes, as it is so no longer in my 4¼-inch refractor.== The nights, however, were not quite perfect when I last looked for it. Is not this continued fading opposed to the idea of its being a planetary nebula? ==for it is certainly now much fainter than the 12½ mag. star noted by Schmidt== as following it by 4·6s. and 20″ further N.",
+    "en": ""
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 5,
+    "at": "Heidelberg",
+    "gap": 0,
+    "image": "1891-heidelberg-wolf",
+    "w": 1000,
+    "h": 424,
+    "box": [
+      [
+        0.553,
+        0.396,
+        0.426,
+        0.096
+      ],
+      [
+        0.019,
+        0.492,
+        0.959,
+        0.096
+      ],
+      [
+        0.019,
+        0.588,
+        0.461,
+        0.096
+      ]
+    ],
+    "who": "Max Wolf",
+    "work": "Letter of 13 February 1892, Astronomische Nachrichten 129, 79",
+    "short": "Wolf’s plate of 1891",
+    "how": "The photographer’s own letter about a plate taken two months before the star became known.",
+    "print": "Printed in the Astronomische Nachrichten 129, 79 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129...75C",
+    "lang": "de",
+    "text": "Auf einer mit dem kleinen 2¼ z. Hermagis 1891 Dec. 8, 9h 0m–9h 21m M. Z. H. aufgenommenen Platte befindet sich auch der Ort des neuen Sterns. ==Die Platte zeigt, dass sich dort damals kein Stern der 8. Grösse der BD.-Scala, oder heller als 8. Grösse befand.== Diese Notiz mag in Verbindung mit Prof. Pickering’s Mittheilungen einen Anhalt bieten zur Fixirung des Momentes der Zunahme.",
+    "en": "A plate taken with the small Hermagis lens of 2¼ inches on 8 December 1891, from 9:00 to 9:21 Heidelberg mean time, also contains the place of the new star. ==The plate shows that there was then no star there of the 8th magnitude on the scale of the Bonn catalog, or brighter than the 8th magnitude.== Together with Professor Pickering’s reports, this note may help to fix the moment of the increase."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 6,
+    "at": "Edinburgh",
+    "gap": 0,
+    "image": "1892-edinburgh-anderson",
+    "w": 1000,
+    "h": 947,
+    "box": [
+      [
+        0.106,
+        0.427,
+        0.876,
+        0.043
+      ],
+      [
+        0.02,
+        0.47,
+        0.963,
+        0.043
+      ],
+      [
+        0.02,
+        0.513,
+        0.426,
+        0.043
+      ]
+    ],
+    "who": "Thomas D. Anderson, reported by Ralph Copeland",
+    "work": "Letter of 10 February 1892, Astronomische Nachrichten 129, 75",
+    "short": "Anderson’s discovery, 1892",
+    "how": "A letter by the Astronomer Royal for Scotland, which quotes the discoverer.",
+    "print": "Printed in the Astronomische Nachrichten 129, 75 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129...75C",
+    "lang": "en",
+    "text": "Dr. Anderson is “almost certain” that he first saw the Nova about 14h G. M. T. on January 23 of this year. He also believes that he saw it twice during the following week at the same hour, but did not note the day. ==On each of these occasions he supposed it to be 26 Aurigae, but was surprised at its brightness, which slightly exceeded that of χ Aurigae.== At 14h G. M. T. on January 30, 1892, Dr. Anderson again saw the star, and this time having recourse to a celestial atlas at once established its character as a Nova. In the morning the anonymous post-card announcing the discovery was written. In a subsequent letter Dr. Anderson adds expressly: “on each of the nights on which I saw it, it was of almost exactly the same magnitude as its neighbour χ. It surpassed χ only very slightly. Certainly on no occasion did it take other than a low position among fifth magnitude stars, otherwise I could not have mistaken it for 26.”",
+    "en": "",
+    "note": "Astronomers then counted the hours from noon, so 14h on 23 January is 2 o’clock in the morning of 24 January."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 7,
+    "at": "Kiel",
+    "gap": 0,
+    "image": "1892-kiel-krueger",
+    "w": 1000,
+    "h": 136,
+    "box": [
+      [
+        0.078,
+        0.026,
+        0.842,
+        0.136
+      ],
+      [
+        0.348,
+        0.169,
+        0.261,
+        0.143
+      ]
+    ],
+    "who": "A. Krueger",
+    "work": "Note of 3 February 1892, Astronomische Nachrichten 129, 59",
+    "short": "Krueger at Kiel, 1892",
+    "how": "The director’s own note, written on the next day.",
+    "print": "Printed in the Astronomische Nachrichten 129, 59 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129S..59C",
+    "lang": "de",
+    "text": "==Auf der hiesigen Sternwarte wurde der neue Stern gestern Abend an der oben bezeichneten Stelle==, nämlich 1892.0: α = 5h 25m 4s, δ = +30° 21′ ==als etwa hell 5. Grösse gesehen.== Herr F. Kroeger konnte kurz, ehe Wolken heraufzogen, constatiren, dass das Spectrum zum Typus IIb nach Vogel gehört … Farbe des Sterns dunkel strohgelb.",
+    "en": "==At the observatory here the new star was seen yesterday evening at the place given above==, namely, for 1892.0, right ascension 5h 25m 4s and declination +30° 21′, ==with a brightness of about the 5th magnitude.== Shortly before clouds came up, Mr. F. Kroeger could establish that the spectrum belongs to Vogel’s type IIb … The color of the star is dark straw yellow."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 8,
+    "at": "Edinburgh",
+    "gap": 0,
+    "image": "1892-edinburgh-copeland-table",
+    "w": 1000,
+    "h": 507,
+    "box": [
+      [
+        0.255,
+        0.496,
+        0.43,
+        0.067
+      ],
+      [
+        0.425,
+        0.909,
+        0.259,
+        0.071
+      ]
+    ],
+    "who": "Ralph Copeland",
+    "work": "Magnitudes of Nova Aurigae, Publications of the Astronomical Society of the Pacific 4, 230",
+    "short": "Copeland’s six nights, 1892",
+    "how": "The observer’s magnitudes, printed later in the year by astronomers in California.",
+    "print": "Printed in the Publications of the Astronomical Society of the Pacific 4, 230 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://doi.org/10.1086/120507",
+    "lang": "en",
+    "text": "In order that our readers may have a record of the magnitudes beginning with the date of discovery, we append the observations made at Edinburgh by Dr. Copeland, Astronomer Royal for Scotland, on the first six days of February: … ==1892, Feb. 1d 6h 5.56 … 6 7 4.55==",
+    "en": "",
+    "note": "The star brightened from magnitude 5.56 on 1 February to 4.55 on 6 February."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 9,
+    "at": "Europe",
+    "gap": 0,
+    "image": "1892-europe-lohse",
+    "w": 1000,
+    "h": 801,
+    "box": [
+      [
+        0.066,
+        0.437,
+        0.697,
+        0.039
+      ],
+      [
+        0.072,
+        0.828,
+        0.805,
+        0.039
+      ]
+    ],
+    "who": "J. Gerhard Lohse",
+    "work": "Estimations of the magnitude of Nova Aurigae, Monthly Notices 52, 508",
+    "short": "Lohse’s estimates, 1892",
+    "how": "The observer’s own list, printed three months later.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 52, 508 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892MNRAS..52..508L",
+    "lang": "en",
+    "text": "1892 February 1, 6h 25m G.M.T., 26 Aurigæ = Nova … February 3, 11h 10m G.M.T., Nova 2 χ Aurigæ. February 4, 6h 40m G.M.T., Nova = χ Aurigæ. February 5, 7h 20m G.M.T., Nova 3, perhaps 5, χ Aurigæ. ==February 6, 7h 10m G.M.T., Nova 7 χ Aurigæ.== … February 22, 10h 48m G.M.T., 26 Aurigæ 3 Nova, Nova = b, Nova is a little red. ==March 23, 11h 0m G.M.T., Nova has become invisible.== … The observations were made with an opera-glass by Schröder.",
+    "en": "",
+    "note": "“Nova 7 χ” means that the new star was seven steps brighter than the star Chi Aurigae. Lohse’s table gives this night as magnitude 4.1, the brightest certain estimate of the series. The page does not name the place of observation."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 10,
+    "at": "Greenwich",
+    "gap": 0,
+    "image": "1892-greenwich-christie",
+    "w": 1000,
+    "h": 1284,
+    "box": [
+      [
+        0.097,
+        0.245,
+        0.822,
+        0.028
+      ],
+      [
+        0.008,
+        0.828,
+        0.91,
+        0.026
+      ],
+      [
+        0.006,
+        0.862,
+        0.913,
+        0.026
+      ]
+    ],
+    "who": "William Christie",
+    "work": "On the Photographic Magnitude of Nova Aurigae, as Determined at the Royal Observatory, Greenwich, Monthly Notices 53, 28",
+    "short": "Greenwich photographs, 1892",
+    "how": "The Astronomer Royal’s own report on photographs of the same year.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 53, 28 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892MNRAS..53...27C",
+    "lang": "en",
+    "text": "The initials A.E., E.R., A.R., W.C., C. are those of Miss Everett, Miss Rix, Miss Russell, Mr. Christie, and Mr. Criswick respectively. … Photographic Magnitude of Nova Aurigæ from Comparisons with Four Stars, 8–9 Mag. … Mean Adopted Magnitude. … ==Feb. … 3 … 3·57 … Apr. 1 … 14·37 … Aug. 30 … 11·78==",
+    "en": "",
+    "note": "The table gives the magnitudes on photographs, which three women on the staff measured for the most part. The star was brightest on the plate of 3 February, had fallen below magnitude 14 on 1 April and was bright enough to be measured again at the end of August."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 11,
+    "at": "Tow Law",
+    "gap": 0,
+    "image": "1892-tow-law-espin",
+    "w": 1000,
+    "h": 693,
+    "box": [
+      [
+        0.013,
+        0.247,
+        0.446,
+        0.039
+      ],
+      [
+        0.189,
+        0.422,
+        0.269,
+        0.041
+      ],
+      [
+        0.662,
+        0.723,
+        0.327,
+        0.128
+      ],
+      [
+        0.742,
+        0.853,
+        0.247,
+        0.041
+      ],
+      [
+        0.572,
+        0.896,
+        0.418,
+        0.041
+      ]
+    ],
+    "who": "T. E. Espin",
+    "work": "Spectroscopic Observations and Light Curve of Nova Aurigae, Journal of the British Astronomical Association 2, 331",
+    "short": "Espin’s table, 1892",
+    "how": "The observer’s own table, printed in the next month.",
+    "print": "Printed in the Journal of the British Astronomical Association 2, 331 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892JBAA....2..328E",
+    "lang": "en",
+    "text": "The observations were made with a binocular. The star appeared slightly reddish … ==1892—Feb. 3 … 5·3 … 8 … 4·7 … [Mar.] 18 … 9·0 Certainly seen. … Not seen. 19, 20, 21 … Not seen.==",
+    "en": "",
+    "note": "The first two sentences stand on the page before the table. The brightest of the estimates is 4.7, on 8 February. On 18 March the star was still seen at 7:30 in the evening, but not at 10."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 12,
+    "at": "Oxford",
+    "gap": 0,
+    "image": "1892-oxford-radcliffe",
+    "w": 1000,
+    "h": 1451,
+    "box": [
+      [
+        0.007,
+        0.166,
+        0.98,
+        0.037
+      ],
+      [
+        0.077,
+        0.946,
+        0.815,
+        0.021
+      ]
+    ],
+    "who": "E. J. Stone",
+    "work": "Estimations of Magnitude of Nova Aurigae, made at the Radcliffe Observatory, Oxford, Monthly Notices 52, 430",
+    "short": "The Radcliffe Observatory, 1892",
+    "how": "The director’s report on the estimates of the observatory’s staff, printed in the next month.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 52, 430 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892MNRAS..52..430S",
+    "lang": "en",
+    "text": "Observed Magnitude of Nova. … ==Feb. 3 F. B. 4·4 … Transit-circle observation. No colour to star.== … 22 W. 9·6 … Not very red, but occasionally a deep red flicker seemed to pass over the image. … ==31 W. 14·0 … Not continuously seen.==",
+    "en": "",
+    "note": "The initials stand for Stone, Wickham, Robinson and Bellamy. The star fell from magnitude 4.4 on 3 February to 14.0 on 31 March."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 13,
+    "at": "Pulkovo",
+    "gap": 0,
+    "image": "1892-pulkovo-lindemann",
+    "w": 1000,
+    "h": 1294,
+    "box": [
+      [
+        0.633,
+        0.069,
+        0.357,
+        0.029
+      ],
+      [
+        0.016,
+        0.1,
+        0.973,
+        0.03
+      ],
+      [
+        0.016,
+        0.132,
+        0.973,
+        0.03
+      ],
+      [
+        0.136,
+        0.799,
+        0.276,
+        0.033
+      ],
+      [
+        0.563,
+        0.799,
+        0.283,
+        0.033
+      ]
+    ],
+    "who": "E. Lindemann",
+    "work": "Letter of 18 April 1892, Astronomische Nachrichten 129, 367",
+    "short": "Lindemann at Pulkovo, 1892",
+    "how": "The observer’s own letter of the same spring.",
+    "print": "Printed in the Astronomische Nachrichten 129, 367 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129..363V",
+    "lang": "de",
+    "text": "Für photometrische Messungen war die Witterung (Kälte und Wind) weniger günstig, und ich zog es vor, ==den Stern regelmässig durch Stufenschätzungen mit Hülfe eines zweizölligen Merz’schen Handfernrohrs mit grossem Gesichtsfelde zu verfolgen== … ==Febr. 6 4m8 … Febr. 24 5m9== …",
+    "en": "The weather (cold and wind) was less favorable for measurements with the photometer, and I preferred ==to follow the star regularly by estimates in steps with a two-inch Merz hand telescope with a large field of view== … ==6 February 4.8 … 24 February 5.9== …"
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 14,
+    "at": "Birkdale",
+    "gap": 0,
+    "image": "1892-birkdale-baxendell",
+    "w": 1000,
+    "h": 800,
+    "box": [
+      [
+        0.143,
+        0.507,
+        0.848,
+        0.071
+      ],
+      [
+        0.143,
+        0.729,
+        0.848,
+        0.071
+      ]
+    ],
+    "who": "Joseph Baxendell the younger",
+    "work": "The New Star in Auriga, Journal of the British Astronomical Association 2, 280",
+    "short": "Baxendell at Birkdale, 1892",
+    "how": "The observer’s own report, printed in the next month.",
+    "print": "Printed in the Journal of the British Astronomical Association 2, 280 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892JBAA....2..280B",
+    "lang": "en",
+    "text": "The star was carefully compared, upon each clear evening, with either χ or 26 Aurigæ (frequently with both). An opera-glass of moderate size was invariably employed. … ==[February] 8 … 4·8 Unquestionably brighter than upon the 6th.== … ==16 … 5·95 Does light of Nova fluctuate somewhat?==",
+    "en": ""
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 15,
+    "at": "Hamburg",
+    "gap": 0,
+    "image": "1892-hamburg-luther",
+    "w": 1000,
+    "h": 587,
+    "box": [
+      [
+        0.122,
+        0.009,
+        0.145,
+        0.034
+      ],
+      [
+        0.746,
+        0.149,
+        0.098,
+        0.035
+      ],
+      [
+        0.077,
+        0.869,
+        0.71,
+        0.035
+      ]
+    ],
+    "who": "Wilhelm Luther",
+    "work": "Beobachtungen der Nova Aurigae in Hamburg, Astronomische Nachrichten 131, 145",
+    "short": "Luther at Hamburg, 1892",
+    "how": "The observer’s own report, written in September of the same year.",
+    "print": "Printed in the Astronomische Nachrichten 131, 143–146 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....131..143L",
+    "lang": "de",
+    "text": "Die Helligkeitsdifferenz Nova — * (6m0) BD. +30°963 wurde geschätzt: ==Febr. 6 —1m0== … März 3 0.0 … ==15 +1.8== … ==März 30 um 8h5 M. Z. und März 31 um 10h0 M. Z. erschien die Nova 12.5 Grösse.==",
+    "en": "The difference in brightness between the nova and the star BD +30°963 (magnitude 6.0) was estimated: ==6 February, 1.0 brighter== … 3 March, no difference … ==15 March, 1.8 fainter== … ==On 30 March at 8.5 hours mean time and on 31 March at 10.0 hours mean time the nova appeared of magnitude 12.5.==",
+    "note": "The words before the table stand at the foot of the page before. In the table a minus sign means that the new star was the brighter one."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 16,
+    "at": "Princeton",
+    "gap": 0,
+    "image": "1892-princeton-young",
+    "w": 1000,
+    "h": 265,
+    "box": [
+      [
+        0.039,
+        0.017,
+        0.943,
+        0.122
+      ],
+      [
+        0.014,
+        0.16,
+        0.968,
+        0.122
+      ],
+      [
+        0.014,
+        0.303,
+        0.968,
+        0.122
+      ],
+      [
+        0.014,
+        0.445,
+        0.69,
+        0.118
+      ]
+    ],
+    "who": "C. A. Young",
+    "work": "Report from Princeton, Astronomy and Astro-Physics 11, 291",
+    "short": "Young at Princeton, 1892",
+    "how": "The observer’s own report of 20 February 1892.",
+    "print": "Printed in Astronomy and Astro-Physics 11, 291 (1892). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/sim_astronomy-and-astro-physics_1892-04_11_4/page/n40",
+    "lang": "en",
+    "text": "==On Feb. 6th the star was easily visible to the naked eye, and was estimated as about a quarter of a magnitude brighter than χ Aurigæ; by the 15th it had fallen off very sensibly, and was about a quarter of a magnitude fainter than χ.== From six meridian circle observations of the star in connection with β Tauri, Mr. Reed has found for its mean place, Jan. 1, 1892, α = 5h 25m 3s.30, δ = + 30° 21′ 49″.2.",
+    "en": ""
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 17,
+    "at": "Strasbourg",
+    "gap": 0,
+    "image": "1892-strasbourg-schwarzschild",
+    "w": 1000,
+    "h": 723,
+    "box": [
+      [
+        0.241,
+        0.346,
+        0.618,
+        0.057
+      ],
+      [
+        0.227,
+        0.462,
+        0.632,
+        0.054
+      ]
+    ],
+    "who": "Karl Schwarzschild",
+    "work": "Beobachtungen von Veränderlichen Sternen und der Nova Aurigae, Astronomische Nachrichten 129, 404",
+    "short": "Schwarzschild, a student, 1892",
+    "how": "The observer’s own table, dated 4 March 1892, when Schwarzschild was a student.",
+    "print": "Printed in the Astronomische Nachrichten 129, 404 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129..399S",
+    "lang": "de",
+    "text": "8) Nova Aurigae. … ==8 [Febr.] 7.4 χ 4 v, v 3 p 5.47== … ==20 9.0 v = p 6.00== … Die Beobachtungen sind mit dem Sucher des erwähnten Cometensuchers (1 Zoll Oeffnung) angestellt.",
+    "en": "8) Nova Aurigae. … ==8 February, 7.4 hours: four steps fainter than Chi Aurigae, three steps brighter than the star p, magnitude 5.47== … ==20 February, 9.0 hours: equal to p, magnitude 6.00== … The observations were made with the finder (1 inch aperture) of the comet seeker mentioned above.",
+    "note": "In the table the letter v stands for the new star, and the number between two letters is the difference in steps of brightness."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 18,
+    "at": "Berlin",
+    "gap": 0,
+    "image": "1892-berlin-archenhold",
+    "w": 1000,
+    "h": 579,
+    "box": [
+      [
+        0.603,
+        0.177,
+        0.387,
+        0.068
+      ],
+      [
+        0.013,
+        0.248,
+        0.412,
+        0.068
+      ],
+      [
+        0.04,
+        0.553,
+        0.406,
+        0.071
+      ],
+      [
+        0.608,
+        0.845,
+        0.309,
+        0.071
+      ]
+    ],
+    "who": "F. S. Archenhold",
+    "work": "Reports of 9 to 17 February 1892, Astronomische Nachrichten 129, 77",
+    "short": "Archenhold’s estimates, 1892",
+    "how": "The observer’s own report of the same month.",
+    "print": "Printed in the Astronomische Nachrichten 129, 77 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129...75C",
+    "lang": "de",
+    "text": "Die Nova Aurigae habe ich ==vom 8. Febr. an durch Ocularstufenschätzungen== mit den Sternen χ, 14, 16 und 26 Aurigae verbunden. Wenn ich die Helligkeiten der letzteren der Uranometria Oxoniensis entnehme, erhalte ich für die Nova: ==Febr. 8 12h 5m13== … ==16 11 40 5.99==",
+    "en": "==From 8 February on, by estimates in steps at the eyepiece,== I compared Nova Aurigae with the stars Chi, 14, 16 and 26 Aurigae. If I take the brightness of these stars from the Oxford Uranometry, I obtain for the nova: ==8 February, 12h, 5.13== … ==16 February, 11h 40m, 5.99==",
+    "note": "Archenhold worked at Halensee, near Berlin."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 19,
+    "at": "Berlin",
+    "gap": 0,
+    "image": "1892-berlin-archenhold-photographs",
+    "w": 1000,
+    "h": 500,
+    "box": [
+      [
+        0.824,
+        0.09,
+        0.165,
+        0.079
+      ],
+      [
+        0.013,
+        0.173,
+        0.977,
+        0.079
+      ],
+      [
+        0.013,
+        0.255,
+        0.977,
+        0.079
+      ],
+      [
+        0.013,
+        0.338,
+        0.405,
+        0.083
+      ],
+      [
+        0.056,
+        0.644,
+        0.387,
+        0.079
+      ],
+      [
+        0.511,
+        0.644,
+        0.406,
+        0.079
+      ]
+    ],
+    "who": "F. S. Archenhold",
+    "work": "Reports of 9 to 17 February 1892, Astronomische Nachrichten 129, 77",
+    "short": "Archenhold’s photographs, 1892",
+    "how": "The photographer’s own report of the same month.",
+    "print": "Printed in the Astronomische Nachrichten 129, 77 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129...75C",
+    "lang": "de",
+    "text": "Photographische Aufnahmen der Nova sind am 8., 9., 14. und 15. Febr. erhalten worden. Indem ich ==die photographischen Helligkeiten ähnlich wie bei Ocularbeobachtungen durch Stufenschätzungen nach dem Grad der Schwärzung auf der Platte bestimme==, erhalte ich unter Zugrundelegung von 5m08 für die photographische Helligkeit von χ Aurigae: … ==Febr. 8 12h 35m 5m16== … ==Febr. 14 8h 12m 4m84== …",
+    "en": "Photographs of the nova were obtained on 8, 9, 14 and 15 February. I determine ==the photographic brightness by estimates in steps, much as in observations at the eyepiece, from the degree of blackening on the plate==, and with 5.08 as the photographic brightness of Chi Aurigae I obtain: … ==8 February, 12h 35m, 5.16== … ==14 February, 8h 12m, 4.84== …"
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 20,
+    "at": "Gotha",
+    "gap": 0,
+    "image": "1892-gotha-rohrbach",
+    "w": 1000,
+    "h": 985,
+    "box": [
+      [
+        0.887,
+        0.0,
+        0.102,
+        0.04
+      ],
+      [
+        0.011,
+        0.042,
+        0.977,
+        0.042
+      ],
+      [
+        0.011,
+        0.086,
+        0.321,
+        0.042
+      ],
+      [
+        0.181,
+        0.322,
+        0.506,
+        0.042
+      ],
+      [
+        0.374,
+        0.743,
+        0.313,
+        0.04
+      ]
+    ],
+    "who": "C. Rohrbach, reported by J. Plassmann",
+    "work": "Letter of 7 March 1892, Astronomische Nachrichten 129, 116",
+    "short": "Rohrbach at Gotha, 1892",
+    "how": "The observer’s series, printed at the time in the letter of a colleague.",
+    "print": "Printed in the Astronomische Nachrichten 129, 116 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129..107H",
+    "lang": "de",
+    "text": "Die Reihe eines anderen Mitgliedes der VAP, ==Herrn Dr. Rohrbach in Gotha, stimmt ziemlich gut mit jenen Reihen überein.== … ==1892 Febr. 9d 7h 4m 5m33== … ==25 9 15 5.48== … dennoch tritt auch hier das Maximum Febr. 17–19 deutlich hervor.",
+    "en": "The series of another member of the Association of Friends of Astronomy and Cosmic Physics, ==Dr. Rohrbach in Gotha, agrees fairly well with those series.== … ==1892 February 9, 7h 4m, 5.33== … ==25 February, 9h 15m, 5.48== … nevertheless the maximum of 17 to 19 February stands out clearly here too."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 21,
+    "at": "Moscow",
+    "gap": 0,
+    "image": "1892-moscow-ceraski",
+    "w": 1000,
+    "h": 942,
+    "box": [
+      [
+        0.061,
+        0.156,
+        0.863,
+        0.044
+      ],
+      [
+        0.144,
+        0.773,
+        0.781,
+        0.042
+      ]
+    ],
+    "who": "W. Ceraski",
+    "work": "Observations photométriques de l’étoile nouvelle du Cocher, Astronomische Nachrichten 130, 233–235",
+    "short": "Ceraski’s photometer, 1892",
+    "how": "The observer’s own table, dated June 1892.",
+    "print": "Printed in the Astronomische Nachrichten 130, 233–235 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....130..233C",
+    "lang": "fr",
+    "text": "Ces observations ont été faites au photomètre de Zöllner, adapté à une lunette de 88 mm et le 30 Mars au réfracteur de 10 pouces. … ==Févr. 9 9h 52m … 5m37== … ==[Mars] 30 9 25 … 12.18== Févr. 9. Les conditions atmosphériques étaient très mauvaises. Mars 30. La Nouvelle a été comparée avec une petite étoile de 10 mg.",
+    "en": "These observations were made with Zöllner’s photometer, attached to a telescope of 88 mm, and on 30 March to the refractor of 10 inches. … ==9 February, 9h 52m … 5.37== … ==30 March, 9h 25m … 12.18== 9 February: The state of the air was very bad. 30 March: The nova was compared with a small star of magnitude 10.",
+    "note": "The first sentence stands on the page before. The last column of the table gives the magnitude."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 22,
+    "at": "Bordeaux",
+    "gap": 0,
+    "image": "1892-bordeaux-rayet",
+    "w": 1000,
+    "h": 354,
+    "box": [
+      [
+        0.037,
+        0.03,
+        0.951,
+        0.092
+      ],
+      [
+        0.012,
+        0.138,
+        0.977,
+        0.092
+      ],
+      [
+        0.012,
+        0.247,
+        0.251,
+        0.089
+      ]
+    ],
+    "who": "G. Rayet",
+    "work": "The Temporary Star in Auriga, Astronomy and Astro-Physics 11, 292",
+    "short": "Rayet at Bordeaux, 1892",
+    "how": "The observer’s own report to the Academy of Sciences in Paris, in an English translation of the same spring.",
+    "print": "Printed in Astronomy and Astro-Physics 11, 292 (1892). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/sim_astronomy-and-astro-physics_1892-04_11_4/page/n41",
+    "lang": "en",
+    "text": "==On the 10th and 11th, the star was about 5th magnitude, comparable with 26 Aurigæ; its color was noted as yellow orange or straw yellow.== The spectrum of the star, which I have examined twice with a spectroscope having a single prism of heavy flint, and mounted on the 14-inch Bordeaux equatorial, consists of a continuous spectrum, in which the red and violet seem very brilliant, with four bright lines or bands in the green.",
+    "en": "",
+    "note": "The translation is that of the journal. The French report was printed in the Comptes rendus of 15 February 1892."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 23,
+    "at": "Warendorf",
+    "gap": 0,
+    "image": "1892-warendorf-plassmann",
+    "w": 1000,
+    "h": 1041,
+    "box": [
+      [
+        0.245,
+        0.725,
+        0.743,
+        0.04
+      ],
+      [
+        0.011,
+        0.766,
+        0.977,
+        0.038
+      ],
+      [
+        0.011,
+        0.806,
+        0.366,
+        0.038
+      ]
+    ],
+    "who": "J. Plassmann",
+    "work": "Letter of 7 March 1892, Astronomische Nachrichten 129, 116",
+    "short": "Plassmann at Warendorf, 1892",
+    "how": "The observer’s own letter of the next month.",
+    "print": "Printed in the Astronomische Nachrichten 129, 116 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129..107H",
+    "lang": "de",
+    "text": "Im Uebrigen darf aus den zwei unabhängigen, aber vorzüglich zusammen stimmenden Reihen der Schluss gezogen werden, ==dass die bis Febr. 16 fortgesetzte Abnahme durch ein plötzliches Aufflammen um 2 Stufen Febr. 17–19 unterbrochen wurde.== Möglicherweise hängt das von den Madrider Astronomen (vergl. A. N. 3078) constatirte Weisswerden des Sterns mit diesem Aufflammen zusammen.",
+    "en": "For the rest, one may conclude from the two series, which are independent but agree excellently, ==that the decline, which had continued until 16 February, was interrupted by a sudden flaring up by two steps on 17 to 19 February.== Possibly the whitening of the star that the astronomers in Madrid established is connected with this flaring up.",
+    "note": "In the table P marks Plassmann’s own estimates and R those of Reichwein at Breslau. The Moon signs mark nights with moonlight."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 24,
+    "at": "Ballysodare",
+    "gap": 0,
+    "image": "1892-ballysodare-gore",
+    "w": 1000,
+    "h": 375,
+    "box": [
+      [
+        0.049,
+        0.015,
+        0.937,
+        0.084
+      ],
+      [
+        0.014,
+        0.111,
+        0.971,
+        0.084
+      ],
+      [
+        0.014,
+        0.206,
+        0.971,
+        0.084
+      ],
+      [
+        0.014,
+        0.302,
+        0.971,
+        0.084
+      ],
+      [
+        0.014,
+        0.397,
+        0.179,
+        0.084
+      ]
+    ],
+    "who": "J. E. Gore",
+    "work": "The New Star in Auriga, Journal of the British Astronomical Association 2, 278",
+    "short": "Gore in Ireland, 1892",
+    "how": "The observer’s own report, printed in the next month.",
+    "print": "Printed in the Journal of the British Astronomical Association 2, 278 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892JBAA....2..278G",
+    "lang": "en",
+    "text": "==Owing to continuous cloudy weather in the west of Ireland during the early part of February, I did not see this very remarkable and interesting star till the evening of February 14, when I estimated it about 4·5 magnitude on the Harvard scale of magnitudes.== It was then distinctly brighter than χ Aurigæ, and just visible to the naked eye in the strong moonlight at 10h 15m p.m. The following are all my estimates of magnitudes down to March 18, when I found the star barely, if at all, visible with a binocular in a clear sky.",
+    "en": ""
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 25,
+    "at": "Breslau",
+    "gap": 0,
+    "image": "1892-breslau-reichwein",
+    "w": 1000,
+    "h": 901,
+    "box": [
+      [
+        0.181,
+        0.143,
+        0.808,
+        0.046
+      ],
+      [
+        0.008,
+        0.192,
+        0.728,
+        0.044
+      ],
+      [
+        0.319,
+        0.534,
+        0.43,
+        0.044
+      ],
+      [
+        0.319,
+        0.624,
+        0.43,
+        0.044
+      ]
+    ],
+    "who": "A. Reichwein, reported by J. Plassmann",
+    "work": "Letter of 7 March 1892, Astronomische Nachrichten 129, 115",
+    "short": "Reichwein at Breslau, 1892",
+    "how": "The observer’s estimates, printed at the time in the letter of a colleague.",
+    "print": "Printed in the Astronomische Nachrichten 129, 115 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129..107H",
+    "lang": "de",
+    "text": "Von den Beobachtungen der Nova Aurigae, die mir seitens der Mitglieder der VAP (Vereinigung von Freunden d. Astr. und d. kosm. Physik) zugegangen sind, konnte ich bis jetzt ==die des Herrn A. Reichwein in Breslau wegen sicherer Identificirung aller Vergleichsterne== zum Ableiten eines Resultates benutzen. … ==14 10 15 5.28 R== … ==16 6 45 5.63 R== …",
+    "en": "Of the observations of Nova Aurigae that members of the Association of Friends of Astronomy and Cosmic Physics have sent me, I could so far use for a result ==those of Mr. A. Reichwein in Breslau, because all the comparison stars are identified with certainty.== … ==14 February, 10h 15m, 5.28, R== … ==16 February, 6h 45m, 5.63, R== …",
+    "note": "The letter R marks the estimates of Reichwein, and P those of Plassmann at Warendorf."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 26,
+    "at": "Leipzig",
+    "gap": 0,
+    "image": "1892-leipzig-hartmann",
+    "w": 1000,
+    "h": 812,
+    "box": [
+      [
+        0.081,
+        0.102,
+        0.83,
+        0.025
+      ],
+      [
+        0.434,
+        0.931,
+        0.476,
+        0.026
+      ]
+    ],
+    "who": "J. Hartmann",
+    "work": "Letter of 7 April 1892, Astronomische Nachrichten 129, 365",
+    "short": "Hartmann at Leipzig, 1892",
+    "how": "The observer’s own letter of the same spring.",
+    "print": "Printed in the Astronomische Nachrichten 129, 365–366 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129..363V",
+    "lang": "de",
+    "text": "Die folgenden Vergleichungen der Nova mit benachbarten Sternen der BD. wurden durch Stufenschätzung ausgeführt … ==Am 4. April war die Nova am Refractor (30 cm Oeffn.) nicht mehr zu sehen, also sicher < 11. Gr.== … Mittel … ==8.31 … 9.93==",
+    "en": "The following comparisons of the nova with neighboring stars of the Bonn catalog were made by estimates in steps … ==On 4 April the nova was no longer to be seen with the refractor (30 cm aperture), and so was certainly fainter than the 11th magnitude.== … Mean … ==[15 March] 8.31 … [27 March] 9.93==",
+    "note": "The bottom line of each table gives the mean magnitude of the night."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 27,
+    "at": "Berlin",
+    "gap": 0,
+    "image": "1892-berlin-arndt",
+    "w": 1000,
+    "h": 992,
+    "box": [
+      [
+        0.038,
+        0.488,
+        0.278,
+        0.042
+      ],
+      [
+        0.41,
+        0.82,
+        0.586,
+        0.042
+      ],
+      [
+        0.004,
+        0.865,
+        0.268,
+        0.041
+      ]
+    ],
+    "who": "L. Arndt",
+    "work": "Letter of 4 March 1892, Astronomische Nachrichten 129, 115",
+    "short": "Arndt at Berlin, 1892",
+    "how": "The observer’s own letter of the next month.",
+    "print": "Printed in the Astronomische Nachrichten 129, 115 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129..107H",
+    "lang": "de",
+    "text": "Gelegentlich der Controllbeobachtungen von Sternen für den Berliner Zonencatalog habe ich am grösseren Meridiankreise der hiesigen Sternwarte nachstehende Beobachtungen der Nova Aurigae erhalten. … ==Febr. 15 4m5== … 19 5.0 … 20 5.5 … 24 5.5 … 25 5.0? … ==Febr. 15. Stern röthlichgelb; Luft gut, Bild scharf.==",
+    "en": "During the check observations of stars for the Berlin zone catalog I obtained the following observations of Nova Aurigae with the larger meridian circle of the observatory here. … ==15 February 4.5== … 19 February 5.0 … 20 February 5.5 … 24 February 5.5 … 25 February 5.0? … ==15 February: star reddish yellow; air good, image sharp.=="
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 28,
+    "at": "Potsdam",
+    "gap": 0,
+    "image": "1892-potsdam-muller",
+    "w": 513,
+    "h": 900,
+    "box": [
+      [
+        0.116,
+        0.06,
+        0.74,
+        0.024
+      ],
+      [
+        0.274,
+        0.132,
+        0.715,
+        0.024
+      ],
+      [
+        0.007,
+        0.156,
+        0.982,
+        0.024
+      ],
+      [
+        0.007,
+        0.181,
+        0.231,
+        0.023
+      ]
+    ],
+    "who": "G. Müller",
+    "work": "Letter of 18 March 1892, Astronomische Nachrichten 129, 177",
+    "short": "Müller at Potsdam, 1892",
+    "how": "The observer’s own letter of the same weeks.",
+    "print": "Printed in the Astronomische Nachrichten 129, 177 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129..175M",
+    "lang": "de",
+    "text": "==Die Helligkeit des neuen Sterns im Fuhrmann==, welche in dem ganzen Zeitraum von der Entdeckung an bis Anfang März nur verhältnissmässig geringen Aenderungen unterworfen gewesen ist, hat ==seit dem 4. oder 5. März so schnell abgenommen, dass der Stern gegenwärtig bereits schwächer als 9. Grösse ist== und voraussichtlich in ganz kurzer Zeit für mittelgrosse Instrumente an der Grenze der Sichtbarkeit sein wird.",
+    "en": "==The brightness of the new star in Auriga==, which underwent only comparatively small changes in the whole time from the discovery to the beginning of March, ==has decreased so quickly since 4 or 5 March that the star is at present already fainter than the 9th magnitude==, and it will probably be at the limit of visibility for instruments of medium size in quite a short time.",
+    "note": "The table gives the measurements with the photometer, from 5.63 on 15 February to 9.07 on 17 March. Numbers 10 and 14 are by Kempf."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 29,
+    "at": "Vienna",
+    "gap": 0,
+    "image": "1892-vienna-holetschek",
+    "w": 1000,
+    "h": 331,
+    "box": [
+      [
+        0.007,
+        0.307,
+        0.488,
+        0.064
+      ],
+      [
+        0.048,
+        0.374,
+        0.448,
+        0.061
+      ],
+      [
+        0.048,
+        0.439,
+        0.448,
+        0.059
+      ],
+      [
+        0.048,
+        0.5,
+        0.15,
+        0.061
+      ],
+      [
+        0.524,
+        0.759,
+        0.473,
+        0.061
+      ],
+      [
+        0.598,
+        0.824,
+        0.196,
+        0.059
+      ]
+    ],
+    "who": "Johann Holetschek",
+    "work": "Letter of 2 April 1892, Astronomische Nachrichten 129, 365",
+    "short": "Holetschek, spring 1892",
+    "how": "The observer’s own letter of the same spring.",
+    "print": "Printed in the Astronomische Nachrichten 129, 365 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129..363V",
+    "lang": "de",
+    "text": "==1892 Febr. 18 und Febr. 19 (gleich nach Ende der Dämmerung). Nova etwa eine halbe Grösse heller als * 6m BD. +30°898, wenig schwächer als χ Aurigae; angenommen 5m3.== Febr. 23. Nova auffallend schwächer als χ Aurigae, fast wie 26 Aurigae … ==31. 8¾h–9h, Nova im 6zölligen Refractor an der Grenze der Sichtbarkeit.==",
+    "en": "==18 and 19 February 1892 (just after the end of twilight): the nova was about half a magnitude brighter than the 6th-magnitude star BD +30°898, and a little fainter than Chi Aurigae; taken as 5.3.== 23 February: the nova was strikingly fainter than Chi Aurigae, almost like 26 Aurigae … ==31 March, 8:45 to 9: the nova was at the limit of visibility in the 6-inch refractor.=="
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 30,
+    "at": "Karlsruhe",
+    "gap": 0,
+    "image": "1892-karlsruhe-ristenpart",
+    "w": 1000,
+    "h": 1567,
+    "box": [
+      [
+        0.684,
+        0.318,
+        0.313,
+        0.027
+      ],
+      [
+        0.004,
+        0.346,
+        0.916,
+        0.027
+      ],
+      [
+        0.36,
+        0.427,
+        0.407,
+        0.027
+      ]
+    ],
+    "who": "Friedrich Ristenpart",
+    "work": "Letter of 23 March 1892, Astronomische Nachrichten 129, 178",
+    "short": "Ristenpart, March 1892",
+    "how": "The observer’s own letter of the same weeks.",
+    "print": "Printed in the Astronomische Nachrichten 129, 178 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129..175M",
+    "lang": "de",
+    "text": "März 12. Um 13h bei hellem Mondschein habe ich die Nova, als sie schon tief stand, im Cometensucher aufgesucht, aber nur mit Mühe gefunden. ==Sie muss seit dem 7. eine bedeutende Helligkeitsabnahme erlitten haben== und ich bedauere, dass ich durch die frühere langsame Lichtabnahme verführt, in der Zwischenzeit keine Schätzungen vorgenommen habe. ==Die Nova erscheint 7m9==, doch ist diese Angabe nicht vollkommen sicher …",
+    "en": "12 March. At 13h, in bright moonlight, I looked for the nova in the comet seeker when it already stood low, but found it only with difficulty. ==Since the 7th it must have suffered a considerable loss of brightness==, and I regret that I was misled by the slow decline before and made no estimates in the meantime. ==The nova appears of magnitude 7.9==, but this figure is not entirely certain …"
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 31,
+    "at": "Heidelberg",
+    "gap": 0,
+    "image": "1892-heidelberg-wolf",
+    "w": 1000,
+    "h": 1441,
+    "box": [
+      [
+        0.302,
+        0.104,
+        0.69,
+        0.028
+      ],
+      [
+        0.015,
+        0.133,
+        0.354,
+        0.028
+      ],
+      [
+        0.892,
+        0.133,
+        0.101,
+        0.028
+      ],
+      [
+        0.015,
+        0.163,
+        0.978,
+        0.027
+      ],
+      [
+        0.015,
+        0.192,
+        0.978,
+        0.028
+      ],
+      [
+        0.015,
+        0.222,
+        0.295,
+        0.027
+      ],
+      [
+        0.179,
+        0.635,
+        0.366,
+        0.028
+      ]
+    ],
+    "who": "Max Wolf",
+    "work": "Letter of 26 February 1892, Astronomische Nachrichten 129, 108",
+    "short": "Wolf’s plates of 1892",
+    "how": "The photographer’s own letter of the same month.",
+    "print": "Printed in the Astronomische Nachrichten 129, 108 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129..107H",
+    "lang": "de",
+    "text": "Am Abend des 24. Febr. war der Himmel einige Zeit aufgeheitert und ==es konnte sowohl die Plejadengruppe mit 10m0 Expositionszeit== (von 7h 0m–7h 10m M. Z. H.) ==photographisch aufgenommen werden, als auch gleich darauf (von 7h 20m–7h 30m) mit der nämlichen Belichtungsdauer die Umgebung der Nova.== … ==Nova 6m05==",
+    "en": "In the evening of 24 February the sky was clear for some time, and ==the group of the Pleiades could be photographed with an exposure of 10 minutes== (from 7:00 to 7:10 Heidelberg mean time), ==and right after that (from 7:20 to 7:30) the surroundings of the nova with the same exposure.== … ==Nova 6.05==",
+    "note": "Wolf compared the sizes of the star images on the two plates. On the next page the letter gives 5.9 for a plate of 20 February and 5.95 for one of 23 February."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 32,
+    "at": "Bonn",
+    "gap": 0,
+    "image": "1892-bonn-deichmuller",
+    "w": 1000,
+    "h": 698,
+    "box": [
+      [
+        0.11,
+        0.153,
+        0.751,
+        0.056
+      ],
+      [
+        0.336,
+        0.214,
+        0.657,
+        0.056
+      ],
+      [
+        0.014,
+        0.273,
+        0.893,
+        0.056
+      ],
+      [
+        0.146,
+        0.347,
+        0.217,
+        0.061
+      ]
+    ],
+    "who": "F. Deichmüller",
+    "work": "Letter of 21 February 1892, Astronomische Nachrichten 129, 96",
+    "short": "Deichmüller at Bonn, 1892",
+    "how": "The observer’s own letter, written on the next day.",
+    "print": "Printed in the Astronomische Nachrichten 129, 96 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129...93V",
+    "lang": "de",
+    "text": "==Von der Nova Aurigae habe ich Februar 20== in der anderen Kreislage ==unter günstigen atmosphärischen Verhältnissen die folgende Meridianbeobachtung erhalten: 1892.0 5m8== 5h 25m 3s20 +30° 21′ 49″6.",
+    "en": "==On 20 February, under favorable atmospheric conditions, I obtained the following meridian observation of Nova Aurigae== in the other position of the circle: ==for 1892.0, magnitude 5.8==, right ascension 5h 25m 3.20s, declination +30° 21′ 49.6″."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 33,
+    "at": "Dresden",
+    "gap": 0,
+    "image": "1892-dresden-engelhardt",
+    "w": 1000,
+    "h": 120,
+    "box": [
+      [
+        0.833,
+        0.022,
+        0.161,
+        0.169
+      ],
+      [
+        0.006,
+        0.265,
+        0.364,
+        0.191
+      ],
+      [
+        0.484,
+        0.559,
+        0.511,
+        0.176
+      ],
+      [
+        0.006,
+        0.794,
+        0.283,
+        0.176
+      ]
+    ],
+    "who": "B. von Engelhardt",
+    "work": "Letter of 21 March 1892, Astronomische Nachrichten 129, 363",
+    "short": "Engelhardt at Dresden, 1892",
+    "how": "The observer’s own letter, written eight days after the last observation.",
+    "print": "Printed in the Astronomische Nachrichten 129, 363 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129..363V",
+    "lang": "de",
+    "text": "März 5. … Luft ziemlich gut. Die Nova ist von orange-gelber Farbe. ==Sie ist um 0.2 Gr. schwächer als der Stern 6m0 BD. +30°963.== März 13. … Luft nicht gut. Sehr heller Mond. Die Nova ist von röthlich gelber Farbe. Im 5 z. Sucher ist die röthliche Färbung sehr ausgeprägt. ==Sie ist bedeutend lichtschwächer geworden, und ist etwa um 1m5 schwächer als der Stern 6m0.==",
+    "en": "5 March. … The air is fairly good. The nova is of an orange-yellow color. ==It is 0.2 magnitude fainter than the star BD +30°963, of magnitude 6.0.== 13 March. … The air is not good. The Moon is very bright. The nova is of a reddish yellow color. In the 5-inch finder the reddish tint is very pronounced. ==It has become considerably fainter, and is about 1.5 magnitudes fainter than the star of magnitude 6.0.=="
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 34,
+    "at": "Rome",
+    "gap": 0,
+    "image": "1892-rome-millosevich",
+    "w": 1000,
+    "h": 601,
+    "box": [
+      [
+        0.011,
+        0.364,
+        0.875,
+        0.073
+      ],
+      [
+        0.118,
+        0.627,
+        0.871,
+        0.073
+      ],
+      [
+        0.011,
+        0.703,
+        0.696,
+        0.07
+      ]
+    ],
+    "who": "E. Millosevich",
+    "work": "Letter of 6 March 1892, Astronomische Nachrichten 129, 175",
+    "short": "Millosevich at Rome, 1892",
+    "how": "The observer’s own letter, with a postscript of 17 March.",
+    "print": "Printed in the Astronomische Nachrichten 129, 175 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129..175M",
+    "lang": "it",
+    "text": "Riosservata la Nova il 5 Marzo. Paragonata con Pulk. 885, Romb. 1281, la cui grandezza è indicata 6m0 resp. 6m5, l’astro nuovo era meno splendido di circa 0m2, ==per cui lo splendore il 5 Marzo assegnerei di 6m45.== … ==Il 16 Marzo (9h p. m.) la grandezza col confronto di BD. +30°913 risultò per la Nova di 7¾m.==",
+    "en": "I observed the nova again on 5 March. Compared with the star Pulkovo 885 = Romberg 1281, whose magnitude is given as 6.0 and 6.5, the new star was less brilliant by about 0.2, ==so that I would assign it a brightness of 6.45 on 5 March.== … ==On 16 March (9 in the evening) the magnitude of the nova came out as 7¾ by comparison with BD +30°913.=="
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 35,
+    "at": "Berlin",
+    "gap": 0,
+    "image": "1892-berlin-koerber",
+    "w": 1000,
+    "h": 675,
+    "box": [
+      [
+        0.523,
+        0.016,
+        0.303,
+        0.061
+      ],
+      [
+        0.523,
+        0.139,
+        0.458,
+        0.061
+      ],
+      [
+        0.105,
+        0.872,
+        0.884,
+        0.059
+      ],
+      [
+        0.011,
+        0.933,
+        0.848,
+        0.059
+      ]
+    ],
+    "who": "F. Koerber",
+    "work": "Letter of 13 March 1892, Astronomische Nachrichten 129, 176–177",
+    "short": "Koerber at the Urania, 1892",
+    "how": "The observer’s own letter, with a postscript of 22 March.",
+    "print": "Printed in the Astronomische Nachrichten 129, 176–177 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129..175M",
+    "lang": "de",
+    "text": "Die Helligkeit der Nova hat zwischen März 9 und März 13 eine ganz merkwürdig rapide Abnahme erfahren … März 9 10h M. Z. Berlin. ==Helligkeit = 7m0.== … März 13 10h M. Z. Berlin. ==Helligkeit = 8m0 bis 8m2.== … ==Am 21. März war die Nova merklich schwächer als der nahe kleine Stern, der nördlich von ihr steht.==",
+    "en": "Between 9 and 13 March the brightness of the nova underwent a quite remarkably rapid decrease … 9 March, 10h Berlin mean time: ==brightness 7.0.== … 13 March, 10h Berlin mean time: ==brightness 8.0 to 8.2.== … ==On 21 March the nova was noticeably fainter than the small star close to it, which stands to the north of it.==",
+    "note": "The first sentence stands on the page before. Koerber was head of a department at the Urania, an observatory for the public in Berlin."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 36,
+    "at": "Dorchester, Massachusetts",
+    "gap": 0,
+    "image": "1892-dorchester-yendell",
+    "w": 1000,
+    "h": 532,
+    "box": [
+      [
+        0.118,
+        0.415,
+        0.424,
+        0.07
+      ],
+      [
+        0.294,
+        0.835,
+        0.251,
+        0.066
+      ],
+      [
+        0.294,
+        0.904,
+        0.251,
+        0.066
+      ]
+    ],
+    "who": "Paul S. Yendell",
+    "work": "Observations of Variable Stars, 1891–92, The Astronomical Journal 12, 63",
+    "short": "Yendell’s last look, 1892",
+    "how": "The observer’s own table, printed later in the year.",
+    "print": "Printed in The Astronomical Journal 12, 63 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AJ.....12...63Y",
+    "lang": "en",
+    "text": "Since the observations published on p. 143 of Vol. XI of this Journal, I have obtained eight more observations of this star, as follows: ==1892 Mar. 13.302 7.9== 4 Moon full … ==24.326 <10.0== eye estimate ==25.340 10.5== 3",
+    "en": "",
+    "note": "The sign before 10.0 means that the star was fainter than that magnitude. The last column gives the weight of the estimate."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 37,
+    "at": "Rome",
+    "gap": 0,
+    "image": "1892-rome-denza",
+    "w": 1000,
+    "h": 660,
+    "box": [
+      [
+        0.937,
+        0.364,
+        0.056,
+        0.052
+      ],
+      [
+        0.014,
+        0.421,
+        0.978,
+        0.06
+      ],
+      [
+        0.014,
+        0.484,
+        0.543,
+        0.06
+      ],
+      [
+        0.108,
+        0.671,
+        0.885,
+        0.06
+      ],
+      [
+        0.014,
+        0.734,
+        0.978,
+        0.062
+      ],
+      [
+        0.014,
+        0.799,
+        0.753,
+        0.06
+      ]
+    ],
+    "who": "Francesco Denza",
+    "work": "Postscript of 29 March 1892, Astronomische Nachrichten 129, 180",
+    "short": "Denza’s photographs, 1892",
+    "how": "The director’s own letter about photographs of the same month.",
+    "print": "Printed in the Astronomische Nachrichten 129, 179–180 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129..175M",
+    "lang": "it",
+    "text": "La sera del 15 Marzo essendosi alquanto scoperto il cielo si potè prendere una fotografia, e si trovò che ==lo splendore della Nova era grandemente diminuito e dalla 5a grandezza era passata alla 9a.== Inoltre era addivenuta di un colore rossiccio per cui riusciva difficile fotografarla colle lastre ordinarie. ==Nella sera del 23 Marzo si fece una nuova fotografia e dopo la solita posa di 10 minuti, si ebbe l’impressione appena di una stella al più di 12a grandezza.==",
+    "en": "In the evening of 15 March the sky had cleared somewhat, and a photograph could be taken. It was found that ==the brightness of the nova had greatly diminished and had passed from the 5th magnitude to the 9th.== The star had also become of a reddish color, so that it was difficult to photograph it with ordinary plates. ==In the evening of 23 March a new photograph was made, and after the usual exposure of 10 minutes there was hardly more than the impression of a star of the 12th magnitude at most.=="
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 38,
+    "at": "Tow Law",
+    "gap": 0,
+    "image": "1892-tow-law-espin-august",
+    "w": 1000,
+    "h": 130,
+    "box": [
+      [
+        0.06,
+        0.603,
+        0.937,
+        0.169
+      ],
+      [
+        0.06,
+        0.779,
+        0.198,
+        0.176
+      ]
+    ],
+    "who": "T. E. Espin",
+    "work": "Wolsingham Observatory Circular 33, Astronomische Nachrichten 130, 237",
+    "short": "Espin on the return, 1892",
+    "how": "The observer’s own circular of August 1892.",
+    "print": "Printed in the Astronomische Nachrichten 130, 237 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....130..237.",
+    "lang": "en",
+    "text": "==Mr. H. Corder having informed me that the Nova Aurigae has increased, it was examined here Aug. 21 and found to be 9m2==, spectrum monochromatic. One intense line (500?).",
+    "en": ""
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 39,
+    "at": "Lick Observatory, California",
+    "gap": 0,
+    "image": "1892-lick-barnard",
+    "w": 1000,
+    "h": 560,
+    "box": [
+      [
+        0.3,
+        0.185,
+        0.689,
+        0.07
+      ],
+      [
+        0.014,
+        0.258,
+        0.975,
+        0.07
+      ],
+      [
+        0.014,
+        0.331,
+        0.212,
+        0.07
+      ],
+      [
+        0.386,
+        0.627,
+        0.604,
+        0.07
+      ],
+      [
+        0.014,
+        0.701,
+        0.6,
+        0.07
+      ]
+    ],
+    "who": "Edward Emerson Barnard",
+    "work": "Visual Observations of Nova Aurigae since its Reappearance in August 1892, Astronomische Nachrichten 131, 379",
+    "short": "Barnard with the 36-inch, 1892",
+    "how": "The observer’s own notes of the nights.",
+    "print": "Printed in the Astronomische Nachrichten 131, 379 (1893). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1893AN....131..377B",
+    "lang": "en",
+    "text": "Aug. 19 36 in. This was the first time I had seen the Nova in the large telescope. ==The star found to be densely nebulous. A small bright nebula 5″–6″ in diameter with a 10th magnitude nucleus.== … Aug. 20 12 in. … ==The Nova is quite conspicuous, and is ½ mg. brighter than the star F.== Quite easily seen to not be a star.",
+    "en": "",
+    "note": "Barnard used two telescopes, of 36 and 12 inches. F is a faint star close by."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 40,
+    "at": "Vienna",
+    "gap": 0,
+    "image": "1892-vienna-holetschek-september",
+    "w": 1000,
+    "h": 1082,
+    "box": [
+      [
+        0.842,
+        0.374,
+        0.147,
+        0.036
+      ],
+      [
+        0.014,
+        0.412,
+        0.828,
+        0.036
+      ],
+      [
+        0.179,
+        0.581,
+        0.599,
+        0.038
+      ]
+    ],
+    "who": "Johann Holetschek",
+    "work": "Letter of 18 September 1892, Astronomische Nachrichten 130, 437",
+    "short": "Holetschek, autumn 1892",
+    "how": "The observer’s own letter of the same month.",
+    "print": "Printed in the Astronomische Nachrichten 130, 437 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....130..437.",
+    "lang": "de",
+    "text": "Auf das Telegramm der Centralstelle vom 24. August, welches die Helligkeitszunahme der Nova Aurigae meldete, habe ich den Stern gleich in der nächsten Nacht und von da an öfters beobachtet, eine Mittheilung aber, da die Aenderungen von einem Tag zum andern sehr gering, fast von der Ordnung der Beobachtungsfehler waren, so lange unterlassen, bis der Sinn der Aenderung aus meinen Beobachtungen allein ganz bestimmt zu erkennen war; ==jetzt beträgt die Zunahme schon nahe eine halbe Grösse.== … ==Aug. 24 13¾h … ang. 9m65.==",
+    "en": "After the telegram of the central office of 24 August, which reported the increase in brightness of Nova Aurigae, I observed the star in the very next night and often from then on. But the changes from one day to the next were very small, almost of the order of the errors of observation, and so I put off a report until the direction of the change could be recognized quite definitely from my observations alone. ==Now the increase already amounts to nearly half a magnitude.== … ==24 August, 13¾h … taken as 9.65.==",
+    "note": "The last lines give magnitude 9.3 for 15, 16 and 17 September."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 41,
+    "at": "Bonn",
+    "gap": 0,
+    "image": "1892-bonn-kustner",
+    "w": 1000,
+    "h": 104,
+    "box": [
+      [
+        0.06,
+        0.028,
+        0.937,
+        0.204
+      ],
+      [
+        0.06,
+        0.241,
+        0.591,
+        0.213
+      ],
+      [
+        0.28,
+        0.463,
+        0.518,
+        0.204
+      ]
+    ],
+    "who": "Friedrich Küstner",
+    "work": "Report of 31 August 1892, Astronomische Nachrichten 130, 238",
+    "short": "Küstner at Bonn, 1892",
+    "how": "The observer’s own report, written on the day of the observation.",
+    "print": "Printed in the Astronomische Nachrichten 130, 238 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....130..237.",
+    "lang": "de",
+    "text": "==Endlich hat das Wetter eine Beobachtung der Nova gestattet. Ich schätze: Aug. 31 11m4 M. Z. Bonn Nova 3½ Stufen heller als der nördlich folgende Stern 10. Grösse== (Krueger’s Stern von 1858), bei klarer Luft aber tiefem Stand. ==Die Nova ist demnach heute wieder so hell wie März 21.==",
+    "en": "==At last the weather has allowed an observation of the nova. I estimate: 31 August, 11.4 hours Bonn mean time, the nova 3½ steps brighter than the star of the 10th magnitude that follows it to the north== (Krueger’s star of 1858), in clear air, but low in the sky. ==So the nova is today again as bright as on 21 March.==",
+    "note": "The page prints “11m4”, but the sense requires hours."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 42,
+    "at": "Karlsruhe",
+    "gap": 0,
+    "image": "1892-karlsruhe-ristenpart-september",
+    "w": 1000,
+    "h": 491,
+    "box": [
+      [
+        0.011,
+        0.73,
+        0.978,
+        0.084
+      ],
+      [
+        0.011,
+        0.818,
+        0.978,
+        0.08
+      ],
+      [
+        0.011,
+        0.901,
+        0.706,
+        0.084
+      ]
+    ],
+    "who": "Friedrich Ristenpart",
+    "work": "Letter of 3 September 1892, Astronomische Nachrichten 130, 343",
+    "short": "Ristenpart, September 1892",
+    "how": "The observer’s own letter, written on the next day.",
+    "print": "Printed in the Astronomische Nachrichten 130, 343 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....130R.343.",
+    "lang": "de",
+    "text": "Durch die Mittheilung in Nr. 1191 der Nature, dass die Nova Aurigae wieder 9m2 sei, veranlasst, suchte ich am 1. Sept. um 15h5 M. Z. Karlsruhe am 6zölligen Refractor die Stelle auf, wo die Nova stehen musste. Ich fand sie auch sogleich mit Hülfe einer kleinen Skizze, die ich mir im Frühjahr von den umstehenden Sternen gemacht hatte. ==Bei auffallend durchsichtiger Luft schätzte ich die Nova mit Berücksichtigung der Helligkeiten der umstehenden Sterne der BD. zu etwa 9m65 der Bonner Scala.==",
+    "en": "Prompted by the report in no. 1191 of Nature that Nova Aurigae was of magnitude 9.2 again, I looked with the 6-inch refractor, on 1 September at 15.5 hours Karlsruhe mean time, for the place where the nova had to be. I found it at once with the help of a small sketch of the stars around it that I had made for myself in the spring. ==In strikingly transparent air I estimated the nova at about 9.65 on the Bonn scale, taking into account the brightness of the surrounding stars of the Bonn catalog.==",
+    "note": "The time 15.5 hours, counted from noon, is 3:30 in the morning of 2 September."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 43,
+    "at": "Kiel",
+    "gap": 0,
+    "image": "1892-kiel-kroeger",
+    "w": 1000,
+    "h": 327,
+    "box": [
+      [
+        0.937,
+        0.346,
+        0.052,
+        0.121
+      ],
+      [
+        0.011,
+        0.473,
+        0.882,
+        0.121
+      ],
+      [
+        0.462,
+        0.604,
+        0.208,
+        0.115
+      ],
+      [
+        0.581,
+        0.731,
+        0.409,
+        0.121
+      ],
+      [
+        0.011,
+        0.857,
+        0.728,
+        0.121
+      ]
+    ],
+    "who": "F. Kroeger",
+    "work": "Report of 7 September 1892, Astronomische Nachrichten 130, 343",
+    "short": "Kroeger at Kiel, 1892",
+    "how": "The observer’s own report of the same week.",
+    "print": "Printed in the Astronomische Nachrichten 130, 343 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....130R.343.",
+    "lang": "de",
+    "text": "1892 Sept. 3 um 12h 25m M. Z. Kiel konnte ich ==die Nova Aurigae mit dem nahestehenden Stern 9m5== (Stern — Nova = +3s5 +1′2) ==vergleichen== bei etwas unruhiger Luft und verwaschenen Bildern. ==Die Nova war um etwa eine Stufe schwächer als der Vergleichstern.==",
+    "en": "On 3 September 1892 at 12h 25m Kiel mean time I could ==compare Nova Aurigae with the nearby star of magnitude 9.5== (the star 3.5 seconds east and 1.2 minutes of arc north of the nova), in somewhat unsteady air and with blurred images. ==The nova was about one step fainter than the comparison star.==",
+    "note": "Kroeger adds that the new star was two steps brighter than the comparison star on 4 September and equal to it on 6 September."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 44,
+    "at": "Bothkamp",
+    "gap": 0,
+    "image": "1892-bothkamp-moller",
+    "w": 1000,
+    "h": 423,
+    "box": [
+      [
+        0.111,
+        0.347,
+        0.878,
+        0.097
+      ],
+      [
+        0.011,
+        0.449,
+        0.978,
+        0.093
+      ],
+      [
+        0.011,
+        0.547,
+        0.149,
+        0.093
+      ]
+    ],
+    "who": "J. Möller",
+    "work": "Letter of 16 September 1892, Astronomische Nachrichten 130, 437",
+    "short": "Möller at Bothkamp, 1892",
+    "how": "The observer’s own letter of the same month.",
+    "print": "Printed in the Astronomische Nachrichten 130, 437 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....130..437.",
+    "lang": "de",
+    "text": "==Sept. 6 11h 45m M. Z. Bothk. Die Nova erscheint knapp eine Stufe heller als der in der Nähe stehende Stern 9m5 BD.== Revisionszone 1858 März 23. Ich habe die Nova durch Ringmikrometerbeobachtungen an diesen Stern angeschlossen …",
+    "en": "==6 September, 11h 45m Bothkamp mean time. The nova appears barely one step brighter than the nearby star of magnitude 9.5 in the Bonn== revision zone of 23 March 1858. I have connected the nova with this star by observations with the ring micrometer …",
+    "note": "In a second letter, of 1 October, Möller gives 9.49 for 18 September, 9.50 for 27 September and 9.44 for 29 September."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 45,
+    "at": "Pulkovo",
+    "gap": 0,
+    "image": "1892-pulkovo-renz",
+    "w": 1000,
+    "h": 511,
+    "box": [
+      [
+        0.055,
+        0.01,
+        0.438,
+        0.038
+      ],
+      [
+        0.005,
+        0.05,
+        0.488,
+        0.038
+      ],
+      [
+        0.005,
+        0.09,
+        0.305,
+        0.038
+      ],
+      [
+        0.555,
+        0.01,
+        0.44,
+        0.038
+      ],
+      [
+        0.509,
+        0.05,
+        0.152,
+        0.038
+      ]
+    ],
+    "who": "Franz Renz",
+    "work": "Letter of 11 September 1892, Astronomische Nachrichten 130, 423",
+    "short": "Renz at Pulkovo, 1892",
+    "how": "The observer’s own letter of the same week.",
+    "print": "Printed in the Astronomische Nachrichten 130, 423–424 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....130..423R",
+    "lang": "de",
+    "text": "==Als ich am 7. Sept. den 15 Zöller auf den neuen Stern in Auriga richtete, fiel mir sein eigenthümlich verwaschenes, cometenkernähnliches Aussehen auf.== … Durch Vergleiche mit dem 1′ nördlicheren und 4s folgenden Stern, dessen Grösse ich 10.0 schätze, liess sich die Helligkeit der Nova, wie folgt, bestimmen: ==Sept. 7. Nova 0.1 Grössenclassen schwächer als der benachbarte Stern.== Sept. 8. Helligkeit sehr wechselnd; sie schwankt zwischen 9.8 und 10.5.",
+    "en": "==When I pointed the 15-inch telescope at the new star in Auriga on 7 September, I was struck by its peculiar blurred look, like the nucleus of a comet.== … By comparison with the star 1 minute of arc farther north and 4 seconds to the east, whose magnitude I estimate as 10.0, the brightness of the nova could be determined as follows: ==7 September: the nova was 0.1 magnitude fainter than the neighboring star.== 8 September: the brightness was very variable; it fluctuates between 9.8 and 10.5."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 46,
+    "at": "Oxford",
+    "gap": 0,
+    "image": "1892-oxford-radcliffe-november",
+    "w": 1000,
+    "h": 403,
+    "box": [
+      [
+        0.658,
+        0.473,
+        0.331,
+        0.079
+      ],
+      [
+        0.014,
+        0.562,
+        0.975,
+        0.079
+      ],
+      [
+        0.014,
+        0.647,
+        0.975,
+        0.079
+      ],
+      [
+        0.014,
+        0.736,
+        0.7,
+        0.079
+      ]
+    ],
+    "who": "E. J. Stone",
+    "work": "Estimations of Magnitude of Nova Aurigae, made at the Radcliffe Observatory, Oxford, Monthly Notices 53, 126",
+    "short": "The Radcliffe Observatory, winter 1892–93",
+    "how": "The director’s own report of 12 January 1893.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 53, 126 (1893). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1893MNRAS..53..126S",
+    "lang": "en",
+    "text": "Estimations of the magnitude of the Nova have been made on the following nights: 1892 November 18, 26; December 9, 12, 22, 23; and 1893 January 2 and 10. ==The mean magnitude given by these observations is 9·7, and it would appear that no sensible changes of magnitude have taken place during the interval over which these observations extend.==",
+    "en": ""
   }
 ]
