@@ -1690,6 +1690,28 @@ the first Persian identification is not ours. Iranian journals were not searched
 
 - The Vietnamese record of 2 September 1683 was filed under the comet of that year. By the published orbit the comet stood more than 90 degrees from the Moon on that night, so the star is now a separate entry, of uncertain nature.
 
+### 211. The weekday in Yahya of Antioch's report of the supernova of 1006
+
+*Strong, read on the printed page. Added 2026-12-24. Compared only with the papers named here.*
+
+- **Claim.** Yahya's Arabic text dates the first sight to the night of Tuesday, 2 Sha'ban. Neuhäuser et al. (2017a) quote it as "Saturday, 2nd day in Sha'ban" and infer bad weather on 1 May from that. Yahya's text does not support this step.
+- **Evidence.** Both printed editions read "Tuesday". "Saturday" stands only in a footnote of the edition in Patrologia Orientalis 23 (p. 475), as the editors' conversion of the date.
+- **What stays open.** 2 Sha'ban 396 was about 4 May 1006, a Saturday, so the weekday and the date contradict each other. Ibn al-Jawzi's "Friday, 1 Sha'ban" is not affected.
+
+### 212. The comet of 905 stood near the Pole Star at Kairouan, not in Capricorn
+
+*Strong. Added 2026-12-24. Not searched for others who may have corrected it.*
+
+- **Claim.** Cook (1999, no. 24b) translates Ibn Idhari's place as Capricorn. The same letters spell al-Judayy, the Pole Star.
+- **Evidence.** Ibn Idhari adds "on the north side, near Banat Na'sh" (the Bear). That excludes Capricorn, and it agrees with the Chinese path through Wenchang, in the Bear.
+
+### 213. The guest star of December 1421 in Japan was probably Venus
+
+*Likely. Added 2026-12-24. The printed notes to the two diaries were not seen.*
+
+- **Evidence.** In the same lunar month the abbot Mansai began a rite because Venus had trespassed against the star Ku. By calculation Venus passed 1.1 degrees from Mu Capricorni on 31 December 1421.
+- **Could be wrong.** Prince Sadafusa wrote of the guest star four days before that approach, and the day number in Mansai's entry is worn. The two may mean different things.
+
 ## Tests over many records
 
 | No. | Question | Result | Code |

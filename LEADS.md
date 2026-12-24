@@ -682,3 +682,12 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **Eta Carinae:** Australian newspapers of the 1840s may hold more estimates than Mitchell's of 13 February 1846.
 - **SN 1572, texts not found:** Gemma's essay of 1573, Maestlin's essay of 1573 (read in Tycho's reprint) and Apian's German letter.
 - **SN 1604, texts not found:** Fabricius's pamphlet of 1605 and Magini's own letter.
+- **Comet of September 1882 at Peking:** Yun Yuding's diary (*Chengzhai riji*) describes it on 7 or 8 October, more than 2 zhang long and shaped like a sword. It needs a page link before it can be added.
+- **SN 1572 in Japan:** the diary of the palace ladies (*Oyudono no ue no nikki*) for 1572 to 1574 has not been read. No open copy was found.
+- **The emperor's doubt about the star of 1006:** the Song huiyao says under 30 May 1006 that the emperor did not believe at first that it was a good omen. No page link yet.
+- **Great comet of 1844-45 at Recife:** the Diario de Pernambuco, no. 4 of 1845, jokes about it. Only the scanned text was read.
+- **Fireball over Marseille, September 1839:** copied in the Diario de Pernambuco, no. 17 of 1840. The French newspaper should be read first.
+- **Japanese guest star of 23 March 890:** in the Shiryo soran, and not in the register. It may be the record of 891 under another year.
+- **Venus at Nara, 29 March 1593:** the diary of the Tamon-in reports a great star in the west in the evening (`papers/reports/src-korea-japan-3.md`, 4.5). It is not one of the Korean guest stars of 1592-93. Not checked on the page image.
+- **Bonn stars seen twice and then gone:** BD +45 639 (November and December 1857) and BD +5 4542 (October 1853). Types unknown.
+- **Star in Cetus on Cape plates of 1893 and 1894** (de Sitter, AN 162, 205), at 23h 59m 35s, -24 26 (2000). Nobody has found it since.

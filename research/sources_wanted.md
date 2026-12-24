@@ -41,6 +41,8 @@ out here, take its row out there too (`tests/test_site.py` checks).
 - **D'Orazio 2007**, "Meteorite records in the ancient Greek and Latin literature", Geological Society Special Publications 273,
   215-225: a catalog that sorts likely falls from myths; needed to grade Livy's rains of stones.
   https://doi.org/10.1144/gsl.sp.2007.273.01.17
+- **Bekli, Chadou & Aïssani 2019**, "Théorie des comètes et observations inédites en Occident musulman", Arabic Sciences and
+  Philosophy: unpublished comet observations from the Maghreb. https://doi.org/10.1017/s0957423918000103
 - **Yong-Ki et al. 2019**, "Comet 27P/Crommelin observed in ancient Korea", Journal for the History of Astronomy 50, 447-455: a
   periodic comet whose early returns we do not draw. https://doi.org/10.1177/0021828619877965
 - **Köhler 2002**, "Meteors and comets in ancient Mexico", Geological Society of America Special Paper 356: Aztec records.

@@ -570,6 +570,13 @@
   {"date": "1895-03-25", "who": "John Tebbutt", "culture": "Australia", "source": "Frew 2004", "mag": 6.4, "at": "Windsor, New South Wales"},
   {"date": "1896-08-11", "who": "John Tebbutt", "culture": "Australia", "source": "Frew 2004", "mag": 7.4, "at": "Windsor, New South Wales"}
 ]},
+{"year": 1887, "when": "Sep 17", "title": "S Telescopii, a possible nova on two Cape plates", "note": "These are magnitudes in blue light, measured on photographs. The two plates show only how bright it was at the least.", "points": [
+  {"date": "1887-09-17", "who": "Cape photograph", "culture": "Europe", "source": "Kapteyn 1896", "mag": 9.0, "at": "Cape of Good Hope"},
+  {"date": "1887-09-20", "who": "Cape photograph", "culture": "Europe", "source": "Kapteyn 1896", "mag": 9.0, "at": "Cape of Good Hope"},
+  {"date": "1890-07-09", "who": "Cape photograph", "culture": "Europe", "source": "Kapteyn 1896", "mag": 10.4, "limit": "fainter", "at": "Cape of Good Hope"},
+  {"date": "1890-10-22", "who": "Cape photograph", "culture": "Europe", "source": "Kapteyn 1896", "mag": 10.4, "limit": "fainter", "at": "Cape of Good Hope"},
+  {"date": "1890-11-04", "who": "Cape photograph", "culture": "Europe", "source": "Kapteyn 1896", "mag": 10.1, "limit": "fainter", "at": "Cape of Good Hope"}
+]},
 {"year": 1887, "when": "Nov 3", "title": "V Persei, the first nova with a photographed spectrum", "note": "The star was near magnitude 9.4 on all the direct photographs from 30 November to 19 December. It had probably been brighter months before, when nobody saw it.", "points": [
   {"date": "1887-11-03", "who": "Harvard photograph of the spectrum", "culture": "Americas", "source": "McLaughlin 1946"},
   {"date": "1887-11-30", "who": "First direct Harvard photograph", "culture": "Americas", "source": "McLaughlin 1946", "mag": 9.4},

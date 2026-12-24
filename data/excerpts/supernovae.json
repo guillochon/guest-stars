@@ -1934,6 +1934,35 @@
   "when": "Oct 10",
   "title": "Supernova of 1604",
   "rank": 16,
+  "image": "1604-mingshilu",
+  "w": 131,
+  "h": 900,
+  "box": [
+   [
+    0.07,
+    0.045,
+    0.36,
+    0.71
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Shenzong shilu, chapter 400",
+  "short": "Ming court annals, Oct 1604",
+  "lang": "zh",
+  "how": "The annals of the Wanli reign, compiled from the papers of the court and finished in 1630.",
+  "text": "乙丑夜，==西南方生異星，大如彈體，赤黃色，名曰客星==。",
+  "en": "On the night of the day yichou [10 October 1604], ==a strange star came out in the southwest, as large as a pellet and reddish-yellow, and it was called a guest star==.",
+  "note": "The annals report it again on 3 February 1605, in the southeast, and say under 7 October 1605 that it was gone.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0195-367401/page/n57",
+  "gap": 12,
+  "at": "China"
+ },
+ {
+  "year": 1604,
+  "when": "Oct 10",
+  "title": "Supernova of 1604",
+  "rank": 17,
   "image": "1604-mingshi",
   "w": 169,
   "h": 900,

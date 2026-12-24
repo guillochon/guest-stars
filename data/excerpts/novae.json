@@ -2253,6 +2253,34 @@
   },
   {
     "year": 1887,
+    "when": "Sep 17",
+    "title": "S Telescopii, a possible nova on two Cape plates",
+    "rank": 1,
+    "image": "nova-1887-kapteyn",
+    "w": 1000,
+    "h": 338,
+    "box": [
+      [
+        0.2,
+        0.175,
+        0.61,
+        0.2
+      ]
+    ],
+    "who": "Jacobus Kapteyn",
+    "work": "New Southern Variable Stars, Astronomische Nachrichten 142, column 78",
+    "short": "Kapteyn, 1896",
+    "lang": "en",
+    "how": "Kapteyn measured the photographs of the Cape Observatory at Groningen in the Netherlands.",
+    "text": "Star No. 8. ==776, 1887 Sept. 17, 9.0; 780, 1887 Sept. 20, 9.0==; 2749, 1890 July 9, <10.4; 2894, 1890 Oct. 22, <10.4; 2919, 1890 Nov. 4, <10.1. All the plates have been carefully inspected; nowhere any defect in the film could be detected.",
+    "print": "Printed in the Astronomische Nachrichten 142, 75 (1896). Scan from the NASA Astrophysics Data System.",
+    "url": "https://ui.adsabs.harvard.edu/abs/1896AN....142...75K/abstract",
+    "note": "The columns give the number of the plate, the date and the magnitude. The sign < means fainter than.",
+    "gap": 0,
+    "at": "Cape of Good Hope"
+  },
+  {
+    "year": 1887,
     "when": "Nov 3",
     "title": "V Persei, the first nova with a photographed spectrum",
     "rank": 1,
