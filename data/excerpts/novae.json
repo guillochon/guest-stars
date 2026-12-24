@@ -1786,6 +1786,46 @@
     "en": ""
   },
   {
+    "year": 1843,
+    "when": "Mar",
+    "title": "Great eruption of Eta Carinae",
+    "rank": 3,
+    "image": "nova-1843-lopez",
+    "w": 1000,
+    "h": 281,
+    "box": [
+      [
+        0.165,
+        0.3,
+        0.825,
+        0.15
+      ],
+      [
+        0.01,
+        0.445,
+        0.98,
+        0.14
+      ],
+      [
+        0.01,
+        0.585,
+        0.665,
+        0.14
+      ]
+    ],
+    "who": "Vicente López, in a report by Felipe Senillosa",
+    "work": "Revista trimensal do Instituto Historico 5, p. 408",
+    "short": "Buenos Aires, 1843",
+    "lang": "pt",
+    "how": "A summary, written at Rio de Janeiro in October 1843, of a report in a newspaper of Buenos Aires.",
+    "text": "O Sr. Lopes nos observou que ==a estrella brilhante do Carvalho de Carlos II apparece desde o tempo d'estas observações com o esplendor de uma estrella da primeira grandeza==; cujo conhecimento póde ser util aos Astronomos em suas investigações sobre as estrellas variaveis",
+    "en": "Mr. López pointed out to us that ==the bright star of Charles's Oak has appeared since the time of these observations [March and early April 1843] with the splendor of a star of the first magnitude==; to know this may be useful to astronomers in their studies of variable stars.",
+    "print": "Printed at Rio de Janeiro in the 1840s.",
+    "url": "https://archive.org/details/revistatrimensa00brasgoog/page/n417",
+    "gap": 0,
+    "at": "Buenos Aires"
+  },
+  {
     "year": 1844,
     "when": "Dec",
     "title": "Eta Carinae at its brightest again",

@@ -1620,6 +1620,45 @@ the first Persian identification is not ours. Iranian journals were not searched
 - **A date that is not a sighting.** Our row of 1370 gave 7 December as the day of a spot. Yau and Stephenson (1988, no. 120) have an edict of that day "because of the frequent black spots". The pair
   with the auroras of November 1370 is therefore dropped here; the report still counts it (10 against 6.2).
 
+### 202. An Ottoman historian describes the supernova of 1572
+
+*Likely. Added 2026-12-24. Searches of SciX, OpenAlex and the web found no mention of it. Turkish theses on the author were not searched in full.*
+
+- **Claim.** Al-Jannabi's *al-Aylam al-zakhir* reports for Jumada II of AH 980 (9 October to about 7 November 1572) a large star near the north point that never vanished from sight and was like Venus in size and light.
+- **Evidence.** We read it in photographs of a Köprülü manuscript, with the year named on the same pages. At Istanbul the star of 1572 never set. The author died about 1590.
+- **Could be wrong.** The month is a little early: most of it falls before the first sightings in Europe, on 6 November. The text gives no constellation. Peçevi's star of AH 980 may come from the same report.
+
+### 203. Eta Carinae was noticed at Buenos Aires in March 1843
+
+*Strong for the text. Added 2026-12-24. A SciX search for "Senillosa" and an OpenAlex search found nothing on it.*
+
+- **Claim.** Vicente López noticed that "the bright star of Charles's Oak" shone at the first magnitude while he and Felipe Senillosa measured the great comet, from 5 March to 4 April 1843.
+- **Evidence.** The Brazilian summary of October 1843 quotes the remark (Revista trimensal 5, p. 408; page image read).
+- **Could be wrong.** The star is named by its constellation only. The original newspaper of Buenos Aires has not been found.
+
+### 204. The Korean comet of August 1862 is Swift-Tuttle
+
+*Strong. Added 2026-12-24 (`research/swift_tuttle_1862.py`). The orbit papers of the 1990s were not checked, so do not call it new.*
+
+- **Claim.** The register counted the Korean record under Comet 1862 II. It belongs to Comet 1862 III, Swift-Tuttle.
+- **Evidence.** The Ilseongnok gives distances from the pole for 12 nights from 19 August to 17 September. They differ from the orbit by 2.0 degrees on the first night and by less than one degree on the other 11.
+
+### 205. The white star of 27 March 1764 was a meteor
+
+*Strong. Added 2026-12-24. Not searched beyond the lists of Korean guest stars.*
+
+- **Claim.** The star below Xin, which modern lists give as a possible nova, moved.
+- **Evidence.** The palace diary for the same night (SJW-F40020250-00200) says that it came out below Xin and went into the eastern horizon, the size of a fist, with a tail of 2 or 3 chi.
+
+### 206. Venus and Jupiter behind five strange stars
+
+*Likely, by calculation. Added 2026-12-24. Not searched for earlier identifications, except as noted.*
+
+- The guest star that put out the Pleiades in Kim Ji-nam's poem was Venus on 3 April 1598; the poem's year is ours. The "gold-and-silver star" of 1780 in Japan was Venus.
+- The Zhou Bo star of Yunnan (31 December 1729) was Jupiter, as local officials said at the time. Jupiter rising beside the Hyades may explain the guest star at Edo on 3 September 1668.
+- The two morning stars of Zhangzhou were Venus and Jupiter on 1 June 1632, one month later than the gazetteer says.
+- **Could be wrong.** The Edo diary names no planet, and its author could not tell what the star was.
+
 ## Tests over many records
 
 | No. | Question | Result | Code |
@@ -1646,8 +1685,8 @@ the first Persian identification is not ours. Iranian journals were not searched
 | 110 | Do the wrong planets that Guo et al. (2026) list as possible guest stars have a guest star beside them in the register? | *Null.* They count 17 entries (18 dates, 466-1334) where the Moon is said to have hidden a planet that was not there and no copying slip explains it. No comet or guest star of the register was in the same place within about four months. So we have not added them: nothing in the texts says guest star. | not kept |
 | 111 | Was the bushy star of 1523 the supernova that left Kes 75? | *Null.* Wang et al. (1986) paired them, and the expansion of the nebula measured since (Reynolds et al. 2018) dates the remnant to 1486-1586, so the date fits. But at 5.8 kpc, behind the gas they measure, an ordinary supernova would have peaked at magnitude 12 to 17, at least six too faint for the eye, and even a superluminous one at 8 or fainter. The remnant also lies 4° outside the Tianshi enclosure. The match in time is chance. | `research/kes75_1523.py` |
 | 117 | Do the big chronicle volumes of the Monumenta Germaniae Historica hold a "new star" that nobody has noticed? | *Null.* We searched the scanned text of 22 volumes (SS 7, 11-15, 18-24, 26-32 and two half volumes) for a new, strange, unknown or wonderful star, for a star by day, a star near the Moon, and any star or comet that "appeared". All the hits we could judge were comets, falling stars, eclipses, planets or church metaphors; one planet record was new to the register (Mars and Regulus, October 1285). Misread letters in the scans, and wording we did not think of, could hide more. Not searched for earlier studies. | not kept |
-| 119 | Does the diary of Korea's Royal Secretariat (Seungjeongwon ilgi, 1623-1910) hold a nova? | *Null.* We searched the copy on Chinese Wikisource for "guest star" (28 months), for the appointment of special star observers (76 months) and for other names of strange stars. We read every guest-star month and the seven months with observers but no known comet. All were comets or routine; the novae of 1670, 1783 and 1848 do not appear. The copy may lack months, and the hits for "baleful star" were judged from their dates only. Not searched for earlier studies. | not kept |
-| 121 | Do Chinese local gazetteers report the supernovae of 1572 or 1604? | *Null.* We searched the gazetteer division of the Gujin tushu jicheng (1726) on Chinese Wikisource for the two reign years and read the entries for them in the 149 chapters found. None has a star. The encyclopedia's own list of star omens quotes provincial gazetteers for most years around them, and has none for either star. The gazetteers do report the comets of 1577 and 1618. One county history outside the encyclopedia, that of Yifeng, is known to have the star of 1572 (Green & Stephenson 2003). Not searched for earlier studies. | not kept |
+| 119 | Does the diary of Korea's Royal Secretariat (Seungjeongwon ilgi, 1623-1910) hold a nova? | *Null.* We searched the copy on Chinese Wikisource for "guest star" (28 months), for the appointment of special star observers (76 months) and for other names of strange stars. We read every guest-star month and the seven months with observers but no known comet. All were comets or routine; the novae of 1670, 1783 and 1848 do not appear. The copy may lack months, and the hits for "baleful star" were judged from their dates only. **Again on 2026-12-24, with the whole text** (Song et al. 2025): 48 of the 55 comets of 1623-1910 that the register lists for Korea are in the diary, but no star that stayed in place. A star brighter than third magnitude for a month in 1660-1690, such as Cassiopeia A could have been, would probably have been noted. For CK Vulpeculae the rainy season of 1670 proves nothing, and the silence of 1671 is only a fair null. Not searched for earlier studies. | not kept |
+| 121 | Do Chinese local gazetteers report the supernovae of 1572 or 1604? | *Null.* We searched the gazetteer division of the Gujin tushu jicheng (1726) on Chinese Wikisource for the two reign years and read the entries for them in the 149 chapters found. None has a star. The encyclopedia's own list of star omens quotes provincial gazetteers for most years around them, and has none for either star. The gazetteers do report the comets of 1577 and 1618. One county history outside the encyclopedia, that of Yifeng, is known to have the star of 1572 (Green & Stephenson 2003). On 2026-12-24 the Fujian and Sichuan gazetteers and 1,279 collected works were searched by keyword for 1592-1605 and 1660-1690: no nova. Not searched for earlier studies. | not kept |
 | 125 | Do the printed Japanese sources of 887-1622 hold a guest star that the lists lack? | *No nova.* We searched all 185 digitized volumes of the Dai Nihon shiryo for "guest star" and read the pages found in 22 of them. Outside poems and prayers, every one was in the register already or is a planet (no. 123), except one of 1470 that a single house chronicle has. The scanned text has errors, and the series has gaps in the 12th to 14th and the 16th centuries. | not kept |
 | 127 | Did anyone in Japan record Kepler's supernova of 1604? | *Null.* The two volumes of the Dai Nihon shiryo for 1604 and 1605 (900,000 characters of scanned text) have no guest, new, strange or large star. Mibu Takasuke's diary, which logs Venus and Jupiter as guest stars from 1607 on, is among the sources printed there. The scan has errors, so one line could be missed. | not kept |
 | 130 | Do the printed Japanese diaries and chronicles hold a guest star that the lists lack, or Tycho's supernova? | *No nova.* We searched 725 digitized volumes for "guest star": 433 of diaries, chronicles and histories, and 292 of the Gunsho ruiju collections, and three histories for "strange" and "large" stars as well. Every datable one was in the register, is a planet (no. 128), or is of 1689, with no place or size. The story of 1073 (no. 129) is the one exception. For 1572 we searched the Tamon-in diary, which has entries for every month to the end of the year, for "star" too: it has none in the last four months. The scanned text has errors, so a line could be missed. | not kept |

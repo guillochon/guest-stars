@@ -54,8 +54,6 @@ out here, take its row out there too (`tests/test_site.py` checks).
   which astrolabes, and how far the pointers are from Alphecca. https://doi.org/10.1007/s12036-026-10162-3
 - **Park et al. 2022**, "A list of guest-star records in Korean history and their possible counterparts", Astronomische Nachrichten
   343, e20017: to check our Korean guest stars, first of all 19 December 1759 (did they propose Mira?). https://doi.org/10.1002/asna.20220017
-- **Park et al. 2024**, "What is the unknown 'star' or '~star' recorded in Korean historical books?", Astronomische Nachrichten 345:
-  the same. https://doi.org/10.1002/asna.20240068
 - **Silverman 2005**, "The earliest recorded aurora in North America since European colonization", JASTP 67, 749: we read its sources
   of 1611, 1662, 1719 and 1735-36, but it has more reports of 1719; read only in abstract. https://doi.org/10.1016/j.jastp.2005.01.002
 - **Yershova 2001**, "Comets and meteors in the beliefs of ancient mayas", Astronomical and Astrophysical Transactions 20, 1017.
@@ -96,8 +94,7 @@ out here, take its row out there too (`tests/test_site.py` checks).
   Tlaxcala*; Quiñones Keber 1995, *Codex Telleriano-Remensis* (her commentary; the codex scans are in papers/processed/).
 - **Esquivel y Navia 1980**, *Noticias cronológicas de la gran ciudad del Cuzco* (Lima): the critical edition of the annals that we read in
   the print of 1901. Of the critical edition we have read only the entry of August 1700.
-- **Mugaburu**, *Diario de Lima, 1640-1694* (in English as *Chronicle of Colonial Lima*, 1975): comets at Lima.
-- **Guijo**, *Diario, 1648-1664*, and **Robles**, *Diario de sucesos notables, 1665-1703*: comets at Mexico City.
+- **Robles**, *Diario de sucesos notables, 1665-1703*: comets at Mexico City.
   Of Robles we have only the two entries on the comet of 1680.
 - **Henry 1928**, *Ancient Tahiti* (Bishop Museum Bulletin 48): sky lore of the Society Islands.
 - **Raczka 1979**, *Winter count: A history of the Blackfoot people*, for the Bull Plume count.

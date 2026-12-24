@@ -604,8 +604,17 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **1502 October, guest star in the Pleiades** (Zuiwei lu): no day or duration, and no planet there. Perhaps a garbled copy of the star of
   28 November in Hydra.
 - **1176 April 11, a star like blood in the east** (Korea): probably Jupiter rising. Not a row.
-- **Provincial gazetteers:** comets of 1584 May-June, 1614-15 winter and 1676 November-December, and vapors of 1673 and 1678, have no second
-  source yet.
+- **Provincial gazetteers:** comets of 1584 May-June and 1614-15 winter, and vapors of 1673 and 1678, have no second source yet. The comet of
+  late 1676 has one (the annals of the Nguyen lords, 19 September) and is in the register; European news of September to December 1676 is unread.
+- **Strange star near the Moon, 2 September 1683** (Vietnam), gone in the 9th month: if it was not the comet of that year, it is unexplained. It needs a
+  proper orbit of the comet of 1683. The banner star of 28 December 1683 and the light of 31 October 1670 have no second source either.
+- **Star called al-Waqqad, summer 1711** (Mecca, *Tahsil al-maram*, p. 881): no tail, place or duration. Look for its source, *Jawahir al-durar*.
+- **Star with "locks" after sunset, 5 September 1669** (Egypt, *Awdah al-isharat*, p. 195): no comet is known; Venus was low in the west.
+- **Tailed star of 29 September-2 October 1053** (Egypt, in a 19th-century table without a source).
+- **Strange star seen by day**, named in a damaged royal reply of 26 July 1662 (Korea): probably Venus.
+- **Lucky star with a drawing, Edo, 18 March 1744** (Buko nenpyo): not explained.
+- **Debre Berhan, about 1454:** ask an expert on Ethiopian dates whether 1452 is possible, when China reported a comet in March.
+- **S Andromedae:** S. M. Blake of Bellows Falls, Vermont, is said to have found it on 27 August 1885.
 - **Remnants to watch:** Perun (G329.9-0.5) and G15.9+0.2, whose expansion has not been measured; 3C 58, 3,700 to 7,000 years.
 - **Yeokdae yoseong nok** (1665), Kim Ik-ryeom's catalog of historical comets and guest stars: does a copy survive?
 - **Sulayman's treatise on comets, Istanbul 1596** (*Tanwir al-ghayahib bi-ahkam dhawat al-dhawa'ib*): does a manuscript survive? It should give

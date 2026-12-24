@@ -6053,9 +6053,9 @@
  },
  {
   "year": 1862,
-  "when": "Jul",
-  "title": "Comet 1862 II",
-  "rank": 1,
+  "when": "Aug",
+  "title": "Comet Swift-Tuttle",
+  "rank": 3,
   "image": "ck-1862-319-bigo",
   "w": 112,
   "h": 900,
@@ -6076,7 +6076,8 @@
   "lang": "zh",
   "text": "十三年七月乙巳，==彗見，尾長尺許，色蒼白==。",
   "en": "In the 13th year [of King Cheoljong], 7th month, day yisi [19 August 1862], ==a broom star was seen. Its tail was about 1 chi long and bluish white==.",
-  "gap": 46
+  "gap": 46,
+  "at": "Korea"
  },
  {
   "year": 1874,

@@ -332,7 +332,8 @@
    "Some people, Wedel says": "rome",
    "Two Hungarian texts": "rome",
    "Farkas and Zsoldos": "rome",
-   "In Korea the scholar Kim": "korea"
+   "In Korea the scholar Kim": "korea",
+   "By our calculation the star never set": "meso"
   }
  },
  {
@@ -463,7 +464,9 @@
   "move": {
    "It was brightest near magnitude 0": "summary",
    "It was also recorded in Japan": "summary",
-   "Its tail could": "summary"
+   "Its tail could": "summary",
+   "At Rio de Janeiro many": "americas",
+   "In central Arabia": "meso"
   }
  },
  {
@@ -493,7 +496,8 @@
    "Monck passes": "meso",
    "Shylaja (2026)": "study",
    "These are hard to prove: many": "study",
-   "William Barker": "americas"
+   "William Barker": "americas",
+   "In Chicago T": "americas"
   }
  },
  {
@@ -527,7 +531,8 @@
    "The annals of Chiang Mai": "china",
    "The comet did pass": "china",
    "It was also recorded in China": "china",
-   "Tupaia, the navigator": "oceania"
+   "Tupaia, the navigator": "oceania",
+   "At Newport, Rhode Island": "americas"
   }
  },
  {
@@ -537,7 +542,8 @@
   "summary": "A bright comet with a long tail was seen in autumn 1811 in Europe, Egypt, India, East and Southeast Asia and North America.",
   "move": {
    "John Warren observed": "meso",
-   "The astrologers' diary of Siam": "china"
+   "The astrologers' diary of Siam": "china",
+   "At Salem, Massachusetts": "americas"
   }
  },
  {
@@ -589,6 +595,44 @@
    "Others had seen it before": "rome",
    "A photograph that Andrew": "rome",
    "From more than 500 estimates": "study"
+  }
+ },
+ {
+  "year": 1668,
+  "when": "Mar 5",
+  "title": "Comet of 1668",
+  "summary": "In March 1668 a long tail stood in the western sky after sunset, and most people who saw it could find no head. It was reported from Europe, East Asia, Arabia, West Africa and the Americas.",
+  "move": {
+   "It was seen in Europe": "summary"
+  }
+ },
+ {
+  "year": 1695,
+  "when": "Nov",
+  "title": "Comet of 1695",
+  "summary": "In late October and November 1695 a comet with a long tail was seen before dawn. It was reported from Europe, Asia, Africa and the Americas.",
+  "move": {
+   "It was seen in Europe": "summary"
+  }
+ },
+ {
+  "year": 1702,
+  "when": "Feb",
+  "title": "Comet 1702a",
+  "summary": "In late February and early March 1702 the long tail of a comet was seen from Europe, India, East Asia and the Americas.",
+  "move": {
+   "It was also recorded in Korea": "summary"
+  }
+ },
+ {
+  "year": 1831,
+  "when": "Aug 3-29",
+  "title": "Blue, green and violet Suns around the world",
+  "summary": "In August 1831 a dry haze went around the world and made the Sun look blue, green or violet.",
+  "move": {
+   "At Canton": "china",
+   "Glowing twilights": "summary",
+   "Garrison and colleagues": "study"
   }
  }
 ]
