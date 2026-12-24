@@ -4132,6 +4132,15 @@ CITATIONS += [  # light curves of the supernovae, 2026-12-23
     (r"Cadonau & Leibundgut 1990", "https://ui.adsabs.harvard.edu/abs/1990A%26AS...82..145C/abstract"),
 ]
 CITATIONS[:0] = [  # sources beyond the standard catalogs, 2026-12-24
+    (r"Henry 1928, p\. \d+", "https://babel.hathitrust.org/cgi/pt?id=mdp.39015011368456&seq=11"),
+    (r"Brosset, Histoire de la Géorgie 1 \(1849\), p\. 332", "https://www.digitale-sammlungen.de/en/view/bsb10359540?page=342"),
+    (r"Brosset, Histoire de la Géorgie 2 \(1856\), pp\. 35, 359, 389", "https://www.digitale-sammlungen.de/en/view/bsb10359541?page=43"),
+    (r"Brosset, Histoire de la Géorgie 2 \(1857\), pp\. 80-81", "https://www.digitale-sammlungen.de/en/view/bsb10359542?page=90"),
+    (r"Brosset, Histoire de la Géorgie 2 \(1857\), p\. 289", "https://www.digitale-sammlungen.de/en/view/bsb10359542?page=299"),
+    (r"Brosset, Histoire de la Géorgie 2 \(1857\), p\. 54", "https://www.digitale-sammlungen.de/en/view/bsb10359542?page=64"),
+    (r"Brosset, Histoire de la Géorgie 2 \(1857\), p\. 241", "https://www.digitale-sammlungen.de/en/view/bsb10359542?page=251"),
+    (r"Brosset, Histoire de la Géorgie 2 \(1857\), p\. 304", "https://www.digitale-sammlungen.de/en/view/bsb10359542?page=314"),
+    (r"Brosset, Histoire de la Géorgie 2 \(1857\), p\. 320", "https://www.digitale-sammlungen.de/en/view/bsb10359542?page=330"),
     (r"Hind 1866", "https://adsabs.harvard.edu/full/1866AReg....4..164C"),
     (r"MNRAS 26, 292 \(1866\)", "https://adsabs.harvard.edu/full/1866MNRAS..26..292S"),
     (r"Dawes 1866", "https://adsabs.harvard.edu/full/1866AReg....4..164D"),

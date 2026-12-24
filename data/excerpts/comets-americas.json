@@ -1420,5 +1420,51 @@
   "url": "https://archive.org/details/journal-of-the-polynesian-society_1899_8/page/n125",
   "gap": 13,
   "note": "Mount Tarawera erupted on 10 June 1886. Whetu puhihi means a star with rays or a tail."
+ },
+ {
+  "year": 1856,
+  "when": "",
+  "title": "Three balls of fire over a valley on Moorea",
+  "rank": 1,
+  "image": "1856-moorea-henry",
+  "w": 1000,
+  "h": 248,
+  "box": [
+   [
+    0.345,
+    0.005,
+    0.65,
+    0.145
+   ],
+   [
+    0.005,
+    0.15,
+    0.985,
+    0.14
+   ],
+   [
+    0.005,
+    0.295,
+    0.065,
+    0.14
+   ],
+   [
+    0.22,
+    0.58,
+    0.623,
+    0.14
+   ]
+  ],
+  "who": "Teuira Henry, who tells what the chief Manea said",
+  "work": "Ancient Tahiti (Bernice P. Bishop Museum Bulletin 48), p. 225",
+  "short": "The chief Manea, 1856",
+  "lang": "en",
+  "how": "Manea, the old chief, saw the lights. Phillip Henry was present when Manea told the missionary about them, but the book does not say how the story reached its author.",
+  "text": "“I cannot be deceived! ==I saw three skull-like balls of fire ascend from the direction of Apo'o-ta'ata, and they flew out into the marae, Taputapu-atea.== No one else would have taken them.” Fortunately, the missionary, who was a great friend of Manea, interposed and told him, when his anger subsided, ==that the balls of fire must have been meteors== and could not have had the significance which he had claimed. But Manea went away unconvinced that the three skulls had not been taken.",
+  "en": "",
+  "print": "The book as it was printed at Honolulu in 1928, from a scan of a copy at the University of Michigan. The link opens the book at its title page.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015011368456&seq=11",
+  "gap": 72,
+  "at": "Papeto'ai, Moorea"
  }
 ]

@@ -16,8 +16,6 @@ out here, take its row out there too (`tests/test_site.py` checks).
   entries for the north, America and the sea, and the sources Fritz names for each night, are unread. https://books.google.com/books?id=vD8D_NC3i8QC
 - **Britton 1937**, *A Meteorological Chronology to A.D. 1450*, Geophysical Memoirs 70: possibly in the Met Office
   Digital Library, https://digital.nmla.metoffice.gov.uk (its front page opens for us; the search asks for a browser check)
-- **Sauter 2018**, *All the heavens just and true* (thesis, University of Southern Queensland): sky records in Georgian
-  manuscripts, the best way in to Georgia. https://doi.org/10.26192/5f697128dccd2 (file Sauter_2018_whole.pdf)
 - **Meteoritical Bulletin Database** write-ups: days and circumstances of 14 Japanese falls that rest on a fan-made list
   (inseki-japan.blogspot.com). Years and masses agree with the Society's own table.
   https://www.lpi.usra.edu/meteor/metbull.php
@@ -98,7 +96,8 @@ out here, take its row out there too (`tests/test_site.py` checks).
   the print of 1901. Of the critical edition we have read only the entry of August 1700.
 - **Robles**, *Diario de sucesos notables, 1665-1703*: comets at Mexico City.
   Of Robles we have only the two entries on the comet of 1680.
-- **Henry 1928**, *Ancient Tahiti* (Bishop Museum Bulletin 48): sky lore of the Society Islands.
+- **Henry 1928**, *Ancient Tahiti* (Bishop Museum Bulletin 48): sky lore of the Society Islands. Read: pp. 155, 224-227, 359, 457-458.
+  Unread: the rest, among it pp. 190, 530-531 and 589.
 - **Raczka 1979**, *Winter count: A history of the Blackfoot people*, for the Bull Plume count.
 
 ## archive.org, print-disability access only
