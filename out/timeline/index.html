@@ -470,6 +470,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
 .recs .foot { font-size: 14px; color: var(--muted); }
 .recs .held { border: 1px dotted var(--rule); padding: 12px 14px; font-size: 15px; line-height: 1.45; }
 .recs .other .noimg { display: grid; place-items: center; background: color-mix(in srgb, var(--muted) 14%, var(--paper)); color: var(--muted); }
+.recs .again { padding: 0; border: 0; background: none; color: var(--link); font: inherit; text-decoration: underline; cursor: pointer; }
 .recs .noimg svg { height: 58px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .recs .noimg .sheet { fill: var(--paper); }
 .bigshot { position: relative; margin: 0 auto; line-height: 0; background: #fff; }
@@ -1006,7 +1007,17 @@ document.querySelectorAll(".fold").forEach(b => b.addEventListener("click", () =
 
 // Excerpts: the lines of the record itself, best witness first. Words and images load when an event is opened.
 const recFiles = {};
-const recLoad = n => recFiles[n] ||= fetch(`excerpts/${n}.json`).then(r => { if (!r.ok) throw r.status; return r.json(); }).catch(() => { delete recFiles[n]; return {}; });
+const recGet = n => fetch(`excerpts/${n}.json`).then(r => { if (!r.ok) throw r.status; return r.json(); });
+const recLoad = n => recFiles[n] ||= recGet(n).catch(() => new Promise(r => setTimeout(r, 1200)).then(() => recGet(n))).catch(x => { delete recFiles[n]; throw x; });
+function recShow(e, maps) {
+  recLoad(e.x).then(d => { const list = d[[e.year, e.when, e.title].join("|")]; if (list && maps.isConnected) maps.append(recSection(e, list)); }, () => {
+    if (!maps.isConnected) return;
+    const s = document.createElement("section"), h = document.createElement("h4"), p = document.createElement("p"), b = document.createElement("button");
+    s.className = "recs"; s.setAttribute("role", "status"); h.textContent = "The record itself"; p.className = "held"; b.type = "button"; b.className = "again"; b.textContent = "Try again";
+    b.onclick = () => { s.remove(); recShow(e, maps); };
+    p.append("The excerpts of this record could not be loaded. ", b); s.append(h, p); maps.append(s);
+  });
+}
 const recMark = s => s.split("==").map((t, i) => { const n = document.createElement(i % 2 ? "mark" : "span"); n.textContent = t; return n; });
 const recBoxes = r => r.box.map(b => { const i = document.createElement("i"); ["left", "top", "width", "height"].forEach((k, j) => i.style[k] = b[j] * 100 + "%"); return i; });
 const recImg = r => { const m = new Image(r.w, r.h); m.src = "excerpts/" + r.image + ".webp"; m.alt = "Lines from " + r.work + ", " + r.who; return m; };
@@ -1078,7 +1089,7 @@ function select(i, fromChart) {
   const maps = document.createElement("div"); maps.className = "maps"; maps.append(skyMap(e)); detail.prepend(maps);
   drawn = null;
   if (!e.computed) { const w = worldMap(e); maps.append(w); drawn = {e, fig: w}; fitWorld(); if (e.lc) { drawn.curve = lightCurve(e); maps.append(drawn.curve); fitCurve(); } }
-  if (e.x) recLoad(e.x).then(d => { const list = d[[e.year, e.when, e.title].join("|")]; if (list && maps.isConnected) { const s = recSection(e, list); maps.append(s); } });
+  if (e.x) recShow(e, maps);
   heat(i);
   const hot = arcsOf[i] || new Set();
   const note = text => { const r = document.createElement("div"); r.className = "returns"; r.textContent = text;
