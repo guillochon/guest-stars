@@ -3914,6 +3914,7 @@ CITATIONS += [  # light curves of the supernovae, 2026-12-23
     (r"Schaefer 1996", "https://ui.adsabs.harvard.edu/abs/1996ApJ...459..438S/abstract"),
     (r"Ruiz-Lapuente 2004", "https://ui.adsabs.harvard.edu/abs/2004ApJ...612..357R/abstract"),
     (r"Clark & Stephenson 1977", "https://ui.adsabs.harvard.edu/abs/1977hisu.book.....C/abstract"),
+    (r"Daily National Intelligencer, 18 June 1866", "https://www.loc.gov/resource/sn83026172/1866-06-18/ed-1/?sp=2"),
     (r"Winkler et al\. 2003", "https://arxiv.org/abs/astro-ph/0208415"),
     (r"Schaefer 2023b", "https://arxiv.org/abs/2301.04807"),
     (r"Campbell 1897", "https://ui.adsabs.harvard.edu/abs/1897ApJ.....5..233C/abstract"),
