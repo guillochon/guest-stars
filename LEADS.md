@@ -691,3 +691,9 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **Venus at Nara, 29 March 1593:** the diary of the Tamon-in reports a great star in the west in the evening (`papers/reports/src-korea-japan-3.md`, 4.5). It is not one of the Korean guest stars of 1592-93. Not checked on the page image.
 - **Bonn stars seen twice and then gone:** BD +45 639 (November and December 1857) and BD +5 4542 (October 1853). Types unknown.
 - **Star in Cetus on Cape plates of 1893 and 1894** (de Sitter, AN 162, 205), at 23h 59m 35s, -24 26 (2000). Nobody has found it since.
+- **Fireball of the seventh month of 1339 in Japan:** a tale collection (Yoshino shui monogatari) reports a star with five tails that lit the ground like day. It gives no day (`papers/reports/src-korea-japan-4.md`, 11).
+- **Rite for the guest star of 1181:** the diary Kikki reports a reading of a sutra for the star about 19 September. The date needs a check.
+- **Comet of 1018 in the diary Sakeiki:** a broom star at the fourth star of the Northern Dipper, about 10 feet long. Only the scanned text was read (https://dl.ndl.go.jp/pid/1229247/1/48).
+- **Guest star of 19 August 722 (Shoku Nihongi):** five days in Gedao, in Cassiopeia. No planet can stand there. It is still a fair candidate for a fast nova or a comet without a tail.
+- **SN 1604 in Ethiopia and Turkey:** the chronicle of Susenyos, the Ottoman court calendars and the Fezleke for AH 1013 have not been read.
+- **SN 1604 and the stars of 1592 in Korea:** the diaries Swaemirok, Godae illok and Gyeam illok are on sites that refuse scripts.

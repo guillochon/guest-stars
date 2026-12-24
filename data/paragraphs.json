@@ -255,7 +255,10 @@
   "when": "Sep 15",
   "title": "Broom star at Guansuo",
   "summary": "This comet of the autumn of 1433 was seen in China, Korea, Japan, Vietnam, Egypt and Poland.",
-  "move": {}
+  "move": {
+   "By our calculation this Ottoman eclipse": "meso",
+   "The tailed star of Oruç": "meso"
+  }
  },
  {
   "year": 1454,
@@ -422,7 +425,8 @@
   "summary": "The great comet of the winter of 1618 was seen before dawn from the middle of November for about two months, from Japan and Java to Moscow and the Andes.",
   "move": {
    "This is Comet 1618 II, which": "summary",
-   "Richard Cocks, head": "japan"
+   "Richard Cocks, head": "japan",
+   "By our calculation the Armenian month": "meso"
   }
  },
  {

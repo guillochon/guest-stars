@@ -168,3 +168,7 @@ Sources for regions with few or no records, from a search on 2026-12-21.
 - **Zinner 1926**, the list of new stars that took up Richer's star of 1673 (finding 191).
 - **Lodovico delle Colombe 1606**, *Discorso* on the star of 1604: open at https://archive.org/details/bub_gb_J2NvkYpRHbAC, not read; it may hold a report from Florence.
 - **Xi Wei shu** (Xie Qikun, 18th century), chapter 5: whether its guest star of 541 is the record of 537 (finding 194).
+- **Harrington 2026**, Journal for the History of Astronomy 57, 43: the full paper on the two stars of 1850-51 in the Triangulum Galaxy, to compare with our match of Stoney's measures (finding 214). https://doi.org/10.1177/00218286251388662
+- **Chen & Lü 2022** on comets in Qing China: whether they use the positions printed in the Shenbao (finding 221). https://doi.org/10.1177/00218286211070275
+- **Warner & Warner 1984**, *Maclear & Herschel: Letters & Diaries at the Cape of Good Hope*: Maclear's letter of 28 January 1838 on Eta Carinae.
+- **Hu Guang's collected works**, chapter 9: the memorial on the star of 1408, in full.

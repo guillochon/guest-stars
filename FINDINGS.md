@@ -1712,6 +1712,67 @@ the first Persian identification is not ours. Iranian journals were not searched
 - **Evidence.** In the same lunar month the abbot Mansai began a rite because Venus had trespassed against the star Ku. By calculation Venus passed 1.1 degrees from Mu Capricorni on 31 December 1421.
 - **Could be wrong.** Prince Sadafusa wrote of the guest star four days before that approach, and the day number in Mansai's entry is worn. The two may mean different things.
 
+### 214. A star measured on 23 December 1851 is Variable B in the Triangulum Galaxy
+
+*Strong for Variable B, likely for Variable 83. Added 2026-12-24. We have read only the abstract of Harrington (2026), who identified both stars on the drawing.*
+
+- **Evidence.** Bindon Stoney's table (Phil. Trans. 151, 1861, p. 711) gives the angle and distance of the stars on the plan. With one fitted place, scale and rotation, 19 of 21 lie within 15 arcseconds of a star in Gaia DR3 brighter than magnitude 17.5. If the plan is turned to other angles, 9 to 11 do.
+- **Result.** The star φ lies 6 arcseconds from Variable B and the star α′ 18 arcseconds from Variable 83. Both were measured on 23 December 1851, which dates the sighting to the day.
+- **Could be wrong.** The error of 18 arcseconds is larger than for all of the brighter stars on the plan. Code: `research/m33_1851.py`.
+
+### 215. The Harvard star of 1873 (NSV 837) may never have existed
+
+*Open. Added 2026-12-24. Zinner suspected an error in 1936, and thought of a nova in 1939.*
+
+- **Against the star.** The printed journal of the zones lists it under BD +51 582, an ordinary star of the same brightness about 100 arcseconds away, and records no second star.
+- **For the star.** The measures of 16 and 18 December agree within about one arcsecond, and Harvard measured BD +51 582 at its right place on 10 December 1883.
+
+### 216. The pillar of light in Virgo was probably the comet of September 1034
+
+*Likely. Added 2026-12-24. The catalogs of Kronk and Dall'Olmo have not been checked for the same proposal.*
+
+- **Claim.** Bar Hebraeus puts the pillar in February, but it fits the comet that China, Korea, Japan and Byzantium record from September.
+- **Evidence.** The falling star that he reports some days later is dated to October 1034 by Ibn al-Jawzi, who tells it with the same saying. The Moon was new on 15 September and full on 30 September, and the Songshi puts the comet beside Virgo from 20 September for 12 days. Skylitzes tells an earthquake and a pillar of fire in September in the same order. Code: `research/calendar_checks.py`.
+- **Could be wrong.** "From the evening until the morning" fits Virgo in February, not in September.
+
+### 217. The long object in the west of AH 237 was probably the comet of March 852, and the meteor of Ascalon a fire
+
+*Likely. Added 2026-12-24. Arabic texts read in digital editions, not on the page.*
+
+- **The long object.** Ibn al-Jawzi reports it after the evening prayer, in the year from 5 July 851 to 22 June 852. Japan and Iran record the comet in the west at dusk in that year. He says that it did not have the light of a white star; Cook's translation says the opposite.
+- **The meteor.** Five older histories report only a fire that burned houses and threshing floors around Ascalon. The list of 1735 probably misread it.
+
+### 218. The "star like a fire" of 7 February 1521 was a fireball
+
+*Strong. Added 2026-12-24. Not searched for others who may have said so.*
+
+- **Evidence.** The Veritable Records add the hour, the place (Taiping on the Yangtze) and the end: it turned white, bent and dispersed after a good while. That is a meteor's trail in the wind, not a comet, a nova or an aurora.
+
+### 219. The red star of 22 May 1621 was seen for many days, as Mars would be
+
+*Strong; a second text for no. 141. Added 2026-12-24.*
+
+- **Evidence.** The Veritable Records say that the red star had been in the east at dusk for many days and that a censor complained about it. The date is that of the complaint. Mars had been opposite the Sun about 5 May.
+
+### 220. The guest star of 662 in Korea belongs to a legend
+
+*Strong. Added 2026-12-24.*
+
+- **Evidence.** The histories tell it in the founding story of Tamna (Jeju), as a look back under the year in which Tamna submitted to Silla. No text dates the star. It should not stand among the nova candidates.
+
+### 221. Newspaper readers at Shanghai measured the comets of 1881 and 1882 to about half a degree
+
+*Strong. Added 2026-12-24. Check Chen and Lü (2022, doi:10.1177/00218286211070275) before calling it new.*
+
+- **Evidence.** The Shenbao printed 26 distances from bright stars and the Moon, by Wei Jianren and Dong Zishan. Against the orbits of JPL Horizons the largest error is 1.3 degrees in 1881 and 1.8 degrees in 1882, and 24 of 26 are within one degree. Code: `research/shenbao_comets.py`.
+
+### 222. Two dates in the records of tailed stars: 29 June 925 and Nawasard 1618
+
+*Strong. Added 2026-12-24.*
+
+- **925.** Eutychius gives sunset on Wednesday, 5 Rabi' II of AH 313, which is 29 June. Cook's 1 July was a Friday.
+- **1618.** Arakel's month Nawasard of 1068 ran from 28 October to 26 November 1618 in the old Armenian year of 365 days. That fits the comets of November; the translator's note puts it in August and September. Code: `research/calendar_checks.py`.
+
 ## Tests over many records
 
 | No. | Question | Result | Code |

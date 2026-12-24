@@ -889,6 +889,59 @@
     "gap": 330
   },
   {
+    "year": 1408,
+    "when": "Oct 24",
+    "title": "Star like a lamp near Niandao",
+    "rank": 2,
+    "at": "China",
+    "gap": 22,
+    "image": "1408-mingshilu",
+    "w": 389,
+    "h": 900,
+    "box": [
+      [
+        0.192,
+        0.115,
+        0.127,
+        0.856
+      ],
+      [
+        0.024,
+        0.018,
+        0.122,
+        0.206
+      ]
+    ],
+    "who": "Court annals of the Ming dynasty",
+    "work": "Ming Taizong shilu, chapter 84",
+    "short": "Ming court annals, 1408",
+    "how": "The annals of the Yongle reign, compiled from the papers of the court and finished in 1430.",
+    "print": "A manuscript copy in the National Library of China.",
+    "url": "https://archive.org/details/nlc-892-cbm0100-366351/page/n48",
+    "lang": "zh",
+    "text": "庚辰……○==夜，中天輦道東南有星如盛大，黃色光闊，出而不行，蓋周伯德星云==。",
+    "en": "On the day gengchen [24 October 1408]... ==At night, in the middle of the sky, southeast of Niandao [in Lyra and Cygnus], there was a star that looked full and large, with a broad yellow light. It came out and did not move. It is said to be a Zhoubo, a star of virtue==.",
+    "note": "Other copies of these annals differ in two words: they say that the star was “like a lamp cup” (盞) instead of “full and large” (盛大), and that its light was “smooth” (潤) instead of “broad” (闊). The Mingshi agrees with those copies."
+  },
+  {
+    "year": 1408,
+    "when": "Oct 24",
+    "title": "Star like a lamp near Niandao",
+    "rank": 3,
+    "at": "China",
+    "gap": 0,
+    "who": "Hu Guang",
+    "work": "Memorial of Congratulations on the Auspicious Star, in Hu wenmugong quanji (collected works), chapter 9",
+    "short": "Hu Guang, 1408",
+    "how": "A court scholar’s letter of congratulation to the emperor, which repeats the report of the astronomical bureau.",
+    "print": "The words are the English translation by Yang, Vogt and Hoffmann (2025), which is under an open license (CC BY 4.0). We have not seen the Chinese text.",
+    "url": "https://arxiv.org/abs/2505.10728",
+    "lang": "en",
+    "text": "The Qintianjian [the astronomical bureau] reported: In the sixth year of the Yongle era, on the sixth day of the tenth month [24 October 1408] at early dusk, ==a star was observed in the southern region of the Niandao in the middle of the sky, appearing as large as a Zhan (cup), with pure yellow color, smooth and bright. The star remained stationary and calm over ten days of measurement and observation.==",
+    "en": "",
+    "held": "We found no free scan of the collected works of Hu Guang. The study used a modern reprint in facsimile, whose copyright is uncertain. An old Chinese print of the works would be free to show."
+  },
+  {
     "year": 1430,
     "when": "Sep 9",
     "title": "Guest star beside Nanhe",
@@ -1189,6 +1242,168 @@
     "at": "Amsterdam"
   },
   {
+    "year": 1600,
+    "when": "Aug 18",
+    "title": "P Cygni, Blaeu's new star",
+    "rank": 2,
+    "at": "Kaufbeuren",
+    "gap": 0,
+    "image": "1607-brengger",
+    "w": 1000,
+    "h": 158,
+    "box": [
+      [
+        0.593,
+        0.5,
+        0.346,
+        0.15
+      ],
+      [
+        0.012,
+        0.65,
+        0.926,
+        0.15
+      ]
+    ],
+    "who": "Johann Georg Brengger",
+    "work": "Letter to Johannes Kepler, 1 September 1607",
+    "short": "Brengger to Kepler, 1607",
+    "how": "A letter from a physician at Kaufbeuren who had observed the star himself since 1602.",
+    "print": "Printed in Kepler, Opera omnia 2, 757 (1859). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/joanniskeplerias02kepl/page/n774",
+    "lang": "la",
+    "text": "De stella incognita in asterismo Cygni vix reperio quod dicam. … Verum si nova est, cur non reliquas imitatur decrescendo? ==Cur jam 6 annis continuis eandem immutatam retinet lucem et magnitudinem quam ab initio, praeter morem aliarum novarum?==",
+    "en": "Of the unknown star in the constellation of the Swan I hardly find anything to say. … But if it is new, why does it not do as the others and grow fainter? ==Why has it now kept, for six years on end, the same unchanged light and size as at the beginning, against the custom of other new stars?=="
+  },
+  {
+    "year": 1600,
+    "when": "Aug 18",
+    "title": "P Cygni, Blaeu's new star",
+    "rank": 3,
+    "at": "Parma",
+    "gap": 30,
+    "image": "1621-riccioli",
+    "w": 1000,
+    "h": 541,
+    "box": [
+      [
+        0.03,
+        0.032,
+        0.807,
+        0.071
+      ],
+      [
+        0.03,
+        0.103,
+        0.812,
+        0.071
+      ],
+      [
+        0.03,
+        0.174,
+        0.435,
+        0.065
+      ],
+      [
+        0.474,
+        0.8,
+        0.363,
+        0.071
+      ],
+      [
+        0.03,
+        0.871,
+        0.812,
+        0.071
+      ],
+      [
+        0.03,
+        0.942,
+        0.272,
+        0.058
+      ]
+    ],
+    "who": "Giovanni Battista Riccioli",
+    "work": "Almagestum novum, book 8, p. 166",
+    "short": "Riccioli, 1651",
+    "how": "The writer saw the star himself at Parma, and printed this 30 years later.",
+    "print": "Printed in Bologna in 1651. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/bub_gb_KcKeqsUu7FwC/page/n193",
+    "lang": "la",
+    "text": "==Duravit certissimè eodem loco hæc stella usq. ad Annum 1616. imò 1621. quibus illam Parmæ nostri Patres contemplati sunt, & ego cum illis==, præcipuè cum P. Blancano, qui hoc ipsum attestatur lib. 18. sphæræ cap. 3. de anno 1616. quo sphæram edidit, & de anno 1621. idem affirmat ex Corgneti observatione Fortunius Licetus lib. 5. de novis Astris cap. 16. licèt Claramontius lib. 3. cap. 6. addubitet, Gloriosus autem lib. 5. de Cometis pag. 278. quem scripsit anno 1624. eam adhuc durare tunc asseruit. Argolus autem in Pandosio cap. 62. ait durasse usq. ad annum 1629. Sed quo die & anno evanuerit, non reperio apud ullum Authorem: ==Certum tamen est eam hisce ultimis annis, qui sunt ab anno 1640. ad 1650. nobis non apparuisse==",
+    "en": "==This star most certainly lasted in the same place until the year 1616, indeed until 1621, in which years our Fathers at Parma observed it, and I with them==, above all with Father Biancani, who attests this for the year 1616, in which he published his Sphaera, in its book 18, chapter 3. For the year 1621 Fortunio Liceti affirms the same from an observation of Corgneti, in his book 5 on new stars, chapter 16, although Chiaramonti doubts it in book 3, chapter 6. Gloriosi, in the fifth book on comets, page 278, which he wrote in 1624, declared that it still lasted then. Argoli, in the Pandosion, chapter 62, says that it lasted until 1629. But on what day and in what year it vanished I do not find in any author. ==It is certain, however, that in these last years, from 1640 to 1650, it did not appear to us.=="
+  },
+  {
+    "year": 1600,
+    "when": "Aug 18",
+    "title": "P Cygni, Blaeu's new star",
+    "rank": 4,
+    "at": "Tübingen",
+    "gap": 0,
+    "image": "1623-schickard",
+    "w": 1000,
+    "h": 614,
+    "box": [
+      [
+        0.917,
+        0.146,
+        0.064,
+        0.041
+      ],
+      [
+        0.013,
+        0.186,
+        0.968,
+        0.041
+      ],
+      [
+        0.16,
+        0.692,
+        0.821,
+        0.044
+      ],
+      [
+        0.013,
+        0.736,
+        0.103,
+        0.037
+      ],
+      [
+        0.735,
+        0.736,
+        0.246,
+        0.041
+      ],
+      [
+        0.013,
+        0.78,
+        0.536,
+        0.041
+      ],
+      [
+        0.532,
+        0.824,
+        0.449,
+        0.041
+      ],
+      [
+        0.013,
+        0.868,
+        0.054,
+        0.037
+      ]
+    ],
+    "who": "Wilhelm Schickard",
+    "work": "Letters to Johannes Kepler, 12 April and 20 June 1623",
+    "short": "Schickard to Kepler, 1623",
+    "how": "Letters from an observer at Tübingen who had watched the star fade during the last winters.",
+    "print": "Printed in Kepler, Opera omnia 2, 758 (1859). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/joanniskeplerias02kepl/page/n775",
+    "lang": "la",
+    "text": "Animadvertistine disparitionem novae illius in pectore Cygni? ==Aut insigniter me oculi fallunt aut prorsus evanuit. Nam tota hac hieme nusquam comparuit== … Scio enim certissime et mecum recordantur tot studiosi, quibus monstraveram, ==superioribus tribus brumis, quibus hic vivo, apparuisse adhuc, sed paulatim languidius==, ita tamen ut vulgaribus conspicillis cerni a me potuerit; ==proxima vero hieme tantum imminutam, ut prorsus exstinctam putarim==, donec post proximas ad te literas (in quibus jam totaliter disparuisse falso credebam) ==adhibito tubulo iterum exile vestigium ejus vidi.==",
+    "en": "Have you noticed the disappearance of that new star in the breast of the Swan? ==Either my eyes deceive me badly, or it has vanished altogether. For in this whole winter it has appeared nowhere== … [In the second letter:] For I know most certainly, and so many students to whom I showed it remember with me, that ==in the last three winters, in which I have lived here, it still appeared, but fainter little by little==, though so that I could see it with ordinary eyeglasses; ==but last winter it had shrunk so much that I thought it quite extinguished==, until after my last letter to you (in which I wrongly believed that it had wholly disappeared) ==I took a small telescope and again saw a slight trace of it.=="
+  },
+  {
     "year": 1612,
     "when": "Mar 30",
     "title": "Scheiner's fifth moon of Jupiter",
@@ -1373,6 +1588,308 @@
     "url": "https://archive.org/details/jstor-101080",
     "gap": 1,
     "at": "Danzig"
+  },
+  {
+    "year": 1670,
+    "when": "Jun 20",
+    "title": "CK Vulpeculae, Anthelme's star",
+    "rank": 3,
+    "at": "Dijon",
+    "gap": 1,
+    "image": "1670-anthelme",
+    "w": 1000,
+    "h": 866,
+    "box": [
+      [
+        0.185,
+        0.015,
+        0.577,
+        0.04
+      ],
+      [
+        0.018,
+        0.055,
+        0.744,
+        0.04
+      ],
+      [
+        0.018,
+        0.095,
+        0.134,
+        0.04
+      ],
+      [
+        0.652,
+        0.853,
+        0.177,
+        0.101
+      ]
+    ],
+    "who": "Dom Anthelme, a Carthusian monk at Dijon",
+    "work": "Philosophical Transactions 6 (no. 73), 2198-2199",
+    "short": "Anthelme’s discovery, 1671",
+    "how": "A report in the Journal des Savants of June 1671, one year after the discovery, in the English version that was printed in the same year.",
+    "print": "Printed in London in 1671. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/jstor-101081",
+    "lang": "en",
+    "text": "[The New Star, which Don Anthelme, a Carthusian of Dyon, hath lately discover’d… As this person contemplated the Heavens at night, June 20th of the last year, desirous to discover that admirable Star, which hath appear’d and disappear’d twice since the beginning of this Century in the Constellation of] the Swan; ==he perceived near the same Constellation a Star of the Third Magnitude, which he had never yet observed.== He presently signified it to the Company which assembleth in the Library of the King: And divers of that Assembly having beheld the Heavens about the end of June and the beginning of July, took notice, that there was indeed about the Beak of the Swan a New Star of the third magnitude, not to be met with in any Catalogue of Astronomers, although many other neighbouring Stars, that are much smaller, be exactly marked by them. It was scituate as appears in the following figure.",
+    "en": "",
+    "note": "The words in square brackets stand on the page before. In the figure the outline of the Swan is dotted, and the new star is marked “Nova stella”, below the star of the beak."
+  },
+  {
+    "year": 1670,
+    "when": "Jun 20",
+    "title": "CK Vulpeculae, Anthelme's star",
+    "rank": 4,
+    "at": "Paris",
+    "gap": 1,
+    "image": "1670-paris",
+    "w": 1000,
+    "h": 454,
+    "box": [
+      [
+        0.861,
+        0.092,
+        0.114,
+        0.075
+      ],
+      [
+        0.247,
+        0.167,
+        0.728,
+        0.075
+      ],
+      [
+        0.247,
+        0.242,
+        0.62,
+        0.079
+      ],
+      [
+        0.854,
+        0.242,
+        0.12,
+        0.079
+      ],
+      [
+        0.006,
+        0.321,
+        0.968,
+        0.079
+      ],
+      [
+        0.006,
+        0.4,
+        0.867,
+        0.079
+      ],
+      [
+        0.61,
+        0.696,
+        0.365,
+        0.079
+      ],
+      [
+        0.006,
+        0.775,
+        0.509,
+        0.075
+      ],
+      [
+        0.39,
+        0.85,
+        0.585,
+        0.083
+      ],
+      [
+        0.006,
+        0.933,
+        0.152,
+        0.067
+      ]
+    ],
+    "who": "The assembly in the King's Library, Paris",
+    "work": "Philosophical Transactions 6 (no. 73), 2200",
+    "short": "The star fades in 1670 and returns",
+    "how": "A report from the Journal des Savants of 22 June 1671 on what the astronomers of the Paris Academy and Anthelme had seen, in the English version of the same year.",
+    "print": "Printed in London in 1671. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/jstor-101081",
+    "lang": "en",
+    "text": "But that which is further remarkable, is, that in the beginning of July this Star was observed to decrease. ==In the night of July 3d, it appear’d yet of the Third magnitude, but her Light was sensibly fainter. In the night of the 11th of the same month, she scarce appear’d of the Fourth magnitude. In the night of August 10th, she was but of the Fifth.== And she hath ever since decreased still, so that at last she became so small that she was seen no more. And so she hath remained for six months without shewing her self, and we could not discover her again ==till the night of March 17th last, when Don Anthelme spied her== in the very same place, where she was the year before, ==and found, that she was of the Fourth magnitude.==",
+    "en": ""
+  },
+  {
+    "year": 1670,
+    "when": "Jun 20",
+    "title": "CK Vulpeculae, Anthelme's star",
+    "rank": 5,
+    "at": "Paris",
+    "gap": 0,
+    "image": "1671-cassini",
+    "w": 1000,
+    "h": 244,
+    "box": [
+      [
+        0.304,
+        0.411,
+        0.671,
+        0.147
+      ],
+      [
+        0.006,
+        0.558,
+        0.975,
+        0.14
+      ],
+      [
+        0.006,
+        0.698,
+        0.975,
+        0.147
+      ],
+      [
+        0.006,
+        0.845,
+        0.108,
+        0.14
+      ]
+    ],
+    "who": "Giovanni Domenico Cassini",
+    "work": "Philosophical Transactions 6 (no. 73), 2200",
+    "short": "Cassini, 1671",
+    "how": "A report from the Journal des Savants of 22 June 1671, less than three months after the observation, in the English version of the same year.",
+    "print": "Printed in London in 1671. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/jstor-101081",
+    "lang": "en",
+    "text": "The Assembly that meets in the Kings Library, having notice thereof, several of them did observe this Star in the night of the 2d of April last, finding her in the self same place where they had seen her the precedent year. ==The 3d of the same month M. Cassini found her greater than the two Stars of the Third magnitude that are below in the Constellation of Lyra, but a little smaller than that in the Beak of Cygnus.==",
+    "en": "",
+    "note": "The report goes on with Cassini’s comparisons on more nights of April and May 1671."
+  },
+  {
+    "year": 1670,
+    "when": "Jun 20",
+    "title": "CK Vulpeculae, Anthelme's star",
+    "rank": 6,
+    "at": "Danzig",
+    "gap": 0,
+    "image": "1671-hevelius-peak",
+    "w": 1000,
+    "h": 168,
+    "box": [
+      [
+        0.194,
+        0.057,
+        0.8,
+        0.207
+      ],
+      [
+        0.019,
+        0.276,
+        0.497,
+        0.23
+      ],
+      [
+        0.29,
+        0.529,
+        0.626,
+        0.218
+      ]
+    ],
+    "who": "Johannes Hevelius",
+    "work": "Letter from Danzig, 1 May 1671",
+    "short": "Hevelius on the peak of 1671",
+    "how": "The observer’s own letter, written two days after the observation.",
+    "print": "Printed in the Philosophical Transactions of the Royal Society 6, 2197 (1671). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/jstor-101080",
+    "lang": "la",
+    "text": "==Interim magnitudine mihi nunc aliquanto major apparet; quippe excedit illam in Rostro Cygni==, nec non eam quæ est in ancone inferioris alæ Cygni, ==ferèque illi quæ est in Pectore Cygni æquatur==, nisi quod lumine paulò obtusiori & rubicundiori modò luceat.",
+    "en": "==Meanwhile it now looks somewhat greater to me [than in 1670]; for it exceeds the star in the beak of the Swan== [Albireo] and also the one at the bend of its lower wing, ==and almost equals the star in the breast of the Swan== [Sadr], except that it now shines with a slightly duller and redder light."
+  },
+  {
+    "year": 1670,
+    "when": "Jun 20",
+    "title": "CK Vulpeculae, Anthelme's star",
+    "rank": 7,
+    "at": "Danzig",
+    "gap": 0,
+    "image": "1672-hevelius",
+    "w": 1000,
+    "h": 165,
+    "box": [
+      [
+        0.628,
+        0.023,
+        0.353,
+        0.198
+      ],
+      [
+        0.019,
+        0.244,
+        0.962,
+        0.221
+      ],
+      [
+        0.019,
+        0.488,
+        0.962,
+        0.209
+      ],
+      [
+        0.019,
+        0.721,
+        0.321,
+        0.233
+      ]
+    ],
+    "who": "Johannes Hevelius",
+    "work": "Philosophical Transactions 7 (no. 81), 4018",
+    "short": "Hevelius, March 1672",
+    "how": "The observer’s own letter of March 1672, written a few days after the observation, in the English version that was printed at once.",
+    "print": "Printed in London in 1672. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/jstor-100917",
+    "lang": "en",
+    "text": "Besides, I cannot but advertise you, that ==I have observed again March 6. 1672. the New Star under the Head of the Constellation of the Swan; but it can hardly be seen as yet with the naked Eye.==",
+    "en": ""
+  },
+  {
+    "year": 1670,
+    "when": "Jun 20",
+    "title": "CK Vulpeculae, Anthelme's star",
+    "rank": 8,
+    "at": "Danzig",
+    "gap": 2,
+    "image": "1672-hevelius-last",
+    "w": 1000,
+    "h": 257,
+    "box": [
+      [
+        0.232,
+        0.763,
+        0.34,
+        0.111
+      ],
+      [
+        0.232,
+        0.874,
+        0.155,
+        0.081
+      ],
+      [
+        0.83,
+        0.756,
+        0.108,
+        0.207
+      ]
+    ],
+    "who": "Johannes Hevelius",
+    "work": "Machina coelestis, part 2, p. 605",
+    "short": "Hevelius, last sight of the star",
+    "how": "The observer’s own journal for the evening of 22 May 1672, which Hevelius printed in 1679.",
+    "print": "Printed in Danzig in 1679. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/Machinacoelesti2Heve/page/n754",
+    "lang": "la",
+    "text": "==Nova Stella sub Capite Cygni vix ac ne vix videbatur.== [In the margin:] Nova Stella vix ampliùs deprehensa.",
+    "en": "==The new star below the head of the Swan was seen barely, or not even barely.== [In the margin:] The new star was hardly found any more."
   },
   {
     "year": 1671,
@@ -1688,6 +2205,53 @@
     "at": "São Paulo"
   },
   {
+    "year": 1827,
+    "when": "Feb 1",
+    "title": "Burchell sees Eta Carinae at the first magnitude",
+    "rank": 2,
+    "at": "Goiás, Brazil",
+    "gap": 17,
+    "image": "1828-burchell",
+    "w": 1000,
+    "h": 153,
+    "box": [
+      [
+        0.853,
+        0.392,
+        0.126,
+        0.177
+      ],
+      [
+        0.007,
+        0.582,
+        0.231,
+        0.177
+      ],
+      [
+        0.897,
+        0.582,
+        0.082,
+        0.177
+      ],
+      [
+        0.007,
+        0.772,
+        0.743,
+        0.19
+      ]
+    ],
+    "who": "William Burchell",
+    "work": "Letter to Manuel Johnson, 9 June 1845",
+    "short": "Burchell on February 1828",
+    "how": "The observer’s own letter, written 17 years later from the journal that he had kept in Brazil.",
+    "print": "Printed in John Herschel, Results of Astronomical Observations made … at the Cape of Good Hope (London, 1847). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/resultsofastron00hers/page/n67",
+    "lang": "en",
+    "text": "And that on the 20th February, 1828, when I was at the city of Goyaz in Brazil, I measured the angular distance between this star and β Crucis, which I found to be 15° 20′ 19″, and ==on the 29th of the same month==, its distance from β Navis, which was 13° 16′ 29″, and ==made a memorandum that it was then certainly of the second magnitude at least.==",
+    "en": "",
+    "note": "Goyaz is the old spelling of Goiás. The page before says that the star was of the first magnitude on 1 February 1827, and as large as α Crucis."
+  },
+  {
     "year": 1837,
     "when": "Dec 16",
     "title": "Eta Carinae flares under John Herschel's eyes",
@@ -1826,6 +2390,127 @@
     "at": "Buenos Aires"
   },
   {
+    "year": 1843,
+    "when": "Mar",
+    "title": "Great eruption of Eta Carinae",
+    "rank": 4,
+    "at": "Cape of Good Hope",
+    "gap": 4,
+    "image": "1843-maclear",
+    "w": 1000,
+    "h": 404,
+    "box": [
+      [
+        0.426,
+        0.452,
+        0.553,
+        0.072
+      ],
+      [
+        0.007,
+        0.529,
+        0.631,
+        0.072
+      ]
+    ],
+    "who": "Thomas Maclear",
+    "work": "Comparisons quoted by John Herschel, Results of Astronomical Observations, p. 35",
+    "short": "Maclear at the Cape, 1843",
+    "how": "Herschel quotes the observations that Maclear made at Herschel’s request and sent from the Cape in letters.",
+    "print": "Printed in John Herschel, Results of Astronomical Observations made … at the Cape of Good Hope (London, 1847). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/resultsofastron00hers/page/n66",
+    "lang": "en",
+    "text": "This further remarkable increase in March 1843, to a brightness exceeding that of Canopus, is fully established by a series of comparisons made at my request since December 29, 1842, by my excellent friend Mr. Maclear, at the Cape, from which it appears that on the last mentioned date it was equal to β Centauri, but inferior to α, and that during the first half of January, Procyon and Rigel, were the stars with which it was most comparable. From this time until March 8, Mr. Maclear’s observations were interrupted. On that day “it was particularly brilliant at midnight,” and “==on the 11th and 14th, it was “much brighter than α Centauri” and Rigel, “and even brighter than Canopus.”== On the 19th it had become however “less brilliant than on the last three nights,” and (as appears by a letter from Mr. Maclear, dated on the 28th) considerably less than Rigel, and even less than α Crucis, though still much greater than α Hydræ. On the 24th it had begun to advance again, as Mr. Maclear states it to have been on that night “decidedly not so brilliant as Canopus,” but still “brighter than α Centauri”—and on the 28th again, “still less brilliant.”",
+    "en": ""
+  },
+  {
+    "year": 1843,
+    "when": "Mar",
+    "title": "Great eruption of Eta Carinae",
+    "rank": 5,
+    "at": "Cape of Good Hope",
+    "gap": 2,
+    "image": "1843-smyth",
+    "w": 1000,
+    "h": 214,
+    "box": [
+      [
+        0.739,
+        0.5,
+        0.244,
+        0.163
+      ],
+      [
+        0.025,
+        0.663,
+        0.958,
+        0.163
+      ],
+      [
+        0.025,
+        0.827,
+        0.815,
+        0.163
+      ]
+    ],
+    "who": "Charles Piazzi Smyth",
+    "work": "Letter from the Cape, 1 January 1845, Monthly Notices 6, 244",
+    "short": "Smyth on March 1843",
+    "how": "A letter from an observer at the Cape, written less than two years later.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 6, 244 (1845). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1845MNRAS...6..244S",
+    "lang": "en",
+    "text": "“In March 1843, Mr. Mackay wrote from Calcutta to Sir John Herschel that η Argus had become as bright as Canopus, from which Sir John concluded that η was making another step forward, and would in time rival Sirius and the planets. But, ==after having for a few days in the beginning of the above-mentioned month approximated to Canopus, η dwindled down again very rapidly.==",
+    "en": ""
+  },
+  {
+    "year": 1843,
+    "when": "Mar",
+    "title": "Great eruption of Eta Carinae",
+    "rank": 6,
+    "at": "Cape Coast, Ghana",
+    "gap": 0,
+    "image": "1843-leps",
+    "w": 1000,
+    "h": 438,
+    "box": [
+      [
+        0.124,
+        0.453,
+        0.848,
+        0.07
+      ],
+      [
+        0.032,
+        0.522,
+        0.5,
+        0.075
+      ],
+      [
+        0.492,
+        0.677,
+        0.484,
+        0.08
+      ],
+      [
+        0.032,
+        0.766,
+        0.427,
+        0.08
+      ]
+    ],
+    "who": "Captain Leps of the French navy",
+    "work": "Letter to François Arago, Gorée, 10 June 1843, Comptes Rendus 17, 262",
+    "short": "Captain Leps at Cape Coast, 1843",
+    "how": "The observer’s own letter, written 10 weeks after the observation.",
+    "print": "Printed in Paris in 1843. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/ComptesRendusAcademieDesSciences0017/page/n265",
+    "lang": "fr",
+    "text": "Le 1er avril 1843, me trouvant au Cape Coast, j’eus occasion de voir le gouverneur, M. Maclean, qui se livre, avec beaucoup de soin, à l’astronomie. Il me parla d’un fait astronomique qui, selon lui, est au moins autant et peut-être plus intéressant que la vue de la comète, mais que malheureusement les observateurs d’Europe ne pourront pas suivre. Il m’assura que ==l’étoile η de la constellation d’Argo, étoile marquée de deuxième grandeur, augmente chaque jour d’éclat==, et qu’elle se trouvera bientôt de la dimension et de l’éclat d’une étoile de première espèce; il me citait celle de Canopus, qui n’en est pas éloignée. ==Je vis en effet que ces deux étoiles avaient à peu près le même éclat==; mais n’ayant pu faire aucune observation précédente, je ne peux dire si ce fait avancé par cet observateur est bien tel qu’il l’annonce.",
+    "en": "On 1 April 1843, when I was at Cape Coast [in present-day Ghana], I had occasion to see the governor, Mr. Maclean, who devotes himself to astronomy with great care. He spoke to me of an astronomical fact which, according to him, is at least as interesting as the sight of the comet, and perhaps more so, but which the observers of Europe will unfortunately not be able to follow. He assured me that ==the star η in the constellation of Argo, marked as a star of the second magnitude, grows brighter every day==, and that it will soon have the size and brightness of a star of the first class; he named that of Canopus, which is not far from it. ==I saw indeed that these two stars had about the same brightness==; but as I had not been able to make any earlier observation, I cannot say whether this fact is just as this observer states it.",
+    "note": "George Maclean governed the British forts on this coast. Leps commanded the ship La Vigie."
+  },
+  {
     "year": 1844,
     "when": "Dec",
     "title": "Eta Carinae at its brightest again",
@@ -1864,6 +2549,260 @@
     "gap": 0,
     "en": "",
     "at": "Cape of Good Hope"
+  },
+  {
+    "year": 1844,
+    "when": "Dec",
+    "title": "Eta Carinae at its brightest again",
+    "rank": 2,
+    "at": "Cape of Good Hope",
+    "gap": 3,
+    "image": "1844-maclear",
+    "w": 1000,
+    "h": 213,
+    "box": [
+      [
+        0.581,
+        0.409,
+        0.399,
+        0.145
+      ],
+      [
+        0.007,
+        0.555,
+        0.228,
+        0.145
+      ],
+      [
+        0.772,
+        0.7,
+        0.207,
+        0.136
+      ],
+      [
+        0.007,
+        0.845,
+        0.765,
+        0.136
+      ]
+    ],
+    "who": "Thomas Maclear",
+    "work": "Letters of 1844 and 1845 quoted by John Herschel, Results of Astronomical Observations, p. 35",
+    "short": "Maclear, 1844 and 1845",
+    "how": "Letters from an observer at the Cape, quoted by Herschel in 1847.",
+    "print": "Printed in John Herschel, Results of Astronomical Observations made … at the Cape of Good Hope (London, 1847). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/resultsofastron00hers/page/n66",
+    "lang": "en",
+    "text": "for by a subsequent letter dated September 17, 1844. Mr. Maclear referring to these observations, says, “the changes of η Argus are curious, for last April, twelve months it seemed almost equal to Sirius,—I speak as to date without my notes. ==Now the star is stationary and scarcely so bright as Canopus.==” Lastly, on the 3rd January, 1845, Mr. Maclear writes as follows to the Astronomer Royal—“When you see Sir J. Herschel, tell him that ==η Argus has been for some time rather larger than Canopus, and seems again on the decline.==”",
+    "en": ""
+  },
+  {
+    "year": 1844,
+    "when": "Dec",
+    "title": "Eta Carinae at its brightest again",
+    "rank": 3,
+    "at": "Cape of Good Hope",
+    "gap": 17,
+    "image": "1845-smyth",
+    "w": 1000,
+    "h": 229,
+    "box": [
+      [
+        0.025,
+        0.023,
+        0.951,
+        0.149
+      ],
+      [
+        0.025,
+        0.181,
+        0.951,
+        0.149
+      ],
+      [
+        0.025,
+        0.34,
+        0.951,
+        0.149
+      ],
+      [
+        0.025,
+        0.498,
+        0.883,
+        0.149
+      ]
+    ],
+    "who": "Charles Piazzi Smyth",
+    "work": "Introduction to A Last Letter from Capt. W. S. Jacob, Monthly Notices 23, 57",
+    "short": "Smyth leaves the Cape, 1845",
+    "how": "The observer wrote this from memory 17 years later.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 23, 57 (December 1862). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/monthly-notices-of-the-royal-astronomical-society_1862-12-12_23_2/page/n4",
+    "lang": "en",
+    "text": "==When I left the Southern hemisphere, in 1845, this star was brighter than any in the Northern hemisphere, and was the third brightest in the Southern, being transcended only by Sirius and Canopus, if, indeed, the latter was superior.== It was then, without doubt, brighter than when Sir John Herschel left the Cape in 1838;",
+    "en": ""
+  },
+  {
+    "year": 1844,
+    "when": "Dec",
+    "title": "Eta Carinae at its brightest again",
+    "rank": 4,
+    "at": "Poona (Pune), India",
+    "gap": 1,
+    "image": "1845-jacob",
+    "w": 1000,
+    "h": 161,
+    "box": [
+      [
+        0.068,
+        0.352,
+        0.736,
+        0.17
+      ]
+    ],
+    "who": "William Stephen Jacob",
+    "work": "Double Stars observed at Poonah in 1845-6, Memoirs of the Royal Astronomical Society 16, 315",
+    "short": "Jacob at Poona, November 1845",
+    "how": "The observer’s own notes, dated from Poona in November 1846.",
+    "print": "Printed in London in 1847. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1847MmRAS..16..311J",
+    "lang": "en",
+    "text": "==52. This star now almost vies with Canopus, and is decidedly brighter and redder than Arcturus.== 52,. The star is now a little fainter, scarcely brighter than Arcturus; but there is a slight haze round the horizon.",
+    "en": "",
+    "note": "The star numbered 52 in this list is η Argus, now called Eta Carinae. The first observation was made about 18 November 1845, the second a few days later."
+  },
+  {
+    "year": 1844,
+    "when": "Dec",
+    "title": "Eta Carinae at its brightest again",
+    "rank": 5,
+    "at": "Poona (Pune), India",
+    "gap": 1,
+    "image": "1848-jacob",
+    "w": 1000,
+    "h": 111,
+    "box": [
+      [
+        0.06,
+        0.242,
+        0.3,
+        0.161
+      ],
+      [
+        0.427,
+        0.403,
+        0.553,
+        0.161
+      ],
+      [
+        0.08,
+        0.565,
+        0.827,
+        0.177
+      ]
+    ],
+    "who": "William Stephen Jacob",
+    "work": "Catalogue of Double Stars, deduced from Observations made at Poona, Memoirs of the Royal Astronomical Society 17",
+    "short": "Jacob at Poona, 1845 to 1848",
+    "how": "The observer’s own note, printed one year after the last observation.",
+    "print": "Printed in London in 1849. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1849MmRAS..17...79J",
+    "lang": "en",
+    "text": "==This star continues to fluctuate strangely.== In November 1845 it was decidedly brighter than Arcturus, and after fading a little it became nearly as bright as Canopus. ==In the early part of 1847 it was noted as almost exactly equal to Canopus, perhaps a very little brighter. In March 1848 it is decidedly inferior to Canopus, and scarcely above α Centauri.==",
+    "en": ""
+  },
+  {
+    "year": 1844,
+    "when": "Dec",
+    "title": "Eta Carinae at its brightest again",
+    "rank": 6,
+    "at": "Macquarie River, New South Wales",
+    "gap": 2,
+    "image": "1846-mitchell",
+    "w": 1000,
+    "h": 522,
+    "box": [
+      [
+        0.89,
+        0.177,
+        0.082,
+        0.092
+      ],
+      [
+        0.027,
+        0.269,
+        0.945,
+        0.088
+      ],
+      [
+        0.027,
+        0.361,
+        0.205,
+        0.088
+      ],
+      [
+        0.164,
+        0.637,
+        0.336,
+        0.088
+      ],
+      [
+        0.027,
+        0.82,
+        0.712,
+        0.088
+      ]
+    ],
+    "who": "Thomas Mitchell",
+    "work": "Journal of an Expedition into the Interior of Tropical Australia, p. 59",
+    "short": "Mitchell on the Macquarie River, 1846",
+    "how": "The observer’s own journal, which Mitchell published two years later.",
+    "print": "Printed in London in 1848. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/journalanexpedi00mitcgoog/page/n87",
+    "lang": "en",
+    "text": "Even the heavens presented something new, at least uncommon, and therefore in harmony with this scene; ==the variable star η Argus had increased to the first magnitude==, just above the beautiful constellation of the southern cross, which slightly inclined over the river, in the only portion of sky seen through the trees. ==That very red star==, thus rapidly increasing in magnitude, might, as characteristic of her rivers, ==be recognized as the star of Australia==, when Europeans cross the Line.",
+    "en": ""
+  },
+  {
+    "year": 1844,
+    "when": "Dec",
+    "title": "Eta Carinae at its brightest again",
+    "rank": 7,
+    "at": "Madras",
+    "gap": 8,
+    "image": "1853-powell",
+    "w": 1000,
+    "h": 412,
+    "box": [
+      [
+        0.037,
+        0.023,
+        0.948,
+        0.074
+      ],
+      [
+        0.207,
+        0.097,
+        0.319,
+        0.074
+      ],
+      [
+        0.037,
+        0.406,
+        0.948,
+        0.074
+      ]
+    ],
+    "who": "Eyre Burton Powell",
+    "work": "Variations in the Light of η Argus, observed at Madras from 1853 to 1861, Monthly Notices 22, 47-48",
+    "short": "Powell at Madras, 1853 to 1861",
+    "how": "The observer’s own list, printed in the year of the last observation.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 22, 47 (1861). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1861MNRAS..22...47P",
+    "lang": "en",
+    "text": "==1853·991. η Argus slightly inferior to α Centauri, but superior to either α Crucis or β Centauri.== 1854·076. Inferior to α but superior to β Centauri. Rays issue from η as from Rigel. ==1855·967. Not brighter than Procyon, and not quite so bright as Capella==; scarcely brighter than α Crucis, about equal to β Centauri. Colour reddish or yellowish white; star scintillates. 1856·012. Scarcely brighter than β Centauri, a trifle brighter than α Crucis; scintillates more than either, and is reddish. Perhaps equals β Centauri, but, being reddish, strikes the eye more.",
+    "en": "",
+    "note": "The dates are given as fractions of the year: 1853.991 is 28 December 1853. By 1861 Powell found the star fainter than θ Argus, a star of about magnitude 2.8."
   },
   {
     "year": 1848,
@@ -1906,6 +2845,192 @@
     "at": "London"
   },
   {
+    "year": 1848,
+    "when": "Apr 27",
+    "title": "Nova Ophiuchi 1848",
+    "rank": 2,
+    "at": "Altona",
+    "gap": 0,
+    "image": "1848-petersen",
+    "w": 1000,
+    "h": 387,
+    "box": [
+      [
+        0.205,
+        0.555,
+        0.123,
+        0.099
+      ],
+      [
+        0.721,
+        0.555,
+        0.049,
+        0.099
+      ],
+      [
+        0.205,
+        0.659,
+        0.139,
+        0.093
+      ],
+      [
+        0.721,
+        0.659,
+        0.066,
+        0.093
+      ],
+      [
+        0.279,
+        0.758,
+        0.066,
+        0.093
+      ],
+      [
+        0.721,
+        0.758,
+        0.066,
+        0.093
+      ],
+      [
+        0.279,
+        0.863,
+        0.051,
+        0.093
+      ],
+      [
+        0.721,
+        0.863,
+        0.066,
+        0.093
+      ]
+    ],
+    "who": "Adolph Petersen, at Altona",
+    "work": "Hind's Changing Star, Monthly Notices 8, 157",
+    "short": "Petersen’s estimates, 1848",
+    "how": "Petersen’s own observations, printed within weeks from a letter.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 8, 157 (1848). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1848MNRAS...8..156C",
+    "lang": "en",
+    "text": "“It has a very intense reddish-yellow light, and sometimes it appears to me that the red light becomes suddenly stronger, and as suddenly vanishes altogether. “The apparent places of the changing star are,— [table, with the last column] Mag. ==April 30 6, May 4 5½, 7 5¼, 11 5¾==",
+    "en": "",
+    "note": "The page before says that Petersen first observed the star on 30 April and compared it carefully with the star Nu Serpentis on 7 May. A larger number means a fainter star."
+  },
+  {
+    "year": 1848,
+    "when": "Apr 27",
+    "title": "Nova Ophiuchi 1848",
+    "rank": 3,
+    "at": "Bonn",
+    "gap": 0,
+    "image": "1848-argelander",
+    "w": 1000,
+    "h": 432,
+    "box": [
+      [
+        0.378,
+        0.206,
+        0.605,
+        0.106
+      ],
+      [
+        0.011,
+        0.312,
+        0.186,
+        0.106
+      ],
+      [
+        0.509,
+        0.631,
+        0.474,
+        0.106
+      ],
+      [
+        0.011,
+        0.737,
+        0.771,
+        0.106
+      ]
+    ],
+    "who": "Friedrich Argelander",
+    "work": "Letter from Bonn, 5 June 1848",
+    "short": "Argelander, June 1848",
+    "how": "The observer’s own letter to the editor, written the day after the last observation.",
+    "print": "Printed in the Astronomische Nachrichten 28, 34 (1848). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1848AN.....28...33A",
+    "lang": "de",
+    "text": "Von Mai 7—11 habe ich im Opernglase beobachtet im Mittel ν 6—7 und a 2 Stufen heller als der Veränderliche, diesen 4 Stufen heller als b. ==Mai 21 bis 23 hatte er bedeutend abgenommen==; ich schätzte ihn im Opernglase um 1,5 bis 2 Stufen schwächer als b, im Cometensucher nur eine halbe Stufe schwächer. Der Unterschied rührt wol von dem sehr rothen Lichte des Sterns her. ==Später nahm er so an Licht ab, dass ich ihn nur noch im CS. sehen konnte==; ich schätzte ihn gestern 4 Stufen schwächer als b und nur 1 heller als c.",
+    "en": "From 7 to 11 May I observed with opera glasses, on average, ν [Nu Serpentis] 6 to 7 steps and a [20 Ophiuchi] 2 steps brighter than the variable star, and the variable 4 steps [small differences in brightness] brighter than b. ==From 21 to 23 May it had grown considerably fainter==; in the opera glasses I estimated it 1.5 to 2 steps fainter than b, and in the comet seeker [a small telescope with a wide field] only half a step fainter. The difference probably comes from the very red light of the star. ==Later it lost so much light that I could see it only in the comet seeker==; yesterday I estimated it 4 steps fainter than b and only 1 brighter than c."
+  },
+  {
+    "year": 1848,
+    "when": "Apr 27",
+    "title": "Nova Ophiuchi 1848",
+    "rank": 4,
+    "at": "London",
+    "gap": 0,
+    "image": "1848-hind-july",
+    "w": 1000,
+    "h": 106,
+    "box": [
+      [
+        0.361,
+        0.06,
+        0.615,
+        0.34
+      ],
+      [
+        0.025,
+        0.4,
+        0.254,
+        0.32
+      ]
+    ],
+    "who": "John Russell Hind",
+    "work": "Miscellanea, Monthly Notices 8, 192",
+    "short": "Hind, July 1848",
+    "how": "The discoverer’s own words, printed that summer.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 8, 192 (1848). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1848MNRAS...8..192.",
+    "lang": "en",
+    "text": "Mr. Hind says,—“==Since June 30 the new star has appeared of the 7·8 mag.==, and is therefore very slowly diminishing. Its colour is still very red.”",
+    "en": "",
+    "note": "“7·8 mag.” means between the seventh and the eighth magnitude."
+  },
+  {
+    "year": 1848,
+    "when": "Apr 27",
+    "title": "Nova Ophiuchi 1848",
+    "rank": 5,
+    "at": "Bonn",
+    "gap": 1,
+    "image": "1849-argelander",
+    "w": 1000,
+    "h": 198,
+    "box": [
+      [
+        0.054,
+        0.177,
+        0.44,
+        0.116
+      ],
+      [
+        0.016,
+        0.293,
+        0.478,
+        0.116
+      ]
+    ],
+    "who": "Friedrich Argelander",
+    "work": "Astronomische Nachrichten 28, 393",
+    "short": "Argelander, 1849",
+    "how": "The observer’s own note, printed in May 1849, one month after the last observation.",
+    "print": "Printed in Altona in 1849. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1849AN.....28..393A",
+    "lang": "de",
+    "text": "==Diesen Stern, der als ich ihn 1848 Oct. 26. zuletzt sah, schon sehr schwach war, habe ich März 20. wieder gesehn==, und zwar nur so wenig schwächer als vor 5 Monaten, dass ich fast vermuthe, er habe in der Zwischenzeit sein Minimum passirt, und sei jetzt wieder im Zunehmen.",
+    "en": "==I saw this star again on 20 March [1849]; it had already been very faint when I last saw it on 26 October 1848==, and it is so little fainter than five months ago that I almost suppose that it has passed its minimum in the meantime and is now growing brighter again."
+  },
+  {
     "year": 1850,
     "when": "",
     "title": "AG Pegasi begins the slowest nova eruption known",
@@ -1931,6 +3056,88 @@
     "print": "Printed in the Astronomische Nachrichten 213, 93 (1921). Scan from the NASA Astrophysics Data System.",
     "url": "https://articles.adsabs.harvard.edu/pdf/1921AN....213...93L",
     "gap": 71
+  },
+  {
+    "year": 1850,
+    "when": "",
+    "title": "Two giant stars flare in the Triangulum Galaxy",
+    "rank": 1,
+    "at": "Birr Castle, Ireland",
+    "gap": 10,
+    "image": "1851-stoney",
+    "w": 1000,
+    "h": 644,
+    "box": [
+      [
+        0.217,
+        0.833,
+        0.328,
+        0.041
+      ],
+      [
+        0.217,
+        0.958,
+        0.328,
+        0.038
+      ],
+      [
+        0.774,
+        0.281,
+        0.034,
+        0.072
+      ],
+      [
+        0.66,
+        0.454,
+        0.026,
+        0.072
+      ]
+    ],
+    "who": "The Earl of Rosse, from the observations of Bindon Stoney",
+    "work": "On the Construction of Specula of Six-Feet Aperture; and a Selection from the Observations of Nebulæ Made with Them, p. 711",
+    "short": "Rosse’s observatory, 1850 and 1851",
+    "how": "The measures of the observers at Lord Rosse’s great telescope, printed 10 years later with a sketch.",
+    "print": "Printed in the Philosophical Transactions of the Royal Society 151 (1861). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/philtrans05960159",
+    "lang": "en",
+    "text": "Dec. 23, 1851. αω 161 5 20 | ==αα′ 149 6 53== | αβ′ 172 6 32 | αγ′ 174 7 18 | ==αφ 205 2 22==",
+    "en": "",
+    "note": "Each line gives the angle and the distance, in minutes and seconds of arc, from the star α to another star in the galaxy M33. South is at the top of the sketch. By our calculation the star φ stands about 6 seconds of arc from Variable B, and the star α′ about 18 seconds from Variable 83."
+  },
+  {
+    "year": 1850,
+    "when": "",
+    "title": "Two giant stars flare in the Triangulum Galaxy",
+    "rank": 2,
+    "at": "Birr Castle, Ireland",
+    "gap": 4,
+    "image": "1857-mitchell",
+    "w": 1000,
+    "h": 1338,
+    "box": [
+      [
+        0.758,
+        0.962,
+        0.227,
+        0.018
+      ],
+      [
+        0.03,
+        0.981,
+        0.542,
+        0.019
+      ]
+    ],
+    "who": "R. J. Mitchell",
+    "work": "On the Construction of Specula of Six-Feet Aperture; and a Selection from the Observations of Nebulæ Made with Them, p. 711 and Plate XXVI",
+    "short": "Mitchell’s drawing, 1857",
+    "how": "The second drawing, by the observer who made it at the same telescope.",
+    "print": "Printed in the Philosophical Transactions of the Royal Society 151 (1861). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/philtrans05960159",
+    "lang": "en",
+    "text": "Dec. 7, 1857. Carefully observed, with a view to a new sketch. ==Dec. 18, 1857. Carefully observed, and my sketch proceeded with.== See fig. 10, Plate XXVI.",
+    "en": "",
+    "note": "The picture joins the engraved plate to the lines of the notes. Scott Harrington reports that Variable 83 is on this drawing and Variable B is not."
   },
   {
     "year": 1860,
@@ -1988,7 +3195,7 @@
         0.16
       ]
     ],
-    "who": "Robert Luther",
+    "who": "Eduard Luther",
     "work": "Report of the star found by Arthur Auwers",
     "short": "Luther, 1860",
     "lang": "de",
@@ -1999,6 +3206,153 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1860AN.....53..293L",
     "gap": 0,
     "at": "Königsberg"
+  },
+  {
+    "year": 1860,
+    "when": "May 21",
+    "title": "T Scorpii, a nova in the star cluster M80",
+    "rank": 2,
+    "at": "Königsberg",
+    "gap": 26,
+    "image": "1860-auwers",
+    "w": 934,
+    "h": 280,
+    "box": [
+      [
+        0.128,
+        0.029,
+        0.846,
+        0.143
+      ],
+      [
+        0.026,
+        0.171,
+        0.949,
+        0.133
+      ],
+      [
+        0.026,
+        0.305,
+        0.949,
+        0.143
+      ],
+      [
+        0.026,
+        0.448,
+        0.949,
+        0.133
+      ],
+      [
+        0.026,
+        0.581,
+        0.103,
+        0.133
+      ]
+    ],
+    "who": "Arthur Auwers",
+    "work": "Astronomische Nachrichten 114, 47-48",
+    "short": "Auwers’s journal, 1860",
+    "how": "The discoverer’s own observing journal of 1860, which Auwers published in 1886.",
+    "print": "Printed in Kiel in 1886. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1886AN....114...47A",
+    "lang": "de",
+    "text": "»==Mai 21 gegen 11h suchte ich R Scorpii im Cometensucher auf, konnte mich aber gar nicht orientiren, indem ich den Nebel nicht finden konnte, vielmehr immer, wenn ich an der richtigen Stelle zu sein glaubte, einen Stern 7m traf.== Eine Einstellung am Heliometer führte ebenfalls auf diesen Ort, und bei genauer Betrachtung mit 65 f. Vgr. sah ich, dass dieser Stern in dem Nebel, ein wenig auf seine",
+    "en": "“==Toward 11 o’clock on 21 May I looked for R Scorpii in the comet seeker [a small telescope with a wide field], but could not find my way at all, because I could not find the nebula [M80]. Instead, whenever I believed that I was at the right place, I met a star of magnitude 7.== The heliometer [a larger telescope], too, led to this place when I set it, and when I looked closely, with a magnification of 65, I saw that this star [stood] in the nebula, a little [behind] its [center, and nearly outshone it].",
+    "note": "The sentence ends at the top of the next column; the words in square brackets at the end come from there."
+  },
+  {
+    "year": 1860,
+    "when": "May 21",
+    "title": "T Scorpii, a nova in the star cluster M80",
+    "rank": 3,
+    "at": "Königsberg",
+    "gap": 26,
+    "image": "1860-auwers-june",
+    "w": 957,
+    "h": 645,
+    "box": [
+      [
+        0.786,
+        0.06,
+        0.183,
+        0.058
+      ],
+      [
+        0.02,
+        0.118,
+        0.95,
+        0.058
+      ],
+      [
+        0.02,
+        0.175,
+        0.95,
+        0.058
+      ],
+      [
+        0.02,
+        0.233,
+        0.42,
+        0.062
+      ],
+      [
+        0.02,
+        0.938,
+        0.804,
+        0.058
+      ]
+    ],
+    "who": "Arthur Auwers",
+    "work": "Astronomische Nachrichten 114, 48",
+    "short": "Auwers on the fading, 1860",
+    "how": "The discoverer’s own observing journal of 1860, which Auwers published in 1886.",
+    "print": "Printed in Kiel in 1886. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1886AN....114...47A",
+    "lang": "de",
+    "text": "»Juni 3. 10h7. Luft wieder nicht rein in diesen tiefen Regionen, Mondschein und helle Dämmerung. ==Die Nova ist nur noch 10m, = h, und macht sich eigentlich nur dadurch kenntlich, dass der Nebel stärker verdichtet erscheint, als er früher war.== Erst bei genauem Hinsehen erkennt man zuweilen das Sternchen selbst. … »Juni 8. 11h3. Luft sehr gut. Eine grössere Helligkeit in der Mitte des Nebels als sonst; es mag h ½ Kl. > Nova sein. Helle Dämmerung. H. 65.« »Juni 12. 11h0. Nahezu ebenso.« »Juni 16. 11h3. Die Verdichtung des Nebels, d. h. die Helligkeit desselben in der Mitte scheint mir immer noch ein wenig grösser zu sein, als sie wohl früher war; ==ein Stern darin ist aber nicht mehr zu erkennen.==«",
+    "en": "“3 June, 10.7 hours. The air is again not clear in these low regions; moonlight and bright twilight. ==The nova is now only of magnitude 10, equal to [the star] h, and really shows itself only in that the nebula looks more condensed than it was before.== Only on looking closely does one at times make out the little star itself. … “8 June, 11.3 hours. The air is very good. There is a greater brightness in the middle of the nebula than usual; h may be half a magnitude brighter than the nova. Bright twilight. … “12 June, 11.0 hours. Nearly the same.” “16 June, 11.3 hours. The condensation of the nebula, that is, its brightness in the middle, still seems to me a little greater than it probably was before; ==but a star can no longer be made out in it.==”",
+    "note": "At the foot of the page Auwers sums up the brightness: magnitude 7.0 on 21 and 22 May, 7.5 on 24 May, 7.8 on 25 May, 9.2 on 3 June, 9.7 on 8 June, 10 on 12 June and 10.5 on 16 June."
+  },
+  {
+    "year": 1860,
+    "when": "May 21",
+    "title": "T Scorpii, a nova in the star cluster M80",
+    "rank": 4,
+    "at": "Hartwell, Buckinghamshire",
+    "gap": 0,
+    "image": "1860-pogson",
+    "w": 1000,
+    "h": 296,
+    "box": [
+      [
+        0.018,
+        0.266,
+        0.946,
+        0.125
+      ],
+      [
+        0.018,
+        0.391,
+        0.946,
+        0.117
+      ],
+      [
+        0.018,
+        0.508,
+        0.259,
+        0.125
+      ]
+    ],
+    "who": "Norman Pogson",
+    "work": "Remarkable Changes observed in the Cluster 80 Messier",
+    "short": "Pogson, 1860",
+    "how": "The observer’s own report, printed in November 1860.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 21, 32 (1860). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1860MNRAS..21...32P",
+    "lang": "en",
+    "text": "On the 28th of last May, when searching after the two above-named variable stars, neither of which was then visible, ==my attention was arrested by the startling appearance of a star of the 7.6 magnitude in the place which the nebula had previously occupied.== The power used was 118, on the Hartwell equatoreal; and so recently as May 9th—the last night on which R Scorpii was visible—I am able to state positively that the nebula was as usual, and had nothing stellar about it,",
+    "en": "",
+    "note": "Pogson did not know then that Auwers had found the star a week earlier."
   },
   {
     "year": 1862,
@@ -2095,6 +3449,321 @@
     "gap": 0,
     "en": "",
     "at": "Tuam, Ireland"
+  },
+  {
+    "year": 1866,
+    "when": "May 12",
+    "title": "T Coronae Borealis, the Blaze Star",
+    "rank": 2,
+    "at": "Athens",
+    "gap": 0,
+    "image": "1866-schmidt",
+    "w": 1000,
+    "h": 616,
+    "box": [
+      [
+        0.336,
+        0.089,
+        0.648,
+        0.079
+      ],
+      [
+        0.023,
+        0.167,
+        0.961,
+        0.079
+      ],
+      [
+        0.023,
+        0.246,
+        0.225,
+        0.079
+      ],
+      [
+        0.127,
+        0.719,
+        0.856,
+        0.074
+      ],
+      [
+        0.023,
+        0.793,
+        0.41,
+        0.074
+      ]
+    ],
+    "who": "Julius Schmidt",
+    "work": "Letter from Athens, 15 May 1866, Astronomische Nachrichten 67, 87-88",
+    "short": "Schmidt at Athens, 1866",
+    "how": "The observer’s own letter, written two days after the observation.",
+    "print": "Printed in Altona in 1866. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1866AN.....67...87S",
+    "lang": "de",
+    "text": "Als sich am Abend des 13. Mai (Sonntag) das Gewölk zu zertheilen begann, ==bemerkte ich bei dem ersten Aufblicke an einer noch dunstigen Stelle des Himmels einen beträchtlich grossen Stern== nicht weit von α Coronae, unterwärts. In der ersten Ueberraschung glaubte ich, dass eines jener seltenen Meteore sich zeige, welche scheinbar, wegen der Lage ihrer Bahn, viele Secunden lang an demselben Orte verharren. Als ich etwa eine Minute gezählt hatte, und keine Aenderung eingetreten war, nahm ich den Cometensucher, und erkannte nun, ==dass es sich um einen neuen Stern handle, der, wenig schwächer als α Coronae==, durch seine Lage in der Nähe von ε, die sonst so auffällige Figur der Krone ganz unkenntlich machte.",
+    "en": "When the clouds began to part on the evening of 13 May (Sunday), ==I noticed at the first glance, at a place in the sky that was still hazy, a considerably bright star== not far from α Coronae [Alphecca], below it. In my first surprise I believed that it was one of those rare meteors which, because of the position of their path, seem to stay at the same place for many seconds. When I had counted about a minute and nothing had changed, I took the comet seeker [a small telescope with a wide field] and now recognized ==that it was a new star, which, little fainter than α Coronae==, made the usually so striking figure of the Crown quite unrecognizable by its position near ε.",
+    "note": "On the evening of 12 May, between 8:30 and 9:45, Schmidt had looked at this part of the sky, and there was, the letter says, certainly no star even of the fifth magnitude."
+  },
+  {
+    "year": 1866,
+    "when": "May 12",
+    "title": "T Coronae Borealis, the Blaze Star",
+    "rank": 3,
+    "at": "Boston",
+    "gap": 0,
+    "image": "1866-lynn",
+    "w": 1000,
+    "h": 332,
+    "box": [
+      [
+        0.042,
+        0.635,
+        0.945,
+        0.083
+      ],
+      [
+        0.006,
+        0.718,
+        0.288,
+        0.09
+      ],
+      [
+        0.127,
+        0.808,
+        0.861,
+        0.09
+      ],
+      [
+        0.006,
+        0.897,
+        0.17,
+        0.09
+      ]
+    ],
+    "who": "Samuel Chandler and others, quoted by W. T. Lynn",
+    "work": "Letter to the editor, The Astronomical Register 4, 218",
+    "short": "Lynn’s list of discoverers, 1866",
+    "how": "A letter of the same summer that lists the independent discoveries from the first reports.",
+    "print": "Printed in London in 1866. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1866AReg....4..218L",
+    "lang": "en",
+    "text": "The first discoverer was Mr. Bermingham, of Tuam, in Ireland, who saw it about midnight on the 12th of May, and described it then as of the 2nd magnitude. The next evening, May 13, it was independently discovered by Herr Schmidt, the director of the Observatory at Athens, who saw it about 9h. local time, as soon as the clouds broke, and calls it a little fainter than α Coronæ; and by M. Courbe-Caisse at Rochefort. ==On the night of May 14 it was detected the other side of the Atlantic, by Mr. S. C. Chandler==, assistant to Mr. Gould, on the United States Coast Survey. ==He states that in magnitude it was between β and γ Herculis—nearer to γ.==",
+    "en": ""
+  },
+  {
+    "year": 1866,
+    "when": "May 12",
+    "title": "T Coronae Borealis, the Blaze Star",
+    "rank": 4,
+    "at": "Washington",
+    "gap": 0,
+    "image": "1866-davis",
+    "w": 1000,
+    "h": 889,
+    "box": [
+      [
+        0.049,
+        0.245,
+        0.268,
+        0.624
+      ]
+    ],
+    "who": "C. H. Davis, United States Naval Observatory",
+    "work": "Astronomische Nachrichten 67, 201-202",
+    "short": "The Naval Observatory, 1866",
+    "how": "The report of the head of the observatory, written on 14 June 1866, one day after the last observation.",
+    "print": "Printed in Altona in 1866. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1866AN.....67..201S",
+    "lang": "en",
+    "text": "The following Table shows the magnitudes as estimated here, and the comparison stars used at each Observation: Date Mag. … ==May 14 4.0, 18 5.5, 19 6.0, 20 6.3, 21 6.7, 22 7.5, 24 8.2, 30 8.2, June 4 8.6, 6 8.8, 7 9.0, 8 8.8, 11 9.0, 12 9.2, 13 9.0== … Washington, 1866 June 14. C. H. Davis, Rear Admiral U.S.N., Superintendent.",
+    "en": "",
+    "note": "A larger number means a fainter star. The numbers on the right are the comparison stars."
+  },
+  {
+    "year": 1866,
+    "when": "May 12",
+    "title": "T Coronae Borealis, the Blaze Star",
+    "rank": 5,
+    "at": "Manchester",
+    "gap": 0,
+    "image": "1866-baxendell",
+    "w": 1000,
+    "h": 860,
+    "box": [
+      [
+        0.763,
+        0.009,
+        0.178,
+        0.043
+      ],
+      [
+        0.067,
+        0.051,
+        0.875,
+        0.038
+      ],
+      [
+        0.067,
+        0.089,
+        0.875,
+        0.038
+      ],
+      [
+        0.067,
+        0.127,
+        0.875,
+        0.038
+      ],
+      [
+        0.7,
+        0.202,
+        0.242,
+        0.038
+      ],
+      [
+        0.067,
+        0.24,
+        0.663,
+        0.038
+      ]
+    ],
+    "who": "Joseph Baxendell",
+    "work": "Observations of the New Variable T Coronæ, Monthly Notices 27, 6",
+    "short": "Baxendell’s curve, 1866",
+    "how": "The observer’s own table and curve, printed at the end of the same year.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 27, 6 (1866). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1866MNRAS..27....5B",
+    "lang": "en",
+    "text": "From the following results it will be seen that ==for several days after my first observation the brightness of the star diminished with great rapidity, and afterwards more gradually, and that on the 26th of June it had sunk to the 9·7 magnitude.== It then remained with little change till about the 20th of August, when another rise commenced, and ==on the 15th of September it had attained the 7·8 magnitude.== On the 10th and 14th of October it was of the 7·5 magnitude, and since the latter date its brightness has again slightly diminished.",
+    "en": "",
+    "note": "The curve shows the magnitude from 2 (top) to 10 (bottom) between 14 May and the end of November 1866."
+  },
+  {
+    "year": 1866,
+    "when": "May 12",
+    "title": "T Coronae Borealis, the Blaze Star",
+    "rank": 6,
+    "at": "Birmingham",
+    "gap": 0,
+    "image": "1866-bird",
+    "w": 1000,
+    "h": 466,
+    "box": [
+      [
+        0.541,
+        0.133,
+        0.447,
+        0.066
+      ],
+      [
+        0.006,
+        0.199,
+        0.981,
+        0.062
+      ],
+      [
+        0.006,
+        0.261,
+        0.277,
+        0.066
+      ],
+      [
+        0.516,
+        0.777,
+        0.472,
+        0.066
+      ],
+      [
+        0.006,
+        0.844,
+        0.981,
+        0.066
+      ],
+      [
+        0.006,
+        0.91,
+        0.478,
+        0.066
+      ]
+    ],
+    "who": "F. Bird",
+    "work": "Letter to the editor, The Astronomical Register 4, 230",
+    "short": "Bird at Birmingham, 1866",
+    "how": "The observer’s own letter, written on 2 August 1866, two days after the last observation.",
+    "print": "Printed in London in 1866. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1866AReg....4..229H",
+    "lang": "en",
+    "text": "The first intimation I had of the new star, if new it may be called, came from the Rev. T. W. Webb, May 18, in a short note warning me of what had happened. ==The same evening, after dusk, I easily detected with the naked eye that a fresh jewel had been appended to the Northern Corona==; … ==On May 19 the star had declined to 5·6, and the next evening it had dropped still further to 6·3, and was not very easily seen with the naked eye.==",
+    "en": ""
+  },
+  {
+    "year": 1873,
+    "when": "Dec 16",
+    "title": "NSV 837, a possible nova in Perseus",
+    "rank": 1,
+    "at": "Cambridge, Massachusetts",
+    "gap": 20,
+    "image": "1873-harvard-16",
+    "w": 1000,
+    "h": 307,
+    "box": [
+      [
+        0.014,
+        0.346,
+        0.148,
+        0.067
+      ],
+      [
+        0.78,
+        0.346,
+        0.206,
+        0.067
+      ]
+    ],
+    "who": "Harvard College Observatory",
+    "work": "Journal of the Zone Observations of Stars Between 49° 50′ and 55° 10′ of North Declination, Annals of Harvard College Observatory 35, p. 184",
+    "short": "Harvard zone journal, 16 December 1873",
+    "how": "The observatory’s own journal of the night, printed 20 years later.",
+    "print": "Printed in Cambridge, Massachusetts, in 1894. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/11482356bsb/page/n191",
+    "lang": "en",
+    "text": "==2 19 36.7 | 8.9== | 21 5.94 | 20 45.0 | 29 1.45 | +17.22 | −0 4.57 | +9.97 | −3.88 | −28.15 | ==2 21 5.60 | 51 52 1.7==",
+    "en": "",
+    "note": "The columns that matter here are the first, the second and the last two: the place of the star in the Bonn catalog, its magnitude, and its measured place for 1875."
+  },
+  {
+    "year": 1873,
+    "when": "Dec 16",
+    "title": "NSV 837, a possible nova in Perseus",
+    "rank": 2,
+    "at": "Cambridge, Massachusetts",
+    "gap": 20,
+    "image": "1873-harvard-18",
+    "w": 1000,
+    "h": 444,
+    "box": [
+      [
+        0.017,
+        0.875,
+        0.147,
+        0.046
+      ],
+      [
+        0.78,
+        0.875,
+        0.206,
+        0.046
+      ]
+    ],
+    "who": "Harvard College Observatory",
+    "work": "Journal of the Zone Observations of Stars Between 49° 50′ and 55° 10′ of North Declination, Annals of Harvard College Observatory 35, p. 186",
+    "short": "Harvard zone journal, 18 December 1873",
+    "how": "The observatory’s own journal of the night, printed 20 years later.",
+    "print": "Printed in Cambridge, Massachusetts, in 1894. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/11482356bsb/page/n193",
+    "lang": "en",
+    "text": "==2 19 36.7 | 8.9== | 21 4.64 | 20 39.1 | 29 3.65 | +21.01 | −0 3.29 | +9.72 | −3.86 | −28.40 | ==2 21 5.60 | 51 52 2.9==",
+    "en": "",
+    "note": "The columns that matter here are the first, the second and the last two: the place of the star in the Bonn catalog, its magnitude, and its measured place for 1875. The Bonn star itself lies about 100 seconds of arc from the measured place. In 1883 the observatory measured the Bonn star at its own place, at magnitude 8.3."
   },
   {
     "year": 1876,
@@ -2253,6 +3922,41 @@
   },
   {
     "year": 1887,
+    "when": "",
+    "title": "The Lesser Eruption of Eta Carinae",
+    "rank": 3,
+    "at": "Arequipa, Peru",
+    "gap": 4,
+    "image": "1890-bailey",
+    "w": 1000,
+    "h": 188,
+    "box": [
+      [
+        0.112,
+        0.034,
+        0.858,
+        0.241
+      ],
+      [
+        0.112,
+        0.276,
+        0.502,
+        0.224
+      ]
+    ],
+    "who": "Solon Bailey",
+    "work": "A Catalogue of 7922 Southern Stars, Annals of Harvard College Observatory 34, 203",
+    "short": "Bailey at Arequipa, 1895",
+    "how": "A note of the observer to the measures that were made in Peru from 1889 to 1891.",
+    "print": "Printed in Cambridge, Massachusetts, in 1895. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1895AnHar..34....1B",
+    "lang": "en",
+    "text": "3485. ==The variable star η Carinæ. The residuals are derived from the mean magnitude, 6.32.== The hydrogen lines Hβ, Hγ, and Hδ, are bright in the spectrum of this star. Especial care was taken in identification.",
+    "en": "",
+    "note": "The residuals are the differences between each night’s measure and the mean, in tenths of a magnitude."
+  },
+  {
+    "year": 1887,
     "when": "Sep 17",
     "title": "S Telescopii, a possible nova on two Cape plates",
     "rank": 1,
@@ -2381,6 +4085,116 @@
     "at": "Edinburgh"
   },
   {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 2,
+    "at": "Cuckfield, Sussex",
+    "gap": 0,
+    "image": "1892-knott",
+    "w": 1000,
+    "h": 672,
+    "box": [
+      [
+        0.839,
+        0.056,
+        0.127,
+        0.052
+      ],
+      [
+        0.008,
+        0.108,
+        0.814,
+        0.049
+      ],
+      [
+        0.297,
+        0.258,
+        0.669,
+        0.049
+      ],
+      [
+        0.008,
+        0.307,
+        0.522,
+        0.049
+      ]
+    ],
+    "who": "George Knott",
+    "work": "The New Star in Auriga, Monthly Notices 52, 367-368",
+    "short": "Knott at Cuckfield, 1892",
+    "how": "The observer’s own notes, written on 9 March 1892, two days after the last observation.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 52, 368 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892MNRAS..52..367K",
+    "lang": "en",
+    "text": "The weather has been very unfavourable here for observation, but I give below my magnitude estimates of the new star. ==They were made with a binocular field-glass, mag. power 5==, and the magnitudes of the comparison stars, χ and 26 Aurigæ and L 10143, were adopted from Professor Pritchard’s Uranometria Nova Oxoniensis. ==The light of the new star would seem to have been subject to slight fluctuations==, but perhaps these may be in part due to errors of observation.",
+    "en": ""
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 3,
+    "at": "Cuckfield, Sussex",
+    "gap": 0,
+    "image": "1892-knott-fall",
+    "w": 1000,
+    "h": 557,
+    "box": [
+      [
+        0.216,
+        0.392,
+        0.198,
+        0.608
+      ],
+      [
+        0.603,
+        0.392,
+        0.181,
+        0.22
+      ]
+    ],
+    "who": "George Knott",
+    "work": "The New Star in Auriga, Monthly Notices 52, 432",
+    "short": "Knott on the fall, 1892",
+    "how": "The observer’s own table, sent on 6 April 1892, three days after the last observation.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 52, 432 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892MNRAS..52..432K",
+    "lang": "en",
+    "text": "The magnitudes were either gauged directly by the method of limiting apertures, or estimated by comparison with stars the magnitudes of which had been so gauged:— ==Mar. 12 7·0, 14 7·7, 18 8·9, 19 9·1, 25 11·6, 28 12·2, 30 13·0, 31 13·3, Apr. 1 13·4, 2 13·5, 3 13·5==",
+    "en": "",
+    "note": "A larger number means a fainter star. In three weeks the star fell from the seventh magnitude to below the thirteenth."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 4,
+    "at": "Oxford",
+    "gap": 0,
+    "image": "1892-pritchard",
+    "w": 1000,
+    "h": 604,
+    "box": [
+      [
+        0.119,
+        0.28,
+        0.364,
+        0.705
+      ]
+    ],
+    "who": "Charles Pritchard, Oxford University Observatory",
+    "work": "Preliminary Note on the Magnitude of the New Star in Auriga, Monthly Notices 52, 366",
+    "short": "Pritchard at Oxford, 1892",
+    "how": "The report of the head of the observatory, printed in the same month as the last of these observations.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 52, 366 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892MNRAS..52..366P",
+    "lang": "en",
+    "text": "The results of the comparisons with the wedge photometer are shown in the following table: … ==Feb. 3 4·82, 5 5·11, 7 4·96, 11 5·16, 13 5·28, 16 5·44, 18 5·60, 22 5·51, 28 5·64, Mar. 7 5·89==",
+    "en": "",
+    "note": "A wedge photometer is a wedge of dark glass that is moved in front of the star until its light disappears. The next page goes on to magnitude 9.32 on 22 March."
+  },
+  {
     "year": 1893,
     "when": "Jul 10",
     "title": "Nova Normae 1893, IL Normae",
@@ -2407,6 +4221,83 @@
     "gap": 2,
     "en": "",
     "at": "Arequipa"
+  },
+  {
+    "year": 1893,
+    "when": "Jul 10",
+    "title": "Nova Normae 1893, IL Normae",
+    "rank": 2,
+    "at": "Lick Observatory, California",
+    "gap": 2,
+    "image": "1894-campbell",
+    "w": 1000,
+    "h": 421,
+    "box": [
+      [
+        0.148,
+        0.51,
+        0.348,
+        0.049
+      ],
+      [
+        0.01,
+        0.563,
+        0.474,
+        0.049
+      ],
+      [
+        0.574,
+        0.19,
+        0.37,
+        0.049
+      ]
+    ],
+    "who": "W. W. Campbell",
+    "work": "Observations of Nova (5533 R) Normae, Astronomical Journal 15, 100",
+    "short": "Campbell at Lick, 1894 and 1895",
+    "how": "The observer’s own report, printed a month after the last observation.",
+    "print": "Printed in 1895. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1895AJ.....15Q.100C",
+    "lang": "en",
+    "text": "1894 Feb. 13. ==The quantity of light in the new star is estimated to be ¼ or ⅕ that of the 8ᴹ star, Arg. Gen. Catal. 20940.== … May 23. ==The Nova is nearly on the limit of vision==, seeing fair; its light estimated roughly as 1/100 that of no. 20940. … 1894 Feb. 13 9.6 … May 23 13",
+    "en": "",
+    "note": "Arg. Gen. Catal. is the General Catalogue of stars made at Córdoba in Argentina."
+  },
+  {
+    "year": 1893,
+    "when": "May 1",
+    "title": "V5557 Sagittarii, a faint nova found on old plates",
+    "rank": 1,
+    "at": "Arequipa, Peru",
+    "gap": 43,
+    "who": "Henrietta Swope",
+    "work": "Two Photographic Novae in MWF 187, Harvard College Observatory Bulletin 902",
+    "short": "Swope, 1936",
+    "how": "Written by the person who found the star on old photographs.",
+    "print": "Printed in 1936.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1936BHarO.902....5S",
+    "lang": "en",
+    "text": "H.V. 7104 (17h 54m 58s, −35° 39′.2 [1900]) was found while measuring H.V. 7102, a Cepheid, on early B plates, and ==is probably a faint nova that appeared in May 1893.== Three hundred and fifteen plates from 1889 to 1934 were examined for the nova.",
+    "en": "",
+    "note": "H.V. 7104 is the Harvard number of the star that is now called V5557 Sagittarii.",
+    "held": "The bulletin was printed in 1936, and we do not know whether its copyright has run out, so we show no picture of it."
+  },
+  {
+    "year": 1894,
+    "when": "",
+    "title": "BF Cygni, a slow nova found on Harvard plates",
+    "rank": 1,
+    "gap": 47,
+    "who": "Luigi Jacchia",
+    "work": "The Light Curve of BF Cygni, Harvard College Observatory Bulletin 915",
+    "short": "Jacchia, 1941",
+    "how": "The first study of the star on the old photographs.",
+    "print": "Printed in 1941.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1941BHarO.915...17J",
+    "lang": "en",
+    "text": "At Dr. Shapley’s request I estimated the brightness of the variable on all available Harvard plates. … ==The observations, 1,054 in number, extend from 1890 to 1940.== Although scanty during the first ten years, they are in sufficient number to provide a reliable light curve (Figure 3) from 1900 on.",
+    "en": "",
+    "held": "The bulletin was printed in 1941, and we do not know whether its copyright has run out, so we show no picture of it."
   },
   {
     "year": 1895,
@@ -2569,6 +4460,115 @@
   },
   {
     "year": 1898,
+    "when": "Mar 8",
+    "title": "V1059 Sagittarii, a nova found on Harvard plates",
+    "rank": 2,
+    "at": "Bamberg",
+    "gap": 1,
+    "image": "1899-hartwig",
+    "w": 1000,
+    "h": 179,
+    "box": [
+      [
+        0.077,
+        0.217,
+        0.64,
+        0.109
+      ],
+      [
+        0.008,
+        0.69,
+        0.667,
+        0.109
+      ]
+    ],
+    "who": "Ernst Hartwig",
+    "work": "Beobachtung der Nova in Sagittarius von 1898, Astronomische Nachrichten 149, 29",
+    "short": "Hartwig at Bamberg, 1899",
+    "how": "The observer’s own note, dated a few hours after the observation.",
+    "print": "Printed in Kiel in 1899. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1899AN....149...29H",
+    "lang": "de",
+    "text": "==Die Nova von Mrs. Fleming beobachtete ich am 13. März 17h 1m.4 M. Z. Bamberg== und bestimmte ihren Ort gegen BD. −13°5194, der nach Weisse (18h1368) die Coordinaten hat (1900): 18h 56m 35s.36 −13° 23′ 55″.9, am Heliometer bei sehr schlechter Luft, woraus folgt Nova (1900): 18h 56m 12s.69 −13° 18′ 22″.3. ==Die Helligkeit ist 10m, nahe ½ Grössenclasse schwächer als BD. −13°5193 (9m.5).==",
+    "en": "==I observed the nova of Mrs. Fleming on 13 March at 17h 1.4m, mean time of Bamberg==, and measured its place from the star BD −13°5194, which according to Weisse (18h 1368) has the coordinates (1900) 18h 56m 35.36s, −13° 23′ 55.9″, with the heliometer in very bad air. From this follows for the nova (1900): 18h 56m 12.69s, −13° 18′ 22.3″. ==The brightness is 10m, nearly half a magnitude fainter than BD −13°5193 (9.5m).==",
+    "note": "Astronomers then counted the hours from noon, so the observation fell at 5 a.m. on 14 March."
+  },
+  {
+    "year": 1898,
+    "when": "Mar 8",
+    "title": "V1059 Sagittarii, a nova found on Harvard plates",
+    "rank": 3,
+    "at": "Cambridge, Massachusetts",
+    "gap": 1,
+    "image": "1899-wendell",
+    "w": 1000,
+    "h": 222,
+    "box": [
+      [
+        0.76,
+        0.008,
+        0.221,
+        0.126
+      ],
+      [
+        0.015,
+        0.168,
+        0.901,
+        0.134
+      ],
+      [
+        0.122,
+        0.496,
+        0.859,
+        0.126
+      ],
+      [
+        0.015,
+        0.655,
+        0.216,
+        0.126
+      ]
+    ],
+    "who": "Edward C. Pickering, for O. C. Wendell",
+    "work": "A New Star in Sagittarius, Harvard College Observatory Circular 42",
+    "short": "Wendell at Harvard, 1899",
+    "how": "The notice of the observatory, dated one day after the observation.",
+    "print": "Printed in Cambridge, Massachusetts, in 1899. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1899HarCi..42....1P",
+    "lang": "en",
+    "text": "==On the morning of March 13, 1899, the Nova was examined visually by Professor O. C. Wendell.== He found, first, that its position for 1900 is R.A. = 18h 56m 12s.2, Dec. = −13° 18′ 16″. Secondly, that ==it was 1.52 magn. fainter than −13° 5200, and therefore 11.37 on the photometric scale.== Thirdly, that its light was nearly monochromatic with a faint continuous spectrum.",
+    "en": ""
+  },
+  {
+    "year": 1898,
+    "when": "Mar 8",
+    "title": "V1059 Sagittarii, a nova found on Harvard plates",
+    "rank": 4,
+    "at": "Lick Observatory, California",
+    "gap": 1,
+    "image": "1899-campbell",
+    "w": 1000,
+    "h": 379,
+    "box": [
+      [
+        0.068,
+        0.671,
+        0.624,
+        0.081
+      ]
+    ],
+    "who": "W. W. Campbell",
+    "work": "On the Visible Spectrum of Nova Sagittarii, Astrophysical Journal 9, 308",
+    "short": "Campbell at Lick, 1899",
+    "how": "The observer’s own report, printed a month later.",
+    "print": "Printed in 1899. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1899ApJ.....9..308C",
+    "lang": "en",
+    "text": "The new star in Sagittarius, recently announced by the Harvard College Observatory, was observed by Mr. Wright and myself on the morning of Wednesday, April 5. The instruments employed were the 36-inch equatorial and the large Brashear visual spectroscope. A dense 60° flint prism, and eyepiece magnifying 13 diameters were used. ==The star was of the 11–12 magnitude.== In addition to a faint continuous spectrum, extending from λ4500 to λ5700, nine bright lines were observed.",
+    "en": ""
+  },
+  {
+    "year": 1898,
     "when": "Jun 17",
     "title": "RS Ophiuchi, first known eruption",
     "rank": 1,
@@ -2642,6 +4642,92 @@
   },
   {
     "year": 1899,
+    "when": "Apr 21",
+    "title": "Nova Aquilae 1899, V606 Aquilae",
+    "rank": 2,
+    "at": "Cambridge, Massachusetts",
+    "gap": 1,
+    "image": "1900-wendell",
+    "w": 1000,
+    "h": 139,
+    "box": [
+      [
+        0.06,
+        0.381,
+        0.918,
+        0.238
+      ]
+    ],
+    "who": "Edward C. Pickering, for O. C. Wendell",
+    "work": "A New Star in Aquila, Astrophysical Journal 12, 52",
+    "short": "Wendell at Harvard, 1900",
+    "how": "The first notice of the find, with the observation that confirmed it.",
+    "print": "Printed in 1900. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1900ApJ....12...52P",
+    "lang": "en",
+    "text": "On July 9, 1900, the object was observed with the 15-inch equatorial by ==Professor Wendell, who estimated its magnitude at 11.5 to 12.0==, and confirmed the monochromatic character of its spectrum.",
+    "en": ""
+  },
+  {
+    "year": 1899,
+    "when": "Apr 21",
+    "title": "Nova Aquilae 1899, V606 Aquilae",
+    "rank": 3,
+    "at": "Bonn",
+    "gap": 1,
+    "image": "1900-deichmueller",
+    "w": 1000,
+    "h": 518,
+    "box": [
+      [
+        0.088,
+        0.021,
+        0.889,
+        0.074
+      ],
+      [
+        0.011,
+        0.105,
+        0.967,
+        0.079
+      ],
+      [
+        0.011,
+        0.189,
+        0.967,
+        0.079
+      ],
+      [
+        0.54,
+        0.553,
+        0.438,
+        0.079
+      ],
+      [
+        0.011,
+        0.632,
+        0.967,
+        0.079
+      ],
+      [
+        0.011,
+        0.711,
+        0.79,
+        0.079
+      ]
+    ],
+    "who": "Friedrich Deichmüller",
+    "work": "Bemerkungen zur Nova Aquilae von 1899 und über die neuen Sterne, Astronomische Nachrichten 153, 281",
+    "short": "Deichmüller at Bonn, 1900",
+    "how": "The observer’s own note, dated on the last night of observation.",
+    "print": "Printed in Kiel in 1900. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1900AN....153..281D",
+    "lang": "de",
+    "text": "==Die Nova Aquilae habe ich Juli 25, Aug. 2 und Aug. 20 bei sehr durchsichtiger Luft am 6 zölligen Refractor aufgesucht und eine halbe Grössenclasse schwächer gefunden==, als einen BD. −0°3710 5½s 1′ A. vorausgehenden Stern 11m.3. Es ist aber nicht ausgeschlossen, dass eine hier vorliegende Sternbeobachtung aus älterer Zeit sich auf die Nova bezieht. In BD. Zone 159, Schönfeld, 1853 Juli 8, klare Luft (aber oft bedeutendes Wetterleuchten), ==findet sich ein Stern 9m.5 beobachtet, dessen Fehlen am Himmel ich an denselben sowie an mehreren anderen Abenden feststellte==, der aber, wenn man den Theilstrich um −1p corrigirt, die Position hat: 19h 12m 55s.2 −0° 24′.0 (1855)",
+    "en": "==I looked for the nova in Aquila on 25 July, 2 August and 20 August in very transparent air with the 6-inch refractor, and found it half a magnitude fainter== than a star of magnitude 11.3 that precedes BD −0°3710 by 5½ seconds, 1′ away in declination. But it is not excluded that an observation of a star made here in earlier times refers to the nova. In zone 159 of the Bonn survey (Schönfeld, 8 July 1853, clear air, but often much sheet lightning) ==a star of magnitude 9.5 was observed, whose absence from the sky I established on the same evenings and on several others==. If one corrects the division of the scale by −1p, this star has the place 19h 12m 55.2s, −0° 24.0′ (1855)."
+  },
+  {
+    "year": 1899,
     "when": "Aug 10",
     "title": "V1016 Sagittarii, a nova found on Harvard plates",
     "rank": 1,
@@ -2706,5 +4792,33 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1927BHarO.851R...1W",
     "gap": 27,
     "en": ""
+  },
+  {
+    "year": 1900,
+    "when": "Sep",
+    "title": "AT Sagittarii and HS Sagittarii, two novae found on Harvard plates",
+    "rank": 2,
+    "gap": 4,
+    "image": "1904-leavitt",
+    "w": 1000,
+    "h": 401,
+    "box": [
+      [
+        0.019,
+        0.699,
+        0.484,
+        0.063
+      ]
+    ],
+    "who": "Henrietta S. Leavitt",
+    "work": "Sixteen New Variable Stars in Sagittarius, Harvard College Observatory Circular 91",
+    "short": "Leavitt, 1904",
+    "how": "The first list that names AT Sagittarii, from the observatory where Leavitt found it.",
+    "print": "Printed in Cambridge, Massachusetts, in 1904. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1904HarCi..91....1L",
+    "lang": "en",
+    "text": "==6 | 17 57 16 | −26 28.6 | 11.0 | 12.3 | 1.3==",
+    "en": "",
+    "note": "The sixth star of the list is now called AT Sagittarii. The columns give its place for 1900, its brightest and its faintest magnitude and the range between them. In 1904 the star was thought to be a variable star; Henrietta Swope showed in 1940 that it was a nova."
   }
 ]
