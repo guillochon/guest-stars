@@ -1808,6 +1808,24 @@ the first Persian identification is not ours. Iranian journals were not searched
 - **Against it:** the list puts five years between the two, its years are out of order there, and another version puts the pillar in the 4th century.
 - We found nobody who makes the link, but Kronk's entry for 418 has not been read. Do not call it new.
 
+### 227. A Korean poem may confirm the Sicilian comet of January 1528
+
+*A possibility. Added 2026-12-24.*
+
+- The comet of January 1528 was known only from Littara's history of Noto in Sicily: whitish, ten days, from the third to the fifth hour of the night, low in the west. Pingré fixed the year from its place in the story of the sack of Rome, and thought that compilers had mixed it with the comet of 1538.
+- The title of a poem by Kim An-guk (*Mojae jip* 6), written on 29 December 1532, recalls a "changgeng star" in the 12th month of 1527 (23 December to 21 January), in the southwest, across the lodges Lou to Shen (Aries to Orion), gone in the first month of 1528. Aries and Taurus stand in the west at the hours that Littara gives.
+- **Against it:** the zodiacal light lies in the same place on January evenings. But it does not come for a few weeks and go, and Kim had heard that the Chinese court held rites for the light. No Chinese record of it is known to us.
+- The same title follows the comet of 1532 to 29 December, three days past the last date in the Mingshi.
+- Literature not searched for this link.
+
+### 228. Two more Korean records for the Sun: the aurora of 8 March 1582 and spots on 28 May 1604
+
+*Firm as records. Added 2026-12-24.*
+
+- Kwon Mun-hae (*Choganjip* 4) describes a red sky with upright red and white rays from nightfall to dawn on the 14th day of the 2nd month of 1582, which is 8 March, the night of the great storm seen in Europe and Japan. It moved from the northwest through the whole sky to the south.
+- Jo Ik's diary (*Gongsan ilgi*) reports several spots like hen's eggs on the last day of the 4th month of 1604 (28 May), five months before the spot of 24 October. Neither is in Yau's or in Yau and Stephenson's list.
+- We have not checked whether later papers on the storm of 1582 use Kwon's note.
+
 ## Tests over many records
 
 | No. | Question | Result | Code |
@@ -1853,3 +1871,4 @@ the first Persian identification is not ours. Iranian journals were not searched
 | 171 | Do Japanese local chronicles report the supernovae of 1572 or 1604, or Vietnamese annals any of the five supernovae of 1006-1604? | *Null.* About 1,100 digitized Japanese volumes, by word search. The Toan thu and Kham dinh Viet su for all five; the books of 1572 and 1604 read on the page. | not kept |
 | 172 | Do Armenian and Syriac chronicles report the stars of 1054 or 1181? | *Null.* Ten chronicles, the years read whole in most. Michael the Syrian, who recorded other signs of the sky until 1195, has no star in 1180-83. | not kept |
 | 173 | Does the Diário de Pernambuco of Recife report a new star in 1842-1850, the years around Nova Ophiuchi 1848? | *Null.* We searched the machine-read text of the issues to no. 103 of 1850; it is poor in places. | not kept |
+| 174 | Do the collected works of Korean writers (Hanguk munjip chonggan) hold a nova or supernova that the lists lack? | *No nova.* We searched the full text of all 652,000 pieces (Song et al. 2025) for about 70 star words, and read some 630 prose passages with a date nearby and the titles of poems. Every "guest star" was in the register, a comet, a planet or a figure of speech. Most poems were read by title only, and prose without a date nearby was not read. A nameless "new star" brighter than the Pleiades in a poem of Kim Sin-gyeom belongs to about November 1729, from its place in the book; Jupiter, at magnitude -2.2, rose late that evening and probably explains it. | not kept |

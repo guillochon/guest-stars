@@ -712,5 +712,28 @@
    "It moved as far": "china",
    "By our calculation it stood 8": "china"
   }
+ },
+ {
+  "year": 1528,
+  "when": "Jan",
+  "title": "Comet in Pisces",
+  "summary": "In January 1528 a whitish comet was reported low in the west from Noto in Sicily. A Korean writer recalls a long pale light in the southwest in the same weeks.",
+  "move": {
+   "Kim An-guk had heard": "korea",
+   "The month, the place low": "korea",
+   "The zodiacal light, a faint": "korea"
+  }
+ },
+ {
+  "year": 1532,
+  "when": "Sep 2",
+  "title": "Broom star at Dongjing",
+  "summary": "A comet with a long tail was seen in the autumn of 1532 from China, Korea, Japan, Vietnam, Russia and Armenia. A Korean scholar still saw it on 29 December."
+ },
+ {
+  "year": 1582,
+  "when": "Mar 8",
+  "title": "Red vapor filling the northern sky",
+  "summary": "On the night of 8 March 1582 a great red aurora was seen in Japan, in Korea and across Europe."
  }
 ]
