@@ -155,6 +155,7 @@ svg.region { width: 20px; height: 20px; flex: none; }
 #cent { display: block; width: 100%; height: 340px; overflow: visible; }
 #cent .grid { stroke: var(--rule); stroke-width: 1; stroke-dasharray: 2 3; }
 #cent .base { stroke: var(--ink); stroke-width: 1.2; }
+#cent .gap { stroke: var(--ink); stroke-width: 1.2; fill: none; }
 #cent text { font-family: var(--body); fill: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
 #cent text.era { font-family: var(--caps); letter-spacing: .08em; fill: var(--ink); }
 #cent .col { cursor: default; }
@@ -543,9 +544,9 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
   </section>
   <section style="display:flex;flex-direction:column;gap:12px">
     <h2>Records by century</h2>
-    <div class="frame centframe"><ul class="centkey" id="centkey"></ul><svg id="cent" role="img" aria-label="Stacked columns of records per century from the seventh century BCE to the nineteenth century CE, by region"></svg>
+    <div class="frame centframe"><ul class="centkey" id="centkey"></ul><svg id="cent" role="img" aria-label="Stacked columns of records per century, by region"></svg>
     <details class="centtable"><summary>The counts as a table</summary><div id="centtable"></div></details></div>
-    <p class="note">Each column counts the records of one century, split by the region that made them; a record seen in two regions counts in both, so a column can stand taller than its number of events. Computed events are left out, and so are the few entries before 700 BCE, none of which has a firm date. The counts follow what survives and what we have read, not how often the sky changed: the peak in the 1500s comes chiefly from the annals of the Joseon court in Korea, and the drop after 1700 from our use of naked-eye comets only.</p>
+    <p class="note">Each column counts the records of one century, split by the region that made them; a record seen in two regions counts in both, so a column can stand taller than its number of events. The chart follows the filters for type and trust at the top of the page. Centuries without a record are left out, and a pair of slashes on the axis marks each place where some are missing. Few entries before 700 BCE have a firm date, and most of them stand in the century of a traditional or estimated date. A column of very few records is drawn a little taller than its count, so that it can be seen. Computed events are not counted. The counts follow what survives and what we have read, not how often the sky changed: when every record is shown, the peak in the 1500s comes chiefly from the annals of the Joseon court in Korea, and the drop after 1700 from our use of naked-eye comets only.</p>
   </section>
   <dialog id="bigmap" aria-labelledby="bigmaptitle"><div class="bar"><h2 id="bigmaptitle"></h2><button class="close" type="button">Close</button></div><div id="bigmapbody"></div></dialog>
   <section class="requests" id="requests">
@@ -992,7 +993,8 @@ document.querySelectorAll(".fold").forEach(b => b.addEventListener("click", () =
 // The filter bar: a line below it while it is stuck, and its height, which scrolling to a part of the page allows for.
 {
   const bar = document.getElementById("filterbar");
-  new IntersectionObserver(([e]) => bar.classList.toggle("stuck", e.intersectionRatio < 1 && e.boundingClientRect.top < 1), {rootMargin: "-1px 0px 0px 0px", threshold: 1}).observe(bar);
+  const stick = () => bar.classList.toggle("stuck", bar.getBoundingClientRect().top < 1);
+  stick(); addEventListener("scroll", stick, {passive: true}); addEventListener("resize", stick);
   new ResizeObserver(() => document.documentElement.style.setProperty("--bar", bar.offsetHeight + "px")).observe(bar);
 }
 
@@ -1580,7 +1582,8 @@ const fb = document.getElementById("types");
   });
   fb.append(b);
 });
-// The choice of types drives the timeline and the register. No type, or every type, means no filter.
+let drawCent = () => {};  // set below, with the chart of records by century
+// The choice of types drives the timeline, the register and the chart by century. No type, or every type, means no filter.
 function setTypes(types) {
   const chosen = new Set(types);
   filter = chosen.size && chosen.size < Object.keys(TYPES).length ? chosen : null;
@@ -1589,8 +1592,9 @@ function setTypes(types) {
   chart.querySelectorAll("[data-t]").forEach(n => n.classList.toggle("match", !!filter?.has(n.dataset.t)));
   refresh();
   drawRows();
+  drawCent();
 }
-// The trust level hides every record graded below it, on the chart and in the register.
+// The trust level hides every record graded below it, on the timeline, in the register and in the chart by century.
 function setTrust(level) {
   trust = level;
   document.querySelectorAll("#trust button").forEach(b => b.setAttribute("aria-pressed", +b.dataset.g === level));
@@ -1598,6 +1602,7 @@ function setTrust(level) {
   chart.querySelectorAll(".join").forEach(j => j.classList.toggle("below", RANK[EVENTS[+j.dataset.i].grade] > level));
   refresh();
   drawRows();
+  drawCent();
 }
 document.querySelectorAll("#trust button").forEach(b => b.addEventListener("click", () => setTrust(+b.dataset.g)));
 drawRows();
@@ -1640,31 +1645,37 @@ document.getElementById("plate").addEventListener("click", () => {
 document.getElementById("scroll").scrollLeft = Math.max(0, xOf(-250) - 40);
 addEventListener("claude:export", e => e.detail.setRows("#rows", EVENTS.filter(v => !v.computed).map(v => ({Year: v.year_label, When: v.when, Type: v.type_label, Event: v.title, "Common name": v.name, "Recorded in": v.cultures.join("; "), Trust: v.grade, Detail: v.detail, Sources: v.cites.map(c => c.url ? `${c.text} <${c.url}>` : c.text).join("; ")}))));
 
-// Records per century, stacked by region. The stack order keeps neighbouring colors apart.
+// Records per century that the filters leave, stacked by region; centuries without any are left out. The stack order keeps neighbouring colors apart.
 {
   const KINDS = ["japan", "china", "korea", "rome", "americas", "meso", "oceania"].map(k => [k, REGIONS[k]]);
   const cent = y => y < 0 ? -(Math.floor((-y - 1) / 100) + 1) : Math.floor((y - 1) / 100) + 1;
   const name = c => { const n = Math.abs(c), s = n % 100 > 10 && n % 100 < 14 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th"; return `${n}${s} century ${c < 0 ? "BCE" : "CE"}`; };
   const span = c => c < 0 ? `${-c * 100}–${-c * 100 - 99} BCE` : `${c * 100 - 99}–${c * 100} CE`;
-  const recs = EVENTS.filter(e => !e.computed && e.year >= -700);  // earlier entries are legends and undated finds
-  const lo = Math.min(...recs.map(e => cent(e.year))), hi = Math.max(...recs.map(e => cent(e.year)));
-  const C = []; for (let c = lo; c <= hi; c++) if (c) C.push(c);
-  const data = C.map(c => { const n = {}, ev = recs.filter(e => cent(e.year) === c);
-    KINDS.forEach(([k]) => n[k] = 0);
-    ev.forEach(e => new Set(e.cultures.map(kindOf)).forEach(k => n[k]++));
-    return {c, n, events: ev.length, total: KINDS.reduce((a, [k]) => a + n[k], 0)}; });
+  const count = () => {
+    const by = new Map();
+    EVENTS.forEach(e => {
+      if (e.computed || isBelow(e) || (filter && !filter.has(e.type))) return;
+      const c = cent(e.year);
+      if (!by.has(c)) by.set(c, {c, n: Object.fromEntries(KINDS.map(([k]) => [k, 0])), events: 0, total: 0});
+      const d = by.get(c); d.events++;
+      new Set(e.cultures.map(kindOf)).forEach(k => { d.n[k]++; d.total++; });
+    });
+    return [...by.values()].sort((a, b) => a.c - b.c);
+  };
+  let data = [];
   document.getElementById("centkey").innerHTML = KINDS.slice().reverse().map(([k, l]) => `<li><span class="sw" style="background:var(--c-${k})"></span>${region(k)}${l}</li>`).join("");
   const tb = KINDS.slice().reverse();
-  document.getElementById("centtable").innerHTML = `<table><thead><tr><th>Century</th>${tb.map(([, l]) => `<th>${l}</th>`).join("")}<th>Records</th></tr></thead><tbody>${data.map(d => `<tr><td>${name(d.c)}</td>${tb.map(([k]) => `<td>${d.n[k] || "–"}</td>`).join("")}<td>${d.events}</td></tr>`).join("")}</tbody></table>`;
+  const fillTable = () => document.getElementById("centtable").innerHTML = `<table><thead><tr><th>Century</th>${tb.map(([, l]) => `<th>${l}</th>`).join("")}<th>Records</th></tr></thead><tbody>${data.map(d => `<tr><td>${name(d.c)}</td>${tb.map(([k]) => `<td>${d.n[k] || "–"}</td>`).join("")}<td>${d.events}</td></tr>`).join("")}</tbody></table>`;
   const svg = document.getElementById("cent"), tip = document.createElement("div");
   tip.className = "lanetip centtip"; tip.hidden = true; document.body.append(tip);
-  const max = Math.max(...data.map(d => d.total)), step = max > 400 ? 100 : 50, top = Math.ceil(max / step) * step;
   let on = null;
   const draw = () => {
     svg.replaceChildren();
-    const W = svg.clientWidth, H = 340, L = 42, R = 6, T = 10, B = 54, ph = H - T - B, band = (W - L - R) / data.length, bw = Math.min(24, band * .66);
+    const max = Math.max(1, ...data.map(d => d.total)), step = [1, 2, 5, 10, 20, 50, 100, 200, 500].find(s => max / s <= 8) || 1000, top = Math.ceil(max / step) * step;
+    const W = svg.clientWidth, H = 340, L = 42, R = 6, T = 10, B = 54, ph = H - T - B, band = (W - L - R) / data.length, bw = Math.min(60, (band + Math.min(24, band * .66)) / 2);
     svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
-    const y = v => T + ph - v / top * ph;
+    if (!data.length) { svg.append(el("text", {x: W / 2, y: H / 2, "text-anchor": "middle"}, "No records match these filters.")); return; }
+    const y = v => T + ph - v / top * ph, nth = Math.ceil(18 / band);  // on a narrow screen, label every nth century
     for (let v = 0; v <= top; v += step) {
       if (v) svg.append(el("line", {class: "grid", x1: L, x2: W - R, y1: y(v), y2: y(v)}));
       svg.append(el("text", {x: L - 8, y: y(v) + 4, "text-anchor": "end"}, v));
@@ -1672,29 +1683,36 @@ addEventListener("claude:export", e => e.detail.setRows("#rows", EVENTS.filter(v
     data.forEach((d, i) => {
       const cx = L + band * (i + .5), g = el("g", {class: "col"});
       g.append(el("rect", {class: "hit", x: L + band * i, y: T, width: band, height: ph}));
+      // A column of a few records would be too thin to see: it gets 4 pixels, and no lines between its parts.
+      const tall = d.total / top * ph, low = tall < 8, grow = Math.max(1, 4 / tall);
       let base = 0; const segs = KINDS.filter(([k]) => d.n[k]);
       segs.forEach(([k], j) => {
-        const v = d.n[k], y0 = y(base), y1 = y(base + v), last = j === segs.length - 1, h = y0 - y1, r = last ? Math.min(4, h, bw / 2) : 0;
+        const v = d.n[k], y0 = y(base * grow), y1 = y((base + v) * grow), last = j === segs.length - 1, h = y0 - y1, r = last ? Math.min(4, h, bw / 2) : 0;
         const x = cx - bw / 2;
         const path = `M${x},${y0}V${y1 + r}${r ? `Q${x},${y1} ${x + r},${y1}` : ""}H${x + bw - r}${r ? `Q${x + bw},${y1} ${x + bw},${y1 + r}` : ""}V${y0}Z`;
-        const p = el("path", {class: "seg", d: path}); p.style.fill = `var(--c-${k})`; g.append(p); base += v;
+        const p = el("path", {class: "seg", d: path}); p.style.fill = `var(--c-${k})`; if (low) p.style.stroke = "none"; g.append(p); base += v;
       });
       svg.append(g);
-      svg.append(el("text", {x: cx, y: T + ph + 18, "text-anchor": "middle"}, Math.abs(d.c)));
+      if (i % nth === 0) svg.append(el("text", {x: cx, y: T + ph + 18, "text-anchor": "middle"}, Math.abs(d.c)));
       g.addEventListener("mouseenter", ev => show(g, d)); g.addEventListener("mouseleave", hide);
       g.addEventListener("click", ev => { ev.stopPropagation(); on === g ? hide() : show(g, d); });
     });
     svg.append(el("line", {class: "base", x1: L, x2: W - R, y1: T + ph, y2: T + ph}));
-    const iCE = data.findIndex(d => d.c > 0);
-    if (iCE > 0) {
-      svg.append(el("text", {class: "era", x: L + band * iCE / 2, y: H - 8, "text-anchor": "middle"}, "Centuries BCE"));
-      svg.append(el("text", {class: "era", x: L + band * (iCE + (data.length - iCE) / 2), y: H - 8, "text-anchor": "middle"}, "Centuries CE"));
-      svg.append(el("line", {class: "grid", x1: L + band * iCE, x2: L + band * iCE, y1: T, y2: H - 22}));
-    }
+    // Slashes across the axis where centuries are left out; there is no century 0.
+    data.forEach((d, i) => {
+      if (!i || d.c - data[i - 1].c === (d.c > 0 && data[i - 1].c < 0 ? 2 : 1)) return;
+      const x = L + band * i, b = T + ph;
+      svg.append(el("path", {class: "gap", d: `M${x - 4},${b + 5}l4,-10M${x},${b + 5}l4,-10`}));
+    });
+    const nB = data.filter(d => d.c < 0).length, mid = L + band * nB;
+    [["BCE", L, mid], ["CE", mid, W - R]].forEach(([era, x0, x1]) => {
+      if (x1 - x0 > 1) svg.append(el("text", {class: "era", x: (x0 + x1) / 2, y: H - 8, "text-anchor": "middle"}, x1 - x0 > 140 ? `Centuries ${era}` : era));
+    });
+    if (nB && nB < data.length) svg.append(el("line", {class: "grid", x1: mid, x2: mid, y1: T, y2: H - 22}));
   };
   const show = (g, d) => {
     if (on) on.classList.remove("on"); on = g; g.classList.add("on");
-    tip.innerHTML = `<div class="tiphead">${name(d.c)}</div><ul style="columns:1">${KINDS.slice().reverse().filter(([k]) => d.n[k]).map(([k, l]) => `<li>${region(k)}<span>${l}</span><i>${d.n[k].toLocaleString("en")}</i></li>`).join("")}</ul><p>${d.events.toLocaleString("en")} records, ${span(d.c)}</p>`;
+    tip.innerHTML = `<div class="tiphead">${name(d.c)}</div><ul style="columns:1">${KINDS.slice().reverse().filter(([k]) => d.n[k]).map(([k, l]) => `<li>${region(k)}<span>${l}</span><i>${d.n[k].toLocaleString("en")}</i></li>`).join("")}</ul><p>${d.events.toLocaleString("en")} ${d.events === 1 ? "record" : "records"}, ${span(d.c)}</p>`;
     tip.hidden = false;
     const r = g.getBoundingClientRect(), t = tip.getBoundingClientRect();
     const left = r.right + 12 + t.width < innerWidth - 8 ? r.right + 12 : r.left - t.width - 12;
@@ -1703,7 +1721,8 @@ addEventListener("claude:export", e => e.detail.setRows("#rows", EVENTS.filter(v
   };
   const hide = () => { if (on) on.classList.remove("on"); on = null; tip.hidden = true; };
   addEventListener("scroll", hide, {passive: true}); document.addEventListener("click", hide);
-  draw(); new ResizeObserver(() => { hide(); draw(); }).observe(svg);
+  drawCent = () => { hide(); data = count(); fillTable(); draw(); };
+  drawCent(); new ResizeObserver(() => { hide(); draw(); }).observe(svg);
 }
 </script>
 </body>
