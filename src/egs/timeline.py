@@ -111,7 +111,7 @@ p { margin: 0; max-width: 66ch; }
 @media (max-width: 980px) { .headgrid { grid-template-columns: 1fr; } .plate { display: none; } }
 .legend { display: grid; grid-template-columns: 7.5em 1fr; gap: 14px 24px; font-size: 15px; font-style: italic; color: var(--muted); clear: both; }
 .legend .items { display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: center; }
-.legend .items.types, .legend .items.marks { display: grid; grid-template-columns: repeat(4, 1fr); column-gap: 16px; justify-items: start; }
+.legend .items.marks { display: grid; grid-template-columns: repeat(4, 1fr); column-gap: 16px; justify-items: start; }
 .legend .marks svg { width: 24px; height: 24px; margin-left: -2px; flex: none; }
 /* The marks are drawn as on the chart, with the thin lines a little stronger, since each stands alone here. */
 .legend .conf { fill: none; stroke: currentColor; stroke-width: 1.2; stroke-opacity: .7; }
@@ -123,14 +123,19 @@ p { margin: 0; max-width: 66ch; }
 .legend .loose { stroke: var(--accent); stroke-width: 1.6; stroke-dasharray: 1 3; stroke-linecap: round; opacity: .8; }
 .legend .span { stroke: var(--muted); stroke-width: 3; stroke-linecap: round; opacity: .5; }
 .legend .span.open { stroke-dasharray: 3 4; }
-@media (max-width: 980px) { .legend { grid-template-columns: 1fr; gap: 4px; } .legend .items:not(:last-child) { margin-bottom: 12px; } .legend .items.types { display: flex; column-gap: 22px; } .legend .items.marks { grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); } }
+@media (max-width: 980px) { .legend { grid-template-columns: 1fr; gap: 4px; } .legend .items:not(:last-child) { margin-bottom: 12px; } .legend .items.marks { grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); } }
+/* On a phone the groups that filter nothing are folded; their heading opens them. */
+.fold { display: none; }
+@media (max-width: 620px) {
+  .fold { display: flex; align-items: center; gap: 7px; width: 100%; min-height: 32px; padding: 1px 0; font: inherit; color: inherit; letter-spacing: inherit; background: none; border: 0; cursor: pointer; }
+  .fold:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .fold::after { content: ""; width: 6px; height: 6px; border: solid var(--muted); border-width: 0 1.5px 1.5px 0; transform: translateY(-2px) rotate(45deg); }
+  .fold[aria-expanded="true"]::after { transform: translateY(1px) rotate(225deg); }
+  .fold + .plain, .folded { display: none !important; }
+  .legendlabel:has(.fold[aria-expanded="false"]) { margin-bottom: 2px; }
+}
 .legend span { display: inline-flex; align-items: center; gap: 7px; }
 .legend svg { width: 19px; height: 19px; color: var(--ink); }
-.legend button { font: inherit; font-style: italic; color: inherit; background: none; border: 0; border-bottom: 1px solid transparent; padding: 1px 0; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; }
-.legend button:hover { color: var(--ink); border-bottom-color: var(--rule); }
-.legend button[aria-pressed="true"] { color: var(--rubric); border-bottom-color: var(--rubric); }
-.legend button[aria-pressed="true"] svg { color: var(--rubric); }
-.legend button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 #chart .ev, #chart .join { transition: opacity .2s; }
 #chart.focus .ev:not(.match) { opacity: .12; }
 #chart.focus .join:not(.match) { opacity: .06; }
@@ -213,19 +218,43 @@ details.centtable tbody tr:hover td { background: none; }
 #chart .ev.g-story use { opacity: .3; filter: grayscale(1); }
 #chart .ev .conf { fill: none; stroke: currentColor; stroke-width: 1.2; stroke-opacity: .55; }
 #chart .ev.below, #chart .join.below { display: none; }
-.trust { display: grid; grid-template-columns: 7.5em 1.25fr .9fr .9fr 2fr; gap: 12px 24px; margin-top: 14px; font-size: 15px; font-style: italic; color: var(--muted); }
-.legend .legendlabel, .trust .trustlabel { font-family: var(--caps); font-style: normal; letter-spacing: .08em; font-size: 13px; line-height: 26px; color: var(--ink); }
-.trust button { font: inherit; color: inherit; background: none; border: 0; border-bottom: 1px solid transparent; padding: 1px 0; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; }
-.trust button:hover { color: var(--ink); border-bottom-color: var(--rule); }
-.trust button[aria-pressed="true"] { color: var(--rubric); border-bottom-color: var(--rubric); }
-.trust button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-.trust .sw { display: inline-block; width: 11px; height: 11px; border-radius: 50%; background: var(--ink); }
+/* The filters stick to the top of the page once it scrolls past them; the notes on the levels scroll away beneath. */
+html { scroll-padding-top: calc(var(--bar, 0px) + 12px); }
+.filterhead { margin-bottom: -20px; }
+.filterbar { position: sticky; top: 0; z-index: 10; display: flex; flex-direction: column; gap: 8px; padding: 8px 0; border-bottom: 1px solid transparent; }
+.filterbar.stuck { background: var(--paper); box-shadow: 0 0 0 100vmax var(--paper); clip-path: inset(0 -100vmax); border-bottom-color: var(--ink); }
+.filterbar, .trustnotes { font-size: 15px; font-style: italic; color: var(--muted); }
+.types, .trust, .trustnotes { display: grid; grid-template-columns: 7.5em 1fr; gap: 0 24px; }
+.trust, .trustnotes { grid-template-columns: 7.5em 1.25fr .9fr .9fr 2fr; }
+.types .strip { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.trust .strip { display: contents; }
+.legendlabel { font-family: var(--caps); font-style: normal; letter-spacing: .08em; font-size: 13px; line-height: 26px; color: var(--ink); }
+.filterbar button { font: inherit; color: inherit; background: none; border: 0; border-bottom: 1px solid transparent; padding: 1px 0; cursor: pointer; display: inline-flex; align-items: center; justify-self: start; gap: 7px; white-space: nowrap; }
+.filterbar button svg { width: 19px; height: 19px; flex: none; color: var(--ink); }
+.filterbar button span { font-style: normal; font-size: 13px; }
+.filterbar button:hover { color: var(--ink); border-bottom-color: var(--rule); }
+.filterbar button[aria-pressed="true"] { color: var(--rubric); border-bottom-color: var(--rubric); }
+.filterbar button[aria-pressed="true"] svg { color: var(--rubric); }
+.filterbar button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.trust .sw { display: inline-block; flex: none; width: 11px; height: 11px; border-radius: 50%; background: var(--ink); }
 .trust .sw.g-confirmed { box-shadow: 0 0 0 2px var(--panel), 0 0 0 3.2px var(--ink); }
 .trust .sw.g-uncertain { opacity: .45; }
 .trust .sw.g-story { opacity: .25; }
-.trust p { margin: 3px 0 0; font-size: 14px; line-height: 1.4; max-width: 66ch; text-wrap: pretty; }
-@media (max-width: 980px) { .trust { grid-template-columns: 1fr 1fr; } .trust .trusthead { grid-column: 1 / -1; } }
-@media (max-width: 520px) { .trust { grid-template-columns: 1fr; } }
+.trustnotes { margin-top: -28px; }
+.trustnotes p { margin: 0; font-size: 14px; line-height: 1.4; max-width: 66ch; text-wrap: pretty; }
+.trustnotes p b { display: none; }
+/* On a narrow screen each filter is one line that scrolls sideways, so that the bar stays low. */
+@media (max-width: 980px) {
+  .types, .trust { grid-template-columns: 3.2em minmax(0, 1fr); gap: 0 10px; }
+  .types .strip, .trust .strip { display: flex; flex-wrap: nowrap; gap: 20px; overflow-x: auto; scrollbar-width: none; padding: 3px 26px 3px 3px; mask-image: linear-gradient(to right, #000 calc(100% - 30px), transparent); }
+  .strip::-webkit-scrollbar { display: none; }
+  .filterbar button { flex: none; }
+  .trustnotes { grid-template-columns: 1fr 1fr; gap: 10px 24px; margin-top: -20px; }
+  .trustnotes > :first-child, .trustnotes > .fold { grid-column: 1 / -1; }
+  .trustnotes p b { display: inline; font-weight: normal; color: var(--ink); }
+}
+@media (max-width: 620px) { .trustnotes { grid-template-columns: 1fr; } }
+@media (max-height: 480px) { .filterbar { position: static; } html { scroll-padding-top: 0; } }
 .trustline { margin-top: 10px; font-size: 15px; color: var(--muted); }
 .trustline b { font-family: var(--caps); font-weight: normal; letter-spacing: .06em; color: var(--ink); }
 #rows tr.g-uncertain td { opacity: .7; }
@@ -317,13 +346,6 @@ details.centtable tbody tr:hover td { background: none; }
 .pill::after { content: "."; }
 .pill.lead { color: var(--lead); }
 .pill.unchecked { color: var(--muted); }
-.filters { display: flex; flex-wrap: wrap; gap: 4px 20px; }
-.filters button { font: inherit; font-size: 16px; font-style: italic; color: var(--muted); background: none; border: 0; border-bottom: 1px solid transparent; padding: 2px 0; cursor: pointer; display: inline-flex; gap: 6px; align-items: center; }
-.filters button svg { width: 16px; height: 16px; }
-.filters button:hover { color: var(--ink); border-bottom-color: var(--rule); }
-.filters button[aria-pressed="true"] { color: var(--rubric); border-bottom-color: var(--rubric); }
-.filters button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-.filters button span { font-style: normal; font-size: 13px; }
 .findrow { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
 .find { flex: 1; max-width: 560px; min-width: 240px; display: flex; align-items: center; gap: 10px; background: var(--panel); border: 1px solid var(--ink); box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px var(--ink); padding: 7px 12px; }
 .find:focus-within { box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px var(--accent); border-color: var(--accent); }
@@ -500,21 +522,34 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
       <figcaption>Kepler, <i>De stella nova in pede Serpentarii</i> (Prague, 1606): the new star of October 1604, marked N at the foot of Ophiuchus. Observers in China and Korea recorded the same object as a guest star. Public domain; scan from Wikimedia Commons.</figcaption>
     </figure>
     </div>
-    <div class="legend" id="legend"></div>
-    <div class="trust" id="trust" role="group" aria-label="How far to trust a record">
-      <div class="trusthead"><span class="trustlabel">Trust</span><p>Choose a level to hide everything below it.</p></div>
-      <div><button type="button" data-g="3" aria-pressed="true" aria-describedby="trust3"><i class="sw g-story"></i>Everything, stories too</button><p id="trust3">Adds the faintest icons, the stories: legends, portents told after the fact, and modern proposals that an image shows the event.</p></div>
-      <div><button type="button" data-g="2" aria-pressed="false" aria-describedby="trust2"><i class="sw g-uncertain"></i>Uncertain and better</button><p id="trust2">Adds the faded icons: records that are vague, second-hand or disputed.</p></div>
-      <div><button type="button" data-g="1" aria-pressed="false" aria-describedby="trust1"><i class="sw g-record"></i>Records and better</button><p id="trust1">Adds the dated sightings in a contemporary text, as solid icons.</p></div>
-      <div><button type="button" data-g="0" aria-pressed="false" aria-describedby="trust0"><i class="sw g-confirmed"></i>Confirmed only</button><p id="trust0">Seen by observers in more than one region or tied to physical evidence, such as a remnant, a comet's orbit, a meteor stream or a meteorite. A ring marks these, and any record identified as a return of a known comet or an eruption of a recurrent nova.</p></div>
-    </div>
   </header>
+  <h2 class="filterhead" id="filterhead">Filter by</h2>
+  <div class="filterbar" id="filterbar" role="group" aria-labelledby="filterhead">
+    <div class="types" role="group" aria-label="Type"><div class="legendlabel">Type</div><div class="strip" id="types"></div></div>
+    <div class="trust" id="trust" role="group" aria-label="How far to trust a record"><div class="legendlabel">Trust</div><div class="strip">
+      <button type="button" data-g="3" aria-pressed="true" aria-describedby="trust3"><i class="sw g-story"></i>Everything, stories too</button>
+      <button type="button" data-g="2" aria-pressed="false" aria-describedby="trust2"><i class="sw g-uncertain"></i>Uncertain and better</button>
+      <button type="button" data-g="1" aria-pressed="false" aria-describedby="trust1"><i class="sw g-record"></i>Records and better</button>
+      <button type="button" data-g="0" aria-pressed="false" aria-describedby="trust0"><i class="sw g-confirmed"></i>Confirmed only</button>
+    </div></div>
+  </div>
+  <div class="trustnotes">
+    <p>Choose a level of trust to hide everything below it.</p>
+    <button type="button" class="fold" aria-expanded="false" aria-controls="trust3 trust2 trust1 trust0">What the levels mean</button>
+    <p class="folded" id="trust3"><b>Everything, stories too.</b> Adds the faintest icons, the stories: legends, portents told after the fact, and modern proposals that an image shows the event.</p>
+    <p class="folded" id="trust2"><b>Uncertain and better.</b> Adds the faded icons: records that are vague, second-hand or disputed.</p>
+    <p class="folded" id="trust1"><b>Records and better.</b> Adds the dated sightings in a contemporary text, as solid icons.</p>
+    <p class="folded" id="trust0"><b>Confirmed only.</b> Seen by observers in more than one region or tied to physical evidence, such as a remnant, a comet's orbit, a meteor stream or a meteorite. A ring marks these, and any record identified as a return of a known comet or an eruption of a recurrent nova.</p>
+  </div>
   <section class="frame"><div class="chartrow"><div class="lanes" id="lanes" aria-hidden="true"></div><div class="scroll" id="scroll"><svg id="chart" role="group" aria-label="Timeline of events by culture"></svg></div></div><div class="scrubrow"><div class="scrublabel" aria-hidden="true">All years</div><div id="scrub" role="scrollbar" tabindex="0" aria-controls="scroll" aria-orientation="horizontal" aria-label="Years shown on the timeline"></div></div></section>
   <section class="frame" id="detail" aria-live="polite"></section>
+  <section style="display:flex;flex-direction:column;gap:14px">
+    <h2>Symbology</h2>
+    <div class="legend" id="legend"></div>
+  </section>
   <section style="display:flex;flex-direction:column;gap:16px">
     <h2>Register of records</h2>
     <div class="findrow"><label class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" id="search" placeholder="Search the register: a year, name, culture or source" aria-label="Search the register" autocomplete="off" spellcheck="false"></label><span id="found" class="found" aria-live="polite"></span><a class="dl" href="guest-stars.csv" download type="text/csv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10.5l5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Download CSV</a></div>
-    <div class="filters" id="filters"></div>
     <div class="frame regframe"><div class="tablewrap" id="tablewrap"><table><thead><tr><th data-k="year" aria-sort="ascending"><button type="button">Year</button></th><th data-k="type" aria-sort="none"><button type="button" aria-label="Type">Type</button></th><th data-k="title" aria-sort="none"><button type="button">Event</button></th><th data-k="cultures" aria-sort="none"><button type="button">Recorded in</button></th><th data-k="source" aria-sort="none"><button type="button">Source</button></th></tr></thead><tbody class="pad" hidden><tr><td colspan="5"></td></tr></tbody><tbody id="rows"></tbody><tbody class="pad" hidden><tr><td colspan="5"></td></tr></tbody></table></div><div class="vbar" id="vbar" aria-hidden="true"><div class="thumb"></div></div></div>
     <p class="note">We assigned each type from the wording of the record: we class an object with a tail or motion as a comet, a guest star that stayed in one place as a nova candidate, and a bare “guest star” without more detail as uncertain. Korean dates follow the traditional reign years of the Samguk sagi, and many of its early entries are copied from Chinese histories. The time axis stretches where records crowd together, so a span of fifty years takes more room in a busy century than in a quiet one. After 1700 the comets are those that Hasegawa lists as seen by eye, most of them found with telescopes.</p>
   </section>
@@ -859,10 +894,21 @@ const MARKS = [
     .map(([type, label]) => [glyph(type, 18, "faded"), label]),
 ];
 document.getElementById("legend").innerHTML =
-  [["Type", "types", Object.keys(TYPES).map(t => `<button type="button" data-t="${t}" aria-pressed="false">${icon(t)}${TYPES[t]}</button>`).join("")],
-   ["Region", "regions", LANES.map(l => `<span>${region(l[0])}${l[0] === "rome" ? "Europe" : l[1]}</span>`).join("") + `<span>${region("americas")}The Americas</span><span>${region("oceania")}Oceania</span>`],
+  [["Region", "regions", LANES.map(l => `<span>${region(l[0])}${l[0] === "rome" ? "Europe" : l[1]}</span>`).join("") + `<span>${region("americas")}The Americas</span><span>${region("oceania")}Oceania</span>`],
    ["Marks", "marks", MARKS.map(([draw, label]) => `<span><svg viewBox="0 0 24 24" aria-hidden="true">${draw}</svg>${label}</span>`).join("")]]
-  .map(([label, cls, items]) => `<div class="legendlabel" id="legend-${cls}">${label}</div><div class="items ${cls}" role="group" aria-labelledby="legend-${cls}">${items}</div>`).join("");
+  .map(([label, cls, items]) => `<div class="legendlabel"><button type="button" class="fold" aria-expanded="false" aria-controls="legend-${cls}">${label}</button><span class="plain">${label}</span></div>` +
+    `<div class="items ${cls} folded" id="legend-${cls}" role="group" aria-label="${label}">${items}</div>`).join("");
+document.querySelectorAll(".fold").forEach(b => b.addEventListener("click", () => {
+  const open = b.getAttribute("aria-expanded") !== "true";
+  b.setAttribute("aria-expanded", open);
+  b.getAttribute("aria-controls").split(" ").forEach(id => document.getElementById(id).classList.toggle("folded", !open));
+}));
+// The filter bar: a line below it while it is stuck, and its height, which scrolling to a part of the page allows for.
+{
+  const bar = document.getElementById("filterbar");
+  new IntersectionObserver(([e]) => bar.classList.toggle("stuck", e.intersectionRatio < 1 && e.boundingClientRect.top < 1), {rootMargin: "-1px 0px 0px 0px", threshold: 1}).observe(bar);
+  new ResizeObserver(() => document.documentElement.style.setProperty("--bar", bar.offsetHeight + "px")).observe(bar);
+}
 
 // Excerpts: the lines of the record itself, best witness first. Words and images load when an event is opened.
 const recFiles = {};
@@ -1428,26 +1474,24 @@ function refit() {
   resetRows();
   if (share) { tablewrap.scrollTop = share * (tablewrap.scrollHeight - tablewrap.clientHeight); placeRows(); }
 }
-const fb = document.getElementById("filters");
+const fb = document.getElementById("types");
 [["", "All"], ...Object.entries(TYPES)].forEach(([t, label]) => {
   const n = EVENTS.filter(e => !e.computed && (!t || e.type === t)).length;
   const b = document.createElement("button");
-  b.type = "button"; b.innerHTML = (t ? icon(t) : "") + `${label} <span>${n}</span>`;
+  b.type = "button"; b.innerHTML = (t ? icon(t) : "") + `${label} <span>${n.toLocaleString("en")}</span>`;
   b.setAttribute("aria-pressed", t ? "false" : "true");
   b.dataset.t = t;
-  b.addEventListener("click", () => setType(t || null));
+  b.addEventListener("click", () => setType(filter === t ? null : t || null));
   fb.append(b);
 });
-// One type choice drives the legend, the timeline highlight and the table filter.
+// One type choice drives the timeline highlight and the table filter.
 function setType(t) {
   filter = t;
   fb.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x.dataset.t === (t || "")));
-  document.querySelectorAll("#legend button").forEach(x => x.setAttribute("aria-pressed", x.dataset.t === t));
   chart.classList.toggle("focus", !!t);
   chart.querySelectorAll("[data-t]").forEach(n => n.classList.toggle("match", n.dataset.t === t));
   drawRows();
 }
-document.querySelectorAll("#legend button").forEach(b => b.addEventListener("click", () => setType(filter === b.dataset.t ? null : b.dataset.t)));
 // The trust level hides every record graded below it, on the chart and in the register.
 function setTrust(level) {
   trust = level;
