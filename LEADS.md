@@ -676,3 +676,9 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **Venice, January 1573:** Annibale Raimondo calls the star of 1572 saffron tending to gold, and says that people had spoken of it since October 1572. The October date is hearsay and must not be used.
 - **Iceland, 1572:** the annals of Skarðsá mention the star only from Tycho's book, so they are not a sighting.
 - **Nijmegen, 7 December 1895:** a comet beside Venus that nobody else could find (AN 139, 319), probably a reflection. Not a row.
+- **V606 Aquilae in 1853:** Schönfeld logged a star of magnitude 9.5 at Bonn on 8 July 1853 near the place of the nova of 1899. The observing sheet of Zone 159 at the Argelander Institute in Bonn would show whether the scale was misread.
+- **China, 1604:** Feng Mengzhen's diary *Kuaixuetang riji*, months 9 to 12 of Wanli 32, may report the supernova. Not read.
+- **Halley's comet, 1456:** the chronicles of Aşıkpaşazade, Neşri and Oruç may be earlier Ottoman reports than Müneccimbaşı. Not read.
+- **Eta Carinae:** Australian newspapers of the 1840s may hold more estimates than Mitchell's of 13 February 1846.
+- **SN 1572, texts not found:** Gemma's essay of 1573, Maestlin's essay of 1573 (read in Tycho's reprint) and Apian's German letter.
+- **SN 1604, texts not found:** Fabricius's pamphlet of 1605 and Magini's own letter.

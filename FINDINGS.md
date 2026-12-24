@@ -1659,6 +1659,37 @@ the first Persian identification is not ours. Iranian journals were not searched
 - The two morning stars of Zhangzhou were Venus and Jupiter on 1 June 1632, one month later than the gazetteer says.
 - **Could be wrong.** The Edo diary names no planet, and its author could not tell what the star was.
 
+### 207. Thirteen Harvard points of SN 1895B are limits, not detections
+
+*Strong, read on the printed page. Added 2026-12-24. We did not check whether later papers noticed it.*
+
+- **Claim.** The modern light curve of Cadonau and Leibundgut takes 13 plates of December 1895 to July 1896 as measurements of the star. The star was not visible on them.
+- **Evidence.** Walker (1923, Harvard Annals 84, pp. 194-197) prints these values in italics, and says that italics mean that the nova was not visible and must have been fainter than the value given.
+- **Consequence.** The star was fainter than these 13 values. Our light curve now draws them as limits.
+
+### 208. Gemma and Apian did not compare the star of 1572 with Venus
+
+*Strong for the texts read. Added 2026-12-24. Gemma's essay of 1573 and Apian's German letter were not found in the original.*
+
+- **Claim.** Schaefer (1996, Table 6) lists Cornelius Gemma and Philipp Apian as observers who made the star equal to Venus. The accounts that we read do not say so.
+- **Evidence.** Gemma first observed it on 26 November and says that it was as large as Arcturus when passers-by pointed it out. Apian noticed it about 10 November without a comparison, and judged it equal to Jupiter or almost brighter in a letter of late December.
+- **Could be wrong.** Schaefer does not name the passage, and another text by either of them may exist.
+
+### 209. Names that slipped in the rise of the supernova of 1604
+
+*Strong. Added 2026-12-24. These were mistakes in our own register, checked against Baade (1943, Tables 2 and 4) and the first printings.*
+
+- The value for 11 October belongs to the physician at Cosenza, not to Johannes van Heeck. Baade rejected van Heeck's own estimate, and van Heeck saw the star in Austria, not in Rome.
+- The value for 12 October belongs to Helisaeus Röslin at Hagenau, not to Giovanni Magini.
+- The half-yellow, half-green orange is Altobelli's comparison, not the physician's.
+- Clark and Stephenson (1977) give a Korean magnitude for day 33, which is 10 November. The Seonjo sillok says of that night only that thick cloud hid the star. The value may belong to another night.
+
+### 210. The strange star near the Moon in Vietnam was not the comet of 1683
+
+*Likely, by calculation. Added 2026-12-24. Not searched for earlier discussion.*
+
+- The Vietnamese record of 2 September 1683 was filed under the comet of that year. By the published orbit the comet stood more than 90 degrees from the Moon on that night, so the star is now a separate entry, of uncertain nature.
+
 ## Tests over many records
 
 | No. | Question | Result | Code |

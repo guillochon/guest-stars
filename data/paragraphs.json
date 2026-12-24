@@ -40,7 +40,8 @@
   "summary": "This was the return that brought Halley's comet closest to the Earth in the historical period. Its tail grew to 8 zhang and for one night was split in two.",
   "move": {
    "The tail was split": "china",
-   "Hayakawa et al. (2021) compute": "china"
+   "Hayakawa et al. (2021) compute": "china",
+   "By our calculation these were the nights": "meso"
   }
  },
  {
@@ -71,7 +72,9 @@
   "when": "May 15",
   "title": "Halley's comet",
   "summary": "Halley's comet returned in the summer of 912, but more than one comet was seen that year, and the reports are hard to tell apart.",
-  "move": {}
+  "move": {
+   "The passage gives no year": "meso"
+  }
  },
  {
   "year": 941,
@@ -508,7 +511,8 @@
   "move": {
    "The Jesuits at Quebec": "americas",
    "Seen across Europe": "summary",
-   "The court chronicle of Manipur": "meso"
+   "The court chronicle of Manipur": "meso",
+   "Late in 1665 Hayashi": "japan"
   }
  },
  {
@@ -633,6 +637,27 @@
    "At Canton": "china",
    "Glowing twilights": "summary",
    "Garrison and colleagues": "study"
+  }
+ },
+ {
+  "year": 1861,
+  "when": "Jul",
+  "title": "Great comet of 1861 (Tebbutt)",
+  "summary": "In the summer of 1861 a bright comet with a very long tail stood in the northern sky. It was seen from Europe, East Asia, Siam and Australia.",
+  "move": {}
+ },
+ {
+  "year": 1895,
+  "when": "Jul 8",
+  "title": "Z Centauri, SN 1895B in the galaxy NGC 5253",
+  "summary": "A star of the seventh magnitude appeared beside a small galaxy in Centaurus in July 1895. Nobody noticed it until December, when it was found on photographs from Peru.",
+  "move": {
+   "Its spectrum was unlike": "study",
+   "At Lick": "americas",
+   "W. J. Hussey followed": "americas",
+   "Campbell thought": "americas",
+   "In 1923 Arville": "study",
+   "J. M. Thome": "study"
   }
  }
 ]

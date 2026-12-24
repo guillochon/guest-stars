@@ -102,9 +102,9 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1572,Nov 8,Supernova of 1572,China,Beijing,39.91,116.4,region,Nov 8,the Ming shilu
 1572,Nov 8,Supernova of 1572,Korea,Seoul,37.57,126.98,region,10th lunar month,Yi I (Yulgok)
 1572,Nov 8,Supernova of 1572,Europe,Wittenberg,51.87,12.65,named,Nov 6,Wolfgang Schuler
-1572,Nov 8,Supernova of 1572,Europe,Messina,38.19,15.55,named,Nov 6,an abbot
+1572,Nov 8,Supernova of 1572,Europe,Messina,38.19,15.55,named,Nov 6,"Francesco Maurolico, abbot, who wrote about it that day"
 1572,Nov 8,Supernova of 1572,Europe,"Herrevad Abbey, Scania",56.09,13.23,inferred,Nov 11,Tycho Brahe
-1572,Nov 8,Supernova of 1572,Europe,"Ontinyent, near Valencia",38.82,-0.61,inferred,Nov 11-12,"lime burners and shepherds, as Jerónimo Muñoz learned"
+1572,Nov 8,Supernova of 1572,Europe,"Ontinyent, near Valencia",38.82,-0.61,named,Nov 2,"Jerónimo Muñoz, who saw no new star there"
 1572,Nov 8,Supernova of 1572,Islamic world,San'a,15.35,44.21,inferred,AH 980,the Rawh al-ruh of Isa b. Lutf Allah
 1572,Nov 8,Supernova of 1572,Islamic world,Marrakesh,31.63,-7.99,inferred,,"al-Ifrani, who gives no year"
 1572,Nov 8,Supernova of 1572,Greece,Crete,35.3,25.0,inferred,,a Cretan's short chronicle
@@ -422,6 +422,9 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1604,Oct 10,Supernova of 1604,,Kaufbeuren,47.88,10.62,named,Nov 9,"Johann Georg Brengger, physician"
 1604,Oct 10,Supernova of 1604,,Tübingen,48.52,9.05,named,Oct 13,Michael Maestlin
 1604,Oct 10,Supernova of 1604,,England,52.0,-1.0,inferred,Oct 13,Christopher Heydon
+1604,Oct 10,Supernova of 1604,,Bologna,44.49,11.34,named,Oct 12,Giovanni Antonio Magini
+1604,Oct 10,Supernova of 1604,,"Osteel, East Frisia",53.54,7.26,inferred,Oct 13,"David Fabricius, pastor"
+1604,Oct 10,Supernova of 1604,,Austria,48.2,15.6,inferred,mid-October,"Johannes van Heeck, on a journey"
 1885,Aug 20,"S Andromedae, supernova in M31",,Heidelberg,49.41,8.69,named,Aug 25,Max Wolf
 1885,Aug 20,"S Andromedae, supernova in M31",,Christiania (Oslo),59.91,10.75,named,Aug 29,"C. H. G. Olsen, instrument maker"
 1885,Aug 20,"S Andromedae, supernova in M31",Americas,"McKinney, Texas",33.2,-96.62,named,Aug 30,H. S. Moore
@@ -485,4 +488,32 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1670,Oct 31,A glow like a bolt of silk in the west,Vietnam,Hue,16.47,107.58,inferred,Oct 31,the annals of the Nguyen lords
 1683,Dec 28,Banner star half red and half white,Vietnam,Hue,16.47,107.58,inferred,Dec 28,the annals of the Nguyen lords
 1685,Jul 7,A meteor lights up all sides,Vietnam,Hue,16.47,107.58,inferred,Jul 7,the annals of the Nguyen lords
-1683,Jul 20,Comet in Auriga,Vietnam,Hue,16.47,107.58,inferred,Sep 2,the annals of the Nguyen lords
+1683,Sep 2,A strange star near the Moon,Vietnam,Hue,16.47,107.58,inferred,Sep 2,the annals of the Nguyen lords
+1572,Nov 8,Supernova of 1572,Europe,Louvain,50.88,4.7,named,Nov 26,"Cornelius Gemma, professor of medicine"
+1572,Nov 8,Supernova of 1572,Europe,Tübingen,48.52,9.06,named,Nov 10,"Philipp Apian, and probably Michael Maestlin"
+1572,Nov 8,Supernova of 1572,Europe,"Torrent, near Valencia",39.44,-0.47,named,Nov 11-12,"lime burners and shepherds, as Jerónimo Muñoz learned"
+1572,Nov 8,Supernova of 1572,Europe,Valencia,39.47,-0.38,inferred,"Dec 2",Jerónimo Muñoz
+1895,Jul 8,"Z Centauri, SN 1895B in the galaxy NGC 5253",Americas,"Cambridge, Massachusetts",42.38,-71.13,named,Dec 16,"Oliver Wendell, and later Harvard plates"
+1431,Aug 5,A great shining thing over Fushimi,Japan,"Fushimi, near Kyoto",34.93,135.77,named,Aug 5,Prince Sadafusa
+1433,Jul 10,A light like a waved torch in the west,Japan,"Fushimi, near Kyoto",34.93,135.77,named,Jul 10,Prince Sadafusa
+1436,Dec 15,A long light and a rumbling over Kyoto,Japan,"Fushimi, near Kyoto",34.93,135.77,named,Dec 15,Prince Sadafusa
+1441,Jul 1,A great shining thing over Kyoto,Japan,Kyoto,35.01,135.77,named,Jul 1,"people of Kyoto, as Prince Sadafusa heard"
+1653,Jul 23,Two white beams shining at each other,China,Songjiang,31.03,121.22,named,Jul 23,Dong Han
+1665,Jan 10-12,The demon star of Kochi was Venus,Japan,Kochi,33.56,133.53,named,Jan 10,Katsurai Soan
+1669,Aug 8,A trailing light over Edo at dusk,Japan,Edo,35.69,139.75,named,Aug 8,Hayashi Gahō
+1676,Oct 25,A bang over Copenhagen,Europe,Copenhagen,55.68,12.57,named,Oct 25,people of the city
+1744,Sep 10,A great star with a sound like a cannon,Japan,Takamatsu,34.34,134.05,inferred,Sep 10,the annals of the lords of Takamatsu
+1846,Aug 20,A fireball shakes Mitchell's camp in Queensland,Europe,Central Queensland,-23.0,147.0,inferred,Aug 20,Thomas Mitchell
+1860,Jul 8,A guest star at Mito that was Mars,Japan,Mito,36.37,140.47,named,Jul 8,a chronicle of Mito
+1864,Aug 4,A great star from southeast to northwest,Japan,Takamatsu,34.34,134.05,inferred,Aug 4,the annals of the lords of Takamatsu
+1867,Jul 19,A daylight fireball shook the paper doors at Mito,Japan,Mito,36.37,140.47,named,Jul 19,a chronicle of Mito
+1664,Nov 17,Great comet of 1664,Japan,Kochi,33.56,133.53,named,Dec 17,"Katsurai Soan, a boy of 13"
+1664,Nov 17,Great comet of 1664,Japan,Edo,35.69,139.75,named,Dec 16,"Hayashi Gahō, scholar"
+1853,Aug,Comet 1853 III,Japan,Mito,36.37,140.47,named,Aug 22,a chronicle of Mito
+1853,Aug,Comet 1853 III,Japan,Kyoto,35.01,135.77,named,Aug 22,the palace diary
+1862,Aug,Comet Swift-Tuttle,Japan,Mito,36.37,140.47,named,Aug 23,a chronicle of Mito
+1844,Dec,Eta Carinae at its brightest again,Europe,"Macquarie River, New South Wales",-31.0,147.6,inferred,"Feb 13, 1846","Thomas Mitchell, explorer"
+1893,Jul 10,"Nova Normae 1893, IL Normae",Americas,"Lick Observatory, California",37.34,-121.64,named,"Feb 13, 1894",W. W. Campbell
+1421,Dec 27,Guest star,Japan,"Fushimi, near Kyoto",34.93,135.77,named,Dec 27,Prince Sadafusa
+1438,Mar 16,Guest star,Japan,"Fushimi, near Kyoto",34.93,135.77,named,Mar 16,Prince Sadafusa
+1443,May 3,Evil star,Japan,"Fushimi, near Kyoto",34.93,135.77,named,May 3,Prince Sadafusa

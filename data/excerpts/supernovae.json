@@ -114,6 +114,126 @@
   "when": "May 1",
   "title": "Supernova of 1006",
   "rank": 2,
+  "image": "1006-ridwan",
+  "w": 1000,
+  "h": 367,
+  "box": [
+   [
+    0.555,
+    0.4,
+    0.43,
+    0.115
+   ],
+   [
+    0.01,
+    0.515,
+    0.145,
+    0.115
+   ],
+   [
+    0.735,
+    0.515,
+    0.255,
+    0.115
+   ],
+   [
+    0.01,
+    0.635,
+    0.505,
+    0.115
+   ]
+  ],
+  "who": "Ali ibn Ridwan",
+  "work": "Commentary on Ptolemy's Quadripartitum (Tetrabiblos), book 2, chapter 9, in Latin, leaf 47",
+  "short": "Ali ibn Ridwan, 11th century",
+  "lang": "la",
+  "how": "An eyewitness in Egypt. He saw the star when he was beginning to study, and wrote this later, as a physician and astrologer in Cairo.",
+  "text": "…rare tibi de uno signale quod vidi quando incipiebam adiscere. Apparuit enim tale signale in signo scorpionis et in oppositione solis: existente sole in ipsa hora 15 gradu tauri: et erat stella ipsa alanzadera in 15 gradu scorpionis: et erat multum magne figure rotunde: ==poterat esse magna ter tantum ut venus==. Et de ipsius claritate tota orizonta lucebat, ==que lux poterat esse tanta ut quarta pars lune: vel parum plus==: et semper movendo apparebat se in illo signo cum motu firmamenti donec se posuit in eius sextili de signo virginis: et tunc destructa fuerit: hoc totum ego vidi: et multi alii sapientes.",
+  "en": "[I want to tell] you of a sign that I saw when I was beginning to study. This sign appeared in the sign of Scorpio, opposite the Sun, when the Sun was at that hour in the 15th degree of Taurus. The star itself, alanzadera [Arabic nayzak, “short spear”], was in the 15th degree of Scorpio. It was very large and round in shape: ==it could be three times as large as Venus==. The whole horizon shone with its brightness, ==and its light could be as much as a quarter of the Moon's, or a little more==. It always appeared in that sign and moved with the motion of the sky, until it came to its sextile from the sign of Virgo, and then it was destroyed. All this I saw, and many other learned men.",
+  "print": "Printed in Venice in 1493, in the Latin translation of the 13th century. We have written out the printer's abbreviations and corrected one misprint (“mngna”). Boston Public Library.",
+  "url": "https://archive.org/details/liberquadriparti00ptol/page/n100",
+  "note": "The Arabic original has “two and a half or three times” the size of Venus, and says that the star was seen until the Sun reached Virgo. The lines that follow give the places of the planets when the star appeared, and they fit 30 April 1006.",
+  "gap": 0,
+  "at": "Cairo"
+ },
+ {
+  "year": 1006,
+  "when": "May 1",
+  "title": "Supernova of 1006",
+  "rank": 3,
+  "image": "1006-yahya",
+  "w": 1000,
+  "h": 184,
+  "box": [
+   [
+    0.02,
+    0.03,
+    0.755,
+    0.3
+   ],
+   [
+    0.095,
+    0.36,
+    0.32,
+    0.29
+   ]
+  ],
+  "who": "Yahya of Antioch",
+  "work": "Continuation of the annals of Eutychius, p. 190",
+  "short": "Yahya of Antioch, 11th century",
+  "lang": "ar",
+  "how": "A historian who lived in Egypt when the star shone. He finished his chronicle later, in Antioch.",
+  "text": "==وظهر في السماء كوكب عظيم ليلة الثلاثاء لليلتين خلت من شعبان== من السنة وكان له شعاع مبهر واضطراب متكاثر ==وضوء ساطع كضوء القمر== ولبث اربعة اشهر على هذا الحال ثم اضمحل وغاب",
+  "en": "==A great star appeared in the sky on the night of Tuesday, when two nights of Sha'ban had passed== [about 4 May 1006], in that year. It had dazzling rays, a rapid flickering ==and a brilliant light like the light of the Moon==. It stayed in this state for four months; then it faded and vanished.",
+  "print": "Printed in Beirut in 1909 (Cheikho, Carra de Vaux and Zayyat). University of Toronto, St. Michael's College.",
+  "url": "https://archive.org/details/annaleseuty00euty/page/n433",
+  "note": "The day of the week does not fit the day of the month: 4 May 1006 was a Saturday. The first words in the picture end a report about hail in Cairo, and the last ones begin a report about another bright object in the west in July. Other manuscripts add that on nights without the Moon the star shone and gave light like the Moon.",
+  "gap": 25,
+  "at": "Cairo"
+ },
+ {
+  "year": 1006,
+  "when": "May 1",
+  "title": "Supernova of 1006",
+  "rank": 4,
+  "who": "Ishaq al-Tabari",
+  "work": "Tarikh San'a (History of San'a), pp. 123-124",
+  "short": "Chronicle of San'a, 11th century",
+  "lang": "ar",
+  "how": "A chronicle of the city, written within about fifty years of the star.",
+  "text": "وطلع نجم من المشرق ==كبير مثل الزهرة== أربعة أسفار بعد غروب الشمس بنصف ساعة. ولم يكن بالمدور إلى الطول أقربه وفي أدواره شعب مثل أطراف الأصابع وله حركة عظيمة كأنه في ماء يضطرب وله شعاع مثل شعاع الشمس له اضطراب على الجدر وفي الأرض … وكان طلوعه في برج الميزان ليلة النصف من رجب سنة ست وتسعين وثلثمائة بين الغفر والاكليل، ==ونوره يزداد كل ليلة== وحركته وهو في موضعه الذي رأي فيه … فلما كان ليلة النصف من شهر رمضان من هذه السنة ==نقص نوره== وذهب ذلك النور منه.",
+  "en": "A star rose from the east, ==large like Venus==, […] half an hour after sunset. It was not round but rather long, and around it were branches like the tips of fingers. It had a great motion, as if it were in water that moves, and rays like the rays of the Sun, which trembled on the walls and on the ground … It rose in the sign of Libra on the night of the middle of Rajab of the year 396 [about 17 April 1006], between al-Ghafr and al-Iklil [in Virgo and Scorpius]. ==Its light and its motion grew every night==, while it stayed in the place where it had been seen … On the night of the middle of Ramadan of this year [about 15 June] ==its light lessened==, and that light went from it.",
+  "print": "We read it in the edition of Abd Allah al-Hibshi (San'a, Maktabat al-Sanhani).",
+  "url": "https://archive.org/details/20260913_20260913_0042",
+  "whole": "See the edition (pages 123 and 124)",
+  "held": "An image of these pages is available at the link below, but its copyright status is uncertain, so we do not show it. The editor worked from a manuscript in the library of the Great Mosque of San'a (no. 2678). A photograph of this passage in it would very probably be free to show, and a reader could contribute one.",
+  "note": "We leave out two words after “Venus” (arba'at asfar), because their sense is not clear. A later Yemeni chronicle that repeats this report can be read as “four times as large as Venus”.",
+  "gap": 40,
+  "at": "San'a"
+ },
+ {
+  "year": 1006,
+  "when": "May 1",
+  "title": "Supernova of 1006",
+  "rank": 5,
+  "who": "Ibn al-Jawzi",
+  "work": "al-Muntazam, volume 15, p. 49",
+  "short": "Ibn al-Jawzi, 12th century",
+  "lang": "ar",
+  "how": "A historian of Baghdad who wrote more than 150 years later, from older chronicles of the city.",
+  "text": "أنه ==طلع كوكب كبير يشبه الزهرة في كبره وإضاءته== عن يسرة القبلة يتموج وله ==شعاع على الأرض كشعاع القمر==، وذلك في ليلة الجمعة مستهل شعبان، وثبت إلى النصف من ذي القعدة ثم غاب.",
+  "en": "==A great star rose that was like Venus in size and brightness==, to the left of the direction of Mecca. It rippled, and it had ==rays on the ground like the rays of the Moon==. This was on the night of Friday, the first of Sha'ban [the night of 2-3 May 1006]. It stayed until the middle of Dhu al-Qa'da [about 13 August], and then it vanished.",
+  "print": "We read it in the edition of Beirut, 1992.",
+  "url": "https://archive.org/details/elshandawily15073/page/n48",
+  "held": "An image of this page is available at the link below, but its copyright status is uncertain, so we do not show it. We found no free picture of a manuscript of this part of the work, and the first printing (Hyderabad, 1938-1940) is too recent.",
+  "gap": 170,
+  "at": "Baghdad"
+ },
+ {
+  "year": 1006,
+  "when": "May 1",
+  "title": "Supernova of 1006",
+  "rank": 6,
   "image": "1006-meigetsuki",
   "w": 205,
   "h": 900,
@@ -141,7 +261,7 @@
   "year": 1006,
   "when": "May 1",
   "title": "Supernova of 1006",
-  "rank": 3,
+  "rank": 7,
   "image": "1006-songshi",
   "w": 263,
   "h": 900,
@@ -175,7 +295,7 @@
   "year": 1006,
   "when": "May 1",
   "title": "Supernova of 1006",
-  "rank": 4,
+  "rank": 8,
   "who": "Xia Song",
   "work": "Wenzhuang ji, chapter 24",
   "short": "Xia Song, about 1007",
@@ -230,6 +350,48 @@
   "when": "Jul 4",
   "title": "Supernova of 1054",
   "rank": 2,
+  "image": "1054-huiyao",
+  "w": 160,
+  "h": 900,
+  "box": [
+   [
+    0.68,
+    0.815,
+    0.29,
+    0.145
+   ],
+   [
+    0.36,
+    0.875,
+    0.28,
+    0.118
+   ],
+   [
+    0.02,
+    0.0,
+    0.31,
+    0.715
+   ]
+  ],
+  "who": "Office records of the Song dynasty",
+  "work": "Song huiyao, section Auspicious and strange events (Ruiyi) 1, leaf 2",
+  "short": "Song huiyao, 11th century",
+  "lang": "zh",
+  "how": "The Song court collected its own documents in this work. The original is lost; Xu Song copied these lines about 1809 from a Ming encyclopedia that quotes it.",
+  "text": "嘉祐元年三月，司天監言：==客星沒==，客去之兆也。初，至和元年五月晨出東方，守天關，==晝見如太白，芒角四出，色赤白，凡見二十三日==。",
+  "en": "In the 1st year of Jiayou, 3rd month [19 March to 17 April 1056], the Bureau of Astronomy said: ==the guest star has gone out of sight==, a sign that the guest is leaving. At first, in the 5th month of the 1st year of Zhihe [June to July 1054], it came out in the east in the morning and kept to Tianguan [zeta Tauri]. ==It was seen by day, like Venus. Pointed rays came out of it on all sides, and its color was reddish white. It was seen in all for 23 days==.",
+  "print": "Xu Song's manuscript, photographed and printed in Beiping (Beijing) in 1936.",
+  "url": "https://commons.wikimedia.org/wiki/File:CADAL01040808_%E5%AE%8B%E6%9C%83%E8%A6%81%E7%A8%BF%C2%B7%E7%AC%AC%E4%BA%94%E5%8D%81%E4%BA%8C%E5%86%8A.djvu?page=5",
+  "whole": "See the volume (page 5 of the file)",
+  "note": "Most scholars take the 23 days as the days on which the star was seen by daylight. The first six characters in the picture end the entry before this one.",
+  "gap": 27,
+  "at": "China"
+ },
+ {
+  "year": 1054,
+  "when": "Jul 4",
+  "title": "Supernova of 1054",
+  "rank": 3,
   "image": "1054-meigetsuki",
   "w": 127,
   "h": 900,
@@ -322,6 +484,79 @@
   "when": "Aug 6",
   "title": "Supernova of 1181",
   "rank": 3,
+  "image": "1181-sanaalmulk",
+  "w": 1000,
+  "h": 510,
+  "box": [
+   [
+    0.5,
+    0.155,
+    0.42,
+    0.145
+   ],
+   [
+    0.055,
+    0.325,
+    0.86,
+    0.165
+   ]
+  ],
+  "who": "Ibn Sana' al-Mulk",
+  "work": "Poem in praise of Saladin, from his collected poems, verses 1-6",
+  "short": "Ibn Sana' al-Mulk, 1181-1182",
+  "lang": "ar",
+  "how": "A poet in Cairo who wrote while the star could still be seen or soon after, between December 1181 and May 1182.",
+  "text": "اري كل شي في البسيطة قد نمي ، بعدلك حتى قد نمت انجم السما\n==تحلت بنجم لا بل ابتسمت به== ، ومن سره شئ يسر تبسما\n==وما برح الكف الخضيب معطلا ، فلما تحلا الدهر منه تختما==\nفلا يفتخر كف السمآء بنجمه ، فكم اطلعت افعالك الغر انجما\nنجومك ما اعيت على راصد لها ، وذا النجم اعيا راصدا ومنجما\nتخالفت الاقوال فيك وجمجمت ، ولم نر قولا في معاليك جمجما",
+  "en": "I see how everything on the surface of the Earth has increased in number thanks to your justice; now even the stars in the sky have increased in number.\n==[The sky] adorned itself with a star; nay, it smiled through it==, because whoever is delighted by a delightful thing smiles.\n==The Dyed Hand [Cassiopeia] used to be unadorned, but when time became adorned because of you, it put on a (signet) ring.==\nLet not the sky’s hand boast of its star, since so many of your noble deeds shine bright like stars.\nYour stars have never perplexed any astronomer, while this star has perplexed astronomers and astrologers alike.\nThey are in disagreement over it and stammering; but never have we seen anyone stammer when it came to your high station.",
+  "by": "J. G. Fischer, H. Halm, R. Neuhäuser and D. L. Neuhäuser, “New Arabic records from Cairo on supernovae 1181 and 1006”, 2025 (CC BY 4.0)",
+  "by_url": "https://arxiv.org/abs/2509.04127",
+  "print": "A later manuscript copy of the poems, Bodleian Library, Oxford (MS. Marsh 236, leaf 165r). The photograph is from Fischer and colleagues (2025, CC BY 4.0).",
+  "url": "https://arxiv.org/abs/2509.04127",
+  "whole": "See the paper, whose Figure 1 shows the whole page",
+  "note": "The translation follows a comparison of all the manuscripts, so a few words differ from this copy.",
+  "gap": 0,
+  "at": "Cairo"
+ },
+ {
+  "year": 1181,
+  "when": "Aug 6",
+  "title": "Supernova of 1181",
+  "rank": 4,
+  "image": "1181-kikki",
+  "w": 163,
+  "h": 900,
+  "box": [
+   [
+    0.62,
+    0.855,
+    0.37,
+    0.135
+   ],
+   [
+    0.05,
+    0.0,
+    0.4,
+    0.485
+   ]
+  ],
+  "who": "Yoshida Tsunefusa",
+  "work": "Kikki (diary), Yowa 1, 8th month, 16th day",
+  "short": "Diary of Yoshida Tsunefusa, 1181",
+  "lang": "ja",
+  "how": "An official of the court in Kyoto, who took part in the offerings that day and copied the emperor's prayer into his diary.",
+  "text": "者、神明乃所看奈利、必施冥助弖兼却厄難希太萬邊、==爰客星見丑方弖、于今猶未消須==、加之彼蒼乃變相重佐奈利、司…",
+  "en": "… is what the gods look upon. Give your unseen help without fail, and drive misfortune away. ==Now a guest star has been seen in the direction of the ox [north-northeast], and even now it has not faded==. Besides this, the changes in the blue sky come one upon another …",
+  "print": "Printed in Tokyo in 1935 (Shiryo taisei 22, p. 230). National Diet Library, which marks the scan as public domain.",
+  "url": "https://dl.ndl.go.jp/pid/1236604/1/129",
+  "note": "The prayer is dated to the 16th day of the 8th month [26 September 1181]. It went out with the offerings for a good harvest, to Ise and to other shrines.",
+  "gap": 0,
+  "at": "Kyoto"
+ },
+ {
+  "year": 1181,
+  "when": "Aug 6",
+  "title": "Supernova of 1181",
+  "rank": 5,
   "image": "1181-songshi",
   "w": 123,
   "h": 900,
@@ -429,6 +664,620 @@
   "when": "Nov 8",
   "title": "Supernova of 1572",
   "rank": 3,
+  "image": "1572-mingshilu",
+  "w": 122,
+  "h": 900,
+  "box": [
+   [
+    0.57,
+    0.298,
+    0.4,
+    0.36
+   ],
+   [
+    0.08,
+    0.553,
+    0.42,
+    0.24
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Shenzong shilu, chapter 6",
+  "short": "Ming court annals, Nov 1572",
+  "lang": "zh",
+  "how": "The annals of the Wanli reign, compiled from the papers of the court and finished in 1630.",
+  "text": "十月初三丙辰夜，==客星見東北方，如彈丸==，出閣道旁，壁宿度，漸微芒有光，歷十九日壬申夜，其星==赤黃色，大如盞==，光芒四出，占……",
+  "en": "In the tenth month, on the night of the 3rd day, bingchen [8 November 1572], ==a guest star appeared in the northeast, like a pellet==. It came out beside Gedao [in Cassiopeia], in the degrees of the lodge Bi, and gradually shone with faint rays. By the night of the 19th day, renshen [24 November], the star was ==reddish-yellow and as large as a cup==, and its rays went out on all sides. The omen...",
+  "note": "The same entry says that the light began to fade in the second month of the 1st year of Wanli (March 1573), and that the star vanished only in the fourth month of the 2nd year (from late April to May 1574).",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0195-367368/page/n116",
+  "gap": 58,
+  "at": "Beijing"
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 4,
+  "image": "1572-mingshilu-day",
+  "w": 139,
+  "h": 900,
+  "box": [
+   [
+    0.6,
+    0.215,
+    0.3,
+    0.2
+   ],
+   [
+    0.6,
+    0.5,
+    0.3,
+    0.17
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Shenzong shilu, chapter 6",
+  "short": "Ming annals, seen by day",
+  "lang": "zh",
+  "how": "The next lines of the same entry in the court annals.",
+  "text": "曰：是為孛星。==日未入時見==，占曰：==亦為晝見==。是時上于宮中見之，儆懼，夜露禱于丹陛。輔臣張居正等言：君臣一體，請行內外……",
+  "en": "...said: \"This is a bushy star.\" ==It was seen before the sun had set==, and the omen said: \"==This too is an appearance by day.==\" At that time the emperor saw it from within the palace. He was alarmed and afraid, and at night he prayed under the open sky on the vermilion steps. The chief minister Zhang Juzheng and others said: \"Ruler and ministers are one body; we ask that within and without [the court]...\"",
+  "note": "The emperor, Wanli, was a boy who had come to the throne in the summer of 1572.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0195-367368/page/n117",
+  "gap": 58,
+  "at": "Beijing"
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 5,
+  "image": "1572-maurolico",
+  "w": 1000,
+  "h": 386,
+  "box": [
+   [
+    0.666,
+    0.089,
+    0.323,
+    0.065
+   ],
+   [
+    0.734,
+    0.686,
+    0.255,
+    0.066
+   ],
+   [
+    0.13,
+    0.761,
+    0.222,
+    0.065
+   ]
+  ],
+  "who": "Francesco Maurolico, abbot at Messina",
+  "work": "Super nova stella considerationes, as printed by Christoph Clavius, In Sphaeram Ioannis de Sacro Bosco commentarius, p. 194",
+  "short": "Maurolico, 6 Nov 1572",
+  "lang": "la",
+  "how": "An eyewitness, who dated the text 6 November 1572. This is the oldest surviving print of any part of it, in a book by a mathematician who had been sent the text from Sicily.",
+  "text": "Maurolycus autem de eadem stella ita scripsit eodem anno 1572. [Hoc anno signum insolitum, & mirabilius Cometis apparuit, ==stella scilicet insignis, & eximii splendoris==, in loco, ubi nulla stella notabatur. Nec mihi Cometa ex iis, qui in aere generantur, esse videtur: altior enim apparet, & de numero inerrantium. Fortasse sicut fulgere incepit, ita desinet; praesertim cum quidam Philosophi, quibus Cardanus assentitur, opinentur Cometas, ac novas stellas etiam in caelo, ex aggregatione splendoris a planetis, astrisque reliquis fieri posse. Utcunque sit, nequeo satis admirari huius stellae novam nostri temporis fulsionem. Certum enim est, non esse aliquam de numero stellarum primae magnitudinis, quae in Ptolemaicis, & Alphonsinis numeris notatae sunt, & quae ab orbe condito lucent, & quindecim sunt; quas ==haec stella nova ita splendore superat==, ut deinceps secundae magnitudinis appellandae sint, modo haec perduret. Hanc ego stellam in hoc Messanae Horizonte observans in Meridiano extantem, circa tertiam noctis horam, reperi altitudinem eius esse graduum 62.",
+  "en": "Maurolico wrote thus about the same star in the same year, 1572: \"This year a sign has appeared that is unusual and more wonderful than comets, namely ==a remarkable star of extraordinary splendor==, in a place where no star was recorded. Nor does it seem to me to be a comet of the kind that are generated in the air: for it appears higher, and one of the fixed stars. Perhaps it will cease as it began to shine; especially since some philosophers, with whom Cardano agrees, think that comets and new stars can also be made in the heavens, from the gathered light of the planets and the other stars. However that may be, I cannot wonder enough at the new blaze of this star in our time. For it is certain that it is not one of the stars of the first magnitude that are recorded in the numbers of Ptolemy and of the Alfonsine Tables, which have shone since the world was founded and are fifteen; ==this new star so surpasses them in splendor== that from now on they should be called stars of the second magnitude, if only it lasts. Observing this star on the horizon of Messina here, when it stood on the meridian about the third hour of the night, I found its altitude to be 62 degrees.\"",
+  "note": "The date is not in this extract. It stands at the end of the whole text, which survives in a manuscript copy at Naples: \"Maurolico, abbot at Messina, wrote this in haste, subject to the better judgment of the wise, 6 November 1572\". The date is in the old calendar; it is 16 November in ours.",
+  "print": "Clavius's commentary, third edition, Rome, 1585.",
+  "url": "https://archive.org/details/bub_gb_2BgA_A5UrNAC/page/n231",
+  "gap": 0,
+  "at": "Messina"
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 6,
+  "image": "1572-schuler",
+  "w": 1000,
+  "h": 177,
+  "who": "Wolfgang Schuler",
+  "work": "answer at a degree ceremony at Wittenberg, in Tycho Brahe, Progymnasmata, p. 621",
+  "short": "Wolfgang Schuler, 1573",
+  "gap": 0,
+  "at": "Wittenberg",
+  "box": [
+   [
+    0.605,
+    0.13,
+    0.375,
+    0.24
+   ],
+   [
+    0.005,
+    0.15,
+    0.45,
+    0.27
+   ]
+  ],
+  "how": "An eyewitness, professor of mathematics at Wittenberg, who gave this answer on 5 March 1573.",
+  "print": "Tycho Brahe, Astronomiae instauratae progymnasmata, issue of 1610 (first issued in 1602). University of Seville. A reader has written after Schuler's name in the title that he is \"of damned memory\", probably because he was a Protestant.",
+  "url": "https://archive.org/details/A021051/page/n670",
+  "lang": "la",
+  "text": "De Observationibus nostris primo dicam: Postquam ==inter sextam horam matutinam sexti diei Novembris, praeteriti anni 1572.== primùm conspectus esset à nobis Cometa, non procul à Cassiopeae Asterismo, statim conati fuimus, Astronomicis Instrumentis instructi, huius Declinationem, Distantiam ab Aequatoris Polo, Ascensionem rectam, Locum Apparentem in Ecliptica, Latitudinem, Parallaxin, & reliqua cognitione necessaria",
+  "en": "I shall speak first of our observations. After the comet was first seen by us ==at the sixth hour of the morning of the sixth day of November of the past year, 1572==, not far from the constellation of Cassiopeia, we tried at once, equipped with astronomical instruments, to [find out] its declination, its distance from the pole of the equator, its right ascension, its apparent place on the ecliptic, its latitude, its parallax and the other things that need to be known.",
+  "note": "Dates are in the old calendar; 6 November is 16 November in ours. Schuler does not compare the brightness of the star with anything here."
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 7,
+  "image": "1572-lindauer",
+  "w": 1000,
+  "h": 299,
+  "box": [
+   [
+    0.672,
+    0.595,
+    0.3,
+    0.105
+   ],
+   [
+    0.025,
+    0.73,
+    0.445,
+    0.105
+   ]
+  ],
+  "who": "Bernhard Lindauer, pastor of Winterthur",
+  "work": "Annals of the town of Winterthur, in Theodor Frey, Ueber die Veränderungen im Lichte der Sterne, p. 88",
+  "short": "Lindauer, 7 Nov 1572",
+  "lang": "de",
+  "how": "The annals of a pastor who served at Winterthur in that year. We could read the sentence only in this quotation of 1868. Frey copied it from a letter by the astronomer Rudolf Wolf, who had found it as an extract in a manuscript chronicle of the town.",
+  "text": "Nach der bisher gewöhnlichen Annahme wurde dieser Stern zuerst am 8. November 1572 von Maurolycus gesehen; aus einer handschriftlichen Chronik der Stadt Winterthur geht jedoch hervor, dass der Stern bereits einen Tag früher sichtbar gewesen sei, indem es daselbst heisst: „A. 1572 den 7. Nov. ist am himmel ==ein neuwer grosser heiterer stern gesehen worden== zu Winterthur, gleich ob dem haubt Cassiopeae“.",
+  "en": "According to the usual view until now, this star was first seen on 8 November 1572, by Maurolico; but a manuscript chronicle of the town of Winterthur shows that the star was already visible one day earlier, for it says there: \"In the year 1572, on 7 November, ==a new, large, bright star was seen== in the sky at Winterthur, just above the head of Cassiopeia.\"",
+  "note": "The date of 8 November for Maurolico is a mistake of older books: the manuscript of Maurolico's text is dated 6 November. The dates are in the old calendar; 7 November is 17 November in ours.",
+  "print": "Verhandlungen des naturforschenden Vereines in Brünn, volume 6, 1868. Scan by the Biodiversity Heritage Library.",
+  "url": "https://www.zobodat.at/pdf/Verh-naturf-Ver-Bruenn_06_0087-0135.pdf#page=2",
+  "gap": 0,
+  "at": "Winterthur"
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 8,
+  "image": "1572-munoz-absent",
+  "w": 1000,
+  "h": 248,
+  "who": "Jerónimo Muñoz",
+  "work": "Libro del nuevo cometa, leaf 7",
+  "short": "Jerónimo Muñoz: not there on 2 November",
+  "gap": 0,
+  "at": "Ontinyent, near Valencia",
+  "box": [
+   [
+    0.4,
+    0.08,
+    0.575,
+    0.17
+   ],
+   [
+    0.085,
+    0.3,
+    0.59,
+    0.18
+   ],
+   [
+    0.26,
+    0.76,
+    0.21,
+    0.2
+   ]
+  ],
+  "how": "Muñoz, professor of mathematics and Hebrew at Valencia, tells what he himself did that evening.",
+  "print": "First edition, Valencia, 1573. University of Salamanca.",
+  "url": "https://gredos.usal.es/handle/10366/83106",
+  "whole": "See the whole book (page 10 of the scan)",
+  "lang": "es",
+  "text": "Soy cierto que el ==segundo dia de Noviembre. 1572. no havia este Cometa en el cielo==: porque de proposito mas de hora y media despues de las seys de la tarde, enseñe en ==Hontiñente== a muchas personas publica[mente]",
+  "en": "I am certain that ==on the second day of November 1572 this comet was not in the sky==, because on purpose, more than an hour and a half after six in the evening, I taught many people publicly at ==Ontinyent== [to know the stars].",
+  "note": "Muñoz calls the new star a comet throughout. The sentence goes on overleaf: there were shepherds there who were well practiced in the stars, and on the 18th they told Muñoz that a new star was appearing in the morning."
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 9,
+  "image": "1572-munoz-first",
+  "w": 1000,
+  "h": 407,
+  "who": "Jerónimo Muñoz",
+  "work": "Libro del nuevo cometa, leaf 7 verso",
+  "short": "Jerónimo Muñoz: seen from 11 or 12 November",
+  "gap": 0,
+  "at": "Torrent, near Valencia",
+  "box": [
+   [
+    0.35,
+    0.295,
+    0.62,
+    0.115
+   ],
+   [
+    0.01,
+    0.43,
+    0.155,
+    0.12
+   ],
+   [
+    0.01,
+    0.565,
+    0.5,
+    0.12
+   ],
+   [
+    0.195,
+    0.715,
+    0.555,
+    0.12
+   ]
+  ],
+  "how": "Muñoz questioned the people who had seen the star first. The comparison with the planets seems to be his own.",
+  "print": "First edition, Valencia, 1573. University of Salamanca.",
+  "url": "https://gredos.usal.es/handle/10366/83106",
+  "whole": "See the whole book (page 11 of the scan)",
+  "lang": "es",
+  "text": "11. dias. 22. horas de Noviembre. Examine esto por relaciones de calcineros, y pastores que estan sobre Torrente, y averigue, que ==a. 11. o a. 12. de Noviembre. la començaron a ver==. La magnitud aparente del parecia entonces ==algo mayor que la de Iupiter==, que distava del Cometa 59. gra. y ==casi ygualava con la del luzero==, que por la mañana aparecia. El color del era mezclado casi del",
+  "en": "[It seemed to me that this comet began to form on] 11 November at 22 hours. I tested this by the reports of lime burners and shepherds who live above Torrent, and found out that ==on 11 or 12 November they began to see it==. Its apparent size then seemed ==somewhat larger than that of Jupiter==, which was 59 degrees from the comet, and ==almost equaled that of the morning star==, which appeared in the mornings. Its color was a mixture, almost of...",
+  "note": "A few lines earlier Muñoz says that he himself saw it on 2 December, when he looked at the sky on purpose: near Cassiopeia, \"a star like the morning star\"."
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 10,
+  "image": "1572-munoz-january",
+  "w": 1000,
+  "h": 226,
+  "who": "Jerónimo Muñoz",
+  "work": "Libro del nuevo cometa, leaf 13",
+  "short": "Jerónimo Muñoz, 7 January 1573",
+  "gap": 0,
+  "at": "Valencia",
+  "box": [
+   [
+    0.895,
+    0.29,
+    0.085,
+    0.18
+   ],
+   [
+    0.02,
+    0.53,
+    0.955,
+    0.19
+   ],
+   [
+    0.02,
+    0.78,
+    0.095,
+    0.19
+   ]
+  ],
+  "how": "An eyewitness, writing while the star was fading.",
+  "print": "First edition, Valencia, 1573. University of Salamanca.",
+  "url": "https://gredos.usal.es/handle/10366/83106",
+  "whole": "See the whole book (page 16 of the scan)",
+  "lang": "es",
+  "text": "es Cometa, y no estrella fixa. Y mas por que quando començo a parecer, parecia mayor que Iupiter, ==y agora a. 7. de Enero de. 1573. ya parece ser menor que Iupiter==, lo qual, o puede acontecer por que se ha subido",
+  "en": "[it] is a comet and not a fixed star. And the more so because, when it began to appear, it seemed larger than Jupiter, ==and now, on 7 January 1573, it already seems to be smaller than Jupiter==. This may happen because it has risen...",
+  "note": "At the start of the same chapter Muñoz calls the star larger than Sirius, so it stood between Sirius and Jupiter. He does not name his place for this day; he taught at Valencia and measured the star's height there."
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 11,
+  "image": "1572-peucer",
+  "w": 1000,
+  "h": 377,
+  "who": "Caspar Peucer",
+  "work": "letter to Landgrave Wilhelm IV of Hesse, in Tycho Brahe, Progymnasmata, p. 605",
+  "short": "Caspar Peucer, 1572",
+  "gap": 0,
+  "at": "Wittenberg",
+  "box": [
+   [
+    0.52,
+    0.1,
+    0.465,
+    0.08
+   ],
+   [
+    0.01,
+    0.19,
+    0.375,
+    0.08
+   ],
+   [
+    0.655,
+    0.81,
+    0.33,
+    0.08
+   ],
+   [
+    0.015,
+    0.9,
+    0.135,
+    0.08
+   ]
+  ],
+  "how": "An eyewitness, professor at Wittenberg, in a letter that wishes the landgrave good health for the coming year, so from late December.",
+  "print": "Tycho Brahe, Astronomiae instauratae progymnasmata, issue of 1610 (first issued in 1602). National Central Library of Rome.",
+  "url": "https://archive.org/details/bub_gb_CVOItHLenPEC/page/n694",
+  "lang": "la",
+  "text": "...specie, splendore, magnitudine, conspectum esse, planè dubium non est. Figura Stellas refert; fulgore, puritate luminis & magnitudine, ==utrasque tam Fixas quàm Errantes hactenus superavit omnes, excepta Venere==. Haesit immobile in uno caeli loco instar inerrantium, quas scintillatu etiam ac tremore luminis expressit, cùm Planetae non scintillent. In situ verò motuque (quem alium habuisse nullum deprehendimus, quàm à mundi conversione) mutationem nullam fecit, inde usque ab initio. Sed corpore attenuari, lumine minui, & radiatu colorem ex lucido fulgidoque, quo aemulabatur Venerem Iovemque, ita ut hunc vinceret, ab illa superaretur, alterare. Colorem ergo talem manifestè nuper adeo in ruborem flammeum, Martis aemulum (cui nunc quàm Iovi longè similius est) mutare cepit inde usque à die 14. Decembris. ==Nobis visum est primùm die 16. Novembris==. Nonnulli à se animadversum & observatum scribunt octiduò ante, hoc est 8.",
+  "en": "[There is no doubt at all that never in any age was such a star, of such] a look, splendor and size, seen [in this place]. In shape it resembles the stars. In brilliance, purity of light and size ==it has until now surpassed all, both the fixed stars and the wandering ones, except Venus==. It stayed unmoved in one place of the sky like the fixed stars, which it also matched in its twinkling and the trembling of its light, while the planets do not twinkle. In its place and motion (we found that it had no other than from the turning of the world) it has made no change from the beginning. But it began to shrink in body, to lessen in light, and to change the color of its rays from the bright and gleaming one with which it rivaled Venus and Jupiter, so that it beat the latter and was surpassed by the former. Quite lately, from 14 December, it clearly began to change this color into a flaming red that rivals Mars, which it now resembles far more than Jupiter. ==It was first seen by us on 16 November==. Some write that they noticed and observed it eight days before, that is on the 8th [of November].",
+  "note": "Dates are in the old calendar; 16 November is 26 November in ours."
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 12,
+  "image": "1572-praetorius",
+  "w": 1000,
+  "h": 164,
+  "who": "Johannes Praetorius",
+  "work": "De cometis qui antea visi sunt, leaf B3 verso",
+  "short": "Johannes Praetorius, 1578",
+  "gap": 6,
+  "at": "Wittenberg",
+  "box": [
+   [
+    0.1,
+    0.22,
+    0.885,
+    0.21
+   ],
+   [
+    0.01,
+    0.44,
+    0.055,
+    0.2
+   ]
+  ],
+  "how": "An eyewitness, who taught mathematics at Wittenberg in 1572 and wrote this after the comet of 1577.",
+  "print": "First edition, Nuremberg, 1578. National Central Library of Rome.",
+  "url": "https://archive.org/details/bub_gb_1KrLtzKy6aYC/page/n13",
+  "lang": "la",
+  "text": "Color lucidus, scintillatione prioribus diebus fixas stellas aemulabatur. ==Ipso Iove maius & lucidius, sed Veneri magnitudine facile cessit==. Et cum duos menses vel circiter apparuisset, rubicundius fieri coepit, ut etiam Martis ardorem vinceret. Sed postea pallidius iterum",
+  "en": "Its color was bright, and in its twinkling it rivaled the fixed stars in the first days. ==It was larger and brighter than Jupiter itself, but easily yielded to Venus in size==. And when it had been visible for two months or so, it began to grow redder, so that it even beat the fire of Mars. But afterwards it [became] paler again.",
+  "note": "Lower on the same page Praetorius says that some saw it sooner, but he saw it at Wittenberg on 16 November (old calendar), and that it lasted 14 months."
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 13,
+  "image": "1572-maestlin",
+  "w": 1000,
+  "h": 298,
+  "who": "Michael Maestlin",
+  "work": "Demonstratio astronomica loci stellae novae, in Tycho Brahe, Progymnasmata, p. 544",
+  "short": "Michael Maestlin, 1573",
+  "gap": 0,
+  "at": "Tübingen",
+  "box": [
+   [
+    0.185,
+    0.35,
+    0.625,
+    0.1
+   ],
+   [
+    0.395,
+    0.455,
+    0.365,
+    0.1
+   ]
+  ],
+  "how": "An eyewitness, who finished this essay in March 1573.",
+  "print": "Tycho Brahe, Astronomiae instauratae progymnasmata, issue of 1610 (first issued in 1602). It reprints the whole essay, which first appeared at Tübingen in 1573. National Central Library of Rome.",
+  "url": "https://archive.org/details/bub_gb_CVOItHLenPEC/page/n629",
+  "lang": "la",
+  "text": "Anno superiori 1572, prima Mense Novembris hebdomada, Nova quaedam Stella in sedili Cassiopeae, marginem Galaxiae attingens, apparere caepit, quae splendoris claritate, & magnitudine inusitata & admiranda ad apparentiam non modò Syrium, Fixarum Stellam maximam, ==verùm etiam Iovem & fermè Venerem vincere visa est==. Coelo enim sereno, mediocri visus acumine valenti, ==quavis Hora Diei conspici potuit==. Splendore fulgebat corusco, colore lucebat albicante, Iovi & Veneri haud dissimili, quem tamen Mense Decembri in flammeum seu croceum, mox in sanguineum, post in alium atque alium, demùm circa finem Februarij in pristinum, non parùm apparente quoque magnitudine diminuta, convertere animadversa est.",
+  "en": "Last year, 1572, in the first week of November, a new star began to appear in the chair of Cassiopeia, touching the edge of the Milky Way. In the clearness of its splendor and in its unusual and wonderful size it seemed to the eye to beat not only Sirius, the greatest of the fixed stars, ==but also Jupiter and almost Venus==. For when the sky was clear, a person of moderately sharp sight ==could see it at any hour of the day==. It shone with a flashing splendor and a whitish color, not unlike Jupiter and Venus. But in the month of December it was noticed to turn this into a flaming or saffron color, soon into blood red, then into one after another, and at last, about the end of February, back into the first, when its apparent size too had shrunk not a little.",
+  "note": "Maestlin does not say where he watched or when he made this comparison. He was then a graduate at the seminary in Tübingen. Tycho puts him at Backnang, where he became a pastor only in 1576."
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 14,
+  "image": "1572-gemma-growth",
+  "w": 1000,
+  "h": 505,
+  "who": "Cornelius Gemma",
+  "work": "De naturae divinis characterismis 2, p. 123",
+  "short": "Cornelius Gemma, 1575",
+  "gap": 3,
+  "at": "Louvain",
+  "box": [
+   [
+    0.53,
+    0.09,
+    0.29,
+    0.085
+   ],
+   [
+    0.01,
+    0.18,
+    0.34,
+    0.09
+   ],
+   [
+    0.2,
+    0.81,
+    0.63,
+    0.09
+   ],
+   [
+    0.025,
+    0.905,
+    0.29,
+    0.085
+   ]
+  ],
+  "how": "An eyewitness, professor of medicine at Louvain, writing about two years later.",
+  "print": "First edition, Antwerp, 1575. Getty Research Institute.",
+  "url": "https://archive.org/details/gri_c00033125010714448/page/n366",
+  "lang": "la",
+  "text": "Scito illud certissimum, à primo tempore quo nobis videre contigit hoc astrum novum, erat ==magnitudo illius eadem cum arcturi sydere==, etiam colore & specie planè conveniens, nisi quòd propius paulò ad lumen Veneris accedere videretur, colore quasi subruffo elanguescente in fulvum quempiam, sed ex argenteo temperatum. Aiebant prius visam multo minorem. Etsi tum dubitaverim num idem ob causas alias accidisset: verùm postea sensim animadverti magnum illius luminis incrementum usque ad natalem Domini 1572. ==quo tempore nihil differebat magnitudine à Iovis stella, aut syrio==; ipsum penè luciferum superabat.",
+  "en": "Know this as most certain: from the first time when we happened to see this new star, ==its size was the same as that of the star Arcturus==. It agreed fully in color and look too, except that it seemed to come a little closer to the light of Venus, with a somewhat reddish color that faded into a kind of tawny, but tempered with silver. People said that it had been seen much smaller before. I doubted then whether this had come about from other causes, but afterwards I noticed, little by little, a great increase of its light up to Christmas 1572, ==at which time it did not differ in size from the star of Jupiter, or from Sirius==; it almost surpassed the morning star itself.",
+  "note": "Ten pages earlier Gemma says that he had long heard talk of the star and thought that people had been deceived by Jupiter, until passers-by showed it to him. His first measurement was on 26 November (old calendar). Other observers found that the star was brightest in November and fading by Christmas."
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 15,
+  "image": "1572-gemma-first",
+  "w": 1000,
+  "h": 324,
+  "who": "Cornelius Gemma",
+  "work": "Stellae peregrinae iam primum exortae phaenomenon, in Hagecius, Dialexis, p. 137",
+  "short": "Cornelius Gemma, 1573",
+  "gap": 0,
+  "at": "Louvain",
+  "box": [
+   [
+    0.525,
+    0,
+    0.2,
+    0.14
+   ],
+   [
+    0.505,
+    0.43,
+    0.47,
+    0.145
+   ],
+   [
+    0.31,
+    0.58,
+    0.3,
+    0.13
+   ]
+  ],
+  "how": "Gemma lived through the event, but the date of 9 November came from others, as he explained in a later book.",
+  "print": "Gemma's pamphlet, printed at Louvain in 1573, as reprinted in Thaddaeus Hagecius's Dialexis, Frankfurt, 1574. Bavarian State Library, Munich.",
+  "url": "https://www.digitale-sammlungen.de/en/view/bsb00024647?page=142",
+  "lang": "la",
+  "text": "Novus hic ==phosphorus== (liceat verò sic propter apparentem similitudinem appellare) coepit fulgere primùm anno hoc à Christo nato ==1572. nona Novembris, die Dominico vesperi==, cùm tamen observantibus proximum coeli locum die octavo, etiam sereno aethere non apparuerit.",
+  "en": "This new ==Phosphorus== [the morning star, Venus], if I may call it so because of its apparent likeness, first began to shine in this year ==1572 after the birth of Christ, on the ninth of November, a Sunday, in the evening==, although it had not appeared on the eighth to those who observed the nearest place in the sky, even though the air was clear.",
+  "note": "In 1575 Gemma wrote that the ninth was the date given by those who claimed to have been the first to observe the star. Dates are in the old calendar; 9 November is 19 November in ours."
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 16,
+  "image": "1572-apian",
+  "w": 1000,
+  "h": 177,
+  "who": "Philipp Apian",
+  "work": "letter to Landgrave Wilhelm IV of Hesse, in Tycho Brahe, Progymnasmata, p. 644",
+  "short": "Philipp Apian, 1572",
+  "gap": 0,
+  "at": "Tübingen",
+  "box": [
+   [
+    0.85,
+    0.61,
+    0.13,
+    0.16
+   ],
+   [
+    0.01,
+    0.79,
+    0.825,
+    0.165
+   ]
+  ],
+  "how": "An eyewitness, professor of mathematics at Tübingen. The letter was written about six weeks after he first saw the star, so in the second half of December.",
+  "print": "Tycho Brahe, Astronomiae instauratae progymnasmata, issue of 1610 (first issued in 1602). It gives the letter in Tycho's Latin translation from the German. National Central Library of Rome.",
+  "url": "https://archive.org/details/bub_gb_CVOItHLenPEC/page/n740",
+  "lang": "la",
+  "text": "In Asterismo siquidem Imaginis Cassiopeae (iuxta quam ea ipsa Stella hactenus apparuit) maiores Stellae à veteribus Astronomis notatae & hucusque visae, tertiae duntaxat magnitudinis existunt: Nova autem haec, non solùm maximas Stellas, quas primae magnitudinis appellamus, in quarum numero sunt Canis Syrius, & aliae Fixae, ==sed etiam ♃ quantitate sua ferme excedit, vel ad minimùm eidem aequalis esse conspicitur==.",
+  "en": "In the constellation of the figure of Cassiopeia (next to which this star has appeared until now) the larger stars recorded by the old astronomers, and seen to this day, are only of the third magnitude. But this new one exceeds in its size not only the largest stars, which we call of the first magnitude, among them the Dog Star Sirius and other fixed stars, ==but almost Jupiter too, or at the least it is seen to be equal to it==.",
+  "note": "On the same page Apian says that he first noticed the star about 10 November (old calendar), but did not then attend to it as he should have, and that illness kept him from observing it for four weeks. Tycho says that Apian lived at Tübingen at the time."
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 17,
+  "image": "1572-busch",
+  "w": 1000,
+  "h": 387,
+  "box": [
+   [
+    0.649,
+    0.055,
+    0.316,
+    0.131
+   ],
+   [
+    0.603,
+    0.733,
+    0.365,
+    0.119
+   ],
+   [
+    0.024,
+    0.852,
+    0.334,
+    0.119
+   ]
+  ],
+  "who": "Georg Busch, painter at Erfurt",
+  "work": "Die andere Beschreibung von dem Cometen",
+  "short": "Georg Busch, 1573",
+  "lang": "de",
+  "how": "An eyewitness, in his second tract on the star, printed in the year after it appeared.",
+  "text": "Erstlichen habe ich diesen newen Cometen in augenschein bekommen / in dem vergangenen 72. Jar / ==an dem 17. tage des== Wintermonats / zu nacht / umb 8. uhr / da sich als denn dieser Comet / mit dem kleinen Sternlein / welcher der vierden grösse / in mitten des Stuls der Cassiopeia / zugleich coniungirt / das ich nehrlich das kleine Sternlein uber dem Cometen kunde im Gesichte vermercken / zur selbigen zeit war der Comet allbereit gewaltig gros / das er in unserm gesichte ==den Jouem in der grösse gewaltig ubertroffen==",
+  "en": "I first caught sight of this new comet in the past year of [15]72, ==on the 17th day== of the winter month [November], at night, about 8 o'clock, when this comet was in conjunction with the little star of the fourth magnitude in the middle of the chair of Cassiopeia, so that I could barely make out the little star above the comet. At that same time the comet was already mightily large, so that to our sight it ==mightily surpassed Jupiter in size==.",
+  "note": "Busch took the star for a comet without a tail. In his first tract, dated at Erfurt on 4 December 1572, he wrote that it surpassed all the other stars and the five planets in size and brightness. The date is in the old calendar; 17 November is 27 November in ours.",
+  "print": "The edition of 1573. Bavarian State Library, public domain.",
+  "url": "https://www.digitale-sammlungen.de/en/view/bsb00024590?page=33",
+  "gap": 1,
+  "at": "Erfurt"
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 18,
+  "who": "Jean Gosselin, keeper of the king's library",
+  "work": "Historia imaginum caelestium",
+  "short": "Gosselin, 1577",
+  "lang": "la",
+  "how": "An eyewitness, in print about three years after the star vanished. Gosselin had already published a tract on it in 1572, whose title says that it began to appear \"to us at Paris\" in November. We have not read the book itself: the words are here as Amelia Sparavigna quotes them.",
+  "text": "Nostris autem temporibus, ==stellam novam vidimus maiorem stellis primae magnitudinis==, & coelo Lune altiorem: quae perpetuò stetit prope stellam quartae magnitudinis quae est in dorso & in cingulo Cassiopeae. [...] Illam verò novam stellam observavimus, à die ==decimosexto Novembris== anni millesimi quingentesimi septuagesimisecundi: usque in diem ==decimumoctavum Februarij==, anni [...] septuagesimi quarti: quo die, Henricus Rex Poloniae, Cracoviam ingressus est.",
+  "en": "But in our own times ==we saw a new star, larger than the stars of the first magnitude==, and higher than the heaven of the Moon. It stood all the time near the star of the fourth magnitude that is in the back and in the girdle of Cassiopeia. [...] We observed that new star from ==the 16th day of November== of the year 1572 until ==the 18th day of February== of the year [15]74, the day on which Henri, king of Poland, entered Cracow.",
+  "note": "The next sentence says that the new star was not seen after that day. The dates are in the old calendar; they are 26 November 1572 and 28 February 1574 in ours.",
+  "print": "We read it in the quotation by Sparavigna (2017), from the edition of Paris, 1577.",
+  "url": "https://arxiv.org/abs/1712.04532",
+  "whole": "See the quotation in Sparavigna (2017)",
+  "held": "We could not get a picture of this page. The book of 1577 is on Google Books (https://books.google.com/books?id=eWlnAAAAcAAJ), and the French national library holds a copy; a picture of the page about the new star would be free to show here.",
+  "gap": 5,
+  "at": "Paris"
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 19,
   "image": "1572-qumi",
   "w": 1000,
   "h": 422,
@@ -463,7 +1312,44 @@
   "year": 1572,
   "when": "Nov 8",
   "title": "Supernova of 1572",
-  "rank": 4,
+  "rank": 20,
+  "who": "Al-Jannabi (Mustafa ibn Hasan)",
+  "work": "al-Aylam al-zakhir, events of AH 980",
+  "short": "Al-Jannabi, Ottoman Empire, before 1591",
+  "lang": "ar",
+  "how": "Written by an Ottoman historian who probably lived in Istanbul when the star was seen.",
+  "text": "وفي جمادى الآخرة من هذه السنة ==ظهر في الطرف الشمالي قريب نقطة الشمال كوكب كبير وضا== له اشراق عظيم ذو هامة يدور كالرحى ولا يغيب عن الاعين ابدا ==وهو يضاهي الزهرة في الجرم والانارة==",
+  "en": "In Jumada II of this year [9 October to about 7 November 1572] ==there appeared on the north side, near the north point, a large bright star== of great brilliance, with a head (?), turning like a millstone and never vanishing from sight. ==It resembled Venus in size and light.==",
+  "note": "The words “with a head” are unclear to us.",
+  "print": "We read it in photographs of a manuscript in the Köprülü Library in Istanbul (Fazıl Ahmed Paşa 1032), image 401.",
+  "url": "https://archive.org/details/M-00080",
+  "held": "An image of this page is available at the link below, but its copyright status is uncertain, so we do not show it. The manuscript itself was copied while the author lived.",
+  "gap": 15,
+  "at": "Istanbul"
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 21,
+  "who": "Wang Shizhen",
+  "work": "Yanzhou sibu gao, chapter 116",
+  "short": "Wang Shizhen, about 1573",
+  "lang": "zh",
+  "how": "A model answer written for a provincial examination, probably in the year after the star appeared.",
+  "text": "客歳象異特小小耳，既非五星之精所化，==不過周伯、王蓬之屬，而其在閣道上下者==，占不過兵革冦竊、伏姦在側耳",
+  "en": "Last year's strange sign was a very small matter. It was not formed from the essence of the five planets, ==but was only one of the kind of Zhou Bo or Wang Peng; and as it stood about Gedao [in Cassiopeia]==, the omen means no more than war, robbers and hidden traitors close at hand.",
+  "print": "We read it in the transcription on Chinese Wikisource, which follows a manuscript copy of the 18th century.",
+  "url": "https://zh.wikisource.org/wiki/%E5%BC%87%E5%B7%9E%E5%9B%9B%E9%83%A8%E7%A8%BF_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7116",
+  "held": "We have not looked for a free picture of this page. The transcription is at the link below.",
+  "gap": 1,
+  "at": "China"
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 22,
   "image": "1572-chimalpahin",
   "w": 1000,
   "h": 376,
@@ -492,7 +1378,7 @@
   "year": 1572,
   "when": "Nov 8",
   "title": "Supernova of 1572",
-  "rank": 5,
+  "rank": 23,
   "image": "1572-mingshi",
   "w": 118,
   "h": 900,
@@ -521,7 +1407,7 @@
   "year": 1572,
   "when": "Nov 8",
   "title": "Supernova of 1572",
-  "rank": 6,
+  "rank": 24,
   "image": "1572-tello",
   "w": 1000,
   "h": 91,
@@ -544,43 +1430,6 @@
   "url": "https://archive.org/details/librosegundodel00rojagoog/page/614",
   "gap": 80,
   "at": "Jalisco"
- },
- {
-  "year": 1572,
-  "when": "Nov 8",
-  "title": "Supernova of 1572",
-  "rank": 7,
-  "who": "Al-Jannabi (Mustafa ibn Hasan)",
-  "work": "al-Aylam al-zakhir, events of AH 980",
-  "short": "Al-Jannabi, Ottoman Empire, before 1591",
-  "lang": "ar",
-  "how": "Written by an Ottoman historian who probably lived in Istanbul when the star was seen.",
-  "text": "وفي جمادى الآخرة من هذه السنة ==ظهر في الطرف الشمالي قريب نقطة الشمال كوكب كبير وضا== له اشراق عظيم ذو هامة يدور كالرحى ولا يغيب عن الاعين ابدا ==وهو يضاهي الزهرة في الجرم والانارة==",
-  "en": "In Jumada II of this year [9 October to about 7 November 1572] ==there appeared on the north side, near the north point, a large bright star== of great brilliance, with a head (?), turning like a millstone and never vanishing from sight. ==It resembled Venus in size and light.==",
-  "note": "The words “with a head” are unclear to us.",
-  "print": "We read it in photographs of a manuscript in the Köprülü Library in Istanbul (Fazıl Ahmed Paşa 1032), image 401.",
-  "url": "https://archive.org/details/M-00080",
-  "held": "An image of this page is available at the link below, but its copyright status is uncertain, so we do not show it. The manuscript itself was copied while the author lived.",
-  "gap": 15,
-  "at": "Istanbul"
- },
- {
-  "year": 1572,
-  "when": "Nov 8",
-  "title": "Supernova of 1572",
-  "rank": 8,
-  "who": "Wang Shizhen",
-  "work": "Yanzhou sibu gao, chapter 116",
-  "short": "Wang Shizhen, about 1573",
-  "lang": "zh",
-  "how": "A model answer written for a provincial examination, probably in the year after the star appeared.",
-  "text": "客歳象異特小小耳，既非五星之精所化，==不過周伯、王蓬之屬，而其在閣道上下者==，占不過兵革冦竊、伏姦在側耳",
-  "en": "Last year's strange sign was a very small matter. It was not formed from the essence of the five planets, ==but was only one of the kind of Zhou Bo or Wang Peng; and as it stood about Gedao [in Cassiopeia]==, the omen means no more than war, robbers and hidden traitors close at hand.",
-  "print": "We read it in the transcription on Chinese Wikisource, which follows a manuscript copy of the 18th century.",
-  "url": "https://zh.wikisource.org/wiki/%E5%BC%87%E5%B7%9E%E5%9B%9B%E9%83%A8%E7%A8%BF_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7116",
-  "held": "We have not looked for a free picture of this page. The transcription is at the link below.",
-  "gap": 1,
-  "at": "China"
  },
  {
   "year": 1604,
@@ -617,6 +1466,446 @@
   "when": "Oct 10",
   "title": "Supernova of 1604",
   "rank": 2,
+  "image": "1604-kepler-not-seen",
+  "w": 1000,
+  "h": 332,
+  "box": [
+   [
+    0.06,
+    0.79,
+    0.92,
+    0.1
+   ],
+   [
+    0,
+    0.895,
+    0.52,
+    0.1
+   ]
+  ],
+  "who": "Johannes Kepler",
+  "work": "De stella nova in pede Serpentarii, p. 2",
+  "short": "Kepler: no star yet on 8 October",
+  "lang": "la",
+  "how": "Kepler reports what two of the people around him in Prague, and three astronomers elsewhere, wrote or told them.",
+  "text": "Idem fecissent Joannes Schuler amanuensis meus 27. Septem. vel 7. Octob. & Joannes Brunovvsky, minister Illustris D. Rodolphi Coraducij, Vicecancellarij Imperij, die 28. Sept. vel 8. Oct. cœlo vix dehiscente nubibus: Idem eodem die & Helisæus Rœslinus, medicus Haganôensis, in Alsatia: Et Dauid Fabricius in Ostfrisia: Idem Michael Mæstlinus Tubingæ, die festo Michaelis Archangeli, sive 29. Sept. Juliano stylo, 9. Octob. Gregoriano: ==Nec quisquam horum novi quidquam in confinio trium superiorum Planetarum hucusque vidisset.==",
+  "en": "[They looked at Mars and Jupiter as these drew together.] My assistant Johannes Schuler had done the same on 27 September or 7 October [in the old and the new calendar], and Johannes Brunowsky, a servant of the illustrious Rudolf Corraduz, vice-chancellor of the Empire, on 28 September or 8 October, when the sky barely opened between the clouds. On the same day Helisaeus Röslin, physician of Hagenau in Alsace, did so too, and David Fabricius in East Frisia; and Michael Maestlin at Tübingen on the feast of the Archangel Michael, 29 September in the Julian style, 9 October in the Gregorian. ==And none of them had seen anything new so far near the three upper planets.==",
+  "print": "First edition, Prague, 1606. Bavarian State Library, Munich.",
+  "url": "https://www.digitale-sammlungen.de/en/view/bsb10873675?page=18",
+  "gap": 0,
+  "at": "Prague",
+  "note": "The witnesses at Cosenza, Verona and Padua also write that they had looked at the planets on 8 October and had seen no other star there."
+ },
+ {
+  "year": 1604,
+  "when": "Oct 10",
+  "title": "Supernova of 1604",
+  "rank": 3,
+  "image": "1604-altobelli",
+  "w": 1000,
+  "h": 542,
+  "box": [
+   [
+    0.27,
+    0.43,
+    0.72,
+    0.055
+   ],
+   [
+    0.01,
+    0.503,
+    0.52,
+    0.055
+   ]
+  ],
+  "who": "Ilario Altobelli",
+  "work": "Letter to Galileo, 10 January 1605, in Le opere di Galileo Galilei 10, p. 136",
+  "short": "Ilario Altobelli, Verona, 1605",
+  "lang": "it",
+  "how": "An eyewitness, a Franciscan friar at Verona, who wrote three months after the first sight.",
+  "text": "La stella poi, quando fu veduta da me e da quelli ch’eran con me, alli 9 Ottobre, e non prima, ancor che fussimo pur intenti a rimirar quella parte del cielo più giorni prima, et massime la sera delli 8, e c’intervennero, per maggior giustificatione, queste parole: Com’è possibile che non si vedano altre stelle che quelle tre?, vedendosi ♃, ♄ et ♂ soli: et la sera delli 9 alla prima vista apparve con le tre la nuova, e disse quell’istesso: O là, che stell’è quella? hier sera non v’era già? ==Et era grande, al mio parere, quanto ♃, et di colore come un narancio mezzo giallo e mezzo verde==, o pur misto di giallo et verde. Dopo non la potei vedere, per turbarsi il tempo, sino la sera delli 15 Ottobre, et appareva assai più grande di ♃: anzi quella fu la maggior grandezza ch’io habbi osservato nella stella nuova, e credo che più tosto gli giorni seguenti sia decresciuta che altrimente; ma poco però in quei primi giorni potea andar mancando, havendo continuato d’osservarla per molti giorni seguenti sempre maggior di ♃.",
+  "en": "As for the star, it was seen by me and by those who were with me on 9 October, and not before, although we had been watching that part of the sky closely for several days, and above all on the evening of the 8th; and as further proof, these words were said then: \"How can it be that no stars are seen but those three?\", for only Jupiter, Saturn and Mars were seen. And on the evening of the 9th, at first sight, the new one appeared with the three, and the same man said: \"Oh, what star is that? Was it not absent last night?\" ==And it was as large, in my opinion, as Jupiter, and in color like an orange half yellow and half green==, or a mixture of yellow and green. After that I could not see it, because the weather turned bad, until the evening of 15 October, and it appeared much larger than Jupiter; indeed that was the greatest size that I observed in the new star, and I believe that in the following days it shrank rather than otherwise. But it can have lost only a little in those first days, since I went on observing it for many days after, always larger than Jupiter.",
+  "print": "National edition of the works of Galileo, Florence, 1900. University of Michigan, by way of the Internet Archive.",
+  "url": "https://archive.org/details/agh6462.0010.001.umich.edu/page/136",
+  "gap": 0,
+  "at": "Verona"
+ },
+ {
+  "year": 1604,
+  "when": "Oct 10",
+  "title": "Supernova of 1604",
+  "rank": 4,
+  "image": "1604-cosenza",
+  "w": 1000,
+  "h": 723,
+  "box": [
+   [
+    0.37,
+    0.115,
+    0.615,
+    0.048
+   ],
+   [
+    0.045,
+    0.172,
+    0.54,
+    0.048
+   ],
+   [
+    0.045,
+    0.56,
+    0.945,
+    0.048
+   ],
+   [
+    0.045,
+    0.615,
+    0.79,
+    0.048
+   ]
+  ],
+  "who": "An unnamed physician of Cosenza, quoted by Christopher Clavius",
+  "work": "Letter of 18 October 1604, in Carteggio inedito di Ticone Brahe, Giovanni Keplero ecc., p. 284",
+  "short": "A physician of Cosenza, 1604",
+  "lang": "it",
+  "how": "An eyewitness, who wrote nine days after the first sight. Clavius copied these words in a letter from Rome to Giovanni Magini at Bologna.",
+  "text": "«Sabbato a sera, che furono li 9 di ottobre, andando a vedere la congiontione di ♃ et di ♂ che stanno congionti nel 2º grado di ♐, ==viddi insieme con loro una stella nova della grandezza et colore di Marte==, et era sopra di Giove, quasi congionta con esso. Et mi diede gran maraviglia, perchè la sera d’innanzi non c’era tal cosa, anzi più e più sere era andato a vedere detta congiontione di Giove et Marte, et erano lor due soli, et poi questa sera delli 9 di ottobre erano tre splendide et belle. La sera seguente la stella nova si trovò alquanto più grande, et la sera seguente più, di modo tale, ==che di mano a mano si è fatta quanto è ♃ et del medesimo colore, splendore et grandezza, anzi alquanto più==. Et credo che crescerà più di Giove. Questo è di gran significato, et quel che io ne prognostico, non lo voglio qui dire. Però prego V. S. che mi vogli avisare se in Roma è stata osservata, et che se ne dice, et le baccio le mani.» «Da Paterno a’ 18 d’ottobre 1604.»",
+  "en": "\"On Saturday evening, which was 9 October, I went to see the conjunction of Jupiter and Mars, which stand together in the 2nd [probably the 20th] degree of Sagittarius, ==and with them I saw a new star of the size and color of Mars==. It was above Jupiter, almost joined to it. And it made me wonder greatly, because the evening before there was no such thing; indeed on many evenings I had gone to see this conjunction of Jupiter and Mars, and there were only those two, and then on this evening of 9 October there were three, shining and beautiful. The next evening the new star was somewhat larger, and the evening after that larger still, ==so that little by little it has become as large as Jupiter, and of the same color, splendor and size, or even somewhat more==. And I believe that it will grow larger than Jupiter. This has a great meaning, and what I foretell from it I do not want to say here. But I ask you to let me know whether it has been observed in Rome, and what is said of it, and I kiss your hands.\" \"From Paterno, 18 October 1604.\"",
+  "print": "Printed by Antonio Favaro in Bologna in 1886 from the letters of Magini. University of Toronto, by way of the Internet Archive.",
+  "url": "https://archive.org/details/carteggioinedito00favauoft/page/284",
+  "gap": 0,
+  "at": "Cosenza",
+  "note": "Paterno is probably Paterno Calabro, a village south of Cosenza."
+ },
+ {
+  "year": 1604,
+  "when": "Oct 10",
+  "title": "Supernova of 1604",
+  "rank": 5,
+  "image": "1604-capra",
+  "w": 1000,
+  "h": 608,
+  "box": [
+   [
+    0.42,
+    0.52,
+    0.57,
+    0.075
+   ],
+   [
+    0.02,
+    0.62,
+    0.82,
+    0.075
+   ]
+  ],
+  "who": "Baldassarre Capra",
+  "work": "Consideratione astronomica circa la nova et portentosa stella, folio 6v",
+  "short": "Baldassarre Capra, Padua, 1605",
+  "lang": "it",
+  "how": "An eyewitness at Padua, in print within a few months. Simon Marius, his teacher, saw the star with him.",
+  "text": "...[ecco] che il Sig. Sasso levò la voce (se ben homo inesperto delle cose astrologiche) dicendo che stella è quella non più da me veduta; all’hora il Sig. Simone venne verso di me gridando, habbiamo una nova Stella; mi conferij al loco, & apertamente ==vidi una Stella nel colore, & grandezza in tutto simile à Marte==, che prima ivi non era, il che à me constava apertamente, havendo il giorno ottavo, & li antecedenti sempre à talhora osservato li sopradet[ti Pianetti]...",
+  "en": "[On 10 October, while Capra set up a quadrant,] Signor Sasso raised his voice (although he is a man without experience in matters of the stars), saying: \"What star is that, which I have never seen before?\" Then Signor Simon [Marius] came toward me shouting: \"We have a new star!\" I went to the place, and plainly ==saw a star in color and size wholly like Mars==, which had not been there before. This was quite clear to me, because on the 8th day and on those before it I had always at some time observed the planets named above...",
+  "print": "First edition, Padua, 1605. Jagiellonian Library, Kraków.",
+  "url": "https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR016894/page/n15",
+  "gap": 0,
+  "at": "Padua",
+  "note": "On the 9th, Capra adds, it was cloudy at Padua. By the 15th the star was as large as Jupiter or a little larger, and it never grew larger than that."
+ },
+ {
+  "year": 1604,
+  "when": "Oct 10",
+  "title": "Supernova of 1604",
+  "rank": 6,
+  "who": "Jalal al-Din Munajjim Yazdi",
+  "work": "Tarikh-i Abbasi, p. 269",
+  "short": "Jalal, court astrologer of Persia, by 1611",
+  "lang": "fa",
+  "how": "An eyewitness, the astrologer of Shah Abbas.",
+  "text": "در شانزدهم این ماه ==ستاره‌ای از توالی نجوم پدید آمد== به اعتقاد جلال منجم صورت و روی داشت و در قوس به هیجده درجه مکان داشت",
+  "en": "On the 16th of this month [10 October 1604] ==a star appeared, outside the regular order of the stars==. In the opinion of Jalal the astrologer it had a form and a face, and its place was at 18 degrees of Sagittarius.",
+  "print": "We read it in a modern printed edition.",
+  "url": "https://archive.org/details/TarikhEAbbasiYaRoznamaEMullaJalal-MullaJalaluddinMuhammadMunajjimYazdiFarsi/page/n270",
+  "held": "An image of this page is available at the link below, but its copyright status is uncertain, so we do not show it. The Bodleian Library in Oxford keeps a manuscript of the work that was copied in 1643 (MS. Elliott 367). A photograph of this passage in it would very probably be free to show, and a reader could contribute one.",
+  "gap": 0,
+  "at": "Kars"
+ },
+ {
+  "year": 1604,
+  "when": "Oct 10",
+  "title": "Supernova of 1604",
+  "rank": 7,
+  "image": "1604-kepler-magini",
+  "w": 1000,
+  "h": 110,
+  "box": [
+   [
+    0.41,
+    0.06,
+    0.575,
+    0.27
+   ],
+   [
+    0,
+    0.4,
+    0.275,
+    0.27
+   ]
+  ],
+  "who": "Johannes Kepler, on Giovanni Antonio Magini",
+  "work": "De stella nova in pede Serpentarii, p. 3",
+  "short": "Magini at Bologna, in Kepler, 1606",
+  "lang": "la",
+  "how": "A report by Kepler, who knew what Magini saw from a letter that Magini sent to Prague. We did not find Magini's own account.",
+  "text": "Interim die 2/12 Octobris ==sidus hoc etiam Joanni Antonio Magino Bononiæ apparuit==, fefellitque initio, ut qui antiquus ille Jupiter est, novæ suam existimationem traderet, ipse nova crederetur.",
+  "en": "Meanwhile, on 2/12 October, ==this star also appeared to Giovanni Antonio Magini at Bologna==. At first it deceived him, so that the old Jupiter handed its reputation over to the new star and was itself believed to be the new one.",
+  "print": "First edition, Prague, 1606. Bavarian State Library, Munich.",
+  "url": "https://www.digitale-sammlungen.de/en/view/bsb10873675?page=19",
+  "gap": 0,
+  "at": "Bologna"
+ },
+ {
+  "year": 1604,
+  "when": "Oct 10",
+  "title": "Supernova of 1604",
+  "rank": 8,
+  "image": "1604-roeslin",
+  "w": 1000,
+  "h": 748,
+  "box": [
+   [
+    0.59,
+    0.77,
+    0.4,
+    0.06
+   ],
+   [
+    0,
+    0.83,
+    0.345,
+    0.06
+   ]
+  ],
+  "who": "Helisaeus Röslin",
+  "work": "Bedencken, in Gründlicher Bericht und Bedencken von einem ungewöhnlichen newen Stern",
+  "short": "Helisaeus Röslin, Hagenau, 1604",
+  "lang": "de",
+  "how": "An eyewitness. The letter is dated at Hagenau on 14 October 1604, two days after the first sight.",
+  "text": "Ehrnvester, Achtbar, günstiger Herr und Freund, Als ich verschienen Zinstag, den 2. Octobris alten, und 12. newen Calenders, nach Mittag geritten, unnd es vil Regenwetter gewesen, hat sich der Himmel zu Abend gegen Occident geleuttert, und hat sich die Sonn, ehe sie nidergangen, zimlich erzeigt nach Nidergang: Als die Nacht angangen, unnd ich mich nach der Conjunction der Planeten, Saturni, Jovis und Martis umbgesehen: hab Ich drey grosse Stern alßbald ersehen, und Saturnum den vierdten weitter davon den dreyen vorgehen gegen Occident: auch also bald unter den dreyen Jovem unnd Martem erkant: den dritten, der ob dem Jove gestanden, so weit von jhm gegen Mitternacht, als Mars gegen Mittag gestanden, hab ich alßbald für ein Newen Stern erkant, ==der schier so groß als Jupiter, doch etwas fewriger==, und weil Er gezwitzert und scintillirt, als ein stella fixa, aber keiner an dessen statt sonst steht: so muß solcher ein newer Stern seyn...",
+  "en": "Honorable and kind sir and friend: Last Tuesday, 2 October in the old and 12 in the new calendar, I was out riding after noon, and there had been much rain. Toward evening the sky cleared in the west, and before it set the sun showed itself fairly well. When night came on and I looked for the conjunction of the planets Saturn, Jupiter and Mars, I soon noticed three large stars, and Saturn as the fourth, farther off, going ahead of the three toward the west. Among the three I also soon knew Jupiter and Mars. The third, which stood above Jupiter, as far north of it as Mars stood south, I soon recognized as a new star, ==almost as large as Jupiter but somewhat more fiery==. And since it twinkled and sparkled like a fixed star, but no star stands in that place otherwise, it must be a new star...",
+  "print": "Printed with a report by Kepler at Amberg in 1605. Bamberg State Library.",
+  "url": "https://www.digitale-sammlungen.de/en/view/bsb11424480?page=16",
+  "gap": 0,
+  "at": "Hagenau, Alsace",
+  "note": "Röslin adds that on the Thursday or Friday before (7 or 8 October) he had seen Mars and Jupiter but not the new star, and that from Saturday to Monday it was cloudy or raining."
+ },
+ {
+  "year": 1604,
+  "when": "Oct 10",
+  "title": "Supernova of 1604",
+  "rank": 9,
+  "image": "1604-krabbe",
+  "w": 1000,
+  "h": 287,
+  "box": [
+   [
+    0.625,
+    0.01,
+    0.35,
+    0.14
+   ],
+   [
+    0,
+    0.155,
+    0.15,
+    0.14
+   ]
+  ],
+  "who": "Johannes Krabbe",
+  "work": "Cometa, so anno 1604 den 3. Tag Octobris am Himmel erschienen, chapter 1",
+  "short": "Johannes Krabbe, Wolfenbüttel, 1604",
+  "lang": "de",
+  "how": "An eyewitness, in print within a few months: the preface is dated at Wolfenbüttel on 24 November 1604.",
+  "text": "Ob ich wol den Cometen schon zuvor ==den 3. Tag Octobris gesehen habe==, so habe ich doch wegen anderer Verhinderung denselben Tag zu der Observation nicht kommen können, sondern habe jhn erst den nechst folgenden 4. Tag Octobris dieses 1604 das erste mal observiret des Abends umb 6½ Uhr, durch den Stern Arcturum, und den Cometen gefunden im 17. Grad 0 Min. des Schützen, und seine Latitudinem 1. Grad und 31. Min. Borealem...",
+  "en": "Although I ==had already seen the comet on the 3rd day of October== [13 October in the new calendar], I could not come to observe it that same day, because of another hindrance. I observed it for the first time only on the next day, 4 October of this year 1604, at half past six in the evening, by means of the star Arcturus, and found the comet at 17 degrees 0 minutes of Sagittarius, and its latitude 1 degree and 31 minutes north...",
+  "print": "Printed at Erfurt in 1604. Bamberg State Library.",
+  "url": "https://www.digitale-sammlungen.de/en/view/bsb11424437?page=7",
+  "gap": 0,
+  "at": "Wolfenbüttel",
+  "note": "Krabbe took the new star for a comet. In the preface he argues against people who said that it was Venus."
+ },
+ {
+  "year": 1604,
+  "when": "Oct 10",
+  "title": "Supernova of 1604",
+  "rank": 10,
+  "image": "1604-heeck",
+  "w": 1000,
+  "h": 402,
+  "box": [
+   [
+    0.01,
+    0.42,
+    0.975,
+    0.14
+   ],
+   [
+    0,
+    0.57,
+    0.2,
+    0.135
+   ]
+  ],
+  "who": "Johannes van Heeck",
+  "work": "De nova stella disputatio, p. 8",
+  "short": "Johannes van Heeck, 1605",
+  "lang": "la",
+  "how": "An eyewitness, in print within a few months. Van Heeck writes that he saw the star on a journey through Austria; the publisher in Rome received the text from Prague.",
+  "text": "...non semper autẽ eiusdem apparuit magnitudinis; nam initio, mense Octobris circa vndecimam diem ==dupla fere proportione Iouem quantitate excessit==, successiue postea decreuit, iamq. fere fixis primæ magnitudinis minor apparet.",
+  "en": "...but it did not always appear of the same size. For at the beginning, in the month of October, around the 11th day, ==it surpassed Jupiter in size by almost double==. Afterwards it shrank step by step, and now it appears almost smaller than the fixed stars of first magnitude.",
+  "print": "First edition, Rome, 1605. Scan by Google, by way of the Internet Archive.",
+  "url": "https://archive.org/details/bub_gb_nATMY_iPX6UC/page/n6",
+  "gap": 0,
+  "at": "Austria",
+  "note": "On page 3 van Heeck writes that the star began to be seen around 9 October, and that he observed it on the Austrian journey \"around the middle of the same month\". The size on the 11th may therefore be a report by others."
+ },
+ {
+  "year": 1604,
+  "when": "Oct 10",
+  "title": "Supernova of 1604",
+  "rank": 11,
+  "image": "1604-fabricius",
+  "w": 1000,
+  "h": 157,
+  "box": [
+   [
+    0.725,
+    0.67,
+    0.265,
+    0.16
+   ],
+   [
+    0.005,
+    0.84,
+    0.33,
+    0.15
+   ]
+  ],
+  "who": "David Fabricius",
+  "work": "Letter to Kepler, 27 October 1604 (old calendar), in Joannis Kepleri opera omnia 2, p. 597",
+  "short": "David Fabricius, East Frisia, 1604",
+  "lang": "la",
+  "how": "An eyewitness, who wrote to Kepler 24 days after the first sight.",
+  "text": "Visam et observatam novam stellam Fabricius d. 27. Oct. v. st. 1604. his scribit Keplero: Scire te volo, ad 3. Oct. v. st. novam stellam in 17° 36′ ♐, lat. 1° 53′ vesperi illucescere coepisse; nam 28. Sept. eam claro coelo non animadverti. Aberat tunc a ♃ 2° 57′ (h. 1 post occ.); altero die per instrumenta illam observavi diligenter. Distabat ab Aquila 45° 45′, a capite Ophiuchi 34° 1′ idque in alt. Novae 9°. ==Valde scintillat et Jovem diametro et splendore vincit.== 3. Oct. ♂, ♃ et Nova erant in una linea recta ad visum.",
+  "en": "[The editor:] On 27 October 1604 in the old style, Fabricius writes to Kepler in these words that the new star has been seen and observed: \"I want you to know that on 3 October in the old style [13 October] a new star began to shine in the evening at 17° 36′ of Sagittarius, latitude 1° 53′; for on 28 September [8 October], in a clear sky, I did not notice it. It was then 2° 57′ from Jupiter (one hour after sunset). The next day I observed it carefully with instruments. It was 45° 45′ from the Eagle [Altair] and 34° 1′ from the head of Ophiuchus, when the new star was 9° high. ==It twinkles strongly and surpasses Jupiter in diameter and splendor.== On 3 October Mars, Jupiter and the new star were in one straight line to the eye.\"",
+  "print": "Printed by Christian Frisch in 1859 from Kepler's papers.",
+  "url": "https://archive.org/details/joanniskeplerias02kepl/page/n612",
+  "gap": 0,
+  "at": "Osteel, East Frisia"
+ },
+ {
+  "year": 1604,
+  "when": "Oct 10",
+  "title": "Supernova of 1604",
+  "rank": 12,
+  "image": "1604-fabricius-2",
+  "w": 1000,
+  "h": 131,
+  "box": [
+   [
+    0.675,
+    0.2,
+    0.315,
+    0.19
+   ],
+   [
+    0.005,
+    0.395,
+    0.855,
+    0.19
+   ]
+  ],
+  "who": "David Fabricius",
+  "work": "Letter to Kepler, January 1605, in Joannis Kepleri opera omnia 2, p. 598",
+  "short": "David Fabricius, second letter, 1605",
+  "lang": "la",
+  "how": "An eyewitness, who wrote to Kepler about three months after the first sight. The letter is dated at Osteel on 14 January.",
+  "text": "[Minor] facta est dimidia parte, et conjicio, illam mensem Martium non superaturam. Quod scribis diametrum Novae duplam fuisse ad ♃, id hic non apparuit. ==Nova paulisper excedere visa fuit ♃ circa medium Octobris; color erat plane Jovialis et candidus nec ruber.== Puto illam non minorem fuisse nova illa in Cassiopeia, licet ad visum minor videbatur in Octobri. Causa est, quod haec prope viam Solis et crepusculi vespertini limites conspiciebatur, illa...",
+  "en": "It has become [smaller] by half, and I guess that it will not outlast the month of March. You write that the diameter of the new star was double that of Jupiter; that did not appear so here. ==The new star seemed to exceed Jupiter a little around the middle of October; its color was quite like that of Jupiter, and white, not red.== I think that it was not smaller than the new star in Cassiopeia [of 1572], although to the sight it seemed smaller in October. The reason is that this one was seen near the path of the Sun and the edge of the evening twilight, and that one...",
+  "print": "Printed by Christian Frisch in 1859 from Kepler's papers.",
+  "url": "https://archive.org/details/joanniskeplerias02kepl/page/n613",
+  "gap": 0,
+  "at": "Osteel, East Frisia",
+  "note": "Fabricius dates by the old calendar elsewhere in these letters, so \"the middle of October\" may be about 25 October in ours."
+ },
+ {
+  "year": 1604,
+  "when": "Oct 10",
+  "title": "Supernova of 1604",
+  "rank": 13,
+  "image": "1604-sillok",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.49,
+    0.897,
+    0.48,
+    0.073
+   ],
+   [
+    0.01,
+    0.005,
+    0.46,
+    0.155
+   ]
+  ],
+  "who": "Court history of the Joseon dynasty",
+  "work": "Seonjo sillok, chapter 178, 13 October 1604",
+  "short": "Seonjo sillok, Korea, 13 October 1604",
+  "lang": "zh",
+  "how": "Compiled after the death of King Seonjo in 1608 from the records of the court; the court astronomers reported the star.",
+  "text": "戊辰○夜有一更，客星在尾宿十度，去極一百一十度，==形體小於歲星==，色黃赤，動搖。五更，有霧。",
+  "en": "Day wuchen [13 October 1604]. At night, in the first watch, a guest star was at 10 degrees of the lunar lodge Wei [in Scorpius], 110 degrees from the pole. ==Its body was smaller than Jupiter==, its color was yellow-red, and it flickered. In the fifth watch there was fog.",
+  "print": "From the copy of the annals that was kept on Mount Taebaek. National Institute of Korean History, which marks the picture as free to use with credit (KOGL type 1).",
+  "url": "https://sillok.history.go.kr/id/wna_13709021_001",
+  "gap": 12,
+  "at": "Seoul",
+  "note": "The annals report the star on many nights after this."
+ },
+ {
+  "year": 1604,
+  "when": "Oct 10",
+  "title": "Supernova of 1604",
+  "rank": 14,
+  "image": "1604-sillok-venus",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.01,
+    0.205,
+    0.47,
+    0.37
+   ]
+  ],
+  "who": "Court history of the Joseon dynasty",
+  "work": "Seonjo sillok, chapter 179, 28 October 1604",
+  "short": "Seonjo sillok, Korea, 28 October 1604",
+  "lang": "zh",
+  "how": "Compiled after the death of King Seonjo in 1608 from the records of the court; the court astronomers reported the star.",
+  "text": "癸未○夜一更，客星見於天江星上，在尾宿十一度，去極一百九度，==形體大如金星，芒氣甚盛==，色黃赤，動搖。",
+  "en": "Day guiwei [28 October 1604]. At night, in the first watch, the guest star was seen above the stars of Tianjiang [in Ophiuchus], at 11 degrees of the lunar lodge Wei, 109 degrees from the pole. ==Its body was as large as Venus, and its rays were very strong==; its color was yellow-red, and it flickered.",
+  "print": "From the copy of the annals that was kept on Mount Taebaek. National Institute of Korean History, which marks the picture as free to use with credit (KOGL type 1).",
+  "url": "https://sillok.history.go.kr/id/wna_13709106_001",
+  "gap": 12,
+  "at": "Seoul"
+ },
+ {
+  "year": 1604,
+  "when": "Oct 10",
+  "title": "Supernova of 1604",
+  "rank": 15,
   "image": "1604-martinez",
   "w": 1000,
   "h": 302,
@@ -644,25 +1933,7 @@
   "year": 1604,
   "when": "Oct 10",
   "title": "Supernova of 1604",
-  "rank": 3,
-  "who": "Jalal al-Din Munajjim Yazdi",
-  "work": "Tarikh-i Abbasi, p. 269",
-  "short": "Jalal, court astrologer of Persia, by 1611",
-  "lang": "fa",
-  "how": "An eyewitness, the astrologer of Shah Abbas.",
-  "text": "در شانزدهم این ماه ==ستاره‌ای از توالی نجوم پدید آمد== به اعتقاد جلال منجم صورت و روی داشت و در قوس به هیجده درجه مکان داشت",
-  "en": "On the 16th of this month [10 October 1604] ==a star appeared, outside the regular order of the stars==. In the opinion of Jalal the astrologer it had a form and a face, and its place was at 18 degrees of Sagittarius.",
-  "print": "We read it in a modern printed edition.",
-  "url": "https://archive.org/details/TarikhEAbbasiYaRoznamaEMullaJalal-MullaJalaluddinMuhammadMunajjimYazdiFarsi/page/n270",
-  "held": "An image of this page is available at the link below, but its copyright status is uncertain, so we do not show it. The Bodleian Library in Oxford keeps a manuscript of the work that was copied in 1643 (MS. Elliott 367). A photograph of this passage in it would very probably be free to show, and a reader could contribute one.",
-  "gap": 0,
-  "at": "Kars"
- },
- {
-  "year": 1604,
-  "when": "Oct 10",
-  "title": "Supernova of 1604",
-  "rank": 4,
+  "rank": 16,
   "image": "1604-mingshi",
   "w": 169,
   "h": 900,
@@ -691,6 +1962,121 @@
   "when": "Aug 20",
   "title": "S Andromedae, supernova in M31",
   "rank": 1,
+  "image": "1885-hartwig-20aug",
+  "w": 1000,
+  "h": 420,
+  "box": [
+   [
+    0.79,
+    0.2,
+    0.195,
+    0.1
+   ],
+   [
+    0.01,
+    0.3,
+    0.12,
+    0.1
+   ],
+   [
+    0.695,
+    0.4,
+    0.29,
+    0.1
+   ],
+   [
+    0.01,
+    0.5,
+    0.68,
+    0.098
+   ]
+  ],
+  "who": "Ernst Hartwig",
+  "work": "Astronomische Nachrichten 112, 357",
+  "short": "Hartwig, 1 September 1885",
+  "lang": "de",
+  "how": "The discoverer's own letter of 1 September, 12 days after this first look. The first copy was lost in the mail, and Hartwig sent another.",
+  "text": "Als ich dagegen am 20. August den 9zölligen Refractor der hiesigen Sternwarte auf den Nebel richtete, war ich erstaunt bei 100facher Vergrösserung ==einen goldgelben==, im Contrast gegen das weissliche Licht jener oben genannten gut sichtbaren hellen Mitte ==orangefarben erscheinenden, sternartigen Kern zu sehen==, legte aber diesem mich befremdenden Umstande kein besonderes Gewicht bei, weil ich vermuthete, dass das immerhin wirksame Licht des niedrig stehenden Mondes den Nebel erheblich abschwäche und so die Centralparthie auffälliger hervortreten lasse.",
+  "en": "But when I pointed the 9-inch refractor of the observatory here [at Dorpat, now Tartu] at the nebula on 20 August, I was astonished to see, at a magnification of 100, ==a golden-yellow, starlike core that looked orange== against the whitish light of the bright, well visible center mentioned above. I gave no special weight to this strange circumstance, because I supposed that the light of the low Moon, which still had some effect, weakened the nebula considerably and so made its central part stand out more.",
+  "print": "Printed in Kiel in 1885. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1885AN....112..355H",
+  "gap": 0,
+  "at": "Dorpat (Tartu)"
+ },
+ {
+  "year": 1885,
+  "when": "Aug 20",
+  "title": "S Andromedae, supernova in M31",
+  "rank": 2,
+  "image": "1885-hartwig-magnitude",
+  "w": 1000,
+  "h": 170,
+  "box": [
+   [
+    0.325,
+    0.0,
+    0.665,
+    0.241
+   ],
+   [
+    0.01,
+    0.241,
+    0.98,
+    0.253
+   ]
+  ],
+  "who": "Ernst Hartwig",
+  "work": "Astronomische Nachrichten 113, 22",
+  "short": "Hartwig on its brightness, 1885",
+  "lang": "de",
+  "how": "The discoverer's own letter of 19 October 1885, two months after the observation.",
+  "text": "==Nun habe ich aber am 20. August den neuen Stern trotz seiner Helligkeit der 7. Grössenklasse== von einer sehr glänzenden, weissen Nebelscheibe umgeben gesehen",
+  "en": "==But on 20 August I saw the new star, in spite of its brightness of the 7th magnitude class,== surrounded by a very bright, white disk of nebula",
+  "print": "Printed in Kiel in 1885. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1885AN....113...21H",
+  "gap": 0,
+  "at": "Dorpat (Tartu)",
+  "note": "Hartwig adds that the brightness on this night was a simple estimate, without an exact comparison with stars nearby. In 1920 Hartwig remembered the star as brighter, perhaps of the 6th magnitude."
+ },
+ {
+  "year": 1885,
+  "when": "Aug 20",
+  "title": "S Andromedae, supernova in M31",
+  "rank": 3,
+  "image": "1885-hartwig-29aug",
+  "w": 1000,
+  "h": 375,
+  "box": [
+   [
+    0.815,
+    0.781,
+    0.175,
+    0.107
+   ],
+   [
+    0.01,
+    0.888,
+    0.98,
+    0.112
+   ]
+  ],
+  "who": "Ernst Hartwig",
+  "work": "Astronomische Nachrichten 112, 357",
+  "short": "Hartwig on 29 August 1885",
+  "lang": "de",
+  "how": "The discoverer's own letter, written three days after this observation.",
+  "text": "Am 29. August zeigte sich, freilich wieder bei Mondschein, am Refractor der Nebel ebenso wie zwei Tage vorher an dem 3zölligen Tubus, ohne die helle Centralparthie mit dem hellen Stern in seinem Schwerpunkt. Nun verglich ich diesen, selbst mit 250facher Vergrösserung (eine stärkere gestattete die schlechte Luft nicht anzuwenden) völlig sternartig erscheinenden Kern mit den Sternen a = DM. +39°158 (7m.0) und b = 39°167 (7m.1) am Sucher des Refractors ==und fand ihn 2 bis 3 Stufen schwächer als a und völlig gleich b.==",
+  "en": "On 29 August the nebula looked in the refractor, again by moonlight, as it had two days before in the 3-inch telescope: without the bright central part, and with the bright star at its center of gravity. This core looked fully starlike even at a magnification of 250 (the bad air did not allow a stronger one). I now compared it, in the finder of the refractor, with the stars a = DM +39°158 (magnitude 7.0) and b = 39°167 (magnitude 7.1), ==and found it 2 to 3 steps [small differences in brightness] fainter than a and fully equal to b.==",
+  "print": "Printed in Kiel in 1885. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1885AN....112..355H",
+  "gap": 0,
+  "at": "Dorpat (Tartu)"
+ },
+ {
+  "year": 1885,
+  "when": "Aug 20",
+  "title": "S Andromedae, supernova in M31",
+  "rank": 4,
   "image": "1885-gully",
   "w": 917,
   "h": 133,
@@ -724,7 +2110,7 @@
   "year": 1885,
   "when": "Aug 20",
   "title": "S Andromedae, supernova in M31",
-  "rank": 2,
+  "rank": 5,
   "image": "1885-table",
   "w": 917,
   "h": 330,
@@ -754,6 +2140,233 @@
    "date": "",
    "culture": "Europe"
   }
+ },
+ {
+  "year": 1885,
+  "when": "Aug 20",
+  "title": "S Andromedae, supernova in M31",
+  "rank": 6,
+  "image": "1885-ward",
+  "w": 1000,
+  "h": 300,
+  "box": [
+   [
+    0.652,
+    0.137,
+    0.333,
+    0.123
+   ],
+   [
+    0.01,
+    0.26,
+    0.975,
+    0.13
+   ],
+   [
+    0.01,
+    0.39,
+    0.09,
+    0.117
+   ]
+  ],
+  "who": "Isaac W. Ward",
+  "work": "The Astronomical Register 23, 242",
+  "short": "Isaac Ward's letter, 1885",
+  "lang": "en",
+  "how": "The observer's own letter to the editor, written after 16 September 1885.",
+  "text": "Dear Sir,—The new star in Andromeda Nebula would appear from the various accounts, to have been ==first noticed by me on the 19th of August at 11 p.m., when I estimated it about 9½ mag.==, but cloudy weather came on and I had not any chance of observation until the night after I received Dun Echt Circular announcing the discovery (Sept. 3). The magnitude had then increased to about 7½. On night of 16th it appeared to be on the wane as it was of about 8½ magnitude.",
+  "en": "",
+  "print": "Printed in London in 1885. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1885AReg...23..242W",
+  "gap": 0,
+  "at": "Belfast",
+  "note": "A larger number means a fainter star. Later astronomers doubt this estimate, because Hartwig put the star in the 7th magnitude class one night later."
+ },
+ {
+  "year": 1885,
+  "when": "Aug 20",
+  "title": "S Andromedae, supernova in M31",
+  "rank": 7,
+  "image": "1885-podmaniczky",
+  "w": 1000,
+  "h": 416,
+  "box": [
+   [
+    0.115,
+    0.0,
+    0.875,
+    0.099
+   ],
+   [
+    0.015,
+    0.099,
+    0.725,
+    0.101
+   ]
+  ],
+  "who": "Miklós Konkoly Thege",
+  "work": "Astronomische Nachrichten 112, 287",
+  "short": "The baroness's star, 1885",
+  "lang": "de",
+  "how": "A letter of 5 September 1885 from the head of the observatory where Kövesligethy worked. Kövesligethy was with the baroness when she saw the star.",
+  "text": "==Am 22. oder 23. August bemerkte die Baronin von Podmaniczky einen kleinen Stern im Nebel==, machte sofort Dr. von Kövesligethy darauf aufmerksam, der diesen auch gesehen hat, jedoch waren sie beide der Meinung, dass diese Erscheinung nur vom Monde herrührte, der schon ganz nahe seinem vollen Lichte war und die schwächeren Partieen des Nebels überstrahlte, so dass nur der hellste Theil zu sehen blieb. Dies zu supponiren, waren sie um so mehr geneigt, als sie bloss 3 Oculare mit 12-, 18- und 26maliger Vergrösserung hatten.",
+  "en": "==On 22 or 23 August Baroness von Podmaniczky noticed a small star in the nebula== and at once pointed it out to Dr. von Kövesligethy, who saw it too. But both were of the opinion that this appearance came only from the Moon, which was already very near its full light and outshone the weaker parts of the nebula, so that only the brightest part could still be seen. They were all the more inclined to suppose this because they had only three eyepieces, which magnified 12, 18 and 26 times.",
+  "print": "Printed in Kiel in 1885. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1885AN....112..286K",
+  "gap": 0,
+  "at": "Hungary",
+  "note": "The letter says only that they were at the baron's house in eastern Hungary. The place is not named, so the marker is approximate."
+ },
+ {
+  "year": 1885,
+  "when": "Aug 20",
+  "title": "S Andromedae, supernova in M31",
+  "rank": 8,
+  "image": "1885-kovesligethy",
+  "w": 1000,
+  "h": 739,
+  "box": [
+   [
+    0.825,
+    0.118,
+    0.16,
+    0.058
+   ],
+   [
+    0.01,
+    0.176,
+    0.975,
+    0.06
+   ],
+   [
+    0.01,
+    0.235,
+    0.62,
+    0.058
+   ]
+  ],
+  "who": "Radó von Kövesligethy",
+  "work": "A kis-kartali csillagvizsgálóról (On the observatory at Kis-Kartal), p. 12",
+  "short": "Kövesligethy, 1889",
+  "lang": "hu",
+  "how": "The account of a witness, presented to the Hungarian Academy of Sciences in April 1889, less than four years later. It does not name the baroness, but calls her one of the most zealous observers.",
+  "text": "Ezen, rendesen a köd nevével illetett, erős nagyítással sem felbontható csillaghalmaz, úgy látszik, Marius által történt fölfedeztetése óta kimutathatólag nem változott, míg ==1885 aug. 22-én észlelőink egyik legbuzgóbbja benne egy addig nem ismert fénykifejlődést nem fedezett fel==, melynek okául egy uj csillag felléptét jelölte meg. Csak augusztus vége felé volt bátorsága egy csillagásznak, az uj tüneményt közzétenni, és akkor derült ki, hogy az angol Ward látta először, augusztus 19-én a nevezetes jelenséget, a nélkül azonban, hogy egy uj csillag megjelenését merte volna kimondani. Szivesen vallom be, hogy az uj csillag kissé korongalakú külseje, az erős holdfény, mely a ködfolt fénytelenebb részeit tetemesen elmosta s nem kevésbbé a csillaghalmaz föltételezett állandósága által befolyásolva a közzétételét eme megfigyelésnek én sem mertem magamra vállalni, s későbben csak az tudott vigasztalni, hogy a kontinens ez első megfigyelőjének elsőségi jogát készségesen ismerte el a világ.",
+  "en": "This star cluster [the Andromeda Nebula], usually called a nebula, which even strong magnification does not resolve, had not demonstrably changed, it seems, since Marius discovered it, until ==on 22 August 1885 one of the most zealous of our observers [Baroness Podmaniczky] discovered in it a light that had not been known before==, and named the appearance of a new star as its cause. Only toward the end of August did an astronomer have the courage to publish the new phenomenon, and then it turned out that the Englishman Ward had seen the remarkable sight first, on 19 August, but had not dared to say that a new star had appeared. I gladly confess that I did not dare to take the publication of this observation on myself either. I was influenced by the slightly disk-like look of the new star, by the strong moonlight, which washed out much of the dimmer parts of the nebula, and no less by the supposed permanence of the star cluster. Later my only consolation was that the world readily acknowledged the priority of this first observer on the Continent.",
+  "print": "Printed in Budapest in 1889. Scan from the library of the Hungarian Academy of Sciences.",
+  "url": "https://real-eod.mtak.hu/2236/1/ErtekTermtudKorebol_19_02.pdf",
+  "gap": 4,
+  "at": "Hungary"
+ },
+ {
+  "year": 1885,
+  "when": "Aug 20",
+  "title": "S Andromedae, supernova in M31",
+  "rank": 9,
+  "image": "1885-wolf",
+  "w": 1000,
+  "h": 501,
+  "box": [
+   [
+    0.83,
+    0.168,
+    0.16,
+    0.084
+   ],
+   [
+    0.01,
+    0.251,
+    0.98,
+    0.084
+   ],
+   [
+    0.01,
+    0.335,
+    0.185,
+    0.082
+   ]
+  ],
+  "who": "Max Wolf",
+  "work": "Astronomische Nachrichten 112, 285",
+  "short": "Max Wolf's letter, 1885",
+  "lang": "de",
+  "how": "The observer's own letter of 5 September 1885, 11 days after the observation.",
+  "text": "Schliesslich stellte ich wieder die Coordinaten des Nebels ein und erhielt dasselbe Resultat wie vordem. — Aber nun erkannte ich den kleinen begleitenden Nebel ==und sah in der gesuchten Gegend einen Stern 6. Grösse ca. mit Nebelhülle==, der ganz den Anblick eines fernen Cometen darbot. Ich war frappirt, dann jedoch meinte ich, die auffallende Erscheinung sei von dem sehr hellen Mondschein und der dunstigen Luft verursacht. Am 27. Aug. erhielt ich dasselbe Resultat, ich wunderte mich noch mehr und sah an diesem Abend mehrmals nach dem Nebel. Ich wagte aber nicht anzunehmen, dass mit dem Object etwas so Merkwürdiges geschehen sein könnte.",
+  "en": "At last I set the coordinates of the nebula again and got the same result as before. But now I recognized the small companion nebula ==and saw, in the region that I was searching, a star of about the 6th magnitude with a nebulous envelope==, which looked just like a distant comet. I was struck by it, but then I thought that the very bright moonlight and the hazy air caused the striking appearance. On 27 August I got the same result; I wondered even more and looked at the nebula several times that evening. But I did not dare to assume that something so remarkable could have happened to the object.",
+  "print": "Printed in Kiel in 1885. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1885AN....112..283V",
+  "gap": 0,
+  "at": "Heidelberg",
+  "note": "The page before gives the time of this observation: 25 August, 9:20 in the evening at Heidelberg. Wolf was adjusting a new telescope at his father's observatory."
+ },
+ {
+  "year": 1885,
+  "when": "Aug 20",
+  "title": "S Andromedae, supernova in M31",
+  "rank": 10,
+  "image": "1885-mcclure",
+  "w": 1000,
+  "h": 289,
+  "box": [
+   [
+    0.595,
+    0.619,
+    0.395,
+    0.125
+   ],
+   [
+    0.01,
+    0.744,
+    0.46,
+    0.125
+   ]
+  ],
+  "who": "J. C. McClure",
+  "work": "The Sidereal Messenger 4, 246",
+  "short": "McClure's letter, 1885",
+  "lang": "en",
+  "how": "The observer's letter of 31 August 1885, two days after the observation, quoted by the editor of the journal.",
+  "text": "The new star, or star-like nucleus, which has recently appeared in the great nebula of Andromeda is a wonderful celestial phenomenon. It was first seen, in this country, so far as we know, by J. C. McClure, an amateur observer of Red Wing, Minnesota. In a private letter bearing date August 31st, Mr. McClure says: “Please look at the nebula of Andromeda. ==The star in the center I never saw until last Saturday night.==” The date of his first observation was then August 29th.",
+  "en": "",
+  "print": "Printed in Northfield, Minnesota, in October 1885. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1885SidM....4..246.",
+  "gap": 0,
+  "at": "Red Wing, Minnesota",
+  "note": "The next number of the journal gives 27 August instead, but the letter's own words point to Saturday, 29 August."
+ },
+ {
+  "year": 1885,
+  "when": "Aug 20",
+  "title": "S Andromedae, supernova in M31",
+  "rank": 11,
+  "image": "1885-pavey",
+  "w": 1000,
+  "h": 314,
+  "box": [
+   [
+    0.14,
+    0.51,
+    0.85,
+    0.124
+   ],
+   [
+    0.01,
+    0.634,
+    0.98,
+    0.131
+   ]
+  ],
+  "who": "Henry A. Pavey",
+  "work": "The Sidereal Messenger 4, 287",
+  "short": "Pavey's notes, 1885",
+  "lang": "en",
+  "how": "The observer's own notes, written on the evening of the observation and printed that autumn.",
+  "text": "“While engaged in making some miscellaneous observations this evening my attention was particularly directed to the great nebula in Andromeda, the central part of which, always bright, seemed very much brighter than ever before. In fact ==the center of the great nebula seems now to be occupied by a well-defined star which I estimated to be of the 6th or 7th magnitude.== The fainter portions of the nebula are not nearly so well-defined as as if the light of the nebula were overpowered by that of the star.",
+  "en": "",
+  "print": "Printed in Northfield, Minnesota, in November 1885. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1885SidM....4..280.",
+  "gap": 0,
+  "at": "Hillsborough, Ohio",
+  "note": "A note below the text gives the time and place: Sunday, 30 August 1885, from 9 to 11 in the evening, at Hillsborough, Ohio."
  },
  {
   "year": 1895,
@@ -838,5 +2451,228 @@
   "url": "https://adsabs.harvard.edu/full/1896ApJ.....3..162P",
   "gap": 0,
   "at": "Arequipa"
+ },
+ {
+  "year": 1895,
+  "when": "Jul 8",
+  "title": "Z Centauri, SN 1895B in the galaxy NGC 5253",
+  "rank": 2,
+  "image": "1895b-wendell",
+  "w": 1000,
+  "h": 222,
+  "box": [
+   [
+    0.58,
+    0.333,
+    0.41,
+    0.167
+   ],
+   [
+    0.01,
+    0.5,
+    0.98,
+    0.167
+   ],
+   [
+    0.01,
+    0.667,
+    0.287,
+    0.167
+   ]
+  ],
+  "who": "Edward C. Pickering",
+  "work": "Harvard College Observatory Circular No. 4",
+  "short": "Wendell at Cambridge, 1895",
+  "lang": "en",
+  "how": "The first notice of the star, dated 20 December 1895, from the director of the observatory where Oliver C. Wendell observed.",
+  "text": "On December 16, 1895, a faint photographic image of it, magnitude 10.9, was obtained with the 11 inch Draper Telescope, although it was very low, faint, and near the sun. ==On this date, and on December 19, it was also seen by Mr. O. C. Wendell with the 15 inch Equatorial as a star of about the eleventh magnitude.== An examination with a prism showed that the spectrum was monochromatic, and closely resembled that of the adjacent nebula.",
+  "en": "",
+  "print": "Printed in Cambridge, Massachusetts, in 1895. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1895HarCi...4....1P",
+  "gap": 0,
+  "at": "Cambridge, Massachusetts"
+ },
+ {
+  "year": 1895,
+  "when": "Jul 8",
+  "title": "Z Centauri, SN 1895B in the galaxy NGC 5253",
+  "rank": 3,
+  "image": "1895b-lick-table",
+  "w": 1000,
+  "h": 495,
+  "box": [
+   [
+    0.19,
+    0.141,
+    0.61,
+    0.075
+   ]
+  ],
+  "who": "W. W. Campbell and W. J. Hussey",
+  "work": "The Astronomical Journal 16, 85",
+  "short": "Estimates at Lick, 1895-96",
+  "lang": "en",
+  "how": "The observers' own list of their estimates, published by Hussey and dated 7 March 1896.",
+  "text": "New Star. ==1895 Dec. 22: 11.2, Campbell==; 29: 11.2. 1896 Jan. 1: 11.2; 2: 11.2; 27: 11.3. Feb. 5: 11.4; 7: 11.5. [Feb.] 8: 11.5, Hussey; 11: 11.5; 14: 11.5; 19: 11.5.",
+  "en": "",
+  "print": "Printed in Boston in 1896. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1896AJ.....16...85H",
+  "gap": 0,
+  "at": "Lick Observatory, California",
+  "note": "They compared the new star with a neighboring star that they took to be of magnitude 10.5."
+ },
+ {
+  "year": 1895,
+  "when": "Jul 8",
+  "title": "Z Centauri, SN 1895B in the galaxy NGC 5253",
+  "rank": 4,
+  "image": "1895b-campbell",
+  "w": 1000,
+  "h": 132,
+  "box": [
+   [
+    0.01,
+    0.038,
+    0.68,
+    0.295
+   ]
+  ],
+  "who": "W. W. Campbell",
+  "work": "The Astrophysical Journal 5, 234",
+  "short": "Campbell on its spectrum, 1897",
+  "lang": "en",
+  "how": "The observer's own report, printed a little over a year after the observation.",
+  "text": "[On the nights of 1895 December 22 and 29 I examined the] ==spectrum of the star—then 11.2 magnitude==—and was reasonably certain the spectrum was continuous, but the seeing was too poor to permit a definite decision. It was certainly not nebular.",
+  "en": "",
+  "print": "Printed in 1897. The words in square brackets stand at the foot of the page before. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1897ApJ.....5..233C",
+  "gap": 1,
+  "at": "Lick Observatory, California"
+ },
+ {
+  "year": 1895,
+  "when": "Jul 8",
+  "title": "Z Centauri, SN 1895B in the galaxy NGC 5253",
+  "rank": 5,
+  "image": "1895b-hussey",
+  "w": 1000,
+  "h": 506,
+  "box": [
+   [
+    0.01,
+    0.008,
+    0.548,
+    0.075
+   ],
+   [
+    0.06,
+    0.261,
+    0.93,
+    0.075
+   ],
+   [
+    0.01,
+    0.336,
+    0.565,
+    0.081
+   ]
+  ],
+  "who": "W. J. Hussey",
+  "work": "Publications of the Astronomical Society of the Pacific 8, 222",
+  "short": "Hussey on its fading, 1896",
+  "lang": "en",
+  "how": "The observer's own report, dated 15 July 1896, six days after the last of these observations.",
+  "text": "[I again looked up the Nova on June 11, 1896, and found that] ==it had decreased to 14.4 magnitude==, and that it was surrounded by a faint, irregular nebula which seemed to extend continuously to the bright nebula, N. G. C. 5253. ==On June 26th its brightness was estimated at 15¼, and on July 9th at nearly 16th magnitude.== On the last date it was difficult to detect the star in the midst of the nebula surrounding it. On this date the nebula about the star was seen plainly to be continuous with the bright, adjacent nebula, N. G. C. 5253, of which it seems to be a part. When the star was brighter, the nebula about it was not seen; this was no doubt due to the overpowering light of the star, for as the star faded, the nebula became more and more conspicuous.",
+  "en": "",
+  "print": "Printed in San Francisco in 1896. The words in square brackets stand at the foot of the page before. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1896PASP....8..220H",
+  "gap": 0,
+  "at": "Lick Observatory, California"
+ },
+ {
+  "year": 1895,
+  "when": "Jul 8",
+  "title": "Z Centauri, SN 1895B in the galaxy NGC 5253",
+  "rank": 6,
+  "image": "1895b-hussey-last",
+  "w": 1000,
+  "h": 511,
+  "box": [
+   [
+    0.185,
+    0.92,
+    0.36,
+    0.076
+   ]
+  ],
+  "who": "W. J. Hussey",
+  "work": "The Astronomical Journal 19, 32",
+  "short": "Hussey's last views, 1897-98",
+  "lang": "en",
+  "how": "The observer's own list, dated 2 May 1898, 11 days after the last observation.",
+  "text": "1897 Jan. 4: Invisible. Fainter than 16½. Apr. 4: Visible. 16¼, or somewhat fainter. May 2: Seen with difficulty. 16½, or fainter. June 6: Invisible. Fainter than 16½. 27: Invisible. Seeing not very good. Faintest stars visible about 16. July 4: Invisible. Dec. 28: Invisible. Seeing not very good. Faintest stars visible about 15½. 1898 Feb. 13: 16. Apr. 11: 16½. 12: 16½. Certainly fainter than star F. ==21: 16½, or fainter.==",
+  "en": "",
+  "print": "Printed in Boston in 1898. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1898AJ.....19...31H",
+  "gap": 3,
+  "at": "Lick Observatory, California"
+ },
+ {
+  "year": 1895,
+  "when": "Jul 8",
+  "title": "Z Centauri, SN 1895B in the galaxy NGC 5253",
+  "rank": 7,
+  "image": "1895b-walker-july",
+  "w": 1000,
+  "h": 824,
+  "box": [
+   [
+    0.225,
+    0.133,
+    0.705,
+    0.115
+   ]
+  ],
+  "who": "Arville D. Walker",
+  "work": "Annals of Harvard College Observatory 84, 196",
+  "short": "Harvard's July plates, 1923",
+  "lang": "en",
+  "how": "Measurements that two women at Harvard made on the photographs of 1895. The photographs were taken in July 1895, five months before anyone noticed the star.",
+  "text": "3359i: 12.8, F. ==3383b: 8.1, F==; 7.9, A. 3384b: 8.7, F; 8.2, A. 3385b: 8.1, F; 8.0, A. 3393b: 8.7, F.",
+  "en": "",
+  "print": "Printed in 1923. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1933AnHar..84..189W",
+  "gap": 28,
+  "at": "Arequipa",
+  "note": "The first column gives the day and the telescope: 3383 is 8 July 1895, 3384 is 9 July, 3385 is 10 July and 3393 is 18 July; b is the 8-inch Bache telescope, then at Arequipa. The magnitude in italics on 14 June (3359) means that the star was not visible. F stands for Williamina Fleming, who found the star, and A for Mary Applegate Beach."
+ },
+ {
+  "year": 1895,
+  "when": "Jul 8",
+  "title": "Z Centauri, SN 1895B in the galaxy NGC 5253",
+  "rank": 8,
+  "image": "1895b-walker-december",
+  "w": 1000,
+  "h": 827,
+  "box": [
+   [
+    0.225,
+    0.266,
+    0.705,
+    0.103
+   ]
+  ],
+  "who": "Arville D. Walker",
+  "work": "Annals of Harvard College Observatory 84, 196",
+  "short": "Harvard's December plates, 1923",
+  "lang": "en",
+  "how": "Measurements that two women at Harvard made on the photographs of December 1895.",
+  "text": "3543c: 12.1, F. 3543c: 12.3, F. ==3543c: 12.7, F==; 12.6, A. 3544c: 12.8, F; 12.8, A. 3544i: 12.3?, F. 3546i: 12.4, F.",
+  "en": "",
+  "print": "Printed in 1923. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1933AnHar..84..189W",
+  "gap": 28,
+  "at": "Cambridge, Massachusetts",
+  "note": "The first column gives the day and the telescope: 3543 is 15 December 1895, 3544 is 16 December and 3546 is 18 December; c is the 11-inch and i the 8-inch Draper telescope. A magnitude in italics (12.1, 12.3 and 12.4) means that the star was not visible and was fainter than that. F stands for Williamina Fleming, who found the star, and A for Mary Applegate Beach."
  }
 ]
