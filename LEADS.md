@@ -443,10 +443,6 @@ took much from late compilers (Frobesius, Lycosthenes, Schönning), so these say
 dates from Matteo Villani had missed this (1 March 1354, 9 February 1361) and are corrected from Villani's text. Dates that catalogs
 take from Pisa, Siena, Venice or England need the same check.
 
-**The 1117 and 1118 auroras of December.**
-- The 1118 Dec 20 aurora of Guillaume de Nangis repeats the words of the Gembloux chronicle for 16 Dec 1117. The two rows
-  could be merged.
-
 **Other leads.**
 - The Armenian date of the comet of 989 (5 August) places it before the Chinese discovery. The conversion rests on the feast of the
   Dormition, which Armenians keep near 15 August, so it needs a check.
@@ -509,16 +505,16 @@ would put an eruption near 700; we have no guest star in Puppis or Vela near the
 like Saturn's; it has since turned red. This is a real change in a star seen in antiquity, but a slow one with no date, so it has no
 row. The page would need a type for it.
 
-**Sunspots seen by eye.** The page now has a type for them: 195 records, from Yau & Stephenson (1988) for East Asia (entries of one
+**Sunspots seen by eye.** The page now has a type for them: 201 records, from Yau & Stephenson (1988) for East Asia (entries of one
 year and one court are folded together) and Simpson (2020) for the West, whose false and doubtful cases are left out. Left out of
 Yau & Stephenson: no. 151 (dated only to 1573-1619), no. 185 (seen during the total eclipse of 1650 Oct 25), and nos. 228 on (after 1900).
 Their no. 224 is the transit of Venus of 1874 Dec 9 (Hayakawa et al. 2019). Two reports from al-Andalus, by Ibn Rushd (perhaps 1068)
 and Ibn Bajja (about 1100-1140), look genuine but have no year. The Königsberg report of 1593 Apr 18 is undecided. Wang & Li (2022)
 have more Chinese records of 1618 that we have not added.
-`research/sunspots_auroras.py` asks whether red glows crowd around the spots. Of 112 spots dated to the day between 300 and 1609, 8 have
-a glow within three days, against about 2.3 when the spots are shifted by whole years, and 10 within a week against about 5. Windows of 15
-and 60 days do no better than shifts of one to three years; 30 days does slightly better. Much of the match may only show that both follow
-active decades. Two good cases are October 1604 (a Korean spot and Fabricius's auroras, FINDINGS.md 30) and December 1590: spots seen from an English ship on the 17th, 18th and 26th, and Tycho Brahe's
+`research/sunspots_auroras.py` asks whether red glows crowd around the spots. Of 118 spots dated to the day between 300 and 1609, 8 have
+a glow within three days, against about 2.7 when the spots are shifted by whole years. The fuller test is FINDINGS.md 201: the two follow
+each other over decades, and the link within days is not decided. Still folded into one row each: the Korean spots of 1185 (27 March, April,
+November) and the Chinese ones of 1371 (31 March, June-July, November). Two good cases are October 1604 (a Korean spot and Fabricius's auroras, FINDINGS.md 30) and December 1590: spots seen from an English ship on the 17th, 18th and 26th, and Tycho Brahe's
 aurora on the 20th, all in the new calendar.
 
 **Records against the 11-year cycle.** Two tests, both run by sliding the records in time and counting how often chance does as well.

@@ -3403,6 +3403,7 @@ CITATIONS += [
     (r"Wang & Li 2022", "https://doi.org/10.1007/s11207-022-02046-w"),
     (r"Carrasco et al\. 2020", "https://arxiv.org/abs/2011.00340"),
     (r"Neuhäuser et al\. 2020", "https://doi.org/10.1002/asna.202013654"),
+    (r"Willis & Stephenson 2001", "https://doi.org/10.5194/angeo-19-289-2001"),
     (r"Stephenson & Willis 1999", "https://scixplorer.org/abs/1999A%26G....40f..21S/abstract"),
     (r"Usoskin et al\. 2021", "https://arxiv.org/abs/2103.15112"),
     (r"Miyake et al\. 2026", "https://doi.org/10.1098/rsta.2025.0264"),

@@ -73,7 +73,7 @@ only that our sources do not say it. Neither proves that a claim is new. None of
 *Likely; known in part. Added before 2026-12-21.*
 - **Evidence.** Guillaume de Nangis uses the same words as the older Gembloux chronicle, which has them a year and a few days earlier.
   Fritz (1873, p. 18) already thought that the auroras of December 1117 and December 1118 were one. The match with Guillaume's words is ours.
-- **Register.** 1118 Dec 20.
+- **Register.** 1117 Dec 16, which now names the copy. The row of 1118 was removed on 2026-12-24.
 
 ### 22. Two more auroras in Tycho Brahe's log
 *Strong. Added 2026-12-21. Not in Fritz's catalog (1873); other lists not searched.*
@@ -1603,11 +1603,28 @@ the first Persian identification is not ours. Iranian journals were not searched
   0.8, and we take 0 +- 2. For 1408 we use the range of Yang, Vogt & Hoffmann (2025), -4 to 0.
 - **Could be wrong.** The method needs a nova that was found at its peak and followed until it faded. The law fits T Coronae Borealis (1866) and Nova Cygni 1876 for only about a week. In 1437 moonlight may have ended the record early.
 
+### 201. Sunspots seen by eye and auroras fade together when the Sun is quiet, but pairs days apart prove little
+
+*The slow link is firm, and known in outline; the link within days is not decided. Added 2026-12-24 (`papers/reports/spots-auroras.md`, kept out of the repository).*
+
+- **Decades.** From 960 to 1900 the spots recorded in East Asia and the auroras recorded in Europe and the Near East rise and fall together in 20-year steps. The rank correlation is 0.44 once the
+  number of comets, meteors and planets recorded is taken out; none of 44 shifts does as well. It stays positive (0.25 to 0.72) for steps of 10 to 40 years, for other starting years and for a simpler choice of auroras.
+- **Quiet periods.** In the Oort, Wolf, Spörer, Maunder and Dalton minima the Chinese spots fall to 12% of their usual share of the records and the Western auroras to 23%. Without these periods
+  the correlation is only 0.19, which 7 of 44 shifts reach.
+- **Years.** Spots and Western auroras each fall in years when carbon-14 (Usoskin et al. 2021) shows a more active Sun. The years with both are no more than good record-keeping explains.
+- **Days.** Nine spots have a secure aurora within 15 days, against 6.1 by chance (p 0.17); on a looser list it is 16 against 11.5 (p 0.11). Pairs that entered our data because of the link are left out:
+  1128, 1151, 1193, 1590 and 1604. The sample would often miss a link that only doubles the rate.
+- **Known before.** Bekli and Chadou (2019) found a correlation of 0.72 between smoothed counts for 800-1500, with both series mostly from East Asia. Willis et al. (2005) listed many of the pairs.
+  We add the comparison of separate archives, the correction for lost records and the estimate of chance. A limited SciX search found neither of the last two, so do not call them the first.
+- **Could be wrong.** One reader sorted the auroras; a check of 60 rows disagreed on 11. The long test has only 47 steps and five quiet periods.
+- **A date that is not a sighting.** Our row of 1370 gave 7 December as the day of a spot. Yau and Stephenson (1988, no. 120) have an edict of that day "because of the frequent black spots". The pair
+  with the auroras of November 1370 is therefore dropped here; the report still counts it (10 against 6.2).
+
 ## Tests over many records
 
 | No. | Question | Result | Code |
 |---|---|---|---|
-| 15 | Do red glows crowd around sunspots seen by eye, 300-1609? | *Suggestive.* 8 of 112 spots have a glow within three days, against 2.3 by chance; none of 68 shifts does as well. It was 7 before Fabricius's diary, which nobody chose for its sunspots, added the pair of 1604. Beyond a week or so the match may only show that both follow active decades. | `research/sunspots_auroras.py` |
+| 15 | Do red glows crowd around sunspots seen by eye, 300-1609? | *A hint at most.* 8 of 118 spots have a glow within three days, against about 2.7 by chance, but some of these pairs are in our data because of the link. Without them, and to 1900, it is 7 against 3.2 on a loose list of auroras and 3 against 1.8 on a strict one. See no. 201. | `research/sunspots_auroras.py` |
 | 16 | Do possible auroras of 960-10 BCE follow the solar cycle in tree rings? | *Null.* No closer to the peaks than chance. | `research/solar_cycles_bce.py` |
 | 17 | The same for 976-1441 | *Suggestive.* European and Syrian glows fall in stronger cycles (2 of 116 random shifts do as well); East Asian glows show little. | `research/solar_cycles_medieval.py` |
 | 18 | Do the records of 1559-1640 follow the cycles that Petrovay et al. (2026) found? | *Weak* for European glows (67% of years in the active part, 60% by chance, 7 of 80 shifts do as well), and the sources overlap. It was 71% and 4 of 80 before the diaries of Tycho and Fabricius were added. *Null* for sunspots and Korean glows. | `research/solar_cycles_1540_1640.py` |
