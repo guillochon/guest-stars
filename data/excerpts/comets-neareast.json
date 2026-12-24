@@ -1,5 +1,1211 @@
 [
  {
+  "year": -234,
+  "when": "Jan-Feb",
+  "title": "Broom star in the east",
+  "rank": 2,
+  "who": "The astronomers of Babylon",
+  "work": "Astronomical Diaries",
+  "short": "Babylonian diary, 234 BCE",
+  "lang": "akk",
+  "how": "Written in Akkadian on a clay tablet by the people who watched the sky in Babylon.",
+  "text": "ina ZALÁG ina dUTU.È.A ṣal-l[um-mu-ú …]",
+  "en": "last part of the night, ==a comet in the east== […]",
+  "at": "Babylonia",
+  "print": "We read it in the edition by Abraham Sachs and Hermann Hunger (tablet -234A, back, line 3).",
+  "url": "https://oracc.museum.upenn.edu/adsd/adart2/X202340/html",
+  "gap": 0,
+  "by": "Hermann Hunger, Astronomical Diaries, vol. 2 (Oracc)",
+  "by_url": "https://oracc.museum.upenn.edu/adsd/adart2/X202340/html",
+  "held": "Photographs of the clay tablet are not free to show. The link below opens the text and the translation of the whole tablet.",
+  "note": "The square brackets mark a broken place on the tablet."
+ },
+ {
+  "year": -210,
+  "when": "Jun-Jul",
+  "title": "Comet in Scorpius; broom star at Dajiao",
+  "rank": 1,
+  "who": "The astronomers of Babylon",
+  "work": "Astronomical Diaries",
+  "short": "Babylonian diary, 210 BCE",
+  "lang": "akk",
+  "how": "Written in Akkadian on a clay tablet by the people who watched the sky in Babylon.",
+  "text": "[… ṣal-lum-mu]-ú? ina KASKAL šu-ut dBE ina KI GÍR.TAB IGI TE HAB-rat mi-ših-šú ana KUR",
+  "en": "[…] … ==appeared in the path of Ea in the region of Scorpius; it was surrounded by stars?; its tail was toward the east==.",
+  "at": "Babylonia",
+  "print": "We read it in the edition by Abraham Sachs and Hermann Hunger (tablet -209D, back, line 12).",
+  "url": "https://oracc.museum.upenn.edu/adsd/adart2/X202094/html",
+  "gap": 0,
+  "by": "Hermann Hunger, Astronomical Diaries, vol. 2 (Oracc)",
+  "by_url": "https://oracc.museum.upenn.edu/adsd/adart2/X202094/html",
+  "held": "Photographs of the clay tablet are not free to show. The link below opens the text and the translation of the whole tablet.",
+  "note": "The word for the comet is broken away on the tablet and restored by the editors. The question mark is the translator’s."
+ },
+ {
+  "year": -164,
+  "when": "autumn",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "cn-164-diary",
+  "w": 841,
+  "h": 900,
+  "box": [
+   [
+    0.04,
+    0.1,
+    0.86,
+    0.75
+   ]
+  ],
+  "who": "The astronomers of Babylon",
+  "work": "Astronomical Diaries",
+  "short": "Babylonian diary, 164 BCE",
+  "lang": "akk",
+  "how": "Written in Akkadian on a clay tablet by the people who watched the sky in Babylon.",
+  "text": "[… MUL₂.ṣal]-lam-mu-u₂ ša₂ ina IGI-ma ina dUTU.E₃.A ina KASKAL šu-ut dDIŠ ina KI MUL₂.MUL₂ u MUL₂.GU₄.AN.NA IGI ana ŠU₂ x […] x u ina KASKAL šu-ut dBE DIB.DIB-iq",
+  "en": "[… ==the co]met which previously had been seen in the east in the path of Anu in the area of Pleiades and Taurus==, to the west … […] … and passed along in the path of Ea.",
+  "at": "Babylonia",
+  "print": "A photograph of the tablet in the British Museum (BM 41462) by Gavin Collins, who has put it in the public domain. The text is lines 16 and 17 of the edition by Abraham Sachs and Hermann Hunger (tablet -163B).",
+  "url": "https://oracc.museum.upenn.edu/adsd/adart3/X301632/html",
+  "gap": 0,
+  "by": "Hermann Hunger, Astronomical Diaries, vol. 3 (Oracc, CC BY-SA 3.0)",
+  "by_url": "https://oracc.museum.upenn.edu/adsd/adart3/X301632/html",
+  "note": "The square brackets mark broken places on the tablet, and the picture shows the whole tablet, not the two lines alone. The path of Anu is the belt of sky along the equator, and the path of Ea is the part south of it."
+ },
+ {
+  "year": -163,
+  "when": "Aug-Oct",
+  "title": "Comet above Corona; sun seen at night at Capua",
+  "rank": 1,
+  "who": "The astronomers of Babylon",
+  "work": "Astronomical Diaries",
+  "short": "Babylonian diary, 163 BCE",
+  "lang": "akk",
+  "how": "Written in Akkadian on a clay tablet by the people who watched the sky in Babylon.",
+  "text": "[…] 25 USAN MUL₂.ṣal-lum-mu-u₂ […] x x KUŠ₃? e kip-pat mi-šiḫ-šu₂ ana ULU₃",
+  "en": "[…] The 25th, first part of the night, ==a comet […] … cubit? above α Coronae, its tail to the south==",
+  "at": "Babylonia",
+  "print": "We read it in the edition by Abraham Sachs and Hermann Hunger (tablet -162, back, lines 8 and 9).",
+  "url": "https://oracc.museum.upenn.edu/adsd/adart3/X301620/html",
+  "gap": 0,
+  "by": "Hermann Hunger, Astronomical Diaries, vol. 3 (Oracc, CC BY-SA 3.0)",
+  "by_url": "https://oracc.museum.upenn.edu/adsd/adart3/X301620/html",
+  "held": "Photographs of the clay tablet are not free to show. The link below opens the text and the translation of the whole tablet.",
+  "note": "The square brackets mark broken places on the tablet. Alpha Coronae is the brightest star of the Northern Crown. A cubit in the sky is about two degrees."
+ },
+ {
+  "year": -157,
+  "when": "Oct-Nov",
+  "title": "Bushy star across Wei and Ji",
+  "rank": 3,
+  "who": "The astronomers of Babylon",
+  "work": "Astronomical Diaries",
+  "short": "Babylonian diary, 157 BCE",
+  "lang": "akk",
+  "how": "Written in Akkadian on a clay tablet by the people who watched the sky in Babylon.",
+  "text": "[…] U₄ 14 MUL₂.ṣal-lam-mu-u₂ ša₂ ina IGI-ma ina ITU.DU₆ U₄ 16.KAM₂ ina […]",
+  "en": "[…] the 14th day, ==the comet which previously in month VII on the 16th day in== […]",
+  "at": "Babylonia",
+  "print": "We read it in the edition by Abraham Sachs and Hermann Hunger (tablet -156B, line 19).",
+  "url": "https://oracc.museum.upenn.edu/adsd/adart3/X301562/html",
+  "gap": 0,
+  "by": "Hermann Hunger, Astronomical Diaries, vol. 3 (Oracc, CC BY-SA 3.0)",
+  "by_url": "https://oracc.museum.upenn.edu/adsd/adart3/X301562/html",
+  "held": "Photographs of the clay tablet are not free to show. The link below opens the text and the translation of the whole tablet.",
+  "note": "The square brackets mark broken places on the tablet."
+ },
+ {
+  "year": -138,
+  "when": "Apr-Jun",
+  "title": "Bushy star at Zhang",
+  "rank": 3,
+  "who": "The astronomers of Babylon",
+  "work": "Astronomical Diaries",
+  "short": "Babylonian diary, 138 BCE",
+  "lang": "akk",
+  "how": "Written in Akkadian on a clay tablet by the people who watched the sky in Babylon.",
+  "text": "ITU BI MUL₂.ṣal-lum-mu-u₂ ša₂ ina RIN₂ ŠU₂ GE₆ 20 ina ŠU₂ ina KI KASKAL […]",
+  "en": "That month, ==the comet which had set in Libra?, on the night of the 20th in the west in the area of the path of== […]",
+  "at": "Babylonia",
+  "print": "We read it in the edition by Abraham Sachs and Hermann Hunger (tablet -137A, line 15).",
+  "url": "https://oracc.museum.upenn.edu/adsd/adart3/X301371/html",
+  "gap": 0,
+  "by": "Hermann Hunger, Astronomical Diaries, vol. 3 (Oracc, CC BY-SA 3.0)",
+  "by_url": "https://oracc.museum.upenn.edu/adsd/adart3/X301371/html",
+  "held": "Photographs of the clay tablet are not free to show. The link below opens the text and the translation of the whole tablet.",
+  "note": "The square brackets mark broken places on the tablet, and the question mark is the translator’s."
+ },
+ {
+  "year": -120,
+  "when": "Apr-Jun",
+  "title": "Bushy star in the east",
+  "rank": 3,
+  "who": "The astronomers of Babylon",
+  "work": "Astronomical Diaries",
+  "short": "Babylonian diary, 120 BCE",
+  "lang": "akk",
+  "how": "Written in Akkadian on a clay tablet by the people who watched the sky in Babylon.",
+  "text": "[…] GE₆ 26 SAG GE₆ dṣal-lum-mu-u₂ ša₂ ina NIM? BAR U₄ 29.KAM₂ ina ḪUN ina KASKAL šu-ut d60 […]",
+  "en": "[… Ni]ght of the 26th, beginning of the night, ==the comet which [had appeared?] in the east? (in) month I on the 29th in Aries in the path of Anu==, […]",
+  "at": "Babylonia",
+  "print": "We read it in the edition by Abraham Sachs and Hermann Hunger (tablet -119A1, back, lines 3 and 4).",
+  "url": "https://oracc.museum.upenn.edu/adsd/adart3/X301191/html",
+  "gap": 0,
+  "by": "Hermann Hunger, Astronomical Diaries, vol. 3 (Oracc, CC BY-SA 3.0)",
+  "by_url": "https://oracc.museum.upenn.edu/adsd/adart3/X301191/html",
+  "held": "Photographs of the clay tablet are not free to show. The link below opens the text and the translation of the whole tablet.",
+  "note": "The square brackets mark broken places on the tablet, and the question marks are the translator’s. The path of Anu is the belt of sky along the equator."
+ },
+ {
+  "year": -110,
+  "when": "",
+  "title": "Comet with its tail to the west",
+  "rank": 1,
+  "who": "The astronomers of Babylon",
+  "work": "Astronomical Diaries",
+  "short": "Babylonian diary, 110 BCE",
+  "lang": "akk",
+  "how": "Written in Akkadian on a clay tablet by the people who watched the sky in Babylon.",
+  "text": "[ITU.GAN 30 … ṣal-lum-mu-u₂ …] IM.KUR.RA u mi-šiḫ-šu₂ ana IM.MAR.TU ina KASKAL šu-ut [den-lil₂ …]",
+  "en": "[Month IX, … ==a comet whose …] the east, and whose tail was to the west==, in the path of [the Enlil stars …]",
+  "at": "Babylonia",
+  "print": "We read it in the edition by Abraham Sachs and Hermann Hunger (tablet -109A, line 14).",
+  "url": "https://oracc.museum.upenn.edu/adsd/adart3/X301091/html",
+  "gap": 0,
+  "by": "Hermann Hunger, Astronomical Diaries, vol. 3 (Oracc, CC BY-SA 3.0)",
+  "by_url": "https://oracc.museum.upenn.edu/adsd/adart3/X301091/html",
+  "held": "Photographs of the clay tablet are not free to show. The link below opens the text and the translation of the whole tablet.",
+  "note": "The square brackets mark broken places on the tablet, which the editors filled in from a later line. The path of the Enlil stars is the northern part of the sky."
+ },
+ {
+  "year": -87,
+  "when": "Jul-Aug",
+  "title": "Halley's comet",
+  "rank": 2,
+  "who": "The astronomers of Babylon",
+  "work": "Astronomical Diaries",
+  "short": "Babylonian diary, 87 BCE",
+  "lang": "akk",
+  "how": "Written in Akkadian on a clay tablet by the people who watched the sky in Babylon.",
+  "text": "[… GE₆] 13 8 ME muš USAN dṣal-lam-mu-u₂ […] ša₂ ITU.ŠU u₄-mu al-la u₄-mu 1 KUŠ₃",
+  "en": "[… Night] of the 13th, moonrise to sunset: 8°, measured; first part of the night, ==a comet […] which (in) month IV day beyond day 1 cubit==",
+  "at": "Babylonia",
+  "print": "We read it in the edition by Abraham Sachs and Hermann Hunger (tablet -86A, back, lines 8 and 9).",
+  "url": "https://oracc.museum.upenn.edu/adsd/adart3/X300861/html",
+  "gap": 0,
+  "by": "Hermann Hunger, Astronomical Diaries, vol. 3 (Oracc, CC BY-SA 3.0)",
+  "by_url": "https://oracc.museum.upenn.edu/adsd/adart3/X300861/html",
+  "held": "Photographs of the clay tablet are not free to show. The link below opens the text and the translation of the whole tablet.",
+  "note": "The square brackets mark broken places on the tablet. The last words say that in the fourth month the comet moved about one cubit, or two degrees, a day."
+ },
+ {
+  "year": 66,
+  "when": "",
+  "title": "Sword-like star and a comet for a year",
+  "rank": 1,
+  "image": "cn-66-josephus",
+  "w": 1000,
+  "h": 187,
+  "box": [
+   [
+    0.08,
+    0.07,
+    0.89,
+    0.24
+   ],
+   [
+    0.08,
+    0.35,
+    0.89,
+    0.25
+   ],
+   [
+    0.08,
+    0.63,
+    0.61,
+    0.25
+   ]
+  ],
+  "who": "Josephus",
+  "work": "The Jewish War",
+  "short": "Josephus, about 75",
+  "lang": "en",
+  "how": "Written by a Jewish commander who was in the Roman camp during the siege of Jerusalem.",
+  "text": "… ==there was a star resembling a sword, which stood over the city, and a comet, that continued a whole year==.",
+  "print": "The picture shows the English translation by William Whiston, in an edition printed in 1859 (p. 370).",
+  "url": "https://archive.org/details/worksofflaviusjo12jose/page/n923",
+  "gap": 9,
+  "note": "Josephus lists it among the signs before the destruction of Jerusalem."
+ },
+ {
+  "year": 498,
+  "when": "Dec",
+  "title": "Broom star at Xuanyuan",
+  "rank": 2,
+  "image": "cn-498-edessa",
+  "w": 1000,
+  "h": 97,
+  "box": [
+   [
+    0.27,
+    0.5,
+    0.71,
+    0.4
+   ]
+  ],
+  "who": "The Chronicle of Edessa",
+  "work": "Chronicle of Edessa",
+  "short": "Chronicle of Edessa, about 540",
+  "lang": "la",
+  "how": "Written in Syriac by an unnamed person in Edessa from the records of the city.",
+  "text": "Mense kānūn ḥĕrāy (ianuarii), ==signum hastae simile apparuit in caelo multos dies==.",
+  "en": "In the month of the second Kanun (January), ==a sign like a spear appeared in the sky for many days==.",
+  "at": "Syria",
+  "print": "The picture shows the Latin translation by Ignazio Guidi, printed in Paris in 1903 (p. 8).",
+  "url": "https://archive.org/details/chronicaminorapa00guid/page/n15",
+  "gap": 41,
+  "note": "The year is 810 of the Greeks, so this is January 499."
+ },
+ {
+  "year": 500,
+  "when": "Jan",
+  "title": "Spear-shaped sign in the south-west",
+  "rank": 1,
+  "image": "cn-500-joshua",
+  "w": 1000,
+  "h": 224,
+  "box": [
+   [
+    0.18,
+    0.2,
+    0.8,
+    0.19
+   ],
+   [
+    0.02,
+    0.39,
+    0.84,
+    0.19
+   ]
+  ],
+  "who": "Joshua the Stylite",
+  "work": "Chronicle",
+  "short": "Joshua the Stylite, about 507",
+  "lang": "en",
+  "how": "Written in Syriac by a person who lived in Edessa and saw the sign.",
+  "text": "Again, in the latter Kânûn (January), ==we saw another sign in the exact southwest corner (γωνία) (of the heavens), which resembled a spear==. Some people said of it that it was the besom of destruction, and others said that it was the spear of war.",
+  "print": "The picture shows the English translation by William Wright, printed in Cambridge in 1882 (p. 27).",
+  "url": "https://archive.org/details/chronicleofjoshu00josh_0/page/n42",
+  "gap": 7,
+  "note": "A besom is a broom."
+ },
+ {
+  "year": 519,
+  "when": "Oct-Dec",
+  "title": "Comet in Italy listed by Pingré",
+  "rank": 1,
+  "image": "cn-519-michael",
+  "w": 1000,
+  "h": 621,
+  "box": [
+   [
+    0.32,
+    0.13,
+    0.62,
+    0.09
+   ],
+   [
+    0.05,
+    0.23,
+    0.8,
+    0.09
+   ]
+  ],
+  "who": "Michael the Syrian",
+  "work": "Chronicle, vol. 2 of the French translation",
+  "short": "Michael the Syrian, 1190s",
+  "lang": "fr",
+  "how": "Compiled in the 1190s from older Syriac chronicles.",
+  "text": "Au commencement du règne de Just[inian]us, ==parut en Orient une étoile sous l’aspect d’une grande lance==. La pointe de la lance était dirigée en bas, menaçante, et des rayons terribles en sortaient. Tout le monde les voyait. On l’appelle κομήτην, comme disent les Grecs. Sa vue remplit tout le monde de crainte, par la manière dont elle s’élevait et paraissait menaçante.",
+  "en": "At the beginning of the reign of Just[in]us [Justin I, emperor from July 518], ==a star appeared in the East that looked like a great lance==. The point of the lance was turned downward, threatening, and terrible rays came out of it. Everyone saw them. It is called a comet, as the Greeks say. The sight filled everyone with fear, because of the way in which it rose and looked threatening.",
+  "at": "Syria",
+  "print": "The picture shows the French translation by Jean-Baptiste Chabot (vol. 2, p. 170), printed in Paris in 1901.",
+  "url": "https://archive.org/details/MichelLeSyrien2/page/n174",
+  "gap": 675
+ },
+ {
+  "year": 539,
+  "when": "Nov 17",
+  "title": "Broom star from Nandou",
+  "rank": 1,
+  "image": "cn-539-michael",
+  "w": 1000,
+  "h": 102,
+  "box": [
+   [
+    0.69,
+    0,
+    0.3,
+    0.333
+   ],
+   [
+    0.01,
+    0.333,
+    0.2,
+    0.333
+   ]
+  ],
+  "who": "Michael the Syrian",
+  "work": "Chronicle, vol. 2 of the French translation",
+  "short": "Michael the Syrian, 1190s",
+  "lang": "fr",
+  "how": "Compiled in the 1190s from older Syriac chronicles.",
+  "text": "En l’an 11 de Justinianus, qui est l’an 850 des Grecs, ==une grande et effrayante comète apparut==, bien des jours, au moment du soir. Et en cette même année, la paix entre les empires fut rompue.",
+  "en": "In the 11th year of Justinian, which is the year 850 of the Greeks [October 538 to September 539], ==a great and frightening comet appeared== for many days at evening time. And in this same year the peace between the empires [Rome and Persia] was broken.",
+  "at": "Syria",
+  "print": "The picture shows the French translation by Jean-Baptiste Chabot (vol. 2, p. 205), printed in Paris in 1901.",
+  "url": "https://archive.org/details/MichelLeSyrien2/page/n209",
+  "gap": 655
+ },
+ {
+  "year": 539,
+  "when": "Nov 17",
+  "title": "Broom star from Nandou",
+  "rank": 2,
+  "image": "cn-539-edessa",
+  "w": 1000,
+  "h": 140,
+  "box": [
+   [
+    0.53,
+    0.32,
+    0.46,
+    0.3
+   ],
+   [
+    0.01,
+    0.64,
+    0.23,
+    0.26
+   ]
+  ],
+  "who": "The Chronicle of Edessa",
+  "work": "Chronicle of Edessa",
+  "short": "Chronicle of Edessa, about 540",
+  "lang": "la",
+  "how": "Written in Syriac by an unnamed person in Edessa from the records of the city.",
+  "text": "Anno 13 imperii Iustiniani, qui fuit annus 850, indictione 2, die 5 tešrīn qĕdēm (octobris), ==signum hastae in speciem in caelo apparuit==.",
+  "en": "In the 13th year of the reign of Justinian, which was the year 850, in the second indiction, on 5 October, ==a sign in the form of a spear appeared in the sky==.",
+  "at": "Syria",
+  "print": "The picture shows the Latin translation by Ignazio Guidi, printed in Paris in 1903 (p. 10).",
+  "url": "https://archive.org/details/chronicaminorapa00guid/page/n17",
+  "gap": 2,
+  "note": "The year is 850 of the Greeks, which began in October 538."
+ },
+ {
+  "year": 565,
+  "when": "Jul 22",
+  "title": "Broom star at Santai",
+  "rank": 1,
+  "image": "cn-565-michael",
+  "w": 1000,
+  "h": 76,
+  "box": [
+   [
+    0.37,
+    0,
+    0.62,
+    0.5
+   ],
+   [
+    0.01,
+    0.5,
+    0.14,
+    0.5
+   ]
+  ],
+  "who": "Michael the Syrian",
+  "work": "Chronicle, vol. 2 of the French translation",
+  "short": "Michael the Syrian, 1190s",
+  "lang": "fr",
+  "how": "Compiled in the 1190s from older Syriac chronicles.",
+  "text": "En l’an 39 de Justinianus, ==apparut pendant trois mois une comète, comme une lance de feu== ; lorsque l’empereur mourut, elle [disparut] et n’apparut plus de nouveau.",
+  "en": "In the 39th year of Justinian ==a comet like a lance of fire appeared for three months==. When the emperor died [14 November 565] it [vanished] and did not appear again.",
+  "at": "Syria",
+  "print": "The picture shows the French translation by Jean-Baptiste Chabot (vol. 2, p. 271), printed in Paris in 1901.",
+  "url": "https://archive.org/details/MichelLeSyrien2/page/n275",
+  "gap": 630
+ },
+ {
+  "year": 634,
+  "when": "Sep 22",
+  "title": "Bushy star at Xu and Wei for 11 days",
+  "rank": 1,
+  "image": "cn-634-michael",
+  "w": 1000,
+  "h": 139,
+  "box": [
+   [
+    0.34,
+    0.25,
+    0.65,
+    0.25
+   ],
+   [
+    0.01,
+    0.5,
+    0.59,
+    0.25
+   ]
+  ],
+  "who": "Michael the Syrian",
+  "work": "Chronicle, vol. 2 of the French translation",
+  "short": "Michael the Syrian, 1190s",
+  "lang": "fr",
+  "how": "Compiled in the 1190s from older Syriac chronicles.",
+  "text": "En l’an 945 des Grecs, il y eut un violent tremblement de terre, au mois d’îloul, et après le tremblement, ==il y eut un signe dans le ciel; il se présenta sous la forme d’un glaive s’étendant du sud au nord==, et demeura pendant 30 jours. Il sembla à plusieurs qu’il signifiait la venue des Ṭaiyayê.",
+  "en": "In the year 945 of the Greeks [October 633 to September 634] there was a violent earthquake in the month of Elul [September]. After the earthquake ==there was a sign in the sky. It had the shape of a sword that stretched from the south to the north==, and it stayed for 30 days. It seemed to many that it meant the coming of the Tayyaye [the Arabs].",
+  "at": "Syria",
+  "print": "The picture shows the French translation by Jean-Baptiste Chabot (vol. 2, p. 414), printed in Paris in 1901.",
+  "url": "https://archive.org/details/MichelLeSyrien2/page/n418",
+  "gap": 560
+ },
+ {
+  "year": 639,
+  "when": "Apr 30",
+  "title": "Bushy star at Bi and Mao",
+  "rank": 1,
+  "image": "cn-639-michael",
+  "w": 1000,
+  "h": 277,
+  "box": [
+   [
+    0.37,
+    0.5,
+    0.61,
+    0.25
+   ],
+   [
+    0.02,
+    0.75,
+    0.71,
+    0.25
+   ]
+  ],
+  "who": "Michael the Syrian",
+  "work": "Chronicle, vol. 2 of the French translation",
+  "short": "Michael the Syrian, 1190s",
+  "lang": "fr",
+  "how": "Compiled in the 1190s from older Syriac chronicles.",
+  "text": "A cette époque, il y eut une forte épidémie dans tous les pays de Syrie et de Phénicie; et ==on vit une grande comète qui avait l’aspect d’une lance==.",
+  "en": "At this time there was a severe epidemic in all the lands of Syria and Phoenicia, and ==a great comet was seen that looked like a lance==.",
+  "at": "Syria",
+  "print": "The picture shows the French translation by Jean-Baptiste Chabot (vol. 2, p. 419), printed in Paris in 1901.",
+  "url": "https://archive.org/details/MichelLeSyrien2/page/n423",
+  "gap": 555,
+  "note": "The passage has no exact date, so it may be about another comet of these years."
+ },
+ {
+  "year": 676,
+  "when": "Sep 4",
+  "title": "Broom star at Dongjing for 58 days",
+  "rank": 1,
+  "image": "cn-676-michael",
+  "w": 1000,
+  "h": 284,
+  "box": [
+   [
+    0.38,
+    0,
+    0.6,
+    0.25
+   ],
+   [
+    0.02,
+    0.25,
+    0.37,
+    0.25
+   ]
+  ],
+  "who": "Michael the Syrian",
+  "work": "Chronicle, vol. 2 of the French translation",
+  "short": "Michael the Syrian, 1190s",
+  "lang": "fr",
+  "how": "Compiled in the 1190s from older Syriac chronicles.",
+  "text": "En l’an 988, ==une comète terrible apparut, le matin==, depuis le 28 de ’ab (août) jusqu’au 26 de tešrîn Iᵉʳ (oct.) : soixante jours.",
+  "en": "In the year 988 [the Greek year that began in October 676], ==a terrible comet appeared in the morning==, from the 28th of Ab (August) to the 26th of the first Teshrin (October): sixty days.",
+  "at": "Syria",
+  "print": "The picture shows the French translation by Jean-Baptiste Chabot (vol. 2, p. 456), printed in Paris in 1901.",
+  "url": "https://archive.org/details/MichelLeSyrien2/page/n460",
+  "gap": 520
+ },
+ {
+  "year": 676,
+  "when": "Sep 4",
+  "title": "Broom star at Dongjing for 58 days",
+  "rank": 2,
+  "image": "cn-676-elias",
+  "w": 1000,
+  "h": 217,
+  "box": [
+   [
+    0.23,
+    0.21,
+    0.74,
+    0.19
+   ],
+   [
+    0.03,
+    0.4,
+    0.23,
+    0.19
+   ]
+  ],
+  "who": "Elias of Nisibis",
+  "work": "Chronography",
+  "short": "Elias of Nisibis, 1019",
+  "lang": "fr",
+  "how": "Written in Syriac and Arabic by a bishop who names his older sources, here al-Khwarizmi and Jacob of Edessa.",
+  "text": "==En lequel on vit une effrayante comète éclatante comme le jour.== Elle commença [à paraître] à partir du 28 Ab et demeura [visible] jusqu’au 26 Tešrīn I [26 octobre 676] (Kuwārazmī. — Jacques d’Édesse).",
+  "en": "==In this year a frightful comet was seen, as bright as the day.== It began to appear on 28 August and stayed visible until 26 October. (Al-Khwarizmi; Jacob of Edessa.)",
+  "at": "Syria",
+  "print": "The picture shows the French translation by Louis-Joseph Delaporte, printed in Paris in 1910 (p. 91).",
+  "url": "https://archive.org/details/LaChronographieDelieBarShinaya/page/n119",
+  "gap": 343
+ },
+ {
+  "year": 683,
+  "when": "Apr 20",
+  "title": "Broom star north of Wuche for 25 days",
+  "rank": 1,
+  "image": "cn-683-michael",
+  "w": 1000,
+  "h": 144,
+  "box": [
+   [
+    0.48,
+    0,
+    0.49,
+    0.5
+   ],
+   [
+    0.03,
+    0.5,
+    0.68,
+    0.5
+   ]
+  ],
+  "who": "Michael the Syrian",
+  "work": "Chronicle, vol. 2 of the French translation",
+  "short": "Michael the Syrian, 1190s",
+  "lang": "fr",
+  "how": "Compiled in the 1190s from older Syriac chronicles.",
+  "text": "A cette époque, ==apparut une grande comète, pendant onze jours==.",
+  "en": "At this time ==a great comet appeared for eleven days==.",
+  "at": "Syria",
+  "print": "The picture shows the French translation by Jean-Baptiste Chabot (vol. 2, p. 470), printed in Paris in 1901.",
+  "url": "https://archive.org/details/MichelLeSyrien2/page/n476",
+  "gap": 510,
+  "note": "The passage has no exact date. It follows events of about 683."
+ },
+ {
+  "year": 684,
+  "when": "Sep 6",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "cn-684-michael",
+  "w": 1000,
+  "h": 396,
+  "box": [
+   [
+    0.29,
+    0,
+    0.68,
+    0.167
+   ],
+   [
+    0.04,
+    0.167,
+    0.91,
+    0.167
+   ]
+  ],
+  "who": "Michael the Syrian",
+  "work": "Chronicle, vol. 2 of the French translation",
+  "short": "Michael the Syrian, 1190s",
+  "lang": "fr",
+  "how": "Compiled in the 1190s from older Syriac chronicles.",
+  "text": "Ensuite ==une grande comète apparut de nouveau, le soir, pendant 41 jours==; puis d’autres apparurent en face de celle-ci pendant sept jours. Elles commencèrent au mois d’éloul de l’année 995.",
+  "en": "Then ==a great comet appeared again, in the evening, for 41 days==. Others then appeared opposite it for seven days. They began in the month of Elul of the year 995 [September 684].",
+  "at": "Syria",
+  "print": "The picture shows the French translation by Jean-Baptiste Chabot (vol. 2, p. 471), printed in Paris in 1901.",
+  "url": "https://archive.org/details/MichelLeSyrien2/page/n477",
+  "gap": 510
+ },
+ {
+  "year": 744,
+  "when": "winter",
+  "title": "Ominous star in mid-heaven for ten days",
+  "rank": 1,
+  "image": "cn-744-michael",
+  "w": 1000,
+  "h": 475,
+  "box": [
+   [
+    0.27,
+    0.143,
+    0.7,
+    0.143
+   ],
+   [
+    0.02,
+    0.286,
+    0.38,
+    0.143
+   ]
+  ],
+  "who": "Michael the Syrian",
+  "work": "Chronicle, vol. 2 of the French translation",
+  "short": "Michael the Syrian, 1190s",
+  "lang": "fr",
+  "how": "Compiled in the 1190s from older Syriac chronicles.",
+  "text": "L’année suivante, ==apparut dans le ciel, comme une demi-lune==, dans la région septentrionale, et peu à peu, dans un temps assez long, elle passa dans la région méridionale, puis retourna dans celle du nord et descendit sous terre.",
+  "en": "The following year ==there appeared in the sky something like a half-moon==, in the northern region. Little by little, over quite a long time, it passed into the southern region, then returned to the northern one and went down below the earth.",
+  "at": "Syria",
+  "print": "The picture shows the French translation by Jean-Baptiste Chabot (vol. 2, p. 507), printed in Paris in 1901.",
+  "url": "https://archive.org/details/MichelLeSyrien2/page/n513",
+  "gap": 450,
+  "note": "The passage does not call it a comet, so it is uncertain that it is about the same object as the Korean record."
+ },
+ {
+  "year": 745,
+  "when": "Jan 8",
+  "title": "Bushy star at Tiandajiangjun",
+  "rank": 1,
+  "image": "cn-745-michael",
+  "w": 1000,
+  "h": 336,
+  "box": [
+   [
+    0.46,
+    0.2,
+    0.52,
+    0.2
+   ],
+   [
+    0.02,
+    0.4,
+    0.96,
+    0.2
+   ],
+   [
+    0.02,
+    0.6,
+    0.46,
+    0.2
+   ]
+  ],
+  "who": "Michael the Syrian",
+  "work": "Chronicle, vol. 2 of the French translation",
+  "short": "Michael the Syrian, 1190s",
+  "lang": "fr",
+  "how": "Compiled in the 1190s from older Syriac chronicles.",
+  "text": "Et, à partir du jour où ces bolides commencèrent à filer, ==on vit près de la voie lactée une étoile qui paraissait aussi grande que la lune==; elle demeura quatre jours.",
+  "en": "From the day when these fireballs began to fly, ==a star that looked as large as the Moon was seen near the Milky Way==. It stayed for four days.",
+  "at": "Syria",
+  "print": "The picture shows the French translation by Jean-Baptiste Chabot (vol. 2, p. 508), printed in Paris in 1901.",
+  "url": "https://archive.org/details/MichelLeSyrien2/page/n514",
+  "gap": 450
+ },
+ {
+  "year": 760,
+  "when": "May 16",
+  "title": "Halley's comet",
+  "rank": 2,
+  "image": "cn-760-michael",
+  "w": 1000,
+  "h": 277,
+  "box": [
+   [
+    0.55,
+    0,
+    0.43,
+    0.25
+   ],
+   [
+    0.03,
+    0.25,
+    0.94,
+    0.25
+   ],
+   [
+    0.03,
+    0.5,
+    0.16,
+    0.25
+   ]
+  ],
+  "who": "Michael the Syrian",
+  "work": "Chronicle, vol. 2 of the French translation",
+  "short": "Michael the Syrian, 1190s",
+  "lang": "fr",
+  "how": "Compiled in the 1190s from older Syriac chronicles.",
+  "text": "La même année, ==l’étoile surnommée le Glaive, apparut avant le lever du soleil==, tendant de la région occidentale vers la région orientale.",
+  "en": "In the same year ==the star that is called the Sword appeared before sunrise==, stretching from the western region toward the eastern region.",
+  "at": "Syria",
+  "print": "The picture shows the French translation by Jean-Baptiste Chabot (vol. 2, p. 520), printed in Paris in 1901.",
+  "url": "https://archive.org/details/MichelLeSyrien2/page/n526",
+  "gap": 435
+ },
+ {
+  "year": 837,
+  "when": "Mar 22",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "cn-837-athir",
+  "w": 1000,
+  "h": 338,
+  "box": [
+   [
+    0.02,
+    0,
+    0.23,
+    0.2
+   ],
+   [
+    0.61,
+    0.2,
+    0.37,
+    0.2
+   ],
+   [
+    0.02,
+    0.2,
+    0.22,
+    0.2
+   ]
+  ],
+  "who": "Ibn al-Athir",
+  "work": "Al-Kamil fi al-tarikh, year 222",
+  "short": "Ibn al-Athir, about 1230",
+  "lang": "ar",
+  "how": "Written about 1230 in Mosul (northern Iraq). It quotes the history of Ibn Abi Usama, who died in 896.",
+  "text": "وفيها ==ظهر عن يسار القبلة كوكب== فبقى يُرَى نحوًا من اربعين ليلة ==وله شبه الذنب== وكان اوّل ما طلع نحو المغرب ثم رئى بعد ذلك نحو المشرق وكان طويلًا جدًّا فهال الناس ذلك وعظم عليهم ذكره ابن ابى أُسامة فى تاريخه وهو من الثقات الاثبات",
+  "en": "In this year [AH 222: December 836 to December 837] ==a star appeared to the left of the qibla== [the direction of prayer, toward Mecca]. It was seen for about forty nights, ==and it had something like a tail==. When it first rose it was toward the west; afterward it was seen toward the east. It was very long, and it frightened the people and weighed on them. Ibn Abi Usama mentions it in his history, and he is one of the reliable and trustworthy authorities.",
+  "at": "Islamic world",
+  "print": "From the edition by Carl Johan Tornberg, printed in Leiden between 1851 and 1876 (vol. 6, p. 337).",
+  "url": "https://archive.org/details/kamil-Tornberg/kamil-Tornberg-vol-06/page/n343",
+  "gap": 390
+ },
+ {
+  "year": 838,
+  "when": "Nov 11",
+  "title": "Broom star above Antares across the sky",
+  "rank": 1,
+  "image": "cn-838-michael",
+  "w": 1000,
+  "h": 479,
+  "box": [
+   [
+    0.2,
+    0.143,
+    0.78,
+    0.143
+   ],
+   [
+    0.03,
+    0.286,
+    0.47,
+    0.143
+   ]
+  ],
+  "who": "Michael the Syrian",
+  "work": "Chronicle, vol. 3 of the French translation",
+  "short": "Michael the Syrian, 1190s",
+  "lang": "fr",
+  "how": "Compiled in the 1190s from older Syriac chronicles.",
+  "text": "En l’an 1149, au mois de tešrîn II (nov.), ==apparut une étoile caudée dans la région du sud-est==; ses rayons étaient dirigés vers l’Occident. Pendant 15 jours elle se leva avant que l’Orient ne fût éclairé, et elle était visible jusqu’à ce que la lumière du soleil se levât.",
+  "en": "In the year 1149 [of the Greeks], in the month of the second Teshrin (November), ==a star with a tail appeared in the region of the southeast==. Its rays were turned toward the west. For 15 days it rose before the east grew light, and it could be seen until the light of the Sun came up.",
+  "at": "Syria",
+  "print": "The picture shows the French translation by Jean-Baptiste Chabot (vol. 3, p. 97), printed in Paris in 1905.",
+  "url": "https://archive.org/details/MichelLeSyrien3/michael_the_syrian3/page/n105",
+  "gap": 355,
+  "note": "November of the year 1149 of the Greeks was in 837, but the description fits the comet of November 838."
+ },
+ {
+  "year": 891,
+  "when": "May 12",
+  "title": "Broom star from Santai into Taiwei",
+  "rank": 1,
+  "image": "cn-891-tabari",
+  "w": 1000,
+  "h": 136,
+  "box": [
+   [
+    0.02,
+    0,
+    0.53,
+    0.5
+   ],
+   [
+    0.83,
+    0.5,
+    0.16,
+    0.5
+   ]
+  ],
+  "who": "Al-Tabari",
+  "work": "History of the prophets and kings, year 278",
+  "short": "Al-Tabari, about 915",
+  "lang": "ar",
+  "how": "Al-Tabari lived in Baghdad at the time and finished the book about 915.",
+  "text": "ولليلتين بقيتا من المحرّم منها ==طلع كوكب ذو جمّة ثم صارت الجمّة ذوَّابة==",
+  "en": "When two nights were left of Muharram of this year [AH 278; about 12 May 891], ==a star with a head of hair rose. Then the head of hair became a long lock.==",
+  "at": "Baghdad",
+  "print": "From the edition by Michael Jan de Goeje and others, printed in Leiden between 1879 and 1901 (3rd series, p. 2119).",
+  "url": "https://archive.org/details/india.history.resource.86990/page/n211",
+  "gap": 20
+ },
+ {
+  "year": 891,
+  "when": "May 12",
+  "title": "Broom star from Santai into Taiwei",
+  "rank": 2,
+  "who": "Ibn al-Jawzi",
+  "work": "al-Muntazam",
+  "short": "Ibn al-Jawzi, before 1201",
+  "lang": "ar",
+  "how": "Written in Arabic by a scholar of Baghdad from older histories.",
+  "text": "==وطلع لليلتين بقيتا من المحرم كوكب ذو جمة، ثم صارت الجمة ذؤابة==.",
+  "en": "==With two nights left of Muharram a star with a shock of hair rose, and then the shock became a long lock.==",
+  "at": "Islamic world",
+  "print": "We read it in the text of a modern printed edition (vol. 12, p. 287).",
+  "url": "https://shamela.ws/book/12406/4099",
+  "gap": 300,
+  "note": "The year is AH 278. The night is about 12 May 891.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 905,
+  "when": "May 18",
+  "title": "Blood-red star with rays across the sky",
+  "rank": 1,
+  "image": "cn-905-athir",
+  "w": 1000,
+  "h": 142,
+  "box": [
+   [
+    0.19,
+    0.5,
+    0.7,
+    0.5
+   ]
+  ],
+  "who": "Ibn al-Athir",
+  "work": "Al-Kamil fi al-tarikh, year 292",
+  "short": "Ibn al-Athir, about 1230",
+  "lang": "ar",
+  "how": "Written about 1230 in Mosul (northern Iraq) from older chronicles.",
+  "text": "وفيها فى العشرين من ايار ==طلع كوكب له ذنب عظيم جدًّا فى برج الجوزآء==",
+  "en": "In this year [AH 292], on 20 Ayyar [May], ==a star with a very great tail rose in the sign of Gemini==.",
+  "at": "Baghdad",
+  "print": "From the edition by Carl Johan Tornberg, printed in Leiden between 1851 and 1876 (vol. 7, p. 371).",
+  "url": "https://archive.org/details/kamil-Tornberg/kamil-Tornberg-vol-07/page/n375",
+  "gap": 325
+ },
+ {
+  "year": 907,
+  "when": "Apr 7",
+  "title": "Broom star near Venus",
+  "rank": 1,
+  "who": "Ibn al-Jawzi",
+  "work": "al-Muntazam",
+  "short": "Ibn al-Jawzi, before 1201",
+  "lang": "ar",
+  "how": "Written in Arabic by a scholar of Baghdad from older histories.",
+  "text": "وفي هذه السنة ==طلع كوكب الذنب من ناحية المغرب==، وكثرت الأمطار حتى غرقت المنازل.",
+  "en": "In this year ==the star with the tail rose in the direction of the west==, and there was so much rain that the houses were flooded.",
+  "at": "Islamic world",
+  "print": "We read it in the text of a modern printed edition (vol. 13, p. 50).",
+  "url": "https://shamela.ws/book/12406/4283",
+  "gap": 280,
+  "note": "The year is AH 294, which ran from October 906 to October 907.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 912,
+  "when": "May 15",
+  "title": "Halley's comet",
+  "rank": 1,
+  "who": "Ibn al-Jawzi",
+  "work": "al-Muntazam",
+  "short": "Ibn al-Jawzi, before 1201",
+  "lang": "ar",
+  "how": "Written in Arabic by a scholar of Baghdad from older histories.",
+  "text": "فمن الحوادث فيها: أنه ==ظهرت ثلاثة كواكب مذنبة. ظهر أحدها ليلة الخميس لخمس بقين من رمضان في برج الأسد==، وظهر الثاني في ليلة الثلاثاء لإحدى عشرة ليلة خلت من ذي القعدة في المشرق، وظهر الثالث ليلة الأربعاء لعشر بقين من ذي القعدة في برج العقرب، وبقيت أياما ثم اضمحلت.",
+  "en": "Among the events of this year: ==three stars with tails appeared. One of them appeared in the night of Thursday, with five nights left of Ramadan, in the sign of Leo.== The second appeared in the night of Tuesday, when eleven nights of Dhu al-Qa‘da had passed, in the east. The third appeared in the night of Wednesday, with ten nights left of Dhu al-Qa‘da, in the sign of Scorpius. They stayed for some days and then faded away.",
+  "at": "Islamic world",
+  "print": "We read it in the text of a modern printed edition (vol. 13, p. 123).",
+  "url": "https://shamela.ws/book/12406/4356",
+  "gap": 280,
+  "note": "The year is AH 299. The three dates fall in the middle of May, at the end of June and in the second week of July 912.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 941,
+  "when": "Aug-Sep",
+  "title": "Bushy star at Tianshi for 70 days",
+  "rank": 1,
+  "image": "cn-941-athir",
+  "w": 1000,
+  "h": 266,
+  "box": [
+   [
+    0.08,
+    0,
+    0.51,
+    0.25
+   ]
+  ],
+  "who": "Ibn al-Athir",
+  "work": "Al-Kamil fi al-tarikh, year 330",
+  "short": "Ibn al-Athir, about 1230",
+  "lang": "ar",
+  "how": "Written about 1230 in Mosul (northern Iraq) from older chronicles.",
+  "text": "وفيها ==ظهر كوكب فى المحرّم بذنب عظيم== فى اوّل برج القوس واخر برج العقرب بين الغرب والشمال وكان راسه فى المغرب وذنبه فى المشرق وكان عظيمًا منتشر الذنب وبقى ظاهرًا ثلاثة عشر يومًا وسار فى القوس والجدى ثم اضمحلّ",
+  "en": "In this year ==a star with a great tail appeared in Muharram== [September to October 941], at the beginning of the sign of Sagittarius and the end of the sign of Scorpius, between west and north. Its head was in the west and its tail in the east. It was large, with a spreading tail. It stayed in sight for thirteen days, moved through Sagittarius and Capricorn, and then faded away.",
+  "at": "Islamic world",
+  "print": "From the edition by Carl Johan Tornberg, printed in Leiden between 1851 and 1876 (vol. 8, p. 293).",
+  "url": "https://archive.org/details/kamil-Tornberg/kamil-Tornberg-vol-08/page/n297",
+  "gap": 290
+ },
+ {
+  "year": 941,
+  "when": "Aug-Sep",
+  "title": "Bushy star at Tianshi for 70 days",
+  "rank": 2,
+  "who": "Ibn al-Jawzi",
+  "work": "al-Muntazam",
+  "short": "Ibn al-Jawzi, before 1201",
+  "lang": "ar",
+  "how": "Written in Arabic by a scholar of Baghdad from older histories.",
+  "text": "ظهر في المحرم ==كوكب مذنب رأسه إلى الغرب وذنبه إلى الشرق، وكان عظيما جدا منتشر الذنب==، وبقي ثلاثة عشر يوما إلى أن اضمحل.",
+  "en": "In Muharram there appeared ==a star with a tail, its head toward the west and its tail toward the east. It was very large, with a wide tail==, and it stayed for thirteen days until it faded away.",
+  "at": "Islamic world",
+  "print": "We read it in the text of a modern printed edition (vol. 14, p. 19).",
+  "url": "https://shamela.ws/book/12406/4653",
+  "gap": 250,
+  "note": "Muharram of AH 330 began about 26 September 941.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 947,
+  "when": "Sep 12",
+  "title": "Broom star low in the east",
+  "rank": 1,
+  "image": "cn-947-athir",
+  "w": 1000,
+  "h": 138,
+  "box": [
+   [
+    0.02,
+    0,
+    0.57,
+    0.5
+   ]
+  ],
+  "who": "Ibn al-Athir",
+  "work": "Al-Kamil fi al-tarikh, year 336",
+  "short": "Ibn al-Athir, about 1230",
+  "lang": "ar",
+  "how": "Written about 1230 in Mosul (northern Iraq) from older chronicles.",
+  "text": "فى هذه السنة فى صفر ==ظهر كوكب له ذنب طوله نحو ذراعين== فى المشرق وبقى نحو عشرة ايّام واضمحلّ",
+  "en": "In this year, in Safar [August to September 947], ==a star with a tail about two cubits long appeared== in the east. It stayed for about ten days and faded away.",
+  "at": "Islamic world",
+  "print": "From the edition by Carl Johan Tornberg, printed in Leiden between 1851 and 1876 (vol. 8, p. 358).",
+  "url": "https://archive.org/details/kamil-Tornberg/kamil-Tornberg-vol-08/page/n362",
+  "gap": 280
+ },
+ {
+  "year": 947,
+  "when": "Sep 12",
+  "title": "Broom star low in the east",
+  "rank": 2,
+  "who": "Ibn al-Jawzi",
+  "work": "al-Muntazam",
+  "short": "Ibn al-Jawzi, before 1201",
+  "lang": "ar",
+  "how": "Written in Arabic by a scholar of Baghdad from older histories.",
+  "text": "==ظهر كوكب مذنب في صفر من ناحية المشرق طوله نحو ذراعين== فمكث عشرة أيام ثم اضمحل.",
+  "en": "==In Safar a star with a tail appeared in the east, about two cubits long.== It stayed for ten days and then faded away.",
+  "at": "Islamic world",
+  "print": "We read it in the text of a modern printed edition (vol. 14, p. 64).",
+  "url": "https://shamela.ws/book/12406/4698",
+  "gap": 240,
+  "note": "Safar of AH 336 began about 22 August 947.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 962,
+  "when": "Jan 28",
+  "title": "Guest star with a tail at Tianshi",
+  "rank": 1,
+  "who": "The Bustan al-jami‘",
+  "work": "al-Bustan al-jami‘",
+  "short": "Bustan al-jami‘, about 1196",
+  "lang": "ar",
+  "how": "Written in Arabic by an unnamed author in Syria from older histories.",
+  "text": "وفي المحرّم ==ظهر كوكب الذنَب في السُنْبُلة وأقام أيامًا==.",
+  "en": "In Muharram ==the star with the tail appeared in Virgo and stayed for some days==.",
+  "at": "Syria",
+  "print": "We read it in the text of a modern printed edition (p. 254).",
+  "url": "https://shamela.ws/book/16550/250",
+  "gap": 234,
+  "note": "Muharram of AH 351 ran from 9 February to 10 March 962.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 975,
+  "when": "Aug 3",
+  "title": "Broom star at Liu for 83 days",
+  "rank": 1,
+  "image": "cn-975-athir",
+  "w": 1000,
+  "h": 192,
+  "box": [
+   [
+    0.02,
+    0,
+    0.08,
+    0.333
+   ],
+   [
+    0.67,
+    0.333,
+    0.31,
+    0.333
+   ],
+   [
+    0.12,
+    0.333,
+    0.32,
+    0.333
+   ]
+  ],
+  "who": "Ibn al-Athir",
+  "work": "Al-Kamil fi al-tarikh, year 364",
+  "short": "Ibn al-Athir, about 1230",
+  "lang": "ar",
+  "how": "Written about 1230 in Mosul (northern Iraq) from older chronicles.",
+  "text": "وفيها ==ظهر بافريقية كوكب عظيم== من جهة المشرق ==وله ذوابة وضوء عظيم== فبقى يطلع كذلك نحوًا من شهر ثم غاب فلم ير",
+  "en": "In this year ==a great star appeared in Ifriqiya== [present-day Tunisia], in the direction of the east. ==It had a lock of hair and a great light.== It kept rising in this way for about a month; then it was gone and was not seen again.",
+  "at": {
+   "place": "Kairouan",
+   "lat": 35.68,
+   "lon": 10.1,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Islamic world"
+  },
+  "print": "From the edition by Carl Johan Tornberg, printed in Leiden between 1851 and 1876 (vol. 8, p. 487).",
+  "url": "https://archive.org/details/kamil-Tornberg/kamil-Tornberg-vol-08/page/n491",
+  "gap": 255
+ },
+ {
+  "year": 975,
+  "when": "Aug 3",
+  "title": "Broom star at Liu for 83 days",
+  "rank": 2,
+  "image": "cn-975-stephen",
+  "w": 1000,
+  "h": 148,
+  "box": [
+   [
+    0.59,
+    0,
+    0.39,
+    0.312
+   ],
+   [
+    0.02,
+    0.312,
+    0.5,
+    0.312
+   ]
+  ],
+  "who": "Stephen of Taron",
+  "work": "Universal History",
+  "short": "Stephen of Taron, about 1004",
+  "lang": "fr",
+  "how": "Written in Armenian by a contemporary.",
+  "text": "L’année suivante, en 423 de l’ère, ==un astre en forme de lance apparut au temps de la moisson==, à l’entrée de l’été; il se montra dans l’Orient, projetant ses rayons lumineux en forme de lance, …",
+  "en": "In the following year, in 423 of the era, ==a star in the form of a lance appeared at harvest time==, at the beginning of summer. It showed itself in the east and threw out its rays of light in the form of a lance, …",
+  "at": "Armenia",
+  "print": "The picture shows the French translation by Frédéric Macler, printed in Paris in 1917 (p. 48).",
+  "url": "https://archive.org/details/IA41550422_0048/page/n87",
+  "gap": 29,
+  "note": "The sentence ends on the next page: the rays pointed toward the west, over the land of the Greeks, and the star was visible until autumn."
+ },
+ {
+  "year": 989,
+  "when": "Aug 13",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "cn-989-stephen",
+  "w": 1000,
+  "h": 367,
+  "box": [
+   [
+    0.79,
+    0,
+    0.19,
+    0.125
+   ],
+   [
+    0.02,
+    0.125,
+    0.42,
+    0.125
+   ],
+   [
+    0.4,
+    0.375,
+    0.58,
+    0.125
+   ],
+   [
+    0.02,
+    0.5,
+    0.96,
+    0.125
+   ],
+   [
+    0.02,
+    0.625,
+    0.96,
+    0.125
+   ],
+   [
+    0.02,
+    0.75,
+    0.3,
+    0.125
+   ]
+  ],
+  "who": "Stephen of Taron",
+  "work": "Universal History",
+  "short": "Stephen of Taron, about 1004",
+  "lang": "fr",
+  "how": "Written in Armenian by a contemporary.",
+  "text": "Cette même année, qui était la 438e de l’ère, ==un astre en forme de lance apparut== pour la seconde fois, dans le mois de qałots, le 15, jour de la fête de l’Assomption de la très sainte Vierge, mère de Dieu. ==Il se montra vers l’Orient, lançant des rayons lumineux du côté du Sud pendant quelques jours; après quoi, changeant d’aspect, il se déploya au-dessus du pays d’Occident, vers l’Ouest==, en projetant ses rayons en forme de lance vers l’Orient.",
+  "en": "In the same year, which was the 438th of the era, ==a star in the form of a lance appeared== for the second time, on the 15th of the month of Qalots, the day of the feast of the Assumption of the most holy Virgin, the mother of God. ==It showed itself toward the east and threw rays of light toward the south for some days. After that it changed its look and spread out over the land of the west, in the west==, and threw its rays in the form of a lance toward the east.",
+  "at": "Armenia",
+  "print": "The picture shows the French translation by Frédéric Macler, printed in Paris in 1917 (p. 132).",
+  "url": "https://archive.org/details/IA41550422_0048/page/n171",
+  "gap": 15,
+  "note": "“For the second time” refers to the comet of 975, which Stephen describes in the same words. The feast of the Assumption is in the middle of August."
+ },
+ {
   "year": 1003,
   "when": "Jul",
   "title": "A large star with a lock of hair in Ramadan",
@@ -25,6 +1231,139 @@
   "print": "From the edition by Carl Johan Tornberg, printed in Leiden between 1851 and 1876 (vol. 9, p. 126).",
   "url": "https://archive.org/details/kamil-Tornberg/kamil-Tornberg-vol-09/page/n130",
   "gap": 230
+ },
+ {
+  "year": 1056,
+  "when": "Aug-Sep",
+  "title": "White broom star at Ziwei",
+  "rank": 1,
+  "image": "cn-1056-athir",
+  "w": 1000,
+  "h": 192,
+  "box": [
+   [
+    0.02,
+    0,
+    0.15,
+    0.333
+   ],
+   [
+    0.55,
+    0.333,
+    0.43,
+    0.333
+   ]
+  ],
+  "who": "Ibn al-Athir",
+  "work": "Al-Kamil fi al-tarikh, year 448",
+  "short": "Ibn al-Athir, about 1230",
+  "lang": "ar",
+  "how": "Written about 1230 in Mosul (northern Iraq) from older chronicles.",
+  "text": "وفيها فى العشر الثانى من جمادى الاخرة ==ظهر وقت السحر فى السمآء ذوابة بيضآء== طولها نحو عشرة اذرع فى راى العين وعرضها ذراع وبقيت كذلك الى نصف رجب واضمحلّت",
+  "en": "In this year, in the second ten days of the later Jumada [late August to early September 1056], ==a white lock of hair appeared in the sky before dawn==. To the eye it was about ten cubits long and one cubit wide. It stayed like that until the middle of Rajab and faded away.",
+  "at": "Islamic world",
+  "print": "From the edition by Carl Johan Tornberg, printed in Leiden between 1851 and 1876 (vol. 9, p. 435).",
+  "url": "https://archive.org/details/kamil-Tornberg/kamil-Tornberg-vol-09/page/n449",
+  "gap": 175
+ },
+ {
+  "year": 1066,
+  "when": "Apr 2",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "cn-1066-athir",
+  "w": 1000,
+  "h": 410,
+  "box": [
+   [
+    0.02,
+    0.01,
+    0.38,
+    0.155
+   ],
+   [
+    0.87,
+    0.175,
+    0.12,
+    0.14
+   ],
+   [
+    0.02,
+    0.51,
+    0.38,
+    0.15
+   ],
+   [
+    0.79,
+    0.68,
+    0.2,
+    0.14
+   ]
+  ],
+  "who": "Ibn al-Athir",
+  "work": "Al-Kamil fi al-tarikh, year 458",
+  "short": "Ibn al-Athir, about 1230",
+  "lang": "ar",
+  "how": "Written about 1230 in Mosul (northern Iraq) from older chronicles.",
+  "text": "فى العشر الاوّل من جمادى الاولى ==ظهر كوكب كبير له ذوابة طويلة== بناحية المشرق عرضها نحو ثلاث اذرع وهى ممتدّة الى وسط السمآء وبقى الى السابع والعشرين من الشهر وغاب ثم ظهر ايضًا اخر الشهر المذكور عند غروب الشمس ==كوكب قد استدار نوره عليه كالقمر== فارتاع الناس وانزعجوا ولمّا اظلم الليل صار له ذوايب نحو الجنوب وبقى عشرة ايّام ثم اضمحلّ",
+  "en": "In the first ten days of the earlier Jumada [April 1066] ==a large star with a long lock of hair appeared== in the direction of the east. The lock was about three cubits wide and reached to the middle of the sky. The star stayed until the 27th of the month and was gone. Then at the end of the same month there appeared at sunset ==a star whose light circled round it like the Moon==. The people were frightened and alarmed. When the night grew dark it had locks of hair toward the south. It stayed for ten days and then faded away.",
+  "at": "Baghdad",
+  "print": "From the edition by Carl Johan Tornberg, printed in Leiden between 1851 and 1876 (vol. 10, p. 35).",
+  "url": "https://archive.org/details/kamil-Tornberg/kamil-Tornberg-vol-10/page/n39",
+  "gap": 165,
+  "note": "The star of the evening was the same comet, after it had passed the Sun."
+ },
+ {
+  "year": 1066,
+  "when": "Apr 2",
+  "title": "Halley's comet",
+  "rank": 2,
+  "image": "cn-1066-matthew",
+  "w": 1000,
+  "h": 525,
+  "box": [
+   [
+    0.27,
+    0.1,
+    0.71,
+    0.1
+   ],
+   [
+    0.02,
+    0.2,
+    0.96,
+    0.1
+   ],
+   [
+    0.02,
+    0.3,
+    0.96,
+    0.1
+   ],
+   [
+    0.02,
+    0.4,
+    0.96,
+    0.1
+   ],
+   [
+    0.02,
+    0.5,
+    0.15,
+    0.1
+   ]
+  ],
+  "who": "Matthew of Edessa",
+  "work": "Chronicle",
+  "short": "Matthew of Edessa, about 1130",
+  "lang": "fr",
+  "how": "Written in Armenian at Edessa in the early 12th century.",
+  "text": "Au commencement de l’année 515 (5 mars 1066 - 4 mars 1067), ==apparut dans la partie orientale du ciel une comète qui prit la direction de l’occident. Après s’être montrée pendant un mois, elle cessa d’être visible. Au bout de quelque jours elle reparut à l’occident à partir du soir.== Beaucoup de personnes qui l’aperçurent affirmaient que c’était le même astre qui avait été vu à l’orient dans le temps où les infidèles sortant de leur pays, saccagèrent l’Arménie, exterminèrent les chrétiens et leur imposèrent le joug de la servitude.",
+  "en": "At the beginning of the year 515 (5 March 1066 to 4 March 1067) ==there appeared in the eastern part of the sky a comet that moved toward the west. After it had shown itself for a month, it was no longer visible. A few days later it appeared again in the west, from the evening on.== Many people who saw it affirmed that it was the same star that had been seen in the east at the time when the infidels left their country, plundered Armenia, destroyed the Christians and laid on them the yoke of slavery.",
+  "at": "Armenia",
+  "print": "The picture shows the French translation by Édouard Dulaurier, printed in Paris in 1858 (p. 156).",
+  "url": "https://archive.org/details/india.history.resource.87168/page/n193",
+  "gap": 65
  },
  {
   "year": 1075,
@@ -53,6 +1392,286 @@
   "url": "https://archive.org/details/annalesregummaur01alibuoft/page/n183",
   "gap": 250,
   "note": "The word al-muka'ak is unclear. Tornberg translated it into Latin as “comet”. The word for the Maghreb can also mean “in the west”."
+ },
+ {
+  "year": 1096,
+  "when": "",
+  "title": "A star with a tail twenty spears long",
+  "rank": 1,
+  "who": "Ibn al-Dawadari",
+  "work": "Kanz al-durar",
+  "short": "Ibn al-Dawadari, about 1335",
+  "lang": "ar",
+  "how": "Written in Arabic by an officer in Egypt from older histories.",
+  "text": "وفيها ==ظهر نجم بذنب طويل تقدير عشرين رمح==.",
+  "en": "In this year ==a star appeared with a long tail, about twenty spears in length==.",
+  "at": "Egypt",
+  "print": "We read it in the text of a modern printed edition (vol. 6, p. 448).",
+  "url": "https://shamela.ws/book/18147/2926",
+  "gap": 239,
+  "note": "The year is AH 489, which ended in December 1096.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 1097,
+  "when": "Jul-Aug",
+  "title": "A large star with a lock of hair",
+  "rank": 1,
+  "image": "cn-1097-qalanisi",
+  "w": 1000,
+  "h": 135,
+  "box": [
+   [
+    0.01,
+    0,
+    0.5,
+    0.5
+   ]
+  ],
+  "who": "Ibn al-Qalanisi",
+  "work": "Continuation of the history of Damascus, year 490",
+  "short": "Ibn al-Qalanisi, about 1155",
+  "lang": "ar",
+  "how": "Written by an official of Damascus who lived in the city at the time.",
+  "text": "وفي شعبان ==ظهر الكوكب ذو الذوَّابة من الغرب== واقام طلوعه تقدير عشرين يوماً ثم غاب فلم يظهر",
+  "en": "In Sha'ban [July to August 1097] ==the star with the lock of hair appeared in the west==. It kept rising for some twenty days; then it was gone and did not appear again.",
+  "at": "Syria",
+  "print": "From the edition by Henry Frederick Amedroz, printed in Beirut in 1908 (p. 134).",
+  "url": "https://archive.org/details/tarikhabiyala00ibnauoft/page/n318",
+  "gap": 55
+ },
+ {
+  "year": 1097,
+  "when": "Oct 2",
+  "title": "Broom star at Di entering Tianshi",
+  "rank": 1,
+  "image": "cn-1097-matthew",
+  "w": 1000,
+  "h": 213,
+  "box": [
+   [
+    0.49,
+    0,
+    0.49,
+    0.25
+   ],
+   [
+    0.02,
+    0.25,
+    0.96,
+    0.25
+   ],
+   [
+    0.02,
+    0.5,
+    0.44,
+    0.25
+   ]
+  ],
+  "who": "Matthew of Edessa",
+  "work": "Chronicle",
+  "short": "Matthew of Edessa, about 1130",
+  "lang": "fr",
+  "how": "Written in Armenian at Edessa in the early 12th century.",
+  "text": "Cette même année ==une comète se montra vers l’occident. Sa queue, qui était petite, dessinait dans le ciel des rayons lumineux.== Au bout de quinze jours elle disparut et cessa tout à fait de briller.",
+  "en": "In the same year ==a comet showed itself toward the west. Its tail, which was small, drew rays of light in the sky.== After fifteen days it disappeared and stopped shining altogether.",
+  "at": "Armenia",
+  "print": "The picture shows the French translation by Édouard Dulaurier, printed in Paris in 1858 (p. 218).",
+  "url": "https://archive.org/details/india.history.resource.87168/page/n255",
+  "gap": 33
+ },
+ {
+  "year": 1104,
+  "when": "",
+  "title": "A white star like a second Moon",
+  "rank": 1,
+  "who": "The Bustan al-jami‘",
+  "work": "al-Bustan al-jami‘",
+  "short": "Bustan al-jami‘, about 1196",
+  "lang": "ar",
+  "how": "Written in Arabic by an unnamed author in Syria from older histories.",
+  "text": "==وظهر في المغرب كوكب أبيض له ذؤآبة من شرقيه== بعيدة عن الشمس نصف برج في الحوت، طول ذؤابته ماية وخمسون ذراعًا.",
+  "en": "==In the west there appeared a white star with a lock of hair on its east side==, half a sign away from the Sun, in Pisces. The length of its lock was 150 cubits.",
+  "at": "Syria",
+  "print": "We read it in the text of a modern printed edition (p. 312).",
+  "url": "https://shamela.ws/book/16550/308",
+  "gap": 92,
+  "note": "The year is AH 497, which is October 1103 to September 1104. It is probably the great comet of February 1106, placed too early.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 1104,
+  "when": "",
+  "title": "A white star like a second Moon",
+  "rank": 2,
+  "who": "Ibn al-Dawadari",
+  "work": "Kanz al-durar",
+  "short": "Ibn al-Dawadari, about 1335",
+  "lang": "ar",
+  "how": "Written in Arabic by an officer in Egypt from older histories.",
+  "text": "وفيها ==ظهر كوكب عظيم بالشرق أبيض كأنّه القمر، له ذؤآبة من شرقيّه==، تقدير طولها مئة وخمسين ذراعا، وله شعاع وضوء كالقمر الزاهر، وأقام يتردّد مدّة أيّام وليال. وكان ==إذا كان مع القمر يظنّ الناس أنّهما قمران==، لولا ما فضل القمر بذؤآبته، وكان من الأعاجيب السمائية.",
+  "en": "In this year ==a great star appeared in the east, white as if it were the Moon, with a lock of hair on its east side==, about 150 cubits long. It had rays and light like the shining Moon, and it kept coming back for several days and nights. ==When it was with the Moon, people thought that they were two Moons==, except that its lock of hair set it above the Moon. It was one of the wonders of the sky.",
+  "at": "Egypt",
+  "print": "We read it in the text of a modern printed edition (vol. 6, p. 463).",
+  "url": "https://shamela.ws/book/18147/2941",
+  "gap": 231,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 1106,
+  "when": "Feb 10",
+  "title": "Broom star 60 chi long in the west",
+  "rank": 1,
+  "image": "cn-1106-qalanisi",
+  "w": 1000,
+  "h": 191,
+  "box": [
+   [
+    0.01,
+    0,
+    0.14,
+    0.333
+   ],
+   [
+    0.42,
+    0.333,
+    0.57,
+    0.333
+   ]
+  ],
+  "who": "Ibn al-Qalanisi",
+  "work": "Continuation of the history of Damascus, year 499",
+  "short": "Ibn al-Qalanisi, about 1155",
+  "lang": "ar",
+  "how": "Written by an official of Damascus who lived in the city at the time.",
+  "text": "وفي هذا الشهر ==ظهر في السماء من الغرب كوكب لهُ ذوَّابة كقوس قُزَح== اخذه من المغرب الى وسط السماء وقد كان رُؤي قريباً من الشمس نهارًا قبل ظهوره في الليل واقام عدّة ليالٍ وغاب",
+  "en": "In this month [the later Rabi' of AH 499: December 1105 to January 1106] ==there appeared in the sky, from the west, a star with a lock of hair like a rainbow==, reaching from the west to the middle of the sky. It had been seen close to the Sun by day before it appeared at night. It stayed for several nights and was gone.",
+  "at": "Damascus",
+  "print": "From the edition by Henry Frederick Amedroz, printed in Beirut in 1908 (p. 149).",
+  "url": "https://archive.org/details/tarikhabiyala00ibnauoft/page/n303",
+  "gap": 50,
+  "note": "The months are slightly early: other records show that the comet appeared at the beginning of February 1106."
+ },
+ {
+  "year": 1106,
+  "when": "Feb 10",
+  "title": "Broom star 60 chi long in the west",
+  "rank": 2,
+  "image": "cn-1106-athir",
+  "w": 1000,
+  "h": 268,
+  "box": [
+   [
+    0.11,
+    0.25,
+    0.65,
+    0.25
+   ]
+  ],
+  "who": "Ibn al-Athir",
+  "work": "Al-Kamil fi al-tarikh, year 499",
+  "short": "Ibn al-Athir, about 1230",
+  "lang": "ar",
+  "how": "Written about 1230 in Mosul (northern Iraq) from older chronicles.",
+  "text": "وفيها فى ربيع الآخر ==ظهر كوكب فى السمآء له ذوابة كقوس قزح== آخذة من المغرب الى وسط السمآء وكان يرى قريبًا من الشمس قبل ظهوره ليلًا وبقى يظهر عدّة ليال ثم غاب",
+  "en": "In this year, in the later Rabi' [December 1105 to January 1106], ==a star appeared in the sky with a lock of hair like a rainbow==, which reached from the west to the middle of the sky. It had been seen close to the Sun before it appeared at night. It kept appearing for several nights and then was gone.",
+  "at": "Islamic world",
+  "print": "From the edition by Carl Johan Tornberg, printed in Leiden between 1851 and 1876 (vol. 10, p. 289).",
+  "url": "https://archive.org/details/kamil-Tornberg/kamil-Tornberg-vol-10/page/n298",
+  "gap": 125
+ },
+ {
+  "year": 1106,
+  "when": "Feb 10",
+  "title": "Broom star 60 chi long in the west",
+  "rank": 3,
+  "image": "cn-1106-michael",
+  "w": 1000,
+  "h": 337,
+  "box": [
+   [
+    0.23,
+    0.2,
+    0.74,
+    0.2
+   ],
+   [
+    0.03,
+    0.4,
+    0.94,
+    0.2
+   ],
+   [
+    0.03,
+    0.6,
+    0.32,
+    0.2
+   ]
+  ],
+  "who": "Michael the Syrian",
+  "work": "Chronicle, vol. 3 of the French translation",
+  "short": "Michael the Syrian, 1190s",
+  "lang": "fr",
+  "how": "Compiled in the 1190s from older Syriac chronicles.",
+  "text": "En l’an 1417, le premier samedi du carême, ==une comète parut du côté de l’Occident, avec sa chevelure tournée vers l’Orient== : elle resta depuis le soir jusqu’à la fin de la nuit.",
+  "en": "In the year 1417 [of the Greeks], on the first Saturday of Lent [February 1106], ==a comet appeared in the west, with its hair turned toward the east==. It stayed from the evening until the end of the night.",
+  "at": "Syria",
+  "print": "The picture shows the French translation by Jean-Baptiste Chabot (vol. 3, p. 193), printed in Paris in 1905.",
+  "url": "https://archive.org/details/MichelLeSyrien3/michael_the_syrian3/page/n201",
+  "gap": 90
+ },
+ {
+  "year": 1106,
+  "when": "Feb 10",
+  "title": "Broom star 60 chi long in the west",
+  "rank": 4,
+  "image": "cn-1106-matthew",
+  "w": 1000,
+  "h": 693,
+  "box": [
+   [
+    0.93,
+    0,
+    0.05,
+    0.077
+   ],
+   [
+    0.02,
+    0.077,
+    0.96,
+    0.077
+   ],
+   [
+    0.22,
+    0.462,
+    0.76,
+    0.077
+   ],
+   [
+    0.02,
+    0.538,
+    0.44,
+    0.077
+   ]
+  ],
+  "who": "Matthew of Edessa",
+  "work": "Chronicle",
+  "short": "Matthew of Edessa, about 1130",
+  "lang": "fr",
+  "how": "Written in Armenian at Edessa in the early 12th century.",
+  "text": "Elle occupait le sud-ouest. ==Sa queue couvrait une vaste étendue de la voûte céleste.== C’était le 13 février au soir, veille de la fête de la Présentation de Notre-Seigneur dans le Temple, qu’elle se leva sur l’horizon. Elle brilla pendant cinquante jours, jetant la consternation dans tous les cœurs, parce que ==le mouvement de sa queue ressemblait aux ondulations d’un fleuve==. Personne n’avait jamais ouï parler d’un phénomène pareil. Les savants et les gens d’expérience assurèrent que c’était l’astre d’un roi, et que cette année il en naîtrait un qui étendrait son empire d’une mer à l’autre, comme Alexandre le Grand de Macédoine.",
+  "en": "It was in the southwest. ==Its tail covered a vast stretch of the vault of the sky.== It rose on the horizon in the evening of 13 February, the day before the feast of the Presentation of Our Lord in the Temple. It shone for fifty days and threw dismay into all hearts, because ==the movement of its tail was like the waves of a river==. Nobody had ever heard of such a thing. Learned and experienced people said that it was the star of a king, and that in this year one would be born who would extend his empire from one sea to the other, like Alexander the Great of Macedon.",
+  "at": {
+   "place": "Edessa (Urfa)",
+   "lat": 37.16,
+   "lon": 38.79,
+   "certainty": "inferred",
+   "date": "Feb 13",
+   "culture": ""
+  },
+  "print": "The picture shows the French translation by Édouard Dulaurier, printed in Paris in 1858 (p. 263).",
+  "url": "https://archive.org/details/india.history.resource.87168/page/n300",
+  "gap": 24
  },
  {
   "year": 1108,
@@ -120,5 +1739,1237 @@
   "url": "https://archive.org/details/MichelLeSyrien3/michael_the_syrian3/page/n205",
   "gap": 85,
   "note": "The passage belongs to the year 1419 of the Greeks (October 1107 to September 1108)."
+ },
+ {
+  "year": 1110,
+  "when": "May 29",
+  "title": "Broom star at Kui and Lou",
+  "rank": 1,
+  "image": "cn-1110-qalanisi",
+  "w": 1000,
+  "h": 141,
+  "box": [
+   [
+    0.01,
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    0.82,
+    0.5,
+    0.17,
+    0.5
+   ]
+  ],
+  "who": "Ibn al-Qalanisi",
+  "work": "Continuation of the history of Damascus, year 503",
+  "short": "Ibn al-Qalanisi, about 1155",
+  "lang": "ar",
+  "how": "Written by an official of Damascus who lived in the city at the time.",
+  "text": "وفي ثامن من ذي القعدة من السنة ==ظهر في السماء كوكب من الشرق لهُ ذُوَّابة ممتدَّة الى القبلة== واقام الى اخر ذي الحجة ثم غاب",
+  "en": "On the 8th of Dhu al-Qa'da of this year [late May 1110] ==there appeared in the sky, from the east, a star with a lock of hair that stretched toward the qibla== [the direction of prayer; from Damascus, the south]. It stayed until the end of Dhu al-Hijja and then was gone.",
+  "at": "Damascus",
+  "print": "From the edition by Henry Frederick Amedroz, printed in Beirut in 1908 (p. 169).",
+  "url": "https://archive.org/details/tarikhabiyala00ibnauoft/page/n283",
+  "gap": 45
+ },
+ {
+  "year": 1145,
+  "when": "Apr 15",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "cn-1145-athir",
+  "w": 1000,
+  "h": 187,
+  "box": [
+   [
+    0.02,
+    0,
+    0.57,
+    0.333
+   ],
+   [
+    0.87,
+    0.333,
+    0.11,
+    0.333
+   ],
+   [
+    0.49,
+    0.667,
+    0.42,
+    0.333
+   ]
+  ],
+  "who": "Ibn al-Athir",
+  "work": "Al-Kamil fi al-tarikh, year 539",
+  "short": "Ibn al-Athir, about 1230",
+  "lang": "ar",
+  "how": "Written about 1230 in Mosul (northern Iraq) from older chronicles.",
+  "text": "وفيها فى شوّال ==ظهر كوكب عظيم له ذنب من جانب المشرق== وبقى الى نصف ذى القعدة ثم غاب ثم طلع من جانب الغرب ==فقيل هو هو وقيل بل غيره==",
+  "en": "In this year, in Shawwal [late March to April 1145], ==a great star with a tail appeared in the direction of the east==. It stayed until the middle of Dhu al-Qa'da and was gone. Then it rose in the direction of the west. ==Some said that it was the same star, and others that it was a different one.==",
+  "at": "Baghdad",
+  "print": "From the edition by Carl Johan Tornberg, printed in Leiden between 1851 and 1876 (vol. 11, p. 68).",
+  "url": "https://archive.org/details/kamil-Tornberg/kamil-Tornberg-vol-11/page/n74",
+  "gap": 85
+ },
+ {
+  "year": 1145,
+  "when": "Apr 15",
+  "title": "Halley's comet",
+  "rank": 2,
+  "image": "cn-1145-michael",
+  "w": 1000,
+  "h": 538,
+  "box": [
+   [
+    0.03,
+    0.125,
+    0.94,
+    0.125
+   ],
+   [
+    0.03,
+    0.25,
+    0.39,
+    0.125
+   ],
+   [
+    0.86,
+    0.625,
+    0.11,
+    0.125
+   ],
+   [
+    0.03,
+    0.75,
+    0.94,
+    0.125
+   ],
+   [
+    0.03,
+    0.875,
+    0.11,
+    0.125
+   ]
+  ],
+  "who": "Michael the Syrian",
+  "work": "Chronicle, vol. 3 of the French translation",
+  "short": "Michael the Syrian, 1190s",
+  "lang": "fr",
+  "how": "Michael was born in 1126 and lived in Syria at the time. He wrote the chronicle in the 1190s.",
+  "text": "Au commencement du mois de ’iyar, ==apparut une étoile chevelue, c’est-à-dire une comète==. Elle apparaissait à la 11ᵉ heure de la nuit; sa queue était tournée vers le sud. Après s’être montrée de la sorte pendant sept jours, ==elle réapparut à l’occident, au moment du soir==, pendant sept autres jours.",
+  "en": "At the beginning of the month of Iyar [May], ==a star with hair appeared, that is, a comet==. It appeared at the 11th hour of the night [shortly before dawn], and its tail was turned toward the south. After it had shown itself like this for seven days, ==it appeared again in the west, at evening time==, for another seven days.",
+  "at": {
+   "place": "Melitene (Malatya)",
+   "lat": 38.35,
+   "lon": 38.31,
+   "certainty": "inferred",
+   "date": "May",
+   "culture": ""
+  },
+  "print": "The picture shows the French translation by Jean-Baptiste Chabot (vol. 3, p. 269), printed in Paris in 1905.",
+  "url": "https://archive.org/details/MichelLeSyrien3/michael_the_syrian3/page/n277",
+  "gap": 50
+ },
+ {
+  "year": 1146,
+  "when": "Dec 29",
+  "title": "Broom star at Wei in the southwest",
+  "rank": 1,
+  "image": "cn-1146-michael",
+  "w": 1000,
+  "h": 269,
+  "box": [
+   [
+    0.77,
+    0,
+    0.2,
+    0.25
+   ],
+   [
+    0.03,
+    0.25,
+    0.94,
+    0.25
+   ],
+   [
+    0.03,
+    0.5,
+    0.33,
+    0.25
+   ]
+  ],
+  "who": "Michael the Syrian",
+  "work": "Chronicle, vol. 3 of the French translation",
+  "short": "Michael the Syrian, 1190s",
+  "lang": "fr",
+  "how": "Michael was born in 1126 and lived in Syria at the time. He wrote the chronicle in the 1190s.",
+  "text": "Le 25 de kanoun II (janv.), ==apparut de nouveau une étoile chevelue au milieu du ciel==, en face de l’Occident ; elle resta un mois entier.",
+  "en": "On the 25th of the second Kanun (January) ==a star with hair appeared again in the middle of the sky==, facing the west. It stayed for a whole month.",
+  "at": "Syria",
+  "print": "The picture shows the French translation by Jean-Baptiste Chabot (vol. 3, p. 277), printed in Paris in 1905.",
+  "url": "https://archive.org/details/MichelLeSyrien3/michael_the_syrian3/page/n285",
+  "gap": 45,
+  "note": "The place of this passage in the chronicle suggests the year 1148, but the days fit the comet that was seen in China and Japan in the winter of 1146-1147."
+ },
+ {
+  "year": 1147,
+  "when": "Feb 8",
+  "title": "Broom star at Xunü",
+  "rank": 1,
+  "image": "cn-1147-michael",
+  "w": 1000,
+  "h": 215,
+  "box": [
+   [
+    0.6,
+    0,
+    0.37,
+    0.333
+   ],
+   [
+    0.02,
+    0.333,
+    0.85,
+    0.333
+   ]
+  ],
+  "who": "Michael the Syrian",
+  "work": "Chronicle, vol. 3 of the French translation",
+  "short": "Michael the Syrian, 1190s",
+  "lang": "fr",
+  "how": "Michael was born in 1126 and lived in Syria at the time. He wrote the chronicle in the 1190s.",
+  "text": "Le 15 de šebaṭ (févr.), ==en apparut une autre du côté de l’Orient==, de grand matin, pendant cinq jours.",
+  "en": "On the 15th of Shebat (February) ==another one appeared in the direction of the east==, very early in the morning, for five days.",
+  "at": "Syria",
+  "print": "The picture shows the French translation by Jean-Baptiste Chabot (vol. 3, p. 277), printed in Paris in 1905.",
+  "url": "https://archive.org/details/MichelLeSyrien3/michael_the_syrian3/page/n285",
+  "gap": 45,
+  "note": "The place of this passage in the chronicle suggests the year 1148, but the days fit the comet that was seen in China and Japan in February 1147."
+ },
+ {
+  "year": 1222,
+  "when": "Sep 10",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "cn-1222-athir",
+  "w": 1000,
+  "h": 433,
+  "box": [
+   [
+    0.02,
+    0,
+    0.36,
+    0.143
+   ],
+   [
+    0.44,
+    0.143,
+    0.55,
+    0.143
+   ]
+  ],
+  "who": "Ibn al-Athir",
+  "work": "Al-Kamil fi al-tarikh, year 619",
+  "short": "Ibn al-Athir, about 1230",
+  "lang": "ar",
+  "how": "Ibn al-Athir lived in Mosul at the time and wrote this about eight years later.",
+  "text": "فى هذه السنة فى العشرين من شعبان ==ظهر كوكب فى السمآء فى الشرق كبير له ذوابة طويلة غليظة== وكان طلوعه وقت السحر فبقى كذلك عشرة ايّام ثمّ انّه ظهر اوّل الليل فى الغرب ممّا يلى الشمال فكان كلّ ليلة يتقدّم الى جهة الجنوب نحو عشرة اذرع فى راى العين فلم يزل يقرب من الجنوب حتّى صار غربًا محضًا ثمّ صار غربًا مايلًا الى الجنوب بعد ان كان غربًا ممّا يلى الشمال فبقى كذلك الى اخر شهر رمضان من السنة ثمّ غاب",
+  "en": "In this year, on the 20th of Sha'ban [late September 1222], ==a large star with a long, thick lock of hair appeared in the sky in the east==. It rose before dawn and did so for ten days. Then it appeared at the beginning of the night in the west, on the side toward the north. Every night it advanced toward the south by about ten cubits, as the eye judges. It kept coming closer to the south until it was due west, and then west and leaning to the south, after it had been west on the side toward the north. It stayed like that until the end of the month of Ramadan of this year, and then it was gone.",
+  "at": "Mosul",
+  "print": "From the edition by Carl Johan Tornberg, printed in Leiden between 1851 and 1876 (vol. 12, p. 268).",
+  "url": "https://archive.org/details/kamil-Tornberg/kamil-Tornberg-vol-12/page/n273",
+  "gap": 8
+ },
+ {
+  "year": 1224,
+  "when": "",
+  "title": "Comet reported in Europe",
+  "rank": 1,
+  "who": "Ibn Nazif",
+  "work": "al-Tarikh al-Mansuri",
+  "short": "Ibn Nazif, about 1230",
+  "lang": "ar",
+  "how": "Written in Arabic by a contemporary, an official in Syria.",
+  "text": "وفيها ==ظهر في السماء نجم بذؤابة كبيرة طويلة في كبد الغرب بقي اثنتي عشرة ليلة==.",
+  "en": "In this year ==there appeared in the sky a star with a large, long lock of hair, in the middle of the west; it stayed for twelve nights==.",
+  "at": "Syria",
+  "print": "We read it in the text of a modern printed edition (p. 103).",
+  "url": "https://shamela.ws/book/6607/104",
+  "gap": 5,
+  "note": "The year is AH 621, which is January 1224 to January 1225.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 1264,
+  "when": "Jul 26",
+  "title": "Broom star at Liu, a hundred chi long",
+  "rank": 2,
+  "who": "Al-Maqrizi",
+  "work": "al-Suluk",
+  "short": "Al-Maqrizi, before 1442",
+  "lang": "ar",
+  "how": "Written in Arabic in Cairo from older histories.",
+  "text": "==وظهر كوكب الذؤابة بالشرق وذؤابته نحو الغرب. وصار يطلع قبيل الفجر== ويتقدم قليلا قليلا حتى صار يطلع مرتفعا وأضاء ذنبه كثيرا … ==واستمر من آخر رمضان إلى أول ذي القعدة وكان يظهر له قبل بروزه شعاع عظيم في الجو==.",
+  "en": "==The star with the lock of hair appeared in the east, with its lock toward the west. It rose shortly before dawn==, and a little earlier each time, until it stood high when it was seen and its tail shone brightly. … ==It lasted from the end of Ramadan to the beginning of Dhu al-Qa‘da, and before it came up a great beam of light appeared in the air.==",
+  "at": "Cairo",
+  "print": "We read it in the text of a modern printed edition (vol. 2, p. 11).",
+  "url": "https://shamela.ws/book/6667/470",
+  "gap": 170,
+  "note": "The year is AH 662. Ramadan ended on 26 July 1264.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 1264,
+  "when": "Jul 26",
+  "title": "Broom star at Liu, a hundred chi long",
+  "rank": 3,
+  "image": "cn-1264-qirtas",
+  "w": 1000,
+  "h": 155,
+  "box": [
+   [
+    0.01,
+    0,
+    0.21,
+    0.333
+   ],
+   [
+    0.85,
+    0.333,
+    0.14,
+    0.333
+   ]
+  ],
+  "who": "Ibn Abi Zar'",
+  "work": "Rawd al-qirtas, a history of the kings of Morocco",
+  "short": "Rawd al-qirtas, 1326",
+  "lang": "ar",
+  "how": "Written in Fez in 1326 from older chronicles.",
+  "text": "وفيها ==كان ظهور النجم ابى الذوائب== وذلك يوم الثلاثا الثانى عشر من شعبان من السنة المذكورة وبقى يطلع كلّ ليلة فى وقت السحر نحو من شهرين",
+  "en": "In this year ==was the appearance of the star with the locks of hair==. That was on Tuesday, the 12th of Sha'ban of the said year [AH 661]. It kept rising every night before dawn for about two months.",
+  "at": {
+   "place": "Fez",
+   "lat": 34.06,
+   "lon": -4.98,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Islamic world"
+  },
+  "print": "From the edition by Carl Johan Tornberg, printed in Uppsala in 1843 (p. 278 of the Arabic text).",
+  "url": "https://archive.org/details/annalesregummaur01alibuoft/page/n14",
+  "gap": 62,
+  "note": "The year is probably an error for AH 662. The 12th of Sha'ban fell on a Tuesday, to within a day, in 662 (June 1264) but not in 661."
+ },
+ {
+  "year": 1265,
+  "when": "Jul 25",
+  "title": "Star with locks of hair till August",
+  "rank": 1,
+  "who": "Al-Yunini",
+  "work": "Dhayl Mir’at al-zaman",
+  "short": "Al-Yunini, before 1326",
+  "lang": "ar",
+  "how": "Written in Arabic by a scholar of Baalbek in Syria from older notes.",
+  "text": "وفي ثامنه ==طلع من الشرق نجم له ذؤابة وبقي إلى نصف ذي القعدة وغاب وهو كوكب الذنب==.",
+  "en": "On the 8th of the month [Shawwal] ==a star with a lock of hair rose from the east. It stayed until the middle of Dhu al-Qa‘da and then vanished; it was the star with the tail.==",
+  "print": "We read it in the text of a modern printed edition (vol. 2, p. 322).",
+  "url": "https://shamela.ws/book/12722/732",
+  "gap": 55,
+  "note": "The text places it in AH 663, which gives 24 or 25 July 1265. The comet is very probably the one of July 1264.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 1285,
+  "when": "Mar 26",
+  "title": "A star with three tails at Mosul",
+  "rank": 1,
+  "who": "Sharaf al-Din al-Sinjari, in Ibn al-Dawadari",
+  "work": "Kanz al-durar",
+  "short": "Ibn al-Dawadari, about 1335",
+  "lang": "ar",
+  "how": "Told by a merchant who was at Mosul that night, and written down in Arabic after a talk in Damascus in 1313.",
+  "text": "كنت بالموصل فى سنه اربع وثمانين وستمايه ليله النصف من شهر المحرم، وقد ==ظهر كوكب عظيم الشعاع له ثلاث دوايب طوال الى جهه الغرب، والناس قيام ينظرون اليه==. وكان فى الجمله عماد الدين بن الدهان ريس المنجمين يوميد بالموصل، فسالوه كبار الناس وانا اسمع: «مادا يدل عليه طلوع هدا الكوكب؟»",
+  "en": "I was at Mosul in the year 684, in the night of the middle of the month of Muharram, and ==a star with great rays had appeared, with three long locks of hair toward the west, and the people stood and looked at it==. Among them was Imad al-Din ibn al-Dahhan, the chief of the astrologers at Mosul in those days. The leading people asked him, while I listened: “What does the rising of this star mean?”",
+  "at": {
+   "place": "Mosul",
+   "lat": 36.34,
+   "lon": 43.13,
+   "certainty": "named",
+   "date": "Mar 23",
+   "culture": "Islamic world"
+  },
+  "print": "We read it in the text of a modern printed edition (vol. 8, p. 272).",
+  "url": "https://shamela.ws/book/18147/3786",
+  "gap": 28,
+  "note": "The astrologer answered that the same star had appeared in the years 420, 490 and 553 of the Muslim era, each time at the birth of a great ruler, and that such a ruler was born that night. The book was written for the sultan al-Nasir Muhammad, who was born in that month.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 1298,
+  "when": "Oct 17-26",
+  "title": "Star with locks between Taurus and Gemini",
+  "rank": 1,
+  "who": "Ibn Taghribirdi",
+  "work": "al-Nujum al-zahira",
+  "short": "Ibn Taghribirdi, before 1470",
+  "lang": "ar",
+  "how": "Written in Arabic in Cairo from older histories.",
+  "text": "وفيها فى العشر الأوسط من المحرّم ==ظهر كوكب ذو ذؤابة فى السماء ما بين أواخر برج الثّور إلى أوّل برج الجوزاء، وكانت ذؤابته إلى ناحية الشمال==، وكان فى العشر الأخير من كانون الثانى وهو شهر طوبة.",
+  "en": "In this year, in the middle ten days of Muharram, ==a star with a lock of hair appeared in the sky between the end of the sign of Taurus and the beginning of the sign of Gemini, and its lock was toward the north==. This was in the last ten days of the second Kanun, which is the month of Tuba.",
+  "at": "Egypt",
+  "print": "We read it in the text of a modern printed edition (vol. 8, p. 182).",
+  "url": "https://shamela.ws/book/11988/2695",
+  "gap": 165,
+  "note": "The two dates do not agree: the middle of Muharram of AH 698 is in October 1298, and the second Kanun is January.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 1299,
+  "when": "Jan 6",
+  "title": "Comet in the south",
+  "rank": 4,
+  "who": "Al-Maqrizi",
+  "work": "al-Suluk",
+  "short": "Al-Maqrizi, before 1442",
+  "lang": "ar",
+  "how": "Written in Arabic in Cairo from older histories.",
+  "text": "واتفق أيضا أن ==في الليلة التي قتل فيها لاجين ظهر في السماء نجم له ذنب يخيل لمن رآه أنه قد وصل إلى الأرض==. فلما رآه لاجين تعجب منه وتمعر وجهه وقال لقاضي القضاة حسام الدين وهو معه: ترى ما يدل عليه هذا النجم فقال: ما يكون إلا خير.",
+  "en": "It also happened that ==in the night in which Lajin was killed there appeared in the sky a star with a tail, and it seemed to those who saw it that it reached the ground==. When Lajin saw it he wondered at it, and his face changed. He said to the chief judge Husam al-Din, who was with him: “What do you think that this star means?” The judge said: “It can be nothing but good.”",
+  "at": {
+   "place": "Cairo",
+   "lat": 30.04,
+   "lon": 31.24,
+   "certainty": "inferred",
+   "date": "Jan",
+   "culture": "Egypt"
+  },
+  "print": "We read it in the text of a modern printed edition (vol. 2, p. 306).",
+  "url": "https://shamela.ws/book/6667/760",
+  "gap": 140,
+  "note": "Lajin was sultan of Egypt. He was murdered in Cairo in January 1299.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 1376,
+  "when": "Jun 22",
+  "title": "Star at Tiancang",
+  "rank": 3,
+  "who": "Ibn Hajar",
+  "work": "Inba’ al-ghumr",
+  "short": "Ibn Hajar, before 1449",
+  "lang": "ar",
+  "how": "Written in Arabic in Cairo from the notes of older writers.",
+  "text": "وفيها ==ظهر بدمشق نجم كبير له ذؤابة طويلة من ناحية المغرب وقت العشاء، وفي آخر الليل يظهر مثله في شرقي قاسيون==.",
+  "en": "In this year ==a large star with a long lock of hair appeared at Damascus in the west at the time of the night prayer, and at the end of the night one like it appeared east of Mount Qasiyun==.",
+  "at": {
+   "place": "Damascus",
+   "lat": 33.51,
+   "lon": 36.29,
+   "certainty": "named",
+   "date": "",
+   "culture": "Syria"
+  },
+  "print": "We read it in the text of a modern printed edition (vol. 1, p. 195).",
+  "url": "https://shamela.ws/book/26001/195",
+  "gap": 70,
+  "note": "The year is AH 778, which is May 1376 to May 1377.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 1378,
+  "when": "Sep 26",
+  "title": "Halley's comet",
+  "rank": 3,
+  "who": "Ibn Hajar",
+  "work": "Inba’ al-ghumr",
+  "short": "Ibn Hajar, before 1449",
+  "lang": "ar",
+  "how": "Written in Arabic in Cairo from the notes of older writers.",
+  "text": "وفيه ==ظهر كوكب له ذؤابة وبقي يرى في أول الليل من ناحية الشمال وفي آخر الليل من ناحية الجنوب==.",
+  "en": "In this month ==there appeared a star with a lock of hair. It was seen at the beginning of the night in the north and at the end of the night in the south.==",
+  "at": "Egypt",
+  "print": "We read it in the text of a modern printed edition (vol. 1, p. 269).",
+  "url": "https://shamela.ws/book/26001/269",
+  "gap": 70,
+  "note": "The month is Jumada I of AH 780, which began on 26 August 1378.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 1378,
+  "when": "Sep 26",
+  "title": "Halley's comet",
+  "rank": 4,
+  "who": "Al-Maqrizi",
+  "work": "al-Suluk",
+  "short": "Al-Maqrizi, before 1442",
+  "lang": "ar",
+  "how": "Written in Arabic in Cairo from older histories.",
+  "text": "وفيه ==ظهر في السماء كوكب من كواكب الذوابة له وجه وذنب==.",
+  "en": "On this day ==there appeared in the sky one of the stars with locks of hair; it had a face and a tail==.",
+  "at": "Egypt",
+  "print": "We read it in the text of a modern printed edition (vol. 5, p. 51).",
+  "url": "https://shamela.ws/book/6667/1847",
+  "gap": 60,
+  "note": "The entry stands under 18 Jumada I of AH 780, about 12 September 1378.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 1381,
+  "when": "Nov 7",
+  "title": "Broom star at Di",
+  "rank": 3,
+  "who": "Al-Maqrizi",
+  "work": "al-Suluk",
+  "short": "Al-Maqrizi, before 1442",
+  "lang": "ar",
+  "how": "Written in Arabic in Cairo from older histories.",
+  "text": "وفي هذا الشهر ==ظهر في السماء كوكب له ذؤابة قدر رمحين من جهة القبلة وأقام كذلك مدة==.",
+  "en": "In this month ==there appeared in the sky a star with a lock of hair as long as two lances, in the direction of the qibla [southeast of Cairo], and it stayed like that for a while==.",
+  "at": "Egypt",
+  "print": "We read it in the text of a modern printed edition (vol. 5, p. 125).",
+  "url": "https://shamela.ws/book/6667/1921",
+  "gap": 55,
+  "note": "The month is Sha‘ban of AH 783, which began about 21 October 1381. The qibla is the direction of Mecca.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 1391,
+  "when": "May",
+  "title": "Broom star at Liujia",
+  "rank": 3,
+  "who": "Ibn Hajar",
+  "work": "Inba’ al-ghumr",
+  "short": "Ibn Hajar, before 1449",
+  "lang": "ar",
+  "how": "Written in Arabic by a contemporary who was a student in Cairo at the time.",
+  "text": "وفي جمادى الآخرة منها ==ظهر كوكب كبير بذؤابة طول رمحين أو ثلاثة رماح، قليل النور==، فصار يظهر من أول الليل إلى أن يغيب نصف الليل، وكان قد ظهر مثله في سنة ثمان وسبعين في أواخر دولة شعبان.",
+  "en": "In Jumada II of this year ==a large star appeared with a lock of hair two or three lances long, with little light==. It was seen from the beginning of the night until it set at midnight. One like it had appeared in the year 778, at the end of the reign of Sha‘ban.",
+  "at": "Egypt",
+  "print": "We read it in the text of a modern printed edition (vol. 3, p. 81).",
+  "url": "https://shamela.ws/book/26001/785",
+  "gap": 50,
+  "note": "Jumada II of AH 793 began about 6 May 1391.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 1402,
+  "when": "Feb 8",
+  "title": "Broom star east of Kui",
+  "rank": 3,
+  "who": "Ibn Hajar",
+  "work": "Inba’ al-ghumr",
+  "short": "Ibn Hajar, before 1449",
+  "lang": "ar",
+  "how": "Written in Arabic by a contemporary who lived in Cairo.",
+  "text": "وفي رجب منها ==ظهر كوكب كبير قدر الثريا له ذؤابة ظاهرة النور جدا== فاستمر يطلع ويغيب ونوره قوي يرى مع ضوء القمر ==حتى رؤي بالنهار في أوائل شعبان==.",
+  "en": "In Rajab of this year ==a large star appeared, the size of the Pleiades, with a lock of hair whose light was very clear==. It kept rising and setting, and its light was so strong that it was seen together with moonlight, ==until it was seen in the daytime at the beginning of Sha‘ban==.",
+  "at": "Cairo",
+  "print": "We read it in the text of a modern printed edition (vol. 5, p. 17).",
+  "url": "https://shamela.ws/book/26001/1462",
+  "gap": 45,
+  "note": "The year is AH 804. Rajab began about 4 February and Sha‘ban about 6 March 1402.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 1430,
+  "when": "Mar 23",
+  "title": "A globe of fire over Egypt",
+  "rank": 1,
+  "who": "Al-Maqrizi",
+  "work": "al-Suluk",
+  "short": "Al-Maqrizi, before 1442",
+  "lang": "ar",
+  "how": "Written in Arabic by a contemporary who lived in Cairo.",
+  "text": "وفي ليلة الجمعة التاسع والعشرين منه ==خرج بعد غروب الشمس بقليل كوكب في هيئة الكرة بقدر جرم القمر في ليلة البدر فمر بين المشرق والقبلة إلى جهة المغرب وتفرق منه شرر كثير==.",
+  "en": "In the night of Friday the 29th of the month, ==shortly after sunset, there came out a star in the form of a ball, as large as the body of the Moon when it is full. It passed between the east and the qibla [southeast] toward the west, and many sparks flew from it.==",
+  "at": {
+   "place": "Cairo",
+   "lat": 30.04,
+   "lon": 31.24,
+   "certainty": "inferred",
+   "date": "Mar 24",
+   "culture": "Islamic world"
+  },
+  "print": "We read it in the text of a modern printed edition (vol. 7, p. 208).",
+  "url": "https://shamela.ws/book/6667/2976",
+  "gap": 1,
+  "note": "The month is Jumada II of AH 833, and the night is that of 23 to 24 March 1430.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 1433,
+  "when": "Sep 15",
+  "title": "Broom star at Guansuo",
+  "rank": 3,
+  "who": "Al-Maqrizi",
+  "work": "al-Suluk",
+  "short": "Al-Maqrizi, before 1442",
+  "lang": "ar",
+  "how": "Written in Arabic by a contemporary who lived in Cairo.",
+  "text": "وفي هذا الشهر: ==ظهر في جهة المغرب بالعشايا كوكب الذؤابة وطوله … الرمحين ورأسه في قدر نجم مضيء== ثم برق حتى تبقى ذنبه كشعب برقة الشعر ==وذنبه مما يلي المشرق==.",
+  "en": "In this month ==the star with the lock of hair appeared in the west in the evenings. Its length was … two lances, and its head was the size of a bright star.== Then it thinned out until its tail was left like strands as fine as hair, ==and its tail was on the side of the east==.",
+  "at": "Cairo",
+  "print": "We read it in the text of a modern printed edition (vol. 7, p. 261).",
+  "url": "https://shamela.ws/book/6667/3029",
+  "gap": 5,
+  "note": "The month is Safar of AH 837, which began about 17 September 1433. A word before “two lances” is damaged in the text.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 1439,
+  "when": "Mar 25",
+  "title": "Broom star beside Zhang",
+  "rank": 3,
+  "who": "Al-Maqrizi",
+  "work": "al-Suluk",
+  "short": "Al-Maqrizi, before 1442",
+  "lang": "ar",
+  "how": "Written in Arabic by a contemporary who lived in Cairo.",
+  "text": "وفيه ==ظهر في السماء كوكب له ذنب نحو الذراعين وكان يرى عشاء بحذاء كواكب برج السرطان== فأقام أياما.",
+  "en": "In this month ==there appeared in the sky a star with a tail about two cubits long. It was seen in the evening beside the stars of the sign of Cancer==, and it stayed for some days.",
+  "at": "Egypt",
+  "print": "We read it in the text of a modern printed edition (vol. 7, p. 415).",
+  "url": "https://shamela.ws/book/6667/3183",
+  "gap": 3,
+  "note": "The month is Shawwal of AH 842, which began about 17 March 1439.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 1456,
+  "when": "May 27",
+  "title": "Halley's comet",
+  "rank": 3,
+  "image": "cn-1456-ibniyas",
+  "w": 1000,
+  "h": 197,
+  "box": [
+   [
+    0.02,
+    0.04,
+    0.755,
+    0.3
+   ],
+   [
+    0.69,
+    0.38,
+    0.29,
+    0.28
+   ]
+  ],
+  "who": "Ibn Iyas",
+  "work": "Bada’i‘ al-zuhur",
+  "short": "Ibn Iyas, before 1524",
+  "lang": "ar",
+  "how": "Written in Arabic by a chronicler of Cairo from the notes of people who lived at the time.",
+  "text": "وفي أثناء هذا الشهر ==ظهر في السماء نجم بذنب طويل جدا وكان يظهر من جهة الشرق ودام يطلع نحوا من شهرين==، وكان من نوادر الكواكب، فتكلم فيما يدل عليه من الأمر وزاد الكلام بسببه، ثم اختفى ذلك النجم.",
+  "en": "In the course of this month ==there appeared in the sky a star with a very long tail. It was seen in the direction of the east, and it went on rising for about two months.== It was a rare kind of star. There was talk of what it might mean, and the talk about it grew. Then that star vanished.",
+  "at": "Egypt",
+  "print": "The picture shows the edition printed at Bulaq in Cairo in 1894 (vol. 2, p. 54).",
+  "url": "https://archive.org/details/in.ernet.dli.2015.322928/page/n60",
+  "gap": 60,
+  "note": "The month is Jumada I of AH 860, which is April and the first days of May 1456. The comet was seen elsewhere from the end of May."
+ },
+ {
+  "year": 1468,
+  "when": "Sep 18",
+  "title": "Star at Xing that became a broom star",
+  "rank": 2,
+  "image": "cn-1468-srivara",
+  "w": 1000,
+  "h": 418,
+  "box": [
+   [
+    0.46,
+    0,
+    0.52,
+    0.125
+   ],
+   [
+    0.02,
+    0.125,
+    0.23,
+    0.125
+   ],
+   [
+    0.83,
+    0.25,
+    0.15,
+    0.125
+   ],
+   [
+    0.02,
+    0.375,
+    0.96,
+    0.125
+   ],
+   [
+    0.02,
+    0.5,
+    0.7,
+    0.125
+   ]
+  ],
+  "who": "Srivara",
+  "work": "Jaina-Rajatarangini",
+  "short": "Srivara, about 1486",
+  "lang": "en",
+  "how": "Written in Sanskrit by a scholar at the court of the kings of Kashmir.",
+  "text": "==A comet was seen at night in the north==; it is the cause of the destruction of men, even as excessive rain is of embankments. ==Its long tail was of resplendent beauty, and surely Yama hurled down his axes in the form of the comet== for the destruction of kings. For a period of two months the comet was visible in the clear sky, and the kind heart of the king remained anxious.",
+  "at": "India",
+  "print": "The picture shows the English translation by Jogesh Chunder Dutt, Kings of Kashmira, vol. 3, printed in Calcutta in 1898 (p. 153).",
+  "url": "https://archive.org/details/kingsofkashmira03kalhuoft/page/n176",
+  "gap": 18,
+  "note": "The king is Zain-ul-Abidin. Yama is the god of death."
+ },
+ {
+  "year": 1471,
+  "when": "Dec 25",
+  "title": "Broom star at Tiantian",
+  "rank": 2,
+  "image": "cn-1471-srivara",
+  "w": 1000,
+  "h": 315,
+  "box": [
+   [
+    0.34,
+    0,
+    0.64,
+    0.167
+   ],
+   [
+    0.02,
+    0.167,
+    0.96,
+    0.167
+   ],
+   [
+    0.02,
+    0.333,
+    0.13,
+    0.167
+   ],
+   [
+    0.86,
+    0.333,
+    0.12,
+    0.167
+   ],
+   [
+    0.02,
+    0.5,
+    0.96,
+    0.167
+   ],
+   [
+    0.02,
+    0.667,
+    0.8,
+    0.167
+   ]
+  ],
+  "who": "Srivara",
+  "work": "Jaina-Rajatarangini",
+  "short": "Srivara, about 1486",
+  "lang": "en",
+  "how": "Written in Sanskrit by a scholar at the court of the kings of Kashmir.",
+  "text": "Then ==there appeared a comet, a sign of calamity, extending over the sky with its tail towards the east==. It was first seen by Vahrāmakhāna. ==Its tail was like the bearded lance of death, and its wide extending form was seen even in the day time==, towards the west.",
+  "at": "India",
+  "print": "The picture shows the English translation by Jogesh Chunder Dutt, Kings of Kashmira, vol. 3, printed in Calcutta in 1898 (p. 195).",
+  "url": "https://archive.org/details/kingsofkashmira03kalhuoft/page/n218",
+  "gap": 15
+ },
+ {
+  "year": 1471,
+  "when": "Dec 25",
+  "title": "Broom star at Tiantian",
+  "rank": 3,
+  "image": "cn-1471-ibniyas",
+  "w": 1000,
+  "h": 163,
+  "box": [
+   [
+    0.02,
+    0.14,
+    0.28,
+    0.36
+   ],
+   [
+    0.3,
+    0.55,
+    0.68,
+    0.38
+   ]
+  ],
+  "who": "Ibn Iyas",
+  "work": "Bada’i‘ al-zuhur",
+  "short": "Ibn Iyas, before 1524",
+  "lang": "ar",
+  "how": "Written in Arabic by a chronicler of Cairo who was a young man at the time.",
+  "text": "وفيه ==ظهر بالسماء نجم له ذنب مستطيل وكان يظهر من جهة الغرب ثم صار يظهر من الشرق==.",
+  "en": "In this month ==there appeared in the sky a star with a long, drawn-out tail. It was seen in the direction of the west, and then it came to be seen in the east.==",
+  "at": "Egypt",
+  "print": "The picture shows the edition printed at Bulaq in Cairo in 1894 (vol. 2, p. 133).",
+  "url": "https://archive.org/details/in.ernet.dli.2015.322928/page/n138",
+  "gap": 30,
+  "note": "The month is Sha‘ban of AH 876, which is January and February 1472."
+ },
+ {
+  "year": 1500,
+  "when": "Apr",
+  "title": "Broom star above Leibizhen",
+  "rank": 3,
+  "who": "Al-‘Aydarus",
+  "work": "al-Nur al-safir",
+  "short": "Al-‘Aydarus, 1603",
+  "lang": "ar",
+  "how": "Written in Arabic by a scholar of a Yemeni family, from older chronicles of Yemen.",
+  "text": "وفيها ==طلع من مشرق نجد نجم ذو ذوابة وكان طلوعه من برج الحمل وذوابته في اليمن وسيره في الشام==.",
+  "en": "In this year ==a star with a lock of hair rose from the east of Najd. It rose in the sign of Aries, its lock was toward Yemen, and it moved toward Syria==.",
+  "at": "Islamic world",
+  "print": "We read it in the text of a modern printed edition (p. 40).",
+  "url": "https://shamela.ws/book/6676/36",
+  "gap": 103,
+  "note": "The year is AH 905, which is August 1499 to July 1500. Yemen stands for the south and Syria for the north.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+ },
+ {
+  "year": 1531,
+  "when": "Jul",
+  "title": "Halley's comet",
+  "rank": 3,
+  "image": "cn-1531-suka",
+  "w": 1000,
+  "h": 372,
+  "box": [
+   [
+    0.02,
+    0.429,
+    0.68,
+    0.143
+   ],
+   [
+    0.2,
+    0.571,
+    0.78,
+    0.143
+   ],
+   [
+    0.02,
+    0.714,
+    0.96,
+    0.143
+   ],
+   [
+    0.02,
+    0.857,
+    0.19,
+    0.143
+   ]
+  ],
+  "who": "Suka",
+  "work": "Rajatarangini",
+  "short": "Suka, 16th century",
+  "lang": "en",
+  "how": "Written in Sanskrit in Kashmir, as a continuation of older chronicles of its kings.",
+  "text": "In the year 7, Kācha Chakrapati intended to fight with the Mārgapatis, and he moved out with his army from the village of Maurvvāra to a distant place; ==and a comet appeared on the west==, when he had departed, ==as if the west had been his wife and had held the comet on her head in anger on being deprived of her love==.",
+  "at": "Srinagar, Kashmir",
+  "print": "The picture shows the English translation by Jogesh Chunder Dutt, Kings of Kashmira, vol. 3, printed in Calcutta in 1898 (p. 369).",
+  "url": "https://archive.org/details/kingsofkashmira03kalhuoft/page/n392",
+  "gap": 20,
+  "note": "The year 7 is 4607 of the Laukika era, which is 1531 or 1532."
+ },
+ {
+  "year": 1533,
+  "when": "Jul 1",
+  "title": "Broom star at Wuche",
+  "rank": 3,
+  "image": "cn-1533-suka",
+  "w": 1000,
+  "h": 219,
+  "box": [
+   [
+    0.42,
+    0,
+    0.56,
+    0.244
+   ],
+   [
+    0.02,
+    0.244,
+    0.74,
+    0.244
+   ]
+  ],
+  "who": "Suka",
+  "work": "Rajatarangini",
+  "short": "Suka, 16th century",
+  "lang": "en",
+  "how": "Written in Sanskrit in Kashmir, as a continuation of older chronicles of its kings.",
+  "text": "==A comet was seen continually in the sky on the east and on the west.== Thus the ravages of the Kāskārians took place.",
+  "at": "Srinagar, Kashmir",
+  "print": "The picture shows the English translation by Jogesh Chunder Dutt, Kings of Kashmira, vol. 3, printed in Calcutta in 1898 (p. 373).",
+  "url": "https://archive.org/details/kingsofkashmira03kalhuoft/page/n396",
+  "gap": 20
+ },
+ {
+  "year": 1577,
+  "when": "Nov 1",
+  "title": "Great comet of 1577",
+  "rank": 3,
+  "image": "cn-1577-ifrani",
+  "w": 1000,
+  "h": 202,
+  "box": [
+   [
+    0.37,
+    0,
+    0.61,
+    0.25
+   ],
+   [
+    0.02,
+    0.25,
+    0.44,
+    0.25
+   ]
+  ],
+  "who": "Al-Ifrani",
+  "work": "Nuzhat al-hadi",
+  "short": "Al-Ifrani, about 1720",
+  "lang": "fr",
+  "how": "Written in Arabic in Morocco in the early 18th century from older histories.",
+  "text": "Sous le règne de Abou Merouân Abdelmalek, ==une grande comète se montra dans la constellation du Scorpion==; elle n’y demeura que quelques jours et disparut ensuite. Peu après on vit apparaître une autre comète plus petite que la première.",
+  "en": "In the reign of Abu Marwan Abd al-Malik [sultan of Morocco, 1576-1578], ==a great comet showed itself in the constellation of Scorpius==. It stayed there only a few days and then disappeared. Soon afterward another comet, smaller than the first, was seen to appear.",
+  "at": "Marrakesh",
+  "print": "The picture shows the French translation by Octave Houdas, printed in Paris in 1889 (p. 263).",
+  "url": "https://archive.org/details/dli.ministry.17967/page/n275",
+  "gap": 150,
+  "note": "The words “Sous le règne de Abou” are on the line above the picture."
+ },
+ {
+  "year": 1618,
+  "when": "Aug 25",
+  "title": "Comet 1618 I",
+  "rank": 2,
+  "image": "cn-1618c-sadi",
+  "w": 1000,
+  "h": 302,
+  "box": [
+   [
+    0.54,
+    0.167,
+    0.44,
+    0.167
+   ],
+   [
+    0.02,
+    0.333,
+    0.09,
+    0.167
+   ],
+   [
+    0.6,
+    0.5,
+    0.38,
+    0.167
+   ],
+   [
+    0.02,
+    0.667,
+    0.71,
+    0.167
+   ]
+  ],
+  "who": "Al-Sa‘di",
+  "work": "Tarikh al-Sudan",
+  "short": "Al-Sa‘di, about 1655",
+  "lang": "fr",
+  "how": "Written in Arabic by a scholar who was born in Timbuktu in 1594.",
+  "text": "Durant la première décade du mois de chaoual de cette année (21-30 septembre 1618), ==on vit apparaître une comète==. Tout d’abord elle se leva sur l’horizon au moment de l’aurore, puis, s’élevant peu à peu, ==elle atteignit le milieu du ciel entre le coucher du soleil et la nuit==. Enfin elle disparut.",
+  "en": "In the first ten days of the month of Shawwal of this year (21 to 30 September 1618), ==a comet was seen to appear==. At first it rose on the horizon at dawn. Then it climbed little by little, and ==it reached the middle of the sky between sunset and night==. At last it disappeared.",
+  "at": "West Africa",
+  "print": "The picture shows the French translation by Octave Houdas, printed in Paris in 1900 (p. 341).",
+  "url": "https://archive.org/details/tarikhessoudanpa00sadauoft/page/n370",
+  "gap": 40
+ },
+ {
+  "year": 1618,
+  "when": "Nov 10",
+  "title": "White vapor in the east",
+  "rank": 1,
+  "image": "cn-1618a-jahangir",
+  "w": 1000,
+  "h": 445,
+  "box": [
+   [
+    0.53,
+    0,
+    0.45,
+    0.1
+   ],
+   [
+    0.02,
+    0.1,
+    0.96,
+    0.1
+   ],
+   [
+    0.02,
+    0.2,
+    0.4,
+    0.1
+   ],
+   [
+    0.79,
+    0.3,
+    0.19,
+    0.1
+   ],
+   [
+    0.02,
+    0.4,
+    0.96,
+    0.1
+   ],
+   [
+    0.02,
+    0.5,
+    0.63,
+    0.1
+   ]
+  ],
+  "who": "Jahangir",
+  "work": "Tuzuk-i Jahangiri, his memoirs",
+  "short": "Jahangir, 1618",
+  "lang": "en",
+  "how": "Written by the Mughal emperor himself in his diary, while the comet could be seen.",
+  "text": "For some nights before this ==there appeared, at three gharīs before sunrise, in the atmosphere, a (luminous) vapour in the shape of a pillar==. At each succeeding night it rose a gharī earlier. When it assumed its full form, ==it took the shape of a spear (ḥarba), thin at the two ends, and thick in the middle. It was curved like a sickle==, and had its back to the south, and its face to the north. It now showed itself a watch (pahar) before sunrise. Astronomers took its shape and size by the astrolabe, and ascertained that with differences of appearance (?) it extended over twenty-four degrees.",
+  "at": "India",
+  "print": "The picture shows the English translation by Alexander Rogers, edited by Henry Beveridge, printed in London in 1914 (vol. 2, p. 48).",
+  "url": "https://archive.org/details/b29352423_0002/page/n59",
+  "gap": 0,
+  "note": "A ghari is 24 minutes and a pahar is about three hours. The entry is dated the 18th of the month Aban, at Ramgarh in western India."
+ },
+ {
+  "year": 1618,
+  "when": "Nov 16",
+  "title": "Great comet of 1618",
+  "rank": 1,
+  "image": "cn-1618b-jahangir",
+  "w": 1000,
+  "h": 221,
+  "box": [
+   [
+    0.65,
+    0,
+    0.33,
+    0.2
+   ],
+   [
+    0.02,
+    0.2,
+    0.96,
+    0.2
+   ],
+   [
+    0.02,
+    0.4,
+    0.96,
+    0.2
+   ]
+  ],
+  "who": "Jahangir",
+  "work": "Tuzuk-i Jahangiri, his memoirs",
+  "short": "Jahangir, 1618",
+  "lang": "en",
+  "how": "Written by the Mughal emperor himself in his diary, while the comet could be seen.",
+  "text": "Sixteen nights after this phenomenon, ==a star showed itself in the same quarter. Its head was luminous, and its tail was two or three yards long, but the tail was not luminous.== It has now appeared for eight nights; when it disappears, the fact will be noticed, as well as the results of it.",
+  "at": "Ramgarh, on the road from Dohad to Ujjain",
+  "print": "The picture shows the English translation by Alexander Rogers, edited by Henry Beveridge, printed in London in 1914 (vol. 2, p. 48).",
+  "url": "https://archive.org/details/b29352423_0002/page/n59",
+  "gap": 0,
+  "note": "“This phenomenon” is the long, spear-shaped vapor that Jahangir had seen in the east some nights before."
+ },
+ {
+  "year": 1618,
+  "when": "Nov 16",
+  "title": "Great comet of 1618",
+  "rank": 4,
+  "who": "Al-Jurmuzi",
+  "work": "al-Nubdha al-mushira",
+  "short": "Al-Jurmuzi, before 1667",
+  "lang": "ar",
+  "how": "Written in Arabic by a Yemeni historian who lived at the time.",
+  "text": "… ==طلع النجم ذو الذنب المشهور وصفته أنه طلع نجم مع الفجر له رأس كالسنان المرتفع، وله نور يطلع قبله، ثم لا زال يطلع حتى انتهى إلى نحو ثلث السماء أو يزيد== وهو يطلع قبل الفجر.",
+  "en": "… ==the famous star with the tail rose. It was like this: a star rose with the dawn, with a head like a raised spearhead, and with a light that rose before it. It went on rising until it reached about a third of the sky or more==, and it rose before dawn.",
+  "at": "San'a",
+  "print": "We read it in the text of a modern edition (vol. 2, p. 463).",
+  "url": "https://github.com/OpenITI/1100AH/blob/master/data/1077Jurmuzi/1077Jurmuzi.NubdhaMushira/1077Jurmuzi.NubdhaMushira.Zaydiyya0000093-ara1",
+  "gap": 45,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "note": "The author adds that a smaller star rose above it some days later."
+ },
+ {
+  "year": 1680,
+  "when": "Nov",
+  "title": "Great comet of 1680 (Kirch)",
+  "rank": 4,
+  "who": "Yahya ibn al-Husayn",
+  "work": "Bahjat al-zaman",
+  "short": "Yahya ibn al-Husayn, before 1689",
+  "lang": "ar",
+  "how": "Written in Arabic by a contemporary, a scholar of the ruling family of Yemen.",
+  "text": "… ثم ==ظهر من المغرب غرة شهر الحجة بذنب عظيم وشعاع كبير جسيم معتدل نحو الشام، وكان أصل ابتدائه بالمشرق ببرج العقرب، ثم قطع القوس في الغيبة، وظهر من المغرب في آخر برج الجدي== … ودخل برج الدلو ثم الحوت واضمحل في آخر الحوت في أول محرم من السنة الآتية، فالحكمة لله والقدرة له، ==وهال الناس ما رأوه من ذلك==.",
+  "en": "… Then ==it appeared in the west at the beginning of the month of Dhu al-Hijja with a mighty tail and a great, massive ray, straight toward the north. It had first begun in the east in the sign of Scorpius; then it crossed Sagittarius while it was hidden, and it appeared in the west at the end of the sign of Capricorn.== … It entered the sign of Aquarius and then Pisces, and it faded away at the end of Pisces at the beginning of Muharram of the next year. Wisdom and power are God’s. ==The people were terrified by what they saw of it.==",
+  "at": "San'a",
+  "print": "We read it in the text of a modern edition (vol. 1, p. 630).",
+  "url": "https://github.com/OpenITI/1100AH/blob/master/data/1100YahyaIbnQasim/1100YahyaIbnQasim.BahjatZaman/1100YahyaIbnQasim.BahjatZaman.Zaydiyya0000094-ara1.completed",
+  "gap": 1,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "note": "Dhu al-Hijja of AH 1091 began in late December 1680. The author describes the comet before and after it passed the Sun."
+ },
+ {
+  "year": 1682,
+  "when": "Aug",
+  "title": "Halley's comet",
+  "rank": 4,
+  "who": "Yahya ibn al-Husayn",
+  "work": "Bahjat al-zaman",
+  "short": "Yahya ibn al-Husayn, before 1689",
+  "lang": "ar",
+  "how": "Written in Arabic by a contemporary, a scholar of the ruling family of Yemen.",
+  "text": "وفي أول شهر رمضان ==ظهر نجم الذنب من المغرب ولكنه ليس بالطويل ولا بالعريض، عرضه نحو ثلاث أصابع أو أقل وطوله ثلاثة أذرع==، ويقال: أنهم رأوه أولا حال ابتداء ظهوره بالمشرق، والله أعلم.",
+  "en": "At the beginning of the month of Ramadan ==the star with the tail appeared in the west, but it was neither long nor broad: it was about three fingers wide or less, and three cubits long==. It is said that people had seen it in the east when it first appeared. God knows best.",
+  "at": "San'a",
+  "print": "We read it in the text of a modern edition (vol. 1, p. 707).",
+  "url": "https://github.com/OpenITI/1100AH/blob/master/data/1100YahyaIbnQasim/1100YahyaIbnQasim.BahjatZaman/1100YahyaIbnQasim.BahjatZaman.Zaydiyya0000094-ara1.completed",
+  "gap": 1,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "note": "Ramadan of AH 1093 began in the first days of September 1682."
+ },
+ {
+  "year": 1686,
+  "when": "Aug",
+  "title": "Strange star moving to Liu",
+  "rank": 3,
+  "who": "Yahya ibn al-Husayn",
+  "work": "Bahjat al-zaman",
+  "short": "Yahya ibn al-Husayn, before 1689",
+  "lang": "ar",
+  "how": "Written in Arabic by a contemporary, a scholar of the ruling family of Yemen.",
+  "text": "وفي حادي عشر شهر رمضان ==ظهر نجم الذنب وقت السحر بالمشرق، وكان ميله إلى جهة الجنوب يميل إلى المغرب== … وبقي كذلك نحو نصف شهر، ثم غرب من المشرق واضمحل.",
+  "en": "On the 11th of the month of Ramadan ==the star with the tail appeared in the east shortly before dawn. It leaned toward the south and bent toward the west.== … It stayed like that for about half a month. Then it set from the east and faded away.",
+  "at": "San'a",
+  "print": "We read it in the text of a modern edition (vol. 1, p. 848).",
+  "url": "https://github.com/OpenITI/1100AH/blob/master/data/1100YahyaIbnQasim/1100YahyaIbnQasim.BahjatZaman/1100YahyaIbnQasim.BahjatZaman.Zaydiyya0000094-ara1.completed",
+  "gap": 1,
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "note": "The day is about 1 August 1686."
+ },
+ {
+  "year": 1705,
+  "when": "",
+  "title": "Comet foretold Aurangzeb's death",
+  "rank": 1,
+  "image": "cn-1705-manucci",
+  "w": 1000,
+  "h": 254,
+  "box": [
+   [
+    0.33,
+    0,
+    0.65,
+    0.167
+   ],
+   [
+    0.02,
+    0.167,
+    0.96,
+    0.167
+   ],
+   [
+    0.02,
+    0.333,
+    0.31,
+    0.167
+   ],
+   [
+    0.38,
+    0.5,
+    0.54,
+    0.167
+   ]
+  ],
+  "who": "Niccolao Manucci",
+  "work": "Storia do Mogor",
+  "short": "Niccolao Manucci, about 1706",
+  "lang": "en",
+  "how": "Written by a Venetian who lived in India and noted events as the news reached him.",
+  "text": "At the same time ==there appeared a comet, which was visible for fifteen days. The Brahmans and astrologers found herein an occasion for talk==, and they declared that these signs were demonstrations of ==Aurangzeb’s [approaching] death== and of devastation in many places in the empire, together with the loss of the port of Sūrat.",
+  "print": "The picture shows the English translation by William Irvine, printed in London in 1908 (vol. 4, p. 247).",
+  "url": "https://archive.org/details/storiadomogororm04manu/page/n288",
+  "gap": 1
+ },
+ {
+  "year": 1759,
+  "when": "Apr",
+  "title": "Halley's comet",
+  "rank": 3,
+  "image": "cn-1759-ahom",
+  "w": 1000,
+  "h": 343,
+  "box": [
+   [
+    0.86,
+    0.51,
+    0.12,
+    0.15
+   ],
+   [
+    0.02,
+    0.67,
+    0.96,
+    0.15
+   ],
+   [
+    0.02,
+    0.83,
+    0.12,
+    0.15
+   ]
+  ],
+  "who": "The Ahom chronicle",
+  "work": "Ahom Buranji",
+  "short": "Ahom Buranji, 18th century",
+  "lang": "en",
+  "how": "Written in the Ahom language of Assam by the court of its kings.",
+  "text": "Next year, in the month of Dinruk (Baisākh), an earthquake took place. On the day, Khutngi the Devighar was burnt by lightning. ==Then a comet with a long tail appeared in the sky.==",
+  "at": "Assam",
+  "print": "The picture shows the English translation by Golap Chandra Barua, printed in Calcutta in 1930 (p. 283).",
+  "url": "https://archive.org/details/dli.csl.4028/page/n290",
+  "gap": 60,
+  "note": "Baisakh is April and May. The Devighar is a temple building."
+ },
+ {
+  "year": 1811,
+  "when": "Oct",
+  "title": "Great comet of 1811 (Flaugergues)",
+  "rank": 3,
+  "who": "Al-Jabarti",
+  "work": "‘Aja’ib al-athar",
+  "short": "Al-Jabarti, before 1825",
+  "lang": "ar",
+  "how": "Written in Arabic by a contemporary who lived in Cairo.",
+  "text": "وفي هذا الشهر ==ظهر نجم له ذنب في جهة الشمال== بين بنات نعش الصغرى وبين منار بنات نعش الكبرى رأسه جهة المغرب وذنبه صاعدا إلى جهة المشرق وله شعاع مستطيل في مقدار الرمح واستمر يظهر في كل ليلة ==والناس ينظرون إليه ويتحدثون به ويسألون الفلكيين عنه== …",
+  "en": "In this month ==a star with a tail appeared in the north==, between the Little Dipper and the light of the Big Dipper. Its head was toward the west and its tail rose toward the east, and it had a long ray the length of a spear. It went on appearing every night, ==and the people looked at it, talked about it and asked the astronomers about it==. …",
+  "at": "Cairo",
+  "print": "We read it in the text of a modern printed edition (vol. 3, p. 332).",
+  "url": "https://shamela.ws/book/11998/1697",
+  "gap": 5,
+  "held": "We read it in a modern edition. An old printing of the book (Cairo, 1904) is free at archive.org under the name 1297-1880, but we did not find the page there.",
+  "note": "The month is Sha‘ban of AH 1226, which is 20 August to 17 September 1811."
  }
 ]

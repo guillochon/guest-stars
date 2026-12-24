@@ -1444,7 +1444,8 @@
   "text": "成宗八年九月甲午，==彗星見==。赦。王責己修行，養老弱，恤孤寒，進用勳舊，褒賞孝子節婦，放逋懸，蠲欠負。==彗不爲灾==。",
   "en": "In the 8th year of King Seongjong, 9th month, day jiawu [18 October 989], ==a broom star was seen==. There was an amnesty. The king blamed himself and mended his conduct. He cared for the old and weak, pitied the orphaned and poor, promoted men of merit and long service, rewarded dutiful sons and faithful wives, and canceled arrears and debts. ==The broom star did no harm==.",
   "gap": 462,
-  "url": "https://dl.ndl.go.jp/pid/991069/1/9"
+  "url": "https://dl.ndl.go.jp/pid/991069/1/9",
+  "at": "Kaesong"
  },
  {
   "year": 1006,
@@ -1762,6 +1763,72 @@
   "url": "https://dl.ndl.go.jp/pid/991069/1/10"
  },
  {
+  "year": 1056,
+  "when": "Dec",
+  "title": "Comet at Zhen",
+  "rank": 1,
+  "image": "ck-1056-107-bigo",
+  "w": 157,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.552,
+    0.805,
+    0.432
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n47",
+  "lang": "zh",
+  "text": "十年十一月，==彗見于軫==。",
+  "en": "In the 10th year [of King Munjong of Goryeo], 11th month [December 1056], ==a broom star was seen at Zhen== [in Corvus].",
+  "gap": 714
+ },
+ {
+  "year": 1063,
+  "when": "Jun 8",
+  "title": "Comet at Dajiao",
+  "rank": 1,
+  "image": "ck-1063-109-bigo",
+  "w": 171,
+  "h": 900,
+  "box": [
+   [
+    0.375,
+    0.155,
+    0.249,
+    0.29
+   ],
+   [
+    0.375,
+    0.589,
+    0.249,
+    0.403
+   ],
+   [
+    0.03,
+    0.006,
+    0.249,
+    0.113
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n47",
+  "lang": "zh",
+  "text": "十七年五月庚戌，==有星出大角，孛于氐==。七月乙丑，==有星，尾長數尺，出坎，孛于氐，大如斗==。",
+  "en": "In the 17th year [of King Munjong of Goryeo], 5th month, day gengxu [8 June 1063], ==a star came out at Dajiao [Arcturus] and became bushy at Di== [in Libra]. In the 7th month, day yichou [22 August], ==a star with a tail several chi long came out in the north and became bushy at Di. It was as large as a dipper==.",
+  "gap": 707
+ },
+ {
   "year": 1066,
   "when": "Apr 2",
   "title": "Halley's comet",
@@ -1820,6 +1887,33 @@
   "en": "[In the 29th year of King Munjong, 10th month,] day bingshen [18 November 1075], ==a broom star was seen at Zhen [in Corvus], over 7 chi long==.",
   "gap": 376,
   "url": "https://dl.ndl.go.jp/pid/991069/1/11"
+ },
+ {
+  "year": 1080,
+  "when": "Jan 6",
+  "title": "Broom star at Wei",
+  "rank": 1,
+  "image": "ck-1080-112-bigo",
+  "w": 113,
+  "h": 900,
+  "box": [
+   [
+    0.046,
+    0.082,
+    0.379,
+    0.253
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 8",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n145",
+  "lang": "zh",
+  "text": "三十四年正月丙子夜，==白氣自昴貫翼、軫==。",
+  "en": "In the 34th year [of King Munjong of Goryeo], 1st month, in the night of day bingzi [5 February 1080], ==a white vapor ran from Mao [the Pleiades] through Yi and Zhen== [in Crater and Corvus].",
+  "gap": 690
  },
  {
   "year": 1097,
@@ -2027,7 +2121,8 @@
   "text": "丙申，==彗星見乾方，十五日，長丈餘==。",
   "en": "[In the 23rd year of King Injong, 4th month,] day bingshen [14 May 1145], ==a broom star was seen in the northwest for 15 days. It was over 1 zhang long== [10 chi].",
   "gap": 306,
-  "url": "https://dl.ndl.go.jp/pid/991069/1/16"
+  "url": "https://dl.ndl.go.jp/pid/991069/1/16",
+  "at": "Kaesong"
  },
  {
   "year": 1156,
@@ -2186,7 +2281,8 @@
   "text": "壬申，==彗星出三台中，尾指西，長三尺許==。甲戌，流星出虛，入羽林，大如缶，長三尺許。乙亥，==彗星見西北，長三尺許。八月丁丑，見乾方，長二十尺許。戊寅，晝見==。又太白晝見經天。",
   "en": "[In the 9th year of King Gojong, 7th month,] day renshen [3 September 1222], ==a broom star came out within Santai [in Ursa Major]. Its tail pointed west and was about 3 chi long==. On day jiaxu a shooting star came out of Xu and entered Yulin, as large as a jar and about 3 chi long. On day yihai [6 September] ==the broom star was seen in the northwest, about 3 chi long. In the 8th month, day dingchou [8 September], it was seen in the northwest, about 20 chi long. On day wuyin [9 September] it was seen in daylight==. Venus too was seen in daylight and crossed the sky.",
   "gap": 229,
-  "url": "https://dl.ndl.go.jp/pid/991069/1/24"
+  "url": "https://dl.ndl.go.jp/pid/991069/1/24",
+  "at": "Kaesong"
  },
  {
   "year": 1264,
@@ -2794,6 +2890,33 @@
   "url": "https://dl.ndl.go.jp/pid/991069/1/34"
  },
  {
+  "year": 1367,
+  "when": "Feb 20",
+  "title": "Broom star on the horizon",
+  "rank": 1,
+  "image": "ck-1367-180-bigo",
+  "w": 111,
+  "h": 900,
+  "box": [
+   [
+    0.046,
+    0.082,
+    0.379,
+    0.11
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n50",
+  "lang": "zh",
+  "text": "十六年正月，==彗垂地==。",
+  "en": "In the 16th year [of King Gongmin of Goryeo], 1st month [February 1367], ==a broom star hung down to the ground==.",
+  "gap": 403
+ },
+ {
   "year": 1368,
   "when": "Apr 8",
   "title": "Broom star north of Mao",
@@ -3112,5 +3235,2955 @@
   "en": "[In the 4th year of King Gongyang, 2nd month,] day bingzi [18 March 1392], ==a broom star was seen that stretched across the sky==.",
   "gap": 59,
   "url": "https://dl.ndl.go.jp/pid/991069/1/36"
+ },
+ {
+  "year": 1402,
+  "when": "Feb 8",
+  "title": "Broom star east of Kui",
+  "rank": 1,
+  "image": "ck-1402-197-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.572,
+    0.481,
+    0.379,
+    0.513
+   ],
+   [
+    0.046,
+    0.006,
+    0.379,
+    0.367
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n51",
+  "lang": "zh",
+  "text": "本朝太宗二年壬午正月壬寅，==彗見于奎，尾長六尺許。甲辰，光芒漸大，長丈餘，二月己巳乃滅==。",
+  "en": "In the 2nd year of King Taejong of the present dynasty, 1st month, day renyin [20 February 1402], ==a broom star was seen at Kui [in Andromeda and Pisces]. Its tail was about 6 chi long. On day jiachen [22 February] its rays had slowly grown and were over 1 zhang long [10 chi]. In the 2nd month, on day jisi [19 March], it went out==.",
+  "gap": 368,
+  "at": "Seoul"
+ },
+ {
+  "year": 1403,
+  "when": "Dec 18",
+  "title": "Broom star in the northeast",
+  "rank": 1,
+  "image": "ck-1403-198-bigo",
+  "w": 94,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.659,
+    0.806,
+    0.331
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n51",
+  "lang": "zh",
+  "text": "三年癸未閏十一月戊申，==彗見于東北==。",
+  "en": "In the 3rd year [of King Taejong], extra 11th month, day wushen [18 December 1403], ==a broom star was seen in the northeast==.",
+  "gap": 367
+ },
+ {
+  "year": 1404,
+  "when": "Mar 1",
+  "title": "Bushy star in the east",
+  "rank": 1,
+  "image": "ck-1404-199-bigo",
+  "w": 250,
+  "h": 900,
+  "box": [
+   [
+    0.045,
+    0.502,
+    0.378,
+    0.485
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n51",
+  "lang": "zh",
+  "text": "四年甲申正月壬戌，==有星孛于東方==。",
+  "en": "In the 4th year [of King Taejong], 1st month, day renxu [1 March 1404], ==a star became bushy in the east==.",
+  "gap": 366,
+  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next."
+ },
+ {
+  "year": 1417,
+  "when": "Mar 18",
+  "title": "Broom star in the east",
+  "rank": 1,
+  "image": "ck-1417-200-bigo",
+  "w": 95,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.593,
+    0.802,
+    0.397
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n52",
+  "lang": "zh",
+  "text": "十七年丁酉三月丁亥，==有星孛于東方==。",
+  "en": "In the 17th year [of King Taejong], 3rd month, day dinghai [18 March 1417], ==a star became bushy in the east==.",
+  "gap": 353
+ },
+ {
+  "year": 1433,
+  "when": "Sep 15",
+  "title": "Broom star at Guansuo",
+  "rank": 1,
+  "image": "ck-1433-203-bigo",
+  "w": 60,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.461,
+    0.802,
+    0.533
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n52",
+  "lang": "zh",
+  "text": "世宗十五年癸丑八月己巳，==彗見于貫索。九月戊子，其光漸微==。",
+  "en": "In the 15th year of King Sejong, 8th month, day jisi [2 October 1433], ==a broom star was seen at Guansuo [Corona Borealis]. In the 9th month, on day wuzi [21 October], its light grew faint==.",
+  "gap": 337,
+  "at": "Seoul"
+ },
+ {
+  "year": 1439,
+  "when": "Mar 25",
+  "title": "Broom star beside Zhang",
+  "rank": 1,
+  "image": "ck-1439-206-bigo",
+  "w": 113,
+  "h": 900,
+  "box": [
+   [
+    0.046,
+    0.301,
+    0.379,
+    0.365
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n52",
+  "lang": "zh",
+  "text": "二十一年己未閏二月丙申，==彗見于東井，凡二十二日==。",
+  "en": "In the 21st year [of King Sejong], extra 2nd month, day bingshen [1 April 1439], ==a broom star was seen at Dongjing [in Gemini], for 22 days in all==.",
+  "gap": 331
+ },
+ {
+  "year": 1449,
+  "when": "Dec 20",
+  "title": "Broom star in Tianshi",
+  "rank": 1,
+  "image": "ck-1449-208-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.046,
+    0.082,
+    0.379,
+    0.694
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n52",
+  "lang": "zh",
+  "text": "三十一年己巳十二月戊午，==彗見于天市內，尾長五六尺，翌年正月癸巳乃滅==。",
+  "en": "In the 31st year [of King Sejong], 12th month, day wuwu [26 December 1449], ==a broom star was seen within Tianshi [in Ophiuchus and Serpens]. Its tail was 5 or 6 chi long. It went out only in the 1st month of the next year, on day guisi== [30 January 1450].",
+  "gap": 321
+ },
+ {
+  "year": 1456,
+  "when": "May 27",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "ck-1456-209-bigo",
+  "w": 75,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.425,
+    0.802,
+    0.205
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n52",
+  "lang": "zh",
+  "text": "世祖二年丙子五月，==彗見十日==。補六月甲寅，彗見。",
+  "en": "In the 2nd year of King Sejo, 5th month [June 1456], ==a broom star was seen for ten days==. Supplement: in the 6th month, day jiayin [18 July], a broom star was seen.",
+  "gap": 314,
+  "at": "Seoul"
+ },
+ {
+  "year": 1457,
+  "when": "Jun 15",
+  "title": "Broom star at Wei",
+  "rank": 1,
+  "image": "ck-1457-211-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.046,
+    0.045,
+    0.379,
+    0.111
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n52",
+  "lang": "zh",
+  "text": "三年丁丑六月甲午，==彗星見==。",
+  "en": "In the 3rd year [of King Sejo], 6th month, day jiawu [23 June 1457], ==a broom star was seen==.",
+  "gap": 313,
+  "at": "Seoul"
+ },
+ {
+  "year": 1458,
+  "when": "Dec 24",
+  "title": "Star at Xing",
+  "rank": 1,
+  "image": "ck-1458-213-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.572,
+    0.48,
+    0.379,
+    0.182
+   ],
+   [
+    0.572,
+    0.955,
+    0.379,
+    0.039
+   ],
+   [
+    0.046,
+    0.006,
+    0.379,
+    0.44
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n52",
+  "lang": "zh",
+  "text": "四年戊寅十一月庚戌，==彗見十二日==。五年己卯正月丙戌，==彗見于婁，光芒微，至于三月戊子==。",
+  "en": "In the 4th year [of King Sejo], 11th month, day gengxu [31 December 1458], ==a broom star was seen, for 12 days==. In the 5th year, 1st month, day bingxu [5 February 1459], ==a broom star was seen at Lou [in Aries]. Its rays were faint. It lasted until day wuzi of the 3rd month== [8 April].",
+  "gap": 312
+ },
+ {
+  "year": 1468,
+  "when": "Sep 18",
+  "title": "Star at Xing that became a broom star",
+  "rank": 1,
+  "image": "ck-1468-214-bigo",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.496,
+    0.802,
+    0.495
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n52",
+  "lang": "zh",
+  "text": "十四年戊子九月癸亥，==彗見天市，尾長三丈許==。",
+  "en": "In the 14th year [of King Sejo], 9th month, day guihai [22 September 1468], ==a broom star was seen in Tianshi [in Ophiuchus and Serpens]. Its tail was about 3 zhang long== [30 chi].",
+  "gap": 302
+ },
+ {
+  "year": 1471,
+  "when": "Dec 25",
+  "title": "Broom star at Tiantian",
+  "rank": 1,
+  "image": "ck-1471-216-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.572,
+    0.408,
+    0.379,
+    0.586
+   ],
+   [
+    0.046,
+    0.006,
+    0.379,
+    0.66
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n52",
+  "lang": "zh",
+  "text": "成宗二年辛卯十一月乙丑，==彗見于角，過周鼎，抵華盖，尾長二丈許。十二月庚寅，歷王良，移奎南。翌年正月丙午乃滅==。",
+  "en": "In the 2nd year of King Seongjong, 11th month, day yichou [7 January 1472], ==a broom star was seen at Jiao [in Virgo]. It passed Zhouding and reached Huagai [near the pole], with a tail about 2 zhang long [20 chi]. In the 12th month, on day gengyin [1 February], it passed Wangliang [in Cassiopeia] and moved to the south of Kui [in Andromeda and Pisces]. It went out only in the 1st month of the next year, on day bingwu== [17 February].",
+  "gap": 299,
+  "at": "Seoul"
+ },
+ {
+  "year": 1490,
+  "when": "Dec 31",
+  "title": "Broom star south of Tianjin",
+  "rank": 1,
+  "image": "ck-1490-218-bigo",
+  "w": 117,
+  "h": 900,
+  "box": [
+   [
+    0.045,
+    0.082,
+    0.376,
+    0.912
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n52",
+  "lang": "zh",
+  "text": "二十一年庚戌十一月辛丑，==彗見于虛，漸東在危，尾長丈餘，過東壁，抵天倉，翌年正月乃滅==。",
+  "en": "In the 21st year [of King Seongjong], 11th month, day xinchou [3 January 1491], ==a broom star was seen at Xu [in Aquarius]. It moved slowly east to Wei, with a tail over 1 zhang long [10 chi], passed Dongbi [in Pegasus] and reached Tiancang [in Cetus]. It went out only in the 1st month of the next year==.",
+  "gap": 280,
+  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next."
+ },
+ {
+  "year": 1491,
+  "when": "Jan 17",
+  "title": "Star in Tianshi",
+  "rank": 1,
+  "image": "ck-1491-219-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.572,
+    0.482,
+    0.379,
+    0.513
+   ],
+   [
+    0.046,
+    0.006,
+    0.379,
+    0.55
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n40",
+  "lang": "zh",
+  "text": "成宗二十一年庚戌十二月乙卯，==有星見于天市西垣，歷車肆，在市樓，又自東垣抵天倉，翌年正月癸未乃滅==。",
+  "en": "In the 21st year of King Seongjong, 12th month, day yimao [17 January 1491], ==a star was seen at the west wall of Tianshi [in Hercules and Serpens]. It passed Chesi and was at Shilou [in Ophiuchus]. From the east wall it then reached Tiancang [in Cetus]. It went out only in the 1st month of the next year, on day guiwei== [14 February].",
+  "note": "The book lists it among the guest stars.",
+  "gap": 279
+ },
+ {
+  "year": 1499,
+  "when": "Aug 16",
+  "title": "Star beside Zongxing",
+  "rank": 1,
+  "image": "ck-1499-220-bigo",
+  "w": 68,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.522,
+    0.805,
+    0.471
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n40",
+  "lang": "zh",
+  "text": "燕山君五年己未七月丙子，==客星犯紫微北極第一星==。",
+  "en": "In the 5th year of Yeonsangun, 7th month, day bingzi [24 August 1499], ==a guest star trespassed against the first star of Beiji [the Northern Pole], in Ziwei==.",
+  "gap": 271
+ },
+ {
+  "year": 1500,
+  "when": "Apr",
+  "title": "Broom star above Leibizhen",
+  "rank": 1,
+  "image": "ck-1500-221-bigo",
+  "w": 57,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.441,
+    0.802,
+    0.552
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n53",
+  "lang": "zh",
+  "text": "燕山君六年庚申四月甲辰，==彗星見，尾長五六尺，至于六月戊子==。",
+  "en": "In the 6th year of Yeonsangun, 4th month, day jiachen [18 May 1500], ==a broom star was seen. Its tail was 5 or 6 chi long. It lasted until day wuzi of the 6th month== [1 July].",
+  "gap": 270
+ },
+ {
+  "year": 1529,
+  "when": "Aug",
+  "title": "Long star seen again",
+  "rank": 1,
+  "image": "ck-1529-223-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.572,
+    0.445,
+    0.379,
+    0.55
+   ],
+   [
+    0.046,
+    0.006,
+    0.379,
+    0.078
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n53",
+  "lang": "zh",
+  "text": "中宗二十四年己丑七月壬戌，==彗見于西方，長四五尺，色白。己卯，移見庚方==。",
+  "en": "In the 24th year of King Jungjong, 7th month, day renxu [1 September 1529], ==a broom star was seen in the west, 4 or 5 chi long and white. On day jimao [18 September] it had moved and was seen a little south of west==.",
+  "gap": 241,
+  "at": "Seoul"
+ },
+ {
+  "year": 1531,
+  "when": "Jul",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "ck-1531-225-bigo",
+  "w": 58,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.438,
+    0.802,
+    0.556
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n53",
+  "lang": "zh",
+  "text": "二十六年辛卯閏六月庚戌，==彗見太微東垣外，尾長十餘尺，色白==。",
+  "en": "In the 26th year [of King Jungjong], extra 6th month, day gengxu [10 August 1531], ==a broom star was seen outside the east wall of Taiwei [in Virgo and Coma Berenices]. Its tail was over 10 chi long and white==.",
+  "gap": 239
+ },
+ {
+  "year": 1532,
+  "when": "Sep 2",
+  "title": "Broom star at Dongjing",
+  "rank": 1,
+  "image": "ck-1532-227-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.572,
+    0.371,
+    0.379,
+    0.623
+   ],
+   [
+    0.046,
+    0.006,
+    0.379,
+    0.441
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n53",
+  "lang": "zh",
+  "text": "二十七年壬辰八月辛卯，==彗見于柳。九月己酉，移見于卯地，尾長一丈許，色白。至十二月戊寅，其光微==。",
+  "en": "In the 27th year [of King Jungjong], 8th month, day xinmao [14 September 1532], ==a broom star was seen at Liu [in Hydra]. In the 9th month, on day jiyou [2 October], it had moved and was seen in the east, with a white tail about 1 zhang long [10 chi]. By day wuyin of the 12th month [30 December] its light was faint==.",
+  "gap": 238
+ },
+ {
+  "year": 1533,
+  "when": "Jul 1",
+  "title": "Broom star at Wuche",
+  "rank": 1,
+  "image": "ck-1533-228-bigo",
+  "w": 171,
+  "h": 900,
+  "box": [
+   [
+    0.72,
+    0.808,
+    0.248,
+    0.186
+   ],
+   [
+    0.375,
+    0.008,
+    0.248,
+    0.984
+   ],
+   [
+    0.03,
+    0.006,
+    0.248,
+    0.078
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n53",
+  "lang": "zh",
+  "text": "二十八年癸巳六月丁丑，==彗見于五車北，尾長七八尺，色白，入天船，過王良，歷螣蛇，抵天津。至八月丁丑，其形漸微==。",
+  "en": "In the 28th year [of King Jungjong], 6th month, day dingchou [27 June 1533], ==a broom star was seen north of Wuche [in Auriga]. Its tail was 7 or 8 chi long and white. It entered Tianchuan [in Perseus], passed Wangliang [in Cassiopeia] and Tengshe [in Lacerta], and reached Tianjin [in Cygnus]. By day dingchou of the 8th month [26 August] its form had grown faint==.",
+  "gap": 237
+ },
+ {
+  "year": 1538,
+  "when": "Jan 9",
+  "title": "Broom star in the west",
+  "rank": 1,
+  "image": "ck-1538-230-bigo",
+  "w": 113,
+  "h": 900,
+  "box": [
+   [
+    0.572,
+    0.481,
+    0.379,
+    0.513
+   ],
+   [
+    0.046,
+    0.006,
+    0.379,
+    0.15
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n53",
+  "lang": "zh",
+  "text": "三十二年丁酉十二月丙寅，==彗見于酉地，長三丈許，色白。至于甲戌，微有氣==。",
+  "en": "In the 32nd year [of King Jungjong], 12th month, day bingyin [21 January 1538], ==a broom star was seen in the west, about 3 zhang long [30 chi] and white. By day jiaxu [29 January] only a faint vapor was left==.",
+  "gap": 232
+ },
+ {
+  "year": 1539,
+  "when": "Apr 30",
+  "title": "Broom star at Xuanyuan",
+  "rank": 1,
+  "image": "ck-1539-231-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.572,
+    0.517,
+    0.379,
+    0.477
+   ],
+   [
+    0.046,
+    0.006,
+    0.379,
+    0.26
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n53",
+  "lang": "zh",
+  "text": "三十四年己亥四月庚子，==彗見于軒轅，尾長五六尺，色白。五月，過酒旗，抵星南==。",
+  "en": "In the 34th year [of King Jungjong], 4th month, day gengzi [20 April 1539], ==a broom star was seen at Xuanyuan [in Leo and Lynx]. Its tail was 5 or 6 chi long and white. In the 5th month it passed Jiuqi [in Leo] and reached the south of Xing== [in Hydra].",
+  "gap": 231
+ },
+ {
+  "year": 1549,
+  "when": "Mar 7",
+  "title": "Broom star in the northeast",
+  "rank": 1,
+  "image": "ck-1549-232-bigo",
+  "w": 68,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.478,
+    0.802,
+    0.515
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n54",
+  "lang": "zh",
+  "text": "明宗四年己酉二月己酉，==彗見于艮方。三月，移見卯方==。",
+  "en": "In the 4th year of King Myeongjong, 2nd month, day jiyou [7 March 1549], ==a broom star was seen in the northeast. In the 3rd month it had moved and was seen in the east==.",
+  "gap": 221
+ },
+ {
+  "year": 1554,
+  "when": "Jun 23",
+  "title": "Broom star beside Tianquan",
+  "rank": 1,
+  "image": "ck-1554-233-bigo",
+  "w": 113,
+  "h": 900,
+  "box": [
+   [
+    0.046,
+    0.08,
+    0.379,
+    0.764
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n54",
+  "lang": "zh",
+  "text": "九年甲寅五月丙寅，==彗見于北斗，尾長一尺四五寸，色白，至六月辛巳不見==。",
+  "en": "In the 9th year [of King Myeongjong], 5th month, day bingyin [26 June 1554], ==a broom star was seen at the Northern Dipper. Its tail was 1 chi and 4 or 5 cun long, and white. By day xinsi of the 6th month [11 July] it was no longer seen==.",
+  "gap": 216
+ },
+ {
+  "year": 1556,
+  "when": "Mar 1",
+  "title": "Broom star beside Jinxian",
+  "rank": 1,
+  "image": "ck-1556-234-bigo",
+  "w": 171,
+  "h": 900,
+  "box": [
+   [
+    0.375,
+    0.19,
+    0.248,
+    0.804
+   ],
+   [
+    0.03,
+    0.006,
+    0.248,
+    0.258
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n54",
+  "lang": "zh",
+  "text": "十一年丙辰正月庚辰，==彗見于軫，歷角、亢，入紫微，尾長五尺許，色白。至三月庚午，抵東壁，形色漸微==。",
+  "en": "In the 11th year [of King Myeongjong], 1st month, day gengchen [1 March 1556], ==a broom star was seen at Zhen [in Corvus]. It passed Jiao and Kang [in Virgo] and entered Ziwei [the region around the pole]. Its tail was about 5 chi long and white. By day gengwu of the 3rd month [20 April] it had reached Dongbi [in Pegasus], and its form and color had grown faint==.",
+  "gap": 214
+ },
+ {
+  "year": 1557,
+  "when": "Oct 10",
+  "title": "Broom star beside Liesi",
+  "rank": 1,
+  "image": "ck-1557-235-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.572,
+    0.589,
+    0.379,
+    0.406
+   ],
+   [
+    0.046,
+    0.006,
+    0.379,
+    0.44
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n54",
+  "lang": "zh",
+  "text": "十二年丁巳九月辛未，==彗見于天市內，尾長一尺許，色白。十月，移在南斗，形色熹微==。",
+  "en": "In the 12th year [of King Myeongjong], 9th month, day xinwei [13 October 1557], ==a broom star was seen within Tianshi [in Ophiuchus and Serpens]. Its tail was about 1 chi long and white. In the 10th month it moved to Nandou [in Sagittarius], and its form and color were faint==.",
+  "gap": 213
+ },
+ {
+  "year": 1558,
+  "when": "Jul 14",
+  "title": "Broom star in Taiwei",
+  "rank": 1,
+  "image": "ck-1558-236-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.572,
+    0.773,
+    0.379,
+    0.221
+   ],
+   [
+    0.046,
+    0.006,
+    0.379,
+    0.659
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n54",
+  "lang": "zh",
+  "text": "十三年戊午七月庚午，==彗見于太微內，尾長四五尺，色白。閏月，移于天市內，其形熹微==。",
+  "en": "In the 13th year [of King Myeongjong], 7th month, day gengwu [8 August 1558], ==a broom star was seen within Taiwei [in Leo and Virgo]. Its tail was 4 or 5 chi long and white. In the extra month it moved into Tianshi [in Ophiuchus and Serpens], and its form was faint==.",
+  "gap": 212
+ },
+ {
+  "year": 1567,
+  "when": "Jan 10",
+  "title": "Long star in the south",
+  "rank": 1,
+  "image": "ck-1567-237-bigo",
+  "w": 113,
+  "h": 900,
+  "box": [
+   [
+    0.046,
+    0.08,
+    0.379,
+    0.734
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n54",
+  "lang": "zh",
+  "text": "二十一年丙寅十二月丁亥，==南方有星，狀如長星，廣三四寸，長五六尺，上廣下狹==。",
+  "en": "In the 21st year [of King Myeongjong], 12th month, day dinghai [10 January 1567], ==there was a star in the south, shaped like a long star. It was 3 or 4 cun wide and 5 or 6 chi long, broad at the top and narrow at the bottom==.",
+  "gap": 203
+ },
+ {
+  "year": 1577,
+  "when": "Jul-Aug",
+  "title": "Broom star",
+  "rank": 1,
+  "image": "ck-1577-239-bigo",
+  "w": 130,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.72,
+    0.802,
+    0.265
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n54",
+  "lang": "zh",
+  "text": "宣祖十年丁丑七月，==彗星見==。",
+  "en": "In the 10th year of King Seonjo, 7th month [July-August 1577], ==a broom star was seen==.",
+  "gap": 193
+ },
+ {
+  "year": 1577,
+  "when": "Nov 1",
+  "title": "Great comet of 1577",
+  "rank": 1,
+  "image": "ck-1577-240-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.572,
+    0.556,
+    0.379,
+    0.438
+   ],
+   [
+    0.046,
+    0.006,
+    0.379,
+    0.294
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n54",
+  "lang": "zh",
+  "text": "十月，==妖星見於西方，光芒數十丈，似彗非彗，謂之蚩尤旗==。",
+  "en": "[In the 10th year of King Seonjo,] 10th month [November-December 1577], ==an ominous star was seen in the west. Its rays were tens of zhang long. It was like a broom star, yet not a broom star, and was called a banner of Chiyou==.",
+  "note": "Chiyou is a war god of legend. A banner of Chiyou was a name for a comet with a curved tail.",
+  "gap": 193
+ },
+ {
+  "year": 1578,
+  "when": "Nov-Dec",
+  "title": "Broom star in the east",
+  "rank": 1,
+  "image": "ck-1578-241-bigo",
+  "w": 89,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.25,
+    0.802,
+    0.741
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n54",
+  "lang": "zh",
+  "text": "十一年秋，==長星亘天，狀如白練，數月乃滅==。",
+  "en": "In the 11th year [of King Seonjo], in autumn [August-November 1578], ==a long star stretched across the sky like a strip of white silk. It went out only after several months==.",
+  "gap": 192
+ },
+ {
+  "year": 1580,
+  "when": "Oct 1",
+  "title": "Broom star in the southeast",
+  "rank": 1,
+  "image": "ck-1580-242-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.046,
+    0.3,
+    0.379,
+    0.11
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n54",
+  "lang": "zh",
+  "text": "十三年庚辰九月甲戌，==彗星見==。",
+  "en": "In the 13th year [of King Seonjo], 9th month, day jiaxu [15 October 1580], ==a broom star was seen==.",
+  "gap": 190
+ },
+ {
+  "year": 1585,
+  "when": "Oct 13",
+  "title": "Broom star beside Yulin",
+  "rank": 1,
+  "image": "ck-1585-244-bigo",
+  "w": 190,
+  "h": 900,
+  "box": [
+   [
+    0.576,
+    0.558,
+    0.376,
+    0.432
+   ],
+   [
+    0.045,
+    0.01,
+    0.378,
+    0.127
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n54",
+  "lang": "zh",
+  "text": "十八年乙酉九月辛卯，==彗見于羽林，尾長尺餘==。",
+  "en": "In the 18th year [of King Seonjo], 9th month, day xinmao [16 October 1585], ==a broom star was seen at Yulin [in Aquarius]. Its tail was over 1 chi long==.",
+  "gap": 185,
+  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next."
+ },
+ {
+  "year": 1587,
+  "when": "Oct",
+  "title": "Broom star in the west",
+  "rank": 1,
+  "image": "ck-1587-245-bigo",
+  "w": 113,
+  "h": 900,
+  "box": [
+   [
+    0.572,
+    0.301,
+    0.379,
+    0.694
+   ],
+   [
+    0.046,
+    0.006,
+    0.379,
+    0.113
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n55",
+  "lang": "zh",
+  "text": "二十年九月，==彗見西方，本柄偃曲，長三四十丈，光芒燭地，三閱月乃滅==。",
+  "en": "In the 20th year [of King Seonjo], 9th month [October 1587], ==a broom star was seen in the west. Its handle was bent and it was 30 or 40 zhang long. Its rays lit up the ground. It went out only after three months==.",
+  "gap": 183
+ },
+ {
+  "year": 1593,
+  "when": "Jul 30",
+  "title": "Broom star at Dongjing",
+  "rank": 1,
+  "image": "ck-1593-246-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.575,
+    0.517,
+    0.381,
+    0.477
+   ],
+   [
+    0.046,
+    0.006,
+    0.381,
+    0.258
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n55",
+  "lang": "zh",
+  "text": "二十六年癸巳七月壬戌，==彗見紫微外。辛巳，抵傳舍，其形漸微。八月丙午乃滅==。",
+  "en": "In the 26th year [of King Seonjo], 7th month, day renxu [6 August 1593], ==a broom star was seen outside Ziwei [the region around the pole]. On day xinsi [25 August] it reached Chuanshe [in Cassiopeia and Cepheus], and its form grew faint. In the 8th month, on day bingwu [19 September], it went out==.",
+  "gap": 177
+ },
+ {
+  "year": 1596,
+  "when": "Aug 5",
+  "title": "Broom star in the northwest",
+  "rank": 1,
+  "image": "ck-1596-247-bigo",
+  "w": 113,
+  "h": 900,
+  "box": [
+   [
+    0.572,
+    0.591,
+    0.379,
+    0.403
+   ],
+   [
+    0.046,
+    0.006,
+    0.379,
+    0.224
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n55",
+  "lang": "zh",
+  "text": "二十九年六月庚申，==彗見于井，狀如五車大星，至七月甲午乃滅==。",
+  "en": "In the 29th year [of King Seonjo], 6th month, day gengshen [19 July 1596], ==a broom star was seen at Jing [in Gemini]. It was like the large star of Wuche [Capella]. It went out only on day jiawu of the 7th month== [22 August].",
+  "gap": 174,
+  "at": "Seoul"
+ },
+ {
+  "year": 1600,
+  "when": "Sep 2",
+  "title": "Broom star at Santai",
+  "rank": 1,
+  "image": "ck-1600-248-bigo",
+  "w": 113,
+  "h": 900,
+  "box": [
+   [
+    0.575,
+    0.629,
+    0.381,
+    0.365
+   ],
+   [
+    0.046,
+    0.006,
+    0.381,
+    0.224
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n55",
+  "lang": "zh",
+  "text": "三十三年庚子七月丙寅，==彗見于中台。辛卯，移在太微內，光芒漸微==。",
+  "en": "In the 33rd year [of King Seonjo], 7th month, day bingyin [2 September 1600], ==a broom star was seen at Zhongtai [in Ursa Major]. On day xinmao [27 September] it had moved into Taiwei [in Leo and Virgo], and its rays grew faint==.",
+  "gap": 170
+ },
+ {
+  "year": 1601,
+  "when": "Dec 20",
+  "title": "Long-tailed comet in the northeast",
+  "rank": 1,
+  "image": "ck-1601-249-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.572,
+    0.698,
+    0.379,
+    0.297
+   ],
+   [
+    0.046,
+    0.006,
+    0.379,
+    0.294
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n55",
+  "lang": "zh",
+  "text": "三十四年辛丑十一月二十六日，==慶尙道熊川縣彗見于子丑間，尾長數尺==。",
+  "en": "In the 34th year [of King Seonjo], 11th month, 26th day [20 December 1601], ==at Ungcheon county in Gyeongsang province a broom star was seen between north and north-northeast. Its tail was several chi long==.",
+  "gap": 169
+ },
+ {
+  "year": 1602,
+  "when": "Aug 26",
+  "title": "Broom star between Santai and the pole",
+  "rank": 1,
+  "image": "ck-1602-250-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.575,
+    0.88,
+    0.381,
+    0.115
+   ],
+   [
+    0.046,
+    0.006,
+    0.381,
+    0.732
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n55",
+  "lang": "zh",
+  "text": "三十五年壬寅七月乙巳（補：壬寅七月無乙巳，干支恐誤），==彗見于三台、北極之間，移于郞位下，尾長七八尺，久而不滅==。",
+  "en": "In the 35th year [of King Seonjo], 7th month, day yisi [small note: the 7th month of that year had no day yisi, so the day is probably wrong], ==a broom star was seen between Santai [in Ursa Major] and the north pole. It moved to below Langwei [in Coma Berenices]. Its tail was 7 or 8 chi long, and it did not go out for a long time==.",
+  "gap": 168
+ },
+ {
+  "year": 1607,
+  "when": "Nov-Dec",
+  "title": "Comet at Santai with a red tail",
+  "rank": 1,
+  "image": "ck-1607-252-bigo",
+  "w": 57,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.088,
+    0.805,
+    0.905
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n55",
+  "lang": "zh",
+  "text": "十月，==見三台間，尾指文昌及北斗魁，長十餘丈，色蒼白，踰月乃滅==。",
+  "en": "[In the 40th year of King Seonjo,] 10th month [November-December 1607], ==it was seen among the stars of Santai. Its tail pointed to Wenchang and to the bowl of the Northern Dipper [all in Ursa Major]. It was over 10 zhang long [100 chi] and bluish white. It went out only after more than a month==.",
+  "note": "The book adds this line to the entry on Halley's comet, which was seen from September.",
+  "gap": 163
+ },
+ {
+  "year": 1607,
+  "when": "Sep 21",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "ck-1607-251-bigo",
+  "w": 113,
+  "h": 900,
+  "box": [
+   [
+    0.046,
+    0.082,
+    0.379,
+    0.873
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n55",
+  "lang": "zh",
+  "text": "四十年丁未八月癸亥，==彗見三台，尾長七八尺，色蒼白，移于天市，至九月十八日乃滅==。",
+  "en": "In the 40th year [of King Seonjo], 8th month, day guihai [23 September 1607], ==a broom star was seen at Santai [in Ursa Major]. Its tail was 7 or 8 chi long and bluish white. It moved to Tianshi [in Ophiuchus and Serpens] and went out only on the 18th day of the 9th month== [7 November].",
+  "gap": 163
+ },
+ {
+  "year": 1618,
+  "when": "Nov 10",
+  "title": "White vapor in the east",
+  "rank": 1,
+  "image": "ck-1618-255-bigo",
+  "w": 173,
+  "h": 900,
+  "box": [
+   [
+    0.721,
+    0.408,
+    0.248,
+    0.586
+   ],
+   [
+    0.372,
+    0.006,
+    0.247,
+    0.148
+   ],
+   [
+    0.372,
+    0.624,
+    0.247,
+    0.369
+   ],
+   [
+    0.03,
+    0.008,
+    0.247,
+    0.837
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 8",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n165",
+  "lang": "zh",
+  "text": "光海君十年戊午九月甲寅，==白氣一道指靑丘，星狀似彗，長四五丈，至天明乃滅==。補又犯旄頭星，經天。十月丁巳，==白氣出自東方，冒軫貫翼，長八九丈，狀如蚩尤旗，至天明不見。翌日亦如之，比前稍長==。",
+  "en": "In the 10th year of Gwanghaegun, 9th month, day jiayin [15 November 1618], ==a streak of white vapor pointed to Qingqiu [in Hydra]. The star was like a broom star, 4 or 5 zhang long, and it faded only at daybreak==. Supplement: it also trespassed against Maotou and crossed the sky. In the 10th month, on day dingsi [18 November], ==a white vapor came out in the east. It covered Zhen and ran through Yi [in Corvus and Crater], 8 or 9 zhang long, like a banner of Chiyou. At daybreak it was no longer seen. The next day it was the same, a little longer than before==.",
+  "gap": 152,
+  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next.",
+  "at": "Seoul"
+ },
+ {
+  "year": 1618,
+  "when": "Nov 16",
+  "title": "Great comet of 1618",
+  "rank": 1,
+  "image": "ck-1618-256-bigo",
+  "w": 172,
+  "h": 900,
+  "box": [
+   [
+    0.722,
+    0.406,
+    0.247,
+    0.584
+   ],
+   [
+    0.373,
+    0.006,
+    0.247,
+    0.989
+   ],
+   [
+    0.03,
+    0.006,
+    0.247,
+    0.076
+   ],
+   [
+    0.03,
+    0.261,
+    0.247,
+    0.399
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n55",
+  "lang": "zh",
+  "text": "光海君十年戊午十月壬戌，==蚩尤旗見于張，長十餘丈，廣尺餘，色黃白，兩端銳而如鉤。乙丑，彗見于氐，尾長二十丈，廣四五尺，色赤，犯北斗，貫文昌==。十一月甲午，==蚩尤旗不見。癸丑，彗星亦消==。",
+  "en": "In the 10th year of Gwanghaegun, 10th month, day renxu [23 November 1618], ==a banner of Chiyou was seen at Zhang [in Hydra]. It was over 10 zhang long and over 1 chi wide, yellowish white, with both ends sharp like hooks. On day yichou [26 November] a broom star was seen at Di [in Libra]. Its tail was 20 zhang long and 4 or 5 chi wide, and red. It trespassed against the Northern Dipper and ran through Wenchang [in Ursa Major]==. In the 11th month, on day jiawu [25 December], ==the banner of Chiyou was no longer seen. On day guichou [13 January 1619] the broom star too was gone==.",
+  "note": "A banner of Chiyou, named after a war god of legend, was a comet with a curved tail. The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next.",
+  "gap": 152,
+  "at": "Seoul"
+ },
+ {
+  "year": 1621,
+  "when": "Feb 8",
+  "title": "Comet seen in Korea",
+  "rank": 1,
+  "image": "ck-1621-259-bigo",
+  "w": 108,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.535,
+    0.805,
+    0.453
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n56",
+  "lang": "zh",
+  "text": "十三年正月庚寅，==彗見，移時相搏==。",
+  "en": "In the 13th year [of Gwanghaegun], 1st month, day gengyin [8 February 1621], ==a broom star was seen. It fought for a while==.",
+  "gap": 149
+ },
+ {
+  "year": 1621,
+  "when": "Jan 22",
+  "title": "Comet seen in Korea",
+  "rank": 1,
+  "image": "ck-1621-258-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.046,
+    0.045,
+    0.381,
+    0.326
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n56",
+  "lang": "zh",
+  "text": "十二年十二月癸酉晦，==彗見，如進退相搏之狀==。",
+  "en": "In the 12th year [of Gwanghaegun], 12th month, day guiyou, the last of the month [22 January 1621], ==a broom star was seen, as if it moved forward and back in a fight==.",
+  "gap": 149
+ },
+ {
+  "year": 1627,
+  "when": "summer",
+  "title": "Comet near the Moon",
+  "rank": 1,
+  "image": "ck-1627-262-bigo",
+  "w": 141,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.494,
+    0.805,
+    0.491
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n56",
+  "lang": "zh",
+  "text": "仁祖五年夏，==星孛于太陰==。",
+  "en": "In the 5th year of King Injo, in summer [1627], ==a star became bushy at the moon==.",
+  "gap": 143
+ },
+ {
+  "year": 1629,
+  "when": "Nov 13",
+  "title": "Comet seen in Korea",
+  "rank": 1,
+  "image": "ck-1629-264-bigo",
+  "w": 175,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.736,
+    0.805,
+    0.244
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n56",
+  "lang": "zh",
+  "text": "七年九月庚戌，==彗見==。",
+  "en": "In the 7th year [of King Injo], 9th month, day gengxu [13 November 1629], ==a broom star was seen==.",
+  "gap": 141
+ },
+ {
+  "year": 1638,
+  "when": "Jun-Jul",
+  "title": "Red comet lasting a month",
+  "rank": 1,
+  "image": "ck-1638-266-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.575,
+    0.879,
+    0.381,
+    0.115
+   ],
+   [
+    0.046,
+    0.006,
+    0.381,
+    0.332
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n56",
+  "lang": "zh",
+  "text": "十六年五月，==彗見巽方，光芒甚赤，經月乃滅==。",
+  "en": "In the 16th year [of King Injo], 5th month [June-July 1638], ==a broom star was seen in the southeast. Its rays were very red. It went out only after a month==.",
+  "gap": 132
+ },
+ {
+  "year": 1652,
+  "when": "Dec 14",
+  "title": "Comet in Orion",
+  "rank": 1,
+  "image": "ck-1652-268-bigo",
+  "w": 111,
+  "h": 900,
+  "box": [
+   [
+    0.575,
+    0.407,
+    0.381,
+    0.588
+   ],
+   [
+    0.046,
+    0.006,
+    0.381,
+    0.403
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n42",
+  "lang": "zh",
+  "text": "孝宗三年壬辰十一月丁亥，==白星出天厠下，大於辰星，漸向西北，歷參旗、天節、天街、昴、胃，至于大陵==，十二月戊申乃滅。",
+  "en": "In the 3rd year of King Hyojong, 11th month, day dinghai [19 December 1652], ==a white star came out below Tiance [in Lepus], larger than Mercury. It moved slowly northwest past Shenqi [in Orion], Tianjie and Tianjie [two groups in Taurus], Mao [the Pleiades] and Wei [in Aries], and reached Daling [in Perseus]==. In the 12th month, on day wushen [9 January 1653], it went out.",
+  "note": "The book lists it among the guest stars.",
+  "gap": 118,
+  "at": "Seoul"
+ },
+ {
+  "year": 1653,
+  "when": "Aug 21",
+  "title": "Comet outside Ziwei",
+  "rank": 1,
+  "image": "ck-1653-269-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.575,
+    0.371,
+    0.381,
+    0.623
+   ],
+   [
+    0.046,
+    0.006,
+    0.381,
+    0.729
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n56",
+  "lang": "zh",
+  "text": "孝宗四年癸巳七月壬戌，==彗見紫微西垣外，軆小於北河，漸移入轂下，尾指西南，長七八尺，色蒼白，至八月二十五日不見==。",
+  "en": "In the 4th year of King Hyojong [1653], 7th month, day renxu, ==a broom star was seen outside the west wall of Ziwei [the region around the pole]. Its body was smaller than Beihe [Castor and Pollux]. It moved slowly to below Gu. Its tail pointed southwest, 7 or 8 chi long and bluish white. By the 25th day of the 8th month it was no longer seen==.",
+  "gap": 117
+ },
+ {
+  "year": 1656,
+  "when": "Sep 2",
+  "title": "Comet at Dongjing",
+  "rank": 1,
+  "image": "ck-1656-270-bigo",
+  "w": 171,
+  "h": 900,
+  "box": [
+   [
+    0.375,
+    0.257,
+    0.249,
+    0.737
+   ],
+   [
+    0.03,
+    0.006,
+    0.249,
+    0.258
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n56",
+  "lang": "zh",
+  "text": "七年丙申六月庚申（補：丙申六月無庚申，干支恐誤），==彗見于井，狀如五車大星，尾長二三尺，色蒼白，至七月二十九日乃滅==。",
+  "en": "In the 7th year [of King Hyojong], 6th month, day gengshen [2 September 1656; small note: the 6th month of that year had no day gengshen, so the day is probably wrong], ==a broom star was seen at Jing [in Gemini]. It was like the large star of Wuche [Capella]. Its tail was 2 or 3 chi long and bluish white. It went out only on the 29th day of the 7th month== [17 September].",
+  "gap": 114
+ },
+ {
+  "year": 1661,
+  "when": "Dec 14",
+  "title": "Guest star moving from Nü to Xu",
+  "rank": 1,
+  "image": "ck-1661-272-bigo",
+  "w": 53,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.372,
+    0.806,
+    0.622
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n42",
+  "lang": "zh",
+  "text": "顯宗二年辛丑十月戊辰，==客星見于女宿，大如鎭星，十一月丁亥乃滅==。",
+  "en": "In the 2nd year of King Hyeonjong, 10th month, day wuchen [13 December 1661], ==a guest star was seen in the lunar lodge Nü [in Aquarius], as large as Saturn. It went out only on day dinghai of the 11th month== [1 January 1662].",
+  "gap": 109
+ },
+ {
+  "year": 1661,
+  "when": "Feb 3",
+  "title": "Comet of February 1661",
+  "rank": 1,
+  "image": "ck-1661-271-bigo",
+  "w": 68,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.473,
+    0.805,
+    0.519
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n56",
+  "lang": "zh",
+  "text": "顯宗二年辛丑正月丙辰，==彗見于牛，尾長二尺許，色白==。",
+  "en": "In the 2nd year of King Hyeonjong, 1st month, day bingchen [4 February 1661], ==a broom star was seen at Niu [in Capricornus]. Its tail was about 2 chi long and white==.",
+  "gap": 109
+ },
+ {
+  "year": 1664,
+  "when": "Nov 17",
+  "title": "Great comet of 1664",
+  "rank": 1,
+  "image": "ck-1664-273-sheet",
+  "w": 876,
+  "h": 1300,
+  "box": [
+   [
+    0.106,
+    0.214,
+    0.14,
+    0.186
+   ],
+   [
+    0.778,
+    0.477,
+    0.101,
+    0.46
+   ],
+   [
+    0.566,
+    0.025,
+    0.095,
+    0.954
+   ],
+   [
+    0.466,
+    0.029,
+    0.085,
+    0.149
+   ]
+  ],
+  "who": "Court astronomers in Seoul",
+  "work": "Seongbyeon cheukhu danja (report sheet on a changing star)",
+  "short": "Observation sheet, 26 December 1664",
+  "how": "The report of one night, written and drawn by the observers on duty.",
+  "print": "Photographed for a report of the Observatory in Korea, printed in 1917. National Diet Library.",
+  "url": "https://dl.ndl.go.jp/pid/984832/1/93",
+  "lang": "zh",
+  "text": "星變測候單子。今十一月初十日丁酉夜二更四點，==彗星始出於巽方濁氣中==，而月光且盛，不能測候。及其三更月落之後，詳細測候，則==在星宿初度，外厨星東，去極一百十七度，形色尾跡與昨無異==。",
+  "en": "Report sheet on a changing star. This 11th month, 10th day, dingyou [26 December 1664], at night, at the fourth point of the second watch, ==the broom star first came out in the haze in the southeast==, but the light of the moon was strong and it could not be observed. After the moon had set in the third watch we observed it in detail. ==It was in the first degree of the lunar lodge Xing [in Hydra], east of the stars of Waichu, 117 degrees from the pole. Its form, its color and the trace of its tail did not differ from yesterday==.",
+  "note": "The drawing shows the comet as a ring with its long tail, among stars joined by lines. Below stand the titles and family names of the five officials who signed: Jeong, Yun, Bak, Bak and Kim. The observatory followed this comet for about 80 days.",
+  "gap": 0
+ },
+ {
+  "year": 1664,
+  "when": "Nov 17",
+  "title": "Great comet of 1664",
+  "rank": 2,
+  "image": "ck-1664-273-bigo",
+  "w": 138,
+  "h": 900,
+  "box": [
+   [
+    0.045,
+    0.095,
+    0.374,
+    0.898
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n56",
+  "lang": "zh",
+  "text": "五年甲辰十月丁卯，==彗見于軫，似有尾跡，歷九宿，抵婁，至翌年正月乃滅==。",
+  "en": "In the 5th year [of King Hyeonjong], 10th month, day dingmao [26 November 1664], ==a broom star was seen at Zhen [in Corvus], as if with the trace of a tail. It passed through nine lunar lodges and reached Lou [in Aries]. It went out only in the 1st month of the next year==.",
+  "gap": 106,
+  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next."
+ },
+ {
+  "year": 1666,
+  "when": "winter",
+  "title": "Winter comet of 1666",
+  "rank": 1,
+  "image": "ck-1666-275-bigo",
+  "w": 110,
+  "h": 900,
+  "box": [
+   [
+    0.573,
+    0.955,
+    0.38,
+    0.039
+   ],
+   [
+    0.046,
+    0.006,
+    0.38,
+    0.042
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n57",
+  "lang": "zh",
+  "text": "七年冬，==彗見==。",
+  "en": "In the 7th year [of King Hyeonjong], in winter [between October 1666 and January 1667], ==a broom star was seen==.",
+  "note": "The last character is at the head of the next line.",
+  "gap": 104
+ },
+ {
+  "year": 1668,
+  "when": "Mar 5",
+  "title": "Comet of 1668",
+  "rank": 1,
+  "image": "ck-1668-276-bigo",
+  "w": 231,
+  "h": 900,
+  "box": [
+   [
+    0.794,
+    0.445,
+    0.183,
+    0.55
+   ],
+   [
+    0.539,
+    0.006,
+    0.183,
+    0.476
+   ],
+   [
+    0.539,
+    0.882,
+    0.183,
+    0.113
+   ],
+   [
+    0.279,
+    0.006,
+    0.185,
+    0.656
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 8",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n168",
+  "lang": "zh",
+  "text": "顯宗九年戊申正月乙丑初昏，==白氣一道起自西方，直指天中，狀如彗星之尾，長數丈，廣尺餘，隨天西沒==。翌日丁卯亦如之。己巳漸移，==北貫九州，指天苑。二月壬申，長可六七丈，犯昴，指參、井==。其後爲月光所射，漸微不見。",
+  "en": "In the 9th year of King Hyeonjong, 1st month, day yichou [8 March 1668], at nightfall, ==a streak of white vapor rose from the west and pointed straight at the middle of the sky. It was like the tail of a broom star, several zhang long and over 1 chi wide, and set in the west with the sky==. The day after, dingmao, it was the same. On day jisi [12 March] it moved slowly. ==In the north it ran through Jiuzhou and pointed to Tianyuan [both in Eridanus]. In the 2nd month, on day renshen [15 March], it was 6 or 7 zhang long, trespassed against Mao [the Pleiades] and pointed to Shen and Jing [in Orion and Gemini]==. Later the light of the moon shone on it, and it grew faint and was no longer seen.",
+  "gap": 102,
+  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next."
+ },
+ {
+  "year": 1677,
+  "when": "Apr 27",
+  "title": "Comet of 1677",
+  "rank": 1,
+  "image": "ck-1677-277-bigo",
+  "w": 173,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.743,
+    0.807,
+    0.239
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n57",
+  "lang": "zh",
+  "text": "肅宗三年三月，==彗見==。",
+  "en": "In the 3rd year of King Sukjong, 3rd month [April 1677], ==a broom star was seen==.",
+  "gap": 93
+ },
+ {
+  "year": 1680,
+  "when": "Nov",
+  "title": "Great comet of 1680 (Kirch)",
+  "rank": 1,
+  "image": "ck-1680-278-bigo",
+  "w": 168,
+  "h": 900,
+  "box": [
+   [
+    0.721,
+    0.662,
+    0.249,
+    0.332
+   ],
+   [
+    0.376,
+    0.006,
+    0.249,
+    0.403
+   ],
+   [
+    0.376,
+    0.665,
+    0.249,
+    0.33
+   ],
+   [
+    0.03,
+    0.008,
+    0.249,
+    0.438
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n57",
+  "lang": "zh",
+  "text": "六年庚申十月丙戌，==彗見于太微西垣外，尾長三四尺，歷角、亢，在氐不見==。十一月丙辰初昏，==白氣在西，長三四丈，微見星軆，而在濛氣中，不得測候==。",
+  "en": "In the 6th year [of King Sukjong], 10th month, day bingxu [21 November 1680], ==a broom star was seen outside the west wall of Taiwei [in Leo]. Its tail was 3 or 4 chi long. It passed Jiao and Kang [in Virgo], and at Di [in Libra] it was no longer seen==. In the 11th month, day bingchen [21 December], at nightfall, ==there was a white vapor in the west, 3 or 4 zhang long. The body of the star could be seen faintly, but it was in the haze and could not be measured==.",
+  "note": "The comet passed the sun between the two sightings.",
+  "gap": 90
+ },
+ {
+  "year": 1682,
+  "when": "Aug",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "ck-1682-279-bigo",
+  "w": 110,
+  "h": 900,
+  "box": [
+   [
+    0.573,
+    0.735,
+    0.38,
+    0.259
+   ],
+   [
+    0.046,
+    0.006,
+    0.38,
+    0.767
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n57",
+  "lang": "zh",
+  "text": "八年壬戌七月丁卯，==彗見三台，尾長三四尺，大如織女大星，色白，歷右角，抵攝提，至九月乃滅==。",
+  "en": "In the 8th year [of King Sukjong], 7th month, day dingmao [24 August 1682], ==a broom star was seen at Santai [in Ursa Major]. Its tail was 3 or 4 chi long. It was as large as the large star of Zhinü [Vega], and white. It passed the right star of Jiao [in Virgo] and reached Sheti [in Bootes]. It went out only in the 9th month==.",
+  "gap": 88
+ },
+ {
+  "year": 1686,
+  "when": "Aug",
+  "title": "Strange star moving to Liu",
+  "rank": 1,
+  "image": "ck-1686-280-bigo",
+  "w": 110,
+  "h": 900,
+  "box": [
+   [
+    0.046,
+    0.116,
+    0.381,
+    0.145
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n57",
+  "lang": "zh",
+  "text": "十二年丙寅七月己酉，==彗見于張==。補至八月辛酉乃滅。",
+  "en": "In the 12th year [of King Sukjong], 7th month, day jiyou [14 September 1686], ==a broom star was seen at Zhang [in Hydra]==. Supplement: it went out only on day xinyou of the 8th month [26 September].",
+  "gap": 84,
+  "at": "Seoul"
+ },
+ {
+  "year": 1695,
+  "when": "Nov",
+  "title": "Comet of 1695",
+  "rank": 1,
+  "image": "ck-1695-282-bigo",
+  "w": 172,
+  "h": 900,
+  "box": [
+   [
+    0.72,
+    0.591,
+    0.248,
+    0.403
+   ],
+   [
+    0.375,
+    0.006,
+    0.248,
+    0.989
+   ],
+   [
+    0.03,
+    0.006,
+    0.248,
+    0.184
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 8",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n169",
+  "lang": "zh",
+  "text": "二十一年乙亥九月丙戌，==白氣一條起自東方，貫軫右轄，指翼，漸移南，抵張，長二丈許，廣五六寸，狀似彗，而根底則爲曙色所射，不得看候==，至十月甲午乃滅。",
+  "en": "In the 21st year [of King Sukjong], 9th month, day bingxu [3 November 1695], ==a line of white vapor rose in the east. It ran through Zhen and Youxia [in Corvus] and pointed to Yi [in Crater]. It moved slowly south and reached Zhang [in Hydra]. It was about 2 zhang long [20 chi] and 5 or 6 cun wide. It was like a broom star, but its root was in the light of dawn and could not be observed==. It went out only in the 10th month, on day jiawu [11 November].",
+  "gap": 75
+ },
+ {
+  "year": 1701,
+  "when": "Mar",
+  "title": "Comet of 1701 in Yingshi",
+  "rank": 1,
+  "image": "ck-1701-283-bigo",
+  "w": 168,
+  "h": 900,
+  "box": [
+   [
+    0.376,
+    0.299,
+    0.249,
+    0.695
+   ],
+   [
+    0.03,
+    0.008,
+    0.249,
+    0.365
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n57",
+  "lang": "zh",
+  "text": "二十七年辛巳二月丁丑，==彗見危、室，尾長二丈餘，狀如五車大星，色白，移見于奎，至三月初四日不見==。",
+  "en": "In the 27th year [of King Sukjong], 2nd month, day dingchou [28 March 1701], ==a broom star was seen at Wei and Shi [in Pegasus and Aquarius]. Its tail was over 2 zhang long [20 chi]. It was like the large star of Wuche [Capella], and white. It moved to Kui [in Andromeda and Pisces]. By the 4th day of the 3rd month [11 April] it was no longer seen==.",
+  "gap": 69
+ },
+ {
+  "year": 1701,
+  "when": "Nov",
+  "title": "Comet 1701",
+  "rank": 1,
+  "image": "ck-1701-284-bigo",
+  "w": 110,
+  "h": 900,
+  "box": [
+   [
+    0.573,
+    0.516,
+    0.38,
+    0.478
+   ],
+   [
+    0.046,
+    0.006,
+    0.38,
+    0.33
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n57",
+  "lang": "zh",
+  "text": "九月辛亥，==見太微端門外，過翼，抵張，尾長二三尺，至十月己巳不見==。",
+  "en": "[In the 27th year of King Sukjong,] 9th month, day xinhai [28 October 1701], ==it was seen outside the Duanmen gate of Taiwei [in Virgo]. It passed Yi [in Crater] and reached Zhang [in Hydra]. Its tail was 2 or 3 chi long. By day jisi of the 10th month [15 November] it was no longer seen==.",
+  "gap": 69
+ },
+ {
+  "year": 1702,
+  "when": "Apr",
+  "title": "Comet 1702",
+  "rank": 1,
+  "image": "ck-1702-286-bigo",
+  "w": 170,
+  "h": 900,
+  "box": [
+   [
+    0.721,
+    0.953,
+    0.249,
+    0.041
+   ],
+   [
+    0.375,
+    0.006,
+    0.249,
+    0.989
+   ],
+   [
+    0.03,
+    0.006,
+    0.249,
+    0.223
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n42",
+  "lang": "zh",
+  "text": "二十八年壬午三月丁未，==客星見于女，大如河鼓中星，色蒼白，移入天市東垣內。四月壬子，抵西垣，乙卯，漸微不見==。",
+  "en": "In the 28th year [of King Sukjong], 3rd month, day dingwei [22 April 1702], ==a guest star was seen at Nü [in Aquarius]. It was as large as the middle star of Hegu [Altair], and bluish white. It moved within the east wall of Tianshi [in Ophiuchus and Serpens]. In the 4th month, on day renzi [27 April], it reached the west wall. On day yimao [30 April] it grew faint and was no longer seen==.",
+  "gap": 68
+ },
+ {
+  "year": 1702,
+  "when": "Feb",
+  "title": "Comet 1702a",
+  "rank": 1,
+  "image": "ck-1702-285-bigo",
+  "w": 173,
+  "h": 900,
+  "box": [
+   [
+    0.721,
+    0.881,
+    0.248,
+    0.111
+   ],
+   [
+    0.377,
+    0.006,
+    0.248,
+    0.838
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 8",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n169",
+  "lang": "zh",
+  "text": "二十八年壬午二月甲寅初昏，==白氣一道起自西方，直指天中，狀如彗星之尾，長四五丈，隨天而沒==，至壬戌乃滅。",
+  "en": "In the 28th year [of King Sukjong], 2nd month, day jiayin [28 February 1702], at nightfall, ==a streak of white vapor rose from the west and pointed straight at the middle of the sky. It was like the tail of a broom star, 4 or 5 zhang long, and set with the sky==. It went out only on day renxu [8 March].",
+  "gap": 68,
+  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next."
+ },
+ {
+  "year": 1707,
+  "when": "Nov",
+  "title": "Comet 1707",
+  "rank": 1,
+  "image": "ck-1707-287-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.572,
+    0.626,
+    0.379,
+    0.368
+   ],
+   [
+    0.046,
+    0.006,
+    0.379,
+    0.076
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n42",
+  "lang": "zh",
+  "text": "三十三年丁亥十一月己未，==有星見于敗瓜上，軆小，色淡白==，辛酉亦如之。其後雲陰不見。",
+  "en": "In the 33rd year [of King Sukjong], 11th month, day jiwei [4 December 1707], ==a star was seen above Baigua [in Delphinus]. Its body was small and its color a pale white==. On day xinyou [6 December] it was the same. After that it was not seen because of clouds.",
+  "note": "The book lists it among the guest stars.",
+  "gap": 63
+ },
+ {
+  "year": 1723,
+  "when": "Oct",
+  "title": "Comet 1723",
+  "rank": 1,
+  "image": "ck-1723-288-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.572,
+    0.372,
+    0.379,
+    0.622
+   ],
+   [
+    0.046,
+    0.006,
+    0.379,
+    0.115
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n58",
+  "lang": "zh",
+  "text": "景宗三年癸卯九月丁酉，==彗見于女，似有尾跡，移見于牛，至十月十七日不見==。",
+  "en": "In the 3rd year of King Gyeongjong, 9th month, day dingyou [19 October 1723], ==a broom star was seen at Nü [in Aquarius], as if with the trace of a tail. It moved to Niu [in Capricornus]. By the 17th day of the 10th month [14 November] it was no longer seen==.",
+  "gap": 47
+ },
+ {
+  "year": 1737,
+  "when": "Feb",
+  "title": "Comet 1737 I",
+  "rank": 1,
+  "image": "ck-1737-289-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.572,
+    0.409,
+    0.379,
+    0.585
+   ],
+   [
+    0.046,
+    0.006,
+    0.379,
+    0.657
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n58",
+  "lang": "zh",
+  "text": "英祖十三年丁巳正月癸卯，==彗見于危，尾長三尺許，色白，軆大於奎大星，歷室、壁、奎，抵天倉西，至二月壬戌漸微不見==。",
+  "en": "In the 13th year of King Yeongjo, 1st month, day guimao [13 February 1737], ==a broom star was seen at Wei [in Aquarius and Pegasus]. Its tail was about 3 chi long and white. Its body was larger than the large star of Kui [Mirach]. It passed Shi, Bi and Kui [in Pegasus and Andromeda] and reached the west of Tiancang [in Cetus]. By day renxu of the 2nd month [4 March] it had grown faint and was no longer seen==.",
+  "gap": 33
+ },
+ {
+  "year": 1742,
+  "when": "Mar",
+  "title": "Comet Grigg-Mellish",
+  "rank": 1,
+  "image": "ck-1742-290-bigo",
+  "w": 170,
+  "h": 900,
+  "box": [
+   [
+    0.375,
+    0.006,
+    0.249,
+    0.989
+   ],
+   [
+    0.03,
+    0.006,
+    0.249,
+    0.295
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n58",
+  "lang": "zh",
+  "text": "十八年壬戌正月庚寅，==彗見于斗，尾長二三尺許，色白，軆大如河鼓中星，歷牛、女，抵紫微，入垣內，至二月壬子乃滅==。",
+  "en": "In the 18th year [of King Yeongjo], 1st month, day gengyin [6 March 1742], ==a broom star was seen at Dou [in Sagittarius]. Its tail was about 2 or 3 chi long and white. Its body was as large as the middle star of Hegu [Altair]. It passed Niu and Nü [in Capricornus and Aquarius], reached Ziwei [the region around the pole] and went inside its wall. It went out only on day renzi of the 2nd month== [28 March].",
+  "gap": 28
+ },
+ {
+  "year": 1743,
+  "when": "Feb",
+  "title": "Comet Grischow",
+  "rank": 1,
+  "image": "ck-1743-291-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.572,
+    0.408,
+    0.379,
+    0.586
+   ],
+   [
+    0.046,
+    0.006,
+    0.379,
+    0.258
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n43",
+  "lang": "zh",
+  "text": "英祖十九年癸亥正月甲戌，==客星見于軫，軆大如軒轅右角，色白，移見于翼，至壬午不見==。",
+  "en": "In the 19th year of King Yeongjo, 1st month, day jiaxu [13 February 1743], ==a guest star was seen at Zhen [in Corvus]. Its body was as large as the right horn of Xuanyuan [in Leo], and white. It moved to Yi [in Crater]. By day renwu [21 February] it was no longer seen==.",
+  "gap": 27
+ },
+ {
+  "year": 1744,
+  "when": "Feb",
+  "title": "De Chéseaux's comet of 1744",
+  "rank": 1,
+  "image": "ck-1744-292-bigo",
+  "w": 170,
+  "h": 900,
+  "box": [
+   [
+    0.721,
+    0.661,
+    0.249,
+    0.331
+   ],
+   [
+    0.375,
+    0.006,
+    0.249,
+    0.989
+   ],
+   [
+    0.03,
+    0.006,
+    0.249,
+    0.402
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n58",
+  "lang": "zh",
+  "text": "十九年癸亥十一月辛丑，==彗見于壁，移室，抵危，尾長二丈許，色淡赤，軆大於太白。至翌年正月辛卯昧爽，反見于東，爲曙色所射，不得看候，庚子乃滅==。",
+  "en": "In the 19th year [of King Yeongjo], 11th month, day xinchou [6 January 1744], ==a broom star was seen at Bi [in Pegasus]. It moved to Shi and reached Wei [in Aquarius and Pegasus]. Its tail was about 2 zhang long [20 chi] and pale red. Its body was larger than Venus. In the 1st month of the next year, on day xinmao [25 February], before sunrise, it was seen again, now in the east, but it was in the light of dawn and could not be observed. On day gengzi [5 March] it went out==.",
+  "gap": 26
+ },
+ {
+  "year": 1744,
+  "when": "Nov",
+  "title": "Guest star with a tail at Jiao",
+  "rank": 1,
+  "image": "ck-1744-293-bigo",
+  "w": 111,
+  "h": 900,
+  "box": [
+   [
+    0.575,
+    0.736,
+    0.381,
+    0.258
+   ],
+   [
+    0.046,
+    0.006,
+    0.381,
+    0.258
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n58",
+  "lang": "zh",
+  "text": "二十年甲子十月丁巳，==有星見于角，似有尾跡，二日後不見==。",
+  "en": "In the 20th year [of King Yeongjo], 10th month, day dingsi [17 November 1744], ==a star was seen at Jiao [in Virgo], as if with the trace of a tail. Two days later it was no longer seen==.",
+  "gap": 26
+ },
+ {
+  "year": 1748,
+  "when": "May",
+  "title": "Comet 1748 I",
+  "rank": 1,
+  "image": "ck-1748-294-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.572,
+    0.626,
+    0.379,
+    0.369
+   ],
+   [
+    0.046,
+    0.006,
+    0.379,
+    0.332
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n58",
+  "lang": "zh",
+  "text": "二十四年戊辰四月己未，==彗見于室，大如王良，尾長尺許，色淡赤，過壁在奎==。",
+  "en": "In the 24th year [of King Yeongjo], 4th month, day jiwei [2 May 1748], ==a broom star was seen at Shi [in Pegasus]. It was as large as Wangliang [in Cassiopeia]. Its tail was about 1 chi long and pale red. It passed Bi and was at Kui== [in Andromeda and Pisces].",
+  "gap": 22
+ },
+ {
+  "year": 1759,
+  "when": "Apr",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "ck-1759-296-bigo",
+  "w": 171,
+  "h": 900,
+  "box": [
+   [
+    0.723,
+    0.367,
+    0.247,
+    0.294
+   ],
+   [
+    0.374,
+    0.006,
+    0.248,
+    0.731
+   ],
+   [
+    0.374,
+    0.918,
+    0.248,
+    0.076
+   ],
+   [
+    0.03,
+    0.006,
+    0.248,
+    0.551
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n58",
+  "lang": "zh",
+  "text": "三十五年己卯三月乙酉，==彗見于危，大如河鼓中星，尾長二尺許，色蒼白，過虛，抵女，至于戊申乃滅==。補四月癸丑，==見于翼，大如金星，尾長二尺許，至戊寅乃滅==。",
+  "en": "In the 35th year [of King Yeongjo], 3rd month, day yiyou [1 April 1759], ==a broom star was seen at Wei [in Aquarius and Pegasus]. It was as large as the middle star of Hegu [Altair]. Its tail was about 2 chi long and bluish white. It passed Xu and reached Nü [in Aquarius]. It went out only on day wushen== [24 April]. Supplement: in the 4th month, on day guichou [29 April], ==it was seen at Yi [in Crater]. It was as large as Venus, with a tail about 2 chi long. It went out only on day wuyin== [24 May].",
+  "note": "Halley's comet moved from the morning sky to the evening sky at the end of April, so the two entries describe one comet. The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next.",
+  "gap": 11
+ },
+ {
+  "year": 1760,
+  "when": "Jan",
+  "title": "Comet 1759 II",
+  "rank": 1,
+  "image": "ck-1760-297-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.046,
+    0.19,
+    0.381,
+    0.365
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n43",
+  "lang": "zh",
+  "text": "三十六年正月己酉，==客星見于軒轅第十星上==。",
+  "en": "In the 36th year [of King Yeongjo], 1st month, day jiyou [19 February 1760], ==a guest star was seen above the tenth star of Xuanyuan== [in Leo and Lynx].",
+  "gap": 10
+ },
+ {
+  "year": 1760,
+  "when": "Jan",
+  "title": "Comet 1759 III",
+  "rank": 1,
+  "image": "ck-1760-298-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.575,
+    0.663,
+    0.381,
+    0.331
+   ],
+   [
+    0.046,
+    0.006,
+    0.381,
+    0.623
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n43",
+  "lang": "zh",
+  "text": "三十五年己卯十一月丁卯，==客星見于東井，大如太白，色黃白，歷參，抵胃，十二月庚辰漸微不見==。",
+  "en": "In the 35th year [of King Yeongjo], 11th month, day dingmao [8 January 1760], ==a guest star was seen at Dongjing [in Gemini]. It was as large as Venus and yellowish white. It passed Shen [in Orion] and reached Wei [in Aries]. In the 12th month, on day gengchen [21 January], it grew faint and was no longer seen==.",
+  "gap": 10
+ },
+ {
+  "year": 1769,
+  "when": "Sep",
+  "title": "Great comet of 1769 (Messier)",
+  "rank": 1,
+  "image": "ck-1769-300-bigo",
+  "w": 228,
+  "h": 900,
+  "box": [
+   [
+    0.792,
+    0.951,
+    0.185,
+    0.041
+   ],
+   [
+    0.535,
+    0.008,
+    0.185,
+    0.982
+   ],
+   [
+    0.279,
+    0.01,
+    0.185,
+    0.833
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n59",
+  "lang": "zh",
+  "text": "四十五年己丑七月己酉，==彗見于畢，大如畢大星，尾長三四尺，色白，歷參、井、鬼、柳，尾跡稍長。八月丙寅，星軆漸微。九月丁未初昏，反見于西方房宿上，尾長尺許==。十月甲寅移在心宿，丁巳乃滅。",
+  "en": "In the 45th year [of King Yeongjo], 7th month, day jiyou [30 August 1769], ==a broom star was seen at Bi [in Taurus]. It was as large as the large star of Bi [Aldebaran]. Its tail was 3 or 4 chi long and white. It passed Shen, Jing, Gui and Liu [from Orion to Hydra], and the tail grew a little longer. In the 8th month, on day bingyin [16 September], the body of the star grew faint. In the 9th month, day dingwei [27 October], at nightfall, it was seen again, now in the west, above the lunar lodge Fang [in Scorpius], with a tail about 1 chi long==. In the 10th month, on day jiayin [3 November], it moved to the lunar lodge Xin [Antares], and on day dingsi [6 November] it went out.",
+  "note": "The comet passed the sun between the two sightings.",
+  "gap": 1
+ },
+ {
+  "year": 1770,
+  "when": "Jun",
+  "title": "Comet Lexell",
+  "rank": 1,
+  "image": "ck-1770-301-bigo",
+  "w": 113,
+  "h": 900,
+  "box": [
+   [
+    0.572,
+    0.881,
+    0.379,
+    0.113
+   ],
+   [
+    0.046,
+    0.006,
+    0.379,
+    0.184
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n43",
+  "lang": "zh",
+  "text": "四十六年閏五月壬子，==客星見于天市東垣==，癸丑、乙卯亦如之。",
+  "en": "In the 46th year [of King Yeongjo], extra 5th month, day renzi [29 June 1770], ==a guest star was seen at the east wall of Tianshi [in Ophiuchus and Serpens]==. On days guichou [30 June] and yimao [2 July] it was the same.",
+  "gap": 138
+ },
+ {
+  "year": 1784,
+  "when": "Jan",
+  "title": "Comet 1784",
+  "rank": 1,
+  "image": "ck-1784-303-bigo",
+  "w": 102,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.567,
+    0.802,
+    0.422
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n59",
+  "lang": "zh",
+  "text": "正祖八年正月己丑，==彗見于羽林星==。",
+  "en": "In the 8th year of King Jeongjo, 1st month, day jichou [24 January 1784], ==a broom star was seen at the stars of Yulin== [in Aquarius].",
+  "gap": 124
+ },
+ {
+  "year": 1807,
+  "when": "Oct",
+  "title": "Great comet of 1807",
+  "rank": 1,
+  "image": "ck-1807-304-bigo",
+  "w": 69,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.381,
+    0.802,
+    0.612
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n59",
+  "lang": "zh",
+  "text": "純祖七年九月壬寅，==彗見，色蒼白，尾長尺許，三月乃滅==。",
+  "en": "In the 7th year of King Sunjo, 9th month, day renyin [4 October 1807], ==a broom star was seen, bluish white, with a tail about 1 chi long. It went out only after three months==.",
+  "gap": 101
+ },
+ {
+  "year": 1819,
+  "when": "Jul",
+  "title": "Great comet of 1819 (Tralles)",
+  "rank": 1,
+  "image": "ck-1819-306-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.046,
+    0.082,
+    0.379,
+    0.292
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n59",
+  "lang": "zh",
+  "text": "十九年五月辛巳，==彗見壬方，尾長三尺==。",
+  "en": "In the 19th year [of King Sunjo], 5th month, day xinsi [12 July 1819], ==a broom star was seen a little west of north. Its tail was 3 chi long==.",
+  "gap": 89,
+  "at": "Seoul"
+ },
+ {
+  "year": 1824,
+  "when": "Jan",
+  "title": "Comet 1823",
+  "rank": 1,
+  "image": "ck-1824-308-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.572,
+    0.699,
+    0.379,
+    0.295
+   ],
+   [
+    0.046,
+    0.006,
+    0.379,
+    0.258
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n59",
+  "lang": "zh",
+  "text": "二十三年十二月一日，==彗見斛、斗兩星之傍，尾長尺許，色蒼白==。",
+  "en": "In the 23rd year [of King Sunjo], 12th month, first day [1 January 1824], ==a broom star was seen beside the two groups Hu and Dou [in Hercules and Ophiuchus]. Its tail was about 1 chi long and bluish white==.",
+  "gap": 84
+ },
+ {
+  "year": 1831,
+  "when": "Jan",
+  "title": "Comet 1830 II",
+  "rank": 1,
+  "image": "ck-1831-311-bigo",
+  "w": 84,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.465,
+    0.802,
+    0.525
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n59",
+  "lang": "zh",
+  "text": "三十年十一月癸未，==彗見，尾長尺許，色蒼白==。",
+  "en": "In the 30th year [of King Sunjo], 11th month, day guiwei [12 January 1831], ==a broom star was seen. Its tail was about 1 chi long and bluish white==.",
+  "gap": 77
+ },
+ {
+  "year": 1854,
+  "when": "Mar",
+  "title": "Great comet of 1854",
+  "rank": 1,
+  "image": "ck-1854-315-bigo",
+  "w": 182,
+  "h": 900,
+  "box": [
+   [
+    0.096,
+    0.627,
+    0.802,
+    0.246
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n59",
+  "lang": "zh",
+  "text": "五年三月，==彗見==。",
+  "en": "In the 5th year [of King Cheoljong], 3rd month [March-April 1854], ==a broom star was seen==.",
+  "gap": 54
+ },
+ {
+  "year": 1858,
+  "when": "Oct",
+  "title": "Donati's comet",
+  "rank": 1,
+  "image": "ck-1858-316-bigo",
+  "w": 249,
+  "h": 900,
+  "box": [
+   [
+    0.574,
+    0.492,
+    0.378,
+    0.495
+   ],
+   [
+    0.045,
+    0.012,
+    0.376,
+    0.244
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n59",
+  "lang": "zh",
+  "text": "九年八月辛亥，==彗見，尾長尺許，色蒼白==。",
+  "en": "In the 9th year [of King Cheoljong], 8th month, day xinhai [15 September 1858], ==a broom star was seen. Its tail was about 1 chi long and bluish white==.",
+  "gap": 50,
+  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next."
+ },
+ {
+  "year": 1860,
+  "when": "Jun",
+  "title": "Great comet of 1860",
+  "rank": 1,
+  "image": "ck-1860-317-bigo",
+  "w": 199,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.709,
+    0.806,
+    0.27
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n60",
+  "lang": "zh",
+  "text": "十一年五月，==彗見==。",
+  "en": "In the 11th year [of King Cheoljong], 5th month [June-July 1860], ==a broom star was seen==.",
+  "gap": 48
+ },
+ {
+  "year": 1861,
+  "when": "Jul",
+  "title": "Great comet of 1861 (Tebbutt)",
+  "rank": 1,
+  "image": "ck-1861-318-bigo",
+  "w": 109,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.536,
+    0.806,
+    0.452
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n60",
+  "lang": "zh",
+  "text": "十二年五月壬子，==彗見，尾長丈許==。",
+  "en": "In the 12th year [of King Cheoljong], 5th month, day renzi [2 July 1861], ==a broom star was seen. Its tail was about 1 zhang long== [10 chi].",
+  "gap": 47
+ },
+ {
+  "year": 1862,
+  "when": "Jul",
+  "title": "Comet 1862 II",
+  "rank": 1,
+  "image": "ck-1862-319-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.046,
+    0.117,
+    0.379,
+    0.333
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n60",
+  "lang": "zh",
+  "text": "十三年七月乙巳，==彗見，尾長尺許，色蒼白==。",
+  "en": "In the 13th year [of King Cheoljong], 7th month, day yisi [19 August 1862], ==a broom star was seen. Its tail was about 1 chi long and bluish white==.",
+  "gap": 46
+ },
+ {
+  "year": 1874,
+  "when": "Jul",
+  "title": "Coggia's comet of 1874",
+  "rank": 1,
+  "image": "ck-1874-321-bigo",
+  "w": 141,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.788,
+    0.806,
+    0.198
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n60",
+  "lang": "zh",
+  "text": "今上十一年五月，==彗見==。",
+  "en": "In the 11th year of the present ruler [Gojong], 5th month [June-July 1874], ==a broom star was seen==.",
+  "gap": 34
+ },
+ {
+  "year": 1881,
+  "when": "Jul",
+  "title": "Great comet of 1881 (Tebbutt)",
+  "rank": 1,
+  "image": "ck-1881-322-bigo",
+  "w": 118,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.574,
+    0.806,
+    0.412
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n60",
+  "lang": "zh",
+  "text": "十八年六月辛卯，==彗見于西北==。",
+  "en": "In the 18th year [of Gojong], 6th month, day xinmao [26 June 1881], ==a broom star was seen in the northwest==.",
+  "gap": 27
+ },
+ {
+  "year": 1882,
+  "when": "Sep",
+  "title": "Great September comet of 1882",
+  "rank": 1,
+  "image": "ck-1882-323-bigo",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.046,
+    0.045,
+    0.379,
+    0.113
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n60",
+  "lang": "zh",
+  "text": "十九年八月，==彗星見==。",
+  "en": "In the 19th year [of Gojong], 8th month [September-October 1882], ==a broom star was seen==.",
+  "gap": 26
+ },
+ {
+  "year": 1884,
+  "when": "Jan",
+  "title": "Comet Pons-Brooks",
+  "rank": 1,
+  "image": "ck-1884-324-bigo",
+  "w": 71,
+  "h": 900,
+  "box": [
+   [
+    0.097,
+    0.395,
+    0.806,
+    0.597
+   ]
+  ],
+  "who": "Encyclopedia of the Korean court",
+  "work": "Jeungbo munheon bigo, chapter 6",
+  "short": "Jeungbo munheon bigo, 1770 to 1908",
+  "how": "Compiled by order of the Korean kings from the records of the court: the first version is of 1770, the last of 1908.",
+  "print": "Printed in Seoul in 1908. University of California, Berkeley, by way of the Internet Archive.",
+  "url": "https://archive.org/details/chungbomunhonpig048800/page/n60",
+  "lang": "zh",
+  "text": "二十年十二月丁卯，==彗見于室宿，尾長尺許，色蒼白==。",
+  "en": "In the 20th year [of Gojong], 12th month, day dingmao [18 January 1884], ==a broom star was seen in the lunar lodge Shi [in Pegasus]. Its tail was about 1 chi long and bluish white==.",
+  "gap": 24
  }
 ]

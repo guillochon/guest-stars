@@ -163,3 +163,9 @@ Sources for regions with few or no records, from a search on 2026-12-21.
 - **Sao Saimong Mangrai 1981**, *The Padaeng Chronicle and the Jengtung State Chronicle Translated* (University of Michigan): a "strange star" at Kengtung
   in 1574, perhaps the supernova of 1572. https://doi.org/10.3998/mpub.19301
 - **Mustafa Ali**, *Künhü'l-ahbar*, reign of Selim II: probably the source of Peçevi's great star of AH 980 (the supernova of 1572), perhaps with a month and a place.
+- **Storm 1888**, *Islandske Annaler indtil 1578*: the better edition of the Icelandic annals, for the comets of 1066 to 1385.
+- **Brethauer 1974** on Johannes Krabbe: whether the measurements of 1604 have been used.
+- **Winnecke 1878**, Vierteljahrsschrift der Astronomischen Gesellschaft 13, 283-288, on Scheiner's star of 1612: whether it was already matched to HD 83225 (finding 190).
+- **Zinner 1926**, the list of new stars that took up Richer's star of 1673 (finding 191).
+- **Lodovico delle Colombe 1606**, *Discorso* on the star of 1604: open at https://archive.org/details/bub_gb_J2NvkYpRHbAC, not read; it may hold a report from Florence.
+- **Xi Wei shu** (Xie Qikun, 18th century), chapter 5: whether its guest star of 541 is the record of 537 (finding 194).

@@ -148,7 +148,7 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1604,Oct 10,Supernova of 1604,Persia,Kars,40.6,43.1,named,Oct 10,"Jalal, astrologer to Shah Abbas, in camp near the town"
 1604,Oct 10,Supernova of 1604,Islamic world,San'a,15.35,44.21,inferred,Sep 25-Oct 24,"the Rawh al-ruh, with its month corrected"
 1607,Sep 21,Halley's comet,Nahua|Americas,Mexico City,19.43,-99.13,inferred,Sep 21,Chimalpahin; Juan de Torquemada
-1612,Mar 30,Scheiner's star in Leo,Europe,Ingolstadt,48.76,11.42,inferred,Mar 30,Christoph Scheiner
+1612,Mar 30,Scheiner's fifth moon of Jupiter,Europe,Ingolstadt,48.76,11.42,inferred,Mar 30,Christoph Scheiner
 1618,Aug 25,Comet 1618 I,Korea,Seoul,37.57,126.98,region,Aug 28,Korean records
 1618,Aug 25,Comet 1618 I,West Africa,Timbuktu,16.77,-3.01,named,Sep 21-30,al-Sa'di's Tarikh al-Sudan
 1618,Oct 22,Comet at Jiao and Kang,Korea,Seoul,37.57,126.98,region,Oct 22,Korean records
@@ -173,7 +173,7 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1618,Nov 16,Great comet of 1618,Rus,Moscow,55.75,37.62,named,,the tsar and the city
 1618,Nov 16,Great comet of 1618,Islamic world,San'a,15.35,44.21,inferred,,a Yemeni history
 1618,Nov 16,Great comet of 1618,Americas,Charcas,-19.05,-65.26,inferred,,a Franciscan chronicle
-1618,Nov 27,Blue-white vapor across Shangtai,Korea,Seoul,37.57,126.98,region,Dec 7,Korean records
+1618,Dec 7,Blue-white vapor across Shangtai,Korea,Seoul,37.57,126.98,region,Dec 7,Korean records
 1639,Oct 26,Guest star at Shen,Korea,Seoul,37.57,126.98,region,Oct 26,Korean records
 1652,Dec 14,Comet in Orion,Americas,Mexico City,19.43,-99.13,named,Dec 14,Diego Rodríguez
 1652,Dec 14,Comet in Orion,Americas,Pernambuco,-8.05,-34.9,named,Dec 16,Dutch observers
@@ -200,9 +200,9 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1670,Jun 20,"CK Vulpeculae, Anthelme's star",Europe,Danzig,54.35,18.65,inferred,,Johannes Hevelius
 1670,Jun 20,"CK Vulpeculae, Anthelme's star",Europe,Paris,48.85,2.35,inferred,,Giovanni Domenico Cassini
 1671,,Cassini's new stars in Cassiopeia,Europe,Paris,48.85,2.35,inferred,,Giovanni Domenico Cassini
-1673,Jan 12,Richer's star in Puppis,Europe,Cayenne,4.93,-52.33,named,Jan 12,Jean Richer
+1673,Jan 24,Richer's star in Puppis: a slip in the notes,Europe,Cayenne,4.93,-52.33,named,Jan 24,Jean Richer
 1677,Apr 27,Comet of 1677,Islamic world,San'a,15.35,44.21,inferred,,Yemeni observers
-1678,Mar 28,"A star behind the Moon that nobody has seen since, V529 Orionis",Europe,Danzig,54.35,18.65,named,Mar 28,Johannes Hevelius
+1678,Mar 28,"Hevelius's star behind the Moon, V529 Orionis",Europe,Danzig,54.35,18.65,named,Mar 28,Johannes Hevelius
 1680,Aug 26,Flamsteed's 3 Cassiopeiae,Europe,Greenwich,51.48,0.0,inferred,Aug 26,John Flamsteed
 1680,Nov,Great comet of 1680 (Kirch),Americas,Boston,42.36,-71.06,named,Nov 24,John Foster
 1680,Nov,Great comet of 1680 (Kirch),Americas,Mexico City,19.43,-99.13,named,Nov 15,Antonio de Robles
@@ -236,7 +236,7 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1769,Sep,Great comet of 1769 (Messier),Society Islands,At sea south of the Society Islands,-25.0,-150.0,inferred,c. Aug 27,"the Endeavour, with Tupaia"
 1769,Sep,Great comet of 1769 (Messier),India,Assam,26.98,94.63,inferred,c. Oct 5,the Tungkhungia Buranji
 1769,Sep,Great comet of 1769 (Messier),Ethiopia,Massawa,15.61,39.45,named,,James Bruce
-1783,,"WY Sagittae, d'Agelet's star",Europe,Paris,48.85,2.35,named,,Joseph Lepaute d'Agelet
+1783,Jul 26,"WY Sagittae, d'Agelet's star",Europe,Paris,48.85,2.35,named,,Joseph Lepaute d'Agelet
 1787,Dec,Star at the place of T Coronae Borealis in Wollaston's catalog,England,"Chislehurst, Kent",51.41,0.07,inferred,before Dec 28,Francis Wollaston
 1811,Oct,Great comet of 1811 (Flaugergues),Egypt,Cairo,30.04,31.24,named,Aug 20-Sep 17,al-Jabarti
 1811,Oct,Great comet of 1811 (Flaugergues),India,Madras,13.08,80.27,named,,John Warren
@@ -323,9 +323,9 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1893,May 1,"V5557 Sagittarii, a faint nova found on old plates",Americas,"Arequipa, Peru",-16.4,-71.54,inferred,May 1,a Harvard photograph
 1896,before Jul 9,"NSV 12329, bright hydrogen lines in Sagittarius",Americas,"Arequipa, Peru",-16.4,-71.54,inferred,,a Harvard photograph
 1572,Nov 8,Supernova of 1572,,"Imphal, Manipur",24.81,93.94,inferred,1572-73,the court chronicle of Manipur
-1572,Nov 8,Supernova of 1572,,Winterthur,47.5,8.72,named,Nov 17,"Bernhard Lindauer, pastor"
+1572,Nov 8,Supernova of 1572,,Winterthur,47.5,8.72,named,Nov 7,"Bernhard Lindauer, pastor"
 1572,Nov 8,Supernova of 1572,,Antwerp,51.22,4.4,named,Dec,"Godevaert van Haecht, painter"
-1572,Nov 8,Supernova of 1572,,"Krempzow, Pomerania",53.25,14.9,inferred,about Nov 18,Joachim von Wedel
+1572,Nov 8,Supernova of 1572,,"Krempzow, Pomerania",53.25,14.9,inferred,about Nov 8,Joachim von Wedel
 1572,Nov 8,Supernova of 1572,,Kronstadt (Brașov),45.64,25.59,named,Nov,a town chronicle
 1604,Oct 10,Supernova of 1604,,Valladolid,41.65,-4.72,named,about Oct 15,the astrologers of the Spanish court
 1604,Oct 10,Supernova of 1604,,"Krempzow, Pomerania",53.25,14.9,inferred,before Oct 10,Joachim von Wedel
@@ -334,9 +334,105 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1607,Sep 21,Halley's comet,Rus,Moscow,55.75,37.62,named,Sep 25,"Georg Paerle, merchant of Augsburg"
 1569,about June,A star at midday over the king's procession in Paris,Europe,Paris,48.86,2.35,named,,the crowd at a procession
 1606,after Mar 26,A new star frightens Paris after the Easter storm,Europe,Paris,48.86,2.35,named,,Pierre de L'Estoile
-1605,Nov 15,It looked as if it rained stars at Schässburg,Europe,Schässburg (Sighișoara),46.22,24.79,named,Nov 15,Georg Kraus's chronicle
+1606,Nov 15,It looked as if it rained stars at Schässburg,Europe,Schässburg (Sighișoara),46.22,24.79,named,Nov 15,Georg Kraus's chronicle
 1604,Sep 28-29,Armies of light over Transylvania,Europe,Kronstadt (Brașov),45.64,25.59,named,Sep 28,two town chronicles
 1606,Jan,Two great stars before the Moon in Transylvania,Europe,Transylvania,46.5,24.5,inferred,,Farkas Bethlen's history
 1740,Jan 13,A star went behind the Moon at Imphal,India,"Imphal, Manipur",24.81,93.94,named,Jan 13,the court chronicle of Manipur
 1870,late Dec,A purple glow in the north of Morocco,Islamic world,"Salé, Morocco",34.05,-6.8,inferred,,al-Nasiri of Salé
 1193,Dec 6,Red cloud parted by white vapor,Islamic world,Baghdad,33.32,44.37,named,Dec 6,"Sibt ibn al-Jawzi, writing later"
+1006,May 1,Supernova of 1006,,Benevento,41.13,14.78,named,,the annals of Benevento
+1006,May 1,Supernova of 1006,,Venice,45.44,12.33,inferred,,John the Deacon of Venice
+1006,May 1,Supernova of 1006,,Metz,49.12,6.18,inferred,,Alpert of Metz
+1006,May 1,Supernova of 1006,,Mouzon,49.61,5.08,inferred,,the annals of Mouzon
+1006,May 1,Supernova of 1006,,Lobbes,50.35,4.26,inferred,,the annals of Lobbes
+1572,Nov 8,Supernova of 1572,,Paris,48.86,2.35,named,Nov 16,"Jean Gosselin, keeper of the king's library"
+1572,Nov 8,Supernova of 1572,,"Bunzlau, Silesia",51.26,15.57,named,,a town chronicle
+1301,Sep 15,Halley's comet,Iceland,Iceland,64.0,-20.5,named,Oct,people in the south of Iceland
+1315,Oct 29,Guest star in Taiwei that became a broom star,Iceland,Iceland,64.0,-20.5,named,Dec 25,the Icelandic annals
+1137,about autumn,A strange star over the church at Windsor,England,Windsor,51.48,-0.61,named,,people at mass
+1188,about Jan 21,A cross of five stars by day at Gisors,Europe,Gisors,49.28,1.78,named,Jan 21,the kings of France and England
+1340,Jul 24,"A ""lucky star"" that an astronomer would not report",China,Dadu (Beijing),39.91,116.4,inferred,Jul 24,six observers of the astronomical bureau
+1387,Jul,Fireball with three shooting stars over Egypt,Egypt|Islamic world,Cairo,30.04,31.24,named,,al-Maqrizi and Ibn Hajar
+1526,Aug 31,A star like the Moon at Wenzhou for three days,China,Wenzhou,28.0,120.7,named,Aug 31,people of Wenzhou
+1576,Mar,A tailed star in Lent at Tokat,Armenia,Tokat,40.31,36.55,inferred,Mar,Andreas of Tokat
+1600,early Mar,"A ""comet"" like a dragon over Játiva",Europe,Játiva,38.99,-0.52,named,,people of the town
+1625,Aug 29,A star went behind the crescent Moon before dawn,China,Jiangxi,28.4,118.0,inferred,Aug 29,Zheng Zhongkui
+1664,Jul 20,A fiery streak that turned to cloud over the Cape,South Africa,Cape of Good Hope,-33.93,18.48,named,Jul 20,people of the settlement
+1726,May,A tailed star in May,Armenia,Constantinople,41.01,28.98,inferred,May,Baghdasar Dpir
+1561,May 18,A strange star pierces the Moon,China,Hangzhou,30.25,120.15,inferred,May 18,Tian Yiheng
+1618,Aug 25,Comet 1618 I,Armenia,"Kaffa, Crimea",45.03,35.38,named,Sep,Khachatur of Kaffa
+1618,Nov 10,White vapor in the east,Armenia,"Kaffa, Crimea",45.03,35.38,named,,Khachatur of Kaffa
+1618,Nov 10,White vapor in the east,Japan,Edo (Tokyo),35.68,139.75,inferred,about Nov 12,"Richard Cocks, English merchant"
+1618,Nov 16,Great comet of 1618,Japan,Edo (Tokyo),35.68,139.75,inferred,Nov 29,"Richard Cocks, English merchant"
+1664,Nov 17,Great comet of 1664,South Africa,Cape of Good Hope,-33.93,18.48,named,Dec 15,people of the settlement
+1664,Nov 17,Great comet of 1664,India,Goa,15.5,73.91,named,about Dec 7,an English merchant
+1664,Nov 17,Great comet of 1664,India,Madras,13.08,80.29,named,Dec 14,the English factory
+1680,Nov,Great comet of 1680 (Kirch),Siam,Siam,14.35,100.57,named,Nov 29,the Dutch chief in Siam
+1680,Nov,Great comet of 1680 (Kirch),Java,Batavia,-6.13,106.81,named,Jan 6,the Dutch at Batavia Castle
+1680,Nov,Great comet of 1680 (Kirch),Java,"Tegal, Java",-6.87,109.13,named,Nov 27,the Dutch post at Tegal
+1680,Nov,Great comet of 1680 (Kirch),India,"Hooghly, Bengal",22.9,88.4,named,Nov 28,the Dutch post at Hooghly
+1680,Nov,Great comet of 1680 (Kirch),,Arakan,20.6,93.2,named,Nov 25,the Dutch post in Arakan
+1680,Nov,Great comet of 1680 (Kirch),,Ambon,-3.7,128.18,named,Nov 17,the Dutch post on Ambon
+1680,Nov,Great comet of 1680 (Kirch),Armenia,Van,38.5,43.38,inferred,,an Armenian chronicle
+1689,Dec,Comet of 1689,,Sea off the Talaud Islands,3.5,126.0,named,Dec 9,Dutch church visitors
+1695,Nov,Comet of 1695,South Africa,Cape of Good Hope,-33.93,18.48,named,Oct 30,people of the settlement
+1695,Nov,Comet of 1695,Armenia,Van,38.5,43.38,inferred,Nov 4,an Armenian chronicle
+1702,Feb,Comet 1702a,Japan,Off Hyogo (Kobe),34.68,135.18,named,Mar 1,Dutch travelers to Edo
+1577,Nov 1,Great comet of 1577,Georgia,Meskhia,41.6,43.0,inferred,,a family chronicle
+1569,May 11,A very bright star at noon over Bistritz,Europe,Bistritz (Bistrița),47.13,24.5,named,May 11,people of Bistritz
+1568,Mar 26,A fiery globe after sunset over Transylvania,Europe,Transylvania,46.5,24.5,inferred,,people in many places
+1581,Feb 21,A star went down over Aleppo in the morning,Syria,Aleppo,36.2,37.16,named,Feb 21,"John Newbery, English merchant"
+1599,Apr 4,Fire fell from the sky with a rushing sound,Europe,Kronstadt (Brașov),45.64,25.59,inferred,Apr 4,Simon Czauck
+1603,Mar 25,A crash like cannon fire from a clear sky,Europe,Kronstadt (Brașov),45.64,25.59,inferred,Mar 25,people near Kronstadt
+1604,Dec,Fiery rays in Advent over Moravia,Europe,Iglau (Jihlava),49.4,15.59,named,,"Martin Leupold, town clerk"
+1605,Apr 8,Thunder from a clear sky near Kassa,Europe,Kassa (Košice),48.72,21.26,named,Apr 8,people of the region
+1614,Feb 20,A glow in the north at Klausenburg,Europe,Klausenburg (Cluj),46.77,23.6,named,Feb 20,a chronicler
+1618,Feb 12,A long flame crossed the sky like an arrow,India,Coromandel coast,11.75,79.77,inferred,Feb 12,"Pieter van den Broecke, Dutch merchant"
+1635,Sep 6,Two morning stars burned side by side,Europe,Schässburg (Sighișoara),46.22,24.79,inferred,Sep 6,Georg Kraus
+1643,Feb 24,Three unusual stars together for a month and a half,Europe,Schässburg (Sighișoara),46.22,24.79,inferred,Feb 24,Georg Kraus
+1658,Apr 19,A fiery ball fell over the castle at Kronstadt,Europe,Kronstadt (Brașov),45.64,25.59,named,Apr 19,people of the town
+1697,Feb 20,A star like a broom at Fuzhou,China,Fuzhou,26.08,119.3,named,Feb 20,people of Fuzhou
+1706,Dec 10,A fire in the sky lit the castle of Szepesvár,Europe,Szepesvár (Spiš),49.0,20.77,named,Dec 10,people of the castle
+1717,Aug 10,A band of light made as if of small stars,Europe,Késmárk (Kežmarok),49.14,20.43,named,Aug 10,Dániel Fischer
+1743,Jul 25,A light like a snake that turned into a robe,Europe,Hermannstadt (Sibiu),45.8,24.15,named,Jul 25,pastors near Hermannstadt
+1822,about Feb 15,Crowds at Cádiz watched a star that followed the Sun,Europe,Cádiz,36.53,-6.29,named,,people of Cádiz
+1822,Apr 9,A pillar of fire at Rodez ended with a bang,Europe,Rodez,44.35,2.57,named,Apr 9,people of Rodez
+1604,Oct 10,Supernova of 1604,,Wolfenbüttel,52.16,10.54,named,Oct 13,"Johannes Krabbe, court geometer"
+1604,Oct 10,Supernova of 1604,,Iglau (Jihlava),49.4,15.59,named,Jan 1605,"Martin Leupold, town clerk"
+1572,Nov 8,Supernova of 1572,,Riga,56.95,24.11,named,,"Franz Nyenstede, merchant"
+1572,Nov 8,Supernova of 1572,,Bern,46.95,7.45,inferred,,"Johannes Haller, pastor"
+1701,Mar,Comet of 1701 in Yingshi,India,Madras,13.08,80.29,inferred,,Niccolao Manucci
+1702,Feb,Comet 1702a,India,Madras,13.08,80.29,named,Feb 23,Niccolao Manucci
+1744,Feb,De Chéseaux's comet of 1744,India,Pondicherry,11.93,79.83,named,"Dec 29, 1743",Ananda Ranga Pillai
+1590,Mar 5,Broom star in the southeast,,"Terceira, Azores",38.7,-27.2,named,Mar,Jan Huyghen van Linschoten
+1680,Nov,Great comet of 1680 (Kirch),,Hoorn,52.64,5.06,named,Nov,people of Hoorn
+1618,Nov 10,White vapor in the east,Persia,Isfahan,32.65,51.67,inferred,Nov 10,"García de Silva y Figueroa, Spanish ambassador"
+1618,Nov 16,Great comet of 1618,Persia,Isfahan,32.65,51.67,inferred,Nov 22,"García de Silva y Figueroa, Spanish ambassador"
+1604,Oct 10,Supernova of 1604,,Lower Lusatia,51.8,14.2,inferred,Oct 10,"Albin Moller, pastor"
+1604,Oct 10,Supernova of 1604,,"Hagenau, Alsace",48.82,7.79,named,Oct 12,"Helisaeus Röslin, physician"
+1604,Oct 10,Supernova of 1604,,Nuremberg,49.45,11.08,named,Oct 16,Balthasar Herold
+1572,Nov 8,Supernova of 1572,,Erfurt,50.98,11.03,named,Nov 17,"Georg Busch, painter"
+1572,Nov 8,Supernova of 1572,,Augsburg,48.37,10.9,named,Nov 7,Paul Hainzel
+1572,Nov 8,Supernova of 1572,,Berlin,52.52,13.4,named,Nov 8,Leonhard Thurneysser
+1572,Nov 8,Supernova of 1572,,Rostock,54.09,12.13,named,Nov 8,David Chytraeus
+1572,Nov 8,Supernova of 1572,,Danzig,54.35,18.65,named,Dec 9,"Wilhelm Misocacus, physician"
+1572,Nov 8,Supernova of 1572,,Basel,47.56,7.59,inferred,Nov 8,chronicle of Christian Wurstisen
+1604,Oct 10,Supernova of 1604,,Valencia,39.47,-0.38,named,Oct 9,"Marco Antonio Palau, priest"
+1604,Oct 10,Supernova of 1604,,Florence,43.77,11.25,inferred,Oct,Raffaello Gualterotti
+1604,Oct 10,Supernova of 1604,,Kaufbeuren,47.88,10.62,named,Nov 9,"Johann Georg Brengger, physician"
+1604,Oct 10,Supernova of 1604,,Tübingen,48.52,9.05,named,Oct 13,Michael Maestlin
+1604,Oct 10,Supernova of 1604,,England,52.0,-1.0,inferred,Oct 13,Christopher Heydon
+1885,Aug 20,"S Andromedae, supernova in M31",,Heidelberg,49.41,8.69,named,Aug 25,Max Wolf
+1885,Aug 20,"S Andromedae, supernova in M31",,Christiania (Oslo),59.91,10.75,named,Aug 29,"C. H. G. Olsen, instrument maker"
+1885,Aug 20,"S Andromedae, supernova in M31",Americas,"McKinney, Texas",33.2,-96.62,named,Aug 30,H. S. Moore
+1885,Aug 20,"S Andromedae, supernova in M31",,York,53.96,-1.08,named,Sep 1,"Laurence Richardson, pupil"
+1885,Aug 20,"S Andromedae, supernova in M31",,"Winkel, Rhine",50.0,8.02,named,Sep 2,Baron von Spiessen
+1885,Aug 20,"S Andromedae, supernova in M31",Americas,Rio de Janeiro,-22.91,-43.17,named,Sep 10,"Luís Cruls, astronomer"
+1895,Jul 8,"Z Centauri, SN 1895B in the galaxy NGC 5253",Americas,"Lick Observatory, California",37.34,-121.64,named,Dec 22,W. W. Campbell and W. J. Hussey
+1607,Sep 21,Halley's comet,,Bologna,44.49,11.34,named,Oct 3,Giovanni Bartolini
+1577,Nov 1,Great comet of 1577,,Ribe,55.33,8.76,named,Nov 11,Ditlev Hansen Guldsmed
+1600,Aug 18,"P Cygni, Blaeu's new star",,Franeker,53.19,5.54,inferred,by 1606,Adriaan Metius
+1580,Feb 27,Stars with tails and a burning sword in Sweden,,Vadstena,58.45,14.89,named,Feb 27,the notebook of Johannes Bureus
+1580,Feb 27,Stars with tails and a burning sword in Sweden,,Linköping,58.41,15.62,named,Mar 12,the notebook of Johannes Bureus
+1624,Nov 7,A star that grew as large as the full Moon,,south of Stockholm,59.2,17.95,inferred,Nov 7,a gentleman on the road and people at Gladö
+1680,Dec 21,Two balls of fire and a bang over Danzig,,Danzig,54.35,18.65,named,Dec 21,the town's description of 1687

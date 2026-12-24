@@ -1,0 +1,1424 @@
+[
+ {
+  "year": 1489,
+  "when": "",
+  "title": "Comet painted as a worm, 10 House",
+  "rank": 1,
+  "image": "ca-1489-telleriano",
+  "w": 614,
+  "h": 709,
+  "box": [
+   [
+    0.19,
+    0.14,
+    0.61,
+    0.17
+   ]
+  ],
+  "who": "Mexican painters and scribes",
+  "work": "Codex Telleriano-Remensis, folio 39v",
+  "short": "Codex Telleriano-Remensis, about 1555",
+  "lang": "es",
+  "how": "Painted and annotated in central Mexico in the middle of the 16th century.",
+  "text": "==cometa==. Año de dies casas y de 1489 ==corrio vna cometa muy grande== que ellos llaman xihuitli.",
+  "en": "The picture shows a comet as a worm or caterpillar with a blue, yellow and dark red body. The notes in Spanish say: ==“Comet.== Year of ten houses and of 1489, ==a very large comet ran==, which they call xihuitli.”",
+  "print": "A photograph of the manuscript in the French national library in Paris (Mexicain 385). The link opens the same page in the printed copy of 1899.",
+  "url": "https://archive.org/details/codextellerianor00unse/page/n135",
+  "gap": 65,
+  "map": true
+ },
+ {
+  "year": 1527,
+  "when": "",
+  "title": "Fearsome comets before Huayna Capac's death",
+  "rank": 1,
+  "image": "ca-1527-garcilaso",
+  "w": 1000,
+  "h": 436,
+  "box": [
+   [
+    0.68,
+    0.325,
+    0.3,
+    0.163
+   ],
+   [
+    0.01,
+    0.488,
+    0.97,
+    0.163
+   ],
+   [
+    0.01,
+    0.65,
+    0.97,
+    0.163
+   ],
+   [
+    0.01,
+    0.813,
+    0.87,
+    0.163
+   ]
+  ],
+  "who": "Garcilaso de la Vega",
+  "work": "Royal Commentaries of the Incas, part 1, book 9, chapter 15",
+  "short": "Garcilaso de la Vega, 1609",
+  "lang": "es",
+  "how": "Garcilaso was born in Cuzco in 1539 as the son of an Inca noblewoman, and wrote down what his family had told him.",
+  "text": "Sin los pronosticos que de sus hechizerias auian sacado, y los Demonios les auian dicho, ==aparecieron en el ayre cometas temerosas, y entre ellas vna muy grande de color verde, muy espantosa==.",
+  "en": "Besides the prognostications obtained by the soothsayers, and spoken of by the demons, ==there appeared awful comets in the air, and among them a very large and fearful one, of a green colour==.",
+  "print": "From the first edition, printed in Lisbon in 1609 (folio 241).",
+  "url": "https://archive.org/details/primerapartedelo00vega_0/page/n504",
+  "gap": 80,
+  "by": "Clements Markham, First Part of the Royal Commentaries of the Yncas, vol. 2 (London, 1871), p. 461",
+  "by_url": "https://archive.org/details/firstpartroyalc01markgoog/page/n475"
+ },
+ {
+  "year": 1531,
+  "when": "Jul",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "ca-1531-telleriano",
+  "w": 484,
+  "h": 900,
+  "box": [
+   [
+    0.24,
+    0.33,
+    0.33,
+    0.28
+   ]
+  ],
+  "who": "Mexican painters and scribes",
+  "work": "Codex Telleriano-Remensis, folio 44r",
+  "short": "Codex Telleriano-Remensis, about 1555",
+  "lang": "es",
+  "how": "Painted and annotated in central Mexico in the middle of the 16th century.",
+  "text": "Este año de treze cañas y de 1531 vuo eclipse del sol.",
+  "en": "The picture shows, below the sign of the year 13 Reed (1531), ==curls of smoke rising from the starry sky==. Below them is the darkened Sun. The note in Spanish speaks only of the Sun: “This year of thirteen reeds and of 1531 there was an eclipse of the Sun.”",
+  "at": {
+   "place": "Mexico City",
+   "lat": 19.43,
+   "lon": -99.13,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Nahua"
+  },
+  "print": "A photograph of the manuscript in the French national library in Paris (Mexicain 385). The link opens the same page in the printed copy of 1899.",
+  "url": "https://archive.org/details/codextellerianor00unse/page/n144",
+  "gap": 25,
+  "map": true
+ },
+ {
+  "year": 1531,
+  "when": "Jul",
+  "title": "Halley's comet",
+  "rank": 2,
+  "image": "ca-1531-chimalpahin",
+  "w": 1000,
+  "h": 179,
+  "box": [
+   [
+    0.2,
+    0.04,
+    0.28,
+    0.25
+   ],
+   [
+    0.71,
+    0.04,
+    0.27,
+    0.25
+   ]
+  ],
+  "who": "Chimalpahin",
+  "work": "Seventh Relation",
+  "short": "Chimalpahin, about 1620",
+  "lang": "nah",
+  "how": "Written in Nahuatl in Mexico City in the early 17th century from older annals of Chalco.",
+  "text": "No yhcuac ==popocac ce citlalli==, onxihuitl ynin huel neltiliztli ypan in polihuico ynic popocaya.",
+  "en": "At that time also ==a star smoked==. It is quite true that two years passed before it stopped smoking.",
+  "at": {
+   "place": "Amecameca",
+   "lat": 19.13,
+   "lon": -98.77,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Nahua"
+  },
+  "print": "From the edition by Rémi Siméon, printed in Paris in 1889 (p. 225), with the Nahuatl on the left and a French translation on the right.",
+  "url": "https://archive.org/details/annalesdedoming00simgoog/page/n274",
+  "gap": 85,
+  "note": "In Nahuatl, a comet is a star that smokes. The two years may join this comet with those that followed it in 1532 and 1533."
+ },
+ {
+  "year": 1533,
+  "when": "",
+  "title": "Smoking star glossed as Venus",
+  "rank": 1,
+  "image": "ca-1533-telleriano",
+  "w": 232,
+  "h": 900,
+  "box": [
+   [
+    0.14,
+    0.18,
+    0.45,
+    0.145
+   ]
+  ],
+  "who": "Mexican painters and scribes",
+  "work": "Codex Telleriano-Remensis, folio 44v",
+  "short": "Codex Telleriano-Remensis, about 1555",
+  "lang": "es",
+  "how": "Painted and annotated in central Mexico in the middle of the 16th century.",
+  "text": "Año de dos casas y de 1533 tenblo vna ves la tierra y ==finjen que humeavan la estrella== que ellos llaman sitlal choloha, que es la que nosotros dezimos Venus, que es vna estrella con quien ellos tenian gran cuenta.",
+  "en": "The picture shows ==a star in a half circle of blue sky with smoke rising from it==, below the sign of the year 2 House (1533). The sign for an earthquake is below the star, and then a bishop. The note in Spanish says: “Year of two houses and of 1533, the earth shook once, and ==they claim that the star smoked== that they call sitlal choloha. It is the one that we call Venus, a star of which they took great account.”",
+  "print": "A photograph of the manuscript in the French national library in Paris (Mexicain 385). The link opens the same page in the printed copy of 1899.",
+  "url": "https://archive.org/details/codextellerianor00unse/page/n145",
+  "gap": 22,
+  "map": true
+ },
+ {
+  "year": 1533,
+  "when": "Jul 1",
+  "title": "Broom star at Wuche",
+  "rank": 2,
+  "image": "ca-1533-garcilaso",
+  "w": 1000,
+  "h": 544,
+  "box": [
+   [
+    0.47,
+    0.24,
+    0.51,
+    0.12
+   ],
+   [
+    0.04,
+    0.359,
+    0.94,
+    0.12
+   ],
+   [
+    0.04,
+    0.479,
+    0.94,
+    0.12
+   ]
+  ],
+  "who": "Garcilaso de la Vega",
+  "work": "General History of Peru, book 1, chapter 34",
+  "short": "Garcilaso de la Vega, 1617",
+  "lang": "es",
+  "how": "Written about 80 years later. Garcilaso names Cieza de León, who wrote in Peru about 1550, as a source for the story.",
+  "text": "A lo vltimo para su total desesperacion le dixeron, que entre otras señales, que el cielo mostraua, era ==vna gran cometa verdinegra, poco menos gruessa que el cuerpo de vn hombre, y mas larga que vna pica==; que de noche parescia: como la que vieron poco antes de la muerte de su padre Huanay Capac. Atahuallpa se escandalizò mucho de oyrlo.",
+  "en": "At last, to his complete despair, they told him [Atahualpa, held prisoner at Cajamarca] that among other signs that the sky showed there was ==a great greenish-black comet, a little less thick than a man’s body and longer than a pike==. It appeared at night, like the one that was seen shortly before the death of his father Huayna Capac. Atahualpa was greatly disturbed to hear it.",
+  "at": "Cajamarca",
+  "print": "From the first edition, printed in Córdoba in 1617.",
+  "url": "https://archive.org/details/historiagenerald00vega/page/n75",
+  "gap": 84
+ },
+ {
+  "year": 1534,
+  "when": "",
+  "title": "They say the star smoked",
+  "rank": 1,
+  "image": "ca-1534-telleriano",
+  "w": 297,
+  "h": 900,
+  "box": [
+   [
+    0.56,
+    0.14,
+    0.4,
+    0.19
+   ]
+  ],
+  "who": "Mexican painters and scribes",
+  "work": "Codex Telleriano-Remensis, folio 44v",
+  "short": "Codex Telleriano-Remensis, about 1555",
+  "lang": "es",
+  "how": "Painted and annotated in central Mexico in the middle of the 16th century.",
+  "text": "Año de tres conejos y de 1534 entro don Antoño de Mendoça por visorrei de la nueva España. ==Dezen que humeava la estrella.==",
+  "en": "The picture shows ==a star in a disk of blue sky with smoke rising from it==, to the right of the sign of the year 3 Rabbit (1534). The rider below is Pedro de Alvarado, and the seated man is the viceroy Antonio de Mendoza. The note in Spanish says: “Year of three rabbits and of 1534, don Antonio de Mendoza arrived as viceroy of New Spain. ==They say that the star smoked.==”",
+  "print": "A photograph of the manuscript in the French national library in Paris (Mexicain 385). The link opens the same page in the printed copy of 1899.",
+  "url": "https://archive.org/details/codextellerianor00unse/page/n145",
+  "gap": 21,
+  "map": true
+ },
+ {
+  "year": 1535,
+  "when": "",
+  "title": "Sky sign of 4 Reed, still smoking in 1537",
+  "rank": 1,
+  "image": "ca-1535-telleriano",
+  "w": 315,
+  "h": 900,
+  "box": [
+   [
+    0.36,
+    0.28,
+    0.38,
+    0.265
+   ]
+  ],
+  "who": "Mexican painters and scribes",
+  "work": "Codex Telleriano-Remensis, folio 45r",
+  "short": "Codex Telleriano-Remensis, about 1555",
+  "lang": "es",
+  "how": "Painted and annotated in central Mexico in the middle of the 16th century.",
+  "text": "En este año de quatro cañas y de 1535 ==humeava la estrella==.",
+  "en": "The picture shows ==a star in a disk of blue sky with smoke rising from it==, below the sign of the year 4 Reed (1535). The wrapped figure at the bottom marks the death of a ruler. The note in Spanish says: “In this year of four reeds and of 1535 ==the star smoked==.”",
+  "print": "A photograph of the manuscript in the French national library in Paris (Mexicain 385). The link opens the same page in the printed copy of 1899.",
+  "url": "https://archive.org/details/codextellerianor00unse/page/n146",
+  "gap": 20,
+  "map": true
+ },
+ {
+  "year": 1539,
+  "when": "Apr-May",
+  "title": "Comet of 8 Reed",
+  "rank": 1,
+  "image": "ca-1539-telleriano",
+  "w": 320,
+  "h": 900,
+  "box": [
+   [
+    0.2,
+    0.26,
+    0.42,
+    0.26
+   ]
+  ],
+  "who": "Mexican painters and scribes",
+  "work": "Codex Telleriano-Remensis, folio 45v",
+  "short": "Codex Telleriano-Remensis, about 1555",
+  "lang": "es",
+  "how": "Painted and annotated in central Mexico in the middle of the 16th century.",
+  "text": "Año de ocho cañas y de 1539 enpesaron a dar baras de alguaziles a los yndios de mexico. ==Humeo la estrella.==",
+  "en": "The picture shows ==a star in a disk of blue sky with smoke rising from it==, below the sign of the year 8 Reed (1539). The note in Spanish says: “Year of eight reeds and of 1539, they began to give the staffs of constables to the Indians of Mexico. ==The star smoked.==”",
+  "print": "A photograph of the manuscript in the French national library in Paris (Mexicain 385). The link opens the same page in the printed copy of 1899.",
+  "url": "https://archive.org/details/codextellerianor00unse/page/n147",
+  "gap": 16,
+  "map": true
+ },
+ {
+  "year": 1539,
+  "when": "Apr-May",
+  "title": "Comet of 8 Reed",
+  "rank": 2,
+  "image": "ca-1539-chimalpahin",
+  "w": 1000,
+  "h": 142,
+  "box": [
+   [
+    0.01,
+    0.66,
+    0.28,
+    0.28
+   ],
+   [
+    0.51,
+    0.66,
+    0.26,
+    0.28
+   ]
+  ],
+  "who": "Chimalpahin",
+  "work": "Seventh Relation",
+  "short": "Chimalpahin, about 1620",
+  "lang": "nah",
+  "how": "Written in Nahuatl in Mexico City in the early 17th century from older annals of Chalco.",
+  "text": "Auh ça no ypan inyn, iuh quimachiyotia Chalca huehuetque, ==yn popocac citlalli==.",
+  "en": "And also in this year, as the old people of Chalco noted, ==the star smoked==.",
+  "print": "From the edition by Rémi Siméon, printed in Paris in 1889 (p. 239), with the Nahuatl on the left and a French translation on the right.",
+  "url": "https://archive.org/details/annalesdedoming00simgoog/page/n288",
+  "gap": 80,
+  "note": "In Nahuatl, a comet is a star that smokes."
+ },
+ {
+  "year": 1543,
+  "when": "",
+  "title": "A great comet over New Spain before the plague",
+  "rank": 1,
+  "image": "ca-1543-grijalva",
+  "w": 1000,
+  "h": 792,
+  "box": [
+   [
+    0.09,
+    0.1,
+    0.89,
+    0.1
+   ],
+   [
+    0.09,
+    0.2,
+    0.89,
+    0.1
+   ],
+   [
+    0.09,
+    0.3,
+    0.65,
+    0.1
+   ],
+   [
+    0.3,
+    0.8,
+    0.68,
+    0.1
+   ],
+   [
+    0.08,
+    0.9,
+    0.72,
+    0.09
+   ]
+  ],
+  "who": "Juan de Grijalva",
+  "work": "Chronicle of the Order of Saint Augustine in New Spain, book 2, chapter 3",
+  "short": "Grijalva, 1624",
+  "lang": "es",
+  "how": "Written about 80 years later by the chronicler of the Augustinians in Mexico.",
+  "text": "El año de 43. fue la primera señal triste que se vido: y fue ==vn gran cometa, de extraordinaria grandeza y color, el qual se viò en toda la nueua España==: por que igualmente la amenaçaua toda; y este mismo año por diziembre se vido en Huexotzinco, quatro leguas de la Puebla, y diez y seis de Mexico ==otro, que tenia tres lenguas grandissimas de fuego==.",
+  "en": "In the year [15]43 the first sad sign was seen. It was ==a great comet of extraordinary size and color, which was seen in all of New Spain== [Mexico], because it threatened all of it equally. In December of the same year ==another, which had three very great tongues of fire==, was seen at Huejotzingo, four leagues from Puebla and sixteen from Mexico City.",
+  "at": "Americas",
+  "print": "From the first edition, printed in Mexico City in 1624.",
+  "url": "https://archive.org/details/croncadelaordend00grij/page/n145",
+  "gap": 80
+ },
+ {
+  "year": 1577,
+  "when": "Nov 1",
+  "title": "Great comet of 1577",
+  "rank": 1,
+  "image": "ca-1577-chimalpahin",
+  "w": 1000,
+  "h": 498,
+  "box": [
+   [
+    0.42,
+    0.1,
+    0.06,
+    0.085
+   ],
+   [
+    0.01,
+    0.185,
+    0.4,
+    0.085
+   ],
+   [
+    0.15,
+    0.6,
+    0.33,
+    0.085
+   ],
+   [
+    0.01,
+    0.685,
+    0.33,
+    0.085
+   ]
+  ],
+  "who": "Chimalpahin",
+  "work": "Seventh Relation",
+  "short": "Chimalpahin, about 1620",
+  "lang": "nah",
+  "how": "Written in Nahuatl in Mexico City in the early 17th century from older annals of Chalco.",
+  "text": "Yhuan no ypan in huellonez, yn ipan metztli noviembre, ==yn peuhqui citlalli ye popoca==, ynic popocaya huel iuhqui yn ochpantli moquetzaya; ynic cenca chicahuac opopocaya tlanextli, ytech moquetz tonatiuh ycallaquiyampa; ==huel temamauhti ynic popocaya ylhuicatitech== oc achi tlaca yn pehuaya. Auh ypan metztli de deziembre yn mocahuaco.",
+  "en": "Also in this year, in the month of November, ==a star began to smoke==. It smoked just like a broad road standing upright. Its light smoked very strongly, and it stood toward the place where the Sun sets. ==It was very frightening how it smoked in the sky.== It began when there was still some daylight. In the month of December it ended.",
+  "at": {
+   "place": "Amecameca",
+   "lat": 19.13,
+   "lon": -98.77,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Nahua"
+  },
+  "print": "From the edition by Rémi Siméon, printed in Paris in 1889 (p. 292), with the Nahuatl on the left and a French translation on the right.",
+  "url": "https://archive.org/details/annalesdedoming00simgoog/page/n341",
+  "gap": 40,
+  "note": "In Nahuatl, a comet is a star that smokes."
+ },
+ {
+  "year": 1577,
+  "when": "Nov 1",
+  "title": "Great comet of 1577",
+  "rank": 2,
+  "image": "ca-1577-acosta",
+  "w": 1000,
+  "h": 489,
+  "box": [
+   [
+    0.83,
+    0.1,
+    0.15,
+    0.1
+   ],
+   [
+    0.01,
+    0.2,
+    0.97,
+    0.1
+   ],
+   [
+    0.01,
+    0.3,
+    0.72,
+    0.1
+   ],
+   [
+    0.49,
+    0.7,
+    0.49,
+    0.1
+   ],
+   [
+    0.01,
+    0.8,
+    0.97,
+    0.1
+   ],
+   [
+    0.01,
+    0.9,
+    0.11,
+    0.1
+   ]
+  ],
+  "who": "José de Acosta",
+  "work": "Natural and Moral History of the Indies, book 3",
+  "short": "Acosta, 1590",
+  "lang": "en",
+  "how": "Acosta saw the comet himself in Peru.",
+  "text": "In the yeere of our Lord God one thousand five hundred seaventy and seaven ==appeered that wonderfull Comet (in forme like vnto a feather) from the horizon almost to the middest of heaven==, and continued from the first of November vntil the eight of December. I say from the first of November, for although in Spaine it was noted but the ninth of November (according to the testimony of Writers of that time), ==yet at Peru, where I was then, I remember well we did see it and observe it eight dayes before==; and all the time after.",
+  "at": "Peru",
+  "print": "The picture shows the English translation by Edward Grimston of 1604, as printed in London in 1880 (vol. 1, p. 122).",
+  "url": "https://archive.org/details/india.history.resource.85878/page/n179",
+  "gap": 10
+ },
+ {
+  "year": 1580,
+  "when": "Oct 1",
+  "title": "Broom star in the southeast",
+  "rank": 1,
+  "image": "ca-1580-chimalpahin",
+  "w": 1000,
+  "h": 312,
+  "box": [
+   [
+    0.3,
+    0.29,
+    0.18,
+    0.13
+   ],
+   [
+    0.01,
+    0.43,
+    0.27,
+    0.13
+   ],
+   [
+    0.23,
+    0.57,
+    0.25,
+    0.13
+   ],
+   [
+    0.01,
+    0.71,
+    0.2,
+    0.13
+   ]
+  ],
+  "who": "Chimalpahin",
+  "work": "Seventh Relation",
+  "short": "Chimalpahin, about 1620",
+  "lang": "nah",
+  "how": "Written in Nahuatl in Mexico City in the early 17th century from older annals of Chalco.",
+  "text": "Yhuan quihtohua no ypan in oc ceppa, domingotica, yn ipan yc 9 mani metztli octubre, ==yn onpeuh popocaya citlalli==, ça cenca nohuiyampa oyttoc, ==cenca huey yn ipocyo mochiuh==; ompa yn motlalli yn tonatiuh ycallaquiampa.",
+  "en": "They also say that once more in this year, on Sunday the 9th of the month of October, ==a star began to smoke==. It was seen everywhere, and ==its smoke became very great==. It took its place where the Sun sets.",
+  "at": {
+   "place": "Amecameca",
+   "lat": 19.13,
+   "lon": -98.77,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Nahua"
+  },
+  "print": "From the edition by Rémi Siméon, printed in Paris in 1889 (p. 299), with the Nahuatl on the left and a French translation on the right.",
+  "url": "https://archive.org/details/annalesdedoming00simgoog/page/n348",
+  "gap": 40,
+  "note": "In Nahuatl, a comet is a star that smokes."
+ },
+ {
+  "year": 1596,
+  "when": "Aug 5",
+  "title": "Broom star in the northwest",
+  "rank": 3,
+  "image": "ca-1596-colin",
+  "w": 1000,
+  "h": 73,
+  "box": [
+   [
+    0.5,
+    0.33,
+    0.49,
+    0.32
+   ],
+   [
+    0.01,
+    0.65,
+    0.06,
+    0.33
+   ]
+  ],
+  "who": "A passenger of the galleon San Felipe",
+  "work": "Letter about the voyage, quoted in Labor evangélica, vol. 2",
+  "short": "A passenger of the San Felipe, about 1597",
+  "lang": "es",
+  "how": "Written by someone who left the Philippines on the galleon on 12 July 1596.",
+  "text": "por aver perdido una colla muy grande de vendavales siempre se temió algun mal suceso, ==en especial por aver visto un cometa que lo confirmava==.",
+  "en": "because we had missed a very good spell of southwest winds, some misfortune was always feared, ==especially because a comet had been seen that confirmed it==.",
+  "at": "Manila",
+  "print": "From a note to the edition of Francisco Colín by Pablo Pastells, printed in Barcelona between 1900 and 1902 (vol. 2, p. 93).",
+  "url": "https://archive.org/details/laborevangelicam02coli/page/n100",
+  "gap": 1
+ },
+ {
+  "year": 1607,
+  "when": "Sep 21",
+  "title": "Halley's comet",
+  "rank": 2,
+  "image": "ca-1607-alegre",
+  "w": 1000,
+  "h": 324,
+  "box": [
+   [
+    0.54,
+    0.625,
+    0.44,
+    0.125
+   ],
+   [
+    0.05,
+    0.75,
+    0.93,
+    0.125
+   ],
+   [
+    0.05,
+    0.875,
+    0.71,
+    0.125
+   ]
+  ],
+  "who": "Diego Díaz de Pangua",
+  "work": "Letter to the rector of the Jesuit college of Mexico, quoted by Francisco Javier Alegre",
+  "short": "Díaz de Pangua, about 1607",
+  "lang": "es",
+  "how": "The writer was a missionary among the people whom he describes. The historian Alegre, who had the letter, copied its contents in the 18th century.",
+  "text": "Para que suba el humo derecho, cuatro de los ancianos mas venerables entre ellos con otros tantos abanicos ó especie de aventadores muy anchos, soplan á compáz por los cuatro lados de la hoguera: si sube derechamente el humo se cree ser acepto al cielo su sacrificio y haber apartado de su pueblo la calamidad que amenazaba, ==y celebran hasta el amanecer un baile con las colas de coyotes ó algun otro animal en las manos, á semejanza de la que tienen ordinariamente los cometas==.",
+  "en": "So that the smoke may rise straight, four of the most venerable old men among them, with as many fans, a kind of very wide bellows, blow in time on the four sides of the fire. If the smoke rises straight up, they believe that heaven has accepted their sacrifice, and that they have turned away from their people the calamity that threatened. ==Until dawn they hold a dance with the tails of coyotes or of some other animal in their hands, like the tail that comets usually have.==",
+  "at": "Parras",
+  "print": "From Alegre's history of the Jesuits in New Spain, printed in Mexico City in 1841 (vol. 1, p. 451).",
+  "url": "https://archive.org/details/historiadelacomp01aleg/page/n468",
+  "gap": 1,
+  "note": "The people of the Laguna region, near Parras in northern Mexico, held this rite when the comet was seen in the west for more than a month. They burned fish, mesquite and fruit."
+ },
+ {
+  "year": 1618,
+  "when": "Nov 16",
+  "title": "Great comet of 1618",
+  "rank": 3,
+  "image": "ca-1618b-manila",
+  "w": 1000,
+  "h": 343,
+  "box": [
+   [
+    0.83,
+    0,
+    0.15,
+    0.143
+   ],
+   [
+    0.01,
+    0.143,
+    0.97,
+    0.143
+   ],
+   [
+    0.01,
+    0.286,
+    0.97,
+    0.143
+   ],
+   [
+    0.01,
+    0.429,
+    0.25,
+    0.143
+   ]
+  ],
+  "who": "A Jesuit of Manila",
+  "work": "Report on events in the Philippines, 1618-1619",
+  "short": "A Jesuit of Manila, 1619",
+  "lang": "en",
+  "how": "Written in Manila within a year of the comet.",
+  "text": "On the twenty-fourth of November ==another tailed comet appeared, even more beautiful and resplendent than the first. At its head [al pie] was a burning star.== It appeared in the east. It had a declination of eight degrees, and it pointed southwestward to the sign of the Scorpion, which is the sign of Manila. These two comets lasted some three months.",
+  "at": "Manila",
+  "print": "The picture shows the English translation in Emma Helen Blair and James Alexander Robertson, The Philippine Islands, vol. 18, printed in Cleveland in 1904 (p. 227).",
+  "url": "https://archive.org/details/afk2830.0001.018.umich.edu/page/n230",
+  "gap": 1
+ },
+ {
+  "year": 1618,
+  "when": "Nov 16",
+  "title": "Great comet of 1618",
+  "rank": 4,
+  "image": "ca-1618b-cuzco",
+  "w": 1000,
+  "h": 308,
+  "box": [
+   [
+    0.02,
+    0.241,
+    0.96,
+    0.12
+   ],
+   [
+    0.02,
+    0.361,
+    0.7,
+    0.12
+   ],
+   [
+    0.15,
+    0.723,
+    0.83,
+    0.12
+   ],
+   [
+    0.02,
+    0.843,
+    0.75,
+    0.12
+   ]
+  ],
+  "who": "Diego de Mendoza",
+  "work": "Chronicle of the province of San Antonio de los Charcas, book 1, chapter 25, quoted in the Anales del Cuzco",
+  "short": "Diego de Mendoza, about 1663",
+  "lang": "es",
+  "how": "Mendoza was a Franciscan in Peru who wrote about 45 years later. The Anales del Cuzco copy his words.",
+  "text": "Aparecieron dos cometas; uno pequeño, en forma de una estrella encendida con un rayo de luz largo en la parte inferior; ==otro grande, en forma de una palma resplandeciente con una luciente estrella en la cabeza==. Se vieron ambos por la parte del septentrión, que es el camino por donde estas señales aparecen. El pequeño duró cosa de doce dias; ==el grande perseveró más de dos meses, desde las doce de la noche hasta las cuatro de la mañana==.",
+  "en": "Two comets appeared. One was small, in the form of a burning star with a long ray of light on its lower side. ==The other was large, in the form of a shining palm leaf with a bright star at its head.== Both were seen in the north, which is the way by which these signs appear. The small one lasted about twelve days. ==The large one stayed for more than two months, from midnight until four in the morning.==",
+  "at": "Charcas",
+  "print": "From the Anales del Cuzco, a chronicle of the city written in the middle of the 18th century and printed in Lima in 1901 (p. 33).",
+  "url": "https://archive.org/details/analesdelcuzco1600palm/page/n44",
+  "gap": 45
+ },
+ {
+  "year": 1664,
+  "when": "Nov 17",
+  "title": "Great comet of 1664",
+  "rank": 1,
+  "image": "ca-1664-jesuits",
+  "w": 1000,
+  "h": 242,
+  "box": [
+   [
+    0.02,
+    0.2,
+    0.96,
+    0.2
+   ]
+  ],
+  "who": "The Jesuits of Quebec",
+  "work": "Relation of 1664-1665, chapter 10",
+  "short": "Jesuit Relations, 1665",
+  "lang": "fr",
+  "how": "Written in Quebec in the same year by people who had seen the comet.",
+  "text": "Ce fut le 29. de Novembre de l’an 1664, que l’on ==commença à remarquer à Quebec, la premiere Comete==. Quelques-vns ont dit l’avoir veuë environ le 15. du mois; & d’autres asseurent qu’elle parut, mesme avant la Toussaint.",
+  "en": "On the 29th of November of the year 1664, ==the first Comet began to be seen at Quebec==. Some have said that they saw it about the 15th of the month, while others assert that it showed itself even before All Saints' day.",
+  "at": "Quebec",
+  "print": "From the edition by Reuben Gold Thwaites, printed in Cleveland in 1899 (vol. 50, p. 68), which copies the first printing of 1666.",
+  "url": "https://archive.org/details/jesuitrelationsa50jesuuoft/page/n73",
+  "gap": 1,
+  "by": "Reuben Gold Thwaites (editor), The Jesuit Relations and Allied Documents, vol. 50 (Cleveland, 1899), p. 69",
+  "by_url": "https://archive.org/details/jesuitrelationsa50jesuuoft/page/n74"
+ },
+ {
+  "year": 1665,
+  "when": "Mar 26",
+  "title": "Comet of 1665",
+  "rank": 1,
+  "image": "ca-1665-jesuits",
+  "w": 1000,
+  "h": 292,
+  "box": [
+   [
+    0.66,
+    0,
+    0.32,
+    0.167
+   ],
+   [
+    0.02,
+    0.167,
+    0.66,
+    0.167
+   ],
+   [
+    0.55,
+    0.5,
+    0.43,
+    0.167
+   ],
+   [
+    0.02,
+    0.667,
+    0.96,
+    0.167
+   ],
+   [
+    0.02,
+    0.833,
+    0.43,
+    0.167
+   ]
+  ],
+  "who": "The Jesuits of Quebec",
+  "work": "Relation of 1664-1665, chapter 10",
+  "short": "Jesuit Relations, 1665",
+  "lang": "fr",
+  "how": "Written in Quebec in the same year by people who had seen the comet.",
+  "text": "Nous nous en apperceusmes icy ==le vingt-neufiéme de Mars, Dimanche des Rameaux==: Mais le Ciel fut quasi toûjours couvert, jusqu’au quatriéme d’Avril, où nous remarquasmes que ==la Comete estoit entre l’Estoile de la teste de Cassiopée, & vne des plus lumineuses de son espaule==.",
+  "en": "We saw it here ==on the twenty-ninth of March, Palm Sunday==; but the Sky was clouded with little intermission until the fourth of April, when we noted that ==the Comet was between the Star in the head of Cassiopeia and one of the brightest in her shoulder==.",
+  "at": "Quebec",
+  "print": "From the edition by Reuben Gold Thwaites, printed in Cleveland in 1899 (vol. 50, p. 74), which copies the first printing of 1666.",
+  "url": "https://archive.org/details/jesuitrelationsa50jesuuoft/page/n79",
+  "gap": 1,
+  "by": "Reuben Gold Thwaites (editor), The Jesuit Relations and Allied Documents, vol. 50 (Cleveland, 1899), p. 75",
+  "by_url": "https://archive.org/details/jesuitrelationsa50jesuuoft/page/n80"
+ },
+ {
+  "year": 1668,
+  "when": "Mar 5",
+  "title": "Comet of 1668",
+  "rank": 2,
+  "image": "ca-1668-cuzco",
+  "w": 1000,
+  "h": 269,
+  "box": [
+   [
+    0.48,
+    0,
+    0.5,
+    0.139
+   ],
+   [
+    0.02,
+    0.139,
+    0.31,
+    0.139
+   ],
+   [
+    0.71,
+    0.278,
+    0.27,
+    0.139
+   ],
+   [
+    0.02,
+    0.417,
+    0.69,
+    0.139
+   ]
+  ],
+  "who": "A chronicler of Cuzco",
+  "work": "Anales del Cuzco",
+  "short": "Anales del Cuzco, about 1750",
+  "lang": "es",
+  "how": "Compiled in Cuzco in the middle of the 18th century from older notes.",
+  "text": "Domingo 2 de Marzo, ==se vió un cometa en la parte del occidente==, debajo de la equinocial, en la sexta casa del signo Tauro, sobre la boca de la Ballena. ==Tenía el cometa una lanza larga y angosta muy reluciente==, que llegaba desde el oriente hasta la mitad de lo que llaman Venus, de naturaleza, según dicen, de Saturno. Duró dieziocho dias. No se vió estrella ninguna sobre qué se formara.",
+  "en": "On Sunday, 2 March, ==a comet was seen in the west==, below the equator, in the sixth house of the sign of Taurus, above the mouth of the Whale [Cetus]. ==The comet had a long, narrow, very bright lance==, which reached from the east to the middle of what they call Venus, and it was, as they say, of the nature of Saturn. It lasted eighteen days. No star was seen on which it was formed.",
+  "at": "Cuzco",
+  "print": "From the Anales del Cuzco, a chronicle of the city written in the middle of the 18th century and printed in Lima in 1901 (p. 142).",
+  "url": "https://archive.org/details/analesdelcuzco1600palm/page/n153",
+  "gap": 80,
+  "note": "The author names a note by Fernando de Vera, a citizen of Cuzco, as the source. The Sunday was 4 March."
+ },
+ {
+  "year": 1680,
+  "when": "Nov",
+  "title": "Great comet of 1680 (Kirch)",
+  "rank": 1,
+  "image": "ca-1680-mather",
+  "w": 1000,
+  "h": 361,
+  "box": [
+   [
+    0.01,
+    0.143,
+    0.97,
+    0.143
+   ],
+   [
+    0.01,
+    0.286,
+    0.69,
+    0.143
+   ],
+   [
+    0.76,
+    0.571,
+    0.22,
+    0.143
+   ],
+   [
+    0.01,
+    0.714,
+    0.97,
+    0.143
+   ],
+   [
+    0.01,
+    0.857,
+    0.65,
+    0.143
+   ]
+  ],
+  "who": "Increase Mather",
+  "work": "Kometographia, or a Discourse Concerning Comets",
+  "short": "Increase Mather, 1683",
+  "lang": "en",
+  "how": "Written in Boston by an eyewitness, from the notes of John Foster, a printer in Boston who followed the comet.",
+  "text": "December 12. ==Its Blaze appeared very red and fiery, extending as far as the breast of the Swan.== Dec. 14. its head was first discerned, the Blaze passing to the North-ward of Cor Aquilæ. Dec. 16. ==its appearance was very terrible, the Blaze ascended above 60 Degrees almost to its Zenith==.",
+  "at": "Boston",
+  "print": "From the first edition, printed in Boston in 1683 (p. 123).",
+  "url": "https://archive.org/details/komtographiaordi00math/page/n142",
+  "gap": 3,
+  "note": "“Blaze” means the tail. The dates are in the old calendar, ten days behind ours. The Swan is Cygnus, and Cor Aquilae is Altair."
+ },
+ {
+  "year": 1680,
+  "when": "Nov",
+  "title": "Great comet of 1680 (Kirch)",
+  "rank": 2,
+  "image": "ca-1680-ratkay",
+  "w": 1000,
+  "h": 403,
+  "box": [
+   [
+    0.49,
+    0.165,
+    0.49,
+    0.13
+   ],
+   [
+    0.02,
+    0.31,
+    0.48,
+    0.13
+   ],
+   [
+    0.02,
+    0.7,
+    0.96,
+    0.13
+   ],
+   [
+    0.02,
+    0.83,
+    0.53,
+    0.13
+   ]
+  ],
+  "who": "Johannes Ratkay",
+  "work": "Letter from New Mexico, printed in Der Neue Welt-Bott, no. 29",
+  "short": "Ratkay, 1681",
+  "lang": "de",
+  "how": "Written by a Jesuit who saw the comet on his journey through Mexico.",
+  "text": "Ich hab auf meiner Reise nichts also merckwürdiges gesehen / als ==einen grossen Schweiff-Stern oder Cometen== / welcher gegen Ende des Novembris zum erstenmal um vier Uhr frühe in dem Aeher der Jungfrauen (in Spica Virginis) ==mit einem langen Schweiff / den er gegen Westen ausstreckte / erschienen ist==.",
+  "en": "On my journey I saw nothing so remarkable as ==a great tailed star, or comet==. It appeared for the first time toward the end of November at four in the morning, in the ear of grain of the Virgin (at Spica), ==with a long tail that it stretched out toward the west==.",
+  "at": "Sonora",
+  "print": "From the first printing, in the collection of Joseph Stöcklein of about 1726 (no. 29, p. 84).",
+  "url": "https://archive.org/details/allerhandsolehra00stck/page/n125",
+  "gap": 1
+ },
+ {
+  "year": 1682,
+  "when": "Aug",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "ca-1682-mather",
+  "w": 1000,
+  "h": 362,
+  "box": [
+   [
+    0.33,
+    0.143,
+    0.65,
+    0.143
+   ],
+   [
+    0.01,
+    0.286,
+    0.97,
+    0.143
+   ],
+   [
+    0.01,
+    0.429,
+    0.97,
+    0.143
+   ],
+   [
+    0.01,
+    0.571,
+    0.15,
+    0.143
+   ],
+   [
+    0.16,
+    0.714,
+    0.82,
+    0.143
+   ],
+   [
+    0.01,
+    0.857,
+    0.41,
+    0.143
+   ]
+  ],
+  "who": "Increase Mather",
+  "work": "Kometographia, or a Discourse Concerning Comets",
+  "short": "Increase Mather, 1683",
+  "lang": "en",
+  "how": "Written in Boston by an eyewitness within a year.",
+  "text": "For it is certain that there was one visible in August last. ==Some had a sight of it August 15. for my own part, I saw not until August 18. 3. h. A.M when it was in the foreclaw of Ursa major.== The stream about 10. Degrees in Longitude; ==the Star bigger then that which appeared about 2 years ago==.",
+  "at": "Boston",
+  "print": "From the first edition, printed in Boston in 1683 (p. 128).",
+  "url": "https://archive.org/details/komtographiaordi00math/page/n147",
+  "gap": 1,
+  "note": "The dates are in the old calendar, ten days behind ours: 25 and 28 August. The comet of “2 years ago” is the great comet of 1680."
+ },
+ {
+  "year": 1689,
+  "when": "Dec",
+  "title": "Comet of 1689",
+  "rank": 1,
+  "image": "ca-1689-bruce",
+  "w": 1000,
+  "h": 364,
+  "box": [
+   [
+    0.61,
+    0.5,
+    0.37,
+    0.125
+   ],
+   [
+    0.04,
+    0.625,
+    0.94,
+    0.125
+   ],
+   [
+    0.04,
+    0.75,
+    0.94,
+    0.125
+   ],
+   [
+    0.04,
+    0.875,
+    0.46,
+    0.125
+   ]
+  ],
+  "who": "James Bruce",
+  "work": "Travels to Discover the Source of the Nile, vol. 2",
+  "short": "James Bruce, 1790",
+  "lang": "en",
+  "how": "Written by a Scottish traveler who was in Ethiopia about 1770 and drew on the chronicles of its kings.",
+  "text": "But it was not so with Yasous, who, notwithstanding he was importuned, by learned men of all sorts, to put off his departure for some days, absolutely refused, answering always such requests by irony and derision: “Pho! Pho! says he, you are not in the right; ==we must give the comet fair play; use him well, or he will never appear again, and then idle people and old women will have nothing to amuse themselves with.==”",
+  "at": "Gondar",
+  "print": "From the first edition, printed in Edinburgh in 1790 (vol. 2, p. 441).",
+  "url": "https://archive.org/details/in.ernet.dli.2015.24925/page/n457",
+  "gap": 100,
+  "note": "The king Iyasu I was about to leave Gondar for war, and prophets had read the comet as a sign of his death."
+ },
+ {
+  "year": 1702,
+  "when": "Feb",
+  "title": "Comet 1702a",
+  "rank": 1,
+  "image": "ca-1702-cuzco",
+  "w": 1000,
+  "h": 159,
+  "box": [
+   [
+    0.27,
+    0.25,
+    0.71,
+    0.25
+   ],
+   [
+    0.01,
+    0.5,
+    0.76,
+    0.25
+   ]
+  ],
+  "who": "A chronicler of Cuzco",
+  "work": "Anales del Cuzco",
+  "short": "Anales del Cuzco, about 1750",
+  "lang": "es",
+  "how": "Compiled in Cuzco in the middle of the 18th century from older notes.",
+  "text": "Domingo 16 de Febrero, se vió á la parte occidental de esta ciudad ==un cometa de color blanco, en forma de penacho y de horrible longitud, en línea recta==, continuando su aparición por cinco dias, hasta el 21 de dicho mes.",
+  "en": "On Sunday, 16 February, there was seen in the west of this city ==a comet of white color, in the form of a plume and of terrible length, in a straight line==. It went on appearing for five days, until the 21st of that month.",
+  "at": "Cuzco",
+  "print": "From the Anales del Cuzco, a chronicle of the city written in the middle of the 18th century and printed in Lima in 1901 (p. 211).",
+  "url": "https://archive.org/details/analesdelcuzco1600palm/page/n222",
+  "gap": 45,
+  "note": "In 1702 the 16th of February was a Thursday; the Sunday was the 19th."
+ },
+ {
+  "year": 1744,
+  "when": "Feb",
+  "title": "De Chéseaux's comet of 1744",
+  "rank": 2,
+  "image": "ca-1744-cuzco",
+  "w": 1000,
+  "h": 268,
+  "box": [
+   [
+    0.56,
+    0,
+    0.42,
+    0.14
+   ],
+   [
+    0.01,
+    0.14,
+    0.1,
+    0.14
+   ],
+   [
+    0.17,
+    0.559,
+    0.81,
+    0.14
+   ],
+   [
+    0.01,
+    0.699,
+    0.79,
+    0.14
+   ]
+  ],
+  "who": "A chronicler of Cuzco",
+  "work": "Anales del Cuzco",
+  "short": "Anales del Cuzco, about 1750",
+  "lang": "es",
+  "how": "Compiled in Cuzco in the middle of the 18th century from older notes.",
+  "text": "Personas fidedignas aseguran haber visto ==un cometa á las tres de la mañana== hácia la parte meridional y camino del Collao, por más de quince días, y que es de color rojo. Sale á las tres de la mañana, y se quita á las cuatro y media por la parte austral; ==tiene en su nacimiento y horizonte una estrella, de donde sale como una columna grande y estrecha==, larga como cosa de dos picos.",
+  "en": "Trustworthy people affirm that they have seen ==a comet at three in the morning==, toward the south and the road to the Collao, for more than fifteen days, and that it is red in color. It rises at three in the morning and goes away at half past four in the south. ==Where it rises, on the horizon, it has a star, from which there comes something like a large, narrow column==, about as long as two pikes.",
+  "at": "Cuzco",
+  "print": "From the Anales del Cuzco, a chronicle of the city written in the middle of the 18th century and printed in Lima in 1901 (p. 331).",
+  "url": "https://archive.org/details/analesdelcuzco1600palm/page/n342",
+  "gap": 5
+ },
+ {
+  "year": 1769,
+  "when": "Sep",
+  "title": "Great comet of 1769 (Messier)",
+  "rank": 1,
+  "image": "ca-1769-banks",
+  "w": 1000,
+  "h": 402,
+  "box": [
+   [
+    0.45,
+    0.108,
+    0.53,
+    0.108
+   ],
+   [
+    0.02,
+    0.215,
+    0.24,
+    0.108
+   ],
+   [
+    0.17,
+    0.43,
+    0.81,
+    0.108
+   ],
+   [
+    0.02,
+    0.538,
+    0.96,
+    0.108
+   ],
+   [
+    0.02,
+    0.645,
+    0.96,
+    0.108
+   ],
+   [
+    0.02,
+    0.753,
+    0.66,
+    0.108
+   ]
+  ],
+  "who": "Joseph Banks",
+  "work": "Journal",
+  "short": "Joseph Banks, 1769",
+  "lang": "en",
+  "how": "Written on board the Endeavour by the naturalist of James Cook’s voyage, on the days themselves.",
+  "text": "29th. In the course of last night a phenomenon was seen in the heavens which ==Mr. Green says is either a comet or a nebula==; he does not know which; the seamen have observed it these three nights. 30th. ==Our comet is this morning acknowledged, and proves a very large one, but very faint. Tupia, as soon as he saw it, declared that the people of Bola-Bola would, upon the sight of it, kill the people of Ulhietea==, of whom as many as were able would fly into the mountains.",
+  "at": "At sea south of the Society Islands",
+  "print": "The picture shows the edition by Joseph Hooker, printed in London in 1896 (p. 180).",
+  "url": "https://archive.org/details/cu31924023252194/page/n243",
+  "gap": 0,
+  "note": "The days are in August 1769. Charles Green was the astronomer of the voyage, and Tupia was a navigator and priest from the Society Islands. Bola-Bola is Bora Bora and Ulhietea is Raiatea."
+ },
+ {
+  "year": 1769,
+  "when": "Sep",
+  "title": "Great comet of 1769 (Messier)",
+  "rank": 3,
+  "image": "ca-1769-bruce",
+  "w": 1000,
+  "h": 325,
+  "box": [
+   [
+    0.48,
+    0.135,
+    0.5,
+    0.13
+   ],
+   [
+    0.02,
+    0.27,
+    0.46,
+    0.13
+   ],
+   [
+    0.13,
+    0.82,
+    0.65,
+    0.13
+   ]
+  ],
+  "who": "James Bruce",
+  "work": "Travels to Discover the Source of the Nile, vol. 3",
+  "short": "James Bruce, 1790",
+  "lang": "en",
+  "how": "Bruce had seen the comet himself and gives the words that the governor of Massawa spoke to him in 1769.",
+  "text": "“==The first time it was visible it brought the small-pox==, which has killed above 1000 people in Masuah and Arkeeko. It is known you conversed with it every night at Loheia; it has now followed you again to finish the few that remain, and then you are to carry it into Abyssinia. ==What have you to do with the comet?==”",
+  "at": "Massawa",
+  "print": "From the first edition, printed in Edinburgh in 1790 (vol. 3, p. 25).",
+  "url": "https://archive.org/details/b33519031_0003/page/n44",
+  "gap": 1
+ },
+ {
+  "year": 1843,
+  "when": "Feb",
+  "title": "Great March comet of 1843",
+  "rank": 2,
+  "image": "ca-1843-eyre",
+  "w": 1000,
+  "h": 696,
+  "box": [
+   [
+    0.62,
+    0,
+    0.37,
+    0.083
+   ],
+   [
+    0.01,
+    0.083,
+    0.98,
+    0.083
+   ],
+   [
+    0.01,
+    0.167,
+    0.72,
+    0.083
+   ],
+   [
+    0.01,
+    0.583,
+    0.98,
+    0.083
+   ],
+   [
+    0.01,
+    0.667,
+    0.56,
+    0.083
+   ]
+  ],
+  "who": "Edward John Eyre",
+  "work": "Journals of Expeditions of Discovery into Central Australia, vol. 2",
+  "short": "Eyre, 1845",
+  "lang": "en",
+  "how": "Written by the official at Moorundie, on the Murray River in South Australia, to whom the man spoke.",
+  "text": "On the evening of the 2nd of March ==a large comet was visible to the westward, and became brighter and more distinct every succeeding night==. On the 5th I had a visit from the father of the little boy who was living with me, to demand his son; he had come down the river post haste for that purpose, as soon as he saw the comet, which he assured me was ==the harbinger of all kinds of calamities, and more especially to the white people==. It was to overthrow Adelaide, destroy all Europeans and their houses, and then taking a course up the Murray, and past the Rufus, do irreparable damage to whatever or whoever came in its way.",
+  "at": "Moorunde, South Australia",
+  "print": "From the first edition, printed in London in 1845 (vol. 2, p. 358).",
+  "url": "https://archive.org/details/journalsofexpedi02eyre/page/n377",
+  "gap": 0
+ },
+ {
+  "year": 1843,
+  "when": "Feb",
+  "title": "Great March comet of 1843",
+  "rank": 3,
+  "image": "ca-1843-curr",
+  "w": 1000,
+  "h": 174,
+  "box": [
+   [
+    0.36,
+    0.25,
+    0.61,
+    0.25
+   ],
+   [
+    0.02,
+    0.5,
+    0.95,
+    0.25
+   ],
+   [
+    0.02,
+    0.75,
+    0.8,
+    0.25
+   ]
+  ],
+  "who": "Edward Curr",
+  "work": "The Australian Race, vol. 1",
+  "short": "Curr, 1886",
+  "lang": "en",
+  "how": "Curr lived in Victoria in those years and wrote down his memory more than 40 years later.",
+  "text": "I remember hearing some Blacks at Kilmore explain, in 1842, that ==the tail of the grand comet visible at that time consisted of the spears which one of the tribes camped on the Goulburn was throwing at another==.",
+  "at": "Kilmore, Victoria",
+  "print": "From the first edition, printed in Melbourne in 1886 (vol. 1, p. 50).",
+  "url": "https://archive.org/details/australianracei01currgoog/page/n79",
+  "gap": 43,
+  "note": "Curr wrote 1842, but the great comet of those years was seen in March 1843."
+ },
+ {
+  "year": 1865,
+  "when": "Jan 17",
+  "title": "Great Southern comet of 1865",
+  "rank": 1,
+  "image": "ca-1865-meade",
+  "w": 1000,
+  "h": 676,
+  "box": [
+   [
+    0.605,
+    0.413,
+    0.385,
+    0.083
+   ],
+   [
+    0.02,
+    0.496,
+    0.97,
+    0.083
+   ],
+   [
+    0.02,
+    0.579,
+    0.97,
+    0.083
+   ],
+   [
+    0.02,
+    0.661,
+    0.97,
+    0.083
+   ],
+   [
+    0.02,
+    0.744,
+    0.265,
+    0.083
+   ]
+  ],
+  "who": "Herbert Meade",
+  "work": "A Ride through the Disturbed Districts of New Zealand",
+  "short": "Herbert Meade, January 1865",
+  "lang": "en",
+  "how": "Written by a British naval officer in his journal at Lake Taupo while the comet could be seen.",
+  "text": "[A comet which has been visible for several nights] past is the object of no little speculation amongst our Maori friends. From this part of the country it appears to hang directly over Taranaki, the hotbed of Kingism and rebellion, and its presence is interpreted by the Maories in very different modes, according to their own proclivities. Thus ==while the Kingites triumphantly point to the protecting finger of God indicating the new Zion of His chosen people, the Queenites retort that it is the avenging sword of the angel Gabriel== hanging over the devoted heads of the misguided men who have presumed to use His name in blasphemy of the Christian religion.",
+  "at": {
+   "place": "Lake Taupo",
+   "lat": -38.8,
+   "lon": 175.9,
+   "certainty": "named",
+   "date": "Jan",
+   "culture": "Māori"
+  },
+  "print": "The picture shows the book printed in London in 1870 (p. 105).",
+  "url": "https://archive.org/details/aridethroughdis00meadgoog/page/n130",
+  "gap": 5,
+  "note": "The words in brackets are on the page before. The Kingites were Māori who followed the Māori king, and the Queenites were Māori on the side of the British."
+ },
+ {
+  "year": 1886,
+  "when": "May",
+  "title": "Tiramaroa before the Tarawera eruption",
+  "rank": 1,
+  "image": "ca-1886-best",
+  "w": 1000,
+  "h": 126,
+  "box": [
+   [
+    0.06,
+    0,
+    0.93,
+    0.323
+   ],
+   [
+    0.01,
+    0.323,
+    0.56,
+    0.323
+   ],
+   [
+    0.01,
+    0.645,
+    0.57,
+    0.323
+   ]
+  ],
+  "who": "Elsdon Best",
+  "work": "Notes on Maori Mythology, Journal of the Polynesian Society 8",
+  "short": "Best, 1899",
+  "lang": "en",
+  "how": "Best lived among the Tuhoe people of New Zealand and wrote down what they told him, 13 years after the eruption.",
+  "text": "==A star known as the Whetu Puhihi derives its name from the fact of it having a tail of auahi (light ?).== This star has not been seen ==since the year of the Tarawera eruption==. It is probably Tirama-roa.",
+  "print": "From the first printing, 1899 (p. 108).",
+  "url": "https://archive.org/details/journal-of-the-polynesian-society_1899_8/page/n125",
+  "gap": 13,
+  "note": "Mount Tarawera erupted on 10 June 1886. Whetu puhihi means a star with rays or a tail."
+ }
+]

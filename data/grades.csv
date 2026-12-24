@@ -79,10 +79,10 @@ year,title,grade,reason
 9,Sky ablaze in many places,uncertain,A blazing sky and spears in Dio's portent list after the Varus disaster.
 50,Sky seemed on fire,uncertain,A sky on fire tied by Dio to Nero's adoption; date and detail vague.
 59,Bushy star at Tianchuan,uncertain,Ho thinks it may be the Chinese comet of 60; early Korean dates are insecure.
-66,Guest star in the east,uncertain,Only in a later commentary; the Halley match is not physical evidence for this entry.
+66,Guest star in the east,uncertain,"Only in a later commentary, with no place but the east; the match with Halley's comet is by calculation."
 66,Sword-like star and a comet for a year,uncertain,"Josephus's sign over Jerusalem before the revolt; a portent, though possibly Halley's comet."
 69,Comet under Vitellius,uncertain,"A comet in Cassius Dio's account of Vitellius, with no detail."
-85,Guest star entered Zigong,record,A dated Hou Hanshu guest star; the Korean entries copy it.
+85,Guest star entered Zigong,record,A dated Hou Hanshu record; the Korean entries copy it.
 117,Comet that threatened Armenia and Parthia,uncertain,A satirist's joke about a comet; Ramsey's date and Chinese match are inferred.
 186,The heavens ablaze before the deserters' war,uncertain,Historia Augusta portent list for Commodus; the source is unreliable and the year is queried.
 193,Three bright stars around the Sun by day,uncertain,"Dio saw the stars, but they may have been planets or a halo; nothing ties them to a sky object."
@@ -102,7 +102,6 @@ year,title,grade,reason
 375,Comets before the death of Valentinian,uncertain,Ammianus gives comets as an omen of Valentinian's death with no detail; the identification is uncertain.
 383,Bushy star in the northwest,record,A dated Goguryeo record; the European side is only a Pingré listing.
 402,Roman comet listed by Pingré,record,"Claudian, a contemporary poet, describes the comet's path past Cassiopeia and the Great Bear."
-416,Broom star from Tianjin to Taiwei,record,A dated Weishu comet with a described path; the rule flagged it only for the words Milky Way.
 417,Darkness by day in 417,uncertain,A bare chronicle note of darkness by day with no detail on its cause.
 418,Bushy star in the bowl of the Northern Dipper,record,The Chinese record is solid; the European side is only a Hasegawa/Pingré listing.
 423,White bushy star south of Dongbi,record,"A dated Songshu comet with length, motion and duration; the rule flagged it only for the words Milky Way."
@@ -126,7 +125,7 @@ year,title,grade,reason
 589,Comet in Arabia listed by Pingré,story,"A comet tied to the coming birth of Muhammad by a 16th-century compiler, with no early source."
 609,Meteors at the first revelation,story,Meteors at the Prophet's first revelation come from religious tradition; the date is a modern reconstruction.
 614,Comet at the Persian capture of Jerusalem,uncertain,Pingré's comet at the fall of Jerusalem rests on sources that date it anywhere from 614 to 617.
-668,A sign in the sky in winter,uncertain,Theophanes says only that a sign appeared in the sky; its nature is unknown.
+667,A sign in the sky in winter,uncertain,Theophanes says only that a sign appeared in the sky; its nature is unknown.
 675,A sign in the sky on a Sabbath,uncertain,Theophanes says only that a sign appeared on a Sabbath; it may be aurora or comet.
 675,Broom star south of Jiao and Kang,record,The Chinese record is solid; the European side is only a Pingré listing.
 687,Comet seen from England,uncertain,Taken from Chambers's list with no description or original source.
@@ -346,7 +345,7 @@ year,title,grade,reason
 1822,Comet Encke,confirmed,"A computed return of the periodic comet Encke, observed telescopically."
 1826,Biela's comet,confirmed,"A computed return of the periodic comet Biela, observed telescopically."
 1827,Comet Pons-Gambart,confirmed,"A periodic comet with a known orbit, observed telescopically."
-1829,Comet Encke,confirmed,"A computed return of the periodic comet Encke, observed telescopically."
+1828,Comet Encke,confirmed,"A computed return of the periodic comet Encke, observed telescopically."
 1838,Comet Encke,confirmed,"A computed return of the periodic comet Encke, observed telescopically."
 1842,Comet Encke,confirmed,"A computed return of the periodic comet Encke, observed telescopically."
 1843,Comet Faye,confirmed,"A periodic comet with a known orbit, observed telescopically."
@@ -373,42 +372,42 @@ year,title,grade,reason
 1892,Nova Aurigae 1892,confirmed,The star was followed by astronomers and is still identified today.
 1895,Comet Encke,confirmed,"A computed return of the periodic comet Encke, observed telescopically."
 1421,Stones fell from a fiery cloud at Novgorod,uncertain,"Stones fell with rain and hail; Vyssotsky reads it as a meteorite fall, but hail fits as well and no stone survives."
-14,Meteor fell on the Lelang camp,uncertain,"Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain."
-34,Red vapor in the east,uncertain,"Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain."
+14,Meteor fell on the Lelang camp,uncertain,Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain.
+34,Red vapor in the east,uncertain,Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain.
 46,Bushy star in the south for twenty days,uncertain,"Stephenson 2013 doubts it: no star group, no Chinese counterpart; he suspects the record was invented."
 79,Broom star in the east then north for twenty days,uncertain,"Stephenson 2013 doubts it: no star group, no Chinese counterpart; he suspects the record was invented."
-104,Stars fell like rain,uncertain,"Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain."
-120,Great star fell west of Wolseong with thunder,uncertain,"Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain."
+104,Stars fell like rain,uncertain,Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain.
+120,Great star fell west of Wolseong with thunder,uncertain,Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain.
 128,Long star across the sky,uncertain,"Stephenson 2013 doubts it: no star group, no Chinese counterpart; he suspects the record was invented."
 153,Broom star in the east then the north-east,uncertain,"Stephenson 2013 doubts it: no star group, no Chinese counterpart; he suspects the record was invented."
 154,Guest star invaded the moon,uncertain,"Stephenson 2013 doubts it: no star group, no Chinese counterpart."
 158,Bushy star at the Northern Dipper,uncertain,Stephenson 2013 doubts it: only star-group comet record without a Chinese counterpart.
 186,Bushy star in the northwest,uncertain,"Stephenson 2013 doubts it: no star group, no Chinese counterpart; he suspects the record was invented."
 200,Venus seen by day,uncertain,Stephenson 2013 doubts it: no Chinese parallel; Venus faint (mag -3.3).
-246,White vapor like a bolt of silk in the southeast,uncertain,"Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain."
+246,White vapor like a bolt of silk in the southeast,uncertain,Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain.
 260,Bushy star in the east,uncertain,"Stephenson 2013 doubts it: no star group, no Chinese counterpart; he suspects the record was invented."
 299,Guest star trespassed on the moon,uncertain,"Stephenson 2013 doubts it: no star group, no Chinese counterpart."
 315,Bushy star in the northeast,uncertain,"Stephenson 2013 doubts it: no star group, no Chinese counterpart; he suspects the record was invented."
-316,Thirty large stars flew west,uncertain,"Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain."
+316,Thirty large stars flew west,uncertain,Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain.
 321,Venus seen by day,uncertain,Stephenson 2013 doubts it: no Chinese parallel; Venus faint.
 333,A star fell before a palace fire,uncertain,Copies a Chinese record: Jinshu 7 star fall at Feixiang in same month.
-336,Great star flowed to the northwest,uncertain,"Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain."
+336,Great star flowed to the northwest,uncertain,Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain.
 395,Bushy star in the northwest for 20 days,uncertain,"Stephenson 2013 doubts it: no star group, no Chinese counterpart; he suspects the record was invented."
-398,Great star fell in the army camp,uncertain,"Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain."
+398,Great star fell in the army camp,uncertain,Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain.
 400,Bushy star in the east,uncertain,"Stephenson 2013 doubts it: no star group, no Chinese counterpart; he suspects the record was invented."
-405,White vapor like silk west of the palace,uncertain,"Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain."
+405,White vapor like silk west of the palace,uncertain,Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain.
 454,Bushy star 2 zhang long in the northwest,uncertain,"Stephenson 2013 doubts it: no star group, no Chinese counterpart; he suspects the record was invented."
-454,Stars fell like rain,uncertain,"Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain."
-467,Red sky and a great meteor,uncertain,"Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain."
+454,Stars fell like rain,uncertain,Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain.
+467,Red sky and a great meteor,uncertain,Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain.
 555,Venus seen by day,uncertain,Stephenson 2013 doubts it: no Chinese parallel; Venus brightness only partly fits.
 579,Long star across the sky,uncertain,"Stephenson 2013 doubts it: no star group, no Chinese counterpart; he suspects the record was invented."
-581,Stars fell like rain,uncertain,"Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain."
-586,Stars fell like rain,uncertain,"Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain."
-640,The sun had no light for three days,uncertain,"Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain."
-643,Many stars flew west,uncertain,"Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain."
+581,Stars fell like rain,uncertain,Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain.
+586,Stars fell like rain,uncertain,Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain.
+640,The sun had no light for three days,uncertain,Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain.
+643,Many stars flew west,uncertain,Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain.
 647,Broom star in the south as stars fell,uncertain,"Stephenson 2013 doubts it: no star group, no Chinese counterpart; he suspects the record was invented."
-647,Many stars flew north,uncertain,"Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain."
-661,Great star fell on the besiegers at Bukhansan,uncertain,"Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain."
+647,Many stars flew north,uncertain,Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain.
+661,Great star fell on the besiegers at Bukhansan,uncertain,Stephenson 2013 doubts it: no Chinese parallel; its origin is uncertain.
 672,Broom star seen seven times in the north,uncertain,"Stephenson 2014 doubts it: no star group, no Chinese counterpart; he suspects the record was invented."
 699,White vapor and a bushy star in the east,uncertain,"Stephenson 2014 doubts it: no star group, no Chinese counterpart."
 701,Broom star entered the moon,uncertain,"Stephenson 2014 doubts it: no star group, no Chinese counterpart; he suspects the record was invented."
@@ -420,12 +419,12 @@ year,title,grade,reason
 885,Venus seen by day,uncertain,Stephenson 2014 doubts it: Venus faint (mag -3.5); no Chinese parallel.
 908,Bushy star in the east,uncertain,"Stephenson 2014 doubts it: no star group, no Chinese counterpart; he suspects the record was invented."
 614,A star seen in daytime,uncertain,"McCarthy and Breen take it for the solar eclipse of 612 seen in Spain, reaching Ireland through Isidore; not an Irish sighting."
-1454,Comet in the west,uncertain,"Only the 16th-century Maius has it; the genuine Sphrantzes does not."
-1886,Tiramaroa before the Tarawera eruption,uncertain,"Remembered years later and tied to the eruption; which comet is meant is inferred from the date."
-1065,Guest star at Tianmiao,record,"The Chinese and Korean reports are six weeks apart and may be of different objects."
+1454,Comet in the west,uncertain,Only the 16th-century Maius has it; the genuine Sphrantzes does not.
+1886,Tiramaroa before the Tarawera eruption,uncertain,Remembered years later and tied to the eruption; which comet is meant is inferred from the date.
+1065,Guest star at Tianmiao,record,The Chinese and Korean reports are six weeks apart and may be of different objects.
 716,Comet with a lunar eclipse,uncertain,"Known only through Pingré, who doubts the comet."
 985,Comet reported at Rome,uncertain,"Platina reports it as hearsay, centuries later, and Pingré doubts it."
-995,Comet in August reported in France,uncertain,"Schove argues that the Anglo-Saxon Chronicle moved Halley's comet of 989 to this year."
+995,Comet in August reported in France,uncertain,Schove argues that the Anglo-Saxon Chronicle moved Halley's comet of 989 to this year.
 -655,Stones rained on the Alban Mount,story,Told six centuries later to explain a rite.
 -593,Ezekiel's vision of fire from the north,uncertain,A religious vision; reading it as an aurora is a modern proposal.
 1271,Shining object at Nichiren's execution ground,uncertain,"Known only from writings of the monk and his followers, whose authenticity is disputed."
@@ -487,15 +486,15 @@ year,title,grade,reason
 1805,Stones fell on the slaughterhouses of Constantinople,record,"Known from one Armenian book, and no stone is kept."
 1825,A shower of stones at Torrecillas del Campo,uncertain,"A newspaper report only, and hail would explain it as well."
 1835,A fireball set roofs alight at Belmont in the Ain,uncertain,"The fires are hearsay, and fallen meteorites are rarely hot enough."
-1852,A meteor crossed the Channel and burst off Dover,record,"A naval officer's report of the meteor; the stones found were pyrites."
-1863,Samuel Baker heard a blast from a clear sky at Tarrangolle,uncertain,"Only a noise; no light or stone was seen."
+1852,A meteor crossed the Channel and burst off Dover,record,A naval officer's report of the meteor; the stones found were pyrites.
+1863,Samuel Baker heard a blast from a clear sky at Tarrangolle,uncertain,Only a noise; no light or stone was seen.
 1863,A stone burst over İnlü near Trebizond,uncertain,"A second-hand report, and the stone is not known among meteorites today."
 1872,A meteor burst over the Sevenstones lightship,uncertain,"The cinders were washed away, and the account fits lightning at least as well."
 1873,A stone was rumored to have fallen in the market of Kumasi,uncertain,"Common rumor in wartime, which nobody checked."
-1612,Scheiner's star in Leo,uncertain,"One old report, and no old nova is found at the place."
+1612,Scheiner's fifth moon of Jupiter,uncertain,One observer's report; by calculation it was an ordinary star.
 1671,Cassini's new stars in Cassiopeia,uncertain,"A second-hand notice without positions, which Cassini's own papers do not support."
-1673,Richer's star in Puppis,uncertain,Two measurements by one observer; no old nova is found at the place.
-1678,"A star behind the Moon that nobody has seen since, V529 Orionis",uncertain,One observation by one observer; what he saw is not known.
+1673,Richer's star in Puppis: a slip in the notes,uncertain,By calculation two measurements of ordinary stars were mixed up in one entry.
+1678,"Hevelius's star behind the Moon, V529 Orionis",uncertain,One observation by one observer; by calculation it was probably an ordinary star.
 1680,Flamsteed's 3 Cassiopeiae,uncertain,"One night's measurement, which may join two ordinary stars."
 1860,"Baxendell's star near Arcturus, T Bootis",record,"A careful observer followed it on several nights, but no old nova is found at the place."
 1877,"Schwab's star beside d Bootis, AB Bootis",uncertain,"One observer, published 24 years later; no old nova is found at the place."
@@ -587,3 +586,29 @@ year,title,grade,reason
 1735,A star by day in Siam,uncertain,"A few words in an old diary, without a month."
 1870,A purple glow in the north of Morocco,uncertain,The text does not tell an aurora from a long twilight.
 1193,Red cloud parted by white vapor,record,"The light at Baghdad may be the same storm, but it could also have been a fire on the ground."
+1340,"A ""lucky star"" that an astronomer would not report",uncertain,The text does not say where the star stood; Venus and Jupiter fit the date.
+1526,A star like the Moon at Wenzhou for three days,uncertain,"One gazetteer, compiled later, without a tail or a motion."
+1576,A tailed star in Lent at Tokat,uncertain,"One witness, who may mean the great comet of 1577."
+1726,A tailed star in May,uncertain,"One line in a list of dates, without a day or a place."
+1643,Three unusual stars together for a month and a half,record,"The writer gives the day, and Jupiter and Saturn fit it; the third star is our reading."
+1697,A star like a broom at Fuzhou,uncertain,"One local gazetteer, without a second witness."
+1596,A star at noon that burst into three pieces,uncertain,"The day is not given, and the story joins two days."
+1580,Stars with tails and a burning sword in Sweden,uncertain,Copied into a notebook 45 years later; probably a halo and an aurora.
+1624,A star that grew as large as the full Moon,uncertain,"One report at second hand, with no exact day."
+1680,Two balls of fire and a bang over Danzig,record,"A dated report in the town's own description, printed seven years later."
+1592,Guest star in Tiancang,uncertain,The observatory itself withdrew the report in 1594 as a mistake.
+1410,Guest star,record,"The Korean note is dated and worded like a meteor; the comet that Pingré gives for Belgium is another event."
+-4,Bushy star at Hegu,record,A dated Chinese record; the Korean entry copies it.
+54,Bushy star at Zigong,record,A dated Chinese record; the Korean entry copies it.
+149,Bushy star at Tianshi,record,A dated Chinese record; the Korean entry copies it.
+182,Bushy star at Taiwei after a red vapor,record,A dated Chinese record; the Korean entry copies it.
+217,Bushy star in the northeast,record,A dated Chinese record; the Korean entry copies it.
+269,Bushy star in Ziwei,record,A dated Chinese record; the Korean entry copies it.
+300,Broom star west of Qianniu,record,A dated Chinese record; the Korean entry copies it.
+302,Broom star seen in daylight,record,A dated Chinese record; the Korean entry copies it.
+415,Broom star leaving Tianshi,record,A dated Chinese record; the Korean entry copies it.
+419,Bushy star at the western wall of Taiwei,record,A dated Chinese record; the Korean entry copies it.
+532,Stars fell like rain,record,A dated Chinese record; the Korean entry copies it.
+645,Meteor fell into Yanshou's camp,record,A dated Chinese record; the Korean entry copies it.
+1485,A star fell at Beijing with a noise like thunder,record,One Korean source reports what was seen at Beijing.
+1485,Daylight fireball over Beijing on New Year's Day,record,One Korean source reports what was seen at Beijing.

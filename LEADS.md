@@ -367,7 +367,6 @@ U Leonis 1855; V360 Herculis 1892; plate stars in Ophiuchus 1893 and Sagittarius
 - **Mayer's star beside Venus, 20 April 1777.** Dutch papers of 9 and 13 May 1777 say that Christian Mayer at Mannheim found a small new star and took it for a moon of Venus. Probably a field star; his printed account would give the position.
 - **Kengtung (Shan State), 1574:** the chronicle reports a "strange star" in the hot season of Chula Sakarat 936, which began just after the supernova of 1572 faded. The full translation is unread.
 - **Zhu Xi before the emperor, 3 January 1182:** signs in the sky that "have gone wrong", and a star that "has now withdrawn". Probably the supernova of 1181, but the star is not named.
-- **21 August 1096, Japan:** "a strange star appeared" (diary Chuyuki, by way of the Shiryo soran); the diary is unread.
 - **Siam, 1751-52:** a comet that nobody else reports.
 - **Baghdad, autumn 1077:** a round redness like half a circle, in a storm; China saw a dark green vapor in the north on 2 October.
 - **Iskandar Beg on the comets of 1618:** a sword-shaped light and then a fiery comet; the page of the translation is to be checked.
@@ -636,6 +635,31 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **Mexico, 1519:** Mendieta's comet "fixed in the air" for many days in the year the Spaniards came. No month.
 - **Yemen, 1199-1201:** a thick smoke from October 1199, and something like a black mountain that plunged from the sky.
 - **Stars missing from the Cape plates** (Thome 1899): 33 have not been compared with modern catalogs.
-- **The red object beside V529 Orionis** (Gaia DR3 3422837730867187456): one spectrum would show whether it is the nova of 1678.
 - **Persia 1572 (finding 167):** the printed edition of the Khulasat al-tawarikh, volume 1, and Iranian journals.
 - **Nahua annals still unread for 1572:** the Anales de Tecamachalco and the Anales de San Gregorio Acapulco.
+- **Constantinople, October 1571 to October 1572:** a cross of light over the dome of Hagia Sophia that rose when people climbed to it (Hakobyan 1, p. 172). Before the supernova; perhaps St. Elmo's fire.
+- **Trebizond, 1568:** three suns, and days later at midnight a great light with a cross and a very large bright star (Hakobyan 1, p. 274). Probably halos.
+- **Mediterranean, about 1347:** a white stone like ice, as big as a mortar, fell through a ship's deck in a storm (Hakobyan 2, p. 179). Probably hail.
+- **Summer 1770, Armenia:** a bright star "six cubits" long in the south for three nights (Hakobyan 2, p. 456). It may be Comet Lexell, which is not known for a tail.
+- **Ademar's two fighting stars, autumn 1023:** Venus and Mars were in and near Leo in the autumn of 1024, but in the wrong order at first.
+- **21 September 1433, China:** three stars of three colors that drew together into a half moon (Veritable Records). Another star was announced as felicitous that night.
+- **Denmark, 23 April 1555:** a comet that nobody else reports (Monumenta historiae Danicae, 2nd series).
+- **Armenian comet texts:** Vsekhsvyatskij & Tumanyan (1970-71) print 64 of them. It is unread, so some of our lines from Hakobyan may be in it.
+- **The orbit in `research/comet_1680.py`:** take the angles from a published table.
+- **17 March 1877, England:** a deep red star in Serpens, brighter than Arcturus, that flashed and went out after ten minutes (Nature 15, 451). Not a nova; perhaps a fire balloon.
+- **22 February 1607, Atlantic:** a "blazing star" seen from the ships bound for Jamestown on one night (Purchas 18, p. 404). A meteor or a comet.
+- **Comets of December 1599 and April 1601:** Krabbe says that David Fabricius spoke of them. Fabricius's diary should decide it.
+- **21 April 1681, Hoorn:** a comet seen again, "the same or another". The comet of 1680 was too faint by then.
+- **11-12 November 1765, Transylvania:** countless falling stars (Cserei's diary, in Réthly). Perhaps the Leonids; the diary is unread.
+- **"Chronicon Cavense" in the rows of 1062 and 1294:** Pingré probably means the genuine Annales Cavenses. The chronicle that Pratilli printed under that name in 1753 is a forgery, and its
+  comets of 809, 990 and 1043 must not be used.
+- **Late October 1607, Transylvania:** a third, much brighter comet for three weeks, which does not fit Halley's comet. Compare the Chinese report of 26 October.
+- **15 August 1839, Georgia:** the Sun was as red as the Moon and the air dark for half a day. Probably smoke or dust.
+- **Réthly's collection** has many auroras and halos that nobody has sorted yet.
+- **A test of all Korean guest stars against the planets**, with the chance rate: 868, 1163 and 1399 fit Saturn, 1073 fits Jupiter.
+- **126, the comet of Li He's memorial** (Hercules to Perseus in four days): a row of its own, once its month is settled (December 125 to March 126).
+- **T Coronae Borealis in 1217:** Burchard's direction, south and a little west, does not fit the star, which stood due west at dusk. Read Schaefer (2023) and Shipley (2025) again for it.
+- **Omen book of Joen Petri Klint** (Linköping, transcribed by Sofia Gustafsson, *Järtecken*, 2018): Swedish reports for 1572, 1577, 1580 and 1604.
+- **The abbot at Messina, 1572:** our row gives 6 November (old calendar), Baade (1945) puts Maurolycus on the 8th.
+- **Copenhagen, 5 March 1622:** three suns from 8 to 10 o'clock (Ole Worm's extracts, Danske Samlinger 2/3, p. 371). Mock suns; not a row.
+- **Left open by the check of 23 December 2026:** the Dutch ship from Bombay in the comet of 1689 (Valentijn 5) needs its source checked; the bushy star of Paekche under 639 is of early 640 and could be a row of its own; the excerpts of Michael the Syrian at 1106 and 1145 are not used in the text of those rows; the annals of Sainte-Colombe date the comet of 905 to 24 April in one place and mid-May in another; Daliang in 200 rests on Hasegawa alone for Korea.

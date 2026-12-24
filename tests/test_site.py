@@ -125,3 +125,14 @@ def test_excerpts_are_shown_as_the_rules_say():
     assert not {p.stem for p in images.glob("*.webp")} - {r.get("image") for r in rows()}, "images that no excerpt uses"
     assert not main(sorted({r["file"] for r in rows()})), "see the list above"
     assert [century(y) for y in (-134, -100, 1, 100, 101, 1572)] == ["bce2", "bce1", "ce1", "ce1", "ce2", "ce16"]
+
+
+def test_light_curves():
+    """data/lightcurves.json: each point is whole, belongs to its event and has a linked source; build() checks the places."""
+    from egs.lightcurves import check, day, rows
+    from egs.timeline import cite
+    assert (day(1582, 10, 15) - day(1582, 10, 4), day(2000, 1, 1)) == (1, 2451545)
+    for r in rows():
+        for p in r["points"]:
+            assert not check(p), (r["title"], p, check(p))
+            assert all(c["url"].startswith("https://") for c in cite(p.get("source", ""))), p

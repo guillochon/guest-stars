@@ -40,19 +40,20 @@ def sky(label, y, m, d, hour, lon, lat, names=("Venus", "Mars", "Jupiter", "Satu
             b, p[0], magnitude(b, J), elongation(b, J), "E" if (p[0] - s) % 360 < 180 else "W", alt, (az + 180) % 360))
 
 
-BK, IM = (100.49, 13.73), (93.94, 24.8)
-moon("Saturn and the Moon, Siam, 29 Nov 1774", swe.SATURN, 1774, 11, 29, *BK, 4, 7)
-moon("Venus and the Moon, Siam, 20 Feb 1811", swe.VENUS, 1811, 2, 20, *BK, 3, 6)
-moon("Saturn and the eclipsed Moon, Siam, 14 Dec 1796", swe.SATURN, 1796, 12, 14, *BK, 19, 23.5)
-moon("Saturn and the Moon, Manipur, 13 Jan 1740", swe.SATURN, 1740, 1, 13, *IM, 22, 24)
-for n, (y, m, d, g) in {"Manipur": (1740, 1, 13, IM), "Siam": (1796, 12, 14, BK)}.items():
-    t = swe.lun_eclipse_when(jd(y, m, d, 12, g[0]), FLAGS)[1]
-    print(n, "eclipse of the Moon, greatest:", swe.revjul(t[0] + g[0] / 360, 1), "magnitude %.2f" % swe.lun_eclipse_how(t[0], (g[0], g[1], 0), FLAGS)[1][0])
-sky("Siam, star in the ring of the Sun", 1831, 3, 17, 15.2, *BK)
-sky("Siam, day star", 1735, 12, 10, 8, *BK)
-for d in (6, 8, 10, 17):
-    sky("Transylvania, three stars", 1604, 10, d, 18.3, 25.6, 45.65)
-sky("Transylvania, two stars before the Moon", 1606, 1, 12, 18, 25.6, 45.65)
-sky("Paris, star at noon", 1569, 6, 15, 13, 2.35, 48.85)
-sky("Paris, new star after Easter", 1606, 3, 28, 19.5, 2.35, 48.85)
-sky("Moscow, star at noon", 1604, 6, 20, 12, 37.6, 55.75)
+if __name__ == "__main__":
+    BK, IM = (100.49, 13.73), (93.94, 24.8)
+    moon("Saturn and the Moon, Siam, 29 Nov 1774", swe.SATURN, 1774, 11, 29, *BK, 4, 7)
+    moon("Venus and the Moon, Siam, 20 Feb 1811", swe.VENUS, 1811, 2, 20, *BK, 3, 6)
+    moon("Saturn and the eclipsed Moon, Siam, 14 Dec 1796", swe.SATURN, 1796, 12, 14, *BK, 19, 23.5)
+    moon("Saturn and the Moon, Manipur, 13 Jan 1740", swe.SATURN, 1740, 1, 13, *IM, 22, 24)
+    for n, (y, m, d, g) in {"Manipur": (1740, 1, 13, IM), "Siam": (1796, 12, 14, BK)}.items():
+        t = swe.lun_eclipse_when(jd(y, m, d, 12, g[0]), FLAGS)[1]
+        print(n, "eclipse of the Moon, greatest:", swe.revjul(t[0] + g[0] / 360, 1), "magnitude %.2f" % swe.lun_eclipse_how(t[0], (g[0], g[1], 0), FLAGS)[1][0])
+    sky("Siam, star in the ring of the Sun", 1831, 3, 17, 15.2, *BK)
+    sky("Siam, day star", 1735, 12, 10, 8, *BK)
+    for d in (6, 8, 10, 17):
+        sky("Transylvania, three stars", 1604, 10, d, 18.3, 25.6, 45.65)
+    sky("Transylvania, two stars before the Moon", 1606, 1, 12, 18, 25.6, 45.65)
+    sky("Paris, star at noon", 1569, 6, 15, 13, 2.35, 48.85)
+    sky("Paris, new star after Easter", 1606, 3, 28, 19.5, 2.35, 48.85)
+    sky("Moscow, star at noon", 1604, 6, 20, 12, 37.6, 55.75)

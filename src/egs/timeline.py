@@ -11,7 +11,7 @@ import re
 import shutil
 from pathlib import Path
 
-from . import DATA, OUT, ROOT, excerpts
+from . import DATA, OUT, ROOT, excerpts, lightcurves
 from .grade import LANE, grade, overrides
 from .paragraphs import GROUPS, arrangements, paragraphs
 from .places import land, observers, packed, places
@@ -22,6 +22,9 @@ PAGE = r"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guest stars</title>
+<link rel="icon" type="image/png" sizes="48x48" href="favicon.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="claude:search" content="A timeline of comets, guest stars, fireballs and other sky events recorded from antiquity to 1900, with firm dates from 687 BCE, in the texts, catalogs and oral traditions of Asia, the Near East, India, Africa, Europe, the Americas and Oceania. Each event has an icon for its most likely type and appears in the lane of the culture that recorded it. Select an event to read the record and its source; filter the list by type.">
 <link rel="alternate" type="text/csv" href="guest-stars.csv" title="Every record as CSV, with a link for each source">
 <link rel="alternate" type="text/plain" href="llms.txt" title="A plain-text guide to this page and its data, for agents">
@@ -373,6 +376,40 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
 .requests li span { color: var(--muted); }
 .requests summary { cursor: pointer; }
 @media (max-width: 620px) { h1 { font-size: 38px; } h2 { font-size: 24px; } #detail { flex-direction: column; gap: 10px; padding: 16px; } #detail h3 { font-size: 24px; } body { font-size: 16px; } }
+/* The light curve of a supernova. Its points share the highlight of the excerpts and the map. */
+.lcurve { position: relative; }
+.lcurve svg { display: block; width: 100%; height: auto; border: 1px solid var(--rule); background: var(--paper); cursor: crosshair; touch-action: pan-y; }
+.lcurve svg:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
+.lcurve .axis { font-size: 12px; }
+.lcurve .ref { stroke: var(--rule); stroke-width: 1; stroke-dasharray: 1 4; stroke-linecap: round; }
+.lcurve .refname, .lcurve .striphead { fill: var(--muted); font-family: var(--display); font-style: italic; font-size: 13.5px; paint-order: stroke; stroke: var(--paper); stroke-width: 3px; }
+.lcurve .dim { fill: color-mix(in srgb, var(--muted) 11%, transparent); }
+.lcurve .edge { stroke: var(--rule); }
+.lcurve .guide { fill: none; stroke: var(--accent); stroke-linecap: round; stroke-linejoin: round; stroke-width: 2; opacity: .75; }
+.lcurve .glow { fill: none; stroke: var(--accent); stroke-linecap: round; stroke-linejoin: round; stroke-width: 11; opacity: .14; }
+.lcurve .pt { color: var(--c); }
+.lcurve .pt .shape { fill: currentColor; stroke: var(--paper); stroke-width: .8; }
+.lcurve .pt .err, .lcurve .pt .span { stroke: currentColor; fill: none; }
+.lcurve .pt .err { opacity: .45; }
+.lcurve .pt .span { stroke-width: 5; stroke-linecap: round; opacity: .55; }
+.lcurve .pt .span.loose { stroke-width: 1.6; stroke-dasharray: 2 4; opacity: .9; }
+.lcurve .pt.limit .shape { fill: var(--paper); stroke: currentColor; stroke-width: 1.5; }
+.lcurve .pt .halo { fill: none; stroke: none; }
+.lcurve .pt.on .shape { stroke: var(--link); stroke-width: 1.6; }
+.lcurve .pt.hot .halo { stroke: var(--link); stroke-width: 2; }
+.lcurve .pt.hot .span { opacity: 1; }
+.lcurve .pt.cur .halo { stroke: var(--link); stroke-width: 3.5; }
+.lcurve .tip { position: absolute; z-index: 3; pointer-events: none; width: max-content; max-width: 250px; padding: 7px 11px 8px; border: 1px solid var(--ink); background: var(--panel); font-size: 14px; line-height: 1.35; box-shadow: 0 6px 18px rgb(0 0 0 / .2); }
+.lcurve .tip b { display: block; font-weight: 400; font-family: var(--caps); font-size: 15px; letter-spacing: .04em; }
+.lcurve .tip i { color: var(--muted); }
+.lcurve details { margin-top: 6px; font-size: 14px; }
+.lcurve summary { cursor: pointer; color: var(--muted); }
+.lcurve .values { max-height: 260px; overflow: auto; border-top: 1px solid var(--rule); margin-top: 4px; }
+.lcurve table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.lcurve th, .lcurve td { padding: 3px 10px 3px 0; text-align: left; vertical-align: top; border-bottom: 1px dotted var(--rule); font-size: 14px; }
+#detail .lcurve td, #detail .lcurve th { font: 400 14px/1.35 var(--body); letter-spacing: 0; text-transform: none; white-space: normal; position: static; }
+#detail .lcurve td:first-child { min-width: 6.2em; }
+#detail .lcurve th { color: var(--muted); }
 .recs { border-top: 1px solid var(--rule); padding-top: 12px; }
 .recs h4 { margin: 0 0 8px; font-family: var(--display); font-style: italic; font-weight: 400; font-size: 23px; line-height: 1.2; }
 .recs h4 small { font-family: var(--body); font-style: normal; font-size: 14px; color: var(--muted); }
@@ -465,7 +502,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <div class="findrow"><label class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" id="search" placeholder="Search the register: a year, name, culture or source" aria-label="Search the register" autocomplete="off" spellcheck="false"></label><span id="found" class="found" aria-live="polite"></span><a class="dl" href="guest-stars.csv" download type="text/csv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10.5l5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Download CSV</a></div>
     <div class="filters" id="filters"></div>
     <div class="frame regframe"><div class="tablewrap" id="tablewrap"><table><thead><tr><th data-k="year" aria-sort="ascending"><button type="button">Year</button></th><th data-k="type" aria-sort="none"><button type="button" aria-label="Type">Type</button></th><th data-k="title" aria-sort="none"><button type="button">Event</button></th><th data-k="cultures" aria-sort="none"><button type="button">Recorded in</button></th><th data-k="source" aria-sort="none"><button type="button">Source</button></th></tr></thead><tbody class="pad" hidden><tr><td colspan="5"></td></tr></tbody><tbody id="rows"></tbody><tbody class="pad" hidden><tr><td colspan="5"></td></tr></tbody></table></div><div class="vbar" id="vbar" aria-hidden="true"><div class="thumb"></div></div></div>
-    <p class="note">We assigned each type from the wording of the record: we class an object with a tail or motion as a comet, and a fixed object without a tail as a nova candidate. Korean dates follow the traditional reign years of the Samguk sagi, and many of its early entries are copied from Chinese histories. The time axis stretches where records crowd together, so a span of fifty years takes more room in a busy century than in a quiet one. After 1700 the comets are those that Hasegawa lists as seen by eye, most of them found with telescopes.</p>
+    <p class="note">We assigned each type from the wording of the record: we class an object with a tail or motion as a comet, a guest star that stayed in one place as a nova candidate, and a bare “guest star” without more detail as uncertain. Korean dates follow the traditional reign years of the Samguk sagi, and many of its early entries are copied from Chinese histories. The time axis stretches where records crowd together, so a span of fifty years takes more room in a busy century than in a quiet one. After 1700 the comets are those that Hasegawa lists as seen by eye, most of them found with telescopes.</p>
   </section>
   <section style="display:flex;flex-direction:column;gap:12px">
     <h2>Records by century</h2>
@@ -548,7 +585,7 @@ const Y0 = -2500, Y1 = 1900, X0 = 30, STEP = 26, AT = [X0], SPOT = new Map();
     (byYear.get(y) || []).forEach(i => {
       const lanes = [...new Set(EVENTS[i].cultures.map(laneOf))].sort();
       const x = Math.max(x0, ...lanes.map(li => Math.min(...last[li]) + STEP));
-      SPOT.set(i, {x, rows: lanes.map(li => { const row = [1, 0, 2].find(r => x - last[li][r] >= STEP); last[li][row] = x; return [li, row]; })});
+      SPOT.set(i, {x, rows: lanes.map(li => { const row = [1, 0, 2].find(r => x - last[li][r] > STEP - .01); last[li][row] = x; return [li, row]; })});
       end = Math.max(end, x + 5.4);
     });
     AT.push(end);
@@ -814,8 +851,9 @@ function recBig(e, r) {
 // Stands in for the picture of a record that we cannot show: a written sheet, struck through.
 const NOSCAN = '<svg viewBox="0 0 64 58" role="img" aria-label="No picture"><path class="sheet" d="M15 4h26l9 9v41H15z"/><path d="M41 4v9h9M22 20h20M22 27h20M22 34h20M22 41h12"/><path d="M8 52L56 7" stroke-width="2.4"/></svg>';
 const atOf = r => r.at.join(",");
-// Outline the marker and the excerpts of one place, or of none.
+// Outline the marker, the excerpts and the points of the light curve of one place, or of none.
 function hotPlace(place) {
+  drawn?.curve?.querySelectorAll(".pt").forEach(p => p.classList.toggle("hot", !!place && p.dataset.at === place));
   drawn?.fig.querySelectorAll(".mark").forEach(m => m.classList.toggle("hot", !!place && m.dataset.at === place));
   detail.querySelectorAll(".recs [data-at]").forEach(x => x.classList.toggle("hot", !!place && x.dataset.at === place));
 }
@@ -826,6 +864,7 @@ function recSection(e, list) {
     const h = document.createElement("h4"); h.append("The record itself ");
     if (list.length > 1) { const c = document.createElement("small"); c.textContent = `${n + 1} of ${list.length} excerpts`; h.append(c); }
     const o = document.createElement("div"); o.className = "open" + (tall ? " tall" : ""); if (list.length === 1) o.dataset.at = atOf(r);
+    o.onpointerenter = () => hotPlace(atOf(r)); o.onpointerleave = () => hotPlace();
     let b;
     if (r.image) { b = document.createElement("button"); b.type = "button"; b.className = "shot"; b.title = "Enlarge"; b.append(recImg(r), ...recBoxes(r)); b.onclick = () => recBig(e, r); }
     else { b = document.createElement("div"); b.className = "held"; b.tabIndex = -1; b.textContent = r.held; const m = document.createElement("a"); m.href = "#requests"; m.textContent = "How to contribute"; b.append(" ", m, "."); }
@@ -847,7 +886,7 @@ function recSection(e, list) {
       const l = document.createElement("span"); l.textContent = q.short; x.append(p, l); x.onclick = () => draw(i, true); g.append(x);
       x.onpointerenter = x.onfocus = () => hotPlace(atOf(q)); x.onpointerleave = x.onblur = () => hotPlace(); });
     s.replaceChildren(h, o); if (list.length > 1) { h.after(g); if (focus) g.children[n].focus({preventScroll: true}); }
-    if (drawn) { drawn.on = atOf(r); drawn.w = 0; fitWorld(); }
+    if (drawn) { drawn.on = atOf(r); drawn.w = 0; fitWorld(); chosenPoints(); }
   };
   draw(0); return s;
 }
@@ -861,7 +900,7 @@ function select(i, fromChart) {
   detail.innerHTML = `${icon(e.type)}<div class="body"><div class="when">${yr(e.year)}${e.when ? ", " + e.when : ""} · ${e.computed ? e.kicker || ({supernova: "Supernova · dated from its remnant", nova: "Recurrent nova · projected from its eruptions"}[e.type] || "Periodic comet · computed from its orbit") : TYPES[e.type] + " · " + e.cultures.join(" and ")}</div><h3></h3><p></p><div class="src"></div></div>`;
   const maps = document.createElement("div"); maps.className = "maps"; maps.append(skyMap(e)); detail.prepend(maps);
   drawn = null;
-  if (!e.computed) { const w = worldMap(e); maps.append(w); drawn = {e, fig: w}; fitWorld(); }
+  if (!e.computed) { const w = worldMap(e); maps.append(w); drawn = {e, fig: w}; fitWorld(); if (e.lc) { drawn.curve = lightCurve(e); maps.append(drawn.curve); fitCurve(); } }
   if (e.x) recLoad(e.x).then(d => { const list = d[[e.year, e.when, e.title].join("|")]; if (list && maps.isConnected) { const s = recSection(e, list); maps.append(s); } });
   const hot = arcsOf[i] || new Set();
   chart.querySelectorAll(".arc, .arclabel").forEach(a => a.classList.toggle("hot", hot.has(+a.dataset.a)));
@@ -1066,8 +1105,113 @@ function fitWorld() {
   const open = drawn.fig.querySelector(".enlarge"), w = open.clientWidth;
   if (w && w !== drawn.w) { drawn.w = w; open.replaceChildren(drawWorld(drawn.e, WW / w * (w < 420 ? .82 : 1), drawn.on)); }
 }
-addEventListener("resize", fitWorld);
-document.fonts?.ready.then(() => { if (drawn) { drawn.w = 0; fitWorld(); } });
+addEventListener("resize", () => { fitWorld(); fitCurve(); });
+document.fonts?.ready.then(() => { if (drawn) { drawn.w = 0; fitWorld(); drawn.cw = 0; fitCurve(); } });
+
+// Light curve: magnitude against time, bright at the top. Time runs as its square root, so that the first weeks get
+// room; below the curve a strip shows sightings without a brightness. A star is an observer who has a marker on the
+// world map, a dot any other.
+const LC = {day: 0, end: 1, kind: 2, mag: 3, err: 4, limit: 5, who: 6, src: 7, at: 8, group: 9, label: 10};
+const REFS = [["Venus", -4.5], ["Jupiter", -2.7], ["Sirius", -1.5], ["Vega", 0], ["the Pole Star", 2], ["limit of the naked eye", 6], ["Neptune", 7.8], ["Pluto", 14]];
+const MONTH = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
+const starPath = (x, y, r) => { let d = ""; for (let k = 0; k < 16; k++) { const a = k * Math.PI / 8 - Math.PI / 2, q = k % 2 ? r * .42 : k % 4 ? r * .68 : r; d += (k ? "L" : "M") + (x + q * Math.cos(a)).toFixed(1) + "," + (y + q * Math.sin(a)).toFixed(1); } return d + "Z"; };
+const magText = p => p[LC.mag] === null ? "" : (p[LC.limit] ? "not seen, so fainter than magnitude " : "magnitude ") + String(p[LC.mag]).replace("-", "\u2212") + (p[LC.err] ? " \u00b1 " + p[LC.err] : "");
+const lcAt = p => p[LC.at] ? p[LC.at].join(",") : "";
+function drawCurve(e, W) {
+  const lc = e.lc, known = lc.pts.filter(p => p[LC.mag] !== null), rest = lc.pts.filter(p => p[LC.mag] === null);
+  const last = Math.max(...lc.pts.map(p => Math.max(p[LC.day], p[LC.end]))), L = known.length ? 34 : 14, R = 16, T = 12, PH = known.length ? Math.max(190, Math.min(270, W * .5)) : 0;
+  const warp = known.length > 3 ? Math.sqrt : v => v, x = d => L + 8 + (W - L - R - 8) * warp(d) / warp(last);
+  // Sightings without a brightness go to the first row of the strip that is free.
+  const ends = [], gap = known.length ? 13 : 20, rows = rest.map(p => { const a = x(p[LC.day]) - 8, b = x(Math.max(p[LC.day], p[LC.end])) + 8; let k = ends.findIndex(z => z < a); if (k < 0) k = ends.length; ends[k] = b; return k; });
+  const S0 = T + PH, SH = rest.length ? ends.length * gap + 26 : 0, H = S0 + SH + 24;
+  const s = el("svg", {viewBox: `0 0 ${W} ${H}`, tabindex: 0, role: "group", "aria-label": `${known.length ? "Light curve" : "Time that it was seen"}, ${lc.pts.length} points. The left and right arrow keys go through them.`});
+  let y = () => 0;
+  if (known.length) {
+    let top = Math.min(...known.map(p => p[LC.mag] - p[LC.err])), low = Math.max(...known.map(p => p[LC.mag] + p[LC.err])); const pad = Math.max(.35, (low - top) * .07); top -= pad; low += pad * 1.5;
+    y = m => T + PH * (m - top) / (low - top);
+    if (low > 6) s.append(el("rect", {class: "dim", x: L, y: Math.max(T, y(6)), width: W - L, height: S0 - Math.max(T, y(6))}));
+    const step = low - top > 9 ? 2 : low - top > 3 ? 1 : .5;
+    for (let m = Math.ceil(top / step) * step; m <= low - .1 * step; m += step) s.append(el("text", {class: "axis", x: L - 7, y: y(m) + 4, "text-anchor": "end"}, String(m).replace("-", "\u2212")));
+    const crowded = (m, name) => known.some(p => x(p[LC.day]) > W - 24 - name.length * 6 && y(p[LC.mag]) > y(m) - 24 && y(p[LC.mag]) < y(m) + 9);
+    REFS.filter(([, m]) => m > top && m < low).forEach(([name, m]) => { s.append(el("line", {class: "ref", x1: L, x2: W, y1: y(m), y2: y(m)}), el("text", crowded(m, name) ? {class: "refname", x: L + 8, y: y(m) - 4} : {class: "refname", x: W - 8, y: y(m) - 4, "text-anchor": "end"}, name)); });
+    s.append(el("line", {class: "edge", x1: L, x2: L, y1: 0, y2: S0}));
+    (lc.line || []).forEach(run => { const d = run.map(([t, m], k) => (k ? "L" : "M") + x(t).toFixed(1) + "," + y(m).toFixed(1)).join(""); s.append(el("path", {class: "glow", d}), el("path", {class: "guide", d})); });
+  }
+  if (rest.length && known.length) s.append(el("line", {class: "edge", x1: 0, x2: W, y1: S0, y2: S0}));
+  if (rest.length) s.append(el("text", {class: "striphead", x: 10, y: S0 + 16}, known.length ? "Seen, with no brightness given" : "Seen"));
+  // Months along the time axis, as many as there is room for; the first one and each January carry the year.
+  s.append(el("line", {class: "edge", x1: 0, x2: W, y1: H - 24, y2: H - 24}));
+  let free = -9, first = true;
+  lc.ticks.forEach(([d, m, yr]) => { const t = MONTH[m] + (first || m === 0 ? " " + yr : ""), w = t.length * 6.4; if (x(d) - w / 2 < free || x(d) + w / 2 > W - 2 || x(d) - w / 2 < 2) return;
+    s.append(el("line", {class: "edge", x1: x(d), x2: x(d), y1: H - 24, y2: H - 19}), el("text", {class: "axis", x: x(d), y: H - 7, "text-anchor": "middle"}, t)); free = x(d) + w / 2 + 9; first = false; });
+  // Dots first, so that the stars lie on top.
+  const spots = [], mags = known.map(p => p[LC.mag]), bright = Math.min(...mags), range = Math.max(...mags) - bright || 1;
+  lc.pts.map((p, i) => [p, i]).sort((a, b) => !!a[0][LC.at] - !!b[0][LC.at]).forEach(([p, i]) => {
+    const own = p[LC.at], g = el("g", {class: "pt" + (p[LC.limit] ? " limit" : ""), "data-i": i, "data-at": lcAt(p), style: `--c: var(--c-${p[LC.group]})`}), X = x(p[LC.day]);
+    let Y, r;
+    if (p[LC.mag] !== null) {
+      Y = y(p[LC.mag]); r = own ? 9.5 - 4.5 * (p[LC.mag] - bright) / range : 3.2;
+      if (p[LC.err]) g.append(el("line", {class: "err", x1: X, x2: X, y1: y(p[LC.mag] - p[LC.err]), y2: y(p[LC.mag] + p[LC.err])}));
+      g.append(p[LC.limit] ? el("path", {class: "shape", d: `M${X - 6},${Y - 4}H${X + 6}L${X},${Y + 7}Z`}) : own ? el("path", {class: "shape", d: starPath(X, Y, r)}) : el("circle", {class: "shape", cx: X, cy: Y, r}));
+    } else {
+      Y = S0 + 28 + rows[rest.indexOf(p)] * gap; r = 5.5;
+      if (p[LC.kind]) g.append(el("line", {class: "span" + (p[LC.kind] === 2 ? " loose" : ""), x1: X, x2: x(p[LC.end]), y1: Y, y2: Y}));
+      g.append(p[LC.kind] === 2 ? el("circle", {class: "shape", cx: (X + x(p[LC.end])) / 2, cy: Y, r: 3.4}) : el("path", {class: "shape", d: starPath(X, Y, r)}));
+    }
+    const mid = p[LC.kind] === 2 ? (X + x(p[LC.end])) / 2 : X;
+    g.append(el("circle", {class: "halo", cx: mid, cy: Y, r: r + 3.5})); s.append(g);
+    spots[i] = {x: mid, y: Y, a: Math.min(X, mid), b: p[LC.kind] ? x(p[LC.end]) : mid, g};
+  });
+  return Object.assign(s, {spots, size: [W, H]});
+}
+function lightCurve(e) {
+  const fig = document.createElement("figure"), lc = e.lc, plot = document.createElement("div"), tip = document.createElement("div"), cap = document.createElement("figcaption");
+  const known = lc.pts.some(p => p[LC.mag] !== null), stars = lc.pts.some(p => p[LC.at]), dots = lc.pts.some(p => !p[LC.at]);
+  fig.className = "skymap lcurve"; tip.className = "tip"; tip.hidden = true; tip.setAttribute("aria-live", "polite"); plot.className = "plot";
+  cap.textContent = (known ? "How bright it was. " : "How long it was seen. ") + lc.note + (stars && dots ? " Stars mark observers on the world map above, dots all others." : "")
+    + (lc.line ? " The line only guides the eye." : "") + (lc.pts.some(p => p[LC.limit]) ? " An open arrowhead means that it was looked for and not seen." : "") + (known && lc.pts.filter(p => p[LC.mag] !== null).length > 3 ? " The first weeks are drawn wider than the later months." : "")
+    + (stars ? " Point to a star to find its observer on the map and in the excerpts; select it to open the excerpt." : "");
+  let cur = -1;
+  const show = i => {
+    if (i === cur) return; cur = i;
+    const s = plot.firstChild; s.spots.forEach((q, k) => q.g.classList.toggle("cur", k === i));
+    if (i < 0) { tip.hidden = true; hotPlace(); return; }
+    const p = lc.pts[i], q = s.spots[i], b = document.createElement("b"), at = lcAt(p); hotPlace(at);
+    b.textContent = lc.who[p[LC.who]]; const src = p[LC.src] < 0 ? "" : lc.src[p[LC.src]][0], n = document.createElement("i"); n.textContent = src;
+    tip.replaceChildren(b, p[LC.label][0].toUpperCase() + p[LC.label].slice(1), ...(p[LC.mag] === null ? [] : [": " + magText(p)]), ...(src ? [document.createElement("br"), n] : []));
+    tip.hidden = false;
+    // Beside the point, on the side with more room, and inside the figure.
+    const k = s.clientWidth / s.size[0], X = q.x * k, w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(0, X > s.clientWidth / 2 ? X - w - 16 : Math.min(X + 16, s.clientWidth - w)) + "px"; tip.style.top = Math.max(0, Math.min(q.y * k - h / 2, s.clientHeight - h)) + "px";
+  };
+  const nearest = ev => { const s = plot.firstChild, b = s.getBoundingClientRect(), k = s.size[0] / b.width, X = (ev.clientX - b.left) * k, Y = (ev.clientY - b.top) * k;
+    let best = -1, d = 24; s.spots.forEach((q, i) => { const z = Math.hypot(X < q.a ? q.a - X : X > q.b ? X - q.b : 0, Y - q.y); if (z < d) { d = z; best = i; } }); return best; };
+  // Open the excerpt from the point's place; again for the next one from there.
+  const open = i => { const at = i < 0 ? "" : lcAt(lc.pts[i]); if (!at) return;
+    const own = [...detail.querySelectorAll(".recs .other")].filter(o => o.dataset.at === at), n = own.findIndex(o => o.getAttribute("aria-pressed") === "true");
+    if (own.length) { own[(n + 1) % own.length].onclick(); plot.firstChild.focus({preventScroll: true}); hotPlace(at); } };
+  plot.addEventListener("pointermove", ev => show(nearest(ev)));
+  plot.addEventListener("pointerdown", ev => show(nearest(ev)));
+  plot.addEventListener("pointerleave", ev => { if (ev.pointerType === "mouse") show(-1); });
+  plot.addEventListener("click", ev => open(nearest(ev)));
+  plot.addEventListener("focusout", () => show(-1));
+  plot.addEventListener("keydown", ev => { const step = {ArrowRight: 1, ArrowLeft: -1}[ev.key];
+    if (step) { ev.preventDefault(); show(Math.max(0, Math.min(lc.pts.length - 1, cur < 0 ? 0 : cur + step))); } else if (ev.key === "Enter") open(cur); else if (ev.key === "Escape") show(-1); });
+  const more = document.createElement("details"), sum = document.createElement("summary"), box = document.createElement("div"), table = document.createElement("table");
+  sum.textContent = `The ${lc.pts.length === 1 ? "observation" : lc.pts.length + " observations"} as a table`; box.className = "values";
+  table.innerHTML = "<thead><tr><th>Date</th><th>Observer</th><th>Brightness</th><th>Source</th></tr></thead>"; const body = table.createTBody();
+  lc.pts.forEach(p => { const r = body.insertRow(); [p[LC.label], lc.who[p[LC.who]], magText(p) || "not given"].forEach(t => { r.insertCell().textContent = t; });
+    const c = r.insertCell(); if (p[LC.src] < 0) c.textContent = "see below"; else { const [t, u] = lc.src[p[LC.src]], a = document.createElement("a"); a.href = u; a.target = "_blank"; a.rel = "noopener"; a.textContent = t; c.append(a); } });
+  box.append(table); more.append(sum, box); fig.append(plot, tip, cap, more);
+  fig.redraw = w => { cur = -1; tip.hidden = true; plot.replaceChildren(drawCurve(e, w)); };
+  return fig;
+}
+// The points of the chosen excerpt's place keep an outline, as its marker does.
+const chosenPoints = () => drawn?.curve?.querySelectorAll(".pt").forEach(p => p.classList.toggle("on", !!drawn.on && p.dataset.at === drawn.on));
+function fitCurve() {
+  const w = drawn?.curve?.querySelector(".plot").clientWidth;
+  if (w && w !== drawn.cw) { drawn.cw = w; drawn.curve.redraw(w); chosenPoints(); }
+}
 
 // A map across the whole window. Escape, the button or a click outside closes it.
 const bigmap = document.getElementById("bigmap");
@@ -1403,6 +1547,130 @@ WIKISOURCE = "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%9
 # Literature goes to the DOI where there is one, otherwise to its SciX record;
 # primary texts go to the edition the project searched.
 CITATIONS: list[tuple[str, str]] = [
+    (r"our calculation \(guest_stars_before_600\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/guest_stars_before_600.py"),
+    (r"our calculation \(halley_837_1145\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/halley_837_1145.py"),
+    (r"our calculation \(mercury_837\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/mercury_837.py"),
+    (r"our calculation \(visibility_600_1250\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/visibility_600_1250.py"),
+    (r"our calculation \(jupiter_1073\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/jupiter_1073.py"),
+    (r"our calculation \(azimuth_1203_1217\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/azimuth_1203_1217.py"),
+    (r"our calculation \(planets_1250_1600\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/planets_1250_1600.py"),
+    (r"our calculation \(flyby_1461\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/flyby_1461.py"),
+    (r"our calculation \(chi_ceti_1592\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/chi_ceti_1592.py"),
+    (r"our calculation \(scheiner_1612\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/scheiner_1612.py"),
+    (r"our calculation \(richer_1673\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/richer_1673.py"),
+    (r"our calculation \(hevelius_1678\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/hevelius_1678.py"),
+    (r"our calculation \(moon_1634\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/moon_1634.py"),
+    (r"Chin & Huang 1994", "https://doi.org/10.1038/371398a0"),
+    (r"Schaefer 1995 \(SN 185\)", "https://doi.org/10.1086/117650"),
+    (r"Zuozhuan, Zhao 10", "https://archive.org/details/chineseclassics52legg/page/n226"),
+    (r"Hou Hanshu 58", "https://zh.wikisource.org/wiki/後漢書/卷58"),
+    (r"Wenxian tongkao 286", "https://zh.wikisource.org/wiki/文獻通考_(四庫全書本)/卷286"),
+    (r"Seonjo sillok 27/8/2", "https://zh.wikisource.org/wiki/朝鮮王朝實錄/宣祖實錄/二十七年"),
+    (r"Scheiner, Accuratior disquisitio \(1612\)", "https://archive.org/details/agh6462.0005.001.umich.edu"),
+    (r"Richer, Observations \(1679\)", "https://archive.org/details/bub_gb_0kdu3lm1ZOQC"),
+    (r"Hevelius, Machina coelestis 2 \(1679\)", "https://archive.org/details/Machinacoelesti2Heve"),
+    (r"Himpel 1941", "https://ui.adsabs.harvard.edu/abs/1941AN....272...78H/abstract"),
+    (r"Chytraeus, Vom newen stern \(1577\)", "https://archive.org/details/den-kbd-all-130018156246-001/page/n11/mode/1up"),
+    (r"Misocacus, Prognosticum \(1574\)", "https://archive.org/details/dlibra.umcs.lublin.pl.ST201_26704/page/n15/mode/1up"),
+    (r"Wurstisen, Baszler Chronick \(1580\)", "https://archive.org/details/bub_gb_djC-vm7e84EC/page/n671/mode/1up"),
+    (r"Bielski, Kronika Polska \(1597\)", "https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR001816/page/n669/mode/1up"),
+    (r"Palau, Discurso astronómico \(1604\)", "https://archive.org/details/discvrsoastronom00pala/page/n18/mode/1up"),
+    (r"Capra, Consideratione astronomica \(1605\)", "https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR016894"),
+    (r"Gualterotti, Discorso \(1605\)", "https://archive.org/details/bub_gb_EtZz35SPsroC"),
+    (r"Piasecki, Chronica \(1649\)", "https://archive.org/details/bub_gb_A198upw4BkQC/page/n235/mode/1up"),
+    (r"Hartwig 1885a", "https://adsabs.harvard.edu/full/1885AN....112..355H"),
+    (r"Hartwig 1885b", "https://adsabs.harvard.edu/full/1885AN....113...21H"),
+    (r"Konkoly 1885", "https://adsabs.harvard.edu/full/1885AN....112..286K"),
+    (r"Wolf et al\. 1885", "https://adsabs.harvard.edu/full/1885AN....112..283V"),
+    (r"Olsen 1885", "https://adsabs.harvard.edu/full/1885AN....112..299K"),
+    (r"Barnard 1885", "https://adsabs.harvard.edu/full/1885SidM....4..240B"),
+    (r"Glyn Jones 1976", "https://adsabs.harvard.edu/full/1976JHA.....7...27J"),
+    (r"Cruls 1886", "https://adsabs.harvard.edu/full/1886IORP....1...18C"),
+    (r"Common 1885", "https://adsabs.harvard.edu/full/1885AReg...23..242W"),
+    (r"Metius, Institutiones astronomicae \(1606\)", "https://archive.org/details/bub_gb_xdz-tyswhqgC"),
+    (r"Bartolini, Discorso astrologico \(1608\)", "https://archive.org/details/bub_gb_jRz2Wj4IEfQC/page/n9/mode/1up"),
+    (r"Skautrup, Fra Ribe Amt 6.*", "https://tidsskrift.dk/fraribeamt/article/download/76762/110736/162262"),
+    (r"Lilly, Merlini Anglici ephemeris 1673", "https://archive.org/details/bim_early-english-books-1641-1700_merlini-anglici-ephemeri_almanacs-lilly-william_1673/page/n17/mode/1up"),
+    (r"Bureus, Anteckningar \(Samlaren 4\).*", "https://archive.org/details/Samlaren4"),
+    (r"Curicke, Der Stadt Dantzig.*", "https://archive.org/details/10805961bsb/page/n486/mode/1up"),
+    (r"Moller, Gründlicher Bericht \(1605\)", "https://books.google.com/books?id=L2FRAAAAcAAJ&pg=PP3"),
+    (r"Röslin, Gründlicher Bericht und Bedencken \(1605\)", "https://books.google.com/books?id=BBhnq9g5qZMC&pg=PP17"),
+    (r"Herold, Kurtze Beschreibung \(1605\)", "https://books.google.com/books?id=aXRgAAAAcAAJ&pg=PP6"),
+    (r"Busch, Von dem Cometen \(1572\)", "https://books.google.com/books?id=PFtRAAAAcAAJ&pg=PP5"),
+    (r"Busch, Die andere Beschreibung \(1573\)", "https://books.google.com/books?id=OuLqh-3vj80C&pg=PP30"),
+    (r"Ursinus, Prognosticatio \(1574\)", "https://books.google.com/books?id=-aJRAAAAcAAJ&pg=PP18"),
+    (r"Xu zizhi tongjian", "https://zh.wikisource.org/wiki/%E7%BA%8C%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"),
+    (r"Bielz, Naturbegebenheiten in Siebenbürgen \(1862-63\)(?:[, ].*)?", "https://archive.org/details/verhandlung1315186264sieb"),
+    (r"Réthly, Időjárási események to 1700.*", "https://real-eod.mtak.hu/20020/"),
+    (r"Réthly, Időjárási események 1701-1800.*", "https://real-eod.mtak.hu/20021/"),
+    (r"our calculation \(planets_1569_1822\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/planets_1569_1822.py"),
+    (r"Purchas, Hakluytus Posthumus 8(?:[, ].*)?", "https://archive.org/details/hakluytusposthum08purc"),
+    (r"Purchas, Hakluytus Posthumus 18(?:[, ].*)?", "https://archive.org/details/hakluytusposthum18purc"),
+    (r"Figueroa in Purchas, Hakluytus Posthumus 9(?:[, ].*)?", "https://archive.org/details/hakluytusposthum09purc"),
+    (r"Leupold, Chronik von Iglau \(1861\)(?:[, ].*)?", "https://archive.org/details/bub_gb_z6IDAAAAYAAJ"),
+    (r"Van den Broecke, Voyages \(Rouen 1725\)(?:[, ].*)?", "https://archive.org/details/recueildesvoyage00renn_16"),
+    (r"Fujian tongzhi, quoted in the Fuzhou fuzhi(?:[, ].*)?", "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%BB%BA%E9%80%9A%E5%BF%97"),
+    (r"Schnurrer, Chronik der Seuchen 2(?:[, ].*)?", "https://archive.org/details/chronikderseuche02schn"),
+    (r"Hind 1848(?:[, ].*)?", "https://doi.org/10.1002/asna.18480271510"),
+    (r"Petersen 1848(?:[, ].*)?", "https://ui.adsabs.harvard.edu/abs/1848MNRAS...8..156C/abstract"),
+    (r"Argelander 1849(?:[, ].*)?", "https://doi.org/10.1002/asna.18490282605"),
+    (r"Schmidt 1877(?:[, ].*)?", "https://doi.org/10.1002/asna.18770890304"),
+    (r"Baxendell 1867(?:[, ].*)?", "https://doi.org/10.1093/mnras/27.1.5"),
+    (r"Portland Daily Press, 22 May 1866.*", "http://www.loc.gov/resource/sn83016025/1866-05-22/ed-1/?sp=2"),
+    (r"Astronomische Nachrichten 129 \(1892\), cols\. 59-64(?:[, ].*)?", "https://scixplorer.org/abs/1892AN....129S..59C/abstract"),
+    (r"Knott 1892(?:[, ].*)?", "https://doi.org/10.1093/mnras/52.5.367"),
+    (r"Gore 1892(?:[, ].*)?", "https://scixplorer.org/abs/1892JBAA....2..278G/abstract"),
+    (r"Pittsburg Dispatch, 6 February 1892.*", "http://www.loc.gov/resource/sn84024546/1892-02-06/ed-1/?sp=1"),
+    (r"Weaver 1951(?:[, ].*)?", "https://doi.org/10.1086/145402"),
+    (r"Hevelius 1677(?:[, ].*)?", "https://archive.org/details/jstor-101766"),
+    (r"Krabbe, Cometa \(1605\)(?:[, ].*)?", "https://books.google.com/books?id=xRZYAAAAcAAJ&pg=PP11"),
+    (r"Kepler, Opera omnia 2 \(1859\)(?:[, ].*)?", "https://archive.org/details/joanniskeplerias02kepl"),
+    (r"de Thou, Histoire universelle 14 \(1734\)(?:[, ].*)?", "https://archive.org/details/histoireuniverse14thou"),
+    (r"de Thou, Histoire universelle 6 \(1734\)(?:[, ].*)?", "https://archive.org/details/histoireuniverse06thou"),
+    (r"Chronik der Stadt Schweinfurt \(1817\)(?:[, ].*)?", "https://archive.org/details/11755070bsb"),
+    (r"Nyenstädt, Livländische Chronik \(1839\)(?:[, ].*)?", "https://archive.org/details/monumentalivoni00bunggoog"),
+    (r"Haller & Müslin, Chronik(?:[, ].*)?", "https://archive.org/details/10453332bsb"),
+    (r"Bünting, Chronologia catholica \(1608\)(?:[, ].*)?", "https://archive.org/details/chronologia-catholica-omnium-h-buntingo"),
+    (r"Sauter 2018(?:[, ].*)?", "https://doi.org/10.26192/5f697128dccd2"),
+    (r"Manucci, Storia do Mogor 3(?:[, ].*)?", "https://archive.org/details/storiadomogororm03manuuoft"),
+    (r"Ananda Ranga Pillai, Private Diary 1(?:[, ].*)?", "https://archive.org/details/privatediaryofan01ananuoft"),
+    (r"Chronijk van Hoorn(?:[, ].*)?", "https://archive.org/details/gri_33125010718365"),
+    (r"Stephenson, Clark & Crawford 1977", "https://ui.adsabs.harvard.edu/abs/1977MNRAS.180..567S/abstract"),
+    (r"Hakobyan, Minor chronicles \(1951-56\)(?:[, ].*)?", "https://archive.org/details/HakobyanManrZham01a"),
+    (r"Dagh-register Batavia 1681(?:[, ].*)?", "https://archive.org/details/in.ernet.dli.2015.69796"),
+    (r"Dagh-register Batavia 1680(?:[, ].*)?", "https://archive.org/details/in.ernet.dli.2015.69797"),
+    (r"Leibbrandt, Precis of the Archives, Journal 1662-1670(?:[, ].*)?", "https://archive.org/details/precisofarchives00cape_6"),
+    (r"Leibbrandt, Precis of the Archives, Riebeeck's Journal(?:[, ].*)?", "https://archive.org/details/precisofarchives05capeiala"),
+    (r"Leibbrandt, Precis of the Archives, Letters despatched 1696-1708(?:[, ].*)?", "https://archive.org/details/precisofarchives03capeiala"),
+    (r"Foster, English Factories 1661-64(?:[, ].*)?", "https://archive.org/details/dli.csl.6587"),
+    (r"Annales Islandici \(1847\)(?:[, ].*)?", "https://archive.org/details/Islenzkirannalar000197461v0IsleReyk"),
+    (r"our calculation \(planets_1340_1625\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/planets_1340_1625.py"),
+    (r"our calculation \(comet_1680\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/comet_1680.py"),
+    (r"our calculation \(altitude_1006\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/altitude_1006.py"),
+    (r"Annales Beneventani \(MGH SS 3\)(?:[, ].*)?", "https://archive.org/details/gri_33125006186577"),
+    (r"Annales Mosomagenses \(MGH SS 3\)(?:[, ].*)?", "https://archive.org/details/gri_33125006186577"),
+    (r"Alpert of Metz \(MGH SS 4\)(?:[, ].*)?", "https://archive.org/details/gri_33125006186585"),
+    (r"Annales Laubienses \(MGH SS 4\)(?:[, ].*)?", "https://archive.org/details/gri_33125006186585"),
+    (r"John the Deacon of Venice \(MGH SS 7\)(?:[, ].*)?", "https://archive.org/details/gri_33125006186619"),
+    (r"Annales S\. Benigni Divionensis \(MGH SS 5\)(?:[, ].*)?", "https://archive.org/details/gri_33125006186593"),
+    (r"Annales Sangallenses maiores \(MGH SS 1\)(?:[, ].*)?", "https://archive.org/details/gri_33125006186502"),
+    (r"Chronik der Stadt Bunzlau \(1884\)(?:[, ].*)?", "https://archive.org/details/dbc.wroc.pl.017834"),
+    (r"Absalon Pederssøn, diary \(ed\. Nicolaysen 1860\)(?:[, ].*)?", "https://archive.org/details/libercapitulibe00pedegoog"),
+    (r"John of Worcester, Chronicle \(ed\. Weaver 1908\)(?:[, ].*)?", "https://archive.org/details/thechronicleofjohnofwoweaver"),
+    (r"Gervase of Canterbury, Works 1(?:[, ].*)?", "https://archive.org/details/thehistoricalworksofgerva1"),
+    (r"Yang Yu, Shanju xinhua 1(?:[, ].*)?", "https://zh.wikisource.org/wiki/%E5%B1%B1%E5%B1%85%E6%96%B0%E8%A9%B1/%E5%8D%B7%E4%B8%80"),
+    (r"Zheng Zhongkui, Er xin(?:[, ].*)?", "https://zh.wikisource.org/wiki/%E8%80%B3%E6%96%B0"),
+    (r"Zhejiang tongzhi 109(?:[, ].*)?", "https://zh.wikisource.org/wiki/%E6%B5%99%E6%B1%9F%E9%80%9A%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7109"),
+    (r"Xu Yingqiu, Yuzhitang tanhui(?:[, ].*)?", "https://zh.wikisource.org/wiki/%E7%8E%89%E8%8A%9D%E5%A0%82%E8%AB%87%E8%96%88_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)"),
+    (r"Tian Yiheng, Liuqing rizha(?:[, ].*)?", "https://zh.wikipedia.org/wiki/%E7%94%B0%E8%89%BA%E8%98%85"),
+    (r"Malati, Nayl al-amal 1(?:[, ].*)?", "https://github.com/OpenITI/0925AH/tree/master/data/0920IbnKhalilZaynDinMalati"),
+    (r"Ibn Hajar, Inba' al-ghumr(?:[, ].*)?", "https://github.com/OpenITI/0875AH/tree/master/data/0852IbnHajarCasqalani"),
+    (r"al-Khazraji, al-'Uqud al-lu'lu'iyya 2(?:[, ].*)?", "https://github.com/OpenITI/0825AH/tree/master/data/0812CaliKhazraji"),
+    (r"Meskhian chronicle \(tr\. Brosset 1830\)(?:[, ].*)?", "https://archive.org/details/chroniquegorgie00unkngoog"),
+    (r"Richard Cocks, Diary 2(?:[, ].*)?", "https://archive.org/details/diaryofrichardco02cock"),
+    (r"Valentijn, Oud en nieuw Oost-Indien 1(?:[, ].*)?", "https://archive.org/details/oudennieuwoostin01vale"),
+    (r"Valentijn, Oud en nieuw Oost-Indien 5(?:[, ].*)?", "https://archive.org/details/oudennieuwoostin05vale"),
+    (r"Go-Nijo Moromichi ki, 1096(?:[, ].*)?", "https://dl.ndl.go.jp/pid/3450552/1/205"),
     (r"Peçevi, Tarih 1(?:[, ].*)?", "https://archive.org/details/tarihipeevi01peuoft"),
     (r"Cheitharon Kumpapa(?:[, ].*)?", "https://archive.org/details/cheitharol-kumbaba"),
     (r"Makassar Annals(?:[, ].*)?", "https://library.oapen.org/handle/20.500.12657/38171"),
@@ -3642,6 +3910,18 @@ REF_URLS = {x["short"]: x["url"] for r in json.loads((DATA / "remnants.json").re
 
 
 # Compiled once: there are more patterns than re's own cache holds.
+CITATIONS += [  # light curves of the supernovae, 2026-12-23
+    (r"Schaefer 1996", "https://ui.adsabs.harvard.edu/abs/1996ApJ...459..438S/abstract"),
+    (r"Ruiz-Lapuente 2004", "https://ui.adsabs.harvard.edu/abs/2004ApJ...612..357R/abstract"),
+    (r"Clark & Stephenson 1977", "https://ui.adsabs.harvard.edu/abs/1977hisu.book.....C/abstract"),
+    (r"Winkler et al\. 2003", "https://arxiv.org/abs/astro-ph/0208415"),
+    (r"Schaefer 2023b", "https://arxiv.org/abs/2301.04807"),
+    (r"Campbell 1897", "https://ui.adsabs.harvard.edu/abs/1897ApJ.....5..233C/abstract"),
+    (r"Hussey 1896a", "https://ui.adsabs.harvard.edu/abs/1896AJ.....16...85H/abstract"),
+    (r"Hussey 1896b", "https://ui.adsabs.harvard.edu/abs/1896PASP....8..220H/abstract"),
+    (r"Hussey 1898", "https://ui.adsabs.harvard.edu/abs/1898AJ.....19...31H/abstract"),
+    (r"Cadonau & Leibundgut 1990", "https://ui.adsabs.harvard.edu/abs/1990A%26AS...82..145C/abstract"),
+]
 PATTERNS = [(re.compile(pat), tmpl) for pat, tmpl in CITATIONS]
 
 
@@ -3834,6 +4114,7 @@ def build() -> Path:
     dest = OUT / "timeline" / "index.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
     shown = excerpts.build(events, dest.parent)
+    measured = lightcurves.build(events, cite, region)
     page = (PAGE.replace("__DATA__", json.dumps(pack(events), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
             .replace("__SKY__", json.dumps({"stars": stars["stars"], "lines": stars["lines"]}, separators=(",", ":")))
             .replace("__ARCS__", json.dumps(arcs))
@@ -3850,7 +4131,7 @@ def build() -> Path:
     (dest.parent / "llms.txt").write_text(LLMS, encoding="utf-8", newline="\n")
     for f in (ROOT / "assets").glob("*"):
         shutil.copyfile(f, dest.parent / f.name)
-    print(shown, "excerpts")
+    print(shown, "excerpts,", measured, "points of light curves")
     print(f"{sum(not e.get('computed') for e in events)} events and "
           f"{sum(bool(e.get('computed')) for e in events)} computed markers -> {dest}")
     return dest

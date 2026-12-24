@@ -1,5 +1,736 @@
 [
  {
+  "year": -1046,
+  "when": "",
+  "title": "Broom star at King Wu's conquest of Shang",
+  "rank": 1,
+  "image": "cce-bce1046",
+  "w": 231,
+  "h": 900,
+  "box": [
+   [
+    0.357,
+    0.708,
+    0.288,
+    0.283
+   ],
+   [
+    0.036,
+    0.009,
+    0.288,
+    0.143
+   ]
+  ],
+  "who": "Scholars at the court of Liu An, Prince of Huainan",
+  "work": "Huainanzi, chapter 15",
+  "short": "Huainanzi, about 139 BCE",
+  "lang": "zh",
+  "how": "Written about 900 years later in a book of philosophy, which uses the story to make a point about war. It is a tradition and not a record.",
+  "text": "武王伐紂，東面而迎歲，至汜而水，至共頭而墜，==彗星出而授殷人其柄==。",
+  "en": "When King Wu marched against Zhou [the last king of Shang], he faced east and went toward the Year star [Jupiter]. When he came to the Si there was a flood, and when he came to Gongtou the mountain fell. ==A broom star came out and gave the men of Yin [Shang] its handle==.",
+  "note": "The small characters are later commentary.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06073458.cn/page/n59",
+  "gap": 907
+ },
+ {
+  "year": -632,
+  "when": "",
+  "title": "Broom star before the battle of Chengpu",
+  "rank": 1,
+  "image": "cce-bce632",
+  "w": 157,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.708,
+    0.423,
+    0.283
+   ],
+   [
+    0.054,
+    0.009,
+    0.423,
+    0.097
+   ]
+  ],
+  "who": "Wang Chong",
+  "work": "Lunheng, chapter 5",
+  "short": "Lunheng, about 80",
+  "lang": "zh",
+  "how": "Written about 700 years later in a book of essays on false beliefs, from a tradition that the author does not name.",
+  "text": "晉文公將與楚成王戰於城濮，==彗星出楚，楚操其柄==。以問咎犯，咎犯對曰：以彗鬬，倒之者勝。",
+  "en": "Duke Wên of Chin was going to try issues with King Ch‘êng of Ch‘u at Ch‘êng-p‘u, when ==a “broom star” proceeded from Ch‘u, which held its stick==. The matter was referred to Chiu Fan, who replied, “In fighting with brooms he who turns them round wins.”",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06073462.cn/page/n124",
+  "gap": 711,
+  "by": "Alfred Forke, Lun-hêng, part 2 (1911), page 169",
+  "by_url": "https://archive.org/details/lunheng02wang/page/n178"
+ },
+ {
+  "year": -613,
+  "when": "autumn",
+  "title": "Broom star entered the Northern Dipper",
+  "rank": 1,
+  "image": "cce-bce613",
+  "w": 152,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.149,
+    0.423,
+    0.33
+   ]
+  ],
+  "who": "Annalists of the state of Lu",
+  "work": "Chunqiu (Spring and Autumn Annals), with commentaries, chapter 19",
+  "short": "Chunqiu, 5th century BCE",
+  "lang": "zh",
+  "how": "Written year by year at the court of Lu; the text that we have was finished in the 5th century BCE.",
+  "text": "秋七月，==有星孛入于北斗==。",
+  "en": "In autumn, in the seventh month, ==there was a comet, which entered the Northern Bushel==.",
+  "note": "The Northern Bushel is the Big Dipper. The words that follow the character 注, and the small ones, are later commentary.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06050397.cn/page/n38",
+  "gap": 133,
+  "by": "James Legge, in The Chinese Classics, volume 5 (1872), page 266",
+  "by_url": "https://archive.org/details/chineseclassics51legg/page/n435"
+ },
+ {
+  "year": -613,
+  "when": "autumn",
+  "title": "Broom star entered the Northern Dipper",
+  "rank": 2,
+  "image": "cce-bce613-zuo",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.525,
+    0.317,
+    0.425,
+    0.33
+   ]
+  ],
+  "who": "Unknown author",
+  "work": "Zuozhuan, with commentaries, chapter 19",
+  "short": "Zuozhuan, about 350 BCE",
+  "lang": "zh",
+  "how": "Written about 260 years later, from older records and stories of the states.",
+  "text": "==有星孛入于北斗==。周內史叔服曰：不出七年，宋、齊、晉之君皆將死亂。",
+  "en": "==There was a bushy star that entered the Northern Dipper==. Shufu, the court scribe of Zhou, said: “Before seven years are out, the lords of Song, Qi and Jin will all die in disorder.”",
+  "note": "The words that follow the character 注, and the small ones, are later commentary.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06050397.cn/page/n46",
+  "gap": 263
+ },
+ {
+  "year": -525,
+  "when": "winter",
+  "title": "Sparkling star at Dachen",
+  "rank": 1,
+  "image": "cce-bce525-chunqiu",
+  "w": 147,
+  "h": 900,
+  "box": [
+   [
+    0.052,
+    0.056,
+    0.426,
+    0.283
+   ]
+  ],
+  "who": "Annalists of the state of Lu",
+  "work": "Chunqiu (Spring and Autumn Annals), with commentaries, chapter 48",
+  "short": "Chunqiu, 5th century BCE",
+  "lang": "zh",
+  "how": "Written year by year at the court of Lu; the text that we have was finished in the 5th century BCE.",
+  "text": "冬，==有星孛于大辰==。",
+  "en": "In winter, ==there was a comet in Ta-shin==.",
+  "note": "Ta-shin (Dachen) is the part of the sky with Antares, in Scorpius. The words that follow the character 注, and the small ones, are later commentary.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06050412.cn/page/n1",
+  "gap": 45,
+  "by": "James Legge, in The Chinese Classics, volume 5 (1872), page 667",
+  "by_url": "https://archive.org/details/chineseclassics52legg/page/n266"
+ },
+ {
+  "year": -525,
+  "when": "winter",
+  "title": "Sparkling star at Dachen",
+  "rank": 2,
+  "image": "cce-bce525-zuo",
+  "w": 249,
+  "h": 900,
+  "box": [
+   [
+    0.706,
+    0.615,
+    0.262,
+    0.376
+   ],
+   [
+    0.414,
+    0.056,
+    0.262,
+    0.05
+   ]
+  ],
+  "who": "Unknown author",
+  "work": "Zuozhuan, with commentaries, chapter 48",
+  "short": "Zuozhuan, about 350 BCE",
+  "lang": "zh",
+  "how": "Written about 180 years later, from older records and stories of the states.",
+  "text": "冬，==有星孛于大辰，西及漢==。申須曰：彗，所以除舊布新也。",
+  "en": "In winter ==there was a comet on the west of Ta-shin, which travelled [eastward] to the Milky way==. Shin Seu said, “This broom-star serves to take away what is old and arrange something new.",
+  "note": "Ta-shin (Dachen) is the part of the sky with Antares, in Scorpius. The words that follow the character 注, and the small ones, are later commentary. The entry runs over two pages; their lines stand side by side here.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06050412.cn/page/n27",
+  "gap": 175,
+  "by": "James Legge, in The Chinese Classics, volume 5 (1872), page 668",
+  "by_url": "https://archive.org/details/chineseclassics52legg/page/n267"
+ },
+ {
+  "year": -525,
+  "when": "winter",
+  "title": "Sparkling star at Dachen",
+  "rank": 3,
+  "image": "cce-bce525",
+  "w": 950,
+  "h": 696,
+  "box": [
+   [
+    0.225,
+    0.385,
+    0.08,
+    0.105
+   ],
+   [
+    0.13,
+    0.275,
+    0.09,
+    0.21
+   ],
+   [
+    0.045,
+    0.28,
+    0.085,
+    0.11
+   ]
+  ],
+  "who": "Sima Qian",
+  "work": "Table of the years of the twelve lords, in the Shiji, chapter 14",
+  "short": "Shiji, about 90 BCE",
+  "lang": "zh",
+  "how": "Written about 450 years later from older annals.",
+  "text": "十七，正月朔，日蝕。==彗星見辰==。",
+  "en": "[Duke Zhao of Lu, year] 17 [525 BCE]: on the first day of the 1st month the sun was eclipsed. ==A broom star was seen at Chen [in Scorpius]==.",
+  "note": "The page is a table: each row belongs to one state and each column to one year.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06054502.cn/page/n170",
+  "gap": 435
+ },
+ {
+  "year": -516,
+  "when": "",
+  "title": "Broom star in Qi",
+  "rank": 1,
+  "image": "cce-bce516-zuo",
+  "w": 448,
+  "h": 900,
+  "box": [
+   [
+    0.836,
+    0.94,
+    0.147,
+    0.05
+   ],
+   [
+    0.673,
+    0.056,
+    0.147,
+    0.143
+   ]
+  ],
+  "who": "Unknown author",
+  "work": "Zuozhuan, with commentaries, chapter 52",
+  "short": "Zuozhuan, about 350 BCE",
+  "lang": "zh",
+  "how": "Written about 170 years later, from older records and stories of the states.",
+  "text": "==齊有彗星==，齊侯使禳之。晏子曰：無益也，祇取誣焉。",
+  "en": "==There appeared a comet in Ts‘e==, and the marquis gave orders for a deprecatory sacrifice. Gan-tsze said to him, “It is of no use; you will only practise a delusion.",
+  "note": "Ts‘e is the state of Qi, and Gan-tsze is its minister Yan Ying (Yanzi). The words that follow the character 注, and the small ones, are later commentary.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06050414.cn/page/n32",
+  "gap": 166,
+  "by": "James Legge, in The Chinese Classics, volume 5 (1872), page 718",
+  "by_url": "https://archive.org/details/chineseclassics52legg/page/n317"
+ },
+ {
+  "year": -516,
+  "when": "",
+  "title": "Broom star in Qi",
+  "rank": 2,
+  "image": "cce-bce516",
+  "w": 1099,
+  "h": 554,
+  "box": [
+   [
+    0.605,
+    0.335,
+    0.08,
+    0.27
+   ],
+   [
+    0.525,
+    0.335,
+    0.08,
+    0.13
+   ]
+  ],
+  "who": "Sima Qian",
+  "work": "Table of the years of the twelve lords, in the Shiji, chapter 14",
+  "short": "Shiji, about 90 BCE",
+  "lang": "zh",
+  "how": "Written about 450 years later from older annals.",
+  "text": "三十二，==彗星見==。晏子曰：田氏有德於齊，可畏。",
+  "en": "[Duke Jing of Qi, year] 32 [516 BCE]: ==a broom star was seen==. Yanzi said: “The Tian family has shown kindness to Qi. That is to be feared.”",
+  "note": "The page is a table: each row belongs to one state and each column to one year.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06054502.cn/page/n174",
+  "gap": 426
+ },
+ {
+  "year": -500,
+  "when": "",
+  "title": "Broom star seen",
+  "rank": 1,
+  "image": "cce-bce500",
+  "w": 569,
+  "h": 627,
+  "box": [
+   [
+    0.08,
+    0.355,
+    0.285,
+    0.25
+   ]
+  ],
+  "who": "Sima Qian",
+  "work": "Table of the years of the twelve lords, in the Shiji, chapter 14",
+  "short": "Shiji, about 90 BCE",
+  "lang": "zh",
+  "how": "Written about 400 years later from the annals of the state of Qin.",
+  "text": "秦惠公元年，==彗星見==。",
+  "en": "The 1st year of Duke Hui of Qin [500 BCE]: ==a broom star was seen==.",
+  "note": "The page is a table: each row belongs to one state and each column to one year.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06054502.cn/page/n182",
+  "gap": 410
+ },
+ {
+  "year": -482,
+  "when": "",
+  "title": "Sparkling star in the east",
+  "rank": 1,
+  "image": "cce-bce482",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.242,
+    0.423,
+    0.283
+   ]
+  ],
+  "who": "Annalists of the state of Lu",
+  "work": "Chunqiu (Spring and Autumn Annals), with commentaries, chapter 59",
+  "short": "Chunqiu, 5th century BCE",
+  "lang": "zh",
+  "how": "Written year by year at the court of Lu; the text that we have was finished in the 5th century BCE.",
+  "text": "冬十有一月，==有星孛于東方==。",
+  "en": "In winter, in the eleventh month, ==a comet was seen in the east==.",
+  "note": "The words that follow the character 注, and the small ones, are later commentary.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06050418.cn/page/n19",
+  "gap": 5,
+  "by": "James Legge, in The Chinese Classics, volume 5 (1872), page 831",
+  "by_url": "https://archive.org/details/chineseclassics52legg/page/n430"
+ },
+ {
+  "year": -481,
+  "when": "",
+  "title": "Sparkling star",
+  "rank": 1,
+  "image": "cce-bce481",
+  "w": 152,
+  "h": 900,
+  "box": [
+   [
+    0.054,
+    0.056,
+    0.425,
+    0.143
+   ]
+  ],
+  "who": "Annalists of the state of Lu, in a continuation",
+  "work": "Chunqiu (Spring and Autumn Annals), in the text of the Zuozhuan, chapter 59",
+  "short": "Chunqiu, 5th century BCE",
+  "lang": "zh",
+  "how": "Written year by year at the court of Lu. The line stands in the continuation of the annals that only the Zuozhuan keeps.",
+  "text": "陳轅買出奔楚。==有星孛==。",
+  "en": "Yuen Mae of Ch‘in fled from that State to Ts‘oo. ==There was a comet==.",
+  "note": "The words that follow the character 注, and the small ones, are later commentary.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06050418.cn/page/n38",
+  "gap": 5,
+  "by": "James Legge, in The Chinese Classics, volume 5 (1872), page 838",
+  "by_url": "https://archive.org/details/chineseclassics52legg/page/n437"
+ },
+ {
+  "year": -470,
+  "when": "",
+  "title": "Broom star seen",
+  "rank": 1,
+  "image": "cce-bce470",
+  "w": 1100,
+  "h": 606,
+  "box": [
+   [
+    0.335,
+    0.51,
+    0.085,
+    0.42
+   ]
+  ],
+  "who": "Sima Qian",
+  "work": "Table of the years of the six kingdoms, in the Shiji, chapter 15",
+  "short": "Shiji, about 90 BCE",
+  "lang": "zh",
+  "how": "Written about 400 years later from the annals of the state of Qin.",
+  "text": "七，==彗星見==。",
+  "en": "[Duke Ligong of Qin, year] 7 [470 BCE]: ==a broom star was seen==.",
+  "note": "The page is a table: each row belongs to one state and each column to one year.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06054503.cn/page/n10",
+  "gap": 380
+ },
+ {
+  "year": -467,
+  "when": "",
+  "title": "Comet",
+  "rank": 1,
+  "image": "cce-bce467",
+  "w": 743,
+  "h": 690,
+  "box": [
+   [
+    0.455,
+    0.64,
+    0.14,
+    0.31
+   ],
+   [
+    0.33,
+    0.535,
+    0.12,
+    0.125
+   ]
+  ],
+  "who": "Sima Qian",
+  "work": "Table of the years of the six kingdoms, in the Shiji, chapter 15",
+  "short": "Shiji, about 90 BCE",
+  "lang": "zh",
+  "how": "Written about 400 years later from the annals of the state of Qin.",
+  "text": "十，庶長將兵拔魏城。==彗星見==。",
+  "en": "[Duke Ligong of Qin, year] 10 [467 BCE]: the shuzhang [a high officer] led troops and took the city of Wei. ==A broom star was seen==.",
+  "note": "The page is a table: each row belongs to one state and each column to one year. The last small characters are a later note on the word for “took”.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06054503.cn/page/n12",
+  "gap": 377
+ },
+ {
+  "year": -361,
+  "when": "",
+  "title": "Broom star in the west",
+  "rank": 1,
+  "image": "cce-bce361",
+  "w": 1100,
+  "h": 685,
+  "box": [
+   [
+    0.22,
+    0.505,
+    0.09,
+    0.43
+   ],
+   [
+    0.135,
+    0.505,
+    0.085,
+    0.28
+   ]
+  ],
+  "who": "Sima Qian",
+  "work": "Table of the years of the six kingdoms, in the Shiji, chapter 15",
+  "short": "Shiji, about 90 BCE",
+  "lang": "zh",
+  "how": "Written about 250 years later from the annals of the state of Qin.",
+  "text": "秦孝公元年，==彗星見西方==。",
+  "en": "The 1st year of Duke Xiao of Qin [361 BCE]: ==a broom star was seen in the west==.",
+  "note": "The page is a table: each row belongs to one state and each column to one year.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06054503.cn/page/n48",
+  "gap": 271
+ },
+ {
+  "year": -305,
+  "when": "",
+  "title": "Broom star",
+  "rank": 1,
+  "image": "cce-bce305",
+  "w": 149,
+  "h": 900,
+  "box": [
+   [
+    0.054,
+    0.335,
+    0.425,
+    0.143
+   ]
+  ],
+  "who": "Sima Qian",
+  "work": "Annals of Qin, in the Shiji, chapter 5",
+  "short": "Shiji, about 90 BCE",
+  "lang": "zh",
+  "how": "Written about 200 years later from the annals of the state of Qin.",
+  "text": "昭襄王元年，嚴君疾為相。甘茂出之魏。二年，==彗星見==。",
+  "en": "In the 1st year of King Zhaoxiang, Lord Yan, Ji, became chancellor. Gan Mao left and went to Wei. In the 2nd year [305 BCE] ==a broom star was seen==.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06054497.cn/page/n187",
+  "gap": 215
+ },
+ {
+  "year": -303,
+  "when": "",
+  "title": "Broom star",
+  "rank": 1,
+  "image": "cce-bce303",
+  "w": 149,
+  "h": 900,
+  "box": [
+   [
+    0.525,
+    0.894,
+    0.425,
+    0.097
+   ],
+   [
+    0.052,
+    0.009,
+    0.425,
+    0.05
+   ]
+  ],
+  "who": "Sima Qian",
+  "work": "Annals of Qin, in the Shiji, chapter 5",
+  "short": "Shiji, about 90 BCE",
+  "lang": "zh",
+  "how": "Written about 200 years later from the annals of the state of Qin.",
+  "text": "四年，取蒲坂。==彗星見==。五年，魏王來朝應亭。",
+  "en": "In the 4th year [of King Zhaoxiang, 303 BCE, Qin] took Puban. ==A broom star was seen==. In the 5th year the king of Wei came to pay court at Yingting.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06054497.cn/page/n187",
+  "gap": 213
+ },
+ {
+  "year": -296,
+  "when": "",
+  "title": "Broom star",
+  "rank": 1,
+  "image": "cce-bce296",
+  "w": 375,
+  "h": 900,
+  "box": [
+   [
+    0.022,
+    0.568,
+    0.176,
+    0.143
+   ]
+  ],
+  "who": "Sima Qian",
+  "work": "Annals of Qin, in the Shiji, chapter 5",
+  "short": "Shiji, about 90 BCE",
+  "lang": "zh",
+  "how": "Written about 200 years later from the annals of the state of Qin.",
+  "text": "十一年，齊、韓、魏、趙、宋、中山五國共攻秦，至鹽氏而還。秦與韓、魏河北及封陵以和。==彗星見==。",
+  "en": "In the 11th year [of King Zhaoxiang, 296 BCE] the five states of Qi, Han, Wei, Zhao, Song and Zhongshan together attacked Qin. They came as far as Yanshi and turned back. Qin gave Han and Wei the land north of the Yellow River and Fengling to make peace. ==A broom star was seen==.",
+  "note": "The record speaks of five states but names six.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06054497.cn/page/n189",
+  "gap": 206
+ },
+ {
+  "year": -240,
+  "when": "",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "cce-bce240",
+  "w": 178,
+  "h": 900,
+  "box": [
+   [
+    0.586,
+    0.102,
+    0.371,
+    0.655
+   ],
+   [
+    0.047,
+    0.009,
+    0.371,
+    0.423
+   ]
+  ],
+  "who": "Sima Qian",
+  "work": "Annals of the First Emperor, in the Shiji, chapter 6",
+  "short": "Shiji, about 90 BCE",
+  "lang": "zh",
+  "how": "Written about 150 years later from the annals of the state of Qin.",
+  "text": "七年，==彗星先出東方，見北方，五月見西方==。……==彗星復見西方十六日==。夏太后死。",
+  "en": "In the 7th year [of the king of Qin, the later First Emperor, 240 BCE], ==a broom star first came out in the east and was seen in the north. In the 5th month it was seen in the west==. … ==The broom star was seen again in the west for 16 days==. Queen Dowager Xia died.",
+  "note": "The lines between the two passages are left out here.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06054498.cn/page/n7",
+  "gap": 150
+ },
+ {
+  "year": -238,
+  "when": "",
+  "title": "Broom star",
+  "rank": 1,
+  "image": "cce-bce238",
+  "w": 243,
+  "h": 900,
+  "box": [
+   [
+    0.704,
+    0.102,
+    0.264,
+    0.283
+   ],
+   [
+    0.322,
+    0.335,
+    0.26,
+    0.656
+   ],
+   [
+    0.033,
+    0.009,
+    0.26,
+    0.097
+   ]
+  ],
+  "who": "Sima Qian",
+  "work": "Annals of the First Emperor, in the Shiji, chapter 6",
+  "short": "Shiji, about 90 BCE",
+  "lang": "zh",
+  "how": "Written about 150 years later from the annals of the state of Qin.",
+  "text": "九年，==彗星見，或竟天==。攻魏垣、蒲陽。……==彗星見西方，又見北方，從斗以南八十日==。",
+  "en": "In the 9th year [of the king of Qin, 238 BCE], ==a broom star was seen, and at times it stretched across the whole sky==. [Qin] attacked Yuan and Puyang in Wei. … ==The broom star was seen in the west and again in the north. From the Dipper it went south, for 80 days==.",
+  "note": "The two passages stand four pages apart in the copy.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06054498.cn/page/n10",
+  "gap": 148
+ },
+ {
+  "year": -234,
+  "when": "Jan-Feb",
+  "title": "Broom star in the east",
+  "rank": 1,
+  "image": "cce-bce234",
+  "w": 223,
+  "h": 900,
+  "box": [
+   [
+    0.036,
+    0.289,
+    0.289,
+    0.237
+   ]
+  ],
+  "who": "Sima Qian",
+  "work": "Annals of the First Emperor, in the Shiji, chapter 6",
+  "short": "Shiji, about 90 BCE",
+  "lang": "zh",
+  "how": "Written about 150 years later from the annals of the state of Qin.",
+  "text": "十三年，桓齮攻趙平陽，殺趙將扈輒，斬首十萬。王之河南。正月，==彗星見東方==。十月，桓齮攻趙。",
+  "en": "In the 13th year [of the king of Qin, 234 BCE], Huan Yi attacked Pingyang in Zhao, killed Hu Zhe, the general of Zhao, and cut off 100,000 heads. The king went to Henan. In the 1st month ==a broom star was seen in the east==. In the 10th month Huan Yi attacked Zhao.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06054498.cn/page/n18",
+  "gap": 144
+ },
+ {
+  "year": -214,
+  "when": "",
+  "title": "Bright star in the west",
+  "rank": 1,
+  "image": "cce-bce214",
+  "w": 174,
+  "h": 900,
+  "box": [
+   [
+    0.047,
+    0.009,
+    0.372,
+    0.237
+   ]
+  ],
+  "who": "Sima Qian",
+  "work": "Annals of the First Emperor, in the Shiji, chapter 6",
+  "short": "Shiji, about 90 BCE",
+  "lang": "zh",
+  "how": "Written about 100 years later from the annals of the state of Qin.",
+  "text": "三十三年，發諸嘗逋亡人、贅壻、賈人略取陸梁地。……==明星出西方==。",
+  "en": "In the 33rd year [of the First Emperor, 214 BCE], men who had once fled, sons-in-law living with their wives' families, and merchants were sent out to seize the land of Luliang. … ==A bright star came out in the west==.",
+  "note": "The small characters are a later commentary. It quotes Huangfu Mi, who says that a broom star was seen.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06054498.cn/page/n52",
+  "gap": 124
+ },
+ {
+  "year": -210,
+  "when": "Jun-Jul",
+  "title": "Comet in Scorpius; broom star at Dajiao",
+  "rank": 1,
+  "image": "cce-bce210",
+  "w": 225,
+  "h": 900,
+  "box": [
+   [
+    0.356,
+    0.382,
+    0.288,
+    0.469
+   ]
+  ],
+  "who": "Gautama Siddha, who quotes the Hongfan wuxing zhuan",
+  "work": "Kaiyuan zhanjing, chapter 90",
+  "short": "Kaiyuan zhanjing, about 720",
+  "lang": "zh",
+  "how": "Compiled about 930 years later. It quotes the Hongfan wuxing zhuan, a book on omens of the Han dynasty that is lost.",
+  "text": "按《洪範五行傳》曰：秦始皇帝三十七年五月，==彗星出於大角，其長七尺==，以東北入于女御。",
+  "en": "The Hongfan wuxing zhuan says: In the 37th year of the First Emperor of Qin, 5th month [June-July 210 BCE], ==a broom star came out at Dajiao [Arcturus]. It was seven chi long==. It went northeast and entered Nüyu [near the pole].",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06060553.cn/page/n49",
+  "gap": 929
+ },
+ {
   "year": -172,
   "when": "",
   "title": "Long star in the east",
@@ -119,6 +850,33 @@
   "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
   "url": "https://archive.org/details/06058711.cn/page/n103",
   "gap": 244
+ },
+ {
+  "year": -154,
+  "when": "",
+  "title": "Long star in the west",
+  "rank": 1,
+  "image": "cce-bce154",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.102,
+    0.428,
+    0.803,
+    0.237
+   ]
+  ],
+  "who": "Sima Qian",
+  "work": "Annals of Emperor Jing, in the Shiji, chapter 11",
+  "short": "Shiji, about 90 BCE",
+  "lang": "zh",
+  "how": "Written about 60 years later from the records of the Han court.",
+  "text": "三年正月乙巳，赦天下。==長星出西方==。天火燔雒陽東宮。",
+  "en": "In the 3rd year [of Emperor Jing], 1st month, day yisi [154 BCE], a pardon was given to all under heaven. ==A long star came out in the west==. Fire from heaven burned the eastern palace at Luoyang.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06054501.cn/page/n4",
+  "gap": 64
  },
  {
   "year": -148,
@@ -740,7 +1498,8 @@
   "en": "In the 5th year [of Chuyuan], 4th month [44 BCE], ==a broom star came out in the northwest. It was reddish yellow and about eight chi long==. Some days later it was more than one zhang long and pointed northeast. It was in the division of Shen [in Orion].",
   "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
   "url": "https://archive.org/details/06060803.cn/page/n86",
-  "gap": 153
+  "gap": 153,
+  "at": "Chang'an"
  },
  {
   "year": -32,
@@ -802,6 +1561,40 @@
   "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
   "url": "https://archive.org/details/06079782.cn/page/n136",
   "gap": 101
+ },
+ {
+  "year": -10,
+  "when": "",
+  "title": "Bushy star at Sheti and Dajiao",
+  "rank": 1,
+  "image": "cce-bce010",
+  "w": 387,
+  "h": 900,
+  "box": [
+   [
+    0.206,
+    0.475,
+    0.166,
+    0.516
+   ],
+   [
+    0.021,
+    0.009,
+    0.166,
+    0.05
+   ]
+  ],
+  "who": "Ban Gu",
+  "work": "Treatise on the five phases, in the Hanshu, chapter 27",
+  "short": "Hanshu, about 90",
+  "lang": "zh",
+  "how": "Written about 100 years later from the records of the Han court.",
+  "text": "元延三年正月丙寅，蜀郡岷山崩，廱江，江水逆流，三日廼通。劉向以為周時岐山崩，三川竭，而幽王亡。岐山者，周所興也。漢家本起於蜀漢，今所起之地山崩川竭，==星孛又及攝提、大角，從參至辰==，殆必亡矣。",
+  "en": "In the 3rd year of Yuanyan, 1st month, day bingyin [10 BCE], Mount Min in Shu commandery fell and blocked the river. The water of the river flowed backward, and only after three days did it pass. Liu Xiang held: In the time of Zhou, Mount Qi fell and three rivers ran dry, and King You perished. Mount Qi was where Zhou arose. The house of Han first arose in Shu and Han. Now in the land where it arose a mountain falls and a river runs dry, and ==a bushy star has also reached Sheti and Dajiao [in Boötes], going from Shen [in Orion] to Chen [in Scorpius]==. It will surely perish.",
+  "note": "The date is that of the landslide. The words on the star may refer to Halley's comet, which the same treatise reports two years earlier. The entry runs over two pages; their lines stand side by side here.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079782.cn/page/n31",
+  "gap": 99
  },
  {
   "year": -5,
@@ -1084,6 +1877,40 @@
   "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
   "url": "https://archive.org/details/06079829.cn/page/n92",
   "gap": 239
+ },
+ {
+  "year": 64,
+  "when": "May",
+  "title": "Guest star with a bright vapor near Zuozhifa",
+  "rank": 1,
+  "image": "cce-064",
+  "w": 227,
+  "h": 900,
+  "box": [
+   [
+    0.188,
+    0.289,
+    0.144,
+    0.423
+   ],
+   [
+    0.029,
+    0.009,
+    0.144,
+    0.656
+   ]
+  ],
+  "who": "Liu Zhao, who quotes the Gujin zhu",
+  "work": "Note to the treatise on astronomy, in the Hou Hanshu, chapter 21",
+  "short": "Gujin zhu, 2nd century, in a note of about 510",
+  "lang": "zh",
+  "how": "The note was written about 450 years later. It quotes the Gujin zhu, a lost work of the 2nd century by Fu Wuji, an official of the Han court.",
+  "text": "古今注曰：三月庚戌，==客星光氣二尺所，在太微左執法南端門外，凡見七十五日==。",
+  "en": "The Gujin zhu says: In the 3rd month, day gengxu [3 May 64], ==there was a guest star with a bright vapor of about two chi. It was south of Zuozhifa in Taiwei [in Virgo], outside the Duan gate. It was seen for 75 days in all==.",
+  "note": "The passage is the note in small characters.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079829.cn/page/n93",
+  "gap": 446
  },
  {
   "year": 65,
@@ -2017,6 +2844,39 @@
   "gap": 87
  },
  {
+  "year": 217,
+  "when": "Nov-Dec",
+  "title": "Bushy star in the northeast",
+  "rank": 1,
+  "image": "cce-217",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.526,
+    0.894,
+    0.425,
+    0.097
+   ],
+   [
+    0.054,
+    0.009,
+    0.425,
+    0.19
+   ]
+  ],
+  "who": "Fan Ye",
+  "work": "Annals of Emperor Xian, in the Hou Hanshu, chapter 9",
+  "short": "Hou Hanshu, about 440",
+  "lang": "zh",
+  "how": "Written about 220 years later from the records of the Han court.",
+  "text": "二十二年夏六月，丞相軍師華歆為御史大夫。冬，==有星孛于東北==。是歲大疫。",
+  "en": "In the 22nd year [of Jian'an, 217], in summer, 6th month, Hua Xin, an adviser of the chancellor, became imperial counselor. In winter ==there was a bushy star in the northeast==. In this year there was a great plague.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079825.cn/page/n128",
+  "gap": 223
+ },
+ {
   "year": 218,
   "when": "Apr-May",
   "title": "Halley's comet",
@@ -2048,5 +2908,3498 @@
   "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
   "url": "https://archive.org/details/06079830.cn/page/n20",
   "gap": 82
+ },
+ {
+  "year": 225,
+  "when": "Dec 9",
+  "title": "Bushy star at Shaowei",
+  "rank": 1,
+  "image": "cce-225",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.526,
+    0.289,
+    0.426,
+    0.423
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories and the records of the courts.",
+  "text": "六年十月乙未，==有星孛于少微，歷軒轅==。占為兵喪、除舊布新之象。",
+  "en": "In the 6th year [of Huangchu], 10th month, day yiwei [9 December 225], ==there was a bushy star at Shaowei [in Leo]. It passed Xuanyuan [in Leo]==. The reading of the omen: war and mourning, and a sign of sweeping away the old and setting out the new.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n80",
+  "gap": 423
+ },
+ {
+  "year": 232,
+  "when": "Dec 3",
+  "title": "Bushy star at Yi near Shangjiang",
+  "rank": 1,
+  "image": "cce-232",
+  "w": 177,
+  "h": 900,
+  "box": [
+   [
+    0.584,
+    0.521,
+    0.373,
+    0.469
+   ],
+   [
+    0.046,
+    0.009,
+    0.367,
+    0.05
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories and the records of the courts.",
+  "text": "明帝太和六年十一月景寅，==有星孛于翼，近太微上將星==。",
+  "en": "In the 6th year of Taihe of Emperor Ming, 11th month, day bingyin [3 December 232], ==there was a bushy star at Yi [in Crater], near the star Shangjiang of Taiwei [in Leo]==.",
+  "note": "The entry runs over two pages; their lines stand side by side here.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n80",
+  "gap": 416
+ },
+ {
+  "year": 236,
+  "when": "Dec 1",
+  "title": "Broom star at Huanzhe and Tianji",
+  "rank": 1,
+  "image": "cce-236-dec1",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.525,
+    0.801,
+    0.425,
+    0.19
+   ],
+   [
+    0.053,
+    0.009,
+    0.425,
+    0.143
+   ],
+   [
+    0.053,
+    0.382,
+    0.425,
+    0.423
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories and the records of the courts.",
+  "text": "==乙酉，又孛于東方==。十一月己亥，==彗星見，犯宦者天紀星==。",
+  "en": "==On yiyou [1 December 236] there was again a bushy star, in the east==. In the 11th month, day jihai [15 December], ==a broom star was seen. It trespassed against the stars of Huanzhe and Tianji [in Hercules]==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n81",
+  "gap": 412
+ },
+ {
+  "year": 236,
+  "when": "Nov 30",
+  "title": "Bushy star at Dachen",
+  "rank": 1,
+  "image": "cce-236-nov30",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.525,
+    0.382,
+    0.425,
+    0.423
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories and the records of the courts.",
+  "text": "青龍四年十月甲申，==有星孛于大辰，長三尺==。乙酉，又孛于東方。",
+  "en": "In the 4th year of Qinglong, 10th month, day jiashen [30 November 236], ==there was a bushy star at Dachen. It was three chi long==. On yiyou [1 December] there was again a bushy star, in the east.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n81",
+  "gap": 412
+ },
+ {
+  "year": 238,
+  "when": "Aug 21",
+  "title": "Broom star at Zhang",
+  "rank": 1,
+  "image": "cce-238-aug21",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.098,
+    0.289,
+    0.804,
+    0.702
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories and the records of the courts.",
+  "text": "景初二年八月，==彗星見張，長三尺，逆西行，四十一日滅==。",
+  "en": "In the 2nd year of Jingchu, 8th month [238], ==a broom star was seen at Zhang [in Hydra]. It was three chi long. It moved backward to the west, and after 41 days it went out==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n82",
+  "gap": 410
+ },
+ {
+  "year": 238,
+  "when": "Sep 30",
+  "title": "Guest star at Wei moving toward Tengshe",
+  "rank": 1,
+  "image": "cce-238-sep30",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.526,
+    0.521,
+    0.426,
+    0.469
+   ],
+   [
+    0.053,
+    0.009,
+    0.426,
+    0.143
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories and the records of the courts.",
+  "text": "十月癸巳，==客星見危，逆行，在離宮北，騰蛇南==。甲辰，犯宗星。己酉，滅。",
+  "en": "[In the 2nd year of Jingchu,] 10th month, day guisi [30 September 238], ==a guest star was seen at Wei [in Aquarius and Pegasus]. It moved backward and stood north of Ligong [in Pegasus] and south of Tengshe [in Lacerta]==. On jiachen [11 October] it trespassed against the star Zong [in Ophiuchus]. On jiyou [16 October] it went out.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n82",
+  "gap": 410
+ },
+ {
+  "year": 240,
+  "when": "Nov 10",
+  "title": "Broom star at Wei sweeping Qianniu",
+  "rank": 1,
+  "image": "cce-240",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.475,
+    0.424,
+    0.516
+   ],
+   [
+    0.053,
+    0.009,
+    0.424,
+    0.237
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories and the records of the courts.",
+  "text": "少帝正始元年十月乙酉，==彗星見西方，在尾，長二丈，拂牽牛，犯太白==。十一月甲子，進犯羽林。",
+  "en": "In the 1st year of Zhengshi of the Young Emperor, 10th month, day yiyou [10 November 240], ==a broom star was seen in the west, at Wei [the tail of Scorpius]. It was two zhang long, brushed Qianniu [in Capricornus] and trespassed against Venus==. In the 11th month, day jiazi [19 December], it went on and trespassed against Yulin [in Aquarius].",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n83",
+  "gap": 408
+ },
+ {
+  "year": 245,
+  "when": "Sep 18",
+  "title": "White broom star at Xing",
+  "rank": 1,
+  "image": "cce-245",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.523,
+    0.289,
+    0.424,
+    0.702
+   ],
+   [
+    0.052,
+    0.009,
+    0.424,
+    0.19
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories and the records of the courts.",
+  "text": "六年八月戊午，==彗星見七星，長二尺，色白，進至張，積二十三日滅==。",
+  "en": "In the 6th year [of Zhengshi], 8th month, day wuwu [18 September 245], ==a broom star was seen at Qixing [in Hydra]. It was two chi long and white. It went on to Zhang [in Hydra], and after 23 days it went out==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n83",
+  "gap": 403
+ },
+ {
+  "year": 247,
+  "when": "Jan 16",
+  "title": "Broom star at Zhen for 156 days",
+  "rank": 1,
+  "image": "cce-247",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.525,
+    0.521,
+    0.424,
+    0.469
+   ],
+   [
+    0.054,
+    0.009,
+    0.424,
+    0.143
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories and the records of the courts.",
+  "text": "七年十一月癸亥，==又見軫，長一尺，積百五十六日滅==。",
+  "en": "In the 7th year [of Zhengshi], 11th month, day guihai [16 January 247], ==[a broom star] was seen again, at Zhen [in Corvus]. It was one chi long, and after 156 days it went out==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n83",
+  "gap": 401
+ },
+ {
+  "year": 248,
+  "when": "Apr-May",
+  "title": "Bluish-white broom star at Mao",
+  "rank": 1,
+  "image": "cce-248-apr",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.101,
+    0.335,
+    0.801,
+    0.609
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories and the records of the courts.",
+  "text": "九年三月，==又見昴，長六尺，色青白，芒西南指==。",
+  "en": "In the 9th year [of Zhengshi], 3rd month [April-May 248], ==[a broom star] was seen again, at Mao [the Pleiades]. It was six chi long and bluish white, and its ray pointed southwest==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n83",
+  "gap": 400
+ },
+ {
+  "year": 248,
+  "when": "Aug-Sep",
+  "title": "Broom star at Yi for 42 days",
+  "rank": 1,
+  "image": "cce-248-aug",
+  "w": 176,
+  "h": 900,
+  "box": [
+   [
+    0.046,
+    0.056,
+    0.369,
+    0.702
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories and the records of the courts.",
+  "text": "七月，==又見翼，長二尺，進至軫，積四十二日滅==。",
+  "en": "[In the 9th year of Zhengshi,] 7th month [August-September 248], ==[a broom star] was seen again, at Yi [in Crater]. It was two chi long. It went on to Zhen [in Corvus], and after 42 days it went out==.",
+  "note": "The entry runs over two pages; their lines stand side by side here.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n83",
+  "gap": 400
+ },
+ {
+  "year": 251,
+  "when": "Dec 21",
+  "title": "Bushy star moving west from Yingshi",
+  "rank": 1,
+  "image": "cce-251",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.526,
+    0.428,
+    0.425,
+    0.562
+   ],
+   [
+    0.054,
+    0.009,
+    0.425,
+    0.05
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories and the records of the courts.",
+  "text": "嘉平三年十一月癸亥，==有星孛于營室，西行，積九十日滅==。",
+  "en": "In the 3rd year of Jiaping, 11th month, day guihai [21 December 251], ==there was a bushy star at Yingshi [in Pegasus]. It moved west, and after 90 days it went out==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n84",
+  "gap": 397
+ },
+ {
+  "year": 252,
+  "when": "Mar 24",
+  "title": "White broom star at Wei",
+  "rank": 1,
+  "image": "cce-252",
+  "w": 175,
+  "h": 900,
+  "box": [
+   [
+    0.584,
+    0.289,
+    0.371,
+    0.702
+   ],
+   [
+    0.045,
+    0.009,
+    0.369,
+    0.376
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories and the records of the courts.",
+  "text": "四年二月丁酉，==彗星見西方，在胃，長五六丈，色白，芒南指貫參，積二十日滅==。",
+  "en": "In the 4th year [of Jiaping], 2nd month, day dingyou [24 March 252], ==a broom star was seen in the west, at Wei [in Aries]. It was five or six zhang long and white. Its ray pointed south and pierced Shen [in Orion]. After 20 days it went out==.",
+  "note": "The entry runs over two pages; their lines stand side by side here.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n84",
+  "gap": 396
+ },
+ {
+  "year": 253,
+  "when": "Dec-Jan",
+  "title": "Broom star at Zhen for 190 days",
+  "rank": 1,
+  "image": "cce-253",
+  "w": 152,
+  "h": 900,
+  "box": [
+   [
+    0.526,
+    0.615,
+    0.425,
+    0.376
+   ],
+   [
+    0.054,
+    0.009,
+    0.425,
+    0.749
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories and the records of the courts.",
+  "text": "五年十一月，==彗星又見軫，長五丈，在太微左執法西，東南指，積百九十日滅==。",
+  "en": "In the 5th year [of Jiaping], 11th month [December 253-January 254], ==a broom star was seen again, at Zhen [in Corvus]. It was five zhang long, stood west of the star Zuo Zhifa of Taiwei [in Virgo] and pointed southeast. After 190 days it went out==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n85",
+  "gap": 395
+ },
+ {
+  "year": 254,
+  "when": "Dec",
+  "title": "White vapor beside Nandou",
+  "rank": 1,
+  "image": "cce-254",
+  "w": 152,
+  "h": 900,
+  "box": [
+   [
+    0.526,
+    0.521,
+    0.425,
+    0.469
+   ],
+   [
+    0.054,
+    0.009,
+    0.425,
+    0.097
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories and the records of the courts.",
+  "text": "高貴鄉公正元元年十一月，==白氣出南斗側，廣數丈，長竟天==。王肅曰：蚩尤之旗也，東南其有亂乎。",
+  "en": "In the 1st year of Zhengyuan of the Duke of Gaogui, 11th month [254], ==a white vapor came out beside the Southern Dipper [in Sagittarius]. It was several zhang wide and stretched across the whole sky==. Wang Su said: “It is the banner of Chiyou. Will there be disorder in the southeast?”",
+  "note": "Chiyou was a legendary god of war. His “banner” was a name for a kind of comet.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n85",
+  "gap": 394
+ },
+ {
+  "year": 255,
+  "when": "Feb",
+  "title": "Broom star across the sky in the northwest",
+  "rank": 1,
+  "image": "cce-255",
+  "w": 152,
+  "h": 900,
+  "box": [
+   [
+    0.526,
+    0.94,
+    0.425,
+    0.05
+   ],
+   [
+    0.054,
+    0.009,
+    0.425,
+    0.516
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories and the records of the courts.",
+  "text": "二年正月，==有彗星見于吳楚分，西北竟天==。",
+  "en": "In the 2nd year [of Zhengyuan], 1st month [February 255], ==a broom star was seen in the division of Wu and Chu. In the northwest it stretched across the whole sky==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n85",
+  "gap": 393
+ },
+ {
+  "year": 257,
+  "when": "Dec-Jan",
+  "title": "White broom star at Jiao",
+  "rank": 1,
+  "image": "cce-257",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.102,
+    0.335,
+    0.801,
+    0.283
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories and the records of the courts.",
+  "text": "甘露二年十一月，==彗星見角，色白==。",
+  "en": "In the 2nd year of Ganlu, 11th month [December 257-January 258], ==a broom star was seen at Jiao [in Virgo]. It was white==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n87",
+  "gap": 391
+ },
+ {
+  "year": 259,
+  "when": "Nov 23",
+  "title": "Guest star in Taiwei",
+  "rank": 1,
+  "image": "cce-259",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.289,
+    0.424,
+    0.702
+   ],
+   [
+    0.054,
+    0.009,
+    0.424,
+    0.097
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories and the records of the courts.",
+  "text": "四年十月丁丑，==客星見太微中，轉東南行，歷軫宿，積七日滅==。",
+  "en": "In the 4th year [of Ganlu], 10th month, day dingchou [23 November 259], ==a guest star was seen within Taiwei [in Leo and Virgo]. It turned and moved southeast, and passed the lodge of Zhen [in Corvus]. After seven days it went out==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n87",
+  "gap": 389
+ },
+ {
+  "year": 262,
+  "when": "Dec 2",
+  "title": "White broom star at Kang",
+  "rank": 1,
+  "image": "cce-262",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.521,
+    0.424,
+    0.469
+   ],
+   [
+    0.053,
+    0.009,
+    0.424,
+    0.376
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories and the records of the courts.",
+  "text": "元帝景元三年十一月壬寅，==彗星見亢，色白，長五寸，轉北行，積四十五日滅==。",
+  "en": "In the 3rd year of Jingyuan of Emperor Yuan, 11th month, day renyin [2 December 262], ==a broom star was seen at Kang [in Virgo]. It was white and five cun long. It turned and moved north, and after 45 days it went out==.",
+  "note": "A cun is a tenth of a chi.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n87",
+  "gap": 386
+ },
+ {
+  "year": 265,
+  "when": "Jun",
+  "title": "White broom star at Wangliang",
+  "rank": 1,
+  "image": "cce-265",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.525,
+    0.289,
+    0.424,
+    0.702
+   ],
+   [
+    0.054,
+    0.009,
+    0.424,
+    0.143
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories and the records of the courts.",
+  "text": "咸熙二年五月，==彗星見王良，長丈餘，色白，東南指，積十二日滅==。",
+  "en": "In the 2nd year of Xianxi, 5th month [June 265], ==a broom star was seen at Wangliang [in Cassiopeia]. It was more than one zhang long and white, and it pointed southeast. After 12 days it went out==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n88",
+  "gap": 383
+ },
+ {
+  "year": 268,
+  "when": "Feb 18",
+  "title": "Bluish-white broom star at Zhen",
+  "rank": 1,
+  "image": "cce-268",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.525,
+    0.475,
+    0.424,
+    0.516
+   ],
+   [
+    0.054,
+    0.009,
+    0.424,
+    0.143
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories and the records of the courts.",
+  "text": "武帝泰始四年正月景戌，==彗星見軫，青白色，西北行，又轉東行==。",
+  "en": "In the 4th year of Taishi of Emperor Wu, 1st month, day bingxu [18 February 268], ==a broom star was seen at Zhen [in Corvus]. It was bluish white. It moved northwest, then turned and moved east==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n88",
+  "gap": 380
+ },
+ {
+  "year": 269,
+  "when": "Oct-Nov",
+  "title": "Bushy star in Ziwei",
+  "rank": 1,
+  "image": "cce-269",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.101,
+    0.195,
+    0.805,
+    0.237
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 400 years later from older histories and the records of the courts.",
+  "text": "五年九月，==星孛于紫宮==。占如上。紫宮，天子內宮。",
+  "en": "In the 5th year [of Taishi], 9th month [October-November 269], ==there was a bushy star at the Purple Palace [around the pole]==. The reading of the omen is as above. The Purple Palace is the inner palace of the emperor.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n89",
+  "gap": 379
+ },
+ {
+  "year": 275,
+  "when": "Jan-Feb",
+  "title": "Bushy star in Zhen",
+  "rank": 1,
+  "image": "cce-275",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.101,
+    0.242,
+    0.805,
+    0.237
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 350 years later from older histories and the records of the courts.",
+  "text": "十年十二月，==有星孛于軫==。占曰：天下兵起。",
+  "en": "In the 10th year [of Taishi], 12th month [January-February 275], ==there was a bushy star at Zhen [in Corvus]==. The reading of the omen: war breaks out under heaven.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n89",
+  "gap": 373
+ },
+ {
+  "year": 276,
+  "when": "Jun 23",
+  "title": "Bushy star at Di, later at Dajiao",
+  "rank": 1,
+  "image": "cce-276",
+  "w": 229,
+  "h": 900,
+  "box": [
+   [
+    0.676,
+    0.382,
+    0.288,
+    0.19
+   ],
+   [
+    0.356,
+    0.289,
+    0.288,
+    0.19
+   ],
+   [
+    0.356,
+    0.801,
+    0.288,
+    0.19
+   ],
+   [
+    0.036,
+    0.009,
+    0.288,
+    0.283
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 350 years later from older histories and the records of the courts.",
+  "text": "咸熙二年六月甲戌，==星孛于氐==。占曰：天子失德易政。氐又兗州分。七月，==星孛大角==。大角為帝坐。八月，==星孛太微，至翼、北斗、三台==。",
+  "en": "In the 2nd year of Xianning, 6th month, day jiaxu [23 June 276], ==there was a bushy star at Di [in Libra]==. The reading of the omen: the emperor loses his virtue and the government changes. Di is also the division of Yanzhou. In the 7th month ==there was a bushy star at Dajiao [Arcturus]==. Dajiao is the seat of the emperor. In the 8th month ==there was a bushy star at Taiwei [in Leo and Virgo]. It came to Yi [in Crater], the Northern Dipper and Santai [in Ursa Major]==.",
+  "note": "The copy writes the name of the era as Xianxi, which is a slip of the copyist for Xianning.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n89",
+  "gap": 372
+ },
+ {
+  "year": 277,
+  "when": "Feb-Mar",
+  "title": "Bushy star in the west",
+  "rank": 1,
+  "image": "cce-277-feb",
+  "w": 177,
+  "h": 900,
+  "box": [
+   [
+    0.584,
+    0.195,
+    0.373,
+    0.237
+   ],
+   [
+    0.584,
+    0.521,
+    0.373,
+    0.19
+   ],
+   [
+    0.045,
+    0.009,
+    0.37,
+    0.19
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 350 years later from older histories and the records of the courts.",
+  "text": "三年正月，==星孛于西方==。三月，==星孛于胃==。胃，徐州分。四月，==星孛女御==。",
+  "en": "In the 3rd year [of Xianning], 1st month [February-March 277], ==there was a bushy star in the west==. In the 3rd month ==there was a bushy star at Wei [in Aries]==. Wei is the division of Xuzhou. In the 4th month ==there was a bushy star at Nüyu [in Leo]==.",
+  "note": "The entry runs over two pages; their lines stand side by side here.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n89",
+  "gap": 371
+ },
+ {
+  "year": 277,
+  "when": "Jun-Jul",
+  "title": "Bushy star in the east",
+  "rank": 1,
+  "image": "cce-277-jun",
+  "w": 154,
+  "h": 900,
+  "box": [
+   [
+    0.527,
+    0.521,
+    0.425,
+    0.237
+   ],
+   [
+    0.527,
+    0.847,
+    0.425,
+    0.143
+   ],
+   [
+    0.054,
+    0.009,
+    0.425,
+    0.05
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 350 years later from older histories and the records of the courts.",
+  "text": "五月，==又孛于東方==。七月，==星孛紫宮==。占曰：天下易王。",
+  "en": "[In the 3rd year of Xianning,] 5th month [June-July 277], ==there was again a bushy star, in the east==. In the 7th month ==there was a bushy star in the Purple Palace [around the pole]==. The reading of the omen: all under heaven changes its king.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n90",
+  "gap": 371
+ },
+ {
+  "year": 278,
+  "when": "May-Jun",
+  "title": "Chiyou banner in Dongjing",
+  "rank": 1,
+  "image": "cce-278",
+  "w": 154,
+  "h": 900,
+  "box": [
+   [
+    0.526,
+    0.195,
+    0.425,
+    0.33
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 350 years later from older histories and the records of the courts.",
+  "text": "四年四月，==蚩尤旗見于東井==。後年，傾三方伐吳，是其應也。",
+  "en": "In the 4th year [of Xianning], 4th month [May-June 278], ==a banner of Chiyou was seen at Dongjing [in Gemini]==. The year after next, armies from three sides attacked Wu. That was its fulfillment.",
+  "note": "Chiyou was a legendary god of war. His “banner” was a name for a kind of comet.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n90",
+  "gap": 370
+ },
+ {
+  "year": 279,
+  "when": "Apr",
+  "title": "Bushy star at Liu",
+  "rank": 1,
+  "image": "cce-279",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.099,
+    0.195,
+    0.799,
+    0.19
+   ],
+   [
+    0.099,
+    0.475,
+    0.799,
+    0.237
+   ],
+   [
+    0.099,
+    0.801,
+    0.799,
+    0.19
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 350 years later from older histories and the records of the courts.",
+  "text": "五年三月，==星孛于柳==。四月，==又孛于女御==。七月，==孛于紫宮==。",
+  "en": "In the 5th year [of Xianning], 3rd month [April 279], ==there was a bushy star at Liu [in Hydra]==. In the 4th month ==there was again a bushy star, at Nüyu [in Leo]==. In the 7th month ==there was a bushy star at the Purple Palace [around the pole]==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n90",
+  "gap": 369
+ },
+ {
+  "year": 281,
+  "when": "Dec",
+  "title": "Bushy star at Xuanyuan",
+  "rank": 1,
+  "image": "cce-281-dec",
+  "w": 156,
+  "h": 900,
+  "box": [
+   [
+    0.525,
+    0.894,
+    0.425,
+    0.097
+   ],
+   [
+    0.053,
+    0.009,
+    0.425,
+    0.143
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 350 years later from older histories and the records of the courts.",
+  "text": "十一月，==星孛于軒轅==。占曰：後宮當之。",
+  "en": "[In the 2nd year of Taikang,] 11th month [December 281], ==there was a bushy star at Xuanyuan [in Leo]==. The reading of the omen: it falls on the women's palace.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n91",
+  "gap": 367
+ },
+ {
+  "year": 281,
+  "when": "Sep",
+  "title": "Bushy star at Zhang",
+  "rank": 1,
+  "image": "cce-281-sep",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.099,
+    0.289,
+    0.799,
+    0.237
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 350 years later from older histories and the records of the courts.",
+  "text": "太康二年八月，==有星孛于張==。占曰：為兵喪。",
+  "en": "In the 2nd year of Taikang, 8th month [September 281], ==there was a bushy star at Zhang [in Hydra]==. The reading of the omen: war and mourning.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n91",
+  "gap": 367
+ },
+ {
+  "year": 283,
+  "when": "Apr 22",
+  "title": "Bushy star in the southwest",
+  "rank": 1,
+  "image": "cce-283",
+  "w": 156,
+  "h": 900,
+  "box": [
+   [
+    0.527,
+    0.289,
+    0.425,
+    0.237
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 350 years later from older histories and the records of the courts.",
+  "text": "四年三月戊申，==星孛于西南==。是年，齊王攸、任城王陵、琅邪王伷、新都王詠薨。",
+  "en": "In the 4th year [of Taikang], 3rd month, day wushen [22 April 283], ==there was a bushy star in the southwest==. In that year You, King of Qi, Ling, King of Rencheng, Zhou, King of Langye, and Yong, King of Xindu, died.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n91",
+  "gap": 365
+ },
+ {
+  "year": 287,
+  "when": "Oct-Nov",
+  "title": "Bushy star hundreds of chi long at Nandou",
+  "rank": 1,
+  "image": "cce-287",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.101,
+    0.196,
+    0.799,
+    0.609
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 350 years later from older histories and the records of the courts.",
+  "text": "八年九月，==星孛于南斗，長數十丈，十餘日滅==。",
+  "en": "In the 8th year [of Taikang], 9th month [October-November 287], ==there was a bushy star at the Southern Dipper [in Sagittarius]. It was several tens of zhang long, and after more than ten days it went out==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n91",
+  "gap": 361
+ },
+ {
+  "year": 295,
+  "when": "May",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "cce-295",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.526,
+    0.382,
+    0.426,
+    0.609
+   ],
+   [
+    0.052,
+    0.009,
+    0.426,
+    0.097
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 350 years later from older histories and the records of the courts.",
+  "text": "惠帝元康五年四月，==有星孛于奎，至軒轅、太微，經三台、大陵==。",
+  "en": "In the 5th year of Yuankang of Emperor Hui, 4th month [May 295], ==there was a bushy star at Kui [in Andromeda]. It came to Xuanyuan [in Leo] and Taiwei [in Leo and Virgo], and passed Santai [in Ursa Major] and Daling [in Perseus]==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n92",
+  "gap": 353
+ },
+ {
+  "year": 300,
+  "when": "Dec-Jan",
+  "title": "Broom star west of Qianniu",
+  "rank": 1,
+  "image": "cce-300",
+  "w": 226,
+  "h": 900,
+  "box": [
+   [
+    0.678,
+    0.847,
+    0.289,
+    0.143
+   ],
+   [
+    0.357,
+    0.009,
+    0.289,
+    0.33
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 350 years later from older histories and the records of the courts.",
+  "text": "其十二月，==彗星出牽牛之西，指天市==。占曰：牛者七政始，彗出之，改元易號之象也。",
+  "en": "In the 12th month of this [year, the 1st of Yongkang, December 300-January 301], ==a broom star came out west of Qianniu [in Capricornus]. It pointed at Tianshi [in Ophiuchus]==. The reading of the omen: the Ox is where the seven governors [the sun, the moon and the planets] begin. When a broom comes out there, it is a sign that the name of the era will change.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n93",
+  "gap": 348
+ },
+ {
+  "year": 301,
+  "when": "May-Jun",
+  "title": "Broom star in the division of Qi",
+  "rank": 1,
+  "image": "cce-301",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.099,
+    0.195,
+    0.803,
+    0.237
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 350 years later from older histories and the records of the courts.",
+  "text": "二年四月，==彗星見齊分==。占曰：齊有兵喪。",
+  "en": "In the 2nd year [of Yongkang], 4th month [May-June 301], ==a broom star was seen in the division of Qi==. The reading of the omen: in Qi there will be war and mourning.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n94",
+  "gap": 347
+ },
+ {
+  "year": 302,
+  "when": "May-Jun",
+  "title": "Broom star seen in daylight",
+  "rank": 1,
+  "image": "cce-302",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.098,
+    0.289,
+    0.803,
+    0.19
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 350 years later from older histories and the records of the courts.",
+  "text": "太安元年四月，==彗星晝見==。",
+  "en": "In the 1st year of Tai'an, 4th month [May-June 302], ==a broom star was seen in daylight==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n94",
+  "gap": 346
+ },
+ {
+  "year": 303,
+  "when": "Apr",
+  "title": "Broom star in the east pointing at Santai",
+  "rank": 1,
+  "image": "cce-303",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.527,
+    0.195,
+    0.425,
+    0.376
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 350 years later from older histories and the records of the courts.",
+  "text": "二年三月，==彗星見東方，指三台==。占曰：兵喪之象。三台為三公。",
+  "en": "In the 2nd year [of Tai'an], 3rd month [April 303], ==a broom star was seen in the east. It pointed at Santai [in Ursa Major]==. The reading of the omen: a sign of war and mourning. Santai stands for the three highest ministers.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n94",
+  "gap": 345
+ },
+ {
+  "year": 305,
+  "when": "Nov 21",
+  "title": "Bushy star at the Northern Dipper",
+  "rank": 1,
+  "image": "cce-305-nov21",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.1,
+    0.242,
+    0.808,
+    0.283
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 350 years later from older histories and the records of the courts.",
+  "text": "十月丁丑，==有星孛于北斗==。占曰：璇璣更授，天子出走。",
+  "en": "[In the 2nd year of Yongxing,] 10th month, day dingchou [21 November 305], ==there was a bushy star at the Northern Dipper==. The reading of the omen: the rule passes to another, and the emperor flees.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n95",
+  "gap": 343
+ },
+ {
+  "year": 305,
+  "when": "Sep",
+  "title": "Bushy star at Mao and Bi",
+  "rank": 1,
+  "image": "cce-305-sep",
+  "w": 152,
+  "h": 900,
+  "box": [
+   [
+    0.525,
+    0.195,
+    0.425,
+    0.283
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 350 years later from older histories and the records of the courts.",
+  "text": "二年八月，==有星孛于昴、畢==。占曰：為兵喪。昴、畢又趙、魏分野。",
+  "en": "In the 2nd year [of Yongxing], 8th month [September 305], ==there was a bushy star at Mao [the Pleiades] and Bi [in Taurus]==. The reading of the omen: war and mourning. Mao and Bi are also the division of Zhao and Wei.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n95",
+  "gap": 343
+ },
+ {
+  "year": 329,
+  "when": "Aug-Sep",
+  "title": "Bushy star in the northwest at the Northern Dipper",
+  "rank": 1,
+  "image": "cce-329",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.101,
+    0.382,
+    0.808,
+    0.609
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 300 years later from older histories and the records of the courts.",
+  "text": "成帝咸和四年七月，==有星孛于西北，犯斗，二十三日滅==。",
+  "en": "In the 4th year of Xianhe of Emperor Cheng, 7th month [August-September 329], ==there was a bushy star in the northwest. It trespassed against the Dipper, and after 23 days it went out==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n95",
+  "gap": 319
+ },
+ {
+  "year": 336,
+  "when": "Feb 16",
+  "title": "Broom star within Kui at dusk",
+  "rank": 1,
+  "image": "cce-336",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.102,
+    0.382,
+    0.808,
+    0.376
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 300 years later from older histories and the records of the courts.",
+  "text": "咸康二年正月辛巳，==彗星夕見西方，在奎==。",
+  "en": "In the 2nd year of Xiankang, 1st month, day xinsi [16 February 336], ==a broom star was seen in the evening in the west, at Kui [in Andromeda]==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n95",
+  "gap": 312
+ },
+ {
+  "year": 340,
+  "when": "Mar 25",
+  "title": "Bushy star at Taiwei",
+  "rank": 1,
+  "image": "cce-340",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.1,
+    0.289,
+    0.808,
+    0.283
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 300 years later from older histories and the records of the courts.",
+  "text": "六年二月庚辰，==有星孛于太微==。七年三月，杜皇后崩。",
+  "en": "In the 6th year [of Xiankang], 2nd month, day gengchen [25 March 340], ==there was a bushy star at Taiwei [in Leo and Virgo]==. In the 7th year, 3rd month, Empress Du died.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n96",
+  "gap": 308
+ },
+ {
+  "year": 343,
+  "when": "Dec 8",
+  "title": "White broom star in Kang",
+  "rank": 1,
+  "image": "cce-343",
+  "w": 154,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.521,
+    0.425,
+    0.423
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 300 years later from older histories and the records of the courts.",
+  "text": "康帝建元元年十一月六日，==彗星見亢，長七尺，白色==。占曰：亢為朝廷，主兵喪。二年，康帝崩。",
+  "en": "In the 1st year of Jianyuan of Emperor Kang, on the 6th day of the 11th month [343], ==a broom star was seen at Kang [in Virgo]. It was seven chi long and white==. The reading of the omen: Kang is the court, and governs war and mourning. In the 2nd year Emperor Kang died.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n96",
+  "gap": 305
+ },
+ {
+  "year": 349,
+  "when": "Dec 2",
+  "title": "White broom star in Kang",
+  "rank": 1,
+  "image": "cce-349",
+  "w": 154,
+  "h": 900,
+  "box": [
+   [
+    0.526,
+    0.521,
+    0.425,
+    0.469
+   ],
+   [
+    0.053,
+    0.009,
+    0.425,
+    0.143
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 300 years later from older histories and the records of the courts.",
+  "text": "穆帝永和五年十一月乙卯，==彗星見于亢，芒西向，色白，長一丈==。",
+  "en": "In the 5th year of Yonghe of Emperor Mu, 11th month, day yimao, ==a broom star was seen at Kang [in Virgo]. Its ray faced west. It was white and one zhang long==.",
+  "note": "By our calculation there was no day yimao in that month. The day jimao, 2 December 349, may be meant.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n96",
+  "gap": 299
+ },
+ {
+  "year": 350,
+  "when": "Mar 30",
+  "title": "Broom star in the intercalary month",
+  "rank": 1,
+  "image": "cce-350",
+  "w": 229,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.009,
+    0.289,
+    0.237
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Annals of Emperor Mu, in the Jinshu, chapter 8",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 300 years later from older histories and the records of the courts.",
+  "text": "閏月，冉閔弑石鑒，僭稱天王，國號魏。鑒弟祗僭帝號于襄國。丁丑，==彗星見于亢==。",
+  "en": "[In the 6th year of Yonghe,] in the intercalary month, Ran Min killed Shi Jian, called himself Heavenly King without right and named his state Wei. Jian's younger brother Zhi took the title of emperor without right at Xiangguo. On dingchou [30 March 350] ==a broom star was seen at Kang [in Virgo]==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079083.cn/page/n51",
+  "gap": 298
+ },
+ {
+  "year": 358,
+  "when": "Jun 26",
+  "title": "Broom star from Tianchuan to Wei",
+  "rank": 1,
+  "image": "cce-358",
+  "w": 156,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.382,
+    0.423,
+    0.33
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 300 years later from older histories and the records of the courts.",
+  "text": "升平二年五月丁亥，==彗星出天船，在胃==。占曰：為兵喪，除舊布新。",
+  "en": "In the 2nd year of Shengping, 5th month, day dinghai [26 June 358], ==a broom star came out at Tianchuan [in Perseus], in Wei [in Aries]==. The reading of the omen: war and mourning, the sweeping away of the old and the setting out of the new.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n97",
+  "gap": 290
+ },
+ {
+  "year": 363,
+  "when": "Aug-Sep",
+  "title": "Bushy star at Jiao and Kang",
+  "rank": 1,
+  "image": "cce-363",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.101,
+    0.382,
+    0.805,
+    0.423
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 300 years later from older histories and the records of the courts.",
+  "text": "哀帝興寧元年八月，==有星孛于角、亢，入天市==。",
+  "en": "In the 1st year of Xingning of Emperor Ai, 8th month [363], ==there was a bushy star at Jiao and Kang [in Virgo]. It entered Tianshi [in Ophiuchus]==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n97",
+  "gap": 285
+ },
+ {
+  "year": 373,
+  "when": "May-Jun",
+  "title": "Comet from the Tail and the Basket to the Well",
+  "rank": 1,
+  "image": "cce-373",
+  "w": 294,
+  "h": 900,
+  "box": [
+   [
+    0.754,
+    0.894,
+    0.218,
+    0.097
+   ],
+   [
+    0.512,
+    0.009,
+    0.218,
+    0.982
+   ],
+   [
+    0.27,
+    0.009,
+    0.218,
+    0.237
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Record of Fu Jian, in the Jinshu, chapter 113",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 280 years later from older histories of the states of the north.",
+  "text": "其後天鼓鳴，==有彗星出于尾、箕，長十餘丈，名蚩尤旗，經太微，埽東井，自夏及秋冬不滅==。太史令張孟言於堅曰：彗起尾、箕，而埽東井，此燕滅秦之象。",
+  "en": "After this the drum of heaven sounded. ==There was a broom star that came out at Wei and Ji [in Scorpius and Sagittarius]. It was more than ten zhang long and is called the banner of Chi You. It passed Taiwei [in Leo and Virgo] and swept Dongjing [in Gemini]. From summer to autumn and winter it did not go out==. The court astronomer Zhang Meng said to [Fu] Jian: “The broom rises at Wei and Ji and sweeps Dongjing. This is a sign that Yan will destroy Qin.”",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06058823.cn/page/n75",
+  "gap": 275
+ },
+ {
+  "year": 373,
+  "when": "May-Jun",
+  "title": "Comet from the Tail and the Basket to the Well",
+  "rank": 2,
+  "image": "cce-373-chepin",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.277,
+    0.102,
+    0.213,
+    0.888
+   ],
+   [
+    0.041,
+    0.009,
+    0.213,
+    0.562
+   ]
+  ],
+  "who": "Gautama Siddha, who quotes the Qin shu of Che Pin",
+  "work": "Kaiyuan zhanjing, chapter 89",
+  "short": "Che Pin, Qin shu, 5th century, quoted about 720",
+  "lang": "zh",
+  "how": "Compiled about 350 years later. It quotes the Qin shu of Che Pin, a history of the 5th century that is lost.",
+  "text": "符堅九年四月，==有客星出尾、箕，長十餘丈，狀如彗而末曲，或名蚩尤旗，拂于東井，自夏及冬不滅==。",
+  "en": "In the 9th year of Fu Jian, 4th month [May-June 373], ==there was a guest star that came out at Wei and Ji [in Scorpius and Sagittarius]. It was more than ten zhang long. In form it was like a broom, but its end was bent. Some call it the banner of Chi You. It brushed Dongjing [in Gemini], and from summer to winter it did not go out==.",
+  "note": "The passage is the note in small characters.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06060553.cn/page/n35",
+  "gap": 347
+ },
+ {
+  "year": 374,
+  "when": "Mar 4",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "cce-374-mar4",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.525,
+    0.475,
+    0.424,
+    0.516
+   ],
+   [
+    0.054,
+    0.009,
+    0.424,
+    0.097
+   ],
+   [
+    0.054,
+    0.335,
+    0.424,
+    0.237
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 250 years later from older histories and the records of the courts.",
+  "text": "孝武寧康二年正月丁巳，==有星孛于女、虛，經氐、亢、角、軫、翼、張==。至三月景戌，==彗星見於氐==。",
+  "en": "In the 2nd year of Ningkang of Emperor Xiaowu, 1st month, day dingsi [4 March 374], ==there was a bushy star at Nü and Xu [in Aquarius]. It passed Di [in Libra], Kang and Jiao [in Virgo], Zhen [in Corvus], Yi [in Crater] and Zhang [in Hydra]==. In the 3rd month, day bingxu [2 April], ==a broom star was seen at Di==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n98",
+  "gap": 274
+ },
+ {
+  "year": 374,
+  "when": "Nov 19",
+  "title": "Bushy star at Tianshi",
+  "rank": 1,
+  "image": "cce-374-nov19",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.525,
+    0.754,
+    0.424,
+    0.237
+   ],
+   [
+    0.054,
+    0.009,
+    0.424,
+    0.05
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 250 years later from older histories and the records of the courts.",
+  "text": "九月丁丑，==有星孛于天市==。占曰：為兵喪。",
+  "en": "[In the 2nd year of Ningkang,] 9th month, day dingchou [19 November 374], ==there was a bushy star at Tianshi [in Ophiuchus]==. The reading of the omen: war and mourning.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n98",
+  "gap": 274
+ },
+ {
+  "year": 390,
+  "when": "Aug 7",
+  "title": "White bushy star at Beihe",
+  "rank": 1,
+  "image": "cce-390",
+  "w": 156,
+  "h": 900,
+  "box": [
+   [
+    0.523,
+    0.335,
+    0.424,
+    0.656
+   ],
+   [
+    0.052,
+    0.009,
+    0.424,
+    0.423
+   ],
+   [
+    0.052,
+    0.615,
+    0.424,
+    0.237
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 250 years later from older histories and the records of the courts.",
+  "text": "十五年七月壬申，==有星孛于北河，或經太微、三台、文昌，入北斗，色白，長十餘丈==。八月戊戌，==入紫宮乃滅==。",
+  "en": "In the 15th year [of Taiyuan], 7th month, day renshen [22 August 390], ==there was a bushy star at Beihe [in Gemini]. It passed Taiwei [in Leo and Virgo], Santai and Wenchang [in Ursa Major] and entered the Northern Dipper. It was white and more than ten zhang long==. In the 8th month, day wuxu [17 September], ==it entered the Purple Palace [around the pole] and then went out==.",
+  "note": "Another chapter of the same history gives an earlier first day, 7 August.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n99",
+  "gap": 258
+ },
+ {
+  "year": 395,
+  "when": "Oct",
+  "title": "Tumbleweed star like loose cotton",
+  "rank": 1,
+  "image": "cce-395",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.242,
+    0.425,
+    0.702
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 250 years later from older histories and the records of the courts.",
+  "text": "二十年九月，==有蓬星如粉絮，東南行，歷女、虛，至哭星==。占曰：蓬星見，不出三年，必有亂臣戮死於市。",
+  "en": "In the 20th year [of Taiyuan], 9th month [October 395], ==there was a tumbleweed star like loose cotton. It moved southeast, passed Nü and Xu [in Aquarius] and came to the star Ku [in Aquarius]==. The reading of the omen: when a tumbleweed star is seen, within three years a rebellious minister is sure to be put to death in the market.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n100",
+  "gap": 253
+ },
+ {
+  "year": 396,
+  "when": "Jul-Aug",
+  "title": "Broom star at Mao after a yellow star",
+  "rank": 1,
+  "image": "cce-396",
+  "w": 158,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.428,
+    0.424,
+    0.283
+   ]
+  ],
+  "who": "Wei Shou",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, 554",
+  "lang": "zh",
+  "how": "Written about 150 years later from the records of the Northern Wei court.",
+  "text": "太祖皇始元年夏六月，==有星彗于髦頭==。彗所以去穢布新也。",
+  "en": "In the 1st year of Huangshi of Taizu, in summer, 6th month [July-August 396], ==there was a broom star at Maotou [the Pleiades]==. A broom is for taking away dirt and setting out the new.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079233.cn/page/n2",
+  "gap": 158
+ },
+ {
+  "year": 400,
+  "when": "Mar 19",
+  "title": "Bushy star at Kui",
+  "rank": 1,
+  "image": "cce-400",
+  "w": 229,
+  "h": 900,
+  "box": [
+   [
+    0.677,
+    0.475,
+    0.288,
+    0.516
+   ],
+   [
+    0.357,
+    0.009,
+    0.288,
+    0.516
+   ],
+   [
+    0.357,
+    0.615,
+    0.288,
+    0.376
+   ],
+   [
+    0.036,
+    0.009,
+    0.288,
+    0.05
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 250 years later from older histories and the records of the courts.",
+  "text": "安帝隆安四年二月己丑，==有星孛奎，長三丈，上至閣道、紫宮西蕃，入北斗魁，至三台==。三月，==遂經于太微帝坐端門==。",
+  "en": "In the 4th year of Long'an of Emperor An, 2nd month, day jichou [19 March 400], ==there was a bushy star at Kui [in Andromeda]. It was three zhang long. It went up to Gedao [in Cassiopeia] and the western wall of the Purple Palace [around the pole], entered the bowl of the Northern Dipper and came to Santai [in Ursa Major]==. In the 3rd month ==it then passed Dizuo, the seat of the emperor, and the gate Duanmen in Taiwei [in Leo and Virgo]==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n101",
+  "gap": 248
+ },
+ {
+  "year": 401,
+  "when": "Jan 2",
+  "title": "Bushy star in Guansuo and Tianshi",
+  "rank": 1,
+  "image": "cce-401",
+  "w": 156,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.428,
+    0.423,
+    0.469
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 250 years later from older histories and the records of the courts.",
+  "text": "十二月戊寅，==有星孛于貫索、天市、天津==。占曰：貴臣獄死，內外有兵喪。",
+  "en": "[In the 4th year of Long'an,] 12th month, day wuyin [2 January 401], ==there was a bushy star at Guansuo [Corona Borealis], Tianshi [in Ophiuchus] and Tianjin [in Cygnus]==. The reading of the omen: high ministers die in prison, and there is war and mourning within and without.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n101",
+  "gap": 247
+ },
+ {
+  "year": 402,
+  "when": "Nov-Dec",
+  "title": "White guest star like loose cotton",
+  "rank": 1,
+  "image": "cce-402",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.289,
+    0.423,
+    0.562
+   ],
+   [
+    0.054,
+    0.056,
+    0.423,
+    0.143
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 250 years later from older histories and the records of the courts.",
+  "text": "元興元年十月，==有客星，色白如粉絮，在太微西==，至十二月，==入太微==。",
+  "en": "In the 1st year of Yuanxing, 10th month [November-December 402], ==there was a guest star, white like loose cotton, west of Taiwei [in Leo and Virgo]==. In the 12th month ==it entered Taiwei==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n102",
+  "gap": 246
+ },
+ {
+  "year": 415,
+  "when": "Aug 8",
+  "title": "Bushy star south of Mao",
+  "rank": 1,
+  "image": "cce-415-aug8",
+  "w": 250,
+  "h": 900,
+  "box": [
+   [
+    0.325,
+    0.009,
+    0.263,
+    0.283
+   ]
+  ],
+  "who": "Wei Shou",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, 554",
+  "lang": "zh",
+  "how": "Written about 150 years later from the records of the Northern Wei court.",
+  "text": "六月己巳，==有星孛于昴南==。天象若曰：且有驅除之雄，勿用距之于朔方矣。明年七月，劉裕以舟師泝河。",
+  "en": "[In the 2nd year of Shenrui,] 6th month, day jisi [8 August 415], ==there was a bushy star south of Mao [the Pleiades]==. It was as if the sign in heaven said: There will be a hero who drives all before him. Do not resist him in the north. In the 7th month of the next year Liu Yu went up the Yellow River with a fleet.",
+  "note": "The entry runs over two pages; their lines stand side by side here.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079233.cn/page/n21",
+  "gap": 139
+ },
+ {
+  "year": 415,
+  "when": "Jun 24",
+  "title": "Broom star leaving Tianshi",
+  "rank": 1,
+  "image": "cce-415",
+  "w": 154,
+  "h": 900,
+  "box": [
+   [
+    0.526,
+    0.428,
+    0.426,
+    0.562
+   ],
+   [
+    0.053,
+    0.009,
+    0.426,
+    0.05
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 250 years later from older histories and the records of the courts.",
+  "text": "義熙十一年五月甲申，==彗星二，出天市，掃帝坐，在房、心北==。",
+  "en": "In the 11th year of Yixi, 5th month, day jiashen [24 June 415], ==there were two broom stars. They came out of Tianshi [in Ophiuchus] and swept Dizuo, the seat of the emperor, north of Fang and Xin [in Scorpius]==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n102",
+  "gap": 233
+ },
+ {
+  "year": 415,
+  "when": "Jun 24",
+  "title": "Broom star leaving Tianshi",
+  "rank": 2,
+  "image": "cce-415-weishu",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.525,
+    0.289,
+    0.425,
+    0.283
+   ],
+   [
+    0.525,
+    0.754,
+    0.425,
+    0.237
+   ],
+   [
+    0.053,
+    0.009,
+    0.425,
+    0.33
+   ]
+  ],
+  "who": "Wei Shou",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, 554",
+  "lang": "zh",
+  "how": "Written about 150 years later from the records of the Northern Wei court.",
+  "text": "二年四月辛巳，==有星孛于天市==。五月甲申，==彗星出天市，掃帝座，在房、心北==。市所以建國均人，心，宋分也。",
+  "en": "In the 2nd year [of Shenrui], 4th month, day xinsi [21 June 415], ==there was a bushy star at Tianshi [in Ophiuchus]==. In the 5th month, day jiashen [24 June], ==a broom star came out of Tianshi. It swept Dizuo, the seat of the emperor, and stood north of Fang and Xin [in Scorpius]==. The Market is for founding the state and treating people equally; Xin is the division of Song.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079233.cn/page/n23",
+  "gap": 139
+ },
+ {
+  "year": 418,
+  "when": "Jun 24",
+  "title": "Bushy star in the bowl of the Northern Dipper",
+  "rank": 1,
+  "image": "cce-418-jun24",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.101,
+    0.335,
+    0.806,
+    0.376
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 250 years later from older histories and the records of the courts.",
+  "text": "十四年五月庚子，==有星孛于北斗魁中==。",
+  "en": "In the 14th year [of Yixi], 5th month, day gengzi [24 June 418], ==there was a bushy star within the bowl of the Northern Dipper==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n103",
+  "gap": 230
+ },
+ {
+  "year": 418,
+  "when": "Sep 15",
+  "title": "Broom star west of Taiwei",
+  "rank": 1,
+  "image": "cce-418-sep15",
+  "w": 229,
+  "h": 900,
+  "box": [
+   [
+    0.678,
+    0.894,
+    0.289,
+    0.097
+   ],
+   [
+    0.357,
+    0.009,
+    0.289,
+    0.981
+   ],
+   [
+    0.036,
+    0.009,
+    0.289,
+    0.19
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 250 years later from older histories and the records of the courts.",
+  "text": "七月癸亥，==彗星出太微西，柄起上相星下，芒漸長至十餘丈，進掃北斗、紫微、中台==。",
+  "en": "[In the 14th year of Yixi,] 7th month, day guihai [15 September 418], ==a broom star came out west of Taiwei [in Leo and Virgo]. Its handle rose below the star Shangxiang. Its ray slowly grew to more than ten zhang. It went on and swept the Northern Dipper, the Purple Palace [around the pole] and Zhongtai [in Ursa Major]==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n103",
+  "gap": 230
+ },
+ {
+  "year": 418,
+  "when": "Sep 15",
+  "title": "Broom star west of Taiwei",
+  "rank": 2,
+  "image": "cce-418-weishu",
+  "w": 157,
+  "h": 900,
+  "box": [
+   [
+    0.525,
+    0.428,
+    0.424,
+    0.469
+   ],
+   [
+    0.053,
+    0.009,
+    0.424,
+    0.376
+   ]
+  ],
+  "who": "Wei Shou",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, 554",
+  "lang": "zh",
+  "how": "Written about 150 years later from the records of the Northern Wei court.",
+  "text": "九月，==長彗星孛于北斗，轢紫微==。辛酉，==入南宮，凡八十餘日==。",
+  "en": "[In the 3rd year of Taichang,] 9th month [October-November 418], ==a long broom star shone out at the Northern Dipper and ran over Ziwei [around the pole]==. On xinyou [12 November] ==it entered the Southern Palace [Taiwei, in Leo and Virgo]. It was seen for more than 80 days in all==.",
+  "note": "The small characters are a later note on Mercury.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079233.cn/page/n24",
+  "gap": 136
+ },
+ {
+  "year": 418,
+  "when": "Sep 15",
+  "title": "Broom star west of Taiwei",
+  "rank": 3,
+  "image": "cce-418-weishu-2",
+  "w": 255,
+  "h": 900,
+  "box": [
+   [
+    0.707,
+    0.521,
+    0.261,
+    0.469
+   ],
+   [
+    0.326,
+    0.009,
+    0.264,
+    0.795
+   ]
+  ],
+  "who": "Wei Shou",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, 554",
+  "lang": "zh",
+  "how": "Written about 150 years later from the records of the Northern Wei court.",
+  "text": "十二月，==彗星出自天津，入太微，逕北斗，干紫宮，犯天棓，八十餘日及天漢乃滅==。語在崔浩傳。是歲晉安帝殂。",
+  "en": "[In the 3rd year of Taichang,] 12th month [January-February 419], ==a broom star came out at Tianjin [in Cygnus]. It entered Taiwei [in Leo and Virgo], passed the Northern Dipper, pushed into the Purple Palace [around the pole] and trespassed on Tianbang [in Draco]. After more than 80 days it reached the Milky Way and went out==. The account is in the biography of Cui Hao. In this year Emperor An of Jin died.",
+  "note": "The entry runs over two pages; their lines stand side by side here.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079233.cn/page/n24",
+  "gap": 135
+ },
+ {
+  "year": 419,
+  "when": "Feb 17",
+  "title": "Bushy star at the western wall of Taiwei",
+  "rank": 1,
+  "image": "cce-419",
+  "w": 156,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.382,
+    0.424,
+    0.376
+   ]
+  ],
+  "who": "Court history of the Jin dynasty",
+  "work": "Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "lang": "zh",
+  "how": "Written about 250 years later from older histories and the records of the courts.",
+  "text": "恭帝元年正月戊戌，==有星孛于太微西蕃==。占曰：革命之徵。其年，宋有天下。",
+  "en": "In the 1st year of Emperor Gong, 1st month, day wuxu [17 February 419], ==there was a bushy star at the western wall of Taiwei [in Leo and Virgo]==. The reading of the omen: a sign that the mandate changes. In that year Song came to rule all under heaven.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079086.cn/page/n103",
+  "gap": 229
+ },
+ {
+  "year": 422,
+  "when": "Dec 18",
+  "title": "Bushy star in Yingshi and Dongbi",
+  "rank": 1,
+  "image": "cce-422-dec18",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.099,
+    0.428,
+    0.809,
+    0.283
+   ]
+  ],
+  "who": "Shen Yue",
+  "work": "Songshu, chapter 26",
+  "short": "Songshu, about 500",
+  "lang": "zh",
+  "how": "Written about 80 years later from the records of the Song court.",
+  "text": "永初三年十一月戊午，==有星孛於室、壁==。占曰：為兵喪。",
+  "en": "In the 3rd year of Yongchu, 11th month, day wuwu [18 December 422], ==there was a bushy star at Shi and Bi [in Pegasus and Andromeda]==. The reading of the omen: war and mourning.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079142.cn/page/n6",
+  "gap": 78
+ },
+ {
+  "year": 422,
+  "when": "Mar 26",
+  "title": "Bushy star at Xu and Wei",
+  "rank": 1,
+  "image": "cce-422-mar26",
+  "w": 156,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.242,
+    0.424,
+    0.562
+   ]
+  ],
+  "who": "Shen Yue",
+  "work": "Songshu, chapter 26",
+  "short": "Songshu, about 500",
+  "lang": "zh",
+  "how": "Written about 80 years later from the records of the Song court.",
+  "text": "二月辛卯，==有星孛于虛、危，向河津，掃河鼓==。占曰：為兵喪。",
+  "en": "[In the 3rd year of Yongchu,] 2nd month, day xinmao [26 March 422], ==there was a bushy star at Xu and Wei [in Aquarius]. It faced Hejin [in Cygnus] and swept Hegu [Altair]==. The reading of the omen: war and mourning.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079142.cn/page/n4",
+  "gap": 78
+ },
+ {
+  "year": 423,
+  "when": "Dec 13",
+  "title": "Bushy star north of Di",
+  "rank": 1,
+  "image": "cce-423-dec13",
+  "w": 253,
+  "h": 900,
+  "box": [
+   [
+    0.712,
+    0.94,
+    0.256,
+    0.05
+   ],
+   [
+    0.328,
+    0.009,
+    0.266,
+    0.981
+   ],
+   [
+    0.033,
+    0.009,
+    0.266,
+    0.376
+   ]
+  ],
+  "who": "Shen Yue",
+  "work": "Songshu, chapter 26",
+  "short": "Songshu, about 500",
+  "lang": "zh",
+  "how": "Written about 80 years later from the records of the Song court.",
+  "text": "十月戊午，==有星孛於氐北，尾長四丈，西北指，貫攝提，向大角，東行，日長六七尺，十餘日滅==。",
+  "en": "[In the 1st year of Jingping,] 10th month, day wuwu [13 December 423], ==there was a bushy star north of Di [in Libra]. Its tail was four zhang long and pointed northwest. It pierced Sheti [in Boötes] and faced Dajiao [Arcturus]. It moved east and grew by six or seven chi a day. After more than ten days it went out==.",
+  "note": "The entry runs over two pages; their lines stand side by side here.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079142.cn/page/n6",
+  "gap": 77
+ },
+ {
+  "year": 423,
+  "when": "Feb 13",
+  "title": "White bushy star south of Dongbi",
+  "rank": 1,
+  "image": "cce-423-feb13",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.475,
+    0.423,
+    0.516
+   ],
+   [
+    0.054,
+    0.009,
+    0.423,
+    0.423
+   ]
+  ],
+  "who": "Shen Yue",
+  "work": "Songshu, chapter 26",
+  "short": "Songshu, about 500",
+  "lang": "zh",
+  "how": "Written about 80 years later from the records of the Song court.",
+  "text": "少帝景平元年正月乙卯，==有星孛于東壁南，白色，長二丈餘，拂天苑，二十日滅==。",
+  "en": "In the 1st year of Jingping of the Young Emperor, 1st month, day yimao [13 February 423], ==there was a bushy star south of Dongbi [in Pegasus and Andromeda]. It was white and more than two zhang long. It brushed Tianyuan [in Eridanus], and after 20 days it went out==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079142.cn/page/n6",
+  "gap": 77
+ },
+ {
+  "year": 435,
+  "when": "Jun-Jul",
+  "title": "Comet at Xuanyuan",
+  "rank": 1,
+  "image": "cce-435",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.752,
+    0.568,
+    0.213,
+    0.19
+   ],
+   [
+    0.042,
+    0.521,
+    0.213,
+    0.19
+   ]
+  ],
+  "who": "Wei Shou",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, 554",
+  "lang": "zh",
+  "how": "Written about 120 years later from the records of the Northern Wei court.",
+  "text": "元年五月，==彗出軒轅==。… 或曰：==彗出軒轅==，女主有為寇者。",
+  "en": "In the 1st year [of Taiyan], 5th month [June-July 435], ==a broom came out at Xuanyuan [in Leo]==. … Some say: ==a broom comes out at Xuanyuan== when a queen acts as a robber.",
+  "note": "The passage is the note in small characters.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079233.cn/page/n40",
+  "gap": 119
+ },
+ {
+  "year": 436,
+  "when": "Jun 21",
+  "title": "Bushy star at Fang",
+  "rank": 1,
+  "image": "cce-436",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.102,
+    0.289,
+    0.799,
+    0.237
+   ]
+  ],
+  "who": "Wei Shou",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, 554",
+  "lang": "zh",
+  "how": "Written about 100 years later from the records of the Northern Wei court.",
+  "text": "二年五月壬申，==有星孛於房==。占曰：名山崩，有亡國。",
+  "en": "In the 2nd year [of Taiyan], 5th month, day renshen [21 June 436], ==there was a bushy star at Fang [in Scorpius]==. The reading of the omen: a famous mountain collapses, and a state perishes.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079233.cn/page/n41",
+  "gap": 118
+ },
+ {
+  "year": 442,
+  "when": "Nov 10",
+  "title": "Bushy star at Tianlao",
+  "rank": 1,
+  "image": "cce-442",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.099,
+    0.335,
+    0.81,
+    0.656
+   ]
+  ],
+  "who": "Shen Yue",
+  "work": "Songshu, chapter 26",
+  "short": "Songshu, about 500",
+  "lang": "zh",
+  "how": "Written about 60 years later from the records of the Song court.",
+  "text": "元嘉十九年九月，==客星見北斗，漸為彗星，至天苑末滅==。",
+  "en": "In the 19th year of Yuanjia, 9th month [442], ==a guest star was seen at the Northern Dipper. It slowly became a broom star, came to the end of Tianyuan [in Eridanus] and went out==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079142.cn/page/n13",
+  "gap": 58
+ },
+ {
+  "year": 442,
+  "when": "Nov 10",
+  "title": "Bushy star at Tianlao",
+  "rank": 2,
+  "image": "cce-442-weishu",
+  "w": 228,
+  "h": 900,
+  "box": [
+   [
+    0.357,
+    0.009,
+    0.289,
+    0.982
+   ],
+   [
+    0.036,
+    0.009,
+    0.289,
+    0.33
+   ]
+  ],
+  "who": "Wei Shou",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, 554",
+  "lang": "zh",
+  "how": "Written about 100 years later from the records of the Northern Wei court.",
+  "text": "九月乙丑，==有星孛于天牢，入文昌、五車，經昴、畢之間，至天苑，百餘日與宿俱入西方==。",
+  "en": "[In the 3rd year of Zhenjun,] 9th month, day yichou [10 November 442], ==there was a bushy star at Tianlao [in Ursa Major]. It entered Wenchang [in Ursa Major] and Wuche [in Auriga], passed between Mao [the Pleiades] and Bi [in Taurus] and came to Tianyuan [in Eridanus]. After more than 100 days it went down in the west together with the stars of the lodge==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079233.cn/page/n45",
+  "gap": 112
+ },
+ {
+  "year": 449,
+  "when": "Jun-Jul",
+  "title": "Broom star north of Mao",
+  "rank": 1,
+  "image": "cce-449-jun",
+  "w": 157,
+  "h": 900,
+  "box": [
+   [
+    0.525,
+    0.335,
+    0.424,
+    0.283
+   ]
+  ],
+  "who": "Wei Shou",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, 554",
+  "lang": "zh",
+  "how": "Written about 100 years later from the records of the Northern Wei court.",
+  "text": "十年五月，==彗星出于昴北==。此天所以滌除天街而禍髦頭之國也。",
+  "en": "In the 10th year [of Zhenjun], 5th month [June-July 449], ==a broom star came out north of Mao [the Pleiades]==. With this Heaven cleanses the street of Heaven and brings harm to the land of Maotou [the nomads of the north].",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079233.cn/page/n47",
+  "gap": 105
+ },
+ {
+  "year": 449,
+  "when": "Nov",
+  "title": "Broom star entered Taiwei",
+  "rank": 1,
+  "image": "cce-449-nov",
+  "w": 156,
+  "h": 900,
+  "box": [
+   [
+    0.525,
+    0.475,
+    0.424,
+    0.237
+   ]
+  ],
+  "who": "Shen Yue",
+  "work": "Songshu, chapter 26",
+  "short": "Songshu, about 500",
+  "lang": "zh",
+  "how": "Written about 50 years later from the records of the Song court.",
+  "text": "元嘉二十六年十月，==彗星入太微==。十一月，白氣貫北斗。",
+  "en": "In the 26th year of Yuanjia, 10th month [November 449], ==a broom star entered Taiwei [in Leo and Virgo]==. In the 11th month a white vapor pierced the Northern Dipper.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079142.cn/page/n15",
+  "gap": 51
+ },
+ {
+  "year": 449,
+  "when": "Nov",
+  "title": "Broom star entered Taiwei",
+  "rank": 2,
+  "image": "cce-449-nov-weishu",
+  "w": 157,
+  "h": 900,
+  "box": [
+   [
+    0.525,
+    0.289,
+    0.424,
+    0.283
+   ]
+  ],
+  "who": "Wei Shou",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, 554",
+  "lang": "zh",
+  "how": "Written about 100 years later from the records of the Northern Wei court.",
+  "text": "十年十月辛巳，==彗星見于太微==。占曰：兵喪並興，國亂易政，臣賊主。",
+  "en": "In the 10th year [of Zhenjun], 10th month, day xinsi, ==a broom star was seen at Taiwei [in Leo and Virgo]==. The reading of the omen: war and mourning arise together, the state is in disorder and the government changes, and ministers harm their lord.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079233.cn/page/n47",
+  "gap": 105
+ },
+ {
+  "year": 451,
+  "when": "Jun-Jul",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "cce-451",
+  "w": 180,
+  "h": 900,
+  "box": [
+   [
+    0.585,
+    0.661,
+    0.368,
+    0.33
+   ],
+   [
+    0.046,
+    0.009,
+    0.371,
+    0.702
+   ]
+  ],
+  "who": "Shen Yue",
+  "work": "Songshu, chapter 26",
+  "short": "Songshu, about 500",
+  "lang": "zh",
+  "how": "Written about 50 years later from the records of the Song court.",
+  "text": "元嘉二十八年五月，==彗星見卷舌，入太微，逼帝座，犯上相，拂屏，出端門，滅翼、軫==。",
+  "en": "In the 28th year of Yuanjia, 5th month [June-July 451], ==a broom star was seen at Juanshe [in Perseus]. It entered Taiwei [in Leo and Virgo], pressed close to Dizuo, the seat of the emperor, trespassed against Shangxiang, brushed Ping and went out by the gate Duanmen. It went out of sight at Yi and Zhen [in Crater and Corvus]==.",
+  "note": "The entry runs over two pages; their lines stand side by side here.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079142.cn/page/n15",
+  "gap": 49
+ },
+ {
+  "year": 451,
+  "when": "Jun-Jul",
+  "title": "Halley's comet",
+  "rank": 2,
+  "image": "cce-451-weishu",
+  "w": 231,
+  "h": 900,
+  "box": [
+   [
+    0.677,
+    0.661,
+    0.288,
+    0.33
+   ],
+   [
+    0.357,
+    0.009,
+    0.288,
+    0.05
+   ],
+   [
+    0.357,
+    0.521,
+    0.288,
+    0.283
+   ],
+   [
+    0.037,
+    0.009,
+    0.288,
+    0.562
+   ]
+  ],
+  "who": "Wei Shou",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, 554",
+  "lang": "zh",
+  "how": "Written about 100 years later from the records of the Northern Wei court.",
+  "text": "至正平元年五月，==彗星見卷舌，入太微==。卷舌，讒言之戒。六月辛酉，==彗星進逼帝座==。七月乙酉，==犯上相，拂屏，出端門，滅于翼、軫==。",
+  "en": "In the 1st year of Zhengping, 5th month [June-July 451], ==a broom star was seen at Juanshe [in Perseus]. It entered Taiwei [in Leo and Virgo]==. Juanshe, the Rolled Tongue, is a warning of slander. In the 6th month, day xinyou, ==the broom star went on and pressed close to Dizuo, the seat of the emperor==. In the 7th month, day yiyou [15 August], ==it trespassed against Shangxiang, brushed Ping, went out by the gate Duanmen and vanished at Yi and Zhen [in Crater and Corvus]==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079233.cn/page/n48",
+  "gap": 103
+ },
+ {
+  "year": 453,
+  "when": "Feb-Mar",
+  "title": "Bushy star in the west",
+  "rank": 1,
+  "image": "cce-453",
+  "w": 157,
+  "h": 900,
+  "box": [
+   [
+    0.525,
+    0.382,
+    0.426,
+    0.283
+   ]
+  ],
+  "who": "Wei Shou",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, 554",
+  "lang": "zh",
+  "how": "Written about 100 years later from the records of the Northern Wei court.",
+  "text": "高宗興安二年二月，==有星孛于西方==。占曰：凡孛者，非常惡氣所生也。",
+  "en": "In the 2nd year of Xing'an of Gaozong, 2nd month [453], ==there was a bushy star in the west==. The reading of the omen: every bushy star is born of an uncommonly evil vapor.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079233.cn/page/n50",
+  "gap": 101
+ },
+ {
+  "year": 460,
+  "when": "Nov",
+  "title": "Long star at Tiancang",
+  "rank": 1,
+  "image": "cce-460",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.102,
+    0.289,
+    0.804,
+    0.469
+   ]
+  ],
+  "who": "Wei Shou",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, 554",
+  "lang": "zh",
+  "how": "Written about 90 years later from the records of the Northern Wei court.",
+  "text": "和平元年十月，==有長星出於天倉，長丈餘==，饉祥也。",
+  "en": "In the 1st year of Heping, 10th month [November 460], ==a long star came out at Tiancang [in Cetus]. It was more than one zhang long==. It is an omen of famine.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079233.cn/page/n55",
+  "gap": 94
+ },
+ {
+  "year": 461,
+  "when": "Apr 20",
+  "title": "Red long star at Tianjin",
+  "rank": 1,
+  "image": "cce-461",
+  "w": 156,
+  "h": 900,
+  "box": [
+   [
+    0.527,
+    0.289,
+    0.425,
+    0.702
+   ],
+   [
+    0.054,
+    0.009,
+    0.425,
+    0.19
+   ]
+  ],
+  "who": "Wei Shou",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, 554",
+  "lang": "zh",
+  "how": "Written about 90 years later from the records of the Northern Wei court.",
+  "text": "二年三月辛巳，==有長星出天津，色赤，長匹餘，滅而復出，大小百數==。",
+  "en": "In the 2nd year [of Heping], 3rd month, day xinsi [20 April 461], ==a long star came out at Tianjin [in Cygnus]. It was red and longer than a bolt of cloth. It went out and came out again, large and small, about 100 times==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079233.cn/page/n56",
+  "gap": 93
+ },
+ {
+  "year": 464,
+  "when": "Dec-Jan",
+  "title": "Pure white long star at Zhinü",
+  "rank": 1,
+  "image": "cce-464",
+  "w": 156,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.149,
+    0.424,
+    0.562
+   ]
+  ],
+  "who": "Wei Shou",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, 554",
+  "lang": "zh",
+  "how": "Written about 90 years later from the records of the Northern Wei court.",
+  "text": "十一月，==長星出織女，色正白，彗之象也==。女主專制，將由此始。",
+  "en": "[In the 5th year of Heping,] 11th month [December 464-January 465], ==a long star came out at Zhinü [Vega]. It was pure white, the image of a broom==. The rule of a woman was to begin from this.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079233.cn/page/n59",
+  "gap": 90
+ },
+ {
+  "year": 467,
+  "when": "Feb 6",
+  "title": "White vapor from southwest to southeast",
+  "rank": 1,
+  "image": "cce-467",
+  "w": 288,
+  "h": 900,
+  "box": [
+   [
+    0.513,
+    0.289,
+    0.219,
+    0.609
+   ]
+  ],
+  "who": "Xiao Zixian",
+  "work": "Treatise on astronomy, in the Nan Qi shu, chapter 12",
+  "short": "Nan Qi shu, about 530",
+  "lang": "zh",
+  "how": "Written about 60 years later from the records of the Song and Qi courts.",
+  "text": "泰始三年正月十七日，==白氣見西南，東西半天，名曰長庚==。六年九月二十七日，白氣又見東南，長二丈，竝形狀長大，猛過彗星。",
+  "en": "In the 3rd year of Taishi, on the 17th day of the 1st month [6 February 467], ==a white vapor was seen in the southwest. From east to west it covered half the sky. It is called changgeng==. In the 6th year, on the 27th day of the 9th month, a white vapor was seen again, in the southeast. It was two zhang long. Both were long and large in form, and fiercer than a broom star.",
+  "note": "Changgeng is a name for a kind of comet.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06054566.cn/page/n114",
+  "gap": 63
+ },
+ {
+  "year": 498,
+  "when": "Dec",
+  "title": "Broom star at Xuanyuan",
+  "rank": 1,
+  "image": "cce-498",
+  "w": 156,
+  "h": 900,
+  "box": [
+   [
+    0.523,
+    0.754,
+    0.424,
+    0.237
+   ],
+   [
+    0.052,
+    0.009,
+    0.424,
+    0.33
+   ]
+  ],
+  "who": "Wei Shou",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, 554",
+  "lang": "zh",
+  "how": "Written about 60 years later from the records of the Northern Wei court.",
+  "text": "二十二年正月，月又掩軒轅。十一月，==又彗星起軒轅，歷鬼南，及天漢==。",
+  "en": "In the 22nd year [of Taihe], 1st month, the moon again covered Xuanyuan [in Leo]. In the 11th month [December 498] ==a broom star rose at Xuanyuan. It passed south of Gui [in Cancer] and reached the Milky Way==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079233.cn/page/n99",
+  "gap": 56
+ },
+ {
+  "year": 501,
+  "when": "Feb 13",
+  "title": "Long star across the sky",
+  "rank": 1,
+  "image": "cce-501",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.102,
+    0.615,
+    0.806,
+    0.237
+   ]
+  ],
+  "who": "Li Yanshou",
+  "work": "Annals of the Qi, in the Nanshi, chapter 5",
+  "short": "Nanshi, 659",
+  "lang": "zh",
+  "how": "Written about 150 years later from the records of the Southern Qi court.",
+  "text": "乙巳，==長星見，竟天==。",
+  "en": "[In the 3rd year of Yongyuan, 1st month,] day yisi [13 February 501], ==a long star was seen. It stretched across the whole sky==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079004.cn/page/n119",
+  "gap": 158
+ },
+ {
+  "year": 507,
+  "when": "Aug 15",
+  "title": "Bushy star in the northeast",
+  "rank": 1,
+  "image": "cce-507",
+  "w": 228,
+  "h": 900,
+  "box": [
+   [
+    0.677,
+    0.289,
+    0.289,
+    0.283
+   ]
+  ],
+  "who": "Wei Shou",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, 554",
+  "lang": "zh",
+  "how": "Written about 50 years later from the records of the Northern Wei court.",
+  "text": "四年七月己卯，==有星孛于東北==。占曰：是謂天讒，大臣貴人有戮死者。凡孛出東方必以晨，乘日而見，亂氣蔽君明之象也。",
+  "en": "In the 4th year [of Zhengshi], 7th month, day jimao [15 August 507], ==there was a bushy star in the northeast==. The reading of the omen: this is called the slander of Heaven, and high ministers and nobles will be put to death. Whenever a bushy star comes out in the east it is at dawn. It is seen riding the sun, a sign that vapors of disorder cover the light of the ruler.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079233.cn/page/n109",
+  "gap": 47
+ },
+ {
+  "year": 520,
+  "when": "Oct 7",
+  "title": "Broom star like a flame in the east",
+  "rank": 1,
+  "image": "cce-520",
+  "w": 180,
+  "h": 900,
+  "box": [
+   [
+    0.58,
+    0.382,
+    0.373,
+    0.516
+   ]
+  ],
+  "who": "Wei Shou",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, 554",
+  "lang": "zh",
+  "how": "Written about 30 years later from the records of the Northern Wei court.",
+  "text": "正光元年九月辛巳，==有彗星光爛如火，出于東方==，陰動爭明之異也。",
+  "en": "In the 1st year of Zhengguang, 9th month, day xinsi [7 October 520], ==there was a broom star with a glow as bright as fire. It came out in the east==. It is the strange sign that yin moves and contends for brightness.",
+  "note": "The entry runs over two pages; their lines stand side by side here.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079233.cn/page/n127",
+  "gap": 34
+ },
+ {
+  "year": 530,
+  "when": "Aug 29",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "cce-530",
+  "w": 328,
+  "h": 900,
+  "box": [
+   [
+    0.771,
+    0.289,
+    0.204,
+    0.702
+   ],
+   [
+    0.544,
+    0.009,
+    0.204,
+    0.516
+   ],
+   [
+    0.25,
+    0.289,
+    0.202,
+    0.656
+   ]
+  ],
+  "who": "Wei Shou",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, 554",
+  "lang": "zh",
+  "how": "Written about 20 years later from the records of the Northern Wei court.",
+  "text": "七月甲午，==有彗星晨見東北方，在中台東一丈，長六尺，色正白，東北行，西南指==。丁酉，距下台上星西北一尺而晨伏。庚子，==夕見西北方，長尺，東南指，漸移入氐==。至八月己未漸見，癸亥滅。",
+  "en": "[In the 3rd year of Yong'an,] 7th month, day jiawu [29 August 530], ==there was a broom star, seen at dawn in the northeast, one zhang east of Zhongtai [in Ursa Major]. It was six chi long and pure white. It moved northeast and pointed southwest==. On dingyou [1 September] it was one chi northwest of the upper star of Xiatai [in Ursa Major], and at dawn it set. On gengzi [4 September] ==it was seen in the evening in the northwest. It was one chi long and pointed southeast. It slowly moved into Di [in Libra]==. By the 8th month, day jiwei [23 September], it was seen only faintly. On guihai [27 September] it went out.",
+  "note": "The entry runs over two pages; their lines stand side by side here.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079233.cn/page/n139",
+  "gap": 24
+ },
+ {
+  "year": 533,
+  "when": "Mar 1",
+  "title": "Long star of 533",
+  "rank": 1,
+  "image": "cce-533",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.1,
+    0.289,
+    0.799,
+    0.143
+   ]
+  ],
+  "who": "Court history of the Sui dynasty",
+  "work": "Treatise on astronomy, in the Suishu, chapter 21",
+  "short": "Suishu, finished 656",
+  "lang": "zh",
+  "how": "Written about 100 years later from older histories and the records of the courts.",
+  "text": "五年正月己酉，==長星見==。",
+  "en": "In the 5th year [of Zhongdatong], 1st month, day jiyou [1 March 533], ==a long star was seen==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079176.cn/page/n141",
+  "gap": 123
+ },
+ {
+  "year": 535,
+  "when": "Apr-May",
+  "title": "Bushy star at Taiwei",
+  "rank": 1,
+  "image": "cce-535",
+  "w": 158,
+  "h": 900,
+  "box": [
+   [
+    0.526,
+    0.382,
+    0.425,
+    0.609
+   ],
+   [
+    0.054,
+    0.009,
+    0.425,
+    0.05
+   ]
+  ],
+  "who": "Wei Shou",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, 554",
+  "lang": "zh",
+  "how": "Written about 20 years later from the records of the Northern Wei court.",
+  "text": "東魏孝静天平二年，==有星孛于太微，歷下台及室、壁而滅==。",
+  "en": "In the 2nd year of Tianping of Emperor Xiaojing of the Eastern Wei [535], ==there was a bushy star at Taiwei [in Leo and Virgo]. It passed Xiatai [in Ursa Major] and came to Shi and Bi [in Pegasus and Andromeda], where it went out==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079233.cn/page/n148",
+  "gap": 19
+ },
+ {
+  "year": 539,
+  "when": "Nov 17",
+  "title": "Broom star from Nandou",
+  "rank": 1,
+  "image": "cce-539",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.526,
+    0.289,
+    0.425,
+    0.702
+   ],
+   [
+    0.054,
+    0.009,
+    0.425,
+    0.05
+   ],
+   [
+    0.054,
+    0.289,
+    0.425,
+    0.143
+   ]
+  ],
+  "who": "Court history of the Sui dynasty",
+  "work": "Treatise on astronomy, in the Suishu, chapter 21",
+  "short": "Suishu, finished 656",
+  "lang": "zh",
+  "how": "Written about 100 years later from older histories and the records of the courts.",
+  "text": "五年十月辛丑，==彗出南斗，長一尺餘，東南指，漸長一丈餘==，十一月乙卯，==至婁滅==。",
+  "en": "In the 5th year [of Datong], 10th month, day xinchou [17 November 539], ==a broom came out at the Southern Dipper [in Sagittarius]. It was more than one chi long and pointed southeast. It slowly grew to more than one zhang==. In the 11th month, day yimao [1 December], ==it came to Lou [in Aries] and went out==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079176.cn/page/n142",
+  "gap": 117
+ },
+ {
+  "year": 560,
+  "when": "Oct 9",
+  "title": "Broom star pointing southwest",
+  "rank": 1,
+  "image": "cce-560",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.526,
+    0.195,
+    0.425,
+    0.469
+   ]
+  ],
+  "who": "Court history of the Sui dynasty",
+  "work": "Treatise on astronomy, in the Suishu, chapter 21",
+  "short": "Suishu, finished 656",
+  "lang": "zh",
+  "how": "Written about 100 years later from older histories and the records of the courts.",
+  "text": "九月癸丑，==彗星長四尺見，芒指西南==。占曰：彗星見則敵國兵起，得本者勝。",
+  "en": "[In the 1st year of Tianjia,] 9th month, day guichou [9 October 560], ==a broom star four chi long was seen. Its ray pointed southwest==. The reading of the omen: when a broom star is seen, enemy states take up arms, and the one that holds the root wins.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079176.cn/page/n145",
+  "gap": 96
+ },
+ {
+  "year": 565,
+  "when": "Apr 21",
+  "title": "Broom star of April 565",
+  "rank": 1,
+  "image": "cce-565-apr21",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.527,
+    0.801,
+    0.426,
+    0.143
+   ]
+  ],
+  "who": "Court history of the Sui dynasty",
+  "work": "Treatise on astronomy, in the Suishu, chapter 21",
+  "short": "Suishu, finished 656",
+  "lang": "zh",
+  "how": "Written about 90 years later from older histories and the records of the courts.",
+  "text": "三月戊子，==彗星見==。占曰：除舊布新，有易王。至四月，傳位於太子，改元。",
+  "en": "[In the 4th year of Heqing,] 3rd month, day wuzi [21 April 565], ==a broom star was seen==. The reading of the omen: the old is swept away, the new is set out, and the king changes. In the 4th month [the emperor] passed the throne to the crown prince and changed the name of the era.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079176.cn/page/n159",
+  "gap": 91
+ },
+ {
+  "year": 565,
+  "when": "Jul 22",
+  "title": "Broom star at Santai",
+  "rank": 1,
+  "image": "cce-565-jul22",
+  "w": 222,
+  "h": 900,
+  "box": [
+   [
+    0.677,
+    0.428,
+    0.288,
+    0.516
+   ],
+   [
+    0.357,
+    0.335,
+    0.288,
+    0.376
+   ],
+   [
+    0.037,
+    0.242,
+    0.288,
+    0.19
+   ]
+  ],
+  "who": "Court history of the Sui dynasty",
+  "work": "Treatise on astronomy, in the Suishu, chapter 21",
+  "short": "Suishu, finished 656",
+  "lang": "zh",
+  "how": "Written about 90 years later from older histories and the records of the courts.",
+  "text": "六月庚申，==彗星出三台，入文昌，犯上將==，後經紫宮西垣入危，==漸長一丈餘，指室、壁==，後百餘日稍短，長二尺五寸，==在虛、危滅==。",
+  "en": "[In the 5th year of Baoding,] 6th month, day gengshen [22 July 565], ==a broom star came out at Santai [in Ursa Major]. It entered Wenchang [in Ursa Major] and trespassed against Shangjiang==. Later it passed the western wall of the Purple Palace [around the pole] and entered Wei [in Aquarius and Pegasus]. ==It slowly grew to more than one zhang and pointed at Shi and Bi [in Pegasus and Andromeda]==. After more than 100 days it had become a little shorter, two chi and five cun, and ==it went out at Xu and Wei [in Aquarius]==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079176.cn/page/n166",
+  "gap": 91
+ },
+ {
+  "year": 568,
+  "when": "Jul 20",
+  "title": "Bushy star at Dongjing",
+  "rank": 1,
+  "image": "cce-568-jul20",
+  "w": 223,
+  "h": 900,
+  "box": [
+   [
+    0.675,
+    0.894,
+    0.288,
+    0.097
+   ],
+   [
+    0.356,
+    0.009,
+    0.288,
+    0.656
+   ],
+   [
+    0.356,
+    0.894,
+    0.288,
+    0.097
+   ],
+   [
+    0.036,
+    0.009,
+    0.288,
+    0.283
+   ]
+  ],
+  "who": "Court history of the Sui dynasty",
+  "work": "Treatise on astronomy, in the Suishu, chapter 21",
+  "short": "Suishu, finished 656",
+  "lang": "zh",
+  "how": "Written about 90 years later from older histories and the records of the courts.",
+  "text": "六月甲戌，==彗見東井，長一丈，上白下赤而銳，漸東行==，至七月癸卯，==在鬼北八寸所乃滅==。",
+  "en": "[In the 3rd year of Tianhe,] 6th month, day jiaxu [20 July 568], ==a broom was seen at Dongjing [in Gemini]. It was one zhang long, white above and red below, and pointed. It slowly moved east==. In the 7th month, day guimao [18 August], ==it was about eight cun north of Gui [in Cancer] and then went out==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079176.cn/page/n169",
+  "gap": 88
+ },
+ {
+  "year": 568,
+  "when": "Jul 28",
+  "title": "Guest star east of Di",
+  "rank": 1,
+  "image": "cce-568-jul28",
+  "w": 294,
+  "h": 900,
+  "box": [
+   [
+    0.755,
+    0.242,
+    0.218,
+    0.749
+   ],
+   [
+    0.513,
+    0.102,
+    0.218,
+    0.33
+   ],
+   [
+    0.27,
+    0.801,
+    0.218,
+    0.19
+   ],
+   [
+    0.028,
+    0.009,
+    0.218,
+    0.376
+   ]
+  ],
+  "who": "Court history of the Sui dynasty",
+  "work": "Treatise on astronomy, in the Suishu, chapter 21",
+  "short": "Suishu, finished 656",
+  "lang": "zh",
+  "how": "Written about 90 years later from older histories and the records of the courts.",
+  "text": "七月己未，==客星見房、心，白如粉絮，大如斗，漸大，東行==，八月，==入天市，長如匹所==，復東行，犯河鼓右將。癸未，犯瓠瓜，又入室，犯離宮。九月壬寅，入奎，稍小。壬戌，==至婁北一尺所滅，凡六十九日==。",
+  "en": "[In the 3rd year of Tianhe,] 7th month, day jiwei [3 September 568], ==a guest star was seen at Fang and Xin [in Scorpius]. It was white like loose cotton and as large as a dou. It slowly grew larger and moved east==. In the 8th month ==it entered Tianshi [in Ophiuchus] and was about as long as a bolt of cloth==. It moved east again and trespassed against the right general of Hegu [in Aquila]. On guiwei [27 September] it trespassed against Hugua [in Delphinus]. Then it entered Shi and trespassed against Ligong [in Pegasus]. In the 9th month, day renyin [16 October], it entered Kui [in Andromeda] and grew a little smaller. On renxu [5 November] ==it came to about one chi north of Lou [in Aries] and went out, after 69 days in all==.",
+  "note": "This passage follows the comet from September. A dou is a measure of grain.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079176.cn/page/n169",
+  "gap": 88
+ },
+ {
+  "year": 574,
+  "when": "Apr 4",
+  "title": "Bluish-white guest star near Wuche",
+  "rank": 1,
+  "image": "cce-574-apr4",
+  "w": 221,
+  "h": 900,
+  "box": [
+   [
+    0.678,
+    0.289,
+    0.289,
+    0.702
+   ],
+   [
+    0.357,
+    0.009,
+    0.289,
+    0.423
+   ],
+   [
+    0.036,
+    0.382,
+    0.289,
+    0.283
+   ]
+  ],
+  "who": "Court history of the Sui dynasty",
+  "work": "Treatise on astronomy, in the Suishu, chapter 21",
+  "short": "Suishu, finished 656",
+  "lang": "zh",
+  "how": "Written about 80 years later from older histories and the records of the courts.",
+  "text": "三年二月戊午，==客星大如桃，青白色，出五車東南三尺所，漸東行，稍長二尺所==，至四月壬辰，入文昌，丁未，入北斗魁中，後出魁，漸小，==凡見九十三日==。",
+  "en": "In the 3rd year [of Jiande], 2nd month, day wuwu [4 April 574], ==a guest star as large as a peach and bluish white came out about three chi southeast of Wuche [in Auriga]. It slowly moved east and grew a little, to about two chi==. In the 4th month, day renchen [8 May], it entered Wenchang [in Ursa Major]. On dingwei [23 May] it entered the bowl of the Northern Dipper. Later it came out of the bowl and slowly grew smaller. ==It was seen for 93 days in all==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079176.cn/page/n174",
+  "gap": 82
+ },
+ {
+  "year": 574,
+  "when": "May 31",
+  "title": "Reddish-white bushy star outside Ziwei",
+  "rank": 1,
+  "image": "cce-574-may31",
+  "w": 246,
+  "h": 900,
+  "box": [
+   [
+    0.708,
+    0.754,
+    0.26,
+    0.237
+   ],
+   [
+    0.419,
+    0.009,
+    0.26,
+    0.982
+   ],
+   [
+    0.033,
+    0.195,
+    0.263,
+    0.237
+   ]
+  ],
+  "who": "Court history of the Sui dynasty",
+  "work": "Treatise on astronomy, in the Suishu, chapter 21",
+  "short": "Suishu, finished 656",
+  "lang": "zh",
+  "how": "Written about 80 years later from older histories and the records of the courts.",
+  "text": "四月乙卯，==星孛於紫宮垣外，大如拳，赤白，指五帝座，漸東南行，稍長一丈五尺==，五月甲子，==至上台北滅==。",
+  "en": "[In the 3rd year of Jiande,] 4th month, day yimao [31 May 574], ==there was a bushy star outside the wall of the Purple Palace [around the pole]. It was as large as a fist and reddish white, and it pointed at Wudizuo [in Leo]. It slowly moved southeast and grew a little, to one zhang and five chi==. In the 5th month, day jiazi [9 June], ==it came north of Shangtai [in Ursa Major] and went out==.",
+  "note": "The entry runs over two pages; their lines stand side by side here.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079176.cn/page/n174",
+  "gap": 82
+ },
+ {
+  "year": 575,
+  "when": "Apr 27",
+  "title": "Bushy star at Dajiao",
+  "rank": 1,
+  "image": "cce-575",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.1,
+    0.475,
+    0.798,
+    0.283
+   ]
+  ],
+  "who": "Court history of the Sui dynasty",
+  "work": "Treatise on astronomy, in the Suishu, chapter 21",
+  "short": "Suishu, finished 656",
+  "lang": "zh",
+  "how": "Written about 80 years later from older histories and the records of the courts.",
+  "text": "宣帝太建七年四月景戌，==有星孛于大角==。占曰：人主亡。",
+  "en": "In the 7th year of Taijian of Emperor Xuan, 4th month, day bingxu [27 April 575], ==there was a bushy star at Dajiao [Arcturus]==. The reading of the omen: the ruler dies.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079176.cn/page/n152",
+  "gap": 81
+ },
+ {
+  "year": 582,
+  "when": "Jan 15",
+  "title": "Broom star in the southwest",
+  "rank": 1,
+  "image": "cce-582",
+  "w": 154,
+  "h": 900,
+  "box": [
+   [
+    0.054,
+    0.009,
+    0.425,
+    0.237
+   ]
+  ],
+  "who": "Court history of the Sui dynasty",
+  "work": "Treatise on astronomy, in the Suishu, chapter 21",
+  "short": "Suishu, finished 656",
+  "lang": "zh",
+  "how": "Written about 70 years later from older histories and the records of the courts.",
+  "text": "辛巳，==彗星見西南==。占曰：有兵喪。明年，帝崩。",
+  "en": "[In the 13th year of Taijian, 12th month,] day xinsi [15 January 582], ==a broom star was seen in the southwest==. The reading of the omen: there will be war and mourning. In the next year the emperor died.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079176.cn/page/n154",
+  "gap": 74
+ },
+ {
+  "year": 583,
+  "when": "Feb 20",
+  "title": "Tumbleweed star",
+  "rank": 1,
+  "image": "cce-583",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.101,
+    0.475,
+    0.798,
+    0.143
+   ]
+  ],
+  "who": "Court history of the Sui dynasty",
+  "work": "Treatise on astronomy, in the Suishu, chapter 21",
+  "short": "Suishu, finished 656",
+  "lang": "zh",
+  "how": "Written about 70 years later from older histories and the records of the courts.",
+  "text": "後主至德元年正月壬戌，==蓬星見==。占曰：必有亡國亂臣。",
+  "en": "In the 1st year of Zhide of the Last Ruler, 1st month, day renxu [20 February 583], ==a tumbleweed star was seen==. The reading of the omen: there is sure to be a state that perishes and a rebellious minister.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079176.cn/page/n154",
+  "gap": 73
+ },
+ {
+  "year": 588,
+  "when": "Nov 22",
+  "title": "Bushy star at Qianniu",
+  "rank": 1,
+  "image": "cce-588",
+  "w": 175,
+  "h": 900,
+  "box": [
+   [
+    0.595,
+    0.661,
+    0.364,
+    0.283
+   ]
+  ],
+  "who": "Court history of the Sui dynasty",
+  "work": "Treatise on astronomy, in the Suishu, chapter 21",
+  "short": "Suishu, finished 656",
+  "lang": "zh",
+  "how": "Written about 70 years later from older histories and the records of the courts.",
+  "text": "十月甲子，==有星孛于牽牛==。占曰：臣殺君，天下合謀。",
+  "en": "[In the 8th year of Kaihuang,] 10th month, day jiazi [22 November 588], ==there was a bushy star at Qianniu [in Capricornus]==. The reading of the omen: ministers kill their lord, and all under heaven plots together.",
+  "note": "The entry runs over two pages; their lines stand side by side here.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079176.cn/page/n187",
+  "gap": 68
+ },
+ {
+  "year": 595,
+  "when": "Jan 9",
+  "title": "Broom star at Xu and Wei",
+  "rank": 1,
+  "image": "cce-595",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.382,
+    0.425,
+    0.469
+   ]
+  ],
+  "who": "Court history of the Sui dynasty",
+  "work": "Treatise on astronomy, in the Suishu, chapter 21",
+  "short": "Suishu, finished 656",
+  "lang": "zh",
+  "how": "Written about 60 years later from older histories and the records of the courts.",
+  "text": "十四年十一月癸未，==有彗星孛于虛、危及奎、婁==，齊、魯之分野。",
+  "en": "In the 14th year [of Kaihuang], 11th month, day guiwei [9 January 595], ==there was a broom star that shone out at Xu and Wei [in Aquarius] and at Kui and Lou [in Andromeda and Aries]==. This is the division of Qi and Lu.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079176.cn/page/n188",
+  "gap": 61
+ },
+ {
+  "year": 607,
+  "when": "Apr 4",
+  "title": "Long star across the sky in the west",
+  "rank": 1,
+  "image": "cce-607-apr4",
+  "w": 225,
+  "h": 900,
+  "box": [
+   [
+    0.678,
+    0.289,
+    0.289,
+    0.702
+   ],
+   [
+    0.357,
+    0.242,
+    0.289,
+    0.33
+   ],
+   [
+    0.036,
+    0.475,
+    0.289,
+    0.19
+   ]
+  ],
+  "who": "Court history of the Sui dynasty",
+  "work": "Treatise on astronomy, in the Suishu, chapter 21",
+  "short": "Suishu, finished 656",
+  "lang": "zh",
+  "how": "Written about 50 years later from older histories and the records of the courts.",
+  "text": "三年三月辛亥，==長星見西方，竟天，干歷奎、婁、角、亢而沒==，至九月辛未，==轉見南方，亦竟天==，又干角、亢，頻掃太微帝座，干犯列宿，唯不及參、井，==經歲乃滅==。",
+  "en": "In the 3rd year [of Daye], 3rd month, day xinhai [4 April 607], ==a long star was seen in the west. It stretched across the whole sky, passed Kui and Lou [in Andromeda and Aries] and Jiao and Kang [in Virgo], and sank==. In the 9th month, day xinwei [21 October], ==it turned and was seen in the south. Again it stretched across the whole sky==. It again trespassed against Jiao and Kang, and many times swept Dizuo in Taiwei [in Leo]. It trespassed against all the lodges, and only did not reach Shen and Jing [in Orion and Gemini]. ==When the year had passed, it went out==.",
+  "note": "A lodge is one of the 28 star groups along the path of the moon.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079176.cn/page/n190",
+  "gap": 49
+ },
+ {
+  "year": 607,
+  "when": "Feb 28",
+  "title": "Halley's comet",
+  "rank": 1,
+  "image": "cce-607-feb28",
+  "w": 226,
+  "h": 900,
+  "box": [
+   [
+    0.678,
+    0.382,
+    0.289,
+    0.562
+   ],
+   [
+    0.358,
+    0.615,
+    0.289,
+    0.376
+   ],
+   [
+    0.037,
+    0.009,
+    0.289,
+    0.935
+   ]
+  ],
+  "who": "Li Yanshou",
+  "work": "Annals of the Sui, in the Beishi, chapter 12",
+  "short": "Beishi, 659",
+  "lang": "zh",
+  "how": "Written about 50 years later from the records of the Sui court.",
+  "text": "景子，==長星竟天，出於東壁，二旬而止==。是月，武陽郡上言河水清。二月己丑，==彗星見於東井、文昌，歷大陵、五車、北河，入太微，掃帝座，前後百餘日而止==。",
+  "en": "[In the 3rd year of Daye, 1st month,] day bingzi [28 February 607], ==a long star stretched across the whole sky. It came out at Dongbi [in Pegasus and Andromeda], and after 20 days it ended==. In that month the commandery of Wuyang reported that the water of the Yellow River was clear. In the 2nd month, day jichou [13 March], ==a broom star was seen at Dongjing [in Gemini] and Wenchang [in Ursa Major]. It passed Daling [in Perseus], Wuche [in Auriga] and Beihe [in Gemini], entered Taiwei [in Leo and Virgo] and swept Dizuo, the seat of the emperor. After more than 100 days in all it ended==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079037.cn/page/n114",
+  "gap": 52
+ },
+ {
+  "year": 607,
+  "when": "Jun 25",
+  "title": "Bushy star at Wenchang and Shangjiang",
+  "rank": 1,
+  "image": "cce-607-jun25",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.1,
+    0.335,
+    0.808,
+    0.609
+   ]
+  ],
+  "who": "Li Yanshou",
+  "work": "Annals of the Sui, in the Beishi, chapter 12",
+  "short": "Beishi, 659",
+  "lang": "zh",
+  "how": "Written about 50 years later from the records of the Sui court.",
+  "text": "癸酉，==有星孛于文昌上將，星常皆動搖==。",
+  "en": "[In the 3rd year of Daye, 5th month,] day guiyou [25 June 607], ==there was a bushy star at Shangjiang in Wenchang [in Ursa Major]. The stars kept shaking, all of them==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079037.cn/page/n118",
+  "gap": 52
+ },
+ {
+  "year": 608,
+  "when": "Oct 22",
+  "title": "Broom star at Wuche",
+  "rank": 1,
+  "image": "cce-608",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.101,
+    0.382,
+    0.801,
+    0.562
+   ]
+  ],
+  "who": "Li Yanshou",
+  "work": "Annals of the Sui, in the Beishi, chapter 12",
+  "short": "Beishi, 659",
+  "lang": "zh",
+  "how": "Written about 50 years later from the records of the Sui court.",
+  "text": "戊寅，==彗星出五車，掃文昌，至房而滅==。",
+  "en": "[In the 4th year of Daye, 9th month,] day wuyin [22 October 608], ==a broom star came out at Wuche [in Auriga]. It swept Wenchang [in Ursa Major], came to Fang [in Scorpius] and went out==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079037.cn/page/n125",
+  "gap": 51
+ },
+ {
+  "year": 615,
+  "when": "Jul",
+  "title": "Dark bushy star moving toward Ziwei",
+  "rank": 1,
+  "image": "cce-615",
+  "w": 226,
+  "h": 900,
+  "box": [
+   [
+    0.678,
+    0.242,
+    0.289,
+    0.749
+   ],
+   [
+    0.357,
+    0.009,
+    0.289,
+    0.981
+   ],
+   [
+    0.036,
+    0.009,
+    0.289,
+    0.05
+   ]
+  ],
+  "who": "Court history of the Sui dynasty",
+  "work": "Treatise on astronomy, in the Suishu, chapter 21",
+  "short": "Suishu, finished 656",
+  "lang": "zh",
+  "how": "Written about 40 years later from older histories and the records of the courts.",
+  "text": "十一年六月，==有星孛于文昌東南，長五六寸，色黑而銳，夜動搖，西北行，數日至文昌，去宮四五寸，不入，却行而滅==。",
+  "en": "In the 11th year [of Daye], 6th month [July 615], ==there was a bushy star southeast of Wenchang [in Ursa Major]. It was five or six cun long, black and pointed. At night it shook. It moved northwest, and after some days it came to Wenchang, four or five cun from the Palace [around the pole]. It did not enter, but moved back and went out==.",
+  "note": "A cun is a tenth of a chi.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079176.cn/page/n192",
+  "gap": 41
+ },
+ {
+  "year": 617,
+  "when": "Jul",
+  "title": "Reddish-yellow bushy star in Taiwei",
+  "rank": 1,
+  "image": "cce-617-jul",
+  "w": 150,
+  "h": 900,
+  "box": [
+   [
+    0.524,
+    0.521,
+    0.424,
+    0.469
+   ],
+   [
+    0.053,
+    0.009,
+    0.424,
+    0.516
+   ]
+  ],
+  "who": "Court history of the Sui dynasty",
+  "work": "Treatise on astronomy, in the Suishu, chapter 21",
+  "short": "Suishu, finished 656",
+  "lang": "zh",
+  "how": "Written about 40 years later from older histories and the records of the courts.",
+  "text": "六月，==有星孛于太微五帝座，色黃赤，長三四尺所，數日而滅==。占曰：有亡國，有殺君。",
+  "en": "[In the 13th year of Daye,] 6th month [July 617], ==there was a bushy star at Wudizuo in Taiwei [in Leo]. It was yellowish red and about three or four chi long, and after some days it went out==. The reading of the omen: a state perishes, and a ruler is killed.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079176.cn/page/n194",
+  "gap": 39
+ },
+ {
+  "year": 617,
+  "when": "Oct",
+  "title": "Broom star at Yingshi",
+  "rank": 1,
+  "image": "cce-617-oct",
+  "w": 227,
+  "h": 900,
+  "box": [
+   [
+    0.036,
+    0.196,
+    0.289,
+    0.283
+   ]
+  ],
+  "who": "Li Yanshou",
+  "work": "Annals of the Sui, in the Beishi, chapter 12",
+  "short": "Beishi, 659",
+  "lang": "zh",
+  "how": "Written about 40 years later from the records of the Sui court.",
+  "text": "是月，武陽郡丞元寶藏以郡叛歸李密，與賊帥李文相攻陷黎陽倉。==彗星見於營室==。",
+  "en": "In that month [the 9th month of the 13th year of Daye, October 617] Yuan Baozang, the vice-governor of Wuyang, rebelled with his commandery and went over to Li Mi. With the bandit leader Li Wenxiang he attacked and took the granary at Liyang. ==A broom star was seen at Yingshi [in Pegasus]==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079037.cn/page/n169",
+  "gap": 42
  }
 ]
