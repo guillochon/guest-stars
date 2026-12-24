@@ -6,6 +6,7 @@ import json
 import re
 
 from egs import DATA
+from egs.excerpts import rows
 
 LISTS = r"(?:catalogs?|lists?|annals?|chronicles?|Chronicles?|Annals|Pingré|Fritz|Link|Goryeosa|sillok|Songshi|Mingshi|records?|diary|gazettes?)"
 RULES = {
@@ -25,6 +26,9 @@ def test_descriptions_follow_the_writing_rules():
         texts = [(f"{r['year']} {r['title']}", r["detail"]) for r in csv.DictReader(f)]
     texts += [(f"summary of {r['year']} {r['title']}", r.get("summary", ""))
               for r in json.loads((DATA / "paragraphs.json").read_text(encoding="utf-8"))]
+    # In an excerpt, our own words: not the record, and not a translation that somebody published.
+    texts += [(f"{k} of the excerpt {r['short']} ({r['year']})", r[k].replace("==", "")) for r in rows()
+              for k in ("how", "print", "note", "held", "en") if r.get(k) and not (k == "en" and r.get("by"))]
     found = [f"{where}: {rule}: ...{text[max(0, m.start() - 30):m.end() + 30]}..."
              for where, text in texts for rule, pattern in RULES.items() for m in re.finditer(pattern, text)]
     assert not found, "see writing-style.md\n" + "\n".join(found)

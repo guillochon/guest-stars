@@ -137,7 +137,12 @@
    "All three published French": "china",
    "Two more proposals": "americas",
    "Martins and colleagues": "americas",
-   "Filipović": "americas"
+   "Filipović": "americas",
+   "The Song astronomer Liu": "china",
+   "It was still bright in February": "china",
+   "The earliest life of Liu": "china",
+   "By our calculation the Sun": "china",
+   "No Maya record": "americas"
   }
  },
  {
@@ -302,11 +307,19 @@
   "year": 1572,
   "when": "Nov 8",
   "title": "Supernova of 1572",
-  "summary": "A new star in Cassiopeia, as bright as Venus or brighter, appeared in November 1572. It could be seen by day at first and faded from sight in 1574. It was seen from Korea and China to Yemen, Italy, Germany and Spain.",
+  "summary": "A new star in Cassiopeia, as bright as Venus or brighter, appeared in November 1572. It could be seen by day at first and faded from sight in 1574. It was seen from Korea and China to Persia, Yemen, Italy, Germany and Spain, and probably from Mexico.",
   "move": {
    "A short chronicle kept": "rome",
    "It is very likely this star": "rome",
-   "The revised annals": "korea"
+   "The revised annals": "korea",
+   "The Nahua historian": "americas",
+   "Acolhuacan is the country": "americas",
+   "He gives no month, and": "americas",
+   "In Persia the historian": "meso",
+   "That is between about": "meso",
+   "It lasted for nine months": "meso",
+   "Hasan Rumlu,": "meso",
+   "By our calculation the new star": "meso"
   }
  },
  {
@@ -318,6 +331,19 @@
    "At Safed in Galilee": "study",
    "Hayakawa et al. (2021) match": "study",
    "At Leuven": "study"
+  }
+ },
+ {
+  "year": 1596,
+  "when": "Aug 5",
+  "title": "Broom star in the northwest",
+  "summary": "A comet was seen from East Asia to Europe in the summer of 1596. The astronomer Sulayman at Istanbul reports it three weeks before the reports from Europe and Korea.",
+  "move": {
+   "At Eggelingen": "rome",
+   "On the galleon": "china",
+   "The ship was wrecked": "china",
+   "By our calculation from its orbit": "meso",
+   "He also reports": "meso"
   }
  },
  {
@@ -413,13 +439,23 @@
   "year": 1843,
   "when": "Mar",
   "title": "Great eruption of Eta Carinae",
-  "summary": "",
+  "summary": "The star Eta Carinae flared in March 1843 until only Sirius was brighter, and faded from view by the late 1860s. It was noted by the Boorong people of Australia and at Calcutta.",
   "move": {
    "Eta Carinae, in": "summary",
    "It had erupted": "study",
    "From the motions": "study",
    "Teames proposed": "study",
-   "That date came": "study"
+   "That date came": "study",
+   "Eta Carinae, in the southern sky,": "summary"
+  }
+ },
+ {
+  "year": 1843,
+  "when": "Mar",
+  "title": "Great eruption of Eta Carinae",
+  "summary": "",
+  "move": {
+   "At Calcutta in": "meso"
   }
  },
  {

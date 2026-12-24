@@ -147,7 +147,7 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1604,Oct 10,Supernova of 1604,Europe,Prague,50.09,14.42,inferred,,Johannes Kepler
 1604,Oct 10,Supernova of 1604,Persia,Kars,40.6,43.1,named,Oct 10,"Jalal, astrologer to Shah Abbas, in camp near the town"
 1604,Oct 10,Supernova of 1604,Islamic world,San'a,15.35,44.21,inferred,Sep 25-Oct 24,"the Rawh al-ruh, with its month corrected"
-1607,Sep 21,Halley's comet,Nahua,Mexico City,19.43,-99.13,inferred,Sep 21,Chimalpahin
+1607,Sep 21,Halley's comet,Nahua|Americas,Mexico City,19.43,-99.13,inferred,Sep 21,Chimalpahin; Juan de Torquemada
 1612,Mar 30,Scheiner's star in Leo,Europe,Ingolstadt,48.76,11.42,inferred,Mar 30,Christoph Scheiner
 1618,Aug 25,Comet 1618 I,Korea,Seoul,37.57,126.98,region,Aug 28,Korean records
 1618,Aug 25,Comet 1618 I,West Africa,Timbuktu,16.77,-3.01,named,Sep 21-30,al-Sa'di's Tarikh al-Sudan
@@ -278,8 +278,47 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1887,,The Lesser Eruption of Eta Carinae,Americas,"Córdoba, Argentina",-31.42,-64.18,named,mid-1887,John Thome
 1892,Feb 1,Nova Aurigae 1892,Europe,Edinburgh,55.95,-3.19,named,Feb 1,Thomas Anderson
 1893,Jul 10,"Nova Normae 1893, IL Normae",Americas,Arequipa,-16.4,-71.54,named,Jul 10,"a plate, on which Mrs. Fleming found it in October"
-1895,Mar 16,SN 1895A in the galaxy NGC 4424,Europe,Heidelberg,49.41,8.69,named,Mar 16,Max Wolf
+1895,Mar 17,SN 1895A in the galaxy NGC 4424,Europe,Heidelberg,49.41,8.69,named,Mar 17,Max Wolf
 1895,Jul 8,"Z Centauri, SN 1895B in the galaxy NGC 5253",Americas,Arequipa,-16.4,-71.54,named,Jul 8,the Harvard station's plates
 1895,Apr 8,"Nova Carinae 1895, RS Carinae",Americas,Arequipa,-16.4,-71.54,named,Apr 8,"plates, on which Mrs. Fleming found it"
 1897,Oct 15,"HV 849, a nova in the Small Magellanic Cloud",Americas,Arequipa,-16.4,-71.54,named,Oct,Harvard plates
 1900,Jun 20,"V2487 Ophiuchi, first known eruption",Americas,Arequipa,-16.4,-71.54,named,Jun 20,a Harvard plate
+1572,Nov 8,Supernova of 1572,Americas,Jalisco,20.3,-103.3,inferred,1572,"Antonio Tello's chronicle of Jalisco, written about 1650"
+1604,Oct 10,Supernova of 1604,Americas,Mexico City,19.43,-99.13,inferred,first days of October,Enrico Martínez
+1733,May 17,Comet seen from the Cape and from Potosí,Americas,Potosí,-19.58,-65.75,named,May 17,Bartolomé Arzáns
+1733,May 17,Comet seen from the Cape and from Potosí,South Africa,False Bay,-34.2,18.6,named,May 17,a ship off False Bay
+1607,Sep 21,Halley's comet,Americas,Parras,25.44,-102.18,inferred,,the Laguna people
+1596,Aug 5,Broom star in the northwest,Philippines,Manila,14.59,120.97,inferred,before Jul 12,a passenger on the San Felipe
+1843,Mar,Great eruption of Eta Carinae,India,Calcutta,22.57,88.36,named,Mar 1843,W. S. Mackay
+1577,Nov 1,Great comet of 1577,Americas,Peru,-12.05,-77.04,inferred,Nov 1,José de Acosta
+1251,Nov 6,A star fell by day beside the dam of Sayyan,Islamic world,"Sayyan, south of San'a",15.17,44.32,named,Nov 6,men on the march with the imam
+1256,Jul 9,"Smoke over Yemen, the Sun and Moon like clots of blood",Islamic world,Yemen,15.35,44.21,inferred,Jul 9,the author of the imam's life
+1339,Aug-Sep,A star fell with thunder and set the woods alight behind Tripoli,Islamic world,"Tripoli, Lebanon",34.44,35.85,named,,"people of the mountains, as al-Dhahabi reports"
+1543,,A great comet over New Spain before the plague,Americas,Huejotzingo,19.16,-98.41,named,Dec,"people of the town, as Grijalva reports"
+1544,May,A sword of fire over La Purificación,Americas,"La Purificación, Jalisco",19.72,-104.6,named,May,"people of the town, as Grijalva reports"
+1553,Jan 13,Three suns and two moons over Porco,Americas,Porco,-19.79,-65.98,named,Jan 13,people at the mines
+1553,Jun 1,A fireball over Cuzco on Corpus Christi morning,Americas,Cuzco,-13.52,-71.97,named,Jun 1,Garcilaso de la Vega
+1576,,Three blood-red suns before the great plague of Mexico,Americas,Tlaxcala,19.32,-98.24,inferred,,Diego Muñoz Camargo
+1581,Dec,A globe of fire burst over the hills of Potosí,Americas,Potosí,-19.58,-65.75,named,end of 1581,"people of the town, as Arzáns reports"
+1602,Nov 4,A notary's sworn record of a red aurora in the Pacific,Americas,"Pacific, 200 leagues from land",38.5,-136,inferred,Nov 4,the notary Sebastián Solano
+1602,,Pieces picked up after a daytime fall at Wadi Jayr,Islamic world,Sa'da,16.94,43.76,inferred,1602-1603,"people of the place, as al-Sharafi reports"
+1603,Apr 6,Two comets fight over Manila,Philippines,Manila,14.59,120.97,named,Apr 6,people of the city
+1607,Jun 4,A bright star fell over Mexico City,Americas,Mexico City,19.43,-99.13,named,Jun 4,Juan de Torquemada
+1607,Jun 4,A bright star fell over Mexico City,Americas,Tultitlan,19.65,-99.17,named,Jun 4,people of the village
+1629,Dec,A great star split in three over La'a,Islamic world,"La'a, northwest of San'a",15.7,43.7,inferred,Dec 17-Jan 15,"people of the district, as al-Sharafi reports"
+1650,Apr 1,A globe of fire over Potosí after the Cuzco earthquake,Americas,Potosí,-19.58,-65.75,named,,"people of the town, as Arzáns reports"
+1675,Jan 21,A stone fell at a house door near San'a,Islamic world,"Ghadran, near San'a",15.45,44.35,named,Jan 21,people of the village
+1675,Jan 21,A stone fell at a house door near San'a,Islamic world,San'a,15.35,44.21,named,Jan 21,people who heard it
+1685,about 1670-1699,A star crushed a hut and two people at Shibam,Islamic world,Shibam Kawkaban,15.51,43.9,named,,the judge Muhammad al-Haymi
+1696,Jan 5,A globe of fire paused over the peak of Potosí,Americas,Potosí,-19.58,-65.75,named,Jan 5,people of the town
+1716,Jun 14,A light as bright as the Sun over Potosí,Americas,Potosí,-19.58,-65.75,named,Jun 14,Bartolomé Arzáns
+1716,Jun 14,A light as bright as the Sun over Potosí,Americas,La Plata (Sucre),-19.05,-65.26,named,Jun 14,people of the city
+1854,Sep 16,"AH Piscium, seen in 1854 and again in 1860",Europe,Bonn,50.73,7.1,named,Sep 16,Adalbert Krueger
+1855,Feb 9,A star in Leo later claimed as a supernova,Europe,Bonn,50.73,7.1,named,Feb 9,the Bonn survey
+1873,Dec 16,"NSV 837, a possible nova in Perseus",Americas,"Cambridge, Massachusetts",42.38,-71.13,named,Dec 16,Harvard College Observatory
+1572,Nov 8,Supernova of 1572,Persia,Qazvin,36.27,50.0,inferred,Nov 12-Dec 6,Qazi Ahmad Qumi and Hasan Rumlu
+1572,Nov 8,Supernova of 1572,Nahua,Amecameca,19.12,-98.77,inferred,1572,"Chimalpahin, writing in the early 1600s"
+1593,Jul 30,Broom star at Dongjing,Persia,Qazvin,36.27,50.0,inferred,early Aug,"Jalal, astrologer to Shah Abbas"
+1599,Mar 3,A ball of fire broke over the fleet at Kunjali's fort,India,"Kottakkal, Malabar",11.5,75.63,named,Mar 3,the Portuguese fleet and the defenders of the fort
+1893,May 1,"V5557 Sagittarii, a faint nova found on old plates",Americas,"Arequipa, Peru",-16.4,-71.54,inferred,May 1,a Harvard photograph
+1896,before Jul 9,"NSV 12329, bright hydrogen lines in Sagittarius",Americas,"Arequipa, Peru",-16.4,-71.54,inferred,,a Harvard photograph

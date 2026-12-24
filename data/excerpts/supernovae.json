@@ -1,0 +1,730 @@
+[
+ {
+  "year": 185,
+  "when": "Dec",
+  "title": "Guest star in Nanmen: SN 185",
+  "rank": 1,
+  "image": "185-houhanshu",
+  "w": 146,
+  "h": 900,
+  "box": [
+   [
+    0.52,
+    0.385,
+    0.46,
+    0.25
+   ]
+  ],
+  "who": "Sima Biao",
+  "work": "Treatise on astronomy, in the Hou Hanshu, chapter 22",
+  "short": "Hou Hanshu, about 300",
+  "lang": "zh",
+  "how": "Written about 100 years later from the records of the Han court.",
+  "text": "中平二年十月癸亥，==客星出南門中==，大如半筵，五色喜怒，稍小，至後年六月消。",
+  "en": "In the 2nd year of Zhongping, 10th month, day guihai [7 December 185], ==a guest star came out within Nanmen==. It was as large as half a mat. It showed the five colors, now pleased and now angry. It grew slowly smaller, and in the 6th month of the following year it vanished.",
+  "note": "Some scholars read “the following year” as the year after next.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079830.cn/page/n15"
+ },
+ {
+  "year": 386,
+  "when": "Apr-May",
+  "title": "Possible supernova of 386",
+  "rank": 1,
+  "image": "386-songshu",
+  "w": 77,
+  "h": 900,
+  "box": [
+   [
+    0.08,
+    0.345,
+    0.8,
+    0.23
+   ]
+  ],
+  "who": "Shen Yue",
+  "work": "Songshu, chapter 25",
+  "short": "Songshu, about 500",
+  "lang": "zh",
+  "how": "Written about 100 years later from the records of the Jin court.",
+  "text": "太元十一年三月，==客星在南斗==，至六月乃沒。占曰：有兵。",
+  "en": "In the 11th year of Taiyuan, 3rd month [April-May 386], ==there was a guest star at Nandou== [in Sagittarius]. It went out of sight only in the 6th month. The reading of the omen: there will be war.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079141.cn/page/n132"
+ },
+ {
+  "year": 393,
+  "when": "Mar",
+  "title": "Possible supernova of 393",
+  "rank": 1,
+  "image": "393-songshu",
+  "w": 145,
+  "h": 900,
+  "box": [
+   [
+    0.52,
+    0.34,
+    0.46,
+    0.28
+   ]
+  ],
+  "who": "Shen Yue",
+  "work": "Songshu, chapter 25",
+  "short": "Songshu, about 500",
+  "lang": "zh",
+  "how": "Written about 100 years later from the records of the Jin court.",
+  "text": "太元十八年二月，==有客星在尾中==，至九月乃滅。占曰：燕有兵喪。",
+  "en": "In the 18th year of Taiyuan, 2nd month [February-March 393], ==there was a guest star within Wei== [the tail of Scorpius]. It went out only in the 9th month. The reading of the omen: in Yan there will be war and mourning.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079141.cn/page/n136"
+ },
+ {
+  "year": 1006,
+  "when": "May 1",
+  "title": "Supernova of 1006",
+  "rank": 1,
+  "image": "1006-stgallen",
+  "w": 1000,
+  "h": 117,
+  "box": [
+   [
+    0.16,
+    0.0,
+    0.475,
+    0.25
+   ]
+  ],
+  "who": "Monks of St. Gallen",
+  "work": "Annales Sangallenses maiores",
+  "short": "Annals of St. Gallen, 11th century",
+  "lang": "la",
+  "how": "The abbey's own yearly record, kept in the 11th century.",
+  "text": "1006. ==Nova stella apparuit insolitae magnitudinis==, aspectu fulgurans, et oculos verberans, non sine terrore. Quae mirum in modum aliquando contractior, aliquando diffusior, et iam extinguebatur interdum. Visa est autem per tres menses in intimis finibus austri, ultra omnia signa quae videntur in coelo.",
+  "en": "1006. ==A new star of unusual size appeared==. It glittered and struck the eyes, and caused terror. In a strange way it was sometimes drawn together, sometimes spread out, and at times even went out. It was seen for three months in the farthest limits of the south, beyond all the constellations that are seen in the sky.",
+  "print": "Printed in Hanover in 1826 (Monumenta Germaniae Historica, Scriptores 1, p. 81).",
+  "url": "https://archive.org/details/gri_33125006186502/page/n118"
+ },
+ {
+  "year": 1006,
+  "when": "May 1",
+  "title": "Supernova of 1006",
+  "rank": 2,
+  "image": "1006-meigetsuki",
+  "w": 205,
+  "h": 900,
+  "box": [
+   [
+    0.36,
+    0.43,
+    0.24,
+    0.17
+   ]
+  ],
+  "who": "Fujiwara no Teika",
+  "work": "Meigetsuki (diary)",
+  "short": "Diary of Fujiwara no Teika, 1230",
+  "lang": "ja",
+  "url": "https://dl.ndl.go.jp/pid/991255/1/129",
+  "print": "Printed in Tokyo in 1912. National Diet Library.",
+  "how": "Copied into the diary in 1230 with other old reports of guest stars.",
+  "text": "一條院寛弘三年四月二日癸酉，夜以降，==騎官中有大客星==，如熒惑，光明動耀，連夜正見南方。或云，騎陣將軍星變本體增光歟。",
+  "en": "In the reign of Ichijo, 3rd year of Kanko, 4th month, 2nd day, guiyou [1 May 1006], from nightfall on, ==there was a large guest star within Qiguan== [in Lupus]. It was like Mars; its bright light moved and flashed. Night after night it was seen due south. Some said: has the star Qizhen Jiangjun changed its form and grown brighter?"
+ },
+ {
+  "year": 1006,
+  "when": "May 1",
+  "title": "Supernova of 1006",
+  "rank": 3,
+  "image": "1006-songshi",
+  "w": 263,
+  "h": 900,
+  "box": [
+   [
+    0.76,
+    0.83,
+    0.22,
+    0.11
+   ],
+   [
+    0.51,
+    0.045,
+    0.23,
+    0.36
+   ]
+  ],
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 56",
+  "short": "Songshi, finished 1345",
+  "lang": "zh",
+  "how": "Compiled in 1343-1345 from the records of the Song court astronomers.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "text": "景德三年四月戊寅，==周伯星見，出氐南，騎官西一度==，狀如半月，有芒角，煌煌然可以鑒物，歷庫樓東。八月，隨天輪入濁。十一月復見在氐。自是，常以十一月辰見東方，八月西南入濁。",
+  "en": "In the 3rd year of Jingde, 4th month, day wuyin [6 May 1006], ==a Zhoubo star was seen. It came out south of Di, one degree west of Qiguan==. It was shaped like a half moon and had pointed rays, and it was so bright that one could see things by it. It passed east of Kulou. In the 8th month it followed the turning of the sky into the haze of the horizon. In the 11th month it was seen again at Di. From then on it was always seen in the east in the 11th month and went into the haze in the southwest in the 8th.",
+  "url": "https://archive.org/details/06060924.cn/page/n49"
+ },
+ {
+  "year": 1054,
+  "when": "Jul 4",
+  "title": "Supernova of 1054",
+  "rank": 1,
+  "image": "1054-songshi",
+  "w": 132,
+  "h": 900,
+  "box": [
+   [
+    0.52,
+    0.9,
+    0.44,
+    0.05
+   ],
+   [
+    0.06,
+    0.05,
+    0.42,
+    0.385
+   ]
+  ],
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 56",
+  "short": "Songshi, finished 1345",
+  "lang": "zh",
+  "how": "Compiled in 1343-1345 from the records of the Song court astronomers.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "text": "至和元年五月==己丑，出天關東南，可數寸==，歲餘稍沒。",
+  "en": "In the 1st year of Zhihe, 5th month, ==day jichou [4 July 1054], [a guest star] came out southeast of Tianguan [zeta Tauri], perhaps several cun away==. After more than a year it slowly went out of sight.",
+  "note": "The words “guest star” stand at the head of the list from which these lines come.",
+  "url": "https://archive.org/details/06060924.cn/page/n59"
+ },
+ {
+  "year": 1054,
+  "when": "Jul 4",
+  "title": "Supernova of 1054",
+  "rank": 2,
+  "image": "1054-meigetsuki",
+  "w": 127,
+  "h": 900,
+  "box": [
+   [
+    0.59,
+    0.625,
+    0.35,
+    0.09
+   ],
+   [
+    0.05,
+    0.13,
+    0.38,
+    0.345
+   ]
+  ],
+  "who": "Fujiwara no Teika",
+  "work": "Meigetsuki (diary)",
+  "short": "Diary of Fujiwara no Teika, 1230",
+  "lang": "ja",
+  "url": "https://dl.ndl.go.jp/pid/991255/1/129",
+  "print": "Printed in Tokyo in 1912. National Diet Library.",
+  "how": "Copied into the diary in 1230 with other old reports of guest stars.",
+  "text": "後冷泉院天喜二年四月中旬以後，丑時，==客星==出觜參度，見東方，孛==天關星，大如歲星==。",
+  "en": "In the reign of Go-Reizei, 2nd year of Tengi, after the middle ten days of the 4th month, at the hour of the ox [about 1-3 a.m.], ==a guest star== came out in the degrees of Zi and Shen [in Orion]. It was seen in the east and shone at ==Tianguan [zeta Tauri], as large as Jupiter==.",
+  "note": "The crop begins inside the name of the reign, which starts at the foot of the line before."
+ },
+ {
+  "year": 1181,
+  "when": "Aug 6",
+  "title": "Supernova of 1181",
+  "rank": 1,
+  "image": "1181-meigetsuki",
+  "w": 125,
+  "h": 900,
+  "box": [
+   [
+    0.08,
+    0.37,
+    0.42,
+    0.23
+   ]
+  ],
+  "who": "Fujiwara no Teika",
+  "work": "Meigetsuki (diary)",
+  "short": "Diary of Fujiwara no Teika, 1230",
+  "lang": "ja",
+  "url": "https://dl.ndl.go.jp/pid/991255/1/129",
+  "print": "Printed in Tokyo in 1912. National Diet Library.",
+  "how": "Copied into the diary in 1230. The author was a young man in Kyoto when the star shone.",
+  "text": "高倉院治承五年六月廿五日庚午，戌時，==客星見北方==，近王良星，守傳舍星。",
+  "en": "In the reign of Takakura, 5th year of Jisho, 6th month, 25th day, gengwu [7 August 1181], at the hour of the dog [about 7-9 p.m.], ==a guest star was seen in the north==, near Wangliang, keeping to Chuanshe [in Cassiopeia]."
+ },
+ {
+  "year": 1181,
+  "when": "Aug 6",
+  "title": "Supernova of 1181",
+  "rank": 2,
+  "image": "1181-azuma",
+  "w": 121,
+  "h": 900,
+  "box": [
+   [
+    0.55,
+    0.41,
+    0.42,
+    0.285
+   ]
+  ],
+  "who": "Chronicle of the Kamakura shogunate",
+  "work": "Azuma kagami, chapter 2",
+  "short": "Azuma kagami, about 1300",
+  "lang": "ja",
+  "how": "Compiled about 100 years later from diaries and documents.",
+  "text": "廿五日庚午。戌尅。==客星見艮方==。鎭星色青赤有芒角。是寛弘三年出見之後。無例云々。",
+  "en": "25th day, gengwu [7 August 1181]. At the hour of the dog [about 7-9 p.m.] ==a guest star was seen in the northeast==. It was like Saturn, bluish red in color, with pointed rays. They say that there has been no such case since the one seen in the 3rd year of Kanko [1006].",
+  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one line and the head of the next.",
+  "print": "Printed in Tokyo in 1903. National Diet Library.",
+  "url": "https://dl.ndl.go.jp/pid/991111/1/35"
+ },
+ {
+  "year": 1181,
+  "when": "Aug 6",
+  "title": "Supernova of 1181",
+  "rank": 3,
+  "image": "1181-songshi",
+  "w": 123,
+  "h": 900,
+  "box": [
+   [
+    0.6,
+    0.5,
+    0.39,
+    0.32
+   ],
+   [
+    0.06,
+    0.225,
+    0.42,
+    0.29
+   ]
+  ],
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 56",
+  "short": "Songshi, finished 1345",
+  "lang": "zh",
+  "how": "Compiled in 1343-1345 from the records of the Song court astronomers.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "text": "淳熙八年六月己巳，==出奎宿，犯傳舍星==，至明年正月癸酉，==凡一百八十五日==始滅。",
+  "en": "In the 8th year of Chunxi, 6th month, day jisi [6 August 1181], ==[a guest star] came out in Kui and trespassed against Chuanshe==. It lasted until day guiyou of the 1st month of the next year [6 February 1182]. ==After 185 days in all== it went out.",
+  "note": "The words “guest star” stand at the head of the list from which these lines come.",
+  "url": "https://archive.org/details/06060924.cn/page/n60"
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 1,
+  "image": "1572-tycho",
+  "w": 1000,
+  "h": 601,
+  "box": [
+   [
+    0.61,
+    0.305,
+    0.37,
+    0.09
+   ],
+   [
+    0.555,
+    0.485,
+    0.32,
+    0.095
+   ]
+  ],
+  "who": "Tycho Brahe",
+  "work": "De nova stella",
+  "short": "Tycho Brahe, 1573",
+  "lang": "la",
+  "how": "An eyewitness, in print within a year.",
+  "text": "Anno praecedente, mense Novembri, die eiusdem undecimo, vesperi post Solis occasum, cum meo more sidera coelo sereno contemplarer, ==novam quandam & inusitatam==, praeque aliis admodum conspicuam, iuxta capitis verticem, animadverti ==fulgere Stellam==: cumque mihi, qui inde fere a pueritia, omnia coeli sidera perfecte (non enim magna huic scientiae inest difficultas) cognita haberem, satis evidenter constaret, nullam in eo coeli loco unquam antea extitisse, vel minimam, nedum tam conspicuae claritatis stellam...",
+  "en": "Last year [1572], in the month of November, on the eleventh day of that month, in the evening, after sunset, when, according to my habit, I was contemplating the stars in a clear sky, I noticed that ==a new and unusual star==, surpassing the other stars in brilliancy, ==was shining== almost directly above my head; and since I had, almost from boyhood, known all the stars of the heavens perfectly (there is no great difficulty in attaining that knowledge), it was quite evident to me that there had never before been any star in that place in the sky, even the smallest, to say nothing of a star so conspicuously bright as this.",
+  "note": "Dates are in the old calendar; 11 November is 21 November in ours.",
+  "print": "First edition, Copenhagen, 1573. Royal Danish Library, scan by ProQuest.",
+  "url": "https://archive.org/details/den-kbd-pil-130018153239-001/page/n25",
+  "by": "John H. Walden (1928), in Shapley and Howarth, A Source Book in Astronomy (1929)",
+  "by_url": "https://archive.org/details/bwb_T5-CVQ-944"
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 2,
+  "image": "1572-tycho-map",
+  "w": 1000,
+  "h": 1013,
+  "box": [
+   [
+    0.42,
+    0.165,
+    0.165,
+    0.13
+   ],
+   [
+    0.05,
+    0.36,
+    0.19,
+    0.04
+   ]
+  ],
+  "map": true,
+  "who": "Tycho Brahe",
+  "work": "De nova stella",
+  "short": "Tycho's map, 1573",
+  "lang": "la",
+  "how": "The eyewitness's own map of Cassiopeia.",
+  "text": "==I Nova stella==.",
+  "en": "==I, the new star==. The other letters mark the stars of Cassiopeia, among them A, the head; B, Schedir in the breast; and G, the top of the chair.",
+  "print": "First edition, Copenhagen, 1573. Royal Danish Library, scan by ProQuest.",
+  "url": "https://archive.org/details/den-kbd-pil-130018153239-001/page/n34"
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 3,
+  "image": "1572-qumi",
+  "w": 1000,
+  "h": 422,
+  "box": [
+   [
+    0.025,
+    0.27,
+    0.085,
+    0.2
+   ],
+   [
+    0.65,
+    0.54,
+    0.33,
+    0.2
+   ]
+  ],
+  "who": "Qazi Ahmad Qumi",
+  "work": "Khulasat al-tawarikh",
+  "short": "Qazi Ahmad Qumi, Persia, about 1591",
+  "lang": "fa",
+  "how": "Written about 20 years later by a man who was in his twenties when the star shone.",
+  "text": "در شهر رجب المرجب سنه مذکوره که آفتاب در برج قوس بود در حوالی بنات النعش و جنب قطب شمال ==آتشی در آسمان برابر زهره== بلکه از آن بزرگتر ظاهر شد و تا مدت نه ماه امتداد پیدا کرد و از نظرها … غایب شد",
+  "en": "In the month of Rajab of that year [November-December 1572], when the Sun was in Sagittarius, near the Bear and beside the north pole, ==a fire appeared in the sky, equal to Venus== or even larger than it. It lasted for nine months and vanished from sight.",
+  "print": "A manuscript. The white line marks where two photographs of one page meet.",
+  "url": "https://archive.org/details/KhulasaTut-Tawarikh-QaziAhmadMunshiQumiFarsi",
+  "whole": "See the whole manuscript"
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 4,
+  "image": "1572-chimalpahin",
+  "w": 1000,
+  "h": 376,
+  "box": [
+   [
+    0.012,
+    0.645,
+    0.445,
+    0.31
+   ]
+  ],
+  "who": "Domingo Chimalpahin",
+  "work": "Sixth Relation",
+  "short": "Chimalpahin, Mexico, early 1600s",
+  "lang": "nah",
+  "how": "Written in Nahuatl a generation later by a historian of Chalco, born in 1579.",
+  "text": "No yquac yn ==mottac centetl citlalli== Acolhuacampa yuhquin tlatlaya.",
+  "en": "At that time too ==a star was seen==, toward Acolhuacan, as if it were burning.",
+  "note": "The French beside it is the editor's translation. Acolhuacan is the country around Texcoco.",
+  "print": "Printed in Paris in 1889, edited by Rémi Siméon.",
+  "url": "https://archive.org/details/annalesdedoming00simgoog/page/n62"
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 5,
+  "image": "1572-mingshi",
+  "w": 118,
+  "h": 900,
+  "box": [
+   [
+    0.05,
+    0.08,
+    0.42,
+    0.25
+   ]
+  ],
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 25",
+  "short": "Mingshi, finished 1739",
+  "lang": "zh",
+  "how": "Compiled from the records of the Ming court.",
+  "text": "又有古無今有者：==策星旁有客星==，萬曆元年新出，先大今小。",
+  "en": "There are also stars that did not exist in old times and exist now: ==beside the star Ce there is a guest star==. It newly came out in the 1st year of Wanli [1573]; it was large at first and is small now.",
+  "note": "The year 1573 is one year late.",
+  "print": "A manuscript copy of the Qing period.",
+  "url": "https://archive.org/details/nlc-892-cbm0194-367262/page/n5"
+ },
+ {
+  "year": 1572,
+  "when": "Nov 8",
+  "title": "Supernova of 1572",
+  "rank": 6,
+  "image": "1572-tello",
+  "w": 1000,
+  "h": 91,
+  "box": [
+   [
+    0.12,
+    0.13,
+    0.69,
+    0.4
+   ]
+  ],
+  "who": "Antonio Tello",
+  "work": "Crónica miscelánea, book 2",
+  "short": "Antonio Tello, Mexico, about 1650",
+  "lang": "es",
+  "how": "Written about 80 years later by a friar in western Mexico.",
+  "text": "==Hubo este año un cometa que duró seis meses== y cayó un rayo en la capilla mayor de Axixic y la quemó.",
+  "en": "==This year there was a comet that lasted six months==, and lightning struck the main chapel of Ajijic and burned it.",
+  "print": "Printed in Guadalajara in 1891.",
+  "url": "https://archive.org/details/librosegundodel00rojagoog/page/614"
+ },
+ {
+  "year": 1604,
+  "when": "Oct 10",
+  "title": "Supernova of 1604",
+  "rank": 1,
+  "image": "1604-kepler",
+  "w": 596,
+  "h": 463,
+  "box": [
+   [
+    0.355,
+    0.47,
+    0.13,
+    0.2
+   ]
+  ],
+  "map": true,
+  "who": "Johannes Kepler",
+  "work": "De stella nova in pede Serpentarii",
+  "short": "Johannes Kepler, 1606",
+  "lang": "la",
+  "how": "An eyewitness, in print within two years.",
+  "text": "==N==",
+  "en": "The new star is ==the one marked N==, at the foot of Ophiuchus, the serpent-bearer.",
+  "print": "First edition, Prague, 1606. Scan from Wikimedia Commons.",
+  "url": "kepler-1606-de-stella-nova.jpg",
+  "whole": "See the whole chart"
+ },
+ {
+  "year": 1604,
+  "when": "Oct 10",
+  "title": "Supernova of 1604",
+  "rank": 2,
+  "image": "1604-martinez",
+  "w": 1000,
+  "h": 302,
+  "box": [
+   [
+    0.305,
+    0.15,
+    0.6,
+    0.135
+   ]
+  ],
+  "who": "Enrico Martínez",
+  "work": "Reportorio de los tiempos, p. 215",
+  "short": "Enrico Martínez, Mexico, 1606",
+  "lang": "es",
+  "how": "An eyewitness in Mexico City, in print within two years.",
+  "text": "El año passado de mil y seiscientos y quatro, en los primeros dias del mes de Otubre, ==pareciò en esta nueva España un Cometa== algo mayor, que la mayor estrella de primer grandeza, y de la misma forma muy centellante, durò mas de un año antes que se acabase de consumir, pareciò cerca del lugar donde entonces se hizo la conjuncion de Iupiter y Marte, que fue casi en diez y nueve grados de Sagitario...",
+  "en": "In the past year of 1604, in the first days of the month of October, ==there appeared in this New Spain a comet== somewhat larger than the largest star of first magnitude, of the same shape, and very sparkling. It lasted more than a year before it was used up. It appeared near the place where Jupiter and Mars then met, which was at almost 19 degrees of Sagittarius...",
+  "print": "First edition, Mexico City, 1606.",
+  "url": "https://archive.org/details/reportoriodelost00mart/page/215"
+ },
+ {
+  "year": 1604,
+  "when": "Oct 10",
+  "title": "Supernova of 1604",
+  "rank": 3,
+  "who": "Jalal al-Din Munajjim Yazdi",
+  "work": "Tarikh-i Abbasi, p. 269",
+  "short": "Jalal, court astrologer of Persia, by 1611",
+  "lang": "fa",
+  "how": "An eyewitness, the astrologer of Shah Abbas.",
+  "text": "در شانزدهم این ماه ==ستاره‌ای از توالی نجوم پدید آمد== به اعتقاد جلال منجم صورت و روی داشت و در قوس به هیجده درجه مکان داشت",
+  "en": "On the 16th of this month [10 October 1604] ==a star appeared, outside the regular order of the stars==. In the opinion of Jalal the astrologer it had a form and a face, and its place was at 18 degrees of Sagittarius.",
+  "print": "We read it in a modern printed edition.",
+  "url": "https://archive.org/details/TarikhEAbbasiYaRoznamaEMullaJalal-MullaJalaluddinMuhammadMunajjimYazdiFarsi/page/n270",
+  "held": "An image of this page is available at the link below, but its copyright status is uncertain, so we do not show it. The Bodleian Library in Oxford keeps a manuscript of the work that was copied in 1643 (MS. Elliott 367). A photograph of this passage in it would very probably be free to show, and a reader could contribute one."
+ },
+ {
+  "year": 1604,
+  "when": "Oct 10",
+  "title": "Supernova of 1604",
+  "rank": 4,
+  "image": "1604-mingshi",
+  "w": 169,
+  "h": 900,
+  "box": [
+   [
+    0.69,
+    0.565,
+    0.28,
+    0.39
+   ]
+  ],
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 27",
+  "short": "Mingshi, finished 1739",
+  "lang": "zh",
+  "how": "Compiled from the records of the Ming court.",
+  "text": "三十二年九月乙丑，==尾分有星如彈丸，色赤==黃，見西南方，至十月而隱。十二月辛酉，轉出東南方，仍尾分。明年二月漸暗，八月丁卯始滅。",
+  "en": "In the 32nd year [of Wanli], 9th month, day yichou [10 October 1604], ==in the region of Wei there was a star like a pellet, reddish== yellow in color. It was seen in the southwest, and in the 10th month it was hidden. In the 12th month, day xinyou [3 February 1605], it came round and appeared in the southeast, still in the region of Wei. In the 2nd month of the next year it slowly grew dim, and in the 8th month, day dingmao [7 October 1605], it went out.",
+  "print": "A manuscript copy of the Qing period.",
+  "url": "https://archive.org/details/nlc-892-cbm0194-367262/page/n58"
+ },
+ {
+  "year": 1885,
+  "when": "Aug 20",
+  "title": "S Andromedae, supernova in M31",
+  "rank": 1,
+  "image": "1885-gully",
+  "w": 917,
+  "h": 133,
+  "box": [
+   [
+    0.635,
+    0.23,
+    0.35,
+    0.23
+   ],
+   [
+    0.01,
+    0.49,
+    0.255,
+    0.23
+   ]
+  ],
+  "who": "Camille Flammarion's journal",
+  "work": "L'Astronomie, 1885, p. 409",
+  "short": "L'Astronomie, 1885",
+  "lang": "fr",
+  "how": "Printed in the same year from letters of the observers.",
+  "text": "Le 17. — M. Ludovic Gully, à Rouen, dirigeant un télescope Foucault de 0m20 sur la nébuleuse, constata, à son plus vif étonnement, ==qu'une étoile se montrait à la place du noyau==. Très surpris d'un pareil événement et n'osant pas y croire, il l'attribua à un défaut du télescope, attendant que l'observation fût confirmée.",
+  "en": "The 17th [of August]. Mr. Ludovic Gully, at Rouen, pointed a Foucault telescope of 20 cm at the nebula and found, to his greatest astonishment, ==that a star showed itself in the place of the nucleus==. Very surprised by such an event and not daring to believe it, he put it down to a fault of the telescope and waited for the observation to be confirmed.",
+  "print": "L'Astronomie, Paris, 1885. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1885LAstr...4..408F"
+ },
+ {
+  "year": 1885,
+  "when": "Aug 20",
+  "title": "S Andromedae, supernova in M31",
+  "rank": 2,
+  "image": "1885-table",
+  "w": 917,
+  "h": 330,
+  "box": [
+   [
+    0.12,
+    0.325,
+    0.3,
+    0.18
+   ]
+  ],
+  "who": "Camille Flammarion's journal",
+  "work": "L'Astronomie, 1885, p. 409",
+  "short": "The magnitudes, 1885",
+  "lang": "fr",
+  "how": "Printed in the same year from letters of the observers.",
+  "text": "Dates. Grandeurs. ==Août 30: 6½. 31: 6½.== ... Oct. 15: 11½. On voit que l'étoile nouvelle diminue rapidement d'éclat.",
+  "en": "Dates and magnitudes. ==30 August: 6½. 31 August: 6½.== The last line is for 15 October: 11½. One sees that the new star quickly loses its brightness.",
+  "print": "L'Astronomie, Paris, 1885. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1885LAstr...4..408F"
+ },
+ {
+  "year": 1895,
+  "when": "Mar 17",
+  "title": "SN 1895A in the galaxy NGC 4424",
+  "rank": 1,
+  "image": "1895a-wolf",
+  "w": 1000,
+  "h": 117,
+  "box": [
+   [
+    0.255,
+    0.46,
+    0.24,
+    0.19
+   ]
+  ],
+  "who": "Max Wolf",
+  "work": "Astronomische Nachrichten 226, 75",
+  "short": "Max Wolf, 1925",
+  "lang": "de",
+  "how": "The discoverer's own notice, 30 years after the photographs were taken.",
+  "text": "Variabilis (? Nova) 94.1925 Virginis. Von M. Wolf. Auf der Sechszölleraufnahme A 1011 der Gegend von 20 Virg. von 1895 April 15.4 ==fand ich einen Stern 10.-11.== Größe im Ende des östlichen Armes des kleinen Spiralnebels NGC 4424, der später nicht mehr nachgewiesen werden konnte.",
+  "en": "Variable (nova?) 94.1925 in Virgo. By M. Wolf. On the photograph A 1011, taken with the six-inch lens on 15.4 April 1895 in the region of 20 Virginis, ==I found a star of magnitude 10 to 11== at the end of the eastern arm of the small spiral nebula NGC 4424. It could not be found later.",
+  "print": "Printed in 1925. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1925AN....226...75W"
+ },
+ {
+  "year": 1895,
+  "when": "Mar 17",
+  "title": "SN 1895A in the galaxy NGC 4424",
+  "rank": 2,
+  "image": "1895a-plates",
+  "w": 672,
+  "h": 154,
+  "box": [
+   [
+    0.07,
+    0.27,
+    0.86,
+    0.16
+   ]
+  ],
+  "who": "Max Wolf",
+  "work": "Astronomische Nachrichten 226, 78",
+  "short": "Wolf's list of plates, 1925",
+  "lang": "de",
+  "how": "The discoverer's own notice, 30 years after the photographs were taken.",
+  "text": "1895 März 16.4: v fehlt ... <9.5. ==März 17.5: d>v>e, 10.5.== April 14.4: v=e, 11.0. April 15.4: v=e, 11.0. 1897 April 27.4: v fehlt ... <14.",
+  "en": "16.4 March 1895: the star is missing, fainter than 9.5. ==17.5 March: between stars d and e, magnitude 10.5.== 14.4 April: equal to e, 11.0. 15.4 April: equal to e, 11.0. 27.4 April 1897: the star is missing, fainter than 14.",
+  "print": "Printed in 1925. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1925AN....226...75W"
+ },
+ {
+  "year": 1895,
+  "when": "Jul 8",
+  "title": "Z Centauri, SN 1895B in the galaxy NGC 5253",
+  "rank": 1,
+  "image": "1895b-pickering",
+  "w": 1000,
+  "h": 553,
+  "box": [
+   [
+    0.05,
+    0.015,
+    0.58,
+    0.07
+   ]
+  ],
+  "who": "Edward C. Pickering",
+  "work": "Harvard College Observatory Circular No. 4",
+  "short": "Harvard Circular No. 4",
+  "lang": "en",
+  "how": "The first notice of the find, from the observatory where Williamina Fleming made it.",
+  "text": "==A new star in the constellation Centaurus== was found by Mrs. Fleming on December 12, 1895, from an examination of the Draper Memorial photographs. ... No trace of it can be found on 55 plates taken from May 21, 1889, to June 14, 1895, inclusive. On July 8, 1895, it appeared on a chart plate, B 13965, and its magnitude was 7.2.",
+  "en": "",
+  "print": "Printed in the Astrophysical Journal 3, 162 (1896). Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1896ApJ.....3..162P"
+ }
+]

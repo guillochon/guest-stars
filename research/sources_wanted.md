@@ -94,8 +94,6 @@ out here, take its row out there too (`tests/test_site.py` checks).
   Townsend 2010, *Here in This Year* (Stanford; only the introduction is free); Tena 2012, *Tres crónicas
   mexicanas*; Sepúlveda y Herrera 1995, *Anales mexicanos*; Zapata y Mendoza 1995, *Historia cronológica de
   Tlaxcala*; Quiñones Keber 1995, *Codex Telleriano-Remensis* (her commentary; the codex scans are in papers/processed/).
-- **Arzáns 1965**, *Historia de la villa imperial de Potosí* (Hanke & Mendoza eds., Brown University): the lights seen at Potosí on 20 April 1744
-  would test finding 98.
 - **Esquivel y Navia 1980**, *Noticias cronológicas de la gran ciudad del Cuzco* (Lima): the critical edition of the annals that we read in
   the print of 1901. Of the critical edition we have read only the entry of August 1700.
 - **Mugaburu**, *Diario de Lima, 1640-1694* (in English as *Chronicle of Colonial Lima*, 1975): comets at Lima.

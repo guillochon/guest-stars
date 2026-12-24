@@ -345,7 +345,7 @@ others (2015-2025); eight misdated copies were folded into the records they repe
 **Stars that vanished, left out because they are doubtful or faint.** Flamsteed's of 1691 and 1696 (Wagman 1987 finds 83 stars of his that
 cannot be placed because of errors); Lalande's of 1793; Bessel's of 1824 and 1828; the stars missing from the Bonn survey of 1853-56;
 U Leonis 1855; V360 Herculis 1892; plate stars in Ophiuchus 1893 and Sagittarius
-1896; LQ Sagittarii 1897; V384 Scorpii 1893; Leavenworth's star of magnitude 11 in the Orion nebula, 1897, probably a young variable.
+1896; Leavenworth's star of magnitude 11 in the Orion nebula, 1897, probably a young variable.
 
 **Remnants left out of `data/remnants.json`.** Only ages measured from motion, expansion or spin go in.
 - DEM L71 (Ghavamian et al. 2003): about 2360 BCE, and its error runs past the start of the axis at 2500 BCE. Circinus X-1 (Heinz et al. 2013):
@@ -625,3 +625,11 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **Siam, about October 1529:** a white band in the west before the king's death; the Thai text may mean a white rainbow.
 - **Georgia, about 1298-99:** a spear-shaped star in the north for four months. The comet of January 1299 fits only in part.
 - **Maghribi comets** of 975, 998, 1381 and 1456 in Bekli et al. 2019 (doi 10.1017/s0957423918000103), read only in abstract.
+- **Bonn stars that vanished near the Milky Way:** BD+24 1111 (seen 1851-1856 at two observatories, gone in 1858) and BD+57 2594 (lost a magnitude in five days of August 1857) are the best two of 16. Most must be errors: so many novae in one survey is not possible. Not rows.
+- **Tuttle's star of 24 September 1851** at Harvard: tenth magnitude in Eridanus, gone the next night. One observer. Not a row.
+- **Mexico, 1519:** Mendieta's comet "fixed in the air" for many days in the year the Spaniards came. No month.
+- **Yemen, 1199-1201:** a thick smoke from October 1199, and something like a black mountain that plunged from the sky.
+- **Stars missing from the Cape plates** (Thome 1899): 33 have not been compared with modern catalogs.
+- **The red object beside V529 Orionis** (Gaia DR3 3422837730867187456): one spectrum would show whether it is the nova of 1678.
+- **Persia 1572 (finding 167):** the printed edition of the Khulasat al-tawarikh, volume 1, and Iranian journals.
+- **Nahua annals still unread for 1572:** the Anales de Tecamachalco and the Anales de San Gregorio Acapulco.

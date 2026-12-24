@@ -115,3 +115,16 @@ def test_paragraphs_keep_the_text():
                 runs = sorted(tuple(ends[i:i + 2]) for _, *ends in paras for i in range(0, len(ends), 2))
                 assert " ".join(text[a:b] for a, b in runs) == " ".join(text.split()) or [w for a, b in runs for w in text[a:b].split()] == text.split()
     assert not by_hand, f"paragraphs.json entries that match no event: {list(by_hand)}"
+
+
+def test_excerpts_are_shown_as_the_rules_say():
+    """data/excerpts/README.md: a picture or the reason why there is none, and the source of each translation."""
+    from egs import OUT
+    from egs.excerpts import century, check, rows
+    images = OUT / "timeline" / "excerpts"
+    seen = {}
+    for r in rows():
+        assert not check(r, images), (r["file"], r["year"], r["short"], check(r, images))
+        seen.setdefault((r["year"], r["when"], r["title"]), []).append(r["rank"])
+    assert all(len(set(ranks)) == len(ranks) and 1 in ranks for ranks in seen.values()), seen
+    assert [century(y) for y in (-134, -100, 1, 100, 101, 1572)] == ["bce2", "bce1", "ce1", "ce1", "ce2", "ce16"]

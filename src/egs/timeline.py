@@ -11,7 +11,7 @@ import re
 import shutil
 from pathlib import Path
 
-from . import DATA, OUT, ROOT
+from . import DATA, OUT, ROOT, excerpts
 from .grade import LANE, grade, overrides
 from .paragraphs import GROUPS, arrangements, paragraphs
 from .places import land, observers, packed, places
@@ -372,6 +372,35 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
 .requests li span { color: var(--muted); }
 .requests summary { cursor: pointer; }
 @media (max-width: 620px) { h1 { font-size: 38px; } h2 { font-size: 24px; } #detail { flex-direction: column; gap: 10px; padding: 16px; } #detail h3 { font-size: 24px; } body { font-size: 16px; } }
+.recs { border-top: 1px solid var(--rule); padding-top: 12px; }
+.recs h4 { margin: 0 0 8px; font-family: var(--display); font-style: italic; font-weight: 400; font-size: 23px; line-height: 1.2; }
+.recs h4 small { font-family: var(--body); font-style: normal; font-size: 14px; color: var(--muted); }
+.recs .open.tall { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 18px; align-items: start; }
+.recs .shot { position: relative; display: block; padding: 0; border: 1px solid var(--rule); background: #fff; cursor: zoom-in; line-height: 0; font: inherit; width: 100%; }
+.recs .tall .shot { width: auto; }
+.recs .shot img, .bigshot img { display: block; width: 100%; height: auto; }
+.recs .tall .shot img { width: auto; height: 460px; }
+.recs .shot:focus-visible, .recs .other:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
+.recs .shot i, .bigshot i { position: absolute; background: #ffd23c; opacity: .42; mix-blend-mode: multiply; border-radius: 2px; pointer-events: none; }
+.recs .words > * { margin: 0 0 9px; max-width: none; }
+.recs .open:not(.tall) .words { margin-top: 10px; }
+.recs .orig { font-size: 16px; line-height: 1.6; }
+.recs .orig[lang=zh], .recs .orig[lang=ja] { font-family: "Songti SC", "Noto Serif CJK SC", SimSun, "Yu Mincho", serif; font-size: 17px; }
+.recs .orig[lang=fa] { font-size: 19px; direction: rtl; text-align: right; }
+.recs mark { background: color-mix(in srgb, #ffd23c 45%, transparent); color: inherit; padding: 0 1px; }
+.recs .lab { font-family: var(--caps); font-size: 13px; letter-spacing: .06em; color: var(--rubric); margin-right: 6px; }
+.recs .cred { font-size: 14px; line-height: 1.4; color: var(--muted); border-top: 1px dotted var(--rule); padding-top: 7px; }
+.recs .cred b { color: var(--ink); }
+.recs .others { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-top: 12px; }
+.recs .other { display: flex; flex-direction: column; text-align: left; padding: 0; border: 1px solid var(--rule); background: var(--panel); color: var(--ink); font: inherit; font-size: 14px; line-height: 1.3; cursor: pointer; }
+.recs .other:hover { border-color: var(--ink); }
+.recs .other span { display: block; padding: 6px 8px; }
+.recs .other div { width: 100%; height: 74px; background: #fff no-repeat; border-bottom: 1px solid var(--rule); }
+.recs .foot { font-size: 14px; color: var(--muted); }
+.recs .held { border: 1px dotted var(--rule); padding: 12px 14px; font-size: 15px; line-height: 1.45; }
+.recs .other .noimg { display: grid; place-items: center; padding: 6px; background: none; color: var(--muted); font-style: italic; text-align: center; }
+.bigshot { position: relative; margin: 0 auto; line-height: 0; background: #fff; }
+@media (max-width: 480px) { .recs .open.tall { gap: 12px; } .recs .tall .shot img { height: 400px; } .recs .others { grid-template-columns: 1fr 1fr; } }
 </style>
 </head>
 <body>
@@ -439,7 +468,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
   <dialog id="bigmap" aria-labelledby="bigmaptitle"><div class="bar"><h2 id="bigmaptitle"></h2><button class="close" type="button">Close</button></div><div id="bigmapbody"></div></dialog>
   <section class="requests" id="requests">
     <h2>Literature requests</h2>
-    <p class="note">These works would fill gaps in the record, but we have not been able to get them. If you have access to any of them, please send a direct message on X to <a href="https://x.com/spallingerrer">@spallingerrer</a>. A scan of the part named is enough.</p>
+    <p class="note">These works would fill gaps in the record, but we have not been able to get them. If you have access to any of them, please send a direct message on X to <a href="https://x.com/spallingerrer">@spallingerrer</a>. A scan of the part named is enough. The same address takes free pictures of a record where the page of an event says that we cannot show one.</p>
 __REQUESTS__
   </section>
   <section class="requests" id="acknowledgements">
@@ -497,22 +526,33 @@ const cites = e => { const f = document.createDocumentFragment(); e.cites.forEac
 }); return f; };
 const icon = (type, cls) => `<svg class="${cls || ""}" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-${type}"/></svg>`;
 
-// The time axis: each 50-year block gets as many pixels a year as its busiest lane needs,
-// at least 0.75 before 1100 BCE, 1 from there to 250 BCE and 5.4 after.
-const Y0 = -2500, Y1 = 1900, X0 = 30, BLK = 50;
-const SCALE = [];
-for (let b = Y0; b < Y1; b += BLK) {
-  const n = LANES.map(() => 0);
-  EVENTS.forEach(e => { if (!e.computed && e.year >= b && e.year < b + BLK) new Set(e.cultures.map(laneOf)).forEach(li => n[li]++); });
-  SCALE.push(Math.max(b < -1100 ? .75 : b < -250 ? 1 : 5.4, Math.max(...n) * 8.5 / BLK));
+// The time axis. A year is at least 0.75 pixels wide before 1100 BCE, 1 from there to 250 BCE and 5.4 after.
+// A year with more records than the three rows of a lane can hold is made wide enough to set them side by side,
+// so no icon covers another. AT[k] is where the year Y0 + k begins.
+const Y0 = -2500, Y1 = 1900, X0 = 30, STEP = 26, AT = [X0], SPOT = new Map();
+{
+  const byYear = new Map();
+  EVENTS.forEach((e, i) => { if (!e.computed) byYear.has(e.year) ? byYear.get(e.year).push(i) : byYear.set(e.year, [i]); });
+  const last = LANES.map(() => [-99, -99, -99]);  // the last icon in each row of each lane
+  for (let y = Y0; y <= Y1; y++) {
+    const x0 = AT[y - Y0];
+    let end = x0 + (y < -1100 ? .75 : y < -250 ? 1 : 5.4);
+    (byYear.get(y) || []).forEach(i => {
+      const lanes = [...new Set(EVENTS[i].cultures.map(laneOf))].sort();
+      const x = Math.max(x0, ...lanes.map(li => Math.min(...last[li]) + STEP));
+      SPOT.set(i, {x, rows: lanes.map(li => { const row = [1, 0, 2].find(r => x - last[li][r] >= STEP); last[li][row] = x; return [li, row]; })});
+      end = Math.max(end, x + 5.4);
+    });
+    AT.push(end);
+  }
 }
-const xOf = y => { let x = X0, k = 0; for (let b = Y0; b < Y1; b += BLK, k++) { x += Math.min(Math.max(y - b, 0), BLK) * SCALE[k]; if (y < b + BLK) break; } return x; };
-const yearAt = x => { let b = Y0, x0 = X0; for (const s of SCALE) { if (x <= x0 + BLK * s) return b + (x - x0) / s; x0 += BLK * s; b += BLK; } return Y1; };
+const xOf = y => { const t = Math.min(Math.max(y - Y0, 0), Y1 - Y0), k = Math.floor(t); return AT[k] + (t - k) * (AT[k + 1] - AT[k]); };
+const yearAt = x => { let a = 0, b = Y1 - Y0; while (b - a > 1) { const m = (a + b) >> 1; AT[m] <= x ? a = m : b = m; } return Y0 + Math.min(Y1 - Y0, Math.max(0, a + (x - AT[a]) / (AT[a + 1] - AT[a]))); };
 // Tracks above the lanes hold computed markers that no record matches: one per periodic comet,
 // then the supernova remnants, T CrB, the long-period comets and solar storms, and the meteorite craters. TRACK(k) is the middle of track k.
 const NTR = 1 + Math.max(...EVENTS.filter(e => e.computed).map(e => e.track));
 const TRACK = k => 44 + k * 17;
-const W = xOf(Y1) + 30, LH = 84, TOP = TRACK(NTR) - 2, H = TOP + LANES.length * LH + 34;
+const W = AT[AT.length - 1] + 30, LH = 84, TOP = TRACK(NTR) - 2, H = TOP + LANES.length * LH + 34;
 
 const chart = document.getElementById("chart");
 chart.setAttribute("width", W); chart.setAttribute("height", H); chart.setAttribute("viewBox", `0 0 ${W} ${H}`);
@@ -570,20 +610,11 @@ for (let y = Math.ceil(Y0 / 50) * 50, lastX = -99; y <= Y1; y += 50) {
 const layer = () => { const g = el("g"); chart.append(g); return g; };
 const joinLayer = layer(), arcLayer = layer(), evLayer = layer();
 
-// place icons: stagger within a lane when years are close
-const last = LANES.map(() => [-99, -99, -99]);
-const marks = [];
-EVENTS.forEach((e, idx) => {
-  const x = xOf(e.year);
-  if (e.computed) { marks.push({e, idx, x, pts: [{li: -1, y: TRACK(e.track)}]}); return; }
-  const lanes = [...new Set(e.cultures.map(laneOf))].sort();
-  const pts = lanes.map(li => {
-    let row = [1, 0, 2].find(r => x - last[li][r] >= 24);
-    if (row === undefined) row = last[li].indexOf(Math.min(...last[li]));
-    last[li][row] = x;
-    return {li, y: TOP + li * LH + 20 + row * 22};
-  });
-  marks.push({e, idx, x, pts});
+// place icons: in the rows and at the places worked out with the time axis
+const marks = EVENTS.map((e, idx) => {
+  if (e.computed) return {e, idx, x: xOf(e.year), pts: [{li: -1, y: TRACK(e.track)}]};
+  const {x, rows} = SPOT.get(idx);
+  return {e, idx, x, pts: rows.map(([li, row]) => ({li, y: TOP + li * LH + 17 + row * 25}))};
 });
 // arcs between returns of one object, bowed upward; the label gives the interval in years
 const arcsOf = {};
@@ -758,6 +789,51 @@ document.getElementById("legend").innerHTML =
   `<span><svg class="ghosticon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-comet"/></svg>Computed return of a periodic comet, projected eruption of the recurrent nova T CrB, supernova dated from its remnant, earlier visit of a great comet, solar storm dated from tree rings, or meteorite crater dated from the ground, with no record</span>` +
   `<span><svg viewBox="0 0 12 12" aria-hidden="true" style="width:13px;height:13px"><circle class="pos" cx="6" cy="6" r="4.6"/><circle class="posdot" cx="6" cy="6" r="1.5"/></svg>Place in the sky named; select for a map</span>`;
 
+// Excerpts: the lines of the record itself, best witness first. Words and images load when an event is opened.
+const recFiles = {};
+const recLoad = n => recFiles[n] ||= fetch(`excerpts/${n}.json`).then(r => { if (!r.ok) throw r.status; return r.json(); }).catch(() => { delete recFiles[n]; return {}; });
+const recMark = s => s.split("==").map((t, i) => { const n = document.createElement(i % 2 ? "mark" : "span"); n.textContent = t; return n; });
+const recBoxes = r => r.box.map(b => { const i = document.createElement("i"); ["left", "top", "width", "height"].forEach((k, j) => i.style[k] = b[j] * 100 + "%"); return i; });
+const recImg = r => { const m = new Image(r.w, r.h); m.src = "excerpts/" + r.image + ".webp"; m.alt = "Lines from " + r.work + ", " + r.who; return m; };
+function recLine(cls, label, body) { const p = document.createElement("p"); p.className = cls; if (label) { const l = document.createElement("span"); l.className = "lab"; l.textContent = label; p.append(l); } p.append(...[].concat(body)); return p; }
+function recBig(e, r) {
+  const d = document.createElement("div"); d.className = "bigshot"; d.append(recImg(r), ...recBoxes(r));
+  d.style.width = r.h > 1.6 * r.w ? r.w + "px" : `min(100%, ${Math.round(r.w * 1.3)}px)`;
+  document.getElementById("bigmaptitle").textContent = r.who + ", " + r.work;
+  document.getElementById("bigmapbody").replaceChildren(d);
+  document.documentElement.style.overflow = "hidden"; bigmap.showModal(); bigmap.scrollTop = 0;
+}
+function recSection(e, list) {
+  const s = document.createElement("section"); s.className = "recs";
+  const draw = (n, focus) => {
+    const r = list[n], tall = r.image && r.h > 1.6 * r.w;
+    const h = document.createElement("h4"); h.append("The record itself ");
+    if (list.length > 1) { const c = document.createElement("small"); c.textContent = `${n + 1} of ${list.length} excerpts`; h.append(c); }
+    const o = document.createElement("div"); o.className = "open" + (tall ? " tall" : "");
+    let b;
+    if (r.image) { b = document.createElement("button"); b.type = "button"; b.className = "shot"; b.title = "Enlarge"; b.append(recImg(r), ...recBoxes(r)); b.onclick = () => recBig(e, r); }
+    else { b = document.createElement("div"); b.className = "held"; b.tabIndex = -1; b.textContent = r.held; const m = document.createElement("a"); m.href = "#requests"; m.textContent = "How to contribute"; b.append(" ", m, "."); }
+    const w = document.createElement("div"); w.className = "words";
+    const t = recLine("orig", "", recMark(r.text)); t.lang = r.lang; if (!r.map) w.append(t);
+    if (r.en) w.append(recLine("en", r.map ? "What it shows." : "Translation.", r.map || r.by ? recMark(r.en) : [...recMark(r.en), "*"]));
+    const c = recLine("cred", "", []); const k = document.createElement("b"); k.textContent = r.who; const y = document.createElement("i"); y.textContent = r.work;
+    const a = document.createElement("a"); a.href = r.url; a.target = "_blank"; a.rel = "noopener"; a.textContent = r.whole || "See the whole page";
+    c.append(k, ", ", y, ". ", r.how, " ", r.print, " ", r.note ? r.note + " " : "", a, "."); w.append(c);
+    if (r.en && !r.map) {
+      if (r.by) { const f = recLine("foot", "", ["Translation by ", r.by, ". "]), l = document.createElement("a"); l.href = r.by_url; l.target = "_blank"; l.rel = "noopener"; l.textContent = "See the book"; f.append(l, "."); w.append(f); }
+      else w.append(recLine("foot", "", "* Machine translation. No specialist has checked it."));
+    }
+    o.append(b, w);
+    const g = document.createElement("div"); g.className = "others";
+    list.forEach((q, i) => { if (i === n) return; const x = document.createElement("button"); x.type = "button"; x.className = "other";
+      const p = document.createElement("div"), z = (q.box || [])[0] || [0, 0, 0, 0]; if (!q.image) { p.className = "noimg"; p.textContent = "Text only"; } else p.style.backgroundImage = `url(excerpts/${q.image}.webp)`;
+      const wide = q.h <= 1.6 * q.w; if (q.image) p.style.backgroundSize = wide ? "240% auto" : "100% auto"; p.style.backgroundPosition = `${Math.min(100, Math.max(0, z[0] * 130))}% ${Math.min(100, (z[1] + z[3] / 2) * 100)}%`;
+      const l = document.createElement("span"); l.textContent = q.short; x.append(p, l); x.onclick = () => draw(i, true); g.append(x); });
+    s.replaceChildren(h, o); if (list.length > 1) s.append(g); if (focus) b.focus({preventScroll: true});
+  };
+  draw(0); return s;
+}
+
 const detail = document.getElementById("detail");
 function select(i, fromChart) {
   const e = EVENTS[i];
@@ -768,6 +844,7 @@ function select(i, fromChart) {
   const maps = document.createElement("div"); maps.className = "maps"; maps.append(skyMap(e)); detail.prepend(maps);
   drawn = null;
   if (!e.computed) { const w = worldMap(e); maps.append(w); drawn = {e, fig: w}; fitWorld(); }
+  if (e.x) recLoad(e.x).then(d => { const list = d[[e.year, e.when, e.title].join("|")]; if (list && maps.isConnected) maps.append(recSection(e, list)); });
   const hot = arcsOf[i] || new Set();
   chart.querySelectorAll(".arc, .arclabel").forEach(a => a.classList.toggle("hot", hot.has(+a.dataset.a)));
   chart.querySelectorAll(".join").forEach(j => j.classList.toggle("hot", +j.dataset.i === i));
@@ -805,7 +882,7 @@ function select(i, fromChart) {
   detail.querySelector(".src").append("Source: ", cites(e));
   if (!fromChart) {
     const sc = document.getElementById("scroll");
-    sc.scrollTo({left: Math.max(0, xOf(e.year) - sc.clientWidth / 2), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+    sc.scrollTo({left: Math.max(0, marks[i].x - sc.clientWidth / 2), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
   }
 }
 
@@ -1304,6 +1381,64 @@ WIKISOURCE = "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%9
 # Literature goes to the DOI where there is one, otherwise to its SciX record;
 # primary texts go to the edition the project searched.
 CITATIONS: list[tuple[str, str]] = [
+    (r"Couto, Da Asia 12, pp\. 194-195", "https://archive.org/details/daasiadejoodeb1278barr"),
+    (r"Swope 1936", "https://ui.adsabs.harvard.edu/abs/1936BHarO.902....5S/abstract"),
+    (r"Swope 1940", "https://ui.adsabs.harvard.edu/abs/1940BHarO.913...11S/abstract"),
+    (r"Woods 1926", "https://ui.adsabs.harvard.edu/abs/1926BHarO.835....3W/abstract"),
+    (r"Pickering & Fleming 1896", "https://ui.adsabs.harvard.edu/abs/1896ApJ.....4..142P/abstract"),
+    (r"Fleming 1912", "https://ui.adsabs.harvard.edu/abs/1912AnHar..56..165F/abstract"),
+    (r"Thackeray 1974", "https://ui.adsabs.harvard.edu/abs/1974MNSSA..33..131T/abstract"),
+    (r"Wolf 1925", "https://ui.adsabs.harvard.edu/abs/1925AN....226...75W/abstract"),
+    (r"Baade 1938", "https://ui.adsabs.harvard.edu/abs/1938ApJ....88..285B/abstract"),
+    (r"Chimalpahin, Relaciones \(Siméon 1889\)", "https://archive.org/details/annalesdedoming00simgoog"),
+    (r"Qazi Ahmad Qumi, Khulasat al-tawarikh", "https://archive.org/details/KhulasaTut-Tawarikh-QaziAhmadMunshiQumiFarsi"),
+    (r"Hasan Rumlu, Ahsan al-tawarikh", "https://archive.org/details/AhsanUt-Tawarikh-HasanBegRumluFarsi"),
+    (r"Seddon 1934, p\. 196", "https://archive.org/details/in.ernet.dli.2015.279269"),
+    (r"Seddon 1934, p\. 211", "https://archive.org/details/in.ernet.dli.2015.279269"),
+    (r"Jalal Munajjim Yazdi, Tarikh-i Abbasi, p\. 122", "https://archive.org/details/TarikhEAbbasiYaRoznamaEMullaJalal-MullaJalaluddinMuhammadMunajjimYazdiFarsi"),
+    (r"Cartas de Iapão 2 \(1598\), f\. 130", "https://archive.org/details/segunda-parte-das-cartas-de-iapao-que-escreuerao-os-padres-irmaos-da-companhia-d"),
+    (r"Zhao Bian, Qingxian ji 6", "https://zh.wikisource.org/wiki/%E6%B8%85%E7%8D%BB%E9%9B%86_(%E8%B6%99%E6%8A%83%2C_%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706"),
+    (r"Longping ji 15", "https://zh.wikisource.org/wiki/%E9%9A%86%E5%B9%B3%E9%9B%86/%E5%8D%B715"),
+    (r"Yang Shiqi, Dongli xuji 54", "https://zh.wikisource.org/wiki/%E6%9D%B1%E9%87%8C%E7%BA%8C%E9%9B%86_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B754"),
+    (r"Aldana, review of McLeod 2016", "https://physicstoday.aip.org/reviews/astronomy-in-the-ancient-world-early-and-modern-views-on-celestial-events"),
+    (r"our calculation \(sn1572_persia_mexico\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/sn1572_persia_mexico.py"),
+    (r"Himpel 1942", "https://ui.adsabs.harvard.edu/abs/1942AN....272..271H/abstract"),
+    (r"Lundmark 1939", "https://ui.adsabs.harvard.edu/abs/1939MeLuF.155....1L/abstract"),
+    (r"Zinner 1939", "https://ui.adsabs.harvard.edu/abs/1939AN....268...43Z/abstract"),
+    (r"GCVS, (?:AH Psc|NSV 837)", "https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs"),
+    (r"Tempel 1880", "https://doi.org/10.1002/asna.18800982111"),
+    (r"Deichmüller 1898", "https://doi.org/10.1002/asna.18981461302"),
+    (r"our calculation \(second_witnesses\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/second_witnesses.py"),
+    (r"Park et al\. 2022", "https://doi.org/10.1002/asna.20220017"),
+    (r"Martínez 1606.*", "https://archive.org/details/reportoriodelost00mart"),
+    (r"Moreno Corral et al\. 2025", "https://scixplorer.org/abs/2025JAHH...28..137C/abstract"),
+    (r"Galindo & Galindo 2009", "https://doi.org/10.1016/j.jastp.2009.05.010"),
+    (r"Koninckx et al\. 1995", "https://scixplorer.org/abs/1995VA.....39..323K/abstract"),
+    (r"Torquemada, Monarquía indiana, book 2.*", "https://archive.org/details/torquemada-monarquia-indiana-vol-1-bk-1-3-leon-portilla"),
+    (r"Torquemada, Monarquía indiana.*", "https://archive.org/details/torquemada-monarquia-indiana-vol-2-bk-4-5-leon-portilla"),
+    (r"Tello, Crónica miscelánea 2.*", "https://archive.org/details/librosegundodel00rojagoog"),
+    (r"Grijalva 1624.*", "https://archive.org/details/croncadelaordend00grij"),
+    (r"Arzáns, Historia de Potosí 1,.*", "https://archive.org/details/historiadelavill01arzn"),
+    (r"Arzáns, Historia de Potosí 2,.*", "https://archive.org/details/historiadelavill02arzn"),
+    (r"Arzáns, Historia de Potosí 3,.*", "https://archive.org/details/historiadelavill03arzn"),
+    (r"Meléndez 1681.*", "https://archive.org/details/tesoros-verdaderos-de-las-indias-en-la-historia-de-la-gran-provincia-de-san-ivan"),
+    (r"Esquivel y Navia, pp\. 164\-165", "https://archive.org/details/noticias-cronologicas-del-cuzco-gobierno-incasico-y-primer-siglo-de-la-conquista"),
+    (r"Muñoz Camargo, Historia de Tlaxcala.*", "https://archive.org/details/munoz-camargo-diego-historia-de-tlaxcala"),
+    (r"Alegre 1841.*", "https://archive.org/details/historiadelacomp01aleg"),
+    (r"Colín & Pastells, Labor evangélica 2.*", "https://archive.org/details/laborevangelicam02coli"),
+    (r"Herschel 1847, pp\. 34\-35.*", "https://archive.org/details/resultsofastron00hers"),
+    (r"Acosta, Historia natural y moral.*", "https://archive.org/details/historianatural01acosrich"),
+    (r"Yahya b\. al\-Qasim, Sirat Abi Tayr.*", "https://raw.githubusercontent.com/OpenITI/0700AH/master/data/0700YahyaIbnQasimIbnYahya/0700YahyaIbnQasimIbnYahya.SiratAbiTayr/0700YahyaIbnQasimIbnYahya.SiratAbiTayr.Zaydiyya0000299-ara1"),
+    (r"al\-Jurmuzi, al\-Jawhara al\-munira 2.*", "https://raw.githubusercontent.com/OpenITI/1100AH/master/data/1077Jurmuzi/1077Jurmuzi.JawharaMunira/1077Jurmuzi.JawharaMunira.Zaydiyya0000388-ara1"),
+    (r"Yahya b\. al\-Husayn, Bahjat al\-zaman.*", "https://raw.githubusercontent.com/OpenITI/1100AH/master/data/1100YahyaIbnQasim/1100YahyaIbnQasim.BahjatZaman/1100YahyaIbnQasim.BahjatZaman.Zaydiyya0000094-ara1.completed"),
+    (r"Yusuf b\. Yahya al\-San'ani, Nasmat al\-sahar 3.*", "https://archive.org/details/nasmatalsahar3"),
+    (r"al\-Dhahabi, continuation of al\-Ibar.*", "https://github.com/OpenITI/0750AH/tree/master/data/0748Dhahabi"),
+    (r"al\-Maqrizi, al\-Suluk.*", "https://github.com/OpenITI/0850AH/tree/master/data/0845Maqrizi"),
+    (r"Hong Hao, Songmo jiwen xu", "https://zh.wikisource.org/wiki/%E6%9D%BE%E6%BC%A0%E7%B4%80%E8%81%9E%E7%BA%8C"),
+    (r"Songshi 432", "https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2/%E5%8D%B7432"),
+    (r"Xu zizhi tongjian changbian 192", "https://zh.wikisource.org/wiki/%E7%BA%8C%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91%E9%95%B7%E7%B7%A8/%E5%8D%B7192"),
+    (r"Xu zizhi tongjian changbian 217", "https://zh.wikisource.org/wiki/%E7%BA%8C%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91%E9%95%B7%E7%B7%A8/%E5%8D%B7217"),
+    (r"Xu zizhi tongjian changbian 468", "https://zh.wikisource.org/wiki/%E7%BA%8C%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91%E9%95%B7%E7%B7%A8/%E5%8D%B7468"),
     (r"John Skylitzes, Synopsis \(tr\. Wortley 2010\)", "https://doi.org/10.1017/CBO9780511779657"),
     (r"Schreiner, Die byzantinischen Kleinchroniken 65\.23", "https://archive.org/details/kleinchroniken3"),
     (r"Schreiner, Die byzantinischen Kleinchroniken \d+\.\d+", "https://archive.org/details/kleinchroniken1"),
@@ -3637,6 +3772,7 @@ def build() -> Path:
     stars = json.loads((DATA / "sky.json").read_text(encoding="utf-8"))
     dest = OUT / "timeline" / "index.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
+    shown = excerpts.build(events, dest.parent)
     page = (PAGE.replace("__DATA__", json.dumps(pack(events), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
             .replace("__SKY__", json.dumps({"stars": stars["stars"], "lines": stars["lines"]}, separators=(",", ":")))
             .replace("__ARCS__", json.dumps(arcs))
@@ -3653,6 +3789,7 @@ def build() -> Path:
     (dest.parent / "llms.txt").write_text(LLMS, encoding="utf-8", newline="\n")
     for f in (ROOT / "assets").glob("*"):
         shutil.copyfile(f, dest.parent / f.name)
+    print(shown, "excerpts")
     print(f"{sum(not e.get('computed') for e in events)} events and "
           f"{sum(bool(e.get('computed')) for e in events)} computed markers -> {dest}")
     return dest

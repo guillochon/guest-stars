@@ -742,6 +742,7 @@ Vanden Broecke 2006) not read.*
 - **The dates do not hold.** The story runs from the first star in the 5th month to the killing of the princes in the 7th. The Jin annals put that in 1139 (30 July), not 1138, so the star of Lou may belong to 1139.
   Xiyin died on 3 November 1140. The story puts the second star in the 9th month, or in the 7th; in the 9th month Kang was lost in the Sun's glare for most of 1139 and 1140. So it is no proof that the star lasted from March.
 - **A caution.** Mars crossed the lodge Lou in June and July 1138, about 11° south of its stars. Astronomers knew Mars, but a report passed on by laymen might not.
+- **Added 2026-12-23.** An older witness, Hong Hao, dates both stars a year later than the Songshi; see no. 158.
 - **Register and code.** 1138 Jun-Jul and 1139 Mar 23; `research/auspicious_stars.py`.
 
 ### 98. The "northern lights" of Cuzco in 1683, 1720 and 1744 were probably not auroras
@@ -1245,6 +1246,111 @@ paper, so we do not know what they say of it. Not found elsewhere in SciX.*
 - **Could be wrong.** We read translations, not the Greek. The noise does not suit a comet.
 - **Register.** 1033 Mar 5, 1032 Jul 28, 1034 Apr 21, 1029.
 
+### 156. Two Mexican chronicles of 1572 very probably report Tycho's supernova
+
+*Likely. Added 2026-12-23. Not found in SciX or on the web: a 2025 paper on Mexican records of the star of 1604 and one of 2026 on comets in
+Nahua annals mention neither.*
+
+- **Claim.** The supernova of 1572 was seen in Mexico. We know of no other record of it made in the Americas.
+- **Evidence, Chimalpahin.** His Sixth Relation says under 2 Flint, 1572, that "one star was seen toward Acolhuacan, as if it were burning". Texcoco, the
+  chief town of Acolhuacan, lies at azimuth 345 degrees from his home town, Amecameca. The supernova crossed due north there, 47 degrees high, at about eight in the evening on
+  8 November, and then sank through azimuth 342 to 330. No planet can stand in the north. For comets he writes that a star "smoked"; here he uses "burned".
+- **Evidence, Tello.** His chronicle of Jalisco (about 1650), book 2, p. 614, closes the year 1572 with "a comet that lasted six months". It gives no
+  tail. No comet that we know of between 1570 and 1576 lasted nearly so long.
+- **Could be wrong.** Neither gives a month, and each lacks what the other has: Chimalpahin the duration, Tello the direction. Both wrote decades later, and
+  Chimalpahin knew Martínez's book of 1606, which mentions the star. A fireball in the north is possible for the first.
+- **Register and code.** 1572 Nov 8; `research/sn1572_persia_mexico.py`.
+
+### 157. The comet of May 1733 was seen at Potosí as well as from the Cape
+
+*Strong. Added 2026-12-23. A search of SciX found no paper that joins the two; we read only the abstract of Koninckx et al. (1995), who
+know of no observations from the northern hemisphere.*
+
+- **Claim.** The comet that ships saw off the Cape of Good Hope on 17 May 1733 is the one that Arzáns logged at Potosí for ten nights from 17 May.
+- **Evidence.** The same day and the same part of the sky, the west after sunset. Arzáns wrote this part of his chronicle as things happened.
+- **Could be wrong.** He gives no star or constellation. His hour, six in the evening, is early for a faint comet.
+- **Register.** 1733 May 17.
+
+### 158. The second guest star of the Jin court may have been Jupiter in 1140
+
+*Suggestive. Added 2026-12-23. Continues no. 97. Not found in SciX.*
+
+- **Claim.** Hong Hao, a Song envoy held by the Jin, dates the stars over Lu and Chen to 1139 and 1140, a year later than the Songshi
+  dates its stars at Lou and Kang. In 1140 a bright planet stood in Kang: Jupiter.
+- **Evidence.** His years fit the executions in the Jin annals, and the Songshi's do not. By our calculation Jupiter was in Kang from mid-March to late
+  August 1140, at magnitude -1.8 to -2.4, and stood still there in June. He calls the first a guest star and the second only a star.
+- **Could be wrong.** The Songshi calls both guest stars, and its astronomers knew Jupiter, which was two lodges away in March 1139. There may
+  have been two different objects. The star of 1139 therefore stays a nova candidate in the register, with the doubt stated.
+- **Register and code.** 1138 Jun-Jul; 1139 Mar 23; `research/second_witnesses.py`.
+
+### 159. Two Korean comets of 1063 are notes on meteors
+
+*Strong for 25 October, likely for 22 August. Added 2026-12-23. Not searched.*
+
+- **Claim.** "A star came out of Tianshi and reached Wei and Ji, as large as a bowl" is a meteor, though Hasegawa lists it as a comet. So, probably, is the
+  star with a tail that came out of the north and ended at Di on 22 August.
+- **Evidence.** The Goryeosa writes its meteors with these verbs and sizes. On the night of 22 August the Songshi reports hundreds of stars flying west.
+- **Follows.** The stars of 4 August 1082 (Korea) and 11 July 1584 (China) are written in the same way, and are now marked as uncertain.
+- **Could be wrong.** The entry of 22 August uses *bo*, a word for comets.
+- **Register.** 1063 Aug 22, 1063 Oct 25, 1082 Aug 4, 1584 Jul 11.
+
+### 160. A stone fell at a house door near San'a on 21 January 1675
+
+*Strong. Added 2026-12-23. Not found in SciX. We have not been able to read Hofmann & Gnos (2025) on the meteorites of Arabia, which may list it.*
+
+- **Claim.** A chronicle of San'a records the fall of a meteorite at Ghadran, on a date that can be fixed to the day.
+- **Evidence.** Yahya b. al-Husayn, who lived then, writes that a stone fell in the afternoon in sunshine, with a roar heard as far as San'a, at the door of
+  a house, on 24 Shawwal 1085. The sunshine rules out lightning. Two other Yemeni texts report a fireball that broke in three with thunder in December
+  1629 or January 1630, and a star that fell by day on 6 November 1251, a date whose weekday fits.
+- **Could be wrong.** He reports what he was told. No piece is known to survive.
+- **Register and code.** 1675 Jan 21, 1629 Dec, 1251 Nov 6; `research/second_witnesses.py`.
+
+### 161. Lundmark's supernova of 1855 cannot have been one
+
+*Strong. Added 2026-12-23. Himpel (1942) rejected its companion of 1856 but accepted this one "with some probability".*
+
+- **Claim.** The Bonn star of February and April 1855 between NGC 2941 and NGC 2943 was not a supernova in either galaxy.
+- **Evidence.** The galaxies recede at 7,300 and 8,400 km/s, so they are about 105 and 120 megaparsecs away. A type Ia supernova there would peak near
+  magnitude 16. The Bonn telescope stopped near 11.5, so the star would have needed absolute magnitude -24 or brighter, on two nights two months apart.
+- **Could be wrong.** Nothing that saves the supernova. Whether the star was real stays open.
+- **Register.** 1855 Feb 9.
+
+### 162. The possible nova of 1873 in Perseus dates from December, not July
+
+*Strong for the month. Added 2026-12-23. Not found in SciX.*
+
+- **Claim.** The General Catalogue of Variable Stars dates NSV 837 to 16 and 18 July 1873. Zinner's December is right.
+- **Evidence.** The star was measured with a meridian circle, which catches it only as it crosses the meridian: about 8:45 in the evening in mid-December,
+  about seven in the morning, in full daylight, in mid-July.
+- **Could be wrong.** We have not seen the Harvard observing books.
+- **Register.** 1873 Dec 16.
+
+### 167. Two Persian historians of the time report Tycho's supernova, one with month, place and brightness
+
+*Strong. Added 2026-12-23. SciX has no paper on either text. A Persian news article of 2016 already ties a later copy of the second to Tycho's star, so
+the first Persian identification is not ours. Iranian journals were not searched.*
+
+- **Claim.** Qazi Ahmad Qumi's Khulasat al-tawarikh gives the supernova of 1572 in Rajab 980 with the Sun in Sagittarius, which is 12 November to 6 December. Tycho
+  first saw it on 11 November.
+- **Evidence.** We read the passage in a manuscript scan: a fire "near Banat al-Na'sh and beside the north pole", equal to Venus "or rather larger", for nine
+  months. Venus was then a bright morning star, so the two could be compared in one night. Hasan Rumlu, whose chronicle ends in 1577, has the fire at the pole
+  and the nine months. The star stood 28 degrees from the pole and never set in Persia. Nine months from Rajab reach August 1573; Tycho lost it in March 1574.
+- **Why it was missed.** The texts say "fire", not "star", and the English translation of Rumlu (1934) has only "a light".
+- **Could be wrong.** The two share their wording, so they are not independent. The Bear is a loose place for a star in Cassiopeia.
+- **Register and code.** 1572 Nov 8; `research/sn1572_persia_mexico.py`.
+
+### 168. The guest star "at Mao" in the life of Liu Xisou is the supernova of 1054, with the place of an eclipse
+
+*Likely. Added 2026-12-23. Not found in SciX; work in Chinese was not checked.*
+
+- **Claim.** Liu Xisou, an astronomer of the Song, read a guest star at Mao as the death of the Khitan emperor. A later historian dates that star to 1053. It is the supernova.
+- **Evidence.** The earliest life (Longping ji 15) has the Sun eclipsed in the 4th month of the first year of Zhihe "and a guest star at Mao". By our calculation 0.71 of the
+  Sun's diameter was covered at Kaifeng on 10 May 1054, with the Sun in Mao. No guest star of 1053 is in the chronicles that we searched.
+- **Added.** In February 1055 the official Zhao Bian wrote that the brilliance of the "ominous star" had not yet withdrawn. The Songshi has no dated sighting between
+  summer 1054 and spring 1056.
+- **Could be wrong.** The supernova appeared two months after the eclipse, and Mao is the next lodge to its own. That the two were run together is our guess.
+- **Register and code.** 1054 Jul 4; `research/sn1572_persia_mexico.py`.
+
 ## Tests over many records
 
 | No. | Question | Result | Code |
@@ -1281,3 +1387,9 @@ paper, so we do not know what they say of it. Not found elsewhere in SciX.*
 | 141 | Are other unnamed stars in the register planets? | *Probably two.* Vietnam's bright star of spring 1651 fits Venus at its greatest brightness, and China's red star of 22 May 1621 fits Mars. The star like Venus seen from Krommenie on 30 October 1741, just below Fomalhaut, was no planet: all had set. It stood 2-3° high, so a lamp is possible. Not searched for 1621; nothing in SciX for the others. | `research/reread_records.py` |
 | 150 | Are East Asian guest stars filed 60 or 120 years off, or copies of a known supernova under another cycle? | *Null.* 116 rows: 15 share a season with another row 60 years away and 13 at 120, against 13.9 by chance, and none shares a star name or day as well. Two loose matches to the eight supernovae against 4.6 expected; both are moving comets. It cannot see a copy whose original is not in the register, like those of no. 137. | `research/slip60.py`, `research/slip_sn.py` |
 | 151 | Are more unnamed bright stars in the records planets? | *Yes, most.* Venus fits the new star over Grenoble (26 February 1614), the star seen by day at Stockholm for two months of 1665, that of the eclipse at Jiaocheng (30 April 1688) and the Ryukyu star of spring 1843; Mars fits the large star over Seoul in August 1467. Venus probably fits the star over Paris in August 1348. Chosen by hand, so no chance rate. | `research/daytime_planets.py` |
+| 163 | Has a known old nova or dwarf nova been overlooked at the places of 15 one-night stars of 1612-1892? | *Null.* Catalogs of variable, X-ray and ultraviolet stars and all odd stars in Gaia: none has a known candidate, and the counts match the surroundings. Firm for the stars of 1877 and 1892 that reached magnitude 4.5 to 6.3, weak for those of ninth magnitude, whose remains may be too faint. | not kept |
+| 164 | Did any of the 402 doubtful stars of the Bonn survey (1852-1861) stand in a near galaxy, as a supernova would? | *Null.* None lies within 1' of any of 869 galaxies nearer than about 11 megaparsecs, the only ones where a supernova would have reached the survey's limit. | not kept |
+| 165 | Do Arabic texts hold a star without a tail that the register lacks? | *Null.* About 2,000 texts of 640-1900 in OpenITI, searched with two sets of words. All such stars belong to 1006, 1054, 1572 or 1604 or to records already in the register. A star named only by its place would be missed. | not kept |
+| 166 | Do the southern star catalogs of 1603-1900 hold a bright star that is now lost? | *Null.* Published comparisons of de Houtman, Halley and Lacaille with modern catalogs explain nearly every missing star as an error. The colonial newspapers could not be searched. | not kept |
+| 169 | Did Indian writers of the time report Tycho's supernova, or Persian writers of the 11th century that of 1006? | *Null.* Ten histories of Mughal India, the Deccan, Gujarat and Kashmir, and seven of Ghazna and Khurasan, some in poor scans: nothing. | not kept |
+| 170 | Is an old nova at the place of Hevelius's star of 1678 (V529 Orionis) or of the plate star of 1893 in Ophiuchus? | *Null.* An object that Gaia's software calls a cataclysmic star lies 0.8' from Hevelius's place, but it is very red and bright in the infrared, which does not suit one. One spectrum would settle it. | not kept |
