@@ -517,7 +517,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <div class="headgrid">
     <div class="headtext">
     <h1><em>Guest</em> stars</h1>
-    <p class="lede">Comets, guest stars, fireballs and other sky events recorded up to 1900 in the texts and catalogs that we searched. The first with a firm date is a meteor shower of 687 BCE; the few entries before it are legends, omens told long afterwards, and finds with no year of their own, such as two oracle bones. Each icon marks the most likely type of the event, and its color marks the region that recorded it. Select a type in the list below to pick out its events on the timeline. A line joins records of the same year in different cultures, and dashed arcs join the returns of six periodic comets (Halley, Swift–Tuttle, Tempel–Tuttle, Pons–Brooks, Ikeya–Zhang and C/1743 X1) and the eruptions of the recurrent nova T Coronae Borealis, about every 80 years. The band of unrecorded events at the top holds the returns that no record matches, computed from each comet's orbit, the eruptions of T CrB projected from its known ones, with bars for their uncertainty, supernovae dated from their remnants, the last visits of eleven great comets before the modern one, and three solar storms dated from tree rings; a dotted line ties each to any record close to its date. Select an event to read its record and to see the part of the sky that the record names.</p>
+    <p class="lede">Comets, guest stars, fireballs and other sky events recorded up to 1900 in the texts and catalogs that we searched. The first with a firm date is a meteor shower of 687 BCE; the few entries before it are legends, omens told long afterwards, and finds with no year of their own, such as two oracle bones. Each icon marks the most likely type of the event, and its color marks the region that recorded it. Select a type in the list below to pick out its events on the timeline; hold Shift to select more than one. A line joins records of the same year in different cultures, and dashed arcs join the returns of six periodic comets (Halley, Swift–Tuttle, Tempel–Tuttle, Pons–Brooks, Ikeya–Zhang and C/1743 X1) and the eruptions of the recurrent nova T Coronae Borealis, about every 80 years. The band of unrecorded events at the top holds the returns that no record matches, computed from each comet's orbit, the eruptions of T CrB projected from its known ones, with bars for their uncertainty, supernovae dated from their remnants, the last visits of eleven great comets before the modern one, and three solar storms dated from tree rings; a dotted line ties each to any record close to its date. Select an event to read its record and to see the part of the sky that the record names.</p>
     <p class="byline">by James at <a href="https://astrocrash.net/">astrocrash.net</a></p>
     </div>
     <figure class="plate">
@@ -633,10 +633,10 @@ const icon = (type, cls) => `<svg class="${cls || ""}" viewBox="0 0 24 24" aria-
 // leave empty shrinks to GAP pixels. A stretch that was empty anyway keeps its width.
 const Y0 = -2500, Y1 = 1900, X0 = 30, STEP = 26, GAP = 44, SPOT = new Map();
 const compactBox = document.getElementById("compact");
-let AT = [X0], W = 0, picked = -1, filter = null, trust = 3;
+let AT = [X0], W = 0, picked = -1, filter = null, trust = 3;  // filter: the set of types to show, or null for all
 const RANK = {confirmed: 0, record: 1, uncertain: 2, story: 3};
 const isBelow = e => !e.computed && RANK[e.grade] > trust;
-const isHidden = e => compactBox.checked && (isBelow(e) || (filter !== null && e.type !== filter));
+const isHidden = e => compactBox.checked && (isBelow(e) || (filter && !filter.has(e.type)));
 function setAxis() {
   const byYear = new Map(), wide = [], shown = new Set(), emptied = new Set();
   EVENTS.forEach((e, i) => {
@@ -788,7 +788,7 @@ function slice() {
   live.clear(); evLayer.replaceChildren(); joinLayer.replaceChildren();
 }
 slice();
-const stateOf = m => (filter === m.e.type ? " match" : "") + (isBelow(m.e) ? " below" : "");
+const stateOf = m => (filter?.has(m.e.type) ? " match" : "") + (isBelow(m.e) ? " below" : "");
 function iconOf(m, p) {
   const ghost = m.e.computed, name = `${yr(m.e.year)}: ${ghost ? m.e.title : full(m.e)}`;
   const g = el("g", {class: (ghost ? "ev ghost" : "ev g-" + m.e.grade) + stateOf(m) + (m.idx === picked ? " on" : ""), "data-t": m.e.type, tabindex: 0, role: "button", "data-i": m.idx, "aria-label": name});
@@ -925,7 +925,7 @@ function relayOut() {
   const left = scroller.scrollLeft, m = marks[picked], keep = m && !m.hid && !isHidden(m.e) && m.x > left && m.x < left + view;
   const at = keep ? m.x - left : view / 2, year = yearAt(left + at);
   layOut(); slice(); drawScrub(); heat(picked);
-  chart.querySelectorAll("[data-t]").forEach(n => n.classList.toggle("match", n.dataset.t === filter));
+  chart.querySelectorAll("[data-t]").forEach(n => n.classList.toggle("match", !!filter?.has(n.dataset.t)));
   scroller.scrollLeft = (keep ? m.x : xOf(year)) - at;
   isCompact = marks.some(m => m.hid);
 }
@@ -1525,7 +1525,7 @@ function resetRows() {
   placeRows();
 }
 function drawRows() {
-  order = EVENTS.map((e, i) => i).filter(i => { const e = EVENTS[i]; return !(e.computed || (filter && e.type !== filter) || RANK[e.grade] > trust || !matches(i)); })
+  order = EVENTS.map((e, i) => i).filter(i => { const e = EVENTS[i]; return !(e.computed || (filter && !filter.has(e.type)) || RANK[e.grade] > trust || !matches(i)); })
     .sort((p, q) => sortDir * (SORTS[sortKey](EVENTS[p], EVENTS[q]) || (sortKey === "year" ? 0 : sortDir * (EVENTS[p].year - EVENTS[q].year))));
   resetRows();
   const shown = order.length;
@@ -1545,15 +1545,22 @@ const fb = document.getElementById("types");
   b.type = "button"; b.innerHTML = (t ? icon(t) : "") + `${label} <span>${n.toLocaleString("en")}</span>`;
   b.setAttribute("aria-pressed", t ? "false" : "true");
   b.dataset.t = t;
-  b.addEventListener("click", () => setType(filter === t ? null : t || null));
+  if (t) b.title = "Shift+click to select more than one type";
+  b.addEventListener("mousedown", ev => { if (ev.shiftKey) ev.preventDefault(); });  // no text selection
+  b.addEventListener("click", ev => {
+    if (!t) return setTypes([]);
+    if (!ev.shiftKey) return setTypes(filter?.size === 1 && filter.has(t) ? [] : [t]);
+    const types = new Set(filter); types.delete(t) || types.add(t); setTypes(types);
+  });
   fb.append(b);
 });
-// One type choice drives the timeline highlight and the table filter.
-function setType(t) {
-  filter = t;
-  fb.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x.dataset.t === (t || "")));
-  chart.classList.toggle("focus", !!t);
-  chart.querySelectorAll("[data-t]").forEach(n => n.classList.toggle("match", n.dataset.t === t));
+// The choice of types drives the timeline and the register. No type, or every type, means no filter.
+function setTypes(types) {
+  const chosen = new Set(types);
+  filter = chosen.size && chosen.size < Object.keys(TYPES).length ? chosen : null;
+  fb.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x.dataset.t ? !!filter?.has(x.dataset.t) : !filter));
+  chart.classList.toggle("focus", !!filter);
+  chart.querySelectorAll("[data-t]").forEach(n => n.classList.toggle("match", !!filter?.has(n.dataset.t)));
   refresh();
   drawRows();
 }
