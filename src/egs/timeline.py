@@ -4101,6 +4101,8 @@ CITATIONS += [  # light curves of the supernovae, 2026-12-23
     (r"our calculation \(distance of IC 48\)", "https://ned.ipac.caltech.edu/byname?objname=IC+48"),
     (r"Winkler et al\. 2003", "https://arxiv.org/abs/astro-ph/0208415"),
     (r"Schaefer 2023b", "https://arxiv.org/abs/2301.04807"),
+    (r"Stephenson & Green 2002", "https://doi.org/10.1093/acprof:oso/9780198507666.001.0001"),
+    (r"Moriya et al\. 2014", "https://arxiv.org/abs/1407.4563"),
     (r"Campbell 1897", "https://ui.adsabs.harvard.edu/abs/1897ApJ.....5..233C/abstract"),
     (r"Hussey 1896a", "https://ui.adsabs.harvard.edu/abs/1896AJ.....16...85H/abstract"),
     (r"Hussey 1896b", "https://ui.adsabs.harvard.edu/abs/1896PASP....8..220H/abstract"),
