@@ -8893,5 +8893,737 @@
     "text": "Date. Ship’s place. Mag. Comparison. 1861. ==Decr. 7, 4 a.m. 2°45′N 15°10′W 3 Equal to δ Crucis.== … 1862. ==Mar. 21, 9.30 p.m. 19°15′N 112°15′E 3 Equal to δ but less than γ Crucis.== June 18, 7 p.m. 7° 1′S 79°20′E Less than 3 Less than δ Crucis. …",
     "en": "",
     "note": "On 21 March 1862 the ship was in the South China Sea."
+  },
+  {
+    "year": 1848,
+    "when": "Apr 27",
+    "title": "Nova Ophiuchi 1848",
+    "rank": 8,
+    "at": "London",
+    "gap": 0,
+    "image": "1848-london-hind-august",
+    "w": 1000,
+    "h": 222,
+    "box": [
+      [
+        0.079,
+        0.06,
+        0.91,
+        0.202
+      ],
+      [
+        0.005,
+        0.262,
+        0.984,
+        0.202
+      ],
+      [
+        0.005,
+        0.476,
+        0.741,
+        0.202
+      ]
+    ],
+    "who": "John Russell Hind",
+    "work": "Letter of 29 August 1848, Astronomische Nachrichten 27, 366",
+    "short": "Hind, August 1848",
+    "how": "The discoverer’s own letter, written one week later.",
+    "print": "Printed in the Astronomische Nachrichten 27, 366 (1848). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1848AN.....27..365H",
+    "lang": "en",
+    "text": "==The new star of Ophiuchus was a seventh magnitude on Aug. 22 and still orange-coloured. I did not consider it brighter than the 8. magnitude at the end of July.==",
+    "en": ""
+  },
+  {
+    "year": 1848,
+    "when": "Apr 27",
+    "title": "Nova Ophiuchi 1848",
+    "rank": 9,
+    "at": {
+      "place": "Cambridge, Massachusetts",
+      "lat": 42.38,
+      "lon": -71.13,
+      "certainty": "named",
+      "date": "May 25, 1848",
+      "culture": "Americas"
+    },
+    "gap": 0,
+    "image": "1848-cambridge-bond",
+    "w": 1000,
+    "h": 296,
+    "box": [
+      [
+        0.471,
+        0.387,
+        0.521,
+        0.113
+      ],
+      [
+        0.017,
+        0.5,
+        0.975,
+        0.12
+      ]
+    ],
+    "who": "William Cranch Bond",
+    "work": "Report in the Monthly Notices of the Royal Astronomical Society 9, 18",
+    "short": "Bond at Cambridge, U.S., 1848",
+    "how": "The observer’s own words, quoted by the journal in the same season.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 9, 18 (1848). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1848MNRAS...9...18B",
+    "lang": "en",
+    "text": "Hind’s changing star has been carefully observed by Mr. Bond at Cambridge, U.S. “The colour is a brilliant red, not surpassed in intensity by any other star. With power 1500 there is no indication of a planetary disc. ==It was of the 6th magnitude on May 25th, and at our last observation had diminished to the 7·8th.==",
+    "en": ""
+  },
+  {
+    "year": 1848,
+    "when": "Apr 27",
+    "title": "Nova Ophiuchi 1848",
+    "rank": 10,
+    "at": {
+      "place": "Athens",
+      "lat": 37.97,
+      "lon": 23.72,
+      "certainty": "named",
+      "date": "Jun 24, 1872",
+      "culture": "Europe"
+    },
+    "gap": 0,
+    "image": "1872-athens-schmidt",
+    "w": 1000,
+    "h": 201,
+    "box": [
+      [
+        0.016,
+        0.243,
+        0.973,
+        0.243
+      ],
+      [
+        0.016,
+        0.486,
+        0.973,
+        0.23
+      ],
+      [
+        0.016,
+        0.716,
+        0.56,
+        0.243
+      ]
+    ],
+    "who": "Julius Schmidt",
+    "work": "Hind’s nova of 1848, Astronomische Nachrichten 80, 79",
+    "short": "Schmidt, June 1872",
+    "how": "The observer’s own report, written two months later.",
+    "print": "Printed in the Astronomische Nachrichten 80, 79 (1872). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1872AN.....80...79H",
+    "lang": "de",
+    "text": "Am 24. Juni habe ich den Ort genau untersucht, und mich ==durch eine neue Messung überzeugt, den sehr schwachen Stern von kaum 13ᵐ wirklich ebenso sicher wie im Jahre 1867 wieder aufgefunden zu haben.==",
+    "en": "On 24 June I examined the place closely, and ==convinced myself by a new measurement that I had really found again, as surely as in the year 1867, the very faint star of barely the 13th magnitude.=="
+  },
+  {
+    "year": 1860,
+    "when": "May 21",
+    "title": "T Scorpii, a nova in the star cluster M80",
+    "rank": 6,
+    "at": "Europe",
+    "gap": 0,
+    "image": "1861-athens-schmidt-m80",
+    "w": 1000,
+    "h": 344,
+    "box": [
+      [
+        0.012,
+        0.599,
+        0.984,
+        0.105
+      ],
+      [
+        0.012,
+        0.733,
+        0.98,
+        0.099
+      ],
+      [
+        0.012,
+        0.872,
+        0.66,
+        0.099
+      ]
+    ],
+    "who": "Julius Schmidt",
+    "work": "On the nebulous star h 3624, Astronomische Nachrichten 55, 93",
+    "short": "Schmidt at Athens, 1860 and 1861",
+    "how": "The observer’s own report, written on 1 February 1861.",
+    "print": "Printed in the Astronomische Nachrichten 55, 93 (1861). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1861AN.....55...91S",
+    "lang": "de",
+    "text": "Der von Auwers ==in jenem Sternhaufen entdeckte veränderliche Stern war am Athenischen Refractor unsichtbar: 1860 Juli 21, Aug. 20, Sept. 1, Oct. 8, 1861 Jan. 22, 24 und 31.==",
+    "en": "The variable star that Auwers discovered ==in that star cluster was invisible with the refractor at Athens on 21 July, 20 August, 1 September and 8 October 1860, and on 22, 24 and 31 January 1861.=="
+  },
+  {
+    "year": 1860,
+    "when": "May 21",
+    "title": "T Scorpii, a nova in the star cluster M80",
+    "rank": 7,
+    "at": "Europe",
+    "gap": 0,
+    "image": "1877-athens-schmidt-m80",
+    "w": 1000,
+    "h": 191,
+    "box": [
+      [
+        0.085,
+        0.278,
+        0.894,
+        0.189
+      ],
+      [
+        0.013,
+        0.533,
+        0.966,
+        0.189
+      ],
+      [
+        0.013,
+        0.767,
+        0.352,
+        0.178
+      ]
+    ],
+    "who": "Julius Schmidt",
+    "work": "Variable stars in 1876, Astronomische Nachrichten 89, 159",
+    "short": "Schmidt, 1860 to 1876",
+    "how": "The observer’s own summary of 16 years.",
+    "print": "Printed in the Astronomische Nachrichten 89, 159 (1877). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1877AN.....89..151S",
+    "lang": "de",
+    "text": "==Seit Juni 1860 war in diesem Sternhaufen niemals T sichtbar. h. 3624 ward sehr häufig beobachtet, mindestens 1000 mal seit 1860.==",
+    "en": "==Since June 1860, T has never been visible in this star cluster. h. 3624 [the cluster M80] was observed very often, at least 1000 times since 1860.=="
+  },
+  {
+    "year": 1860,
+    "when": "May 21",
+    "title": "T Scorpii, a nova in the star cluster M80",
+    "rank": 8,
+    "at": "Europe",
+    "gap": 38,
+    "image": "1902-pogson-m80",
+    "w": 1000,
+    "h": 918,
+    "box": [
+      [
+        0.056,
+        0.597,
+        0.927,
+        0.049
+      ],
+      [
+        0.017,
+        0.646,
+        0.966,
+        0.049
+      ],
+      [
+        0.017,
+        0.695,
+        0.966,
+        0.049
+      ],
+      [
+        0.017,
+        0.745,
+        0.966,
+        0.052
+      ],
+      [
+        0.017,
+        0.797,
+        0.966,
+        0.049
+      ],
+      [
+        0.017,
+        0.846,
+        0.734,
+        0.049
+      ]
+    ],
+    "who": "Joseph Baxendell, from Norman Pogson’s journals",
+    "work": "Notes on Pogson’s observations of U Geminorum, T Scorpii, and R Librae, Astronomical Journal 22, 127",
+    "short": "Pogson’s journals, 1863 and 1864",
+    "how": "A summary of the observer’s journals, printed after his death.",
+    "print": "Printed in the Astronomical Journal 22, 127 (1902). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1902AJ.....22..127B",
+    "lang": "en",
+    "text": "It is commonly believed that this star has never since been seen. Pogson’s observations, however, appear to prove that either it, or some other star (or stars) in the cluster, exhibit irregular, but at times striking, variations. ==On 1863 June 9, what we must at present term T Scorpii appeared = 11.0 magnitude; the following night it was scarcely noticeable. On 1864 January 30 nothing was seen of it, but on February 10 it was = 9.0 magnitude, and on March 5 = 9.3 magnitude. Only two days later, however, it had fallen below 11.5 magnitude.==",
+    "en": "",
+    "note": "Nobody else reported such changes. Schmidt at Athens looked at the cluster about 1,000 times after June 1860 and never saw the star. Wehlau and colleagues wrote in 1990 that what Pogson saw “still remains for speculation”."
+  },
+  {
+    "year": 1863,
+    "when": "May 20",
+    "title": "U Scorpii, Pogson's variable",
+    "rank": 2,
+    "at": "Madras",
+    "gap": 0,
+    "image": "1863-madras-pogson-notes",
+    "w": 1000,
+    "h": 479,
+    "box": [
+      [
+        0.013,
+        0.428,
+        0.981,
+        0.064
+      ],
+      [
+        0.013,
+        0.856,
+        0.981,
+        0.066
+      ],
+      [
+        0.013,
+        0.928,
+        0.423,
+        0.064
+      ]
+    ],
+    "who": "Norman Pogson",
+    "work": "Observations of thirty-one variable stars, Memoirs of the Royal Astronomical Society 58, 91",
+    "short": "Pogson’s journal, May 1863",
+    "how": "The discoverer’s own notes of those nights, printed after his death.",
+    "print": "Printed in the Memoirs of the Royal Astronomical Society 58 (1908). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1908MmRAS..58....1P",
+    "lang": "en",
+    "text": "On May 21, 1863, he writes:— ==“Discovered by me in a hazy sky at Madras. Observed last night and again== this night with the steel ring-micrometer. Showed this—my fourteenth variable star—to Lizzy about 10 P.M. before observing it: also later to C. Ragoonatha Chary, to enable him to make pretty sure of it on the meridian. … Pale yellow, no red or blue tint, and in no way extraordinary-looking, with powers 66 and 164.” ==On May 27, “Shown to Sir W. Denison and party. His Excellency could just discern it, but not so Lady Denison.”==",
+    "en": ""
+  },
+  {
+    "year": 1863,
+    "when": "May 20",
+    "title": "U Scorpii, Pogson's variable",
+    "rank": 3,
+    "at": "Madras",
+    "gap": 0,
+    "image": "1863-madras-pogson-table",
+    "w": 1000,
+    "h": 352,
+    "box": [
+      [
+        0.016,
+        0.424,
+        0.477,
+        0.492
+      ],
+      [
+        0.501,
+        0.424,
+        0.483,
+        0.492
+      ]
+    ],
+    "who": "Norman Pogson",
+    "work": "Observations of thirty-one variable stars, Memoirs of the Royal Astronomical Society 58, 92",
+    "short": "Pogson’s table, May and June 1863",
+    "how": "The discoverer’s own estimates, printed after his death.",
+    "print": "Printed in the Memoirs of the Royal Astronomical Society 58 (1908). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1908MmRAS..58....1P",
+    "lang": "en",
+    "text": "==1863 May 20 … 9·1; 21 … 9·6; 22 … 10·1; 24 … 10·5; 25 … 11·0; May 26 … 11·5; 27 … 11·9; 28 … 12·4; June 1 Invisible <12·7; 9 [Invisible] <13·3; 10 [Invisible] <13·3.==",
+    "en": "",
+    "note": "The sign < means that the star was fainter than this magnitude. On 1 June Pogson looked for it during a total eclipse of the Moon."
+  },
+  {
+    "year": 1866,
+    "when": "May 12",
+    "title": "T Coronae Borealis, the Blaze Star",
+    "rank": 19,
+    "at": {
+      "place": "Sunderland",
+      "lat": 54.91,
+      "lon": -1.38,
+      "certainty": "named",
+      "date": "Mar 5, 1872",
+      "culture": "Europe"
+    },
+    "gap": 0,
+    "image": "1872-sunderland-backhouse",
+    "w": 1000,
+    "h": 622,
+    "box": [
+      [
+        0.01,
+        0.405,
+        0.978,
+        0.049
+      ],
+      [
+        0.012,
+        0.454,
+        0.976,
+        0.049
+      ],
+      [
+        0.012,
+        0.503,
+        0.976,
+        0.049
+      ],
+      [
+        0.012,
+        0.556,
+        0.976,
+        0.046
+      ],
+      [
+        0.012,
+        0.605,
+        0.976,
+        0.049
+      ],
+      [
+        0.012,
+        0.654,
+        0.244,
+        0.046
+      ]
+    ],
+    "who": "T. W. Backhouse",
+    "work": "Letter of 15 March 1872, Astronomical Register 10, 99",
+    "short": "Backhouse at Sunderland, 1866 to 1872",
+    "how": "The observer’s own letter.",
+    "print": "Printed in the Astronomical Register 10, 99 (1872). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1872AReg...10...99B",
+    "lang": "en",
+    "text": "… it began in the autumn gradually to diminish, and continued doing so till the middle of 1867. Since that time, up to the beginning of this year, its brightness has not changed materially, though there have been slight and irregular variations. The last observation I recorded ==last year was on October 16, when it was just of its usual brightness. On January 14 it appeared to be slightly fainter, but the difference could be fully accounted for by error of estimation. I did not again look at it till March 5, at 11, when I was at once struck by the change, and found it perhaps half a magnitude fainter than usual, and decidedly fainter than I ever before saw it.==",
+    "en": ""
+  },
+  {
+    "year": 1866,
+    "when": "May 12",
+    "title": "T Coronae Borealis, the Blaze Star",
+    "rank": 20,
+    "at": {
+      "place": "Mannheim",
+      "lat": 49.49,
+      "lon": 8.46,
+      "certainty": "named",
+      "date": "May 22, 1866",
+      "culture": "Europe"
+    },
+    "gap": 0,
+    "image": "1875-mannheim-schonfeld-t",
+    "w": 1000,
+    "h": 330,
+    "box": [
+      [
+        0.23,
+        0.437,
+        0.759,
+        0.127
+      ],
+      [
+        0.01,
+        0.579,
+        0.979,
+        0.127
+      ],
+      [
+        0.01,
+        0.722,
+        0.979,
+        0.127
+      ],
+      [
+        0.01,
+        0.865,
+        0.435,
+        0.119
+      ]
+    ],
+    "who": "Eduard Schönfeld",
+    "work": "Observations of variable stars, Astronomische Nachrichten 87, 25",
+    "short": "Schönfeld at Mannheim, 1874 and 1875",
+    "how": "The observer’s own report.",
+    "print": "Printed in the Astronomische Nachrichten 87, 25 (1875). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1875AN.....87....1S",
+    "lang": "de",
+    "text": "Als Nachtrag zu den allgemeinen Angaben über den Lichtwechsel in meinem Catalog ist noch hinzuzufügen, dass ==auch seit dem Juli 1874 die etwaigen Lichtänderungen die Grenzen 9ᵐ2 und 9ᵐ4 nicht überschritten haben und dass eine Periodicität in denselben durchaus nicht bemerkbar ist.==",
+    "en": "As a supplement to the general statements in my catalog about its change of light, it should be added that ==since July 1874, too, any changes of brightness have not gone beyond the limits 9.2 and 9.4, and that no periodicity at all can be noticed in them.=="
+  },
+  {
+    "year": 1866,
+    "when": "May 12",
+    "title": "T Coronae Borealis, the Blaze Star",
+    "rank": 21,
+    "at": "Athens",
+    "gap": 0,
+    "image": "1878-athens-schmidt-t",
+    "w": 1000,
+    "h": 259,
+    "box": [
+      [
+        0.584,
+        0.407,
+        0.404,
+        0.186
+      ],
+      [
+        0.012,
+        0.605,
+        0.976,
+        0.174
+      ],
+      [
+        0.012,
+        0.802,
+        0.416,
+        0.174
+      ]
+    ],
+    "who": "Julius Schmidt",
+    "work": "Observations of variable stars in 1878, Astronomische Nachrichten 94, 127",
+    "short": "Schmidt, 1878",
+    "how": "The observer’s own report, written on 3 January 1879.",
+    "print": "Printed in the Astronomische Nachrichten 94, 127 (1879). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1879AN.....94..123S",
+    "lang": "de",
+    "text": "Sehr häufig ward die Nova im Jahre 1878 mit 2 Nachbarn am Sucher verglichen. ==Sie war im Mittel 9ᵐ2 bis 9ᵐ5 hell, und zeigte nur äusserst geringe und langsame Aenderungen.==",
+    "en": "In the year 1878 the nova was very often compared with two neighbors in the finder. ==On average its brightness was 9.2 to 9.5, and it showed only extremely small and slow changes.=="
+  },
+  {
+    "year": 1866,
+    "when": "May 12",
+    "title": "T Coronae Borealis, the Blaze Star",
+    "rank": 22,
+    "at": "Athens",
+    "gap": 0,
+    "image": "1879-athens-schmidt-t",
+    "w": 1000,
+    "h": 273,
+    "box": [
+      [
+        0.085,
+        0.287,
+        0.906,
+        0.156
+      ],
+      [
+        0.009,
+        0.467,
+        0.982,
+        0.156
+      ]
+    ],
+    "who": "Julius Schmidt",
+    "work": "Observations of variable stars in 1879, Astronomische Nachrichten 96, 271",
+    "short": "Schmidt, 1879",
+    "how": "The observer’s own report, written on 20 January 1880.",
+    "print": "Printed in the Astronomische Nachrichten 96, 271 (1880). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1880AN.....96..257S",
+    "lang": "de",
+    "text": "==Es ist die Nova von 1866. Im Ganzen ward der Stern = 9ᵐ oder schwächer in sehr zahlreichen Beobachtungen== gesehen. Die Veränderlichkeit ist noch sehr schwach angedeutet.",
+    "en": "==It is the nova of 1866. On the whole the star was seen at the 9th magnitude or fainter in very numerous observations.== Its variability is still hinted at very faintly."
+  },
+  {
+    "year": 1866,
+    "when": "May 12",
+    "title": "T Coronae Borealis, the Blaze Star",
+    "rank": 23,
+    "at": {
+      "place": "Mannheim",
+      "lat": 49.49,
+      "lon": 8.46,
+      "certainty": "named",
+      "date": "May 22, 1866",
+      "culture": "Europe"
+    },
+    "gap": 0,
+    "image": "1866-mannheim-schonfeld-table",
+    "w": 1000,
+    "h": 484,
+    "box": [
+      [
+        0.006,
+        0.689,
+        0.491,
+        0.049
+      ],
+      [
+        0.006,
+        0.749,
+        0.491,
+        0.049
+      ]
+    ],
+    "who": "Eduard Schönfeld",
+    "work": "Observing records from Mannheim, in Veröffentlichungen der Grossherzoglichen Sternwarte zu Heidelberg 1, 70",
+    "short": "Schönfeld’s records, 1866 to 1875",
+    "how": "The observer’s own nightly notes, printed after his death.",
+    "print": "Printed in the Veröffentlichungen der Grossherzoglichen Sternwarte zu Heidelberg 1, 70 (1900). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/bub_gb_S6g2AQAAIAAJ/page/n82",
+    "lang": "de",
+    "text": "[1866] ==Juni 1, 9.6 [Uhr]: T 4.5 l, k 3.5 T; h 5 k, Dämmerung, I. Juni 2, 10.2: T 4.5 l, k 3 T, I.== Juni 6, 11.1: T 0.5–1 l, k > T, I.",
+    "en": "[1866] ==1 June, 9.6h: T 4.5 l, k 3.5 T; h 5 k, twilight, [telescope] I. 2 June, 10.2h: T 4.5 l, k 3 T, I.== 6 June, 11.1h: T 0.5 to 1 l, k > T, I.",
+    "note": "T is the new star, and the small letters are stars near it. “T 4.5 l” means that T was 4.5 steps brighter than star l, and “k 3.5 T” that star k was 3.5 steps brighter than T. One step is about 0.15 magnitude."
+  },
+  {
+    "year": 1600,
+    "when": "Aug 18",
+    "title": "P Cygni, Blaeu's new star",
+    "rank": 5,
+    "at": "Groningen",
+    "gap": 0,
+    "image": "1618-mulerius",
+    "w": 1000,
+    "h": 312,
+    "box": [
+      [
+        0.22,
+        0.59,
+        0.77,
+        0.122
+      ],
+      [
+        0.01,
+        0.734,
+        0.98,
+        0.122
+      ],
+      [
+        0.01,
+        0.872,
+        0.17,
+        0.115
+      ]
+    ],
+    "who": "Nicolaus Mulerius",
+    "work": "Hemelsche trompet morgenwecker (Heavenly trumpet, the morning waker)",
+    "short": "Mulerius, 1618",
+    "how": "From a tract on the comet of 1618 by a professor at Groningen.",
+    "print": "Quoted by A. T. Reitsma in Album der Natuur, 1858, p. 183. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/albumdernatuur58haar/page/n710",
+    "lang": "nl",
+    "text": "„Wat voorder onse Comeet angaet, t'is te vresen, dat niet alleen die Trompet an boort sal, maer oock de Dootklocken. Ick dencke noch om die clare nieuwe Ster, die over 't jaer gheschenen heeft, anno 1604 en 1605 niet wyt van die plaetse daer dese Comeet uytghecomen is: ==ende noch een nieuw Sterre, mits in de melcstraete by Swaneborst, welcke 18 jaer lang ghestaan heeft, ende is alleenskens ghemindert==",
+    "en": "“As for our comet, it is to be feared that not only the trumpet will be heard, but the death bells too. I still think of the bright new star that shone for over a year, in 1604 and 1605, not far from the place where this comet came out: ==and of another new star, in the middle of the Milky Way by the Swan's breast, which has stood for 18 years, and has little by little grown less=="
+  },
+  {
+    "year": 1600,
+    "when": "Aug 18",
+    "title": "P Cygni, Blaeu's new star",
+    "rank": 6,
+    "at": "Padua",
+    "gap": 0,
+    "image": "1621-liceti",
+    "w": 1000,
+    "h": 165,
+    "box": [
+      [
+        0.86,
+        0.194,
+        0.13,
+        0.188
+      ],
+      [
+        0.012,
+        0.388,
+        0.975,
+        0.188
+      ],
+      [
+        0.012,
+        0.582,
+        0.035,
+        0.182
+      ]
+    ],
+    "who": "Fortunio Liceti",
+    "work": "De novis astris et cometis (On new stars and comets), book 5, chapter 16",
+    "short": "Liceti, 1621",
+    "how": "From a book on new stars. The writer relies on the word of others and does not say that he looked himself.",
+    "print": "Printed in Venice in 1623. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/denovisastrisetc00lice/page/n317",
+    "lang": "la",
+    "text": "Hæc decerpsimus ex Keplero de nova stella Cycni, quæ ab egregio viro, eodemque singulari mathematico, Michaele Coigneto apud Ortelium contestata ==perseverat etiamnum illustris in eodem loco post annum vigesimum primum a sui primo exortu==; nos enim de illa nunc agimus colentes annum Domini sexcentesimum vigesimum primum supra millesimum.",
+    "en": "We have taken this from Kepler on the new star of the Swan, which, attested by that excellent man and singular mathematician Michael Coignet in Ortelius, ==still remains bright in the same place after the twenty-first year from its first rising==; for we are writing of it now in the year of the Lord 1621."
+  },
+  {
+    "year": 1600,
+    "when": "Aug 18",
+    "title": "P Cygni, Blaeu's new star",
+    "rank": 7,
+    "at": "Cesena",
+    "gap": 0,
+    "image": "1623-chiaramonti",
+    "w": 1000,
+    "h": 425,
+    "box": [
+      [
+        0.24,
+        0.019,
+        0.745,
+        0.108
+      ],
+      [
+        0.012,
+        0.141,
+        0.975,
+        0.108
+      ],
+      [
+        0.012,
+        0.261,
+        0.44,
+        0.108
+      ]
+    ],
+    "who": "Scipione Chiaramonti",
+    "work": "De tribus novis stellis (On the three new stars), book 3, chapter 6",
+    "short": "Chiaramonti, 1623",
+    "how": "The writer looked for the star himself. He says in a later book that he left this one as it was written in 1623.",
+    "print": "Printed in Cesena in 1628. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/detribvsnovisste00chia/page/n403",
+    "lang": "la",
+    "text": "quòd nunc ==non amplius appareat; ut mihi diligenter locum eius intuenti, immò etiam ex Telescopio, non prorsus contemnendo nullatenus apparuit==. idem, meo iussu cum observaverint iuniores homines, & perspicacioribus oculis pollentes, renunciarunt. Quòd autem (ut scribit novissime Fortunius Licetus ex Corgneto) permaneret illustris anno etiam 1621. non adducor ut credam: cum nunc (vel cæcutimus nos) nullum eius perstet vestigium.",
+    "en": "… that it now ==no longer appears; for when I looked carefully at its place, and even with a telescope by no means to be despised, it did not appear at all==. Younger men with sharper eyes observed at my order and reported the same. But that it remained bright even in 1621 (as Fortunio Liceti lately writes from Coignet) I am not led to believe, since now, unless we are blind, no trace of it remains.",
+    "note": "Chiaramonti wanted to show that new stars were passing things below the Moon, and so had a reason to find this one gone."
+  },
+  {
+    "year": 1600,
+    "when": "Aug 18",
+    "title": "P Cygni, Blaeu's new star",
+    "rank": 8,
+    "at": "Louvain",
+    "gap": 0,
+    "image": "1626-froidmont",
+    "w": 1000,
+    "h": 163,
+    "box": [
+      [
+        0.3,
+        0.497,
+        0.68,
+        0.233
+      ],
+      [
+        0.012,
+        0.742,
+        0.735,
+        0.233
+      ]
+    ],
+    "who": "Libert Froidmont",
+    "work": "Meteorologicorum libri sex (Six books of meteorology), p. 143",
+    "short": "Froidmont, about 1626",
+    "how": "The writer mentions the star in passing, in a chapter on how long comets last.",
+    "print": "Printed in Antwerp in 1627. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/libertifromondim00froi/page/n158",
+    "lang": "la",
+    "text": "astra verò quæ novitia, & attonso capite sine comâ effulgent, vitaliora sunt. nam Cassiopæanum anni 1572. solidum annum & trientem, ==alterum in pectore Cygni annos iam 26. eduravit, apparetque non valdè festinare ad interitum==.",
+    "en": "But the stars that are new, and shine with a shorn head and no hair, live longer. For that of Cassiopeia in 1572 lasted a full year and a third; ==the other, in the breast of the Swan, has now lasted 26 years, and does not seem to be in much hurry to die==.",
+    "note": "On page 90 the writer says of this star: “we still behold it”."
   }
 ]

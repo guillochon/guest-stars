@@ -1969,23 +1969,24 @@ the first Persian identification is not ours. Iranian journals were not searched
 - **Could be wrong.** In 1437 Jupiter grazed the edge at most, while the diary has it pass through the Moon.
 - **Register and code.** 1744 Apr 24 (was "uncertain"), 1437 May 18, 1637 Aug 27, 1737 Feb 3 and 9, 1739 Dec 17, 1770 Jul 5, 1795 Aug 27 (new); `research/jupiter_moon.py`, `research/moon_hides.py`.
 
-### 242. P Cygni was visibly fading by December 1618
+### 242. Mulerius saw P Cygni fading by December 1618, and writers disagreed about when it vanished
 
-*Likely. Added 2026-12-24. SciX finds no paper that names both P Cygni and Mulerius; the full papers of de Groot (1969, 1988) were not searched.*
+*Likely; the fading itself was known. Added 2026-12-24, corrected 2026-12-25. We first wrote that Mulerius dates the first fading. De Groot, Sterken & van Genderen (2001), after Müller & Hartwig (1918), already have the star near magnitude 4 in about 1609 and near 5 to 5.5 in 1613-1617.*
 
-- **Claim.** Nicolaus Mulerius of Groningen wrote in a tract on the comet of 1618 that the new star "by the Swan's breast" had stood for 18 years and had "little by little" grown less. This dates the first fading to before the end of 1618.
-- **Why it matters.** Brengger found the star unchanged in September 1607, and Schickard lost it in the winter of 1622-23. We had only Riccioli's "until 1621" between them.
-- **Evidence.** The passage is quoted by Reitsma in *Album der Natuur* 1858, p. 183, read on the page. Mulerius's last observation of the comet is of 18 December 1618.
-- **Could be wrong.** Mulerius gives no magnitude, and "18 years" may be a count of years rather than a sighting that winter. The tract itself has not been seen.
-- **Register.** 1600 Aug 18, with a point without a brightness on the curve.
+- **Claim.** Nicolaus Mulerius of Groningen wrote in a tract on the comet of 1618 that the new star "by the Swan's breast" had stood for 18 years and had "little by little" grown less. We found no paper that cites this for P Cygni.
+- **When it vanished.** Schickard at Tübingen lost it in the winter of 1622-23, and Chiaramonti at Cesena could not find it in 1623, even with a telescope. Froidmont at Louvain wrote in about 1626 that it could still be seen. A star near the limit of the eye would give such a split.
+- **Known before.** Riccioli (1651) already set Liceti, Chiaramonti, Gloriosi and Argoli side by side. Froidmont is not in Riccioli's passage nor in the table of 2001.
+- **Evidence.** All passages were read on page images; Mulerius is quoted by Reitsma in *Album der Natuur* 1858, p. 183.
+- **Could be wrong.** Mulerius gives no magnitude. Froidmont mentions the star in passing, and "26 years" may be a sum. Chiaramonti wanted the star gone. Three papers that name P Cygni and some of these writers are unread (Zsoldos 2010 and 2020, Meskens 2020), and so is Müller & Hartwig.
+- **Register.** 1600 Aug 18, 1655.
 
 ### 243. The Japanese comet of 17 February 1029 is not the comet of 1033
 
 *Likely. Added 2026-12-25. Ho (1962) lists the two apart; Hasegawa (1980) merges them.*
 
 - **Claim.** Hasegawa takes the record of 1029 as the comet of March 1033 under a wrong year. They were probably two comets.
-- **Evidence.** One court list, the *Shodō kanmon*, gives both, with different lengths and events of 1029 to 1031 between them (read on the page). The day names fit each its own year: xinyou is 17 February 1029, jihai is 6 March 1033.
-- **Could be wrong.** All the texts are later lists. The two entries are alike in month, day (2/2 and 2/3) and length.
+- **Evidence.** One court list, the *Shodō kanmon*, gives both, with different lengths and events of 1029 to 1031 between them (read on the page). The day name jihai, in the list itself, fits 6 March 1033.
+- **Could be wrong.** All the texts are later lists. The two entries are alike in month, day (2/2 and 2/3) and length. The day name xinyou fits 17 February 1029, but only the *Dainihonshi* gives it, and its editors may have computed it (see test 187).
 - **Possible second witness.** A comet reported at Mosul in AH 420 (January 1029 to January 1030).
 - **Register.** 1029 Feb 17 (new), 1033 Mar 5.
 
@@ -2047,3 +2048,7 @@ the first Persian identification is not ours. Iranian journals were not searched
 | 184 | Did Kyoto record the star of August 1347 near Algol? | *Null, with a gap.* The letters of the court astrologers printed in Dai Nihon shiryo 6-11 have no comet or guest star, but none survives from between 5 August and 13 September. | not kept |
 | 185 | Is there a second record of the guest star of July-August 1744? | *None that is firm.* A gazetteer of Zhaoyuan has a comet in the southwest in the autumn of 1744, perhaps the comet of the winter before. 372 gazetteers and geographies, and the text search of the National Diet Library of Japan, gave nothing else for that summer. | not kept |
 | 186 | Was U Leonis ("Nova Leonis 1855") an asteroid? | *Null.* None of 446 of the first 450 asteroids stood within 1.5 degrees on 22 January 1854 or 18 January 1855. The observer doubted the first sighting, so it is probably a slip. | not kept |
+| 187 | Do the records that Hasegawa (1980) merges with a neighbor hide a lost comet or guest star? | *Only 1029 (no. 243).* The Japanese comets of 5 September 1057 and 28 August 1223 fit their years by day name, but are probably those of 1056 and 1222 entered a year late. The day names come from the *Dainihonshi*; the older chronicles have none. For 1057, the eclipse three days before was visible at Kyoto in 1056 (0.37 of the Sun's width), not in 1057. Seven merges stay open (349, 501, 864, 1382, 1399, 1576, 1624). Ho's numbers were matched by machine text, so a case could be missed. | `research/eclipse_1056.py` |
+| 188 | How did T Coronae Borealis fade after 1866? | *A long tail, known from Schaefer (2023).* Schönfeld's 473 step comparisons at Mannheim, put on Tycho-2 magnitudes, give V 9.35 in 1867, 9.7 to 9.8 in 1869-1871 and 10.2 from November 1871 to June 1875. The zero point may be off by about 0.2. | `research/tcrb_schonfeld.py` |
+| 189 | Do the tracts on the comets of 1618 mention P Cygni? | *Null.* 16 works in the machine-read text of archive.org: none names the star in the Swan. That text is poor for old German type, and the tract of Mulerius was not among them. | not kept |
+| 190 | Was the star that Pogson reports in M80 in 1863 and 1864 an asteroid? | *Not one of the first 300.* None brighter than magnitude 14 stood within 1.2 degrees on those nights. A second outburst of T Scorpii is not confirmed; Wehlau et al. (1990) already discuss the report. | not kept |

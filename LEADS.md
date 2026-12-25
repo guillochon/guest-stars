@@ -688,9 +688,8 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **Comets of 1609 and January 1758:** no observer is known by name. Both are doubtful.
 - **Comet of 1366 in the Voskresensk chronicle and of 1378 in Rus:** the dates may mean the comets of early 1368 and early 1382.
 - **Comets of 1471 (autumn), March 1472 and January 1473 in Europe:** probably all the great comet of 1471-72.
-- **J. G. Lohse's place in 1892:** the page on Nova Aurigae names none. Scarborough is unlikely, because the owner of the observatory there had died by February 1889.
-- **T Coronae Borealis, 1866-1879:** Schmidt's and Schönfeld's long series are reduced in Schaefer 2023, whose full table is not open to us. The curve shows 1866 only.
-- **P Cygni in 1618:** the tract of Mulerius (*Hemelsche Trompet Morgenwecker*, Groningen 1618; Royal Library, The Hague) may say more of the star than Reitsma quotes. Other tracts on the comets of 1618 may look back at it too.
+- **T Coronae Borealis, 1866-1879:** Schönfeld's series is on the curve (test 188). Backhouse's own series (*Observations of Variable Stars Made in the Years 1866-1904*, Sunderland 1905) and Krueger's 12 estimates were not found; Schaefer's table (2023) has them.
+- **P Cygni, 1607-1626:** the originals behind the table of de Groot et al. (2001) are not traced (Kepler 1609, Mayer, Bayer, Schiller). It puts Brengger in June 1602, while Kepler's letters have him in 1607. Müller & Hartwig (1918), p. 444, should name each source. The tract of Mulerius itself (Royal Library, The Hague) may say more.
 - **Naples, August 1659:** a star "of terrifying size" that appeared three times (Klagendes Teutschland, 1664). Venus was 22 to 30 degrees from the Sun. The text does not say that it was seen by day.
 - **Noto 1528 or 1529:** did Sicilian notes begin the year on 25 March? Then the comet of Noto would be the light of January 1529 (finding 227). Kronk's volume 1 for these years is not read.
 - **More Korean poems on comets, not added:** Jang Yu and Jeong Hong-myeong on 1618, Jo Gyeong and Hong Seok-gi on 1664, Yi Ha-jin on 1680, Yi Ha-gon on 1701, Kim Mae-sun and Gang Jun-heum on 1807 or 1811. A poem of Won Cheon-seok describes a red glow in the east and west of the sky in the late 14th century; its year has not been worked out. All are in the Hanguk munjip chonggan.

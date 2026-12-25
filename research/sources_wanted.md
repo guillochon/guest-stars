@@ -18,7 +18,7 @@ If a site shows a login that you do not have, skip the item. A finished item com
    https://db.itkc.or.kr/inLink?dataId=ITKC_BT_1443A (we built this link; if it fails, search the site for `고대일록`). Search `객성`, `客星`, `혜성`, `요성`.
    Save each entry with a star and its date. Did anyone outside the court see the stars of 1592, or the supernova of 1604?
 2. **Schaefer 2023**, supplementary table (3 minutes). Open https://doi.org/10.1093/mnras/stad735, then "Supplementary data", and download the file of
-   visual magnitudes of T Coronae Borealis (2,621 lines). It holds Schmidt's, Schönfeld's and Backhouse's estimates of 1866-1879 on the modern scale.
+   visual magnitudes of T Coronae Borealis (2,621 lines). We have Schönfeld's from the printed notes; the table adds Schmidt's and Backhouse's of 1866-1879 on the modern scale.
 3. **Shylaja 2026** (2 minutes), PDF: https://doi.org/10.1007/s12036-026-10162-3. Did astrolabes mark earlier eruptions of T Coronae Borealis? Details below.
 4. **Dutch newspapers of spring 1681** (10 minutes): https://www.delpher.nl/nl/kranten. Search `comeet`, `staartster` and `komeet`, 1 March to 30 June 1681.
    Was a comet seen about 21 April, as at Hoorn and in Vietnam?
@@ -39,6 +39,12 @@ If a site shows a login that you do not have, skip the item. A finished item com
     The site marks these pictures as free to use with credit; ours shows only the text.
 13. **Dai Nihon shiryo, the comet of 7 September 1622** (10 minutes): https://wwwap.hi.u-tokyo.ac.jp/ships/ (we have not opened this site). In the database of 大日本史料 search `彗星` for 元和八年 (1622).
     The page with Takasuke's diary (孝亮宿禰日次記) for 八月二日 is in part 12, in the section on the sky at the end of the year. Did Takasuke see the comet, where, and for how long?
+14. **Müller & Hartwig, *Geschichte und Literatur des Lichtwechsels der veränderlichen Sterne* 1 (Leipzig 1918)**, p. 444 and the next page (10 minutes): search the title at
+    https://catalog.hathitrust.org/ or https://books.google.com/. Which book stands behind each old estimate of P Cygni between 1607 and 1626?
+15. **Three papers in the Journal for the History of Astronomy** (5 minutes with a library login): Zsoldos 2010, Zsoldos 2020 and Meskens 2020. Search author and year at
+    https://journals.sagepub.com/home/jha. Do they already quote Liceti, Chiaramonti, Froidmont or Mulerius on P Cygni?
+16. **Mulerius, *Hemelsche Trompet Morgenwecker* (Groningen 1618)** (10 minutes; it may not be there): https://www.delpher.nl/nl/boeken, search `Morgenwecker`. The title page and the pages with `Swaneborst`.
+17. **Pogson 1908**, Memoirs of the Royal Astronomical Society 58, introduction and Appendix I from p. xxi (10 minutes, low priority): HathiTrust or Google Books. Pogson's observations of the cluster M80 after May 1860.
 
 ## Free in a normal browser (our scripts were stopped by bot checks)
 

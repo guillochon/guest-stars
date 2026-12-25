@@ -638,3 +638,6 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1844,Dec,Eta Carinae at its brightest again,Europe,"Windsor, New South Wales",-33.61,150.82,named,"Jul 5, 1854",John Tebbutt
 1844,Dec,Eta Carinae at its brightest again,Americas,"Santiago, Chile",-33.44,-70.65,named,1856,Carl Moesta
 1600,Aug 18,"P Cygni, Blaeu's new star",Europe,Groningen,53.22,6.57,named,Dec 1618,Nicolaus Mulerius
+1600,Aug 18,"P Cygni, Blaeu's new star",Europe,Padua,45.41,11.88,inferred,1621,Fortunio Liceti
+1600,Aug 18,"P Cygni, Blaeu's new star",Europe,Cesena,44.14,12.24,inferred,1623,Scipione Chiaramonti
+1600,Aug 18,"P Cygni, Blaeu's new star",Europe,Louvain,50.88,4.7,inferred,about 1626,Libert Froidmont
