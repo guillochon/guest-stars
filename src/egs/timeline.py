@@ -4132,6 +4132,15 @@ CITATIONS += [  # light curves of the supernovae, 2026-12-23
     (r"Cadonau & Leibundgut 1990", "https://ui.adsabs.harvard.edu/abs/1990A%26AS...82..145C/abstract"),
 ]
 CITATIONS[:0] = [  # sources beyond the standard catalogs, 2026-12-24
+    (r"Qinding Xu Wenxian tongkao 212", "https://zh.wikisource.org/wiki/欽定續文獻通考_(四庫全書本)/卷212"),
+    (r"Annales Pegavienses", "https://www.dmgh.de/mgh_ss_16/index.htm#page/254/mode/1up"),
+    (r"Matthew Paris, Chronica majora 5", "https://archive.org/details/matthiparisiensi05pari"),
+    (r"Bartosek of Drahonice, Chronicle", "https://archive.org/details/fontesrerumbohe00goog"),
+    (r"Seonjo sillok 37/5/6", "https://zh.wikisource.org/wiki/朝鮮王朝實錄/宣祖實錄/三十七年"),
+    (r"Guevara-Murua et al\. 2014", "https://doi.org/10.5194/cp-10-1707-2014"),
+    (r"Guillet et al\. 2020", "https://doi.org/10.1038/s41598-020-63339-3"),
+    (r"Guillet et al\. 2023", "https://doi.org/10.1038/s41586-023-05751-z"),
+    (r"our calculation \(strange_suns\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/strange_suns.py"),
     (r"Sigl & Toohey 2024\b.*", "https://doi.org/10.1594/PANGAEA.971971"),
     (r"Strom 2002\b.*", "https://doi.org/10.1051/0004-6361:20020496"),
     (r"Stephenson & Willis 2008\b.*", "https://doi.org/10.1111/j.1468-4004.2008.49334.x"),

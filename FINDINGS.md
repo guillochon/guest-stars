@@ -2024,6 +2024,23 @@ the first Persian identification is not ours. Iranian journals were not searched
 - **The other way round.** Of 54 eruptions of 5 Tg or more in the tropics or the north, only 11 have a dim Sun in the register.
 - **Register and code.** 1095 Apr 11-12, 1270 May 17-20, 1465 Sep 13-15; `research/dim_suns.py`.
 
+### 247. Korea saw red Suns without light in the springs of 1109-1111, where the study of the 1108 eruption found none
+
+*That the records exist and are missing from that study: strong. That the haze was volcanic: open. Added 2026-12-25. Guillet et al. (2020) and (2023) read; the 2025 paper on 1171 by the same group not read.*
+
+- **The records.** Goryeosa 47 has a red Sun without light on 6 May 1109, one the color of blood on 7 April 1110, and a red one on 1 May 1111. Guillet et al. (2020) tie the dark lunar eclipse of 5 May 1110 to eruptions of 1108-1110 and
+  write that no dimming of the Sun could be found for these years. The second Korean Sun is four weeks before that eclipse.
+- **A second case.** The same treatise has a Sun "blue, without light" on 18 March 1258 and a blood-red one on 22 April, the spring after Samalas. The Mingshi has a Sun "blue, without light" on 7 March 1641, two months after Mount Parker.
+- **The fair test finds no link.** Two Chinese encyclopedias and the Goryeosa list strange Suns in every year, so they cannot favor years of eruptions. 11 of 92 years in China (400-1644) match an eruption of 5 Tg, against 8.6 by chance, and 3 of 19 in Korea
+  (1105-1392), against 2.3. After 1171, 1191, 1276, 1286 and 1345 neither list has one. Most of these Suns fall in spring, the season of desert dust.
+- **What stands out, seen afterwards.** 1109-1111 is the only run of three years in the Korean list (0.08 expected if years are independent, but the springs of 1124, 1126 and 1128 show that dusty years cluster). Of the four blue Suns in the lists (604, 1258,
+  1522, 1641), two follow a great eruption; by chance two or more would have odds of 5%. These are descriptions, not tests.
+- **The eruption of 1458 left no trace in Seoul.** The Joseon annals of 1418-1450, 1455-1468 and 1506-1544 call the Sun dim or discolored in fewer than a dozen entries, and in none from 1451 to 1465. For 1600 and 1601, after Huaynaputina, they have one red Sun in the hour of sunrise (12th day of the 4th month of 1601).
+- **Long spells with no eruption.** 1468 (spring to summer), 1505 (three weeks) and 1155 (17 days) in China, 1252 in England and 1441 in Bohemia (15 and 10 days) have no great eruption near them in the ice. Smoke or dust is likelier.
+- **A copying error.** The Wenxian tongkao has a pale Sun of 18 days in the 10th month of 512. The Weishu, its source, has eight days in the 2nd month.
+- **A near coincidence.** The Goryeosa has a red Sun without light on 22 April 1217, five days before the blood-red Sun of Worcester. The ice has no large eruption near 1217.
+- **Register and code.** 18 rows added, 512 to 1808 (1808: Caldas at Bogotá, from Guevara-Murua et al. 2014); `research/strange_suns.py`.
+
 ## Tests over many records
 
 | No. | Question | Result | Code |
@@ -2087,3 +2104,4 @@ the first Persian identification is not ours. Iranian journals were not searched
 | 189 | Do the tracts on the comets of 1618 mention P Cygni? | *Null.* 16 works in the machine-read text of archive.org: none names the star in the Swan. That text is poor for old German type, and the tract of Mulerius was not among them. | not kept |
 | 190 | Was the star that Pogson reports in M80 in 1863 and 1864 an asteroid? | *Not one of the first 300.* None brighter than magnitude 14 stood within 1.2 degrees on those nights. A second outburst of T Scorpii is not confirmed; Wehlau et al. (1990) already discuss the report. | not kept |
 | 191 | Do dimmed, blue or blood-red Suns follow eruptions dated in polar ice? | *Not the unexplained ones (no. 246).* 5 of 36 fall near an eruption of 1 Tg of sulfur or more, against 10.9 by chance; for 5 Tg, 2 against 3.4. | `research/dim_suns.py` |
+| 192 | Do the full lists of strange Suns in China and Korea follow eruptions dated in polar ice? | *No link found (no. 247).* 11 of 92 years in China and 3 of 19 in Korea fall near an eruption of 5 Tg of sulfur or more, against 8.6 and 2.3 by chance. | `research/strange_suns.py` |

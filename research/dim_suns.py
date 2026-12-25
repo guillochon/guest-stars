@@ -13,6 +13,8 @@ Chance: all the open Suns together are shifted by 5 to 100 years either way (the
 Data: HolVol 1.1, Sigl & Toohey 2024, https://doi.org/10.1594/PANGAEA.971971 (tab-separated text). Run: python research/dim_suns.py FILE
 Changed after the first draft of the list, before any match was run: 306, 311, 566, 851, 1608 and 1625 added (the first text search missed
 them), and the pale Sun of 44 BCE moved to KNOWN with Okmok. The years 180-800 overlap with test 19, so they are not a fresh test.
+The lists are kept as they were tested. The rows added to the register later the same day come from a search near eruptions; the fair test
+of complete lists is strange_suns.py.
 """
 import sys
 from math import comb
