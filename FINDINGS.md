@@ -1888,8 +1888,10 @@ the first Persian identification is not ours. Iranian journals were not searched
   entry, AH 458, reports a conjunction in Virgo; Jupiter and Saturn met there in September 1067, in AH 459. So the chronicle is a year early at this point.
 - **Also.** Its star with a lock under AH 328 is probably the comet of autumn 941, because the deaths in that entry belong to AH 330 and 331. It tells the comet of
   1106 twice, under AH 497 and 499, as we had concluded for the row of 1104.
+- **More of the same.** Ten conjunctions in the book, set against the true meetings of Jupiter and Saturn, show its years off by one to six, in both directions. Its comets under AH 297,
+  55 and 365 are probably those of 912 (Halley), 676 and 975.
 - **Could be wrong.** The conjunction does not name its planets, and two elements of our orbit are interpolated.
-- **Register and code.** 1066 Apr 2; 941 Aug-Sep; 1104; 1145 Apr 15. `research/halley_1066.py`.
+- **Register and code.** 676 Sep 4; 912 May 15; 941 Aug-Sep; 975 Aug 3; 1066 Apr 2; 1104; 1145 Apr 15. `research/halley_1066.py`.
 
 ### 235. The tailed star over Egypt "in 1053" is probably the comet of 1056
 
@@ -1923,6 +1925,16 @@ the first Persian identification is not ours. Iranian journals were not searched
   upon another.
 - **Could be wrong.** The diary names no guest star and no place, and "many" suggests more than one sign.
 - **Register.** 1572 Nov 8.
+
+### 238. The court gazette carried the Korean report of Kepler's supernova of 16 November 1604
+
+*Strong. Added 2026-12-24. No study found in SciX; Korean papers not searched.*
+
+- **Claim.** What Jo Ik, in exile at Gongju, copied from the gazette on 25 November 1604 is the observatory's report of the night of 16 November.
+- **Evidence.** Jo Ik dates the report to the 25th of the month before. The annals for that day (intercalary 9th month, day renyin) have the same words: above Tianjiang, smaller than Jupiter,
+  yellow-red, flickering, with Venus seen by day. Jupiter was at -1.9, which agrees with the estimate of -1.35 for that night in Clark & Stephenson (1977).
+- **Consequence.** The observatory's reports on the star left the capital within nine days. It also shows that the name Tiangang in the diary is a slip for Tianjiang.
+- **Register.** 1604 Oct 10.
 
 ## Tests over many records
 

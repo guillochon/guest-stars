@@ -4132,6 +4132,8 @@ CITATIONS += [  # light curves of the supernovae, 2026-12-23
     (r"Cadonau & Leibundgut 1990", "https://ui.adsabs.harvard.edu/abs/1990A%26AS...82..145C/abstract"),
 ]
 CITATIONS[:0] = [  # sources beyond the standard catalogs, 2026-12-24
+    (r"Seonjo sillok 37/i9/25", "https://sillok.history.go.kr/id/wna_13709125_001"),
+    (r"Nicephorus Gregoras, Byzantine History \(Bonn ed\.\) 2, p\. 765", "https://archive.org/details/nicephorigregor02schogoog"),
     (r"our calculation \(korean_guest_stars\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/korean_guest_stars.py"),
     (r"our calculation \(halley_1066\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/halley_1066.py"),
     (r"our calculation \(comet_1702\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/comet_1702.py"),

@@ -611,11 +611,11 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **Yeokdae yoseong nok** (1665), Kim Ik-ryeom's catalog of historical comets and guest stars: does a copy survive?
 - **Sulayman's treatise on comets, Istanbul 1596** (*Tanwir al-ghayahib bi-ahkam dhawat al-dhawa'ib*): does a manuscript survive? It should give
   the first positions of the comet of 1596 (finding 143) and explain the second star of 10 July.
-- **Bare comet notices in the Bustan al-jami'** with no month and no match: AH 148 (765-66) and 241 (855-56, possibly the comet of September 857). The years of the chronicle often run one to three years early (finding 234).
+- **Bare comet notices in the Bustan al-jami'** with no month and no match: AH 148 (765-66), 241 (855-56, possibly the comet of September 857), 263 (one of the two comets of 877?) and 272. The years of the chronicle often run one to three years early (finding 234).
 - **W. M.'s deep red star in Serpens, 17 March 1877** (Nature 15, 451): it flashed and went out in ten minutes on the horizon. Probably a fire balloon. Not a row.
 - **Two stars of magnitude 9-10 missing at Christiania, 1898** (NSV 3306 and 3309): probably reflections. Not a row.
 - **T Coronae Borealis, 1865-66:** Gould passes on two claims of earlier sightings, by Knight on 23 September 1865 and Hallowell that winter. Unsupported.
-- **August 1347, a star with hair near Algol** (Villani): no motion told. Word searches of Arabic, Chinese and Korean chronicles found no second witness. Cantacuzenus and the Japanese diaries remain.
+- **August 1347, a star with hair near Algol** (Villani): no motion told. Word searches of Arabic, Chinese and Korean chronicles found no second witness. Cantacuzenus and Gregoras do not mention it. The Japanese diaries remain.
 - **881, strange star at Yugui:** no month or duration. Do the annals of the Tang or a private history say more?
 - **Hunan 1648 or 1649:** if the yellow daytime star was of 1648, no planet explains it. An older gazetteer of Changsha would settle the year.
 - **Winter 1614 or 1618, Zhending:** a "banner of Chi You" in the southeast, its light like a tree of fireworks, for seven days. "Year 42" may be a slip for 46, the great comet.
