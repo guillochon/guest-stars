@@ -52,8 +52,6 @@ out here, take its row out there too (`tests/test_site.py` checks).
 - **Shylaja 2026**, "Astrolabes as records of previous eruptions of the recurrent nova T Coronae Borealis", JApA 47,
   39: only the abstract is read. Star dials that may show T CrB in eruption about 1450, about 1570 and after 1650;
   which astrolabes, and how far the pointers are from Alphecca. https://doi.org/10.1007/s12036-026-10162-3
-- **Park et al. 2022**, "A list of guest-star records in Korean history and their possible counterparts", Astronomische Nachrichten
-  343, e20017: to check our Korean guest stars, first of all 19 December 1759 (did they propose Mira?). https://doi.org/10.1002/asna.20220017
 - **Silverman 2005**, "The earliest recorded aurora in North America since European colonization", JASTP 67, 749: we read its sources
   of 1611, 1662, 1719 and 1735-36, but it has more reports of 1719; read only in abstract. https://doi.org/10.1016/j.jastp.2005.01.002
 - **Yershova 2001**, "Comets and meteors in the beliefs of ancient mayas", Astronomical and Astrophysical Transactions 20, 1017.

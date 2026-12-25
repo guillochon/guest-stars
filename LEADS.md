@@ -361,7 +361,7 @@ U Leonis 1855; V360 Herculis 1892; plate stars in Ophiuchus 1893 and Sagittarius
 - Other flashes of a star seen by one good observer (Hagen 1903): U Geminorum flickering on 26 March 1856 (Pogson). A dwarf nova, so left out.
 - Perun (G329.9-0.5) may be the youngest remnant in the Galaxy (Smeaton et al. 2024, MNRAS 534, 2918), but its age comes from a model.
   Add it to `data/remnants.json` if its expansion is measured.
-- The guest star at Kappa Lupi (finding 129) may belong to any time from 1068 to 1073. Jojin's diary (*San Tendai Godaisan ki*) and the *Tamefusa-kyo ki* for 1072-73 are not searched.
+- The guest star at Kappa Lupi (finding 129) may belong to any time from 1068 to 1073. Jojin's diary for 1072-73 reports no star. No open copy of the *Tamefusa-kyo ki* was found.
 - Strom (2002, A&A 387, L17) finds about a dozen Kreutz comets seen by day in Chinese records from 15 CE on. Only the abstract is read.
 - **Mayer's star beside Venus, 20 April 1777:** probably HIP 22903 (test 177). Mayer's printed account, with the angle and distance, would decide it.
 - **Kengtung (Shan State), 1574:** the chronicle reports a "strange star" in the hot season of Chula Sakarat 936, which began just after the supernova of 1572 faded. The page of the translation (Mangrai 1981) is not found; a library copy is needed.
@@ -594,8 +594,6 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
   hydrogen-light images were not checked.
 - **1798 "auspicious star" in Dahuo:** Liu & Zou (2020, arXiv 2009.12806) tie it to the magnetar Swift J1818.0-1607. The magnetar is now
   put at 860-2,500 years old, and it lies outside Dahuo. The text's "bright as the full Moon" reads like a fireball. Not a row.
-- **1502 October, guest star in the Pleiades** (Zuiwei lu): no day or duration, and no planet there. Perhaps a garbled copy of the star of
-  28 November in Hydra.
 - **1176 April 11, a star like blood in the east** (Korea): probably Jupiter rising. Not a row.
 - **Provincial gazetteers:** comets of 1584 May-June and 1614-15 winter, and vapors of 1673 and 1678, have no second source yet. The comet of
   late 1676 has one (the annals of the Nguyen lords, 19 September) and is in the register; European news of September to December 1676 is unread.
@@ -617,7 +615,6 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **T Coronae Borealis, 1865-66:** Gould passes on two claims of earlier sightings, by Knight on 23 September 1865 and Hallowell that winter. Unsupported.
 - **August 1347, a star with hair near Algol** (Villani): no motion told. Word searches of Arabic, Chinese and Korean chronicles found no second witness. Cantacuzenus and Gregoras do not mention it. The Japanese diaries remain.
 - **881, strange star at Yugui:** no month or duration. Do the annals of the Tang or a private history say more?
-- **Hunan 1648 or 1649:** if the yellow daytime star was of 1648, no planet explains it. An older gazetteer of Changsha would settle the year.
 - **Winter 1614 or 1618, Zhending:** a "banner of Chi You" in the southeast, its light like a tree of fireworks, for seven days. "Year 42" may be a slip for 46, the great comet.
 - **Qing fallen stones:** the 16 from Qingshi gao 40 have not been compared with the list of Yau et al. (1994).
 - **Persia 1604 (finding 152):** do other Safavid chronicles, or a Persian study of the journal, mention the star? What does "a shape and a face" mean?
@@ -664,7 +661,7 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **SN 1572, texts not found:** Gemma's essay of 1573, Maestlin's essay of 1573 (read in Tycho's reprint) and Apian's German letter.
 - **SN 1604, texts not found:** Fabricius's pamphlet of 1605 and Magini's own letter.
 - **Comet of September 1882 at Peking:** Yun Yuding's diary (*Chengzhai riji*) describes it on 7 or 8 October, more than 2 zhang long and shaped like a sword. It needs a page link before it can be added.
-- **SN 1572 in Japan:** the diary of the palace ladies (*Oyudono no ue no nikki*) for 1572 to 1574 has not been read. The National Diet Library shows manuscript volumes (vol. 11 for 1570, pid 13393104); the volume for 1572 is not found.
+- **SN 1572 in Japan:** the diary of the palace ladies (*Oyudono no ue no nikki*): the copy at the National Diet Library lacks 1572 and 1574. The year 1573 is there (https://dl.ndl.go.jp/pid/13393093, from frame 55), in cursive that needs a trained reader.
 - **Great comet of 1844-45 at Recife:** the Diario de Pernambuco, no. 4 of 1845, jokes about it. Only the scanned text was read.
 - **Fireball over Marseille, September 1839:** copied in the Diario de Pernambuco, no. 17 of 1840. The French newspaper should be read first.
 - **Venus at Nara, 29 March 1593:** the diary of the Tamon-in reports a great star in the west in the evening (`papers/reports/src-korea-japan-3.md`, 4.5). It is not one of the Korean guest stars of 1592-93. Not checked on the page image.
@@ -692,5 +689,4 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **J. G. Lohse's place in 1892:** the page on Nova Aurigae names none. Perhaps Wigglesworth's observatory at Scarborough, not checked.
 - **More brightness estimates for T Coronae Borealis, Nova Cygni 1876 and Nova Aurigae 1892** are on pages that we have read (`papers/reports/exc-novae2/novae.md`, section 2). Some need markers for Uppsala, Turin, Geneva and Neuchâtel.
 - **Noto 1528 or 1529:** did Sicilian notes begin the year on 25 March? Then the comet of Noto would be the light of January 1529 (finding 227). Kronk's volume 1 for these years is not read.
-- **A "guest star" among the planets at Peking, late November or early December 1798:** Alexandre de Gouvea, head of the astronomical bureau, told the Korean envoy Seo Hyeong-su in 1799 of a star in the last ten days of the 10th month, then said that it had vanished at once (*Myeonggo jeonjip* 10). Bouvard found a comet on 6 December 1798, but no place is given, so the match is only one of date.
 - **More Korean poems on comets, not added:** Jang Yu and Jeong Hong-myeong on 1618, Jo Gyeong and Hong Seok-gi on 1664, Yi Ha-jin on 1680, Yi Ha-gon on 1701, Kim Mae-sun and Gang Jun-heum on 1807 or 1811. A poem of Won Cheon-seok describes a red glow in the east and west of the sky in the late 14th century; its year has not been worked out. All are in the Hanguk munjip chonggan.

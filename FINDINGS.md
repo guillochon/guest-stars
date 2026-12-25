@@ -875,8 +875,8 @@ We know of no English version of these, but have not searched for one, except wh
 
 ### 118. The Korean guest star of 19 December 1759 is a misfiled line about a comet
 
-*Likely. Added 2026-12-23. Park et al. (2022) list a record of this date, with something in Cetus near it; we cannot read the
-paper, so we do not know what they say of it. Not found elsewhere in SciX.*
+*Likely. Added 2026-12-23. Park, Jeon & An (2022) list it as a real guest star that nobody had discussed,
+and propose WX Arietis or another faint binary as its source. They do not mention the comet. Not found elsewhere in SciX.*
 
 - **Claim.** The annals of King Yeongjo have a guest star "faintly seen above Tianjun" on the first day of the 11th month,
   19 December 1759. There was no such star. The line belongs one month later, to the great comet C/1760 A1.
@@ -1061,7 +1061,7 @@ paper, so we do not know what they say of it. Not found elsewhere in SciX.*
 
 ### 137. A Korean encyclopedia files Kepler's supernova twice, the second time 60 years late
 
-*Strong. Added 2026-12-23. No earlier study found in SciX.*
+*Strong. Added 2026-12-23. No earlier study found in SciX. Park, Jeon & An (2022) print both entries, take that of 1684 for a real guest star and suggest a comet for the other.*
 
 - **Claim.** The guest star above Tianjiang that the Jeungbo munheon bigo puts under 1664 is the supernova of 1604. In the same way
   its guest star at Jiao under 1684 is the tailed star of 17 November 1744.
@@ -1076,7 +1076,7 @@ paper, so we do not know what they say of it. Not found elsewhere in SciX.*
 
 ### 138. The guest star of December 1661, a nova candidate, moved 8 degrees in four days
 
-*Strong. Added 2026-12-23. Neuhäuser & Neuhäuser (2021) and Park et al. (2022) not checked.*
+*Strong. Added 2026-12-23. Neuhäuser & Neuhäuser (2021) not checked. Park, Jeon & An (2022) also call it a comet, from its motion.*
 
 - **Claim.** It was a comet. Hasegawa (1980) already listed it as one, but Hoffmann & Vogt (2020) keep it among 24 nova candidates and
   searched for its remains.
@@ -1573,7 +1573,7 @@ the first Persian identification is not ours. Iranian journals were not searched
 
 ### 196. Planets behind three more guest stars
 
-*837 and 1073 open, 1388 not a planet but a meteor. Added 2026-12-23 (`research/mercury_837.py`, `jupiter_1073.py`). Park et al. (2022) is unread and may name Jupiter.*
+*837 and 1073 open, 1388 not a planet but a meteor. Added 2026-12-23 (`research/mercury_837.py`, `jupiter_1073.py`). Park, Jeon & An (2022) discuss R Aquarii for 1073 and do not name Jupiter.*
 
 - **837 Apr 29.** Mercury came within 1 degree of Dongjing and was lost in twilight when the star vanished. Chance: about 5 percent.
 - **1073 Sep 10 and 1074 Aug 19.** Jupiter stood due south of Dongbi in 1073; the day name of 1074 also exists in 1073. Chance: about 7 percent for any bright planet.
@@ -1936,6 +1936,17 @@ the first Persian identification is not ours. Iranian journals were not searched
 - **Consequence.** The observatory's reports on the star left the capital within nine days. It also shows that the name Tiangang in the diary is a slip for Tianjiang.
 - **Register.** 1604 Oct 10.
 
+### 239. Kepler's supernova did not fade to the brightness of Mars in November 1604: it stood low in the dusk
+
+*Likely. Added 2026-12-24. The texts are in Park, Jeon & An (2022). We did not check whether Clark & Stephenson (1977) or Schaefer (1996) allow for the air at Seoul.*
+
+- **Claim.** The Korean reports seem to drop from "as large as Jupiter" (13 November) to "smaller than Mars" (24 November), almost three magnitudes in 11 days. Most of that is the air.
+- **Evidence.** When the Sun was 7 to 9 degrees down on 20 November, the star was 5 to 7 degrees high at Seoul and Mars 23 to 24. A star that looked equal to Mars (0.9) was then really at -0.2 to -2.1.
+  On 14-16 November it stood 4 to 5 degrees lower than Jupiter, which is worth 0.3 to 1 magnitude.
+- **Consequence.** The values of -1.7 and -1.35 for 14 and 16 November may be about half a magnitude too faint. We plot no point for the comparisons with Mars.
+- **Could be wrong.** The haze of those evenings is unknown, and the observers may have made some allowance themselves.
+- **Register and code.** 1604 Oct 10; `research/korea_1604.py`.
+
 ## Tests over many records
 
 | No. | Question | Result | Code |
@@ -1986,3 +1997,5 @@ the first Persian identification is not ours. Iranian journals were not searched
 | 176 | Do the chronicle of Susenyos, the Fezleke of Kâtib Çelebi or Iskandar Beg report the supernova of 1604? | *Null.* Word searches of the first and the last; the Fezleke for AH 1013 read on the page. In 1604 Susenyos was a rebel and no court record was kept. | not kept |
 | 177 | Was Christian Mayer's small star beside Venus on 20 April 1777 new? | *Probably not.* HIP 22903, of magnitude 7.5, stood 12' from Venus that evening and 35' to 40' away the evenings before and after. A star this bright lies so near on about 8% of evenings. | not kept |
 | 178 | Was Tuttle's star of tenth magnitude in Eridanus (Harvard, morning of 25 September 1851) an asteroid, a comet or a known variable? | *Null.* None fits, and Gaia has nothing brighter than 13.6 within 3'. One observer on one night. | not kept |
+| 179 | Did Seoul see the comet that Vietnam reported on 18 April 1681? | *Null.* We read every note on the sky from 4 April to 17 May in the diary of the Royal Secretariat. The observers noted cloud bands on 16 and 22 April, but no comet. 18, 19 and 21 April have no note for the night. | not kept |
+| 180 | Is the guest star of the 9th month of 1502 in the Pleiades (Zuiwei lu) a new object? | *Probably not.* The court annals report none that month. The 9th and 11th months both began on a gengwu day, and the known star of 28 November stands beside the second one. The slip does not explain the word for the Pleiades. | not kept |

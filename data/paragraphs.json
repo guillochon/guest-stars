@@ -448,7 +448,9 @@
    "He often saw it half": "rome",
    "According to Capra": "rome",
    "At first it seemed brighter": "rome",
-   "On 27 March 1605": "rome"
+   "On 27 March 1605": "rome",
+   "By our calculation it then stood only": "korea",
+   "The last Korean sighting": "korea"
   }
  },
  {
@@ -769,5 +771,23 @@
   "when": "Mar 8",
   "title": "Red vapor filling the northern sky",
   "summary": "On the night of 8 March 1582 a great red aurora was seen in Japan, in Korea and across Europe."
+ },
+ {
+  "year": 1592,
+  "when": "Nov 23",
+  "title": "Guest star in Tiancang",
+  "summary": "Korean observers reported this star in Cetus from November 1592 until 1594. The royal observatory then told the king that it was an ordinary star, reported by mistake.",
+  "move": {
+   "A private diary": "korea"
+  }
+ },
+ {
+  "year": 1592,
+  "when": "Dec 4",
+  "title": "Guest star west of Wangliang",
+  "summary": "Korean observers reported this star in Cassiopeia, always in the same place, from December 1592 to March 1593. It may have been a nova or a faint ordinary star.",
+  "move": {
+   "They also suspect": "study"
+  }
  }
 ]

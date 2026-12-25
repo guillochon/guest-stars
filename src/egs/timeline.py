@@ -4132,6 +4132,12 @@ CITATIONS += [  # light curves of the supernovae, 2026-12-23
     (r"Cadonau & Leibundgut 1990", "https://ui.adsabs.harvard.edu/abs/1990A%26AS...82..145C/abstract"),
 ]
 CITATIONS[:0] = [  # sources beyond the standard catalogs, 2026-12-24
+    (r"our calculation \(korea_1604\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/korea_1604.py"),
+    (r"Changsha fuzhi \(1747\) 37", "https://commons.wikimedia.org/wiki/File:Harvard_drs_50075192_長沙府志_v.22災祥_藝文.pdf"),
+    (r"Zuiwei lu, treatise 1", "https://zh.wikisource.org/wiki/罪惟錄_(四部叢刊本)/志卷一"),
+    (r"Seungjeongwon ilgi, 1681", "https://sjw.history.go.kr/id/SJW-D07030030-00200"),
+    (r"Seo Hyeong-su, Myeonggo jeonjip 10", "https://db.itkc.or.kr/dir/item?itemId=MO#/dir/node?dataId=ITKC_MO_0582A_0110_010_0070"),
+    (r"Yu Hui-chun, Miam ilgi 3", "https://dl.ndl.go.jp/pid/2240417/1/159"),
     (r"Seonjo sillok 37/i9/25", "https://sillok.history.go.kr/id/wna_13709125_001"),
     (r"Nicephorus Gregoras, Byzantine History \(Bonn ed\.\) 2, p\. 765", "https://archive.org/details/nicephorigregor02schogoog"),
     (r"our calculation \(korean_guest_stars\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/korean_guest_stars.py"),
