@@ -4,8 +4,21 @@
 - It is the to-get list, not a log. When a work is read (in full, or the parts we need), delete its entry in the
   same change that adds its records to the data. Partly read works stay, with a note on what is still unread.
 - Don't add "read on <date>" sections or lists of what was added; the data, the commit messages and
-  `papers/processed/` record that.
-- Put each work read in `papers/processed/<author><year>-<venue>/` (gitignored).
+  the bibctl library record that.
+
+## The text of a source comes from bibctl first
+- To read or check a source that we already have, look in the bibctl library first (`search`, then `read_pdf`; or
+  `bibctl search` and `bibctl read` in a shell). Only if it is not there, look in `papers/`, then on the web.
+
+## A processed paper moves into the bibctl library
+- Files in `papers/` outside `processed/`, `reports/` and `bibdesk-import/` are waiting to be processed. When one is
+  processed, ingest it in the same piece of work, not later: this rule is the standing permission to add it.
+- Search the library for it first. If it is new, use `add_paper` with its DOI, arXiv ID or bibcode, our file as
+  `pdf_path`, and the group "Early guest stars". If the entry exists without the PDF, use `attach_pdf`.
+- Check that the entry's title, authors and year match the paper and that `read_pdf` returns its text. Then delete
+  the copy in `papers/`, so that the library holds the only one.
+- What bibctl cannot hold (plain text, page images, data tables) goes in
+  `papers/processed/<author><year>-<venue>/` (gitignored).
 
 ## Every cited source has a link
 - The register and the CSV (`out/timeline/guest-stars.csv`) come from the same code; `tests/test_site.py` checks

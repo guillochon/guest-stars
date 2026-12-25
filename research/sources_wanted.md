@@ -3,7 +3,7 @@
 Works that would fill gaps in `data/timeline.csv` but that we could not get by open routes (SciX/ADS scans,
 OpenAlex, Semantic Scholar, archive.org, HathiTrust, Gallica, MDZ, NDL, KoreaScience, author and university
 repositories). Only works we have not read are listed: once a work is read, its entry comes out, and the work
-itself goes in `papers/processed/` (gitignored), one folder per work. Each entry gives the reference, why it
+itself goes in the bibctl library (see `CLAUDE.md`). Each entry gives the reference, why it
 matters, and where to get it.
 
 The page's "Literature requests" section asks readers for some of these, from `data/requests.csv`: when an entry comes
