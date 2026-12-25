@@ -3295,12 +3295,13 @@ RECORDS = {"109P": {-68: 90000981, 188: 90000982, 1737: 90000983, 1862: 90000984
 # 2 years a cycle, and we take the cycles to vary independently: between 1217 and 1787 the
 # six eruptions fall at even spacing, uncertain by 2 to 2.6 years (one standard deviation); before
 # 1217 the mean of the nine cycles to 1946 (80.9 years, itself uncertain by 2/3 of a year) is
-# projected back, and the uncertainty grows to 4.8 years after four cycles, about 894. We stop
-# there: beyond, a match by date alone means little, and every step rests on 1217 being T CrB.
+# projected back, and the uncertainty grows from 2 years to 33 at the start of the timeline. The
+# projection would end at the first range wider than a cycle, which it does not reach. Every step
+# rests on 1217 being T CrB. We tie records to an eruption only while its uncertainty is small.
 TCRB = [(1217.8, "autumn 1217", (1217, "Comet in the southwest reported in Europe")),
         (1787.9, "Dec 1787", (1787, "Star at the place of T Coronae Borealis in Wollaston's catalog")),
         (1866.4, "12 May 1866", (1866, "T Coronae Borealis, the Blaze Star")), (1946.1, "9 Feb 1946", None)]
-TCRB_SIGMA, TCRB_BACK, TCRB_MAX = 2.0, 4, 5.0  # years per cycle; cycles before 1217; largest uncertainty shown
+TCRB_SIGMA, TCRB_START, TCRB_TIES = 2.0, -2500, 5.0  # years per cycle; where the timeline starts; largest uncertainty with ties to records
 TCRB_SKY = {"name": "T CrB", "ra": 239.876, "dec": 25.920, "r": 2}
 CITATIONS[:0] = [  # novae and supernovae of 1600-1900, 2026-12-23
     (r"Hsi 1957.*", "https://ui.adsabs.harvard.edu/abs/1957SvA.....1..161T/abstract"),
@@ -3689,12 +3690,33 @@ def near_date(e: dict, year: int, date: str, months: float = 4) -> bool:
     return abs(c - t) <= h + months / 12
 
 
+def fits(back: list[tuple]) -> list[tuple]:
+    """Of the returns before the earliest identified one, given as (time, spread, ...) from the latest back, those whose range
+    (twice the spread) is no wider than the time to the next return. The first that fails ends the list."""
+    for k in range(1, len(back)):
+        if 2 * back[k][1] > back[k - 1][0] - back[k][0]:
+            return back[1:k]
+    return back[1:]
+
+
+def off_by(s: float) -> str:
+    return ("less than two weeks" if s < .03 else f"about {max(1, round(12 * s))} month{'s' * (round(12 * s) > 1)}" if s < .95 else
+            f"about {round(s, 1):g} years" if s < 5 else f"about {s:.0f} years")
+
+
 def returns(events: list[dict], track: int, name: str, label: str, stops: list, find, loose, about) -> dict:
     """Join a comet's recorded returns, add a computed marker for each return with no record,
     and tie records near an unrecorded return to it loosely."""
     pts, ghosts = [], []
-    for year, date, culture, extra in stops:
-        hits = [i for i, e in enumerate(events) if find(e, year, extra) and (culture is None or culture in e["cultures"])]
+    match = lambda year, culture, extra: [i for i, e in enumerate(events) if find(e, year, extra) and (culture is None or culture in e["cultures"])]
+    # How far the returns before the earliest identified one may be off (research/return_spread.py), nearest first.
+    first = next(k for k, (y, _, c, x) in enumerate(stops) if match(y, c, x))
+    widths = json.loads((DATA / "return_spread.json").read_text(encoding="utf-8")).get(name.split("/")[0], [])
+    assert len(widths) == first, (name, first, len(widths))
+    back = fits([(stops[first][0], 0)] + [(stops[first - 1 - k][0], w) for k, w in enumerate(widths)])
+    spread = dict(back)
+    for year, date, culture, extra in stops[first - len(back):]:
+        hits = match(year, culture, extra)
         assert len(hits) <= 1, (name, year, [events[i]["title"] for i in hits])
         cal = "Julian calendar" if year < 1582 else "Gregorian calendar"
         if hits:
@@ -3706,11 +3728,18 @@ def returns(events: list[dict], track: int, name: str, label: str, stops: list, 
                           f"{yr(events[i]['year'])})" for i in near)
         why, source, *verdict = about(year, extra)  # verdict: what the source says of the records near this return
         detail = f"{label} passed perihelion on {date} {yr(year)} ({cal}). {why} "
+        wide = {}
+        if year in spread:
+            w = spread[year]
+            detail += (f"{'But by' if w >= .5 else 'By'} our calculation, small changes in the push of the comet's own jets, together with the pull of the planets, "
+                       f"could put the date off by {off_by(w)}" + (" (one standard deviation; the bar spans it). " if w >= .5 else ". "))
+            source += "; our calculation (return_spread.py)"
+            wide = {"lo": round(year - w, 1), "hi": round(year + w, 1)} if w >= .5 else {}
         detail += (f"Comet records close to that date that may be this return: {names}. The dotted lines join them."
                    if near else verdict[0] if verdict and verdict[0] else "No comet record on this timeline is close enough to that date.")
         ghosts.append({"year": year, "when": date, "type": "comet", "cultures": [], "computed": True, "track": track,
                        "title": f"{label}, computed return", "detail": detail, "status": "computed",
-                       "source": source, "cites": cite(source), "sky": []})
+                       "source": source, "cites": cite(source), "sky": [], **wide})
         pts.append({"ghost": len(ghosts) - 1, "date": f"{date} {yr(year)}", "loose": near})
     base = len(events)
     events.extend(ghosts)
@@ -3772,9 +3801,10 @@ def periodic(events: list[dict]) -> list[dict]:
 
     def about(code, label):
         def f(year, epoch):
-            gap = abs(year - epoch)
-            way = "backward" if year < epoch else "forward"
-            return (f"The date comes from JPL's orbit for the {label} return of {yr(epoch)}, integrated {way} "
+            seen = epoch - (epoch < 1)  # JPL counts a year 0
+            gap = abs(year - seen) - (year < 0 < seen)
+            way = "backward" if year < seen else "forward"
+            return (f"The date comes from JPL's orbit for the {label} return of {yr(seen)}, integrated {way} "
                     f"{gap} years; the further from an observed return, the less certain the date.",
                     f"JPL Horizons, {code} record {RECORDS[code][epoch]}")
         return f
@@ -3824,11 +3854,9 @@ def tcrb_projection() -> list[tuple[float, float]]:
     out = [(t0 + k * (t1 - t0) / n, TCRB_SIGMA * math.sqrt(k * (n - k) / n)) for k in range(1, n)]
     cycles = 9
     mean = (TCRB[-1][0] - t0) / cycles
-    for k in range(1, TCRB_BACK + 1):
-        s = math.sqrt(k * TCRB_SIGMA ** 2 + (k * TCRB_SIGMA / math.sqrt(cycles)) ** 2)
-        assert s <= TCRB_MAX, (k, s)
-        out.append((t0 - k * mean, s))
-    return sorted(out)
+    back = [(t0 - k * mean, math.sqrt(k * TCRB_SIGMA ** 2 + (k * TCRB_SIGMA / math.sqrt(cycles)) ** 2))
+            for k in range(int((t0 - TCRB_START) / mean) + 1)]
+    return sorted(out + fits(back))
 
 
 # Three bursts of carbon-14 in dated tree rings, each put down to an extreme solar particle storm:
@@ -3958,9 +3986,10 @@ def recurrent(events: list[dict], track: int) -> list[dict]:
             if hits:  # until data/timeline.csv has the row, the arc passes it by
                 pts.append({"i": hits[0], "date": date, "loose": []})
             continue
-        lo, hi, year = t - s, t + s, math.floor(t)
+        year = math.floor(t) if t >= 1 else math.floor(t) - 1  # there is no year 0
+        lo, hi = year - s, year + s
         near = [i for i, e in enumerate(events) if not e.get("computed") and e["type"] in ("nova", "uncertain")
-                and t - 2 * s <= e["year"] + .5 <= t + 2 * s
+                and s <= TCRB_TIES and t - 2 * s <= e["year"] + .5 <= t + 2 * s
                 and any(x["r"] <= 10 and sep(TCRB_SKY["ra"], TCRB_SKY["dec"], x["ra"], x["dec"]) <= max(x["r"], 3) for x in e["sky"])]
         bridge = t < TCRB[1][0] and t > TCRB[0][0]
         why = ("It lies between the eruptions of 1217 and 1787, seven cycles apart, so the date assumes even spacing between them."
@@ -3968,18 +3997,19 @@ def recurrent(events: list[dict], track: int) -> list[dict]:
                f"It is {round((TCRB[0][0] - t) / ((TCRB[-1][0] - TCRB[0][0]) / 9))} cycles before 1217, at the mean cycle "
                f"of {(TCRB[-1][0] - TCRB[0][0]) / 9:.1f} years from 1217 to 1946, and stands or falls with the reading of 1217.")
         detail = (f"By the spacing of its known eruptions, the recurrent nova T Coronae Borealis should have erupted in about "
-                  f"{year}, give or take {s:.0f} years (one standard deviation; the bar spans it). {why} In eruption T CrB "
+                  f"{yr(year) if year < 1000 else year}, give or take {s:.0f} years (one standard deviation; the bar spans it). {why} In eruption T CrB "
                   "rises from about magnitude 10 to 2 within a day and fades below naked-eye sight within about a week, in "
                   "Corona Borealis, the Chinese asterism Guansuo. The intervals between its eruptions vary by about 2 years a cycle. ")
         detail += ("Records of a new star near Corona Borealis within twice that range: " + "; ".join(
             f"“{events[i]['title']}” ({' and '.join(events[i]['cultures'])}, {yr(events[i]['year'])})" for i in near)
             + ". The dotted lines join them." if near else
-            "No record on this timeline of a new star near Corona Borealis falls within twice that range.")
+            "No record on this timeline of a new star near Corona Borealis falls within twice that range." if s <= TCRB_TIES else
+            "With so wide a range, no record can be tied to it by date alone.")
         source = "Schaefer 2023; Schaefer 2010"
         ghosts.append({"year": year, "when": "", "type": "nova", "cultures": [], "computed": True, "track": track,
                        "lo": round(lo, 1), "hi": round(hi, 1), "title": f"{label}, projected eruption", "detail": detail,
                        "status": "computed", "source": source, "cites": cite(source), "sky": [dict(TCRB_SKY)]})
-        pts.append({"ghost": len(ghosts) - 1, "date": f"about {year} ± {s:.0f} yr", "loose": near})
+        pts.append({"ghost": len(ghosts) - 1, "date": f"about {yr(year) if year < 1000 else year} ± {s:.0f} yr", "loose": near})
     base = len(events)
     events.extend(ghosts)
     for q in pts:
@@ -4133,6 +4163,7 @@ CITATIONS += [  # light curves of the supernovae, 2026-12-23
     (r"Cadonau & Leibundgut 1990", "https://ui.adsabs.harvard.edu/abs/1990A%26AS...82..145C/abstract"),
 ]
 CITATIONS[:0] = [  # sources beyond the standard catalogs, 2026-12-24
+    (r"our calculation \(return_spread\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/return_spread.py"),
     (r"Dai Nihon shiryo 3-10(,|$).*", "https://dl.ndl.go.jp/pid/3450558"),
     (r"Dai Nihon shiryo 3-11(,|$).*", "https://dl.ndl.go.jp/pid/3450559"),
     (r"Qinding Xu Wenxian tongkao 212", "https://zh.wikisource.org/wiki/欽定續文獻通考_(四庫全書本)/卷212"),

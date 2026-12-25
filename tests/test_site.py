@@ -38,13 +38,15 @@ def test_csv_matches_register():
 
 
 def test_tcrb_projection():
-    """T CrB's projected eruptions fill the 1217-1787 gap and reach back only while the uncertainty stays small."""
-    from egs.timeline import TCRB_MAX, tcrb_projection
+    """T CrB's projected eruptions fill the 1217-1787 gap, and before 1217 their ranges widen until one is wider than a cycle."""
+    from egs.timeline import TCRB_START, fits, tcrb_projection
     p = tcrb_projection()
-    assert len(p) == 10 and all(0 < s <= TCRB_MAX for _, s in p)
+    before = [(t, s) for t, s in p if t < 1217]
+    assert all(a[1] > b[1] > 0 for a, b in zip(before, before[1:])) and all(2 * s < 81 for _, s in p)
     gaps = [b - a for (a, _), (b, _) in zip(p, p[1:])]
     assert all(80 < g < 82 for g in gaps if g < 100)  # one cycle apart, except across 1217
-    assert round(p[0][0]) == 894 and round(p[-1][0]) == 1706
+    assert TCRB_START <= p[0][0] < TCRB_START + 82 and round(p[-1][0]) == 1706
+    assert fits([(100, 0), (80, 5), (60, 9), (40, 11), (20, 3)]) == [(80, 5), (60, 9)]  # the first range that is too wide ends the list
 
 
 def test_requests_are_still_wanted():

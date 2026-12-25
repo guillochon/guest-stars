@@ -2046,6 +2046,17 @@ the first Persian identification is not ours. Iranian journals were not searched
 - **A near coincidence.** The Goryeosa has a red Sun without light on 22 April 1217, five days before the blood-red Sun of Worcester. The ice has no large eruption near 1217.
 - **Register and code.** 18 rows added, 512 to 1808 (1808: Caldas at Bogotá, from Guevara-Murua et al. 2014); `research/strange_suns.py`.
 
+### 248. Halley's returns before about 1200 BCE cannot be dated to the year from its later orbit
+
+*That small changes grow to years: likely. The exact widths: rough. Added 2026-12-25. That Halley's orbit is chaotic is known (Muñoz-Gutiérrez et al. 2015; Boekholt et al. 2016). We did not find ranges for the single ancient returns, but searched only by title.*
+
+- **The question.** Yeomans & Kiang (1981) allow about a month for their dates back to 1404 BCE. The jets of a comet push a little differently at each passage. How far off can the dates be?
+- **The test.** We integrated 64 copies of each comet back from its earliest identified return, with a random change of 1/a at each passage (3e-7 per AU, a size at which Halley's returns of 837-1910 still fit to within days).
+- **Halley.** The spread is days to 615 BCE, half a year by 836 BCE, 1.5 years by 1129 BCE, 4 years by 1198 BCE and 11 years by 1404 BCE (one standard deviation). The unchanged copy stays within three months of the published dates.
+- **The others.** Swift-Tuttle: under a year to 1366 BCE, then 2 years. Tempel-Tuttle and Pons-Brooks: days. Ikeya-Zhang: 2.5 years for 459, as Hasegawa & Nakano (2003) allow, but about 45 years for 77.
+- **Could be wrong.** The size of the change is our choice. The planets follow approximate positions, and the unchanged copy of Swift-Tuttle drifts from JPL's dates by up to ten years, so its range may be too narrow. A few of Halley's copies were lost at 1404 BCE.
+- **Code.** `research/return_spread.py`, `data/return_spread.json`.
+
 ## Tests over many records
 
 | No. | Question | Result | Code |
