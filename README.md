@@ -82,11 +82,17 @@ matching step.
 | `egs diaries` | Babylonian Astronomical Diaries and related texts on Oracc (ADART 1-3, 5, 6): 692 tablets | `out/diaries.csv`, `.md` |
 | `egs roman` | Julius Obsequens, *Liber prodigiorum*: 72 consular years, 190 to 11 BCE | `out/roman.csv` |
 | `egs timeline` | `data/timeline.csv`, the hand-checked event table | `out/timeline/index.html` |
+| `egs infographic` | the page, which it rebuilds first | `social/infographic.png`, `.txt` |
 
 The timeline is published to GitHub Pages by `.github/workflows/pages.yml` on
 every push to `main`. Each citation in its source column links to the cited
 work; the patterns are `CITATIONS` in `src/egs/timeline.py`, and `egs timeline`
 prints any citation that matches none of them.
+
+`egs infographic` draws the numbers of the catalog as one picture for a post on X (2160 by 2700 pixels), with
+its alt text in the `.txt` file. Run it again whenever the catalog has grown. It needs Chrome, Chromium or Edge, and
+a network connection for the fonts. `social/` is not in git. The count of new findings comes from the grades in
+`FINDINGS.md`; the few that the picture names are in `data/highlights.csv`.
 
 The Oracc texts are lemmatised JSON with no running translation, so
 `src/egs/oracc.py` searches by Akkadian citation form (comet, meteor, flash,

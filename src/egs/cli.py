@@ -1,4 +1,4 @@
-"""egs fetch | build-eras | extract | match | all | assyrian | diaries | roman | timeline"""
+"""egs fetch | build-eras | extract | match | all | assyrian | diaries | roman | timeline | infographic"""
 import os
 import sys
 
@@ -32,6 +32,9 @@ def main():
     if cmd == "timeline":
         from .timeline import build
         return build()
+    if cmd == "infographic":
+        from .infographic import draw
+        return draw()
     if cmd == "roman":
         from . import roman
         roman.fetch()
