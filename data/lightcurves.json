@@ -98,7 +98,8 @@
   {"date": "1600-08-18", "who": "Willem Blaeu", "culture": "Europe", "source": "de Groot 1969", "mag": 3, "at": "Amsterdam"},
   {"date": "1601-11-15", "who": "Johannes Kepler", "culture": "Europe", "source": "Kepler, Opera omnia 2, ed. Frisch 1859", "label": "November 1601"},
   {"date": "1607-09-01", "who": "Johann Georg Brengger, who found it unchanged after six years", "culture": "Europe", "source": "Kepler, Opera omnia 2, ed. Frisch 1859", "mag": 3, "at": "Kaufbeuren"},
-  {"date": "1622-12-21", "who": "Wilhelm Schickard, out of sight for the naked eye", "culture": "Europe", "source": "Kepler, Opera omnia 2, ed. Frisch 1859", "mag": 6, "at": "Tübingen", "label": "winter of 1622-23", "limit": "fainter"}
+  {"date": "1622-12-21", "who": "Wilhelm Schickard, out of sight for the naked eye", "culture": "Europe", "source": "Kepler, Opera omnia 2, ed. Frisch 1859", "mag": 6, "at": "Tübingen", "label": "winter of 1622-23", "limit": "fainter"},
+  {"date": "1618-12-18", "who": "Nicolaus Mulerius, who found it had grown less", "culture": "Europe", "source": "Mulerius 1618, in Reitsma 1858, p. 183", "at": "Groningen", "label": "December 1618"}
 ]},
 {"year": 1604, "when": "Oct 10", "title": "Supernova of 1604", "note": "It brightened for two to three weeks, was lost behind the Sun in December, and then faded for a year. Its observers compared it with planets and stars, and modern scholars turned their words into magnitudes. The value of 15 October is a mean for four observers, Fabricius among them. The Korean value of 10 November is from a table of 1977, but the court annals report thick cloud on that night. On 14 and 16 November the star stood 4 to 5 degrees lower than Jupiter in the dusk at Seoul. The Korean values may be about half a magnitude too faint if the table does not allow for the air.", "line": true, "break": "1604-12-10", "points": [
   {"date": "1604-10-01", "who": "Enrico Martínez", "culture": "Americas", "at": "Mexico City", "range": "1604-10-09", "label": "first days of October 1604"},
@@ -255,7 +256,7 @@
   {"date": "1843-04-01", "who": "Captain Leps", "culture": "Europe", "source": "Frew 2004", "mag": -0.7, "at": "Cape Coast, Ghana"},
   {"date": "1843-04-15", "who": "Thomas Maclear", "culture": "Europe", "source": "Frew 2004", "mag": -1, "at": "Cape of Good Hope", "label": "April 1843"}
 ]},
-{"year": 1844, "when": "Dec", "title": "Eta Carinae at its brightest again", "note": "Frew turned the observers’ comparisons with other stars into modern magnitudes. The points show observers at the Cape, in India, in Australia and in Chile, and three whose place Frew does not name. From 1858 the star sank quickly. Thomas Mitchell wrote only that the star was of the first magnitude, so that point has no value.", "points": [
+{"year": 1844, "when": "Dec", "title": "Eta Carinae at its brightest again", "note": "Frew turned the observers’ comparisons with other stars into modern magnitudes. The points show observers at the Cape, in India, Australia, New Zealand, Chile and Uruguay, and on ships at sea. From 1858 the star sank quickly. Thomas Mitchell wrote only that the star was of the first magnitude, so that point has no value.", "points": [
   {"date": "1844-09-17", "who": "Thomas Maclear", "culture": "Europe", "source": "Frew 2004", "mag": -0.6, "at": "Cape of Good Hope"},
   {"date": "1844-12-15", "who": "Charles Piazzi Smyth", "culture": "Europe", "source": "Frew 2004", "mag": -1, "at": "Cape of Good Hope", "label": "December 1844"},
   {"date": "1845-10-15", "who": "Charles Piazzi Smyth", "culture": "Europe", "source": "Frew 2004", "mag": -0.6, "label": "1845", "at": "Cape of Good Hope"},
@@ -324,12 +325,12 @@
   {"date": "1864-07-28", "who": "John Tebbutt, at Windsor", "culture": "Europe", "source": "Frew 2004", "mag": 4.9, "at": "Windsor, New South Wales"},
   {"date": "1856-05-01", "who": "Carl Moesta, at Santiago", "culture": "Americas", "source": "Frew 2004", "mag": 0.5, "at": "Santiago, Chile", "label": "January to August 1856"},
   {"date": "1858-01-01", "who": "Carl Moesta, at Santiago", "culture": "Americas", "source": "Frew 2004", "mag": 1.3, "at": "Santiago, Chile", "label": "about the start of 1858"},
-  {"date": "1862-05-21", "who": "William Jacob, at Poona", "culture": "Europe", "source": "Frew 2004", "mag": 3.5, "at": "Poona (Pune), India"},
-  {"date": "1862-07-17", "who": "William Jacob, at Poona", "culture": "Europe", "source": "Frew 2004", "mag": 3.7, "at": "Poona (Pune), India"},
-  {"date": "1858-02-15", "who": "A. Stock", "culture": "Europe", "source": "Frew 2004", "mag": 1.1, "label": "about February 1858"},
-  {"date": "1861-12-07", "who": "Heelis", "culture": "Europe", "source": "Frew 2004", "mag": 2.8},
-  {"date": "1862-03-21", "who": "Heelis", "culture": "Europe", "source": "Frew 2004", "mag": 2.8},
-  {"date": "1864-06-01", "who": "Tupman", "culture": "Europe", "source": "Frew 2004", "mag": 4.6, "label": "May or June 1864"}
+  {"date": "1862-05-21", "who": "William Jacob, at sea", "culture": "Europe", "source": "Frew 2004", "mag": 3.5, "at": "At sea, southwest of the Cape Verde Islands"},
+  {"date": "1862-07-17", "who": "William Jacob, at sea", "culture": "Europe", "source": "Frew 2004", "mag": 3.7, "label": "17 July 1862, in the Indian Ocean"},
+  {"date": "1858-02-15", "who": "Arthur Stock, at Wellington", "culture": "Europe", "source": "Frew 2004", "mag": 1.1, "label": "about February 1858", "at": "Wellington, New Zealand"},
+  {"date": "1861-12-07", "who": "Thomas Heelis, at sea", "culture": "Europe", "source": "Frew 2004", "mag": 2.8, "at": "At sea off West Africa"},
+  {"date": "1862-03-21", "who": "Thomas Heelis, at sea", "culture": "Europe", "source": "Frew 2004", "mag": 2.8, "label": "21 March 1862, in the South China Sea"},
+  {"date": "1864-06-01", "who": "George Tupman, at Montevideo", "culture": "Europe", "source": "Frew 2004", "mag": 4.6, "label": "May or June 1864", "at": "Montevideo"}
 ]},
 {"year": 1848, "when": "Apr 27", "title": "Nova Ophiuchi 1848", "note": "Hind’s two reports of the first night disagree, and both are shown. The bars cover the range that each report gives. The two points of Schmidt in May are read from a graph that Schmidt printed, and Hind's last one is of May 1866 without a day. Argelander gives only steps of brightness between the new star and its neighbors. We turned them into magnitudes on the modern scale, on which Petersen and Schmidt are about 0.4 too faint in May. The points from October 1848 on rest on our identification of two comparison stars, which is probable but not certain.", "points": [
   {"date": "1848-04-05", "who": "John Russell Hind", "culture": "Europe", "source": "Hind 1848", "mag": 9.5, "limit": "fainter", "at": "London"},
@@ -541,7 +542,7 @@
   {"date": "1873-12-16", "who": "Harvard College Observatory", "culture": "Americas", "source": "Zinner 1939", "mag": 8.9, "at": "Cambridge, Massachusetts"},
   {"date": "1873-12-18", "who": "Harvard College Observatory", "culture": "Americas", "source": "Zinner 1939", "mag": 8.9, "at": "Cambridge, Massachusetts"}
 ]},
-{"year": 1876, "when": "Nov 24", "title": "Nova Cygni 1876", "note": "Julius Schmidt at Athens followed the star every evening, at about six o'clock, until 15 December, when only a trace of it could be made out with the greatest effort. Observers at Vienna and Berlin rated it one magnitude or more brighter in early December. Two later points have no day in the source: March 1877, and January 1880, which is the date of a letter. From 1878 we put the estimates of Schmidt, Copeland and Lohse on the modern scale, because the old magnitudes of faint stars differed by more than a magnitude; the printed ones of 1877 may be about half a magnitude too bright.", "points": [
+{"year": 1876, "when": "Nov 24", "title": "Nova Cygni 1876", "note": "Julius Schmidt at Athens followed the star every evening, at about six o'clock, until 15 December, when only a trace of it could be made out with the greatest effort. Observers at Vienna and Berlin rated it one magnitude or more brighter in early December. Two later points have no day in the source: March 1877, and January 1880, which is the date of a letter. From 1878 we put the estimates of Schmidt, Copeland and Lohse on the modern scale, because the old magnitudes of faint stars differed by more than a magnitude; the printed ones of 1877 may be about half a magnitude too bright. Vogel's point of February 1878 is as printed.", "points": [
   {"date": "1876-11-24", "who": "Julius Schmidt", "culture": "Europe", "source": "Schmidt 1877", "mag": 3.0, "at": "Athens"},
   {"date": "1876-11-25", "who": "Julius Schmidt", "culture": "Europe", "source": "Schmidt 1877", "mag": 3.1, "at": "Athens"},
   {"date": "1876-11-26", "who": "Julius Schmidt", "culture": "Europe", "source": "Schmidt 1877", "mag": 3.1, "at": "Athens"},
@@ -641,7 +642,9 @@
   {"date": "1877-03-01", "who": "Oswald Lohse, at Berlin", "culture": "Europe", "source": "Lohse 1877", "mag": 8.5, "at": "Berlin"},
   {"date": "1876-12-21", "who": "Bruno Peter, at Leipzig", "culture": "Europe", "source": "Bruhns 1878", "mag": 7.5, "at": "Leipzig"},
   {"date": "1877-01-09", "who": "Carl Bruhns, at Leipzig", "culture": "Europe", "source": "Bruhns 1878", "mag": 7.5, "at": "Leipzig"},
-  {"date": "1877-02-03", "who": "Carl Bruhns, at Leipzig", "culture": "Europe", "source": "Bruhns 1878", "mag": 8.0, "at": "Leipzig"}
+  {"date": "1877-02-03", "who": "Carl Bruhns, at Leipzig", "culture": "Europe", "source": "Bruhns 1878", "mag": 8.0, "at": "Leipzig"},
+  {"date": "1877-10-25", "who": "H. C. Vogel, at Potsdam", "culture": "Europe", "source": "Vogel 1878, p. 302", "mag": 10.2, "err": 0.2, "est": true, "at": "Potsdam"},
+  {"date": "1878-02-18", "who": "H. C. Vogel, at Potsdam", "culture": "Europe", "source": "Vogel 1878, p. 304", "mag": 11.5, "at": "Potsdam"}
 ]},
 {"year": 1877, "when": "May 30", "title": "Schwab's star beside d Bootis, AB Bootis", "note": "Schwab published these estimates only in 1901. After the star was gone he watched the place with a small telescope that showed stars to the seventh or eighth magnitude.", "points": [
   {"date": "1877-05-30", "who": "Friedrich Schwab", "culture": "Europe", "source": "Schwab 1901", "mag": 5.24, "at": "Marburg"},
@@ -1410,7 +1413,30 @@
   {"date": "1894-12-31", "who": "E. E. Barnard, at Lick Observatory, California", "culture": "Americas", "source": "Barnard 1895b", "mag": 10.5, "at": "Lick Observatory, California"},
   {"date": "1892-02-25", "who": "L. Arndt, at Berlin", "culture": "Europe", "source": "Plassmann 1892", "mag": 5.0, "at": "Berlin"},
   {"date": "1892-02-08", "who": "J. G. Lohse", "culture": "Europe", "source": "Lohse 1892", "mag": 4.0, "label": "8 February 1892, not certainly identified"},
-  {"date": "1892-03-23", "who": "F. Denza, photograph, at Rome", "culture": "Europe", "source": "Müller 1892", "mag": 12.0, "at": "Rome", "label": "23 March 1892, at most of the 12th magnitude"}
+  {"date": "1892-03-23", "who": "F. Denza, photograph, at Rome", "culture": "Europe", "source": "Müller 1892", "mag": 12.0, "at": "Rome", "label": "23 March 1892, at most of the 12th magnitude"},
+  {"date": "1892-02-07", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 3.8, "at": "Edinburgh", "label": "7 February 1892, with the Moon very near"},
+  {"date": "1892-02-08", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 4.09, "at": "Edinburgh"},
+  {"date": "1892-02-09", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 5.03, "at": "Edinburgh"},
+  {"date": "1892-02-10", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 5.0, "at": "Edinburgh"},
+  {"date": "1892-02-11", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 5.0, "at": "Edinburgh"},
+  {"date": "1892-02-16", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 5.87, "at": "Edinburgh"},
+  {"date": "1892-02-17", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 5.43, "at": "Edinburgh"},
+  {"date": "1892-02-18", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 5.38, "at": "Edinburgh"},
+  {"date": "1892-02-19", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 5.1, "at": "Edinburgh"},
+  {"date": "1892-02-22", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 5.76, "at": "Edinburgh"},
+  {"date": "1892-02-29", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 5.76, "at": "Edinburgh"},
+  {"date": "1892-03-05", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 5.58, "at": "Edinburgh"},
+  {"date": "1892-03-08", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 6.26, "at": "Edinburgh"},
+  {"date": "1892-03-18", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 8.58, "at": "Edinburgh"},
+  {"date": "1892-03-19", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 8.9, "at": "Edinburgh"},
+  {"date": "1892-03-20", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 9.1, "at": "Edinburgh"},
+  {"date": "1892-03-23", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 9.7, "at": "Edinburgh"},
+  {"date": "1892-03-24", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 10.0, "at": "Edinburgh"},
+  {"date": "1892-03-25", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 10.7, "at": "Edinburgh"},
+  {"date": "1892-03-28", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 11.9, "at": "Edinburgh"},
+  {"date": "1892-03-29", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 12.4, "at": "Edinburgh"},
+  {"date": "1892-03-30", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 12.6, "at": "Edinburgh"},
+  {"date": "1892-04-01", "who": "Ralph Copeland, at Edinburgh", "culture": "Europe", "source": "Copeland & Becker 1892", "mag": 12.9, "at": "Edinburgh"}
 ]},
 {"year": 1893, "when": "May 1", "title": "V5557 Sagittarii, a faint nova found on old plates", "note": "The star is on photographs of two nights, 1 and 19 May, and had faded from view by 8 June.", "points": [
   {"date": "1893-05-01", "who": "Harvard photographs", "culture": "Americas", "source": "Swope 1936", "mag": 13.0, "at": "Arequipa, Peru"},

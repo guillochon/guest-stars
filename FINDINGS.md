@@ -1964,8 +1964,20 @@ the first Persian identification is not ours. Iranian journals were not searched
 
 - **Claim.** The star that the Ryukyu annals send into the Moon on 24 April 1744, and the one that Prince Sadafusa saw go through it near Kyoto on 18 May 1437, were both Jupiter.
 - **Evidence.** A Japanese list copied by Ota Nanpo names Jupiter for the same night of 1744. By our calculation it was hidden at Naha from 22:10 to 23:10. For 1437 the Ming annals have the Moon close to Jupiter that night, and we find it 0.29 degrees from the Moon's center at 20:00, where the Moon's radius is 0.28.
+- **The rest of Ota Nanpo's list (1559-1795).** Five more meetings with the Moon are right by our calculation: Antares on 27 August 1637 (0.26 degrees from the center against a radius of 0.25, a graze), Venus and Aldebaran on 3 and 9 February 1737, Jupiter on 5 July 1770 and 27 August 1795.
+  The "Jupiter" of 17 December 1739 was Saturn. Entries of 1559, 1687 and 1736 fit nothing.
 - **Could be wrong.** In 1437 Jupiter grazed the edge at most, while the diary has it pass through the Moon.
-- **Register and code.** 1744 Apr 24 (was "uncertain"), 1437 May 18 (new); `research/jupiter_moon.py`.
+- **Register and code.** 1744 Apr 24 (was "uncertain"), 1437 May 18, 1637 Aug 27, 1737 Feb 3 and 9, 1739 Dec 17, 1770 Jul 5, 1795 Aug 27 (new); `research/jupiter_moon.py`, `research/moon_hides.py`.
+
+### 242. P Cygni was visibly fading by December 1618
+
+*Likely. Added 2026-12-24. SciX finds no paper that names both P Cygni and Mulerius; the full papers of de Groot (1969, 1988) were not searched.*
+
+- **Claim.** Nicolaus Mulerius of Groningen wrote in a tract on the comet of 1618 that the new star "by the Swan's breast" had stood for 18 years and had "little by little" grown less. This dates the first fading to before the end of 1618.
+- **Why it matters.** Brengger found the star unchanged in September 1607, and Schickard lost it in the winter of 1622-23. We had only Riccioli's "until 1621" between them.
+- **Evidence.** The passage is quoted by Reitsma in *Album der Natuur* 1858, p. 183, read on the page. Mulerius's last observation of the comet is of 18 December 1618.
+- **Could be wrong.** Mulerius gives no magnitude, and "18 years" may be a count of years rather than a sighting that winter. The tract itself has not been seen.
+- **Register.** 1600 Aug 18, with a point without a brightness on the curve.
 
 ## Tests over many records
 
@@ -2021,3 +2033,7 @@ the first Persian identification is not ours. Iranian journals were not searched
 | 180 | Is the guest star of the 9th month of 1502 in the Pleiades (Zuiwei lu) a new object? | *Probably not.* The court annals report none that month. The 9th and 11th months both began on a gengwu day, and the known star of 28 November stands beside the second one. The slip does not explain the word for the Pleiades. | not kept |
 | 181 | Did anyone outside Korea see the nova of March 1437? | *Null.* The diary of Prince Sadafusa has an entry with the weather for every day and was read on the page; that of Nakahara no Morosato covers at most five of the 14 days (machine text). The Ming annals and the Toan thu have nothing. On 21 March the director at Peking reported that there were no instruments. The star was low before dawn, so the silence does not count against it. | not kept |
 | 182 | Is there a second record of the guest star of 19 August 722? | *Null.* The Jiu Tangshu has no entry between the 6th and 8th month, and the Samguk sagi none on the sky that year. So few records of the sky survive for these decades that the silence says little. | not kept |
+| 183 | Do printed town and monastery chronicles of Europe hold an unnoticed report of the stars of 1006, 1054, 1181, 1600 or 1670? | *Null so far.* We searched the whole text of 171 works and had answers for 59 phrases from archive.org's text search. 26 phrases never got an answer, several of them on 1181 and on stars by day, so those are not covered. | not kept |
+| 184 | Did Kyoto record the star of August 1347 near Algol? | *Null, with a gap.* The letters of the court astrologers printed in Dai Nihon shiryo 6-11 have no comet or guest star, but none survives from between 5 August and 13 September. | not kept |
+| 185 | Is there a second record of the guest star of July-August 1744? | *None that is firm.* A gazetteer of Zhaoyuan has a comet in the southwest in the autumn of 1744, perhaps the comet of the winter before. 372 gazetteers and geographies, and the text search of the National Diet Library of Japan, gave nothing else for that summer. | not kept |
+| 186 | Was U Leonis ("Nova Leonis 1855") an asteroid? | *Null.* None of 446 of the first 450 asteroids stood within 1.5 degrees on 22 January 1854 or 18 January 1855. The observer doubted the first sighting, so it is probably a slip. | not kept |

@@ -344,7 +344,7 @@ others (2015-2025); eight misdated copies were folded into the records they repe
 
 **Stars that vanished, left out because they are doubtful or faint.** Flamsteed's of 1691 and 1696 (Wagman 1987 finds 83 stars of his that
 cannot be placed because of errors); Lalande's of 1793; Bessel's of 1824 and 1828; the stars missing from the Bonn survey of 1853-56;
-U Leonis 1855; V360 Herculis 1892; plate stars in Ophiuchus 1893 and Sagittarius
+U Leonis 1855 (the observer doubted the first sighting, and no asteroid was there: probably a slip); V360 Herculis 1892; plate stars in Ophiuchus 1893 and Sagittarius
 1896; Leavenworth's star of magnitude 11 in the Orion nebula, 1897, probably a young variable.
 
 **Remnants left out of `data/remnants.json`.** Only ages measured from motion, expansion or spin go in.
@@ -613,7 +613,7 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **W. M.'s deep red star in Serpens, 17 March 1877** (Nature 15, 451): it flashed and went out in ten minutes on the horizon. Probably a fire balloon. Not a row.
 - **Two stars of magnitude 9-10 missing at Christiania, 1898** (NSV 3306 and 3309): probably reflections. Not a row.
 - **T Coronae Borealis, 1865-66:** Gould passes on two claims of earlier sightings, by Knight on 23 September 1865 and Hallowell that winter. Unsupported.
-- **August 1347, a star with hair near Algol** (Villani): no motion told. Word searches of Arabic, Chinese and Korean chronicles found no second witness. Cantacuzenus and Gregoras do not mention it. The Japanese diaries remain.
+- **August 1347, a star with hair near Algol** (Villani): no motion told. Word searches of Arabic, Chinese and Korean chronicles found no second witness. Cantacuzenus and Gregoras do not mention it, and the letters of Kyoto's astrologers are silent, with a gap in the best weeks (test 184).
 - **881, strange star at Yugui:** no month or duration. Do the annals of the Tang or a private history say more?
 - **Winter 1614 or 1618, Zhending:** a "banner of Chi You" in the southeast, its light like a tree of fireworks, for seven days. "Year 42" may be a slip for 46, the great comet.
 - **Qing fallen stones:** the 16 from Qingshi gao 40 have not been compared with the list of Yau et al. (1994).
@@ -677,8 +677,9 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **Great comet in a sheep year in Abu'l-Ghazi's genealogy of the Turks:** perhaps 1595. Not read.
 - **Pillar of fire in the Hebrew list (finding 226):** Kronk's entry for 418 has not been read.
 - **Day of Leverger's meteor of 1846 over Paraguay:** a blog gives 5 July and cites the Gazeta Official of 26 November 1846. Neither that issue nor Leverger's journal has been seen.
-- **Comet of 6 September 1622 in Nihon saiishi**: not compared with the register. The rest of Ota Nanpo's list of sky events (1559-1795, https://dl.ndl.go.jp/pid/993339/1/179) is not compared either.
-- **Guest star of July or August 1744 in Scorpius** (Ota Nanpo's list): no day, no brightness. Its source, the *Hoeiki* (泡影記), is not found. A gazetteer of Zhaoyuan in Shandong has a comet in the southwest for three months in the autumn of 1744; we have no link to its text. Other gazetteers and Japanese diaries of that summer are to be searched.
+- **Comet of 7 September 1622** (new row): the full entry in Takasuke's diary is in a volume of Dai Nihon shiryo that we have not seen (see `research/sources_wanted.md`).
+- **Comet in the south, 10th month of 1663** (Nihon saiishi 1893, p. 9): perhaps the comet of 1664 a year early, or a second record of the Chinese comet of 31 October 1663.
+- **Guest star of July or August 1744 in Scorpius** (Ota Nanpo's list): no day, no brightness. Its source, the *Hoeiki* (泡影記), is not found. The gazetteers and Japanese books within our reach have no second record (test 185); most Qing gazetteers are not among them.
 - **The Sun half hidden for ten months in Armenian chronicles**, under 614 and 618 (Sauter 2018, p. 52, from Semenov 1941): probably the dark Sun of 626-627 under wrong years. The Armenian text has not been read.
 - **Stars like hail on the 8th of a month in 1866** (Georgian manuscript Q-885, Sauter 2018, pp. 50-51): the note names no month, and 8 November fits the Leonid storm in neither calendar.
 - **A star with a tail beside the Sun at noon, 17 February 1792**, and **a fire-colored star seen in one day from Persia to St. Petersburg, 8 September 1796** (Brosset, Histoire de la Géorgie 2 (1857), pp. 259 and 264-265): the first does not fit Venus, and no meteor takes a day over that path.
@@ -689,6 +690,7 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **Comets of 1471 (autumn), March 1472 and January 1473 in Europe:** probably all the great comet of 1471-72.
 - **J. G. Lohse's place in 1892:** the page on Nova Aurigae names none. Scarborough is unlikely, because the owner of the observatory there had died by February 1889.
 - **T Coronae Borealis, 1866-1879:** Schmidt's and Schönfeld's long series are reduced in Schaefer 2023, whose full table is not open to us. The curve shows 1866 only.
-- **Copeland and Becker on Nova Aurigae** (Transactions of the Royal Society of Edinburgh 37, 51): not read.
+- **P Cygni in 1618:** the tract of Mulerius (*Hemelsche Trompet Morgenwecker*, Groningen 1618; Royal Library, The Hague) may say more of the star than Reitsma quotes. Other tracts on the comets of 1618 may look back at it too.
+- **Naples, August 1659:** a star "of terrifying size" that appeared three times (Klagendes Teutschland, 1664). Venus was 22 to 30 degrees from the Sun. The text does not say that it was seen by day.
 - **Noto 1528 or 1529:** did Sicilian notes begin the year on 25 March? Then the comet of Noto would be the light of January 1529 (finding 227). Kronk's volume 1 for these years is not read.
 - **More Korean poems on comets, not added:** Jang Yu and Jeong Hong-myeong on 1618, Jo Gyeong and Hong Seok-gi on 1664, Yi Ha-jin on 1680, Yi Ha-gon on 1701, Kim Mae-sun and Gang Jun-heum on 1807 or 1811. A poem of Won Cheon-seok describes a red glow in the east and west of the sky in the late 14th century; its year has not been worked out. All are in the Hanguk munjip chonggan.

@@ -37,6 +37,8 @@ If a site shows a login that you do not have, skip the item. A finished item com
     `Skanderborg` and `Mars 1578`. Was the king's star of 1578 already known to be Mars?
 12. **Seonjo sillok**, picture of the old page for 16 November 1604 (1 minute): https://sillok.history.go.kr/id/wna_13709125_001. The Mount Taebaek copy, book 101, chapter 179, leaf 8.
     The site marks these pictures as free to use with credit; ours shows only the text.
+13. **Dai Nihon shiryo, the comet of 7 September 1622** (10 minutes): https://wwwap.hi.u-tokyo.ac.jp/ships/ (we have not opened this site). In the database of 大日本史料 search `彗星` for 元和八年 (1622).
+    The page with Takasuke's diary (孝亮宿禰日次記) for 八月二日 is in part 12, in the section on the sky at the end of the year. Did Takasuke see the comet, where, and for how long?
 
 ## Free in a normal browser (our scripts were stopped by bot checks)
 

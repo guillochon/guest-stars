@@ -7862,5 +7862,1036 @@
     "lang": "de",
     "text": "Ich habe gestern Abend die Nova aufgesucht. Dieselbe ist von etwas röthlicher Farbe und ==an Helligkeit gleich oder nur sehr wenig heller als χ Aurigae==; diese beiden Sterne wären ziemlich gut, trotz Mondscheins, mit blossem Auge sichtbar.",
     "en": "I looked for the nova yesterday evening. It is of a somewhat reddish color, and ==in brightness equal to Chi Aurigae or only very little brighter==; both stars would be visible to the naked eye fairly well in spite of the moonlight."
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 14,
+    "at": "Dun Echt",
+    "gap": 5,
+    "image": "1877-dun-echt-table",
+    "w": 1000,
+    "h": 398,
+    "box": [
+      [
+        0.0,
+        0.258,
+        1.0,
+        0.742
+      ]
+    ],
+    "who": "Ralph Copeland and J. G. Lohse",
+    "work": "Observations of Schmidt’s Nova Cygni, Copernicus 2, 114",
+    "short": "Copeland and Lohse’s table, 1877 to 1882",
+    "how": "The observers’ own table, printed in the year of the last observation.",
+    "print": "Printed in Copernicus 2, 114 (Dublin, 1882). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/copernicusintern02dubluoft/page/n131",
+    "lang": "en",
+    "text": "The magnitude of Nova Cygni as it results immediately from the observations is given in the ensuing table, in which are also included the results of occasional estimations made when measuring the position of Nova from the neighbouring stars. … ==1877, Jan. 8 … 6·7 … 1877, Sep. 2 … 10½ … 1878, June 1 … 10 … 1879, Jan. 27 … 11·7 … 1880, Feb. 5 … 12·3 … 1881, Jan. 20 … 12·5 … 1882, Mar. 24 … 14·0==",
+    "en": "",
+    "note": "The grades are steps of brightness, and 11.5 of them make one magnitude. By the modern scale the faint magnitudes are 0.5 to 1.5 too bright."
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 15,
+    "at": "Berlin",
+    "gap": 0,
+    "image": "1877-berlin-vogel",
+    "w": 1000,
+    "h": 635,
+    "box": [
+      [
+        0.006,
+        0.007,
+        0.503,
+        0.056
+      ],
+      [
+        0.006,
+        0.261,
+        0.334,
+        0.058
+      ],
+      [
+        0.006,
+        0.923,
+        0.353,
+        0.058
+      ]
+    ],
+    "who": "Hermann Carl Vogel",
+    "work": "On the spectrum of the new star in the Swan, Monatsberichte of the Berlin Academy, 31 May 1877, p. 249",
+    "short": "Vogel, February and March 1877",
+    "how": "The observer’s own notes, printed in the same year.",
+    "print": "Printed in the Monatsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin (1877). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/monatsberichtede1877knig/page/n288",
+    "lang": "de",
+    "text": "==Febr. 17. Stern etwa 8. Grösse.== Spectrum sehr matt, mit Ausnahme der beiden hellen Linien 5 und 6. Die Linie 1 im Roth war nicht mehr zu sehen. ==März 2. Grösse 8.5.== Auf den ersten Blick schien das Spectrum nur aus zwei hellen Linien zu bestehen, so schwach war das continuirliche Spectrum geworden. … ==März 10. Grösse 8.3.==",
+    "en": "==17 February. The star is of about the 8th magnitude.== The spectrum is very faint, except for the two bright lines 5 and 6. Line 1 in the red could no longer be seen. ==2 March. Magnitude 8.5.== At first glance the spectrum seemed to consist of only two bright lines, so faint had the continuous spectrum become. … ==10 March. Magnitude 8.3.=="
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 16,
+    "at": {
+      "place": "Potsdam",
+      "lat": 52.38,
+      "lon": 13.06,
+      "certainty": "named",
+      "date": "Oct 25, 1877",
+      "culture": "Europe"
+    },
+    "gap": 0,
+    "image": "1877-potsdam-vogel",
+    "w": 1000,
+    "h": 340,
+    "box": [
+      [
+        0.304,
+        0.629,
+        0.696,
+        0.114
+      ],
+      [
+        0.0,
+        0.752,
+        1.0,
+        0.114
+      ],
+      [
+        0.0,
+        0.876,
+        0.409,
+        0.114
+      ]
+    ],
+    "who": "Hermann Carl Vogel",
+    "work": "Notes on further observations of the new star in the Swan, Monatsberichte of the Berlin Academy, 11 April 1878, p. 302",
+    "short": "Vogel at Potsdam, October 1877",
+    "how": "The observer’s own report, written within six months.",
+    "print": "Printed in the Monatsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin (1878). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/monatsberichtede1878knig/page/n339",
+    "lang": "de",
+    "text": "Am 25. October 1877 gelang es mir jedoch, hier in Potsdam, eine sehr sichere Beobachtung über das Spectrum dieses merkwürdigen Objects anzustellen und zwar mit einem Fernrohr von Grubb in Dublin von 8 engl. Zoll Öffnung, also mit noch geringeren Hülfsmitteln, als die waren, welche mir auf der Berliner Sternwarte zur Verfügung standen. ==Der Stern unterschied sich durch sein mattes Licht von anderen in der Nähe stehenden Sternen, er war etwas schwächer als 10. Grösse.==",
+    "en": "On 25 October 1877, however, I succeeded here in Potsdam in making a very certain observation of the spectrum of this remarkable object, with a telescope by Grubb of Dublin of 8 English inches aperture, that is, with even smaller means than those that I had at the Berlin observatory. ==The star differed from others near it by its dull light; it was a little fainter than the 10th magnitude.=="
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 17,
+    "at": {
+      "place": "Potsdam",
+      "lat": 52.38,
+      "lon": 13.06,
+      "certainty": "named",
+      "date": "Oct 25, 1877",
+      "culture": "Europe"
+    },
+    "gap": 0,
+    "image": "1878-potsdam-vogel",
+    "w": 1000,
+    "h": 211,
+    "box": [
+      [
+        0.902,
+        0.43,
+        0.098,
+        0.17
+      ],
+      [
+        0.0,
+        0.63,
+        0.433,
+        0.17
+      ]
+    ],
+    "who": "Hermann Carl Vogel",
+    "work": "Notes on further observations of the new star in the Swan, Monatsberichte of the Berlin Academy, 11 April 1878, p. 304",
+    "short": "Vogel at Potsdam, February 1878",
+    "how": "The observer’s own report, written within two months.",
+    "print": "Printed in the Monatsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin (1878). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/monatsberichtede1878knig/page/n341",
+    "lang": "de",
+    "text": "Günstiger waren die atmosphärischen Verhältnisse Febr. 18. An diesem Tage gelang es mir, noch bei 7ʰ 45ᵐ Stundenwinkel, das Spectrum unzweifelhaft als monochromatisch zu erkennen. ==Der neue Stern war 11.5 Grösse==, die schwachen Sternchen in nächster Nähe waren gut zu sehen, obgleich der Himmelsgrund nicht sehr …",
+    "en": "The state of the air was more favorable on 18 February. On this day I succeeded, even at an hour angle of 7h 45m, in recognizing the spectrum without doubt as monochromatic [light of a single color]. ==The new star was of magnitude 11.5==; the faint little stars very near it could be seen well, although the background of the sky was not very …"
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 18,
+    "at": "Berlin",
+    "gap": 1,
+    "image": "1876-berlin-oswald-lohse",
+    "w": 1000,
+    "h": 176,
+    "box": [
+      [
+        0.0,
+        0.759,
+        0.572,
+        0.214
+      ]
+    ],
+    "who": "Oswald Lohse",
+    "work": "Report on the new star in the Swan, Monatsberichte of the Berlin Academy, 20 December 1877, p. 829",
+    "short": "Oswald Lohse, December 1876",
+    "how": "The observer’s own notes, printed one year later.",
+    "print": "Printed in the Monatsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin (1877). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/monatsberichtede1877knig/page/n932",
+    "lang": "de",
+    "text": "1876, December 27, 6ʰ wurde eine Helligkeitsschätzung des Sterns vorgenommen, er erschien heller, als der benachbarte Stern, welcher in der Bonner Durchmusterung 7.0 Grösse angegeben ist. ==Der neue Stern wurde 6ᵐ6 geschätzt.==",
+    "en": "On 27 December 1876, at 6h, the brightness of the star was estimated. It appeared brighter than the neighboring star that the Bonner Durchmusterung [the star catalog of Bonn] gives as magnitude 7.0. ==The new star was estimated at 6.6.=="
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 19,
+    "at": "Leipzig",
+    "gap": 1,
+    "image": "1877-leipzig-bruhns",
+    "w": 1000,
+    "h": 150,
+    "box": [
+      [
+        0.2,
+        0.458,
+        0.644,
+        0.521
+      ]
+    ],
+    "who": "Carl Bruhns",
+    "work": "Observations of J. J. Schmidt’s variable star, Astronomische Nachrichten 91, 351",
+    "short": "Peter and Bruhns at Leipzig, 1876 and 1877",
+    "how": "The observatory’s own list, written one year later.",
+    "print": "Printed in the Astronomische Nachrichten 91, 351 (1878). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1878AN.....91R.351B",
+    "lang": "de",
+    "text": "==1876 Decbr. 21 Helligkeit 7.5 Farbe intensiv gelb Peter; 1877 Jan. 9 [Helligkeit] 7.5 [Farbe] röthlich Bruhns; Febr. 3 [Helligkeit] 8.0 Bruhns.==",
+    "en": "==21 December 1876, brightness 7.5, color intense yellow, [observer] Peter; 9 January 1877, brightness 7.5, color reddish, Bruhns; 3 February, brightness 8.0, Bruhns.=="
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 20,
+    "at": "Athens",
+    "gap": 0,
+    "image": "1877-athens-schmidt-july",
+    "w": 1000,
+    "h": 618,
+    "box": [
+      [
+        0.437,
+        0.293,
+        0.546,
+        0.07
+      ],
+      [
+        0.0,
+        0.367,
+        0.592,
+        0.079
+      ],
+      [
+        0.511,
+        0.912,
+        0.471,
+        0.079
+      ]
+    ],
+    "who": "Julius Schmidt",
+    "work": "Observations of variable stars in 1877, Astronomische Nachrichten 91, 61",
+    "short": "Schmidt, summer 1877",
+    "how": "The discoverer’s own report of 17 August 1877.",
+    "print": "Printed in the Astronomische Nachrichten 91, 61 (1877). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1877AN.....91...61S",
+    "lang": "de",
+    "text": "Indem ich den Stern, den ich vorläufig A nenne, bei jeder günstigen Gelegenheit beobachtete, stellt sich heraus, dass er ganz regelmässig von Januar bis August 1877 abgenommen hat, ==und nun seit Wochen unveränderlich = 10ᵐ zu sein scheint.== … ==Am 2. Juli, als A nur die 9te Grösse== [hatte …]",
+    "en": "As I observed the star, which I call A for the present, at every favorable opportunity, it turns out that it faded quite regularly from January to August 1877, ==and for weeks now it has seemed to stay at the 10th magnitude.== … ==On 2 July, when A was only of the 9th magnitude …=="
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 21,
+    "at": "Athens",
+    "gap": 0,
+    "image": "1877-athens-schmidt-november",
+    "w": 1000,
+    "h": 651,
+    "box": [
+      [
+        0.514,
+        0.541,
+        0.48,
+        0.064
+      ],
+      [
+        0.017,
+        0.614,
+        0.978,
+        0.069
+      ],
+      [
+        0.017,
+        0.687,
+        0.296,
+        0.064
+      ]
+    ],
+    "who": "Julius Schmidt",
+    "work": "Observations of variable stars, Astronomische Nachrichten 91, 170",
+    "short": "Schmidt, November 1877",
+    "how": "The discoverer’s own report, written nine days later.",
+    "print": "Printed in the Astronomische Nachrichten 91, 170 (1877). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1877AN.....91..169S",
+    "lang": "de",
+    "text": "A nenne ich bis zur definitiven Feststellung des Namens, den neuen Stern, der 1876 im November in der Nähe von ϱ Cygni erschien. Seit dem Juli hat der Stern mehr und mehr abgenommen, ohne solche langsamen Fluctuationen des Lichtes zu zeigen, wie T Coronae. Oct. 11 hielt es schwer A Cygni am grossen Sucher zu erkennen; ==doch fand ich ihn Nov. 7. noch sichtbar, wenn auch sehr schwierig, als feinen Stern der 10ᵐ5==, der nur bei genauester Ortskenntniss sich in voller Bestimmtheit als A nachweisen liess. …",
+    "en": "Until its name is settled, I call A the new star that appeared near ρ Cygni in November 1876. Since July the star has faded more and more, without such slow fluctuations of light as T Coronae shows. On 11 October it was hard to make out A Cygni in the large finder; ==yet on 7 November I found it still visible, though with great difficulty, as a fine star of magnitude 10.5==, which could be shown with full certainty to be A only with the most exact knowledge of the place. …"
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 22,
+    "at": "Athens",
+    "gap": 0,
+    "image": "1877-athens-schmidt-december",
+    "w": 1000,
+    "h": 118,
+    "box": [
+      [
+        0.834,
+        0.233,
+        0.166,
+        0.174
+      ],
+      [
+        0.51,
+        0.43,
+        0.183,
+        0.186
+      ]
+    ],
+    "who": "Julius Schmidt",
+    "work": "Observations of variable stars, Astronomische Nachrichten 92, 10",
+    "short": "Schmidt, December 1877",
+    "how": "The discoverer’s own report, printed soon after.",
+    "print": "Printed in the Astronomische Nachrichten 92, 10 (1878). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1878AN.....92....7S",
+    "lang": "de",
+    "text": "Im December war A am Sucher nicht zu erkennen. Dec. 24 untersuchte ich die Umgegend von A am 6 f. Refr. mit verschiedenen Okularen. ==Der Stern hatte nun die 11.5. Grösse==, und ausserdem sonst schon bemerkten 3 sehr feinen Sternen in seiner Nähe ward kein anderer gefunden.",
+    "en": "In December A could not be made out in the finder. On 24 December I examined the surroundings of A in the 6-foot refractor with various eyepieces. ==The star was now of magnitude 11.5==, and apart from the three very faint stars near it that had been noticed before, no other was found."
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 23,
+    "at": "Athens",
+    "gap": 0,
+    "image": "1878-athens-schmidt",
+    "w": 1000,
+    "h": 1145,
+    "box": [
+      [
+        0.177,
+        0.443,
+        0.817,
+        0.165
+      ],
+      [
+        0.177,
+        0.615,
+        0.817,
+        0.119
+      ],
+      [
+        0.177,
+        0.785,
+        0.499,
+        0.038
+      ],
+      [
+        0.177,
+        0.911,
+        0.817,
+        0.081
+      ]
+    ],
+    "who": "Julius Schmidt",
+    "work": "Observations of variable stars in 1878, Astronomische Nachrichten 94, 126",
+    "short": "Schmidt, 1878",
+    "how": "The discoverer’s own yearly report.",
+    "print": "Printed in the Astronomische Nachrichten 94, 126 (1879). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1879AN.....94..123S",
+    "lang": "de",
+    "text": "Im Jahre 1878 habe ich die Gegend des Sterns mit ganz wenigen Ausnahmen, nahe täglich beobachtet, selbst bei starkem Mondschein, ausgenommen die drei ersten Monate des Jahres, da ich nur wenige Angaben erhielt. … Febr. 6. ==Bei schwachem Mondlichte. Mit einem stärkern Oculare fand ich die Nova = 12ᵐ5 oder 12ᵐ6; 4 Stufen heller als den feinen Stern x, der ihm nahe nachfolgt.== Juni 27. ==Nova = 12ᵐ5 geschätzt. Ausserdem fand ich den Stern jetzt nur 1. Stufe heller als x, so dass er also seit dem Febr. noch abgenommen hat.== Die Grössenangabe hat wenig Gewicht. Octob. 1. ==Nova = 12.5, war jetzt = x==, und hatte also seit Juni sehr wenig abgenommen, wenn man voraussetzt, dass sich x nicht geändert habe. 31. ==Nova = 12ᵐ7 und fast eine Stufe schwächer als x.==",
+    "en": "In 1878 I observed the region of the star almost daily, with very few exceptions, even in strong moonlight, apart from the first three months of the year, when I obtained only a few notes. … 6 February: ==In weak moonlight. With a stronger eyepiece I found the nova = 12.5 or 12.6; 4 steps brighter than the faint star x, which follows close behind it.== 27 June: ==The nova was estimated at 12.5. I also found the star now only 1 step brighter than x, so that it has faded further since February.== The magnitude has little weight. 1 October: ==Nova = 12.5; it was now = x==, and so had faded very little since June, if one assumes that x has not changed. 31 October: ==Nova = 12.7 and almost one step fainter than x.=="
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 24,
+    "at": "Athens",
+    "gap": 0,
+    "image": "1879-athens-schmidt",
+    "w": 1000,
+    "h": 632,
+    "box": [
+      [
+        0.0,
+        0.318,
+        1.0,
+        0.073
+      ],
+      [
+        0.0,
+        0.627,
+        1.0,
+        0.214
+      ],
+      [
+        0.0,
+        0.855,
+        1.0,
+        0.136
+      ]
+    ],
+    "who": "Julius Schmidt",
+    "work": "Observations of variable stars in 1879, Astronomische Nachrichten 96, 267",
+    "short": "Schmidt, 1879",
+    "how": "The discoverer’s own yearly report.",
+    "print": "Printed in the Astronomische Nachrichten 96, 267 (1880). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1880AN.....96..257S",
+    "lang": "de",
+    "text": "Im Jahre 1879 ward sehr häufig der Sucher auf den Ort des Sternes gerichtet; die Nova ward aber nie gesehen. Am 6 füss. Refractor fand ich: Mai 20. um 10ʰ5; ==bei noch tiefem Stande war der Stern unsichtbar== und es zeigten sich nur die zwei schwachen Nachbarn 12ᵐ5 und 13ᵐ. Juni 24. um 9ʰ5 dieselbe Bemerkung. ==Juli 21. um 9ʰ. Die Nova ward sicher als Stern 13ᵐ2 bis 13ᵐ5 gesehen und der gezeichnete Ort richtig gefunden. December 6. um 8ʰ2 ward die Nova auf zwei Ocularen am 6 füss. Refractor nicht gesehen.==",
+    "en": "In 1879 the finder was very often pointed at the place of the star, but the nova was never seen. In the 6-foot refractor I found: 20 May at 10.5h; ==while it still stood low, the star was invisible==, and only the two faint neighbors of 12.5 and 13 showed. 24 June at 9.5h, the same remark. ==21 July at 9h. The nova was seen with certainty as a star of 13.2 to 13.5, and the place that I had drawn was found correct. 6 December at 8.2h: the nova was not seen in the 6-foot refractor with two eyepieces.=="
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 25,
+    "at": "Scarborough",
+    "gap": 9,
+    "image": "1885-scarborough-lohse",
+    "w": 1000,
+    "h": 214,
+    "box": [
+      [
+        0.063,
+        0.343,
+        0.937,
+        0.157
+      ],
+      [
+        0.0,
+        0.52,
+        0.903,
+        0.157
+      ]
+    ],
+    "who": "J. G. Lohse",
+    "work": "Observations of Nova Cygni … made at Mr. Wigglesworth’s Observatory, Monthly Notices 47, 494",
+    "short": "J. G. Lohse, September 1885",
+    "how": "The observer’s own notes, printed two years later.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 47, 494 (1887). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1887MNRAS..47..494L",
+    "lang": "en",
+    "text": "==1885, Sept. 1.—Nova Cygni is of the same brightness as the small star of the 15th magnitude north preceding of it.== No change in the brightness of the other stars, which were all seen, could be made out.",
+    "en": "",
+    "note": "The observatory of James Wigglesworth stood at Scarborough. The telescope was a refractor of 15.5 inches."
+  },
+  {
+    "year": 1876,
+    "when": "Nov 24",
+    "title": "Nova Cygni 1876",
+    "rank": 26,
+    "at": "Scarborough",
+    "gap": 10,
+    "image": "1886-scarborough-lohse",
+    "w": 1000,
+    "h": 289,
+    "box": [
+      [
+        0.063,
+        0.007,
+        0.937,
+        0.123
+      ],
+      [
+        0.0,
+        0.13,
+        0.517,
+        0.123
+      ],
+      [
+        0.063,
+        0.377,
+        0.937,
+        0.13
+      ],
+      [
+        0.0,
+        0.5,
+        0.122,
+        0.123
+      ]
+    ],
+    "who": "J. G. Lohse",
+    "work": "Observations of Nova Cygni … made at Mr. Wigglesworth’s Observatory, Monthly Notices 47, 495",
+    "short": "J. G. Lohse, summer 1886",
+    "how": "The observer’s own notes, printed one year later.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 47, 495 (1887). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1887MNRAS..47..494L",
+    "lang": "en",
+    "text": "==July 22.—Nova Cygni is equal in brightness to star No. 73, and 0·2 mag. fainter than No. 68.== Nova appears nebulous. The 15th mag. companion of Nova was also seen. ==Aug. 2.—Nova Cygni is equal in brightness to stars Nos. 68 and 73.== The 15th mag. star near it was very well seen. The estimations indicate a small increase in the brightness of Nova during October, and it seems that one of the comparison stars is variable to a very small extent.",
+    "en": "",
+    "note": "The numbers are those of Copeland and Lohse’s list of 1882. Both stars are of about magnitude 14.5 by the modern scale."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 50,
+    "at": "Lick Observatory, California",
+    "gap": 0,
+    "image": "1892-lick-burnham",
+    "w": 1000,
+    "h": 758,
+    "box": [
+      [
+        0.012,
+        0.613,
+        0.965,
+        0.387
+      ]
+    ],
+    "who": "Sherburne Wesley Burnham",
+    "work": "The New Star in Auriga, Monthly Notices 53, 59",
+    "short": "Burnham’s table, March and April 1892",
+    "how": "The observer’s own table, printed in the same year.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 53, 59 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892MNRAS..53...58B",
+    "lang": "en",
+    "text": "Observed Magnitudes of the New Star in Auriga. Mar. 13 D. M. (30°) 942 8·0 … 20 … 9·3 … 25 L 10·3 ==31 E, G, F 11·6; Apr. 7 E, G, I, J, B, K 13·0; 15 B 14·3; 18 B, C, e 14·8; 22 B, C 15·3; 26 B, C 16·0==",
+    "en": "",
+    "note": "The letters name faint stars near the nova. On the last night it was “very faint, and seen with considerable difficulty” in the refractor of 36 inches."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 51,
+    "at": "Chicago",
+    "gap": 0,
+    "image": "1892-chicago-burnham",
+    "w": 1000,
+    "h": 300,
+    "box": [
+      [
+        0.211,
+        0.12,
+        0.789,
+        0.12
+      ],
+      [
+        0.0,
+        0.246,
+        1.0,
+        0.458
+      ]
+    ],
+    "who": "Sherburne Wesley Burnham",
+    "work": "The New Star in Auriga, Monthly Notices 53, 60",
+    "short": "Burnham and Hale, September 1892",
+    "how": "The observer’s own report, dated 17 October 1892.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 53, 60 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892MNRAS..53...58B",
+    "lang": "en",
+    "text": "I have been able to examine this star once since its reappearance. ==On the morning of September 6 it was observed by Professor George E. Hale and myself with the 12-inch of the Kenwood Observatory. At this time it was a little brighter than F, the comparison giving for the magnitude of the new star 10·2.==",
+    "en": ""
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 52,
+    "at": "Cambridge, England",
+    "gap": 0,
+    "image": "1892-cambridge-newall",
+    "w": 1000,
+    "h": 577,
+    "box": [
+      [
+        0.021,
+        0.246,
+        0.636,
+        0.213
+      ],
+      [
+        0.021,
+        0.699,
+        0.975,
+        0.294
+      ]
+    ],
+    "who": "Hugh Frank Newall",
+    "work": "Comparison of Magnitudes of Nova Aurigæ and neighbouring stars, Monthly Notices 52, 509",
+    "short": "Newall at Cambridge, spring 1892",
+    "how": "The observer’s own list, dated 13 May 1892.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 52, 509 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892MNRAS..52..509N",
+    "lang": "en",
+    "text": "Mar. 24 Fainter than F 10·4; 29 Brighter than G 11·5; ==31 Equal to G 11·5, Brighter than H 11·8, Fainter than E 11·7==; Apr. 1 Fainter than E 11·7; 6 Fainter than I 11·8; 8 Fainter than J 12·7; ==11 N. glimpsed whilst B 14·8 was not seen. 13 N. suspected once in many attempts to see it. 19 N. not seen or glimpsed, though B 14·8 and M were seen. 27 N. not seen; ground dark and comparison stars well seen.==",
+    "en": "",
+    "note": "N. is the nova. The letters and magnitudes of the comparison stars are Burnham’s."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 53,
+    "at": "Göttingen",
+    "gap": 3,
+    "image": "1892-goettingen-schur",
+    "w": 1000,
+    "h": 345,
+    "box": [
+      [
+        0.007,
+        0.263,
+        0.993,
+        0.737
+      ]
+    ],
+    "who": "Wilhelm Schur",
+    "work": "Estimates of the brightness of T (Nova) Aurigae, Astronomische Nachrichten 138, 110",
+    "short": "Schur at Göttingen, spring 1892",
+    "how": "The observer’s own list, printed three years later.",
+    "print": "Printed in the Astronomische Nachrichten 138, 110 (1895). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1895AN....138..109S",
+    "lang": "de",
+    "text": "1892 Febr. 22 … Opernglas … 6.1; März 3 … 6.1; 15 N mit dem Opernglase kaum bemerkt; ==8ʰ 30ᵐ N = ½ (E + F) Cometensucher v. Merz … 8.1; 19 … 8.9; 20 … 9.4; 21 … 9.5; 23 … 9.8; 25 N eine Grössenclasse schwächer als der Begleiter … 10.2; 30 N nur noch als feiner Lichtpunkt, etwa 10. bis 11. Grösse sichtbar … 10.5; April 27 N neben dem Begleiter J nur als winziges Pünktchen bemerkbar==",
+    "en": "22 February 1892 … opera glass … 6.1; 3 March … 6.1; 15 March: N [the nova] hardly noticed with the opera glass; ==at 8h 30m N = halfway between E and F, comet seeker by Merz … 8.1; 19 March … 8.9; 20 March … 9.4; 21 March … 9.5; 23 March … 9.8; 25 March: N one magnitude fainter than its companion … 10.2; 30 March: N visible only as a fine point of light of about the 10th to 11th magnitude … 10.5; 27 April: N noticeable beside its companion J only as a tiny point==",
+    "note": "The note of 27 April is doubtful: Newall, with a much larger telescope, did not see the star that night."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 54,
+    "at": "Göttingen",
+    "gap": 3,
+    "image": "1892-goettingen-ambronn",
+    "w": 1000,
+    "h": 290,
+    "box": [
+      [
+        0.005,
+        0.295,
+        0.995,
+        0.562
+      ]
+    ],
+    "who": "Leopold Ambronn",
+    "work": "Estimates of the brightness of T (Nova) Aurigae, Astronomische Nachrichten 138, 112",
+    "short": "Ambronn at Göttingen, spring 1892",
+    "how": "The observer’s own list, which Schur added to the report of 1895.",
+    "print": "Printed in the Astronomische Nachrichten 138, 112 (1895). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1895AN....138..109S",
+    "lang": "de",
+    "text": "Die erlangten Resultate waren die folgenden: 1892 Febr. 17 … (Mondschein) Nova = 5.4; März 9 Nova eine halbe Grössenclasse schwächer als BD. +31.955 (6.4) (Mondschein) Nova = 6.9; ==13 Nova erheblich schwächer. Schätzung Nova = 7.5; 15 … Nova = 8.2; 16 Gewiss schwächer als 8. Grösse Nova < 8.0; 17 … Nova = 8.4; 19 … Nova = 9.0; 20 … Nova = 9.1; 21 … Nova = 9.3==; 25 Die Nova ist zwischen die beiden Sterne t und u … eingeschätzt",
+    "en": "The results obtained were the following: 17 February 1892 … (moonlight) nova = 5.4; 9 March: nova half a magnitude fainter than BD +31.955 (6.4) (moonlight), nova = 6.9; ==13 March: nova considerably fainter, estimate, nova = 7.5; 15 March … nova = 8.2; 16 March: certainly fainter than the 8th magnitude, nova < 8.0; 17 March … nova = 8.4; 19 March … nova = 9.0; 20 March … nova = 9.1; 21 March … nova = 9.3==; 25 March: the nova was placed between the two stars t and u …"
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "rank": 55,
+    "at": "Edinburgh",
+    "gap": 0,
+    "image": "1892-edinburgh-copeland",
+    "w": 1000,
+    "h": 883,
+    "box": [
+      [
+        0.01,
+        0.719,
+        0.979,
+        0.25
+      ]
+    ],
+    "who": "Ralph Copeland",
+    "work": "On the New Star in the Constellation Auriga, Transactions of the Royal Society of Edinburgh 37, 58",
+    "short": "Copeland’s table, 1892",
+    "how": "The observer’s own table, completed in April 1892.",
+    "print": "Printed in the Transactions of the Royal Society of Edinburgh 37, 58 (volume dated 1895). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/transactionsofro37189395r/page/n81",
+    "lang": "en",
+    "text": "Observed Magnitudes of Nova Aurigæ. 1892. Feb. 1. … 5·56 … 7. … 3·80 … χ; moon very near; Nova seen with unaided eye. … Mar. 8. … 6·26 … ==18. … 8·58; 19. … 8·9; 20. … 9·1; 23. … 9·7; 24. … 10·0; 25. … 10·7; 28. … 11·9; 29. … 12·4; 30. … 12·6; Apr. 1. … 12·9==",
+    "en": "",
+    "note": "Copeland looked again on 14 and 18 April and saw no trace of the star."
+  },
+  {
+    "year": 1844,
+    "when": "Dec",
+    "title": "Eta Carinae at its brightest again",
+    "rank": 8,
+    "at": "Hobart",
+    "gap": 0,
+    "image": "1861-hobart-abbott",
+    "w": 1000,
+    "h": 414,
+    "box": [
+      [
+        0.068,
+        0.186,
+        0.927,
+        0.261
+      ],
+      [
+        0.068,
+        0.633,
+        0.927,
+        0.17
+      ]
+    ],
+    "who": "Francis Abbott",
+    "work": "Observations of the Variable Star η Argus, Monthly Notices 21, 231",
+    "short": "Abbott at Hobart, 1859 to 1861",
+    "how": "The observer’s own journal, printed in the year of the last observation.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 21, 231 (1861). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1861MNRAS..21..231H",
+    "lang": "en",
+    "text": "1859, July 6th, η and κ Argus are now about equal; the latter is estimated at 3d mag. = 3·35 of Herschel. ==1860, Nov. 2d, δ Crucis is scarcely equal to η Argus; if anything more sharply defined; the latter looking sickly, as if dying out.== 1861, March 21st, δ Crucis is certainly very superior to η Argus, being much more readily found in the fading twilight. ==1861, April 8th, at this date η Argus has not more light than ε Crucis, the former having a faint milky appearance.== 1861, April 13th, ε Crucis seen in the evening twilight 10 minutes before η Argus.",
+    "en": "",
+    "note": "Eta Argus is the old name of Eta Carinae. Epsilon Crucis is a star of about magnitude 3.6."
+  },
+  {
+    "year": 1844,
+    "when": "Dec",
+    "title": "Eta Carinae at its brightest again",
+    "rank": 9,
+    "at": "Windsor, New South Wales",
+    "gap": 0,
+    "image": "1854-windsor-tebbutt",
+    "w": 1000,
+    "h": 329,
+    "box": [
+      [
+        0.054,
+        0.014,
+        0.946,
+        0.099
+      ],
+      [
+        0.0,
+        0.113,
+        1.0,
+        0.34
+      ],
+      [
+        0.054,
+        0.462,
+        0.946,
+        0.217
+      ]
+    ],
+    "who": "John Tebbutt",
+    "work": "Observations of η Argûs, Monthly Notices 26, 83",
+    "short": "Tebbutt at Windsor, 1854 and 1860",
+    "how": "The observer’s own journal, printed in 1866.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 26, 83 (1866). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1866MNRAS..26...83T",
+    "lang": "en",
+    "text": "==1854, July 5. Of α and β Centauri, α Crucis, and η Argûs, the first was by far the brightest; β Centauri and η Argûs were very nearly equal, but I think the latter was somewhat the brighter. η Argûs somewhat exceeded α Crucis. 1860, May 4. 8 P.M. η Argûs was less than β Canis Majoris and about equal to β Canis Minoris.== The standard stars were, however, too near the horizon for a good comparison, and the Moon was very bright. It was also about equal to δ Crucis and θ Argûs.",
+    "en": ""
+  },
+  {
+    "year": 1844,
+    "when": "Dec",
+    "title": "Eta Carinae at its brightest again",
+    "rank": 10,
+    "at": "Windsor, New South Wales",
+    "gap": 0,
+    "image": "1862-windsor-tebbutt",
+    "w": 1000,
+    "h": 186,
+    "box": [
+      [
+        0.0,
+        0.017,
+        1.0,
+        0.6
+      ]
+    ],
+    "who": "John Tebbutt",
+    "work": "Observations of η Argûs, Monthly Notices 26, 83",
+    "short": "Tebbutt at Windsor, 1862",
+    "how": "The observer’s own journal, printed in 1866.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 26, 83 (1866). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1866MNRAS..26...83T",
+    "lang": "en",
+    "text": "==1862, January 26. Not so bright as β Canis Minoris or θ Argûs; perhaps slightly less than σ Orionis, and exactly equal to B.A.C. 3740.== 1862, June 23. About equal to ε Crucis and B.A.C. 3526 and 3619, and considerably less than δ Crucis or θ Argûs.",
+    "en": "",
+    "note": "The numbers with B.A.C. are those of stars in the catalog of the British Association."
+  },
+  {
+    "year": 1844,
+    "when": "Dec",
+    "title": "Eta Carinae at its brightest again",
+    "rank": 11,
+    "at": "Santiago, Chile",
+    "gap": 0,
+    "image": "1856-santiago-moesta",
+    "w": 1000,
+    "h": 190,
+    "box": [
+      [
+        0.323,
+        0.534,
+        0.677,
+        0.466
+      ],
+      [
+        0.0,
+        0.767,
+        1.0,
+        0.233
+      ]
+    ],
+    "who": "Carl Moesta",
+    "work": "Letter to the editor, Astronomische Nachrichten 44, 340",
+    "short": "Moesta at Santiago, 1856",
+    "how": "The observer’s own letter of the same year.",
+    "print": "Printed in the Astronomische Nachrichten 44, 340 (1856). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1856AN.....44..337M",
+    "lang": "de",
+    "text": "Die Grösse von η Argus habe ich seit Anfang d. J. dann und wann mit der von α Crucis und β Centauri verglichen und nach meiner Schätzung ==hielt ich η Argus immer um dieselbe Stufe grösser als β Centauri, um welche β Centauri== [grösser ist als α Crucis.]",
+    "en": "Since the beginning of this year I have now and then compared the brightness of η Argus with that of α Crucis and β Centauri, and by my estimate ==I always held η Argus to be brighter than β Centauri by the same step by which β Centauri== [is brighter than α Crucis.]",
+    "note": "The sentence ends on the next page, which adds that the star seemed not to vary noticeably in that time."
+  },
+  {
+    "year": 1844,
+    "when": "Dec",
+    "title": "Eta Carinae at its brightest again",
+    "rank": 12,
+    "at": "Santiago, Chile",
+    "gap": 0,
+    "image": "1859-santiago-moesta",
+    "w": 1000,
+    "h": 280,
+    "box": [
+      [
+        0.075,
+        0.027,
+        0.925,
+        0.147
+      ],
+      [
+        0.0,
+        0.233,
+        0.43,
+        0.153
+      ],
+      [
+        0.0,
+        0.64,
+        1.0,
+        0.353
+      ]
+    ],
+    "who": "Carl Moesta",
+    "work": "Letter of 30 June 1859, Astronomische Nachrichten 51, 124",
+    "short": "Moesta at Santiago, 1859",
+    "how": "The observer’s own letter.",
+    "print": "Printed in the Astronomische Nachrichten 51, 124 (1859). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1859AN.....51..123M",
+    "lang": "de",
+    "text": "==η Argus hat im Laufe des letzten Jahres sehr auffallend an Glanz abgenommen.== Im vorigen und vorvorigen Jahre schien dieser Stern in seiner Lichtstärke ziemlich constant ==und so hell als β Crucis zu bleiben. Jetzt ist er schien [schon] kleiner, als γ Crucis.==",
+    "en": "==In the course of the last year η Argus has lost brightness very strikingly.== In the last year and the year before, this star seemed to stay fairly constant in its light ==and as bright as β Crucis. Now it is already fainter than γ Crucis.=="
+  },
+  {
+    "year": 1844,
+    "when": "Dec",
+    "title": "Eta Carinae at its brightest again",
+    "rank": 13,
+    "at": {
+      "place": "At sea, southwest of the Cape Verde Islands",
+      "lat": 12.33,
+      "lon": -25.0,
+      "certainty": "named",
+      "date": "May 21, 1862",
+      "culture": "Europe"
+    },
+    "gap": 0,
+    "image": "1862-jacob-at-sea",
+    "w": 1000,
+    "h": 152,
+    "box": [
+      [
+        0.067,
+        0.029,
+        0.925,
+        0.235
+      ],
+      [
+        0.0,
+        0.284,
+        0.993,
+        0.225
+      ]
+    ],
+    "who": "William Stephen Jacob",
+    "work": "A Last Letter from Capt. W. S. Jacob, Monthly Notices 23, 56",
+    "short": "Jacob on the ship Herefordshire, 1862",
+    "how": "The observer’s own notes from a voyage to Bombay, written on the ship.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 23, 56 (December 1862). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/monthly-notices-of-the-royal-astronomical-society_1862-12-12_23_2/page/n3",
+    "lang": "en",
+    "text": "“==May 21. In lat. 12° 20′ N., long. 25° 0′ W., η Argus is almost lost in the nebula—quite so to the naked eye.== In binocular, it looks a little brighter than ε Crucis, but far below δ.”",
+    "en": "",
+    "note": "Jacob landed at Bombay on 7 August and died soon after. The notes also say that on 17 July, in the Indian Ocean, the star was “scarcely so bright as ε Crucis”."
+  },
+  {
+    "year": 1844,
+    "when": "Dec",
+    "title": "Eta Carinae at its brightest again",
+    "rank": 14,
+    "at": {
+      "place": "Wellington, New Zealand",
+      "lat": -41.29,
+      "lon": 174.78,
+      "certainty": "named",
+      "date": "about Feb 1858",
+      "culture": "Europe"
+    },
+    "gap": 0,
+    "image": "1858-wellington-stock",
+    "w": 1000,
+    "h": 399,
+    "box": [
+      [
+        0.065,
+        0.272,
+        0.935,
+        0.093
+      ],
+      [
+        0.006,
+        0.366,
+        0.578,
+        0.089
+      ],
+      [
+        0.065,
+        0.545,
+        0.935,
+        0.089
+      ],
+      [
+        0.006,
+        0.634,
+        0.344,
+        0.089
+      ]
+    ],
+    "who": "Arthur Stock",
+    "work": "Observations of η Argus, Monthly Notices 18, 306",
+    "short": "Stock at Wellington, 1858",
+    "how": "A letter of the observer, which his father passed on.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 18, 306 (1858). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1858MNRAS..18..306S",
+    "lang": "en",
+    "text": "“My son, the Rev. A. Stock, of Wellington, wishes me to inform you of the following observations made by him at that port in New Zealand. “‘==June 1, η Argus is now less bright than γ Crucis. The light has diminished very suddenly.== I cannot say when, for it has stayed so long at one point that I had neglected to watch it. “‘==Three months ago it was less than α Crucis. Call α Crucis 1, η Argus was 1·3.== A fortnight ago I found it diminished. I will carefully watch the increase of the light. This star is sometimes as bright as Sirius, now it is very dim.’ “His letter is dated June 4, 1858.”",
+    "en": ""
+  },
+  {
+    "year": 1844,
+    "when": "Dec",
+    "title": "Eta Carinae at its brightest again",
+    "rank": 15,
+    "at": {
+      "place": "Montevideo",
+      "lat": -34.9,
+      "lon": -56.2,
+      "certainty": "named",
+      "date": "May-Jun 1864",
+      "culture": "Europe"
+    },
+    "gap": 9,
+    "image": "1864-montevideo-tupman-table",
+    "w": 1000,
+    "h": 394,
+    "box": [
+      [
+        0.0,
+        0.685,
+        0.576,
+        0.096
+      ]
+    ],
+    "who": "George Lyon Tupman",
+    "work": "Some Observations of the Colours and Magnitudes of Southern Stars in the Year 1864, Monthly Notices 33, 313",
+    "short": "Tupman at Montevideo, 1864",
+    "how": "The observer’s own list, printed nine years later.",
+    "print": "Printed in the Monthly Notices of the Royal Astronomical Society 33, 313 (1873). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1873MNRAS..33..312T",
+    "lang": "en",
+    "text": "Argo. … ==η 3695 .. 5·41 8 Orange== …",
+    "en": "",
+    "note": "The figures are the number of the star in the catalog of the British Association, its magnitude in 1864 and the number of observations. Tupman observed “at Montevideo, in May and June 1864”, on the scale of John Herschel."
+  },
+  {
+    "year": 1844,
+    "when": "Dec",
+    "title": "Eta Carinae at its brightest again",
+    "rank": 16,
+    "at": {
+      "place": "At sea off West Africa",
+      "lat": 2.75,
+      "lon": -15.17,
+      "certainty": "named",
+      "date": "Dec 7, 1861",
+      "culture": "Europe"
+    },
+    "gap": 0,
+    "image": "1862-heelis-at-sea",
+    "w": 1000,
+    "h": 611,
+    "box": [
+      [
+        0.0,
+        0.164,
+        1.0,
+        0.058
+      ],
+      [
+        0.0,
+        0.393,
+        1.0,
+        0.12
+      ]
+    ],
+    "who": "Thomas Heelis",
+    "work": "Notes of Observations on η Argûs, Proceedings of the Literary and Philosophical Society of Manchester 3, 28",
+    "short": "Heelis on a voyage, 1861 and 1862",
+    "how": "A report of the observer’s own paper, read to the society on 13 November 1862.",
+    "print": "Printed in the Proceedings of the Literary and Philosophical Society of Manchester 3 (1864). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/proceedingsoflit3186lite/page/n37",
+    "lang": "en",
+    "text": "Date. Ship’s place. Mag. Comparison. 1861. ==Decr. 7, 4 a.m. 2°45′N 15°10′W 3 Equal to δ Crucis.== … 1862. ==Mar. 21, 9.30 p.m. 19°15′N 112°15′E 3 Equal to δ but less than γ Crucis.== June 18, 7 p.m. 7° 1′S 79°20′E Less than 3 Less than δ Crucis. …",
+    "en": "",
+    "note": "On 21 March 1862 the ship was in the South China Sea."
   }
 ]
