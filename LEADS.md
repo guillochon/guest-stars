@@ -160,3 +160,6 @@ get goes to `research/sources_wanted.md`. None of what follows is confirmed.
 - **A star with a tail beside the Sun at noon, 17 February 1792**, and **a fire-colored star seen in one day from Persia to St. Petersburg, 8 September 1796** (Brosset, Histoire de la Géorgie 2 (1857), pp. 259 and 264-265): the first does not fit Venus, and no meteor takes a day over that path.
 - **Naples, August 1659:** a star "of terrifying size" that appeared three times (Klagendes Teutschland, 1664). Venus was 22 to 30 degrees from the Sun. The text does not say that it was seen by day.
 - **Lucky star with a drawing, Edo, 18 March 1744** (Buko nenpyo): not explained.
+- **Great eruptions without a dim Sun (finding 246):** polar ice dates great eruptions to about 266, 574, 1108, 1171, 1230, 1286, 1345, 1453, 1458, 1600, 1640 and 1695, and the
+  register has no dim or blue Sun within two years after them. Chronicles of those years could be searched for one.
+- **Haze with a strong smell at Prague, July 1139:** polar ice has a small northern eruption (1.1 Tg of sulfur) dated to about 1137, within the error of the date. A second witness would help.

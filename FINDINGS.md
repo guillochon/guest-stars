@@ -413,8 +413,8 @@ Vanden Broecke 2006) not read.*
 - **A doubtful third.** A note added to the chronicle of Rainald of Angers has a bloody and *caerulea* Moon in the first watch at the end of February 1066. No eclipse fits. The year comes from the weekday of the two false suns
   before it, Wednesday 1 February; the note gives the Moon's age as 6 where 4 is right.
   Ademar of Chabannes writes of the Moon around 1023 as now bloody, now *caerulea*, now failing, among eclipses, so the word alone proves little for the Moon.
-- **Cause.** Fine dust of one size, from smoke or an eruption, turns the Sun blue. In September 1950 smoke from Canada did so over Europe for a day or two, which is much like Angers. We have not compared ice cores, and no second
-  witness turned up in about 850 chronicle texts, so neither can be tied to an eruption.
+- **Cause.** Fine dust of one size, from smoke or an eruption, turns the Sun blue. In September 1950 smoke from Canada did so over Europe for a day or two, which is much like Angers. Polar ice has no fitting eruption for either (no. 246), and no second
+  witness turned up in about 850 chronicle texts, so smoke is the likelier cause.
 - **Register.** 1095 Apr 11-12, 1270 May 17-20; 1465 Sep 13-15 was missing and is added from Bauch.
 
 ### 85. The solar eclipse of 5 August 1282 at Padua was a forecast
@@ -2012,6 +2012,18 @@ the first Persian identification is not ours. Iranian journals were not searched
 - **Could be wrong.** Venus is also a goddess of births, and other poems speak of a "new star". Lunn and Rakoczy quote a poem that names Cassiopeia, which we have not found.
 - **Register and code.** 1630 Jun 8 (new); `research/strom_venus.py`.
 
+### 246. Most unexplained dim or colored Suns in the register are not volcanic, and neither are the blue Suns of 1095 and 1270
+
+*That few of them follow a large eruption: strong. That 1095 and 1270 were smoke: likely. Added 2026-12-25. Bauch (2023) already notes that the ice dates do not fit the blue Sun of 1465. We found no such test of a whole list in SciX, but Stothers & Rampino (1983) compared dry fogs with Greenland ice and is not read.*
+
+- **The test.** We took the 48 rows from 200 BCE to 1883 in which the Sun itself was dim, blue or blood-red, and the eruptions of HolVol 1.1 (Sigl & Toohey 2024). A match is an eruption from two years before to one year after. The rule was fixed before the matches were run.
+- **It finds the known ones.** Of 12 Suns that studies already tie to eruptions, 10 match an eruption of 5 Tg of sulfur or more, against 1.0 by chance. (1256 matches Samalas by accident: its smoke came from Medina.) Some of these eruptions were dated with the help of the same texts.
+- **It finds nothing in the rest.** Of 36 others, 5 match at 1 Tg (10.9 by chance) and 2 match at 5 Tg (3.4 by chance): 306, near an eruption of 304, and 682. At most 8% of them can follow a large eruption (95% limit). The five that lasted a week or more match none.
+- **Blue Suns.** Near 1095 the ice has only 0.2 Tg, in the far south. Near 1270 it has 3.2 Tg about 1269, but in Antarctica alone. Near 1465 it has 0.6 Tg about 1463; the great eruption is dated to about 1458.
+- **Could be wrong.** Setting the known cases aside lowers the count for the rest; all 48 together give 15 matches at 1 Tg against 14.1 by chance. The ice dates are good to one to three years. A small eruption nearby can cloud the Sun and leave little in polar ice. The list covers only the texts that we searched.
+- **The other way round.** Of 54 eruptions of 5 Tg or more in the tropics or the north, only 11 have a dim Sun in the register.
+- **Register and code.** 1095 Apr 11-12, 1270 May 17-20, 1465 Sep 13-15; `research/dim_suns.py`.
+
 ## Tests over many records
 
 | No. | Question | Result | Code |
@@ -2020,7 +2032,7 @@ the first Persian identification is not ours. Iranian journals were not searched
 | 16 | Do possible auroras of 960-10 BCE follow the solar cycle in tree rings? | *Null.* No closer to the peaks than chance. | `research/solar_cycles_bce.py` |
 | 17 | The same for 976-1441 | *Suggestive.* European and Syrian glows fall in stronger cycles (2 of 116 random shifts do as well); East Asian glows show little. | `research/solar_cycles_medieval.py` |
 | 18 | Do the records of 1559-1640 follow the cycles that Petrovay et al. (2026) found? | *Weak* for European glows (67% of years in the active part, 60% by chance, 7 of 80 shifts do as well), and the sources overlap. It was 71% and 4 of 80 before the diaries of Tycho and Fabricius were added. *Null* for sunspots and Korean glows. | `research/solar_cycles_1540_1640.py` |
-| 19 | Did dimmed or blood-red Suns of 180-800 follow eruptions? | *Suggestive.* 6 of 17 fall near a large eruption in the ice record of Sigl et al. (2022), against 2.6 by chance. Two of the six, 536 and 626, were known. | see `research/closed_leads.md` |
+| 19 | Did dimmed or blood-red Suns of 180-800 follow eruptions? | *Weaker than it looked.* 6 of 17 fall near a large eruption in the ice record of Sigl et al. (2022), against 2.6 by chance. Two of the six, 536 and 626, were known. Test 191, with a rule fixed beforehand and later centuries added, finds no excess among the unexplained ones. | see `research/closed_leads.md` |
 | 20 | Do great comets, taken back one orbit, match old records? | *Null* as a whole: 18 of 55, about 11 by chance. The best single case is no. 6. | `research/previous_visits.py` |
 | 21 | When did the planets really gather in the years the texts name? | The Han founder's gathering came in May 205 BCE, not 207; that of 1186 was too near the Sun to see. The Songshu's undated gathering under Duke Huan fits best on 10 January 661 BCE. The figures are ours; we have not searched for earlier studies of these two dates. | `research/planet_gatherings.py` |
 | 25 | Do East Asia and the West record glows on the same nights, 300-1770? | *Null.* 7 of 316 western nights have an East Asian glow within a day, against 4.1 by chance; 12 of 80 shifts do as well. A first run without Tycho's diary looked better (2 of 80), so do not lean on it. | `research/glows_two_continents.py` |
@@ -2074,3 +2086,4 @@ the first Persian identification is not ours. Iranian journals were not searched
 | 188 | How did T Coronae Borealis fade after 1866? | *A long tail, known from Schaefer (2023).* Schönfeld's 473 step comparisons at Mannheim, put on Tycho-2 magnitudes, give V 9.35 in 1867, 9.7 to 9.8 in 1869-1871 and 10.2 from November 1871 to June 1875. The zero point may be off by about 0.2. | `research/tcrb_schonfeld.py` |
 | 189 | Do the tracts on the comets of 1618 mention P Cygni? | *Null.* 16 works in the machine-read text of archive.org: none names the star in the Swan. That text is poor for old German type, and the tract of Mulerius was not among them. | not kept |
 | 190 | Was the star that Pogson reports in M80 in 1863 and 1864 an asteroid? | *Not one of the first 300.* None brighter than magnitude 14 stood within 1.2 degrees on those nights. A second outburst of T Scorpii is not confirmed; Wehlau et al. (1990) already discuss the report. | not kept |
+| 191 | Do dimmed, blue or blood-red Suns follow eruptions dated in polar ice? | *Not the unexplained ones (no. 246).* 5 of 36 fall near an eruption of 1 Tg of sulfur or more, against 10.9 by chance; for 5 Tg, 2 against 3.4. | `research/dim_suns.py` |

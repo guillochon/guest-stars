@@ -189,6 +189,8 @@ Sources for regions with few or no records, from a search on 2026-12-21.
 - **Warner & Warner 1984**, *Maclear & Herschel: Letters & Diaries at the Cape of Good Hope*: Maclear's letter of 28 January 1838 on Eta Carinae.
 - **Beijing Astronomical Observatory 1988**, *Zhongguo gudai tianxiang jilu zongji* (Nanjing): the sections on sunspots and on uncertain records, for the words of
   Strom's stars beside the Sun (finding 244), and the comets of 1539, 1564, 1625, 1644 and 1665.
+- **Stothers & Rampino 1983**, "Historic Volcanism, European Dry Fogs, and Greenland Acid Precipitation, 1500 B.C. to A.D. 1500", Science 222, 411: their list of dim Suns, to compare
+  with ours (finding 246). https://doi.org/10.1126/science.222.4622.411
 - **Hu Guang's collected works**, chapter 9: the memorial on the star of 1408, in full.
 - **Hevelius 1668**, *Cometographia* (Danzig): the observer's own words on the comets of 1647, 1652 and 1661.
 - **Celoria 1921**, *Sulle osservazioni di comete fatte da Paolo dal Pozzo Toscanelli* (Milan): the drawings of the comets of 1433, 1449, 1456, June 1457 and 1472.

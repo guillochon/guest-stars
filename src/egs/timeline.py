@@ -4132,6 +4132,7 @@ CITATIONS += [  # light curves of the supernovae, 2026-12-23
     (r"Cadonau & Leibundgut 1990", "https://ui.adsabs.harvard.edu/abs/1990A%26AS...82..145C/abstract"),
 ]
 CITATIONS[:0] = [  # sources beyond the standard catalogs, 2026-12-24
+    (r"Sigl & Toohey 2024\b.*", "https://doi.org/10.1594/PANGAEA.971971"),
     (r"Strom 2002\b.*", "https://doi.org/10.1051/0004-6361:20020496"),
     (r"Stephenson & Willis 2008\b.*", "https://doi.org/10.1111/j.1468-4004.2008.49334.x"),
     (r"Chen & Lü 2022\b.*", "https://doi.org/10.1177/00218286211070275"),
