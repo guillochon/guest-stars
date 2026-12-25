@@ -41,12 +41,8 @@ If a site shows a login that you do not have, skip the item. A finished item com
     The page with Takasuke's diary (孝亮宿禰日次記) for 八月二日 is in part 12, in the section on the sky at the end of the year. Did Takasuke see the comet, where, and for how long?
 14. **Müller & Hartwig, *Geschichte und Literatur des Lichtwechsels der veränderlichen Sterne* 1 (Leipzig 1918)**, p. 444 and the next page (10 minutes): search the title at
     https://catalog.hathitrust.org/ or https://books.google.com/. Which book stands behind each old estimate of P Cygni between 1607 and 1626?
-15. **Meskens 2020**, "Astronomy and the Archduke: Unpublished Letters on SN1604 by Brengger, Coignet, and Kepler", Journal for the History of Astronomy (2 minutes with a
-    library login): https://doi.org/10.1177/0021828620943990. Any date, brightness or color of the supernova of 1604 that is not in Kepler's book, and what it says of P Cygni.
-    With the same login: **Zsoldos 2010** (https://doi.org/10.1177/002182861004100105) and **Zsoldos 2020** (https://doi.org/10.1177/0021828620912872). Do they already quote Liceti,
-    Chiaramonti, Froidmont or Mulerius on P Cygni?
-16. **Mulerius, *Hemelsche Trompet Morgenwecker* (Groningen 1618)** (10 minutes; it may not be there): https://www.delpher.nl/nl/boeken, search `Morgenwecker`. The title page and the pages with `Swaneborst`.
-17. **Pogson 1908**, Memoirs of the Royal Astronomical Society 58, introduction and Appendix I from p. xxi (10 minutes, low priority): HathiTrust or Google Books. Pogson's observations of the cluster M80 after May 1860.
+15. **Mulerius, *Hemelsche Trompet Morgenwecker* (Groningen 1618)** (10 minutes; it may not be there): https://www.delpher.nl/nl/boeken, search `Morgenwecker`. The title page and the pages with `Swaneborst`.
+16. **Pogson 1908**, Memoirs of the Royal Astronomical Society 58, introduction and Appendix I from p. xxi (10 minutes, low priority): HathiTrust or Google Books. Pogson's observations of the cluster M80 after May 1860.
 
 ## Free in a normal browser (our scripts were stopped by bot checks)
 
@@ -58,13 +54,8 @@ If a site shows a login that you do not have, skip the item. A finished item com
 - **Meteoritical Bulletin Database** write-ups: days and circumstances of 14 Japanese falls that rest on a fan-made list
   (inseki-japan.blogspot.com). Years and masses agree with the Society's own table.
   https://www.lpi.usra.edu/meteor/metbull.php
-- **Failler 1980** and **Failler 1981**, "Chronologie et composition dans l'Histoire de Georges Pachymère", *Revue des études byzantines*
-  38 and 39, free on Persée: for the comets of his history. https://www.persee.fr/doc/rebyz_0766-5598_1981_num_39_1_2121
-- **van der Sluijs & Hayakawa 2023**, "A candidate auroral report in the Bamboo Annals", Adv. Space Res.: read only in abstract; the
-  free manuscript page is gone (2026-12-25), so it needs a login. https://doi.org/10.1016/j.asr.2022.01.010
-- **Strom 2002**, "Daytime observations of sungrazing comets in Chinese annals", Astronomy & Astrophysics 387, L17: about a dozen Kreutz
-  comets seen beside the Sun from 15 CE on, nearly half of them in the 17th century. Read only in abstract.
-  https://www.aanda.org/articles/aa/pdf/2002/20/aaeb073.pdf
+- **Failler 1980**, "Chronologie et composition dans l'Histoire de Georges Pachymère", *Revue des études byzantines* 38, free on Persée, and
+  the later parts on Books VII-XIII: for the star of 1283 and the comet of 1301. The part of 1981 stops in 1282.
 
 ## No open copy found
 
@@ -80,8 +71,6 @@ If a site shows a login that you do not have, skip the item. A finished item com
   https://doi.org/10.1144/gsl.sp.2007.273.01.17 (the author's university also has a record: https://arpi.unipi.it/handle/11568/114186)
 - **Bekli, Chadou & Aïssani 2019**, "Théorie des comètes et observations inédites en Occident musulman", Arabic Sciences and
   Philosophy: unpublished comet observations from the Maghreb. https://doi.org/10.1017/s0957423918000103
-- **Yong-Ki et al. 2019**, "Comet 27P/Crommelin observed in ancient Korea", Journal for the History of Astronomy 50, 447-455: a
-  periodic comet whose early returns we do not draw. https://doi.org/10.1177/0021828619877965
 - **Köhler 2002**, "Meteors and comets in ancient Mexico", Geological Society of America Special Paper 356: Aztec records.
   https://doi.org/10.1130/0-8137-2356-6.1
 - **Ramsey 2006**, "A descriptive catalogue of Greco-Roman comets from 500 B.C. to A.D. 400", Syllecta Classica 17:
@@ -91,8 +80,6 @@ If a site shows a login that you do not have, skip the item. A finished item com
 - **Shylaja 2026**, "Astrolabes as records of previous eruptions of the recurrent nova T Coronae Borealis", JApA 47,
   39: only the abstract is read. Star dials that may show T CrB in eruption about 1450, about 1570 and after 1650;
   which astrolabes, and how far the pointers are from Alphecca. https://doi.org/10.1007/s12036-026-10162-3
-- **Silverman 2005**, "The earliest recorded aurora in North America since European colonization", JASTP 67, 749: we read its sources
-  of 1611, 1662, 1719 and 1735-36, but it has more reports of 1719; read only in abstract. https://doi.org/10.1016/j.jastp.2005.01.002
 - **Yershova 2001**, "Comets and meteors in the beliefs of ancient mayas", Astronomical and Astrophysical Transactions 20, 1017.
   https://doi.org/10.1080/10556790108221607
 - **McMurry et al. 2007**, "Fire scars reveal source of New England's 1780 Dark Day", International Journal of Wildland Fire 16, 266:
@@ -102,15 +89,10 @@ If a site shows a login that you do not have, skip the item. A finished item com
 - **Grekyan**, "Evidence of celestial phenomena in Urartian cuneiform texts?", Aramazd 13(1): a possible comet, which would be
   the first record from Urartu; read only in abstract.
   https://archaeopresspublishing.com/ojs/index.php/aramazd/article/view/952
-- **Cui et al. 2025**, Icarus 429, 116382: the case for 322P/SOHO as the comet of 254; read only in abstract.
-  https://doi.org/10.1016/j.icarus.2024.116382
 - **Shiba 2024**, "Geminid meteors in ancient Chinese records", WGN 52, 42-45: Geminids from the 11th to the 15th century; read
   only in abstract. https://ui.adsabs.harvard.edu/abs/2024JIMO...52...42S
 - **Stephenson et al. 2023**, "Investigation of Shang Dynasty Oracle Bones and Eclipses": read only in abstract.
   https://doi.org/10.1007/978-3-031-29493-8_22
-- **Steele & Ganguli 2022**, "Babylonian records of transient astronomical phenomena", Astronomische Nachrichten 343, e20220031: a
-  catalog of the halos, meteors and comets in the diaries, to check against our reading of the tablets on Oracc.
-  https://doi.org/10.1002/asna.20220031
 - **Winkler 2013**, Revue d'Égyptologie 64: the star of the Gebel Barkal stela. https://doi.org/10.2143/RE.64.0.3011336
 
 ## Books (library, interlibrary loan or purchase)
@@ -173,8 +155,6 @@ If a site shows a login that you do not have, skip the item. A finished item com
 
 ## Needed to test our own findings (2026-12-21)
 
-- **Stephenson & Willis 2008**, "Vapours like fire light" are Korean aurorae, *Astronomy & Geophysics* 49, 3.34 (doi 10.1111/j.1468-4004.2008.49334.x): the
-  published case against finding 72.
 - **van Dieten 1975** (ed.), *Nicetae Choniatae Historia*, and **Magoulias 1984**, the English translation: only their notes on the omens at the revolt of Branas (finding 75).
 
 ## Regions still thin: India, Oceania, Africa, the Caucasus, Southeast Asia, the Maya
@@ -206,9 +186,9 @@ Sources for regions with few or no records, from a search on 2026-12-21.
 - **Zinner 1926**, the list of new stars that took up Richer's star of 1673 (finding 191).
 - **Lodovico delle Colombe 1606**, *Discorso* on the star of 1604: open at https://archive.org/details/bub_gb_J2NvkYpRHbAC, not read; it may hold a report from Florence.
 - **Xi Wei shu** (Xie Qikun, 18th century), chapter 5: whether its guest star of 541 is the record of 537 (finding 194).
-- **Harrington 2026**, Journal for the History of Astronomy 57, 43: the full paper on the two stars of 1850-51 in the Triangulum Galaxy, to compare with our match of Stoney's measures (finding 214). https://doi.org/10.1177/00218286251388662
-- **Chen & Lü 2022** on comets in Qing China: whether they use the positions printed in the Shenbao (finding 221). https://doi.org/10.1177/00218286211070275
 - **Warner & Warner 1984**, *Maclear & Herschel: Letters & Diaries at the Cape of Good Hope*: Maclear's letter of 28 January 1838 on Eta Carinae.
+- **Beijing Astronomical Observatory 1988**, *Zhongguo gudai tianxiang jilu zongji* (Nanjing): the sections on sunspots and on uncertain records, for the words of
+  Strom's stars beside the Sun (finding 244), and the comets of 1539, 1564, 1625, 1644 and 1665.
 - **Hu Guang's collected works**, chapter 9: the memorial on the star of 1408, in full.
 - **Hevelius 1668**, *Cometographia* (Danzig): the observer's own words on the comets of 1647, 1652 and 1661.
 - **Celoria 1921**, *Sulle osservazioni di comete fatte da Paolo dal Pozzo Toscanelli* (Milan): the drawings of the comets of 1433, 1449, 1456, June 1457 and 1472.

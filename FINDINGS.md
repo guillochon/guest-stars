@@ -180,7 +180,7 @@ Vanden Broecke 2006) not read.*
 - **Evidence.** Saturn was at magnitude 0.5 and below the horizon at noon all through April. Venus was at -4.6, 38° to 44° east of the Sun and more than 50° high at noon. At
   Prague the Moon came within 0.3° of Venus on the evening of 2 April; by 5 April, the day in the text, it was 41° away.
 - **Also.** Pingré has the Prague star under 1285 and doubted it, because the Moon was new then. The year is 1283.
-- **Could be wrong.** Failler's edition and chronology of Pachymeres are unread; they may discuss the star.
+- **Could be wrong.** Failler's chronology for 1264-1282 (1981) stops before the star; the edition and the later chronology are unread and may discuss it.
 - **Register and code.** 1283 Apr 2; 1283 Apr; 1285 Apr 5; `research/ephemeris.py`.
 
 ### 57. The star that Caesarius of Heisterbach's Jews took for a sign of the Messiah was probably Halley's comet in 1222
@@ -847,8 +847,8 @@ We know of no English version of these, but have not searched for one, except wh
 - **Register and code.** 1533, 1534, 1535 and 1539 Apr-May; `research/day_stars.py`.
 
 ### 72. Most of Korea's "vapors like fire" were not aurorae; the glow of spring fires fits better
-*That most do not follow the Sun: strong. That fires explain many of them: likely. Checked 2026-12-21. We found no paper that proposes fires (SciX full text; Wang 2021, He 2021 and Yan 2023 read).*
-- **Why it matters.** Stephenson & Willis (2008) read these records of the Joseon court as aurorae. Wang et al. (2021) list 2,013. He et al. (2021, PNAS) take those in the south for "equatorial aurorae" over a weak
+*That most do not follow the Sun: strong. That fires explain many of them: likely. Checked 2026-12-21. We found no paper that proposes fires; Stephenson & Willis (2008) name them and reject them in a sentence or two (SciX full text; Wang 2021, He 2021, Yan 2023 and Stephenson & Willis 2008 read).*
+- **Why it matters.** Stephenson & Willis (2008) read these records of the Joseon court as aurorae. They studied 97 records of 1625-1628. Wang et al. (2021) list 2,013. He et al. (2021, PNAS) take those in the south for "equatorial aurorae" over a weak
   spot in the Earth's magnetic field, and follow that spot with them; Yan et al. (2023) find in them an 8-year solar cycle during the Maunder Minimum.
 - **They ignore the sunspots.** From 1700 to 1810, when sunspot numbers are known for every year, the yearly count of vapors does not follow them (373 nights, rank correlation -0.03; -0.04 for the south side alone;
   nothing at lags up to 5 years). Had half of the nights been aurorae in step with the spots, a match this poor would come up in fewer than 1 of 100 simulations. Yan et al. rest the link on two peaks, 1625 and 1639.
@@ -865,8 +865,11 @@ We know of no English version of these, but have not searched for one, except wh
   three days, 0.005 over five), but we chose that comparison after seeing the rest.
 - **They fade through the night.** On moonless nights of February-May (254 in Wang's list), 63% have a vapor in the first of the five night watches, 50, 38, 34 and 34% in the next. Meteors in the same diary do the
   opposite (29% in the first watch, 48% in the last). Fires lit by day die down like this; aurorae should be commonest near midnight.
+- **The published case for aurorae.** Stephenson & Willis (2008) argue from the skill of the observers, the spring maximum, the scarcity near full moon and the sunspot maximum of about 1626. The
+  first shows only that the glows were seen. They put the missing autumn maximum down to cloud, but the same court reported more meteors in autumn than in spring. Their own table agrees with ours: 55
+  mentions at dusk or in the first watch against 6 in the fifth, and 77 on the south side against 40 on the north.
 - **A king who took them for fires.** In the 2nd month of 1668 the king said that fire light had been seen from the palace on five or six of the last six or seven days, so many houses must be burning.
-- **Could be wrong.** The vapors peak in March-April, the forest fires in April-May, and Kim's months may be lunar; burning of fields in early spring could fill the gap, but we have not tested it. In the crown prince's
+- **Could be wrong.** In 1625-1628, 28 of 90 nights fall in December and January, before the season of the recorded forest fires. The vapors peak in March-April, the forest fires in April-May, and Kim's months may be lunar; burning of fields in early spring could fill the gap, but we have not tested it. In the crown prince's
   diary of 1649-1659 (Bahk et al. 2022) the vapors are 139 and 20, but their months match halos of the Moon (+0.75) better than fires (+0.49, p = 0.11), so clear or hazy spring nights may play a part. The sunspot test
   assumes that such aurorae rise and fall with the spots. The scarcity near full moon, known since 2008, fits any faint glow. Some of the nights, above all in the north, may still be aurorae, and the red vapors of Goryeo before
   1392 (95 and 47) look different.
@@ -1720,10 +1723,10 @@ the first Persian identification is not ours. Iranian journals were not searched
 
 ### 214. A star measured on 23 December 1851 is Variable B in the Triangulum Galaxy
 
-*Strong for Variable B, likely for Variable 83. Added 2026-12-24. We have read only the abstract of Harrington (2026), who identified both stars on the drawing.*
+*Known: Harrington (2026) makes both matches from the same table, with the same date. Added 2026-12-24, marked known 2026-12-25 after we read the full paper.*
 
-- **Evidence.** Bindon Stoney's table (Phil. Trans. 151, 1861, p. 711) gives the angle and distance of the stars on the plan. With one fitted place, scale and rotation, 19 of 21 lie within 15 arcseconds of a star in Gaia DR3 brighter than magnitude 17.5. If the plan is turned to other angles, 9 to 11 do.
-- **Result.** The star φ lies 6 arcseconds from Variable B and the star α′ 18 arcseconds from Variable 83. Both were measured on 23 December 1851, which dates the sighting to the day.
+- **What our check adds.** Harrington compares Stoney's angles and distances star by star with modern ones, in table 1. We fitted the whole plan at once: with one place, scale and rotation, 19 of 21 stars lie within 15 arcseconds of a star in Gaia DR3 brighter than magnitude 17.5. If the plan is turned to other angles, 9 to 11 do.
+- **Result.** The star φ lies 6 arcseconds from Variable B and the star α′ 18 arcseconds from Variable 83.
 - **Could be wrong.** The error of 18 arcseconds is larger than for all of the brighter stars on the plan. Code: `research/m33_1851.py`.
 
 ### 215. The Harvard star of 1873 (NSV 837) may never have existed
@@ -1768,7 +1771,7 @@ the first Persian identification is not ours. Iranian journals were not searched
 
 ### 221. Newspaper readers at Shanghai measured the comets of 1881 and 1882 to about half a degree
 
-*Strong. Added 2026-12-24. Check Chen and Lü (2022, doi:10.1177/00218286211070275) before calling it new.*
+*Strong. Added 2026-12-24. Chen and Lü (2022, doi:10.1177/00218286211070275) discuss three of the letters of 1881 for what they say about astrology, but neither print nor test the measurements.*
 
 - **Evidence.** The Shenbao printed 26 distances from bright stars and the Moon, by Wei Jianren and Dong Zishan. Against the orbits of JPL Horizons the largest error is 1.3 degrees in 1881 and 1.8 degrees in 1882, and 24 of 26 are within one degree. Code: `research/shenbao_comets.py`.
 
@@ -1977,7 +1980,7 @@ the first Persian identification is not ours. Iranian journals were not searched
 - **When it vanished.** Schickard at Tübingen lost it in the winter of 1622-23, and Chiaramonti at Cesena could not find it in 1623, even with a telescope. Froidmont at Louvain wrote in about 1626 that it could still be seen. A star near the limit of the eye would give such a split.
 - **Known before.** Riccioli (1651) already set Liceti, Chiaramonti, Gloriosi and Argoli side by side. Froidmont is not in Riccioli's passage nor in the table of 2001.
 - **Evidence.** All passages were read on page images; Mulerius is quoted by Reitsma in *Album der Natuur* 1858, p. 183.
-- **Could be wrong.** Mulerius gives no magnitude. Froidmont mentions the star in passing, and "26 years" may be a sum. Chiaramonti wanted the star gone. Three papers that name P Cygni and some of these writers are unread (Zsoldos 2010 and 2020, Meskens 2020), and so is Müller & Hartwig.
+- **Could be wrong.** Mulerius gives no magnitude. Froidmont mentions the star in passing, and "26 years" may be a sum. Chiaramonti wanted the star gone. Zsoldos (2010, 2020) and Meskens (2020) name P Cygni but quote none of these four on it. Müller & Hartwig is unread.
 - **Register.** 1600 Aug 18, 1655.
 
 ### 243. The Japanese comet of 17 February 1029 is not the comet of 1033
@@ -1989,6 +1992,25 @@ the first Persian identification is not ours. Iranian journals were not searched
 - **Could be wrong.** All the texts are later lists. The two entries are alike in month, day (2/2 and 2/3) and length. The day name xinyou fits 17 February 1029, but only the *Dainihonshi* gives it, and its editors may have computed it (see test 187).
 - **Possible second witness.** A comet reported at Mosul in AH 420 (January 1029 to January 1030).
 - **Register.** 1029 Feb 17 (new), 1033 Mar 5.
+
+### 244. Strom's daytime comets beside the Sun in Chinese annals are more likely Venus
+
+*Likely for five of them. Added 2026-12-25. 23 papers in SciX cite Strom (2002). Five of them mention Venus. Strom (2008) does not mean this; the review of Jones et al. (2018) and the other three are not checked.*
+
+- **Claim.** Strom (2002) takes about a dozen stars "in the Sun" or "at the Sun's side", from 15 CE to 1865, for Kreutz comets. Strom sets Venus aside because it was never within 25 degrees of the Sun on those days. That is where it is easiest to see by day.
+- **Evidence.** Six records have an exact day. On five of them (1625, 1630, 1665, 1839, 1865) Venus passes the test of finding 53: at least 25 degrees from the Sun and at -4.15 or brighter. That holds on 31% of days, so five or more of six is a 1.3% chance. It also holds through the whole month of 1564.
+- **The words.** *Ri zhong* can mean "in the Sun" or "at midday". The gazetteer that we read for 1630 has a star at midday.
+- **Could be wrong.** The numbers are small. We have not seen the Chinese text of the other records. "At the Sun's side" is odd for 44 degrees, and 1647 fails the test at -4.0.
+- **Register and code.** 1539, 1564, 1625, 1630, 1647, 1665, 1839, 1865; `research/strom_venus.py`.
+
+### 245. The noon star at the birth of Charles II, claimed as the supernova of Cassiopeia A, was Venus
+
+*Strong. The answer is old: the astrologer Lilly gave it, and Christie (1883) agreed. The poems of 1630 as evidence against the supernova are not in the papers we found in SciX. Added 2026-12-25.*
+
+- **Evidence.** *Britanniae natalis*, printed at Oxford in 1630, has several poems on the star, and two give its name: "Emicuit medio Lucifer ille die" (R. Robinson) and "En Venus ipsa tibi toto famulatur olympo ... ecce diei emicuit medio" (H. Pelham), read on the page images. Venus was at -4.71, 39 degrees west of the Sun, and 50 degrees high near its highest point at about ten.
+- **Why it matters.** Lunn and Rakoczy (2011, 2012) take the star for the supernova of Cassiopeia A. Soria et al. (2013) reject that from the motion of the remnant, but leave a comet open and do not mention Venus.
+- **Could be wrong.** Venus is also a goddess of births, and other poems speak of a "new star". Lunn and Rakoczy quote a poem that names Cassiopeia, which we have not found.
+- **Register and code.** 1630 Jun 8 (new); `research/strom_venus.py`.
 
 ## Tests over many records
 

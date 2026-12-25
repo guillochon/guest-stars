@@ -449,6 +449,12 @@
    "According to Capra": "rome",
    "At first it seemed brighter": "rome",
    "On 27 March 1605": "rome",
+   "In another letter, which Meskens": "rome",
+   "In his first letter about": "rome",
+   "Ad Meskens, who found": "rome",
+   "Kepler adds that no star": "rome",
+   "An unsigned treatise": "rome",
+   "No other witness is so early": "rome",
    "By our calculation it then stood only": "korea",
    "The last Korean sighting": "korea"
   }
@@ -853,5 +859,12 @@
    "Hind thought it no brighter": "rome",
    "On 24 June 1872 Julius": "rome"
   }
+ },
+ {
+  "year": 1851,
+  "when": "Dec 23",
+  "title": "Two giant stars flare in the Triangulum Galaxy",
+  "summary": "On 23 December 1851 an observer at Birr Castle in Ireland measured two stars in a nearby galaxy that were flaring up at the time. They are the first stars of their kind known to have been seen beyond the Milky Way.",
+  "move": {}
  }
 ]

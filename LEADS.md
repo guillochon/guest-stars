@@ -48,7 +48,8 @@ get goes to `research/sources_wanted.md`. None of what follows is confirmed.
 - **210 BCE, the last year of Qin Shihuang (finding 5):** the full argument is in `research/closed_leads.md`. Still to do: look in Pankenier, Xu & Jiang (2008) and the Beijing
   Observatory compilation of 1988, compare the passage with a better edition of the *Kaiyuan zhanjing*, and convert the Qin date with a table of the calendar.
 - **185 and 182 BCE, a star seen by day (Hanshu 3):** probably Venus. Xu, Pankenier & Jiang (2000) are not checked.
-- Strom (2002, A&A 387, L17) finds about a dozen Kreutz comets seen by day in Chinese records from 15 CE on. Only the abstract is read.
+- **Night comets of 1539 (Sep-Oct), 1564 (Sep-Oct), 1625 (Jul), 1644 (Apr) and 1665 (Aug)** are in the Beijing compilation of 1988 (Strom 2002, table 1), but not in
+  the register. The comet of August 1665 has two records, which say that it was gone after "over 60 days" and "2 months".
 - H773 (1382): Hasegawa's Aug 19 against the Korean record's Sep 19.
 - **1056 comet at Zhen** is not in Goryeosa 47 or 48; it may be a copy of the 1075 comet at Zhen.
 - **1389 comet:** Hasegawa's table has Ophiuchus, his note the Niu mansion.
@@ -122,7 +123,6 @@ get goes to `research/sources_wanted.md`. None of what follows is confirmed.
 - **706 shower:** the detail dates it to Seleucid 1019 (708 CE); Cook 1999 no. 4
   has AH 87, 16 July 706, so the two still disagree.
 - **193 CE:** Dio's three stars around the sun are dated March in one row and April-May in another.
-- **254 CE white vapor near Nandou** appears twice, as a comet and as an aurora.
 - **899:** Dall'Olmo cites the Annales Xantenses, which end in 873.
 - **1105 (was 1107-1108):** Goryeosa "12th year" of Sukjong is impossible; the cyclic days fit 1105. Check a
   second edition.

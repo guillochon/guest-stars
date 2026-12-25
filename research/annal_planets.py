@@ -57,3 +57,5 @@ if __name__ == "__main__":
     sky("Paris, star at noon", 1569, 6, 15, 13, 2.35, 48.85)
     sky("Paris, new star after Easter", 1606, 3, 28, 19.5, 2.35, 48.85)
     sky("Moscow, star at noon", 1604, 6, 20, 12, 37.6, 55.75)
+    for m, d in ((11, 12), (11, 30), (12, 10)):
+        sky("Goa, star like Venus", 1618, m, d, 5.5, 73.9, 15.5, ("Mercury", "Venus", "Mars", "Jupiter", "Saturn"))

@@ -3058,8 +3058,8 @@
     "gap": 71
   },
   {
-    "year": 1850,
-    "when": "",
+    "year": 1851,
+    "when": "Dec 23",
     "title": "Two giant stars flare in the Triangulum Galaxy",
     "rank": 1,
     "at": "Birr Castle, Ireland",
@@ -3105,8 +3105,8 @@
     "note": "Each line gives the angle and the distance, in minutes and seconds of arc, from the star α to another star in the galaxy M33. South is at the top of the sketch. By our calculation the star φ stands about 6 seconds of arc from Variable B, and the star α′ about 18 seconds from Variable 83."
   },
   {
-    "year": 1850,
-    "when": "",
+    "year": 1851,
+    "when": "Dec 23",
     "title": "Two giant stars flare in the Triangulum Galaxy",
     "rank": 2,
     "at": "Birr Castle, Ireland",
@@ -9625,5 +9625,25 @@
     "text": "astra verò quæ novitia, & attonso capite sine comâ effulgent, vitaliora sunt. nam Cassiopæanum anni 1572. solidum annum & trientem, ==alterum in pectore Cygni annos iam 26. eduravit, apparetque non valdè festinare ad interitum==.",
     "en": "But the stars that are new, and shine with a shorn head and no hair, live longer. For that of Cassiopeia in 1572 lasted a full year and a third; ==the other, in the breast of the Swan, has now lasted 26 years, and does not seem to be in much hurry to die==.",
     "note": "On page 90 the writer says of this star: “we still behold it”."
+  },
+  {
+    "year": 1600,
+    "when": "Aug 18",
+    "title": "P Cygni, Blaeu's new star",
+    "rank": 1.5,
+    "at": "Antwerp",
+    "gap": 0,
+    "who": "Michiel Coignet",
+    "work": "Letters to Blasius Hutterus, 20 and 29 December 1604",
+    "short": "Michiel Coignet, Antwerp, 1604",
+    "lang": "la",
+    "how": "An eyewitness, mathematician to Archduke Albert, who had asked about the star. A drawing of the Swan came with the second letter.",
+    "text": "Stella noua in collo cygni, que ao 1600 incipiebat fulgere ==dūm disparuit== … et sub Trianguli base, est stella noua, litera, e denotata, ==quam hoc mense inuenies, cum prędicto Cygni asterismo/ post solis occasum, nempe circa horam sextam, in occidentali parte coeli==",
+    "en": "The new star in the neck of the Swan, which began to shine in the year 1600, ==has not yet disappeared== … and under the base of the triangle is the new star, marked with the letter e, ==which you will find this month, with that constellation of the Swan, after sunset, at about the sixth hour, in the western part of the sky==.",
+    "print": "Transcribed by Ad Meskens in the Journal for the History of Astronomy 51 (2020), p. 364-365.",
+    "held": "A photograph of the letter is printed in the article at the link below, but it belongs to the State Archives of Belgium, so we do not show it. The letter lies in Brussels (Duitse Staatssecretarie 323). A reader's own photograph of it would probably be free to show.",
+    "note": "In the first letter the word before “dūm” is a correction, which Meskens marks as “no”. We read “nondum”, not yet.",
+    "url": "https://doi.org/10.1177/0021828620943990",
+    "whole": "See the article"
   }
 ]

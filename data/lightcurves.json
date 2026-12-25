@@ -97,6 +97,7 @@
 {"year": 1600, "when": "Aug 18", "title": "P Cygni, Blaeu's new star", "note": "The star stayed at the third magnitude for six years or more and then faded slowly. Observers disagree about when the naked eye lost it: Schickard and Chiaramonti could not see it in 1623, but Froidmont wrote in about 1626 that it could still be seen.", "points": [
   {"date": "1600-08-18", "who": "Willem Blaeu", "culture": "Europe", "source": "de Groot 1969", "mag": 3, "at": "Amsterdam"},
   {"date": "1601-11-15", "who": "Johannes Kepler", "culture": "Europe", "source": "Kepler, Opera omnia 2, ed. Frisch 1859", "label": "November 1601"},
+  {"date": "1604-12-20", "who": "Michiel Coignet, who says that it has not yet disappeared", "culture": "Europe", "source": "Meskens 2020", "at": "Antwerp"},
   {"date": "1607-09-01", "who": "Johann Georg Brengger, who found it unchanged after six years", "culture": "Europe", "source": "Kepler, Opera omnia 2, ed. Frisch 1859", "mag": 3, "at": "Kaufbeuren"},
   {"date": "1622-12-21", "who": "Wilhelm Schickard, out of sight for the naked eye", "culture": "Europe", "source": "Kepler, Opera omnia 2, ed. Frisch 1859", "mag": 6, "at": "Tübingen", "label": "winter of 1622-23", "limit": "fainter"},
   {"date": "1618-12-18", "who": "Nicolaus Mulerius, who found it had grown less", "culture": "Europe", "source": "Mulerius 1618, in Reitsma 1858, p. 183", "at": "Groningen", "label": "December 1618"},
@@ -111,6 +112,7 @@
   {"date": "1604-10-09", "who": "Ilario Altobelli", "culture": "Europe", "source": "Baade 1943", "at": "Verona"},
   {"date": "1604-10-10", "who": "Baldassarre Capra and Simon Marius", "culture": "Europe", "source": "Baade 1943", "mag": 0.9, "err": 0.25, "at": "Padua"},
   {"date": "1604-10-10", "who": "Jalal, astrologer to Shah Abbas", "culture": "Persia", "source": "Jalal Munajjim Yazdi, Tarikh-i Abbasi, p. 269", "at": "Kars"},
+  {"date": "1604-10-10", "who": "Michiel Coignet", "culture": "Europe", "source": "Meskens 2020", "at": "Antwerp", "label": "about 10 October 1604"},
   {"date": "1604-10-10", "who": "The Ming court astronomers", "culture": "China", "at": "China", "until": "1605-10-07"},
   {"date": "1604-10-10", "who": "A physician", "culture": "Europe", "source": "Baade 1943", "mag": 0.1, "err": 0.25, "at": "Cosenza"},
   {"date": "1604-10-11", "who": "A physician", "culture": "Europe", "source": "Baade 1943", "mag": -0.7, "err": 0.25, "at": "Cosenza"},

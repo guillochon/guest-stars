@@ -547,7 +547,7 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1844,Dec,Eta Carinae at its brightest again,Europe,"Poona (Pune), India",18.52,73.86,named,"Nov 18, 1845",William Jacob
 1844,Dec,Eta Carinae at its brightest again,Europe,Madras,13.07,80.25,named,"Dec 28, 1853",Eyre Powell
 1887,,The Lesser Eruption of Eta Carinae,Americas,"Arequipa, Peru",-16.4,-71.54,named,"Apr 2, 1890",Solon Bailey
-1850,,Two giant stars flare in the Triangulum Galaxy,Europe,"Birr Castle, Ireland",53.1,-7.91,named,"Dec 23, 1851",Bindon Stoney; R. J. Mitchell in 1857
+1851,Dec 23,Two giant stars flare in the Triangulum Galaxy,Europe,"Birr Castle, Ireland",53.1,-7.91,named,"Dec 23, 1851",Bindon Stoney; R. J. Mitchell in 1857
 1898,Mar 8,"V1059 Sagittarii, a nova found on Harvard plates",Europe,Bamberg,49.88,10.89,named,"Mar 14, 1899",Ernst Hartwig
 1898,Mar 8,"V1059 Sagittarii, a nova found on Harvard plates",Americas,"Cambridge, Massachusetts",42.38,-71.13,named,"Mar 13, 1899",O. C. Wendell
 1898,Mar 8,"V1059 Sagittarii, a nova found on Harvard plates",Americas,"Lick Observatory, California",37.34,-121.64,named,"Apr 5, 1899",W. W. Campbell
@@ -641,3 +641,7 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1600,Aug 18,"P Cygni, Blaeu's new star",Europe,Padua,45.41,11.88,inferred,1621,Fortunio Liceti
 1600,Aug 18,"P Cygni, Blaeu's new star",Europe,Cesena,44.14,12.24,inferred,1623,Scipione Chiaramonti
 1600,Aug 18,"P Cygni, Blaeu's new star",Europe,Louvain,50.88,4.7,inferred,about 1626,Libert Froidmont
+1604,Oct 10,Supernova of 1604,,Antwerp,51.22,4.4,named,about Oct 10,"Michiel Coignet, court mathematician"
+1600,Aug 18,"P Cygni, Blaeu's new star",Europe,Antwerp,51.22,4.4,named,Dec 1604,Michiel Coignet
+1882,Dec 21,A bright star close to the Sun at Broughty Ferry,Europe,Broughty Ferry,56.47,-2.87,named,Dec 21,people of Broughty Ferry
+1630,Jun 8,A star at noon on the birthday of Charles II,England,London,51.51,-0.13,named,Jun 8,people of London

@@ -353,7 +353,8 @@ Kronk 2025). Doubtful, and not drawn as returns:
   comet was seen, so the link is doubtful. Their back-projection to 104 BCE, to match the comet at Zhaoyao, falls with it.
 - C/1861 J1 in June 1110: the same paper predicts magnitude -1, and no such comet is recorded. The orbit before 1500 is too
   uncertain to use.
-- 322P/SOHO as the comet of 254 (Cui et al. 2025): more than 400 revolutions back.
+- 322P/SOHO as the comet of 254 (Cui et al. 2025, full paper read): more than 400 revolutions back, with a constant force from its gas.
+- 27P/Crommelin in Korean annals from 44 BCE (Yong-Ki et al. 2019): dates only and no orbit, so no better than chance.
 
 **Solar storms.** Tree rings date storms to 664-663 BCE, 774/775 and 992-994. Two older ones, 7176 and 5259 BCE (Brehm et
 al. 2022), are before any text. A possible excursion about 814-813 BCE is unconfirmed.
