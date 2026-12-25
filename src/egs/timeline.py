@@ -285,7 +285,9 @@ html { scroll-padding-top: calc(var(--bar, 0px) + 12px); }
 .ghosticon { width: 19px; height: 19px; color: var(--muted); opacity: .5; }
 .lanes .tracklabel { font-family: var(--body); font-style: italic; font-size: 12px;  letter-spacing: 0; color: var(--muted); }
 .lanes .tracklabel svg.region { width: 18px; height: 18px; }
-#chart .arc.hot { opacity: 1; stroke-width: 2; }
+#chart .arc.hot, #chart .arc.over { opacity: 1; stroke-width: 2; }
+#chart .arclabel.over { opacity: 1; }
+#chart .archit { fill: none; stroke: transparent; stroke-width: 10; pointer-events: stroke; }
 #chart .arclabel { fill: var(--accent); font-family: var(--display); font-style: italic; font-size: 13px; }
 #chart.focus .arc:not(.match), #chart.focus .arclabel:not(.match) { opacity: .08; }
 #chart .pos, .legend .pos { fill: var(--panel); stroke: var(--ink); stroke-width: 1.1; }
@@ -771,8 +773,10 @@ function layOut() {
     const x1 = m1.x, x2 = m2.x, top = Math.min(y1, y2) - 11, dx = x2 - x1;
     const apex = Math.max(30, top - Math.min(60, dx * .22));
     const path = el("path", {class: "arc", "data-t": a.kind === "nova" ? "nova" : "comet", "data-a": ai, d: `M${x1},${y1 - 11} C${x1 + dx * .3},${apex} ${x2 - dx * .3},${apex} ${x2},${y2 - 11}`});
-    const t = el("title"); t.textContent = `${a.label}: ${yr(m1.e.year)} to ${yr(m2.e.year)}`; path.append(t);
-    arcLayer.append(path);
+    const t = el("title"); t.textContent = `${a.label}: ${yr(m1.e.year)} to ${yr(m2.e.year)}`; 
+    // a wide unseen copy of the arc, so that the pointer need not be on the thin line
+    const reach = el("path", {class: "archit", "data-a": ai, "data-t": a.kind === "nova" ? "nova" : "comet", d: path.getAttribute("d")}); reach.append(t);
+    arcLayer.append(path, reach);
     arcLayer.append(el("text", {class: "arclabel", "data-a": ai, "data-t": a.kind === "nova" ? "nova" : "comet", x: (x1 + x2) / 2, y: .25 * (y1 + y2 - 22) / 2 + .75 * apex + 13, "text-anchor": "middle"}, `${m2.e.year - m1.e.year - (m1.e.year < 0 && m2.e.year > 0 ? 1 : 0)} yr`));
   }));
   // loose ties: a dotted line from a computed return to each record within a year of it
@@ -788,6 +792,10 @@ function layOut() {
   } });
 }
 layOut();
+// Pointing at an arc or its interval lights all the arcs of that object, as selecting one of its events does.
+const overArcs = ai => arcLayer.querySelectorAll(".arc, .arclabel").forEach(x => x.classList.toggle("over", x.dataset.a === ai));
+arcLayer.addEventListener("pointerover", ev => overArcs(ev.target.closest("[data-a]")?.dataset.a));
+arcLayer.addEventListener("pointerout", () => overArcs());
 // The icons and the lines that join them exist only near the span in view: the chart is cut into
 // slices CW wide, which drawChart adds and removes as it scrolls. State that a click can change
 // (the selection, the type filter, the trust level) is applied to a slice when it is made.
