@@ -121,17 +121,21 @@ def build(events: list[dict], cite, region) -> int:
                         p.get("mag"), p.get("err", 0), 1 if "limit" in p else 2 if p.get("est") else 0, whos.setdefault(p["who"], len(whos)), src, spot,
                         region(p["culture"]), label])
         last = max(max(p[0], p[1]) for p in out)
+        # A nova followed for years: most points fall in the first weeks, which then get more of the width.
+        steep = last > LONG and 20 * sorted(p[0] for p in out)[len(out) // 2] < last
         y, m, _ = parts(min(p["date"] for p in r["points"]))
         ticks = []
         while (d := day(y, m, 1) - first) <= last:
-            if d >= 0 and (last <= LONG or m == 1):
+            if d >= 0 and (last <= LONG or m == 1 or steep and d < 200):
                 ticks.append([d, m - 1, y])
             y, m = (y, m + 1) if m < 12 else (y + 1, 1)
         if not ticks:  # all within one month: name it at the first point
             y, m, _ = parts(min(p["date"] for p in r["points"]))
             ticks = [[0, m - 1, y]]
-        e["lc"] = {"note": r["note"], "who": list(whos), "src": [[c["text"], c["url"]] for s in sources for c in cite(s)],
+        e["lc"] = {"note": r["note"], "who": list(whos), "src": [[[c["text"], c["url"]] for c in cite(s)] for s in sources],
                    "ticks": ticks, "pts": out}
+        if steep:
+            e["lc"]["steep"] = 1
         if r.get("line"):
             e["lc"]["line"] = guide([(p[0], p[3]) for p in out if p[3] is not None and p[5] != 1],
                                     day(*parts(r["break"])) - first if r.get("break") else -1)

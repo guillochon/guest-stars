@@ -9,6 +9,35 @@ matters, and where to get it.
 The page's "Literature requests" section asks readers for some of these, from `data/requests.csv`: when an entry comes
 out here, take its row out there too (`tests/test_site.py` checks).
 
+## To fetch by hand in a browser, best first
+
+Sites that refuse our scripts, or need a login. Put PDFs, screenshots or pasted text in `papers/`; "nothing found" is a result too.
+If a site shows a login that you do not have, skip the item. A finished item comes out of this list.
+
+1. **Godae illok** 孤臺日錄, a private Korean diary that covers both 1592 and 1604 (10 minutes). Open
+   https://db.itkc.or.kr/inLink?dataId=ITKC_BT_1443A (we built this link; if it fails, search the site for `고대일록`). Search `객성`, `客星`, `혜성`, `요성`.
+   Save each entry with a star and its date. Did anyone outside the court see the stars of 1592, or the supernova of 1604?
+2. **Schaefer 2023**, supplementary table (3 minutes). Open https://doi.org/10.1093/mnras/stad735, then "Supplementary data", and download the file of
+   visual magnitudes of T Coronae Borealis (2,621 lines). It holds Schmidt's, Schönfeld's and Backhouse's estimates of 1866-1879 on the modern scale.
+3. **Shylaja 2026** (2 minutes), PDF: https://doi.org/10.1007/s12036-026-10162-3. Did astrolabes mark earlier eruptions of T Coronae Borealis? Details below.
+4. **Dutch newspapers of spring 1681** (10 minutes): https://www.delpher.nl/nl/kranten. Search `comeet`, `staartster` and `komeet`, 1 March to 30 June 1681.
+   Was a comet seen about 21 April, as at Hoorn and in Vietnam?
+5. **Hartford Courant**, 12 May to 30 June 1866 (10 minutes): https://www.proquest.com/hnphartfordcourant or https://www.newspapers.com/paper/hartford-courant/4465/.
+   Search `Taft` with `star`, `"new star"`, `"Northern Crown"`. Was T Coronae Borealis seen before 12 May?
+6. **Korean Historical Materials** (15 minutes): https://db.history.go.kr/diachronic/level.do?itemId=sa. In this series only (사료총서) search `客星`, `妖星`, `星變`. Save the
+   hits of 1592-1594 and 1604-1605, above all from the diaries Swaemirok 瑣尾錄 and Gyeam illok 溪巖日錄.
+7. **Trove, Eta Carinae 1842-1850** (15 minutes, then stop):
+   https://trove.nla.gov.au/search/category/newspapers?keyword=%22Eta%20Argus%22&dateFrom=1842-01-01&dateTo=1850-12-31. Also try `Argus Canopus Sirius star` and `"Robur Caroli"`.
+   Any comparison of its brightness with another star.
+8. **Struyck 1753**, pp. 65-67 and the title page (8 minutes): https://www.delpher.nl/nl/boeken/results?query=Struyck+staartsterren+Krommenie&coll=boeken. The star of 30 October 1741. Details below.
+9. **Annals of King Jungjong**, 26 January 1529 (10 minutes): https://sillok.history.go.kr/id/kka_12312017_001 (we built this link; otherwise choose 23년, 12월 at
+   https://sillok.history.go.kr/search/inspectionMonthList.do?id=kka). From 23년 12월 13일 to 24년 1월 20일 look for `白氣`, `長庚`, `長星`, `彗`, `星變`.
+10. **Klint's omen book** (20 minutes): https://www.alvin-portal.org/alvin/view.jsf?pid=alvin-record:112185 (link not certain). The whole PDF, or the pages for 1572, 1577 and 1580 with a star or comet.
+11. **Thoren, The Lord of Uraniborg** (5 minutes): https://www.google.com/search?tbm=bks&q=%22Lord+of+Uraniborg%22+Thoren+Skanderborg+%22new+star%22+1578. Search inside for
+    `Skanderborg` and `Mars 1578`. Was the king's star of 1578 already known to be Mars?
+12. **Seonjo sillok**, picture of the old page for 16 November 1604 (1 minute): https://sillok.history.go.kr/id/wna_13709125_001. The Mount Taebaek copy, book 101, chapter 179, leaf 8.
+    The site marks these pictures as free to use with credit; ours shows only the text.
+
 ## Free in a normal browser (our scripts were stopped by bot checks)
 
 - **Fritz 1873**, *Verzeichniss beobachteter Polarlichter*: the old European aurora catalog, in full view on Google Books. Read to 1716

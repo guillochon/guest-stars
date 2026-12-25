@@ -1947,6 +1947,26 @@ the first Persian identification is not ours. Iranian journals were not searched
 - **Could be wrong.** The haze of those evenings is unknown, and the observers may have made some allowance themselves.
 - **Register and code.** 1604 Oct 10; `research/korea_1604.py`.
 
+### 240. The faint ends of Nova Cygni 1876 and Nova Aurigae 1892 agree once their comparison stars have modern magnitudes
+
+*Likely. Added 2026-12-24. We did not search for a modern reduction of these tables.*
+
+- **Claim.** Observers of both novae printed magnitudes that differ by one to two at the same time. The difference is one of scale, not of the star.
+- **Evidence, 1876.** For August and October 1878 Dun Echt printed 10.8 and Athens 12.5. With the modern brightness of their comparison stars the values are 12.4 and 12.6. We found 42 of 45 numbered stars of Dun Echt in Gaia, with a median miss of about 2".
+  The nova then fades from 11.5 (June 1878) to 14.55 (March 1882), and stays between 14.4 and 15.6 in 1885-86.
+- **Evidence, 1892.** On 31 March Burnham (Lick) and Newall (Cambridge) both come to 13.15. On 18 April Burnham gives 15.4 and three other observers at Lick 15.3; Newall did not see it on the 19th, when he saw a star of 15.05. The last sightings, on 26 April, are at 16.0 and 16.3.
+- **Could be wrong.** The nova shone in a few bright lines by then, which adds perhaps 0.3. On 7 April Burnham and the three others differ by 0.5. The Scarborough values of May and July 1886 rest on Lohse's own scale.
+- **Register and code.** 1876 Nov 24, 1892 Feb 1; `research/dunecht_1882.py`, `research/nova_aurigae_1892.py`.
+
+### 241. Two "stars" that went through the Moon, in 1437 and 1744, were Jupiter
+
+*Firm for 1744, likely for 1437. Added 2026-12-24. Not searched for in Japanese literature.*
+
+- **Claim.** The star that the Ryukyu annals send into the Moon on 24 April 1744, and the one that Prince Sadafusa saw go through it near Kyoto on 18 May 1437, were both Jupiter.
+- **Evidence.** A Japanese list copied by Ota Nanpo names Jupiter for the same night of 1744. By our calculation it was hidden at Naha from 22:10 to 23:10. For 1437 the Ming annals have the Moon close to Jupiter that night, and we find it 0.29 degrees from the Moon's center at 20:00, where the Moon's radius is 0.28.
+- **Could be wrong.** In 1437 Jupiter grazed the edge at most, while the diary has it pass through the Moon.
+- **Register and code.** 1744 Apr 24 (was "uncertain"), 1437 May 18 (new); `research/jupiter_moon.py`.
+
 ## Tests over many records
 
 | No. | Question | Result | Code |
@@ -1999,3 +2019,5 @@ the first Persian identification is not ours. Iranian journals were not searched
 | 178 | Was Tuttle's star of tenth magnitude in Eridanus (Harvard, morning of 25 September 1851) an asteroid, a comet or a known variable? | *Null.* None fits, and Gaia has nothing brighter than 13.6 within 3'. One observer on one night. | not kept |
 | 179 | Did Seoul see the comet that Vietnam reported on 18 April 1681? | *Null.* We read every note on the sky from 4 April to 17 May in the diary of the Royal Secretariat. The observers noted cloud bands on 16 and 22 April, but no comet. 18, 19 and 21 April have no note for the night. | not kept |
 | 180 | Is the guest star of the 9th month of 1502 in the Pleiades (Zuiwei lu) a new object? | *Probably not.* The court annals report none that month. The 9th and 11th months both began on a gengwu day, and the known star of 28 November stands beside the second one. The slip does not explain the word for the Pleiades. | not kept |
+| 181 | Did anyone outside Korea see the nova of March 1437? | *Null.* The diary of Prince Sadafusa has an entry with the weather for every day and was read on the page; that of Nakahara no Morosato covers at most five of the 14 days (machine text). The Ming annals and the Toan thu have nothing. On 21 March the director at Peking reported that there were no instruments. The star was low before dawn, so the silence does not count against it. | not kept |
+| 182 | Is there a second record of the guest star of 19 August 722? | *Null.* The Jiu Tangshu has no entry between the 6th and 8th month, and the Samguk sagi none on the sky that year. So few records of the sky survive for these decades that the silence says little. | not kept |

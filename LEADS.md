@@ -668,16 +668,17 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **Bonn stars seen twice and then gone:** BD +45 639 (November and December 1857) and BD +5 4542 (October 1853). Types unknown.
 - **Fireball of the seventh month of 1339 in Japan:** a tale collection (Yoshino shui monogatari) reports a star with five tails that lit the ground like day. It gives no day (`papers/reports/src-korea-japan-4.md`, 11).
 - **Comet of 1018 in the diary Sakeiki:** a broom star at the fourth star of the Northern Dipper, about 10 feet long. Only the scanned text was read (https://dl.ndl.go.jp/pid/1229247/1/48).
-- **Guest star of 19 August 722 (Shoku Nihongi):** five days in Gedao, in Cassiopeia. No planet can stand there. It is still a fair candidate for a fast nova or a comet without a tail.
+- **Guest star of 19 August 722 (Shoku Nihongi):** five days in Gedao, in Cassiopeia. No planet can stand there. It is still a fair candidate for a fast nova or a comet without a tail. Tang and Silla histories have no second record (test 182).
 - **SN 1604 in Turkey:** the Ottoman court calendars for AH 1013 have not been read, and no open copy is known.
 - **SN 1604 and the stars of 1592 in Korea:** the diaries Swaemirok, Godae illok and Gyeam illok are on sites that refuse scripts.
-- **Broom star of autumn 1605 in the Tsugaru chronicle:** seven nights in the 8th lunar month. It is probably Halley's comet of 1607 under the wrong year. A second copy of the Eiroku nikki would settle it (https://dl.ndl.go.jp/pid/2532530/1/15).
-- **Broom star of 27 March to 2 April 1664 in the Tsugaru chronicle:** in the southwest. No comet is known then; it may be the great comet of that winter under the wrong month (frame 30 of the same volume).
+- **Broom star of autumn 1605 in the Tsugaru chronicle:** a second Tsugaru book (Tsugaru hanso ryakki) has the comet in the same year, but probably copies the first. Neither has one in 1607. A copy of the Eiroku nikki with another year would prove that it is Halley's comet.
+- **Broom star of 27 March to 2 April 1664 in the Tsugaru chronicle:** in the southwest. No comet is known then. The comets of February 1665 and March 1668 fit the direction, but either needs a wrong year and a wrong month (https://dl.ndl.go.jp/pid/2532530/1/30).
 - **Comet of 25 December 1885 in Vietnam (finding 224):** no known comet fits. The page of the annals has not been seen.
 - **Great comet in a sheep year in Abu'l-Ghazi's genealogy of the Turks:** perhaps 1595. Not read.
 - **Pillar of fire in the Hebrew list (finding 226):** Kronk's entry for 418 has not been read.
 - **Day of Leverger's meteor of 1846 over Paraguay:** a blog gives 5 July and cites the Gazeta Official of 26 November 1846. Neither that issue nor Leverger's journal has been seen.
-- **Broom stars of early 1737 and the 11th month of 1743 in Ota Nanpo's list** (https://dl.ndl.go.jp/pid/993339/1/179), and a comet of 6 September 1622 in Nihon saiishi: not compared with the register.
+- **Comet of 6 September 1622 in Nihon saiishi**: not compared with the register. The rest of Ota Nanpo's list of sky events (1559-1795, https://dl.ndl.go.jp/pid/993339/1/179) is not compared either.
+- **Guest star of July or August 1744 in Scorpius** (Ota Nanpo's list): no day, no brightness. Its source, the *Hoeiki* (泡影記), is not found. A gazetteer of Zhaoyuan in Shandong has a comet in the southwest for three months in the autumn of 1744; we have no link to its text. Other gazetteers and Japanese diaries of that summer are to be searched.
 - **The Sun half hidden for ten months in Armenian chronicles**, under 614 and 618 (Sauter 2018, p. 52, from Semenov 1941): probably the dark Sun of 626-627 under wrong years. The Armenian text has not been read.
 - **Stars like hail on the 8th of a month in 1866** (Georgian manuscript Q-885, Sauter 2018, pp. 50-51): the note names no month, and 8 November fits the Leonid storm in neither calendar.
 - **A star with a tail beside the Sun at noon, 17 February 1792**, and **a fire-colored star seen in one day from Persia to St. Petersburg, 8 September 1796** (Brosset, Histoire de la Géorgie 2 (1857), pp. 259 and 264-265): the first does not fit Venus, and no meteor takes a day over that path.
@@ -686,7 +687,8 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **Comets of 1609 and January 1758:** no observer is known by name. Both are doubtful.
 - **Comet of 1366 in the Voskresensk chronicle and of 1378 in Rus:** the dates may mean the comets of early 1368 and early 1382.
 - **Comets of 1471 (autumn), March 1472 and January 1473 in Europe:** probably all the great comet of 1471-72.
-- **J. G. Lohse's place in 1892:** the page on Nova Aurigae names none. Perhaps Wigglesworth's observatory at Scarborough, not checked.
-- **More brightness estimates for T Coronae Borealis, Nova Cygni 1876 and Nova Aurigae 1892** are on pages that we have read (`papers/reports/exc-novae2/novae.md`, section 2). Some need markers for Uppsala, Turin, Geneva and Neuchâtel.
+- **J. G. Lohse's place in 1892:** the page on Nova Aurigae names none. Scarborough is unlikely, because the owner of the observatory there had died by February 1889.
+- **T Coronae Borealis, 1866-1879:** Schmidt's and Schönfeld's long series are reduced in Schaefer 2023, whose full table is not open to us. The curve shows 1866 only.
+- **Copeland and Becker on Nova Aurigae** (Transactions of the Royal Society of Edinburgh 37, 51): not read.
 - **Noto 1528 or 1529:** did Sicilian notes begin the year on 25 March? Then the comet of Noto would be the light of January 1529 (finding 227). Kronk's volume 1 for these years is not read.
 - **More Korean poems on comets, not added:** Jang Yu and Jeong Hong-myeong on 1618, Jo Gyeong and Hong Seok-gi on 1664, Yi Ha-jin on 1680, Yi Ha-gon on 1701, Kim Mae-sun and Gang Jun-heum on 1807 or 1811. A poem of Won Cheon-seok describes a red glow in the east and west of the sky in the late 14th century; its year has not been worked out. All are in the Hanguk munjip chonggan.

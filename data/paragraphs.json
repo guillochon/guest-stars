@@ -596,7 +596,8 @@
    "Meyer and Kronk": "study",
    "The Toan thu gives": "china",
    "The Georgian historian Papuna": "meso",
-   "It was seen in Kartli": "meso"
+   "It was seen in Kartli": "meso",
+   "A Japanese list of sky events": "japan"
   }
  },
  {
@@ -673,7 +674,8 @@
    "The first two fit": "rome",
    "The third appeared about": "rome",
    "By our calculation it was probably Venus": "rome",
-   "The town chronicle of Iglau": "rome"
+   "The town chronicle of Iglau": "rome",
+   "A second Tsugaru book": "japan"
   }
  },
  {
@@ -788,6 +790,38 @@
   "summary": "Korean observers reported this star in Cassiopeia, always in the same place, from December 1592 to March 1593. It may have been a nova or a faint ordinary star.",
   "move": {
    "They also suspect": "study"
+  }
+ },
+ {
+  "year": 1876,
+  "when": "Nov 24",
+  "title": "Nova Cygni 1876",
+  "summary": "A new star of the third magnitude appeared in Cygnus in November 1876. It faded within weeks, and was still followed with large telescopes ten years later.",
+  "move": {
+   "By our calculation, from the modern": "rome"
+  }
+ },
+ {
+  "year": 1892,
+  "when": "Feb 1",
+  "title": "Nova Aurigae 1892",
+  "summary": "A new star in Auriga, visible to the naked eye, was reported from Edinburgh in February 1892. It faded in March, almost vanished in April and was bright again in telescopes in August.",
+  "move": {
+   "In August the astronomers of Lick": "americas",
+   "In April S. W. Burnham": "americas",
+   "By our calculation, from the modern": "americas",
+   "In February 1892 it wavered": "rome",
+   "Even on 2 February": "rome"
+  }
+ },
+ {
+  "year": 1844,
+  "when": "Dec",
+  "title": "Eta Carinae at its brightest again",
+  "summary": "Eta Carinae was among the brightest stars of the sky again at the end of 1844. It then faded for 20 years, almost out of sight of the naked eye.",
+  "move": {
+   "Francis Abbott at Hobart": "oceania",
+   "By Frew's values": "study"
   }
  }
 ]

@@ -1277,12 +1277,12 @@ const REFS = [["Venus", -4.5], ["Jupiter", -2.7], ["Sirius", -1.5], ["Vega", 0],
 const MONTH = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
 const starPath = (x, y, r) => { let d = ""; for (let k = 0; k < 16; k++) { const a = k * Math.PI / 8 - Math.PI / 2, q = k % 2 ? r * .42 : k % 4 ? r * .68 : r; d += (k ? "L" : "M") + (x + q * Math.cos(a)).toFixed(1) + "," + (y + q * Math.sin(a)).toFixed(1); } return d + "Z"; };
 const magText = p => p[LC.mag] === null ? "" : (p[LC.limit] === 1 ? "not seen, so fainter than magnitude " : p[LC.limit] ? "estimated magnitude " : "magnitude ") + String(p[LC.mag]).replace("-", "\u2212") + (p[LC.err] ? " \u00b1 " + p[LC.err] : "");
-const lcLast = lc => Math.max(...lc.pts.map(p => Math.max(p[LC.day], p[LC.end]))), lcRoot = lc => lc.pts.filter(p => p[LC.mag] !== null).length > 3 && lcLast(lc) <= 1500;
+const lcLast = lc => Math.max(...lc.pts.map(p => Math.max(p[LC.day], p[LC.end]))), lcRoot = lc => lc.pts.filter(p => p[LC.mag] !== null).length > 3 && (lc.steep || lcLast(lc) <= 1500);
 const lcAt = p => p[LC.at] ? p[LC.at].join(",") : "";
 function drawCurve(e, W) {
   const lc = e.lc, known = lc.pts.filter(p => p[LC.mag] !== null), rest = lc.pts.filter(p => p[LC.mag] === null);
   const last = lcLast(lc), L = known.length ? 34 : 14, R = 16, T = 12, PH = known.length ? Math.max(190, Math.min(270, W * .5)) : 0;
-  const warp = lcRoot(lc) ? Math.sqrt : v => v, x = d => L + 8 + (W - L - R - 8) * (last ? warp(d) / warp(last) : .4);
+  const warp = lcRoot(lc) ? lc.steep ? Math.cbrt : Math.sqrt : v => v, x = d => L + 8 + (W - L - R - 8) * (last ? warp(d) / warp(last) : .4);
   // Sightings without a brightness go to the first row of the strip that is free.
   const ends = [], gap = known.length ? 13 : 20, rows = rest.map(p => { const a = x(p[LC.day]) - 8, b = x(Math.max(p[LC.day], p[LC.end])) + 8; let k = ends.findIndex(z => z < a); if (k < 0) k = ends.length; ends[k] = b; return k; });
   const S0 = T + PH, SH = rest.length ? ends.length * gap + 26 : 0, H = S0 + SH + 24;
@@ -1339,7 +1339,7 @@ function lightCurve(e) {
     const s = plot.firstChild; s.spots.forEach((q, k) => q.g.classList.toggle("cur", k === i));
     if (i < 0) { tip.hidden = true; hotPlace(); return; }
     const p = lc.pts[i], q = s.spots[i], b = document.createElement("b"), at = lcAt(p); hotPlace(at);
-    b.textContent = lc.who[p[LC.who]]; const src = p[LC.src] < 0 ? "" : lc.src[p[LC.src]][0], n = document.createElement("i"); n.textContent = src;
+    b.textContent = lc.who[p[LC.who]]; const src = p[LC.src] < 0 ? "" : lc.src[p[LC.src]].map(s => s[0]).join("; "), n = document.createElement("i"); n.textContent = src;
     tip.replaceChildren(b, p[LC.label][0].toUpperCase() + p[LC.label].slice(1), ...(p[LC.mag] === null ? [] : [": " + magText(p)]), ...(src ? [document.createElement("br"), n] : []));
     tip.hidden = false;
     // Beside the point, on the side with more room, and inside the figure.
@@ -1363,7 +1363,7 @@ function lightCurve(e) {
   sum.textContent = `The ${lc.pts.length === 1 ? "observation" : lc.pts.length + " observations"} as a table`; box.className = "values";
   table.innerHTML = "<thead><tr><th>Date</th><th>Observer</th><th>Brightness</th><th>Source</th></tr></thead>"; const body = table.createTBody();
   lc.pts.forEach(p => { const r = body.insertRow(); [p[LC.label], lc.who[p[LC.who]], magText(p) || "not given"].forEach(t => { r.insertCell().textContent = t; });
-    const c = r.insertCell(); if (p[LC.src] < 0) c.textContent = "see below"; else { const [t, u] = lc.src[p[LC.src]], a = document.createElement("a"); a.href = u; a.target = "_blank"; a.rel = "noopener"; a.textContent = t; c.append(a); } });
+    const c = r.insertCell(); if (p[LC.src] < 0) c.textContent = "see below"; else lc.src[p[LC.src]].forEach(([t, u], k) => { const a = document.createElement("a"); a.href = u; a.target = "_blank"; a.rel = "noopener"; a.textContent = t; c.append(k ? "; " : "", a); }); });
   box.append(table); more.append(sum, box); fig.append(plot, tip, cap, more);
   fig.redraw = w => { cur = -1; tip.hidden = true; plot.replaceChildren(drawCurve(e, w)); };
   return fig;
@@ -4132,6 +4132,33 @@ CITATIONS += [  # light curves of the supernovae, 2026-12-23
     (r"Cadonau & Leibundgut 1990", "https://ui.adsabs.harvard.edu/abs/1990A%26AS...82..145C/abstract"),
 ]
 CITATIONS[:0] = [  # sources beyond the standard catalogs, 2026-12-24
+    (r"our calculation \(jupiter_moon\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/jupiter_moon.py"),
+    (r"our calculation \(dunecht_1882\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/dunecht_1882.py"),
+    (r"our calculation \(nova_aurigae_1892\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/nova_aurigae_1892.py"),
+    (r"Copeland & Lohse 1882, p\. 114", "https://archive.org/details/copernicusintern02dubluoft/page/n131"),
+    (r"Lohse 1887", "https://ui.adsabs.harvard.edu/abs/1887MNRAS..47..494L/abstract"),
+    (r"Lohse 1877", "https://archive.org/details/monatsberichtede1877knig/page/n932"),
+    (r"Vogel 1877b", "https://archive.org/details/monatsberichtede1877knig/page/n285"),
+    (r"Schmidt 1877c", "https://ui.adsabs.harvard.edu/abs/1877AN.....91...61S/abstract"),
+    (r"Schmidt 1877d", "https://ui.adsabs.harvard.edu/abs/1877AN.....91..169S/abstract"),
+    (r"Schmidt 1878", "https://ui.adsabs.harvard.edu/abs/1878AN.....92....7S/abstract"),
+    (r"Schmidt 1879", "https://ui.adsabs.harvard.edu/abs/1879AN.....94..123S/abstract"),
+    (r"Schmidt 1880", "https://ui.adsabs.harvard.edu/abs/1880AN.....96..257S/abstract"),
+    (r"Bruhns 1878", "https://ui.adsabs.harvard.edu/abs/1878AN.....91R.351B/abstract"),
+    (r"Burnham 1892", "https://ui.adsabs.harvard.edu/abs/1892MNRAS..53...58B/abstract"),
+    (r"Newall 1892", "https://ui.adsabs.harvard.edu/abs/1892MNRAS..52..509N/abstract"),
+    (r"Schur 1895", "https://ui.adsabs.harvard.edu/abs/1895AN....138..109S/abstract"),
+    (r"Astronomische Nachrichten 131 \(1892\), col\. 312", "https://ui.adsabs.harvard.edu/abs/1892AN....131S.311./abstract"),
+    (r"MNRAS 55, 164 \(1895\)", "https://ui.adsabs.harvard.edu/abs/1895MNRAS..55..164./abstract"),
+    (r"Barnard 1895b", "https://ui.adsabs.harvard.edu/abs/1895AN....137..233B/abstract"),
+    (r"Hind 1861", "https://ui.adsabs.harvard.edu/abs/1861MNRAS..21..231H/abstract"),
+    (r"Kanmon nikki, 1437", "https://dl.ndl.go.jp/pid/2591341/1/25"),
+    (r"Morosato ki, 1437", "https://dl.ndl.go.jp/pid/2560992/1/16"),
+    (r"Ota Nanpo, Ichiwa ichigen", "https://dl.ndl.go.jp/pid/993339/1/179"),
+    (r"Tsugaru hanso ryakki", "https://dl.ndl.go.jp/pid/781964/1/21"),
+    (r"Ming shilu, Yingzong", "https://zh.wikisource.org/wiki/明實錄"),
+    (r"Seungjeongwon ilgi, 1744, 10th month", "https://zh.wikisource.org/wiki/承政院日記/英祖/二十年/十月"),
+    (r"Seungjeongwon ilgi, 1744, 7th month", "https://zh.wikisource.org/wiki/承政院日記/英祖/二十年/七月"),
     (r"our calculation \(korea_1604\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/korea_1604.py"),
     (r"Changsha fuzhi \(1747\) 37", "https://commons.wikimedia.org/wiki/File:Harvard_drs_50075192_長沙府志_v.22災祥_藝文.pdf"),
     (r"Zuiwei lu, treatise 1", "https://zh.wikisource.org/wiki/罪惟錄_(四部叢刊本)/志卷一"),
