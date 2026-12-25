@@ -90,7 +90,7 @@ work; the patterns are `CITATIONS` in `src/egs/timeline.py`, and `egs timeline`
 prints any citation that matches none of them.
 
 `egs infographic` draws the numbers of the catalog as one picture for a post on X (2160 by 2700 pixels), with
-its alt text in the `.txt` file. Run it again whenever the catalog has grown. It needs Chrome, Chromium or Edge, and
+its alt text in the `.txt` file. Run it again whenever the catalog has grown. It needs Chrome or Chromium, and
 a network connection for the fonts. `social/` is not in git. The count of new findings comes from the grades in
 `FINDINGS.md`; the few that the picture names are in `data/highlights.csv`.
 

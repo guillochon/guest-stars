@@ -1,7 +1,7 @@
 """One picture of the catalog's numbers, for a post on X: social/infographic.png, and its alt text beside it.
 
 ``egs infographic`` rebuilds the page, counts what it holds and photographs a small HTML sheet with headless
-Chrome or Edge. The colors, fonts, icons and names come from the page, so the picture follows the site.
+Chrome. The colors, fonts, icons and names come from the page, so the picture follows the site.
 Every number and label is computed; nothing here needs an edit when the catalog grows.
 """
 from __future__ import annotations
@@ -10,10 +10,12 @@ import csv
 import datetime
 import html
 import json
+import os
 import re
 import shutil
 import subprocess
 import tempfile
+import time
 from collections import Counter
 from pathlib import Path
 
@@ -23,8 +25,7 @@ from .timeline import PAGE, REGIONS, SITE, TYPE_LABEL, build, region, unpack, yr
 W, H, SCALE = 1080, 1350, 2  # 4:5, the tallest shape that X shows whole in the feed
 FIRST = -700  # the chart starts here: earlier entries have no firm date
 STACK = ["japan", "china", "korea", "rome", "americas", "meso", "oceania"]  # bottom up, as on the page
-BROWSERS = ["chrome", "google-chrome", "chromium", "msedge", "C:/Program Files/Google/Chrome/Application/chrome.exe",
-            "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
+BROWSERS = ["chrome", "google-chrome", "chromium", "C:/Program Files/Google/Chrome/Application/chrome.exe",
             "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"]
 
 
@@ -220,23 +221,39 @@ def alt_text(s: dict) -> str:
             f"New: {s['new']} findings of our own, not yet peer reviewed.")
 
 
+def photograph(browser: str, page: str, dest: Path, limit: float = 180) -> None:
+    """Save a picture of the page. On a busy computer the browser can linger long after it, so we do not wait for its exit."""
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
+        src, shot = Path(tmp) / "sheet.html", Path(tmp) / "shot.png"
+        src.write_text(page, encoding="utf-8")
+        whole = lambda: shot.exists() and shot.read_bytes().endswith(b"IEND\xaeB`\x82")  # the last bytes of every PNG
+        # The time budget lets the web fonts arrive before the picture is taken.
+        p = subprocess.Popen([browser, "--headless=new", "--disable-gpu", f"--user-data-dir={Path(tmp) / 'profile'}", "--hide-scrollbars",
+                              "--no-first-run", f"--window-size={W},{H}", f"--force-device-scale-factor={SCALE}",
+                              "--virtual-time-budget=15000", f"--screenshot={shot}", src.as_uri()],
+                             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        end = time.monotonic() + limit
+        while p.poll() is None and not whole() and time.monotonic() < end:
+            time.sleep(0.2)
+        if p.poll() is None:  # close the browser that we started, with its helpers
+            if os.name == "nt":
+                subprocess.run(["taskkill", "/T", "/F", "/PID", str(p.pid)], capture_output=True)
+            else:
+                p.kill()
+            p.wait()
+        if not whole():
+            raise SystemExit(f"{browser} took no picture")
+        shutil.copyfile(shot, dest)  # only now, so that an old picture is replaced by a whole one
+
+
 def draw() -> Path:
     browser = next((b for b in map(shutil.which, BROWSERS) if b), None)
     if not browser:
-        raise SystemExit("egs infographic needs Chrome, Chromium or Edge to draw the picture")
+        raise SystemExit("egs infographic needs Chrome or Chromium to draw the picture")
     s = stats(build().read_text(encoding="utf-8"))
     dest = ROOT / "social" / "infographic.png"
     dest.parent.mkdir(exist_ok=True)
-    dest.unlink(missing_ok=True)  # so that an old picture never passes for a new one
-    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
-        src = Path(tmp) / "sheet.html"
-        src.write_text(sheet(s, datetime.date.today()), encoding="utf-8")
-        # The time budget lets the web fonts arrive before the picture is taken.
-        subprocess.run([browser, "--headless=new", f"--user-data-dir={tmp}/profile", "--hide-scrollbars", "--no-first-run",
-                        f"--window-size={W},{H}", f"--force-device-scale-factor={SCALE}", "--virtual-time-budget=15000",
-                        f"--screenshot={dest}", src.as_uri()], check=True, capture_output=True, timeout=120)
-    if not dest.exists():
-        raise SystemExit(f"{browser} took no picture")
+    photograph(browser, sheet(s, datetime.date.today()), dest)
     dest.with_suffix(".txt").write_text(alt_text(s) + "\n", encoding="utf-8", newline="\n")
     print(f"{W * SCALE} x {H * SCALE} -> {dest}, with alt text in {dest.with_suffix('.txt').name}")
     return dest
