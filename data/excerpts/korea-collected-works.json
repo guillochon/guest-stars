@@ -1,21 +1,22 @@
 [
  {
-  "year": 1528,
-  "when": "Jan",
-  "title": "Comet in Pisces",
-  "rank": 1,
-  "gap": 5,
+  "year": 1529,
+  "when": "Jan 24",
+  "title": "Long star across the sky",
+  "rank": 3,
+  "gap": 4,
   "at": "Seoul",
   "who": "Kim An-guk",
   "work": "Mojae jip, chapter 6, title of a poem",
   "short": "Kim An-guk, 1532",
-  "how": "Kim An-guk saw it, and wrote of it almost five years later.",
+  "how": "Kim An-guk wrote of it almost four years later, from memory, and gives a year that is one too early.",
   "print": "The text is that of the printed collected works, as the Institute for the Translation of Korean Classics gives it.",
   "url": "https://db.itkc.or.kr/dir/node?dataId=ITKC_MO_0108A_0080_010_0880",
   "lang": "zh",
   "text": "因憶丁亥十二月。==長庚星出天西南。橫婁胃昴畢觜參之間。歷明年正月而滅。==聞中朝則盡修省之儀。而本朝司天失候不啓。擧朝不知其爲變異。",
   "en": "And so I recalled how, in the 12th month of the year dinghai [23 December 1527 to 21 January 1528], ==a changgeng star came out in the southwest of the sky and lay across Lou, Wei, Mao, Bi, Zi and Shen [from Aries to Orion]; it lasted into the first month of the next year and was gone.== I heard that the Chinese court carried out all the rites of self-examination, but the astronomers of our own court missed it and made no report, and nobody at court knew that it was a sign.",
-  "held": "A picture of the printed page is at the link, but its copyright status is uncertain, so it is not shown here. The old printings of this work are free of copyright: a reader who has access to one could contribute a photograph."
+  "held": "A picture of the printed page is at the link, but its copyright status is uncertain, so it is not shown here. The old printings of this work are free of copyright: a reader who has access to one could contribute a photograph.",
+  "note": "The year dinghai is the winter of 1527 to 1528, but the Chinese court held these rites in March 1529."
  },
  {
   "year": 1532,

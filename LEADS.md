@@ -355,21 +355,19 @@ U Leonis 1855; V360 Herculis 1892; plate stars in Ophiuchus 1893 and Sagittarius
   with a large error. A longer Chandra baseline is under way.
 
 **To follow up.**
-- Frederik II wrote to Tycho on 21 September 1578 about a "new star" (Lundmark 1921, p. 237). The letter is not read.
+- Did Tycho answer Frederik II on the "new star" of September 1578, probably Mars (finding 230)? Thoren, *The Lord of Uraniborg*, may say.
 - Guo et al. (2026) list 17 planets that were not there. They could be guest stars entered as planets (finding 110 found no match).
 - 1057 Oct 3 and 1430 Sep 9, both beside Nanhe: one recurrent nova (Strom et al. 2012)? Neither place is known well enough to pick a star.
 - Tianyi (10 Draconis) missing for three weeks in October 1625: the Seungjeongwon ilgi is online and could show whether the sky was hazy.
 - Other flashes of a star seen by one good observer (Hagen 1903): U Geminorum flickering on 26 March 1856 (Pogson). A dwarf nova, so left out.
 - Perun (G329.9-0.5) may be the youngest remnant in the Galaxy (Smeaton et al. 2024, MNRAS 534, 2918), but its age comes from a model.
   Add it to `data/remnants.json` if its expansion is measured.
-- 1073, the guest star at Kappa Lupi (finding 129): the diaries of 1072-73 may name it. Not searched beyond the word "guest star".
+- The guest star at Kappa Lupi (finding 129) may belong to any time from 1068 to 1073. Jojin's diary (*San Tendai Godaisan ki*) and the *Tamefusa-kyo ki* for 1072-73 are not searched.
 - Strom (2002, A&A 387, L17) finds about a dozen Kreutz comets seen by day in Chinese records from 15 CE on. Only the abstract is read.
 - **Mayer's star beside Venus, 20 April 1777.** Dutch papers of 9 and 13 May 1777 say that Christian Mayer at Mannheim found a small new star and took it for a moon of Venus. Probably a field star; his printed account would give the position.
-- **Kengtung (Shan State), 1574:** the chronicle reports a "strange star" in the hot season of Chula Sakarat 936, which began just after the supernova of 1572 faded. The full translation is unread.
-- **Zhu Xi before the emperor, 3 January 1182:** signs in the sky that "have gone wrong", and a star that "has now withdrawn". Probably the supernova of 1181, but the star is not named.
+- **Kengtung (Shan State), 1574:** the chronicle reports a "strange star" in the hot season of Chula Sakarat 936, which began just after the supernova of 1572 faded. The page of the translation (Mangrai 1981) is not found; a library copy is needed.
 - **Siam, 1751-52:** a comet that nobody else reports.
 - **Baghdad, autumn 1077:** a round redness like half a circle, in a storm; China saw a dark green vapor in the north on 2 October.
-- **Iskandar Beg on the comets of 1618:** a sword-shaped light and then a fiery comet; the page of the translation is to be checked.
 
 ## Before 687 BCE, and events computed for antiquity (2026-12-21)
 
@@ -588,17 +586,15 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **Goryeosa, Venus by day 1123 Jul, 1199 Aug, 1201 Mar and Aug, 1382 Jun.** Venus stood only 7 to 18 degrees from the Sun. A lost month heading would explain it, but Venus is well placed most of the time, so no new date can be proved.
 - **1155 May 5, Admont.** The "comet" may be Venus, the evening star at -4.6 and 43 degrees from the Sun; the text does not say.
 - **1386 Sep 27, Flanders.** Moved to 1385 after Meyer et al. (2020).
-- **Was there a star in 1016?** The Chinese court reported the Zhou Bo star seen again on 15 May 1016, with no position.
-  Some copies of the Rawd al-qirtas put a six-month star in AH 406, starting January 1016, and a Japanese diary puts an
-  argument over a star at the General of Cavalry in the reign of Sanjo (1011-1016). The last two are usually moved to 1006.
-  Next: the manuscripts of the Rawd al-qirtas, and European or Arabic annals for spring 1016.
+- **Was there a star in 1016?** The Chinese court reported the Zhou Bo star seen again on 15 May 1016, with no position. It stands alone: the Moroccan and Japanese witnesses are copying errors (findings 129 and 229).
+  European annals for spring 1016 are not searched year by year.
 - **C/1702 H1.** The Korean positions of 22 April to 3 May 1702 do not match the orbit, which rests on five observations.
   They could give a better one.
 
 **Leads from the research sessions, 2026-12-23.**
 - **1741 star at Krommenie:** the original is Struyck 1753, p. 66. How long was it seen?
 - **1690 (finding 132):** a search of variable-star, X-ray and Gaia catalogs within 0.5° found no old nova. Ultraviolet and
-  hydrogen-light images were not checked. A blue variable at RA 279.38, Dec -34.06, 48' away, looks like an unlisted cataclysmic star.
+  hydrogen-light images were not checked.
 - **1798 "auspicious star" in Dahuo:** Liu & Zou (2020, arXiv 2009.12806) tie it to the magnetar Swift J1818.0-1607. The magnetar is now
   put at 860-2,500 years old, and it lies outside Dahuo. The text's "bright as the full Moon" reads like a fireball. Not a row.
 - **1502 October, guest star in the Pleiades** (Zuiwei lu): no day or duration, and no planet there. Perhaps a garbled copy of the star of
@@ -623,25 +619,23 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **W. M.'s deep red star in Serpens, 17 March 1877** (Nature 15, 451): it flashed and went out in ten minutes on the horizon. Probably a fire balloon. Not a row.
 - **Two stars of magnitude 9-10 missing at Christiania, 1898** (NSV 3306 and 3309): probably reflections. Not a row.
 - **T Coronae Borealis, 1865-66:** Gould passes on two claims of earlier sightings, by Knight on 23 September 1865 and Hallowell that winter. Unsupported.
-- **August 1347, a star with hair near Algol** (Villani): no motion told and no planet near. Does any other witness give a motion?
+- **August 1347, a star with hair near Algol** (Villani): no motion told. Word searches of Arabic, Chinese and Korean chronicles found no second witness. Cantacuzenus and the Japanese diaries remain.
 - **881, strange star at Yugui:** no month or duration. Do the annals of the Tang or a private history say more?
 - **Hunan 1648 or 1649:** if the yellow daytime star was of 1648, no planet explains it. An older gazetteer of Changsha would settle the year.
 - **Winter 1614 or 1618, Zhending:** a "banner of Chi You" in the southeast, its light like a tree of fireworks, for seven days. "Year 42" may be a slip for 46, the great comet.
 - **Qing fallen stones:** the 16 from Qingshi gao 40 have not been compared with the list of Yau et al. (1994).
 - **Persia 1604 (finding 152):** do other Safavid chronicles, or a Persian study of the journal, mention the star? What does "a shape and a face" mean?
 - **San'a 1006 (finding 153):** the manuscript of the Tarikh San'a, and the editor's notes 8 and 9 on this line.
-- **Al-Kindi's lost treatise** on "the star that appeared and that he observed for days until it faded away", listed apart from his book on comets: a nova, or the comet of 837?
+- **Al-Kindi's lost treatise** on "the star that appeared and that he observed for days until it faded away": the titles cannot date it. Yazdi (2014) thinks that it may be the comet of 837.
 - **Chacornac's faint stars of 1854-57** (six places in Cosmos 12, 415): probably red variables. A check against a variable-star catalog would settle it.
 - **Siam, about October 1529:** a white band in the west before the king's death; the Thai text may mean a white rainbow.
 - **Georgia, about 1298-99:** a spear-shaped star in the north for four months. The comet of January 1299 fits only in part.
-- **Maghribi comets** of 975, 998, 1381 and 1456 in Bekli et al. 2019 (doi 10.1017/s0957423918000103), read only in abstract.
-- **Bonn stars that vanished near the Milky Way:** BD+24 1111 (seen 1851-1856 at two observatories, gone in 1858) and BD+57 2594 (lost a magnitude in five days of August 1857) are the best two of 16. Most must be errors: so many novae in one survey is not possible. Not rows.
+- **Maghribi comets** of 975, 998 and 1456 in Bekli et al. 2019 (doi 10.1017/s0957423918000103), read only in abstract.
+- **Bonn star that vanished:** BD+5 4542, logged on 26 and 31 October 1853. Nothing brighter than 12.9 is near the place now. Only the zone sheets in Bonn could take it further. The other three checked are probably slips (test 175).
 - **Tuttle's star of 24 September 1851** at Harvard: tenth magnitude in Eridanus, gone the next night. One observer. Not a row.
 - **Mexico, 1519:** Mendieta's comet "fixed in the air" for many days in the year the Spaniards came. No month.
 - **Yemen, 1199-1201:** a thick smoke from October 1199, and something like a black mountain that plunged from the sky.
-- **Stars missing from the Cape plates** (Thome 1899): 33 have not been compared with modern catalogs.
 - **Persia 1572 (finding 167):** the printed edition of the Khulasat al-tawarikh, volume 1, and Iranian journals.
-- **Nahua annals still unread for 1572:** the Anales de Tecamachalco and the Anales de San Gregorio Acapulco.
 - **Constantinople, October 1571 to October 1572:** a cross of light over the dome of Hagia Sophia that rose when people climbed to it (Hakobyan 1, p. 172). Before the supernova; perhaps St. Elmo's fire.
 - **Trebizond, 1568:** three suns, and days later at midnight a great light with a cross and a very large bright star (Hakobyan 1, p. 274). Probably halos.
 - **Mediterranean, about 1347:** a white stone like ice, as big as a mortar, fell through a ship's deck in a storm (Hakobyan 2, p. 179). Probably hail.
@@ -653,18 +647,16 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **The orbit in `research/comet_1680.py`:** take the angles from a published table.
 - **17 March 1877, England:** a deep red star in Serpens, brighter than Arcturus, that flashed and went out after ten minutes (Nature 15, 451). Not a nova; perhaps a fire balloon.
 - **22 February 1607, Atlantic:** a "blazing star" seen from the ships bound for Jamestown on one night (Purchas 18, p. 404). A meteor or a comet.
-- **Comets of December 1599 and April 1601:** Krabbe says that David Fabricius spoke of them. Fabricius's diary should decide it.
 - **21 April 1681, Hoorn:** a comet seen again, "the same or another". The comet of 1680 was too faint by then.
 - **11-12 November 1765, Transylvania:** countless falling stars (Cserei's diary, in Réthly). Perhaps the Leonids; the diary is unread.
 - **"Chronicon Cavense" in the rows of 1062 and 1294:** Pingré probably means the genuine Annales Cavenses. The chronicle that Pratilli printed under that name in 1753 is a forgery, and its
   comets of 809, 990 and 1043 must not be used.
-- **Late October 1607, Transylvania:** a third, much brighter comet for three weeks, which does not fit Halley's comet. Compare the Chinese report of 26 October.
 - **15 August 1839, Georgia:** the Sun was as red as the Moon and the air dark for half a day. Probably smoke or dust.
 - **Réthly's collection** has many auroras and halos that nobody has sorted yet.
 - **A test of all Korean guest stars against the planets**, with the chance rate: 868, 1163 and 1399 fit Saturn, 1073 fits Jupiter.
 - **126, the comet of Li He's memorial** (Hercules to Perseus in four days): a row of its own, once its month is settled (December 125 to March 126).
 - **T Coronae Borealis in 1217:** Burchard's direction, south and a little west, does not fit the star, which stood due west at dusk. Read Schaefer (2023) and Shipley (2025) again for it.
-- **Omen book of Joen Petri Klint** (Linköping, transcribed by Sofia Gustafsson, *Järtecken*, 2018): Swedish reports for 1572, 1577, 1580 and 1604.
+- **Omen book of Joen Petri Klint** (Linköping; images at Alvin, record 112185): Swedish reports for 1572, 1577 and 1580. It covers mainly 1550 to 1601, so 1604 is unlikely.
 - **The abbot at Messina, 1572:** our row gives 6 November (old calendar), Baade (1945) puts Maurolycus on the 8th.
 - **Copenhagen, 5 March 1622:** three suns from 8 to 10 o'clock (Ole Worm's extracts, Danske Samlinger 2/3, p. 371). Mock suns; not a row.
 - **Left open by the check of 23 December 2026:** the Dutch ship from Bombay in the comet of 1689 (Valentijn 5) needs its source checked; the bushy star of Paekche under 639 is of early 640 and could be a row of its own; the excerpts of Michael the Syrian at 1106 and 1145 are not used in the text of those rows; the annals of Sainte-Colombe date the comet of 905 to 24 April in one place and mid-May in another; Daliang in 200 rests on Hasegawa alone for Korea.
@@ -676,35 +668,28 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **Venice, January 1573:** Annibale Raimondo calls the star of 1572 saffron tending to gold, and says that people had spoken of it since October 1572. The October date is hearsay and must not be used.
 - **Iceland, 1572:** the annals of Skarðsá mention the star only from Tycho's book, so they are not a sighting.
 - **Nijmegen, 7 December 1895:** a comet beside Venus that nobody else could find (AN 139, 319), probably a reflection. Not a row.
-- **V606 Aquilae in 1853:** Schönfeld logged a star of magnitude 9.5 at Bonn on 8 July 1853 near the place of the nova of 1899. The observing sheet of Zone 159 at the Argelander Institute in Bonn would show whether the scale was misread.
+- **V606 Aquilae in 1853:** Schönfeld logged a star of magnitude 9.5 at Bonn on 8 July 1853 near the place of the nova of 1899, if its declination is corrected by 7'. A second outburst is very unlikely. The sheet of Zone 159 at the Argelander Institute in Bonn would decide.
 - **China, 1604:** Feng Mengzhen's diary *Kuaixuetang riji*, months 9 to 12 of Wanli 32, may report the supernova. Not read.
-- **Halley's comet, 1456:** the chronicles of Aşıkpaşazade, Neşri and Oruç may be earlier Ottoman reports than Müneccimbaşı. Not read.
 - **Eta Carinae:** Australian newspapers of the 1840s may hold more estimates than Mitchell's of 13 February 1846.
 - **SN 1572, texts not found:** Gemma's essay of 1573, Maestlin's essay of 1573 (read in Tycho's reprint) and Apian's German letter.
 - **SN 1604, texts not found:** Fabricius's pamphlet of 1605 and Magini's own letter.
 - **Comet of September 1882 at Peking:** Yun Yuding's diary (*Chengzhai riji*) describes it on 7 or 8 October, more than 2 zhang long and shaped like a sword. It needs a page link before it can be added.
 - **SN 1572 in Japan:** the diary of the palace ladies (*Oyudono no ue no nikki*) for 1572 to 1574 has not been read. No open copy was found.
-- **The emperor's doubt about the star of 1006:** the Song huiyao says under 30 May 1006 that the emperor did not believe at first that it was a good omen. No page link yet.
 - **Great comet of 1844-45 at Recife:** the Diario de Pernambuco, no. 4 of 1845, jokes about it. Only the scanned text was read.
 - **Fireball over Marseille, September 1839:** copied in the Diario de Pernambuco, no. 17 of 1840. The French newspaper should be read first.
-- **Japanese guest star of 23 March 890:** in the Shiryo soran, and not in the register. It may be the record of 891 under another year.
 - **Venus at Nara, 29 March 1593:** the diary of the Tamon-in reports a great star in the west in the evening (`papers/reports/src-korea-japan-3.md`, 4.5). It is not one of the Korean guest stars of 1592-93. Not checked on the page image.
 - **Bonn stars seen twice and then gone:** BD +45 639 (November and December 1857) and BD +5 4542 (October 1853). Types unknown.
-- **Star in Cetus on Cape plates of 1893 and 1894** (de Sitter, AN 162, 205), at 23h 59m 35s, -24 26 (2000). Nobody has found it since.
 - **Fireball of the seventh month of 1339 in Japan:** a tale collection (Yoshino shui monogatari) reports a star with five tails that lit the ground like day. It gives no day (`papers/reports/src-korea-japan-4.md`, 11).
-- **Rite for the guest star of 1181:** the diary Kikki reports a reading of a sutra for the star about 19 September. The date needs a check.
 - **Comet of 1018 in the diary Sakeiki:** a broom star at the fourth star of the Northern Dipper, about 10 feet long. Only the scanned text was read (https://dl.ndl.go.jp/pid/1229247/1/48).
 - **Guest star of 19 August 722 (Shoku Nihongi):** five days in Gedao, in Cassiopeia. No planet can stand there. It is still a fair candidate for a fast nova or a comet without a tail.
-- **SN 1604 in Ethiopia and Turkey:** the chronicle of Susenyos, the Ottoman court calendars and the Fezleke for AH 1013 have not been read.
+- **SN 1604 in Turkey:** the Ottoman court calendars for AH 1013 have not been read, and no open copy is known.
 - **SN 1604 and the stars of 1592 in Korea:** the diaries Swaemirok, Godae illok and Gyeam illok are on sites that refuse scripts.
 - **Broom star of autumn 1605 in the Tsugaru chronicle:** seven nights in the 8th lunar month. It is probably Halley's comet of 1607 under the wrong year. A second copy of the Eiroku nikki would settle it (https://dl.ndl.go.jp/pid/2532530/1/15).
 - **Broom star of 27 March to 2 April 1664 in the Tsugaru chronicle:** in the southwest. No comet is known then; it may be the great comet of that winter under the wrong month (frame 30 of the same volume).
-- **A star at Jishi in Perseus before the war of 1592 (Yi Jeong-am):** a Korean list of omens says that it did not go out for over a year. It may only be a stock omen. The sentences before it have not been read (https://db.itkc.or.kr/dir/node?dataId=ITKC_MO_0221A_0090_000_0020).
 - **Comet of 25 December 1885 in Vietnam (finding 224):** no known comet fits. The page of the annals has not been seen.
 - **Great comet in a sheep year in Abu'l-Ghazi's genealogy of the Turks:** perhaps 1595. Not read.
 - **Pillar of fire in the Hebrew list (finding 226):** Kronk's entry for 418 has not been read.
 - **Day of Leverger's meteor of 1846 over Paraguay:** a blog gives 5 July and cites the Gazeta Official of 26 November 1846. Neither that issue nor Leverger's journal has been seen.
-- **Argelander's steps for Nova Ophiuchi 1848:** they would give points for May and June 1848 once two comparison stars (Weisse XVII 3 and XVI 931) have modern magnitudes (AN 28, 33 and 393).
 - **Broom stars of early 1737 and the 11th month of 1743 in Ota Nanpo's list** (https://dl.ndl.go.jp/pid/993339/1/179), and a comet of 6 September 1622 in Nihon saiishi: not compared with the register.
 - **The Sun half hidden for ten months in Armenian chronicles**, under 614 and 618 (Sauter 2018, p. 52, from Semenov 1941): probably the dark Sun of 626-627 under wrong years. The Armenian text has not been read.
 - **Stars like hail on the 8th of a month in 1866** (Georgian manuscript Q-885, Sauter 2018, pp. 50-51): the note names no month, and 8 November fits the Leonid storm in neither calendar.
@@ -716,6 +701,6 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **Comets of 1471 (autumn), March 1472 and January 1473 in Europe:** probably all the great comet of 1471-72.
 - **J. G. Lohse's place in 1892:** the page on Nova Aurigae names none. Perhaps Wigglesworth's observatory at Scarborough, not checked.
 - **More brightness estimates for T Coronae Borealis, Nova Cygni 1876 and Nova Aurigae 1892** are on pages that we have read (`papers/reports/exc-novae2/novae.md`, section 2). Some need markers for Uppsala, Turin, Geneva and Neuchâtel.
-- **The light of January 1528 in China:** Kim An-guk had heard that the Chinese court held rites because of a changgeng star (finding 227). The Ming shilu for Jiajing 6, 12th month, and Jiajing 7, 1st month, should show it.
+- **Noto 1528 or 1529:** did Sicilian notes begin the year on 25 March? Then the comet of Noto would be the light of January 1529 (finding 227). Kronk's volume 1 for these years is not read.
 - **A "guest star" among the planets at Peking, late November or early December 1798:** Alexandre de Gouvea, head of the astronomical bureau, told the Korean envoy Seo Hyeong-su in 1799 of a star in the last ten days of the 10th month, then said that it had vanished at once (*Myeonggo jeonjip* 10). Bouvard found a comet on 6 December 1798, but no place is given, so the match is only one of date.
 - **More Korean poems on comets, not added:** Jang Yu and Jeong Hong-myeong on 1618, Jo Gyeong and Hong Seok-gi on 1664, Yi Ha-jin on 1680, Yi Ha-gon on 1701, Kim Mae-sun and Gang Jun-heum on 1807 or 1811. A poem of Won Cheon-seok describes a red glow in the east and west of the sky in the late 14th century; its year has not been worked out. All are in the Hanguk munjip chonggan.

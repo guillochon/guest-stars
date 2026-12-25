@@ -352,12 +352,12 @@ Vanden Broecke 2006) not read.*
 - **Register.** 1524 Dec 9.
 
 ### 79. The two long stars of 1529 in China were also seen from Italy and the Levant
-*Likely for August, suggestive for February. Checked 2026-12-21. Not found in SciX, OpenAlex or a web search. Pingré has the summer comet from later writers. From Sanudo's Diarii, vols. 49 and 52*
+*Likely for August, suggestive for January. Checked 2026-12-21, corrected 2026-12-24. Not found in SciX, OpenAlex or a web search. Pingré has the summer comet from later writers. From Sanudo's Diarii, vols. 49 and 52*
 - **August.** The Mingshi has a long star in the 7th month (from 4 August) and Korea a white broom star from 1 September. A letter written in Alexandria in September has a comet like a sword, seen every night for forty days.
   Pingré's bearded comet of July and August was seen in Italy, Germany and France.
-- **February.** The Mingshi has a long star across the sky on 9 February. A letter from Brescia of about 18 February says a comet had been seen on two nights.
+- **January.** Chinese texts have a long star on 24 and 26 January; the Mingshi's date of 9 February is a slip (no. 227). A letter from Brescia of 19 February says a comet had been seen on two nights.
 - **Could be wrong.** None of the letters gives a direction. The Alexandria letter was copied without its day, and part of it is hearsay from Jerusalem. "Long star" can also mean an aurora.
-- **Register.** 1529 Feb 9; 1529 Aug.
+- **Register.** 1529 Jan 24; 1529 Aug.
 
 ### 80. Sanudo's two comets of 2 December 1510 look like an aurora
 *Suggestive. Checked 2026-12-21. Not found in SciX, OpenAlex or a web search. From the Diarii, vol. 11*
@@ -992,6 +992,9 @@ paper, so we do not know what they say of it. Not found elsewhere in SciX.*
 - **Evidence.** Kujo Kanezane's diary for the 10th day of the 4th month of 1169 has the story from the diviner's grandson. A
   rival said that it was no guest star but the General itself. The story ties it to Go-Sanjo's last illness; he died on 15 June
   1073, when Kappa Lupi stood 10 degrees high in the south at dusk.
+- **The date is loose** (added 2026-12-24). The print of 1906 has a great event "within three days", but the encyclopedia Koji ruien quotes "within three months", and the story only says that the star came in Go-Sanjo's reign,
+  1068 to January 1073. One other strange star is known from those years: "a body like a cloud, and it had light", on 8 March 1071 (Fuso ryakki 29). It has no place, and may be the trail of a fireball of the same night.
+- **The star of 1016 is not a second case.** The print's "reign of Sanjo" is a misprint for Go-Sanjo; the Japanese witness for 1016 falls away.
 - **Could be wrong.** It is a family tale told 96 years later to prove an ancestor right. The star may have been the General itself,
   seen low through thin air, or the tale may borrow the place from the famous star of 1006.
 - **Register.** 1073 May-Jun, type uncertain, graded story.
@@ -1808,15 +1811,16 @@ the first Persian identification is not ours. Iranian journals were not searched
 - **Against it:** the list puts five years between the two, its years are out of order there, and another version puts the pillar in the 4th century.
 - We found nobody who makes the link, but Kronk's entry for 418 has not been read. Do not call it new.
 
-### 227. A Korean poem may confirm the Sicilian comet of January 1528
+### 227. The long light that Kim An-guk remembered was that of January 1529, not 1528
 
-*A possibility. Added 2026-12-24.*
+*Strong. First entered on 2026-12-24 under 1528, and corrected the same day. Not found in SciX; Kronk's Cometography for 1528 and 1529 is not read, so do not call it new.*
 
-- The comet of January 1528 was known only from Littara's history of Noto in Sicily: whitish, ten days, from the third to the fifth hour of the night, low in the west. Pingré fixed the year from its place in the story of the sack of Rome, and thought that compilers had mixed it with the comet of 1538.
-- The title of a poem by Kim An-guk (*Mojae jip* 6), written on 29 December 1532, recalls a "changgeng star" in the 12th month of 1527 (23 December to 21 January), in the southwest, across the lodges Lou to Shen (Aries to Orion), gone in the first month of 1528. Aries and Taurus stand in the west at the hours that Littara gives.
-- **Against it:** the zodiacal light lies in the same place on January evenings. But it does not come for a few weeks and go, and Kim had heard that the Chinese court held rites for the light. No Chinese record of it is known to us.
-- The same title follows the comet of 1532 to 29 December, three days past the last date in the Mingshi.
-- Literature not searched for this link.
+- A poem by Kim An-guk of 29 December 1532 (*Mojae jip* 6) recalls a "changgeng star" in the southwest across the lodges from Lou to Shen, in the 12th month of 1527 and into the next month, and rites at the Chinese court.
+- Chinese texts put the same light in the same stars a year later. Xu Xian: 26 January 1529, from Kui and Lou to Zi and Shen, ending at the Milky Way. Liao Daonan: at the full Moon, 24 January, from the southwest to the northwest. Mingshi 30 has a white vapor that day.
+- The Ming shilu has the rites: on 1 March 1529 the emperor speaks of "a long star of several zhang in the last month of winter". It has no such light in the winter of 1527-28 (a word search).
+- Mingshi 27 puts the star on the first day of spring of the *first* month. The first day of spring was 26 January, still in the 12th month. Our old date, 9 February, was New Year's Day.
+- **What it was:** probably a comet's tail, some 55 to 60 degrees long. The zodiacal light lies along the same stars, but the full Moon was up on 24 January (`research/long_star_1529.py`). No text describes a head or a motion.
+- **Sicily:** the comet of Noto under January 1528 may be this one with a slipped year. Not shown.
 
 ### 228. Two more Korean records for the Sun: the aurora of 8 March 1582 and spots on 28 May 1604
 
@@ -1825,6 +1829,37 @@ the first Persian identification is not ours. Iranian journals were not searched
 - Kwon Mun-hae (*Choganjip* 4) describes a red sky with upright red and white rays from nightfall to dawn on the 14th day of the 2nd month of 1582, which is 8 March, the night of the great storm seen in Europe and Japan. It moved from the northwest through the whole sky to the south.
 - Jo Ik's diary (*Gongsan ilgi*) reports several spots like hen's eggs on the last day of the 4th month of 1604 (28 May), five months before the spot of 24 October. Neither is in Yau's or in Yau and Stephenson's list.
 - We have not checked whether later papers on the storm of 1582 use Kwon's note.
+
+### 229. The six-month star of "1016" in the Rawd al-qirtas is the supernova of 1006
+
+*Firm for two manuscripts. Added 2026-12-24. A check of a point that Goldstein (1965) and Vaquero et al. (2000) discuss, not a discovery.*
+
+- Some copies put the star in AH 406. In Tornberg's edition (1843, p. 99, note 4) manuscripts c and f say, in the sentence that gives the six months, that it began "at the start of Sha'ban of the said year ninety-six": about 3 May 1006.
+- The four locks and the eastern horizon belong to the star of AH 394, the comet of December 1003.
+- With the Japanese witness gone too (no. 129), the Chinese report of 15 May 1016 stands alone.
+- **Could be wrong.** Tornberg does not give every variant, and the manuscripts themselves were not seen.
+
+### 230. The "great new star" of September 1578 was probably Mars
+
+*Likely. Added 2026-12-24. Not found in SciX. Thoren's life of Tycho is not checked.*
+
+- Frederik II asked Tycho on 21 September 1578 about a great new star that the common people had seen (Danske Magazin 2, p. 204), and guessed at a planet himself.
+- Mars was opposite the Sun on 24-25 September, at magnitude -2.7, and rose half an hour after sunset. Venus and Jupiter set within an hour of the Sun (`research/mars_1578.py`).
+- **Could be wrong.** The letter gives no place, color or hour.
+
+### 231. The third comet of October 1607 in Transylvania was probably Venus
+
+*Suggestive. Added 2026-12-24. Not searched in SciX.*
+
+- A chronicle has a third comet from about 21 October for three weeks, far brighter than the first two, which are Halley's comet. Venus was the evening star at -4.7 to -4.9, and set nearly two hours after the Sun (`research/venus_1607.py`).
+- **Could be wrong.** Venus did not vanish about 11 November. Another chronicle puts a comet in the south on 24 October, which would suit Jupiter as well.
+
+### 232. Argelander's steps give nine magnitudes for Nova Ophiuchi 1848
+
+*Firm for May and June 1848, probable from October on. Added 2026-12-24. 28 papers on the star in SciX; no abstract mentions such a reduction.*
+
+- With modern magnitudes for 20 Ophiuchi, HD 155078 and HD 153021, the steps give V 4.9 (7-11 May), 5.6 (21-23 May) and 6.0 (4 June), each to 0.15-0.2 (`research/nova_oph_1848.py`).
+- From October 1848 to April 1849 the star fell from about 7.7 to 8.8. This rests on two comparison stars that we identified from rounded places. If a fainter pair is meant, these six points are 2 magnitudes too bright.
 
 ## Tests over many records
 
@@ -1872,3 +1907,5 @@ the first Persian identification is not ours. Iranian journals were not searched
 | 172 | Do Armenian and Syriac chronicles report the stars of 1054 or 1181? | *Null.* Ten chronicles, the years read whole in most. Michael the Syrian, who recorded other signs of the sky until 1195, has no star in 1180-83. | not kept |
 | 173 | Does the Diário de Pernambuco of Recife report a new star in 1842-1850, the years around Nova Ophiuchi 1848? | *Null.* We searched the machine-read text of the issues to no. 103 of 1850; it is poor in places. | not kept |
 | 174 | Do the collected works of Korean writers (Hanguk munjip chonggan) hold a nova or supernova that the lists lack? | *No nova.* We searched the full text of all 652,000 pieces (Song et al. 2025) for about 70 star words, and read some 630 prose passages with a date nearby and the titles of poems. Every "guest star" was in the register, a comet, a planet or a figure of speech. Most poems were read by title only, and prose without a date nearby was not read. A nameless "new star" brighter than the Pleiades in a poem of Kim Sin-gyeom belongs to about November 1729, from its place in the book; Jupiter, at magnitude -2.2, rose late that evening and probably explains it. | not kept |
+| 175 | Were the Bonn stars BD+24 1111, +57 2594, +45 639 and +5 4542, or Thome's 33 stars missing from the Cape plates, novae? | *Null.* We compared them with Gaia, Tycho-2, VSX, X-ray and Hα catalogs and with 176 asteroids. BD+24 1111 loses its witness of 1851, which was BD+24 1109. +57 2594 and +45 639 are probably ordinary stars. +5 4542 stays open. Three of Thome's stars are Mira variables, and none lies near a known nova. | not kept |
+| 176 | Do the chronicle of Susenyos, the Fezleke of Kâtib Çelebi or Iskandar Beg report the supernova of 1604? | *Null.* Word searches of the first and the last; the Fezleke for AH 1013 read on the page. In 1604 Susenyos was a rebel and no court record was kept. | not kept |

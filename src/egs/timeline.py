@@ -4083,7 +4083,8 @@ CONSTELLATIONS = {
 
 def sky(e: dict) -> list[dict]:
     """Asterisms named in an event's record, in the order in which the text names them."""
-    text = f"{e['title']} {e['detail']}"
+    # People whose family name is also the name of a lodge are not places in the sky.
+    text = re.sub(r"\b(?:Xu Xian|Xu Zonggan|Zhang Meng|Zhang Zhongshu|Zhang Duanyi|Fang Hui)\b", "", f"{e['title']} {e['detail']}")
     hits = []
     for name, (ra, dec, rad) in ASTERISMS.items():
         m = re.search(rf"(?<![\w-]){re.escape(name)}(?![\w-])", text)
@@ -4132,6 +4133,30 @@ CITATIONS += [  # light curves of the supernovae, 2026-12-23
     (r"Cadonau & Leibundgut 1990", "https://ui.adsabs.harvard.edu/abs/1990A%26AS...82..145C/abstract"),
 ]
 CITATIONS[:0] = [  # sources beyond the standard catalogs, 2026-12-24
+    (r"Xu Xian, Xu Xiangyang Xiyuan zaji", "https://zh.wikisource.org/wiki/%E5%BE%90%E8%A5%84%E9%99%BD%E8%A5%BF%E5%9C%92%E9%9B%9C%E8%A8%98"),
+    (r"Liao Daonan, Diange cilin ji 16", "https://zh.wikisource.org/wiki/%E6%AE%BF%E9%96%A3%E8%A9%9E%E6%9E%97%E8%A8%98_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B716"),
+    (r"Rawd al-qirtas \(ed\. Tornberg 1843\), p\. 99", "https://archive.org/details/annalesregummaur01alibuoft/page/n414"),
+    (r"Song huiyao, Ruiyi 1, leaf 10", "https://commons.wikimedia.org/wiki/File:CADAL01040808_%E5%AE%8B%E6%9C%83%E8%A6%81%E7%A8%BF%C2%B7%E7%AC%AC%E4%BA%94%E5%8D%81%E4%BA%8C%E5%86%8A.djvu"),
+    (r"Zhu Xi, Hui'an ji 13", "https://zh.wikisource.org/wiki/%E6%99%A6%E8%8F%B4%E9%9B%86_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7013"),
+    (r"Songshi quanwen 27", "https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2%E5%85%A8%E6%96%87_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B727%E4%B8%8A"),
+    (r"Koji ruien, quoting Gyokuyo 3", "https://dl.ndl.go.jp/pid/1873317/1/80"),
+    (r"Fuso ryakki 29", "https://dl.ndl.go.jp/pid/991096/1/418"),
+    (r"Minamoto no Toshifusa, Suisaki, 28 August 1080", "https://dl.ndl.go.jp/pid/1918017/1/63"),
+    (r"Ibn al-Qadi, Durrat al-hijal 3, p\. 280", "https://raw.githubusercontent.com/OpenITI/1025AH/master/data/1025IbnQadiMaknasi/1025IbnQadiMaknasi.DurratHijal/1025IbnQadiMaknasi.DurratHijal.Sham19Y0132965-ara1.completed"),
+    (r"Bekli et al\. 2019", "https://doi.org/10.1017/s0957423918000103"),
+    (r"Bielz 1862, p\. 155", "https://archive.org/details/verhandlung1315186264sieb"),
+    (r"Chronicle of Susenyos \(Beta masaheft\)", "https://betamasaheft.eu/works/LIT3951ChronSusenyos"),
+    (r"Iskandar Beg Munshi, Alam-ara-yi Abbasi \(tr\. Savory\) 2, p\. 1162", "https://archive.org/details/monshi-shah-abbas-english"),
+    (r"Danske Magazin 2, p\. 204", "https://archive.org/details/danskemagazin01unkngoog/page/n610"),
+    (r"Jengtung State Chronicle \(tr\. Mangrai 1981\), p\. 274", "https://doi.org/10.3998/mpub.19301"),
+    (r"Argelander 1848", "https://ui.adsabs.harvard.edu/abs/1848AN.....28...33A/abstract"),
+    (r"Schmidt 1866", "https://ui.adsabs.harvard.edu/abs/1866AN.....67...89S/abstract"),
+    (r"Astronomische Nachrichten 129 \(1892\), cols\. 75-80", "https://ui.adsabs.harvard.edu/abs/1892AN....129...75C/abstract"),
+    (r"our calculation \(long_star_1529\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/long_star_1529.py"),
+    (r"our calculation \(venus_1607\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/venus_1607.py"),
+    (r"our calculation \(mars_1578\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/mars_1578.py"),
+    (r"our calculation \(nova_oph_1848\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/nova_oph_1848.py"),
+    (r"al-Maqdisi, Tuhfat al-albab \(1668\)", "https://hdl.handle.net/2027/mdp.39015081446661"),
     (r"Kim An-guk, Mojae jip 6", "https://db.itkc.or.kr/dir/node?dataId=ITKC_MO_0108A_0080_010_0880"),
     (r"Kim Jong-jik, Jeompiljae jip 7", "https://db.itkc.or.kr/dir/node?dataId=ITKC_MO_0066A_0070_010_0360"),
     (r"Kwon Mun-hae, Choganjip 4", "https://db.itkc.or.kr/dir/node?dataId=ITKC_MO_0196A_0060_010_0010"),
@@ -4346,7 +4371,6 @@ CITATIONS[:0] = [  # sources beyond the standard catalogs, 2026-12-24
     (r"Deichmüller 1900", "https://ui.adsabs.harvard.edu/abs/1900AN....153..281D/abstract"),
     (r"Thome 1896", "https://ui.adsabs.harvard.edu/abs/1896AJ.....16..106T/abstract"),
     (r"Plummer 1870", "https://doi.org/10.1093/mnras/30.6.156"),
-    (r"al-Maqdisi, Tuhfat al-albab \(1668\)", "https://archive.org/details/AAskZad-1154524"),
     (r"al-Maqdisi, summary of the Tuhfa \(1681\)", "https://wellcomecollection.org/works/su7jva58"),
     (r"Müneccimbaşı, Camiü'd-düvel", "https://archive.org/details/Camiud-DuvelOsmanlnTarihi1299-1481-MuneccimbasmAhmedB.Lutfullah"),
     (r"Iskandar Beg Munshi, Alam-ara-yi Abbasi \(tr\. Savory\) 1, pp\. [\d-]+", "https://archive.org/details/in.ernet.dli.2015.38521"),

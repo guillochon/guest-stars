@@ -41,7 +41,8 @@
   "move": {
    "The tail was split": "china",
    "Hayakawa et al. (2021) compute": "china",
-   "By our calculation these were the nights": "meso"
+   "Yazdi compares": "meso",
+   "They fit the nights": "meso"
   }
  },
  {
@@ -83,7 +84,8 @@
   "title": "Halley's comet",
   "summary": "Halley's comet returned in the summer of 912, but more than one comet was seen that year, and the reports are hard to tell apart.",
   "move": {
-   "The passage gives no year": "meso"
+   "This copy gives no year": "meso",
+   "Halley's comet did all of this": "meso"
   }
  },
  {
@@ -125,7 +127,9 @@
    "It says that a large yellow": "china",
    "By our calculation it rose no higher": "rome",
    "Stephenson, Clark and Crawford (1977)": "rome",
-   "Elias of Nisibis, who lived": "meso"
+   "Elias of Nisibis, who lived": "meso",
+   "The Song huiyao says": "china",
+   "Some copies put it": "meso"
   }
  },
  {
@@ -137,10 +141,9 @@
    "Goldstein and Ho": "study",
    "Jiang and Zhao": "study",
    "The supernova itself": "study",
-   "Two other texts": "study",
-   "A Japanese diary": "study",
-   "Some copies of the Moroccan": "study",
-   "Both are usually": "study"
+   "Another text has": "study",
+   "This is a copying error": "study",
+   "Some copies of a Moroccan": "study"
   }
  },
  {
@@ -202,7 +205,9 @@
    "The star was still there": "japan",
    "Kanezane's diary": "japan",
    "The Song official Zhao": "china",
-   "Those who knew the stars": "china"
+   "Those who knew the stars": "china",
+   "On 3 January 1182": "china",
+   "This is probably the guest star": "china"
   }
  },
  {
@@ -303,6 +308,18 @@
   "title": "Broom star south of Tianjin",
   "summary": "This comet was seen from the last day of 1490 until February 1491. Korean scholars measured its place night after night.",
   "move": {}
+ },
+ {
+  "year": 1529,
+  "when": "Jan 24",
+  "title": "Long star across the sky",
+  "summary": "In late January 1529 a long pale light, probably the tail of a comet, was seen in the evening sky of China. A Korean writer recalled it later, and a letter from Italy may speak of the same comet.",
+  "move": {
+   "It may be the same object": "rome",
+   "The zodiacal light": "study",
+   "The light was probably": "study",
+   "On 1 March the emperor": "china"
+  }
  },
  {
   "year": 1531,
@@ -424,7 +441,8 @@
    "It was also recorded in China.": "summary",
    "Richard Cocks, head": "japan",
    "It rose so near the Sun": "japan",
-   "The Vietnamese ministers": "china"
+   "The Vietnamese ministers": "china",
+   "The chronicle of King Susenyos": "meso"
   }
  },
  {
@@ -437,7 +455,10 @@
    "Richard Cocks, head": "japan",
    "By our calculation the Armenian month": "meso",
    "The woodblock print": "china",
-   "Ho Peng Yoke dates": "china"
+   "Ho Peng Yoke dates": "china",
+   "One came out on 9": "meso",
+   "Pagans outside": "meso",
+   "The Jesuit Pedro": "meso"
   }
  },
  {
@@ -626,7 +647,10 @@
   "summary": "Halley's comet was seen from September to November 1607 in China, Korea, Japan, Europe and Mexico.",
   "move": {
    "A chronicle of the Tsugaru": "japan",
-   "We know of no comet": "japan"
+   "We know of no comet": "japan",
+   "The first two fit": "rome",
+   "The third appeared about": "rome",
+   "By our calculation it was probably Venus": "rome"
   }
  },
  {
@@ -711,17 +735,6 @@
    "After more than a month": "china",
    "It moved as far": "china",
    "By our calculation it stood 8": "china"
-  }
- },
- {
-  "year": 1528,
-  "when": "Jan",
-  "title": "Comet in Pisces",
-  "summary": "In January 1528 a whitish comet was reported low in the west from Noto in Sicily. A Korean writer recalls a long pale light in the southwest in the same weeks.",
-  "move": {
-   "Kim An-guk had heard": "korea",
-   "The month, the place low": "korea",
-   "The zodiacal light, a faint": "korea"
   }
  },
  {

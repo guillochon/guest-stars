@@ -7760,5 +7760,107 @@
     "lang": "en",
     "text": "Estimations of the magnitude of the Nova have been made on the following nights: 1892 November 18, 26; December 9, 12, 22, 23; and 1893 January 2 and 10. ==The mean magnitude given by these observations is 9·7, and it would appear that no sensible changes of magnitude have taken place during the interval over which these observations extend.==",
     "en": ""
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "gap": 0,
+    "rank": 47,
+    "at": "Uppsala",
+    "image": "1892-duner",
+    "w": 1000,
+    "h": 291,
+    "box": [
+      [
+        0.075,
+        0.27,
+        0.295,
+        0.07
+      ],
+      [
+        0.075,
+        0.74,
+        0.605,
+        0.07
+      ]
+    ],
+    "who": "N. C. Dunér",
+    "work": "Letter from Uppsala, 4 February 1892, Astronomische Nachrichten 129, 62",
+    "short": "Dunér at Uppsala, 1892",
+    "how": "The observer’s own letter, written two days after the first sighting.",
+    "print": "Printed in the Astronomische Nachrichten 129, 62 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129S..59C",
+    "lang": "de",
+    "text": "Unmittelbar nach dem Empfang Ihrer Depesche suchte ich am 2. d. M. den neuen Stern auf … ==Der Stern war von der Grösse 5.5== und eine gelbe Farbe nicht zu verkennen. … ==Gestern erschien der Stern fast ebenso hell wie χ Aurigae, also etwa 5m0==; aber auch heute war er gewiss noch nicht so hell wie χ.",
+    "en": "As soon as I had received your telegram, I looked for the new star on the 2nd of this month … ==The star was of magnitude 5.5==, and its yellow color could not be mistaken. … ==Yesterday the star appeared almost as bright as Chi Aurigae, that is, about 5.0==; but today too it was certainly not yet as bright as Chi."
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "gap": 0,
+    "rank": 48,
+    "at": "Turin",
+    "image": "1892-porro",
+    "w": 1000,
+    "h": 116,
+    "box": [
+      [
+        0.165,
+        0.28,
+        0.52,
+        0.15
+      ],
+      [
+        0.17,
+        0.45,
+        0.78,
+        0.15
+      ]
+    ],
+    "who": "F. Porro",
+    "work": "Letter from Turin, 4 February 1892, Astronomische Nachrichten 129, 62",
+    "short": "Porro at Turin, 1892",
+    "how": "The observer’s own letter, written on the next day.",
+    "print": "Printed in the Astronomische Nachrichten 129, 62 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129S..59C",
+    "lang": "it",
+    "text": "Jeri sera ho osservato la Nova fra χ Aurigae e β Tauri. Così ad occhio nudo, come nel cercatore e nel refrattore di Merz, ==la Nova supera notevolmente lo splendore di χ Aurigae==, che nell’ Uranometria Oxoniensis è valutata della grandezza 5.08. ==Credo che nella medesima scala la Nova non debba discostarsi molto dalla grandezza 4.7.==",
+    "en": "Yesterday evening I observed the nova between Chi Aurigae and Beta Tauri. To the naked eye, in the finder and in the Merz refractor alike, ==the nova clearly surpasses the brilliance of Chi Aurigae==, which the Oxford catalog puts at magnitude 5.08. ==I believe that on the same scale the nova cannot be far from magnitude 4.7.=="
+  },
+  {
+    "year": 1892,
+    "when": "Feb 1",
+    "title": "Nova Aurigae 1892",
+    "gap": 0,
+    "rank": 49,
+    "at": "Geneva",
+    "image": "1892-kammermann",
+    "w": 1000,
+    "h": 314,
+    "box": [
+      [
+        0.605,
+        0.45,
+        0.385,
+        0.13
+      ],
+      [
+        0.01,
+        0.585,
+        0.75,
+        0.13
+      ]
+    ],
+    "who": "A. Kammermann",
+    "work": "Letter from Geneva, 5 February 1892, Astronomische Nachrichten 129, 75",
+    "short": "Kammermann at Geneva, 1892",
+    "how": "The observer’s own letter, written on the next day.",
+    "print": "Printed in the Astronomische Nachrichten 129, 75 (1892). Scan from the NASA Astrophysics Data System.",
+    "url": "https://adsabs.harvard.edu/full/1892AN....129...75C",
+    "lang": "de",
+    "text": "Ich habe gestern Abend die Nova aufgesucht. Dieselbe ist von etwas röthlicher Farbe und ==an Helligkeit gleich oder nur sehr wenig heller als χ Aurigae==; diese beiden Sterne wären ziemlich gut, trotz Mondscheins, mit blossem Auge sichtbar.",
+    "en": "I looked for the nova yesterday evening. It is of a somewhat reddish color, and ==in brightness equal to Chi Aurigae or only very little brighter==; both stars would be visible to the naked eye fairly well in spite of the moonlight."
   }
 ]

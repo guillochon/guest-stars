@@ -6638,9 +6638,9 @@
  },
  {
   "year": 1529,
-  "when": "Feb 9",
+  "when": "Jan 24",
   "title": "Long star across the sky",
-  "rank": 1,
+  "rank": 2,
   "image": "ccl-1529-mingshi",
   "w": 127,
   "h": 900,
@@ -6670,7 +6670,7 @@
   "gap": 210,
   "by": "John Williams, Observations of Comets from B.C. 611 to A.D. 1640 (London, 1871), p. 91",
   "by_url": "https://archive.org/details/observationsofco00will/page/n132",
-  "note": "The passage stands under the heading “Guest stars”. Leih Chun (lichun), “the beginning of spring”, falls in early February."
+  "note": "The passage stands under the heading “Guest stars”. Leih Chun (lichun) is “the beginning of spring”. By the calendar it fell on 26 January 1529, before the new year of 9 February, so the first month given here is a mistake."
  },
  {
   "year": 1529,
@@ -11720,5 +11720,23 @@
   "print": "The edition of Hikida Toshiaki, printed in Japan in 1884.",
   "url": "https://archive.org/details/dai-viet-su-ky-toan-thu_202604/%C4%90%E1%BA%A1i%20Vi%E1%BB%87t%20s%E1%BB%AD%20k%C3%BD%20to%C3%A0n%20th%C6%B0%20vol%207/page/n2/mode/1up",
   "gap": 205
+ },
+ {
+  "year": 1529,
+  "when": "Jan 24",
+  "title": "Long star across the sky",
+  "rank": 1,
+  "gap": 0,
+  "at": "Haiyan",
+  "who": "Xu Xian",
+  "work": "Xu Xiangyang Xiyuan zaji (Notes from the Western Garden)",
+  "short": "Xu Xian, about 1529",
+  "how": "Xu Xian lived at Haiyan near the coast of Zhejiang and wrote down events of the time.",
+  "print": "The text is that of the edition on Wikisource.",
+  "url": "https://zh.wikisource.org/wiki/%E5%BE%90%E8%A5%84%E9%99%BD%E8%A5%BF%E5%9C%92%E9%9B%9C%E8%A8%98",
+  "lang": "zh",
+  "text": "嘉靖戊子十二月十七日，立春，==是晚長庚西見，起奎婁，抵觜參，至天漢而止==。",
+  "en": "On the 17th day of the 12th month of the year wuzi of Jiajing [26 January 1529], the start of spring, ==a changgeng was seen in the west in the evening. It rose from Kui and Lou [in Andromeda and Aries], reached Zi and Shen [in Orion], and stopped at the Milky Way.==",
+  "held": "No picture of the printed page is shown, because we found only the text. The old printings of this work are free of copyright: a reader who has access to one could contribute a photograph."
  }
 ]

@@ -6662,5 +6662,81 @@
   "held": "We found no scan of the printed page. The link below opens the typed copy.",
   "note": "The 2nd of Meskerem 1875 is 12 September 1882. The month of Tahsas ended in early January 1883.",
   "rank": 7
+ },
+ {
+  "year": 837,
+  "when": "Mar 22",
+  "title": "Halley's comet",
+  "rank": 2,
+  "gap": 0,
+  "at": "Baghdad",
+  "image": "837-kindi-maqdisi",
+  "w": 1000,
+  "h": 479,
+  "box": [
+   [
+    0.54,
+    0.2,
+    0.29,
+    0.17
+   ],
+   [
+    0.05,
+    0.2,
+    0.37,
+    0.15
+   ],
+   [
+    0.47,
+    0.37,
+    0.51,
+    0.16
+   ]
+  ],
+  "who": "Al-Kindi, quoted by al-Maqdisi",
+  "work": "Tuhfat al-albab (The gift for minds), on the comet of the year 222",
+  "short": "Al-Kindi at Baghdad, 837",
+  "how": "Al-Kindi measured the comet himself. This treatise of 1668 copies the account, because the original is lost.",
+  "print": "A handwritten copy at the University of Michigan. Public domain, by way of HathiTrust.",
+  "url": "https://hdl.handle.net/2027/mdp.39015081446661",
+  "lang": "ar",
+  "text": "الحوت الى الدلو فى كل ليلة سيرا قليلا ضعيفا الى ان ينتهى فى ليلة من الليالى ==اربع درج من الدلو== … ==فى الليلة الثانية فوجده فى عشرين درجة ودقايق من الجدى== فسار فى ليلة واحدة منكوسا نحو اربعة عشر درجة وكان قبل ذلك يسير اقل من درجة فى ليلة واكثر من درجة فى اخرى ثم ظفر هذه الظفرة دفعة واحدة وهذا لا يشبه شيا من الحركات الفلكية ولا يجرى فى طريقها",
+  "en": "[It went backward from] Pisces into Aquarius, every night a small, weak step, until on one of the nights it reached ==4 degrees of Aquarius==. … ==On the second night he found it at 20 degrees and some minutes of Capricorn.== So in one night it went backward about 14 degrees. Before that it had gone less than a degree in one night and more than a degree in another. Then it made this leap all at once, and this is like none of the motions of the heavens and does not follow their way.",
+  "note": "The copyist left a gap in the second line, after “Aquarius”. The passage goes on with the next nights, when the comet stood at 21 degrees of Sagittarius, 29 of Libra and 22 of Virgo."
+ },
+ {
+  "year": 912,
+  "when": "May 15",
+  "title": "Halley's comet",
+  "rank": 2,
+  "gap": 0,
+  "at": "Islamic world",
+  "image": "912-maqdisi",
+  "w": 1000,
+  "h": 480,
+  "box": [
+   [
+    0.28,
+    0.05,
+    0.47,
+    0.16
+   ],
+   [
+    0.02,
+    0.7,
+    0.89,
+    0.16
+   ]
+  ],
+  "who": "An astrologer, probably Ibn Hibinta of Baghdad, quoted by al-Maqdisi",
+  "work": "Tuhfat al-albab (The gift for minds), a passage from a book called al-Mughni",
+  "short": "Al-Mughni, on a comet of 912",
+  "how": "The astrologer writes of a comet “in our days”. This treatise of 1668 copies the passage.",
+  "print": "A handwritten copy at the University of Michigan. Public domain, by way of HathiTrust.",
+  "url": "https://hdl.handle.net/2027/mdp.39015081446661",
+  "lang": "ar",
+  "text": "صاحب المغنى ==وقد ظهر فى ايامنا كوكب ذوابه== وكان ابتداء ظهوره فى برج الجوزا بالمشرق والشمس بالسرطان وهو يسير منكوسا بل سار سيرا مستويا على توالى البروج الى ان قطع الجوزا والسرطان ولحق بالشمس ثم ظفر ظفرة واسعة الى برج الاسد وكان مغربا ==منها ثم ظهر فى المغرب بعد غروب الشمس وكان طاعنا فى الشمال== ثم تراجع حتى تقرب من وسط السماء",
+  "en": "The author of al-Mughni [says]: ==In our days a star with locks appeared.== It first appeared in the sign of Gemini in the east, with the Sun in Cancer. It went backward; rather, it went straight on in the order of the signs, until it had crossed Gemini and Cancer and reached the Sun. Then it made a wide leap to the sign of Leo and was west of it. ==Then it appeared in the west after sunset, far to the north.== Then it turned back until it drew near the middle of the sky.",
+  "note": "“It went backward” is probably a slip for “it did not go backward”, as the copy at Princeton has it."
  }
 ]
