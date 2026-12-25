@@ -14724,5 +14724,144 @@
   "text": "==» Les observations de la comète d'Encke ont été très difficiles, à cause de la faiblesse de l'astre. »==",
   "url": "https://archive.org/details/ComptesRendusAcademieDesSciences0119/page/n1184",
   "rank": 1
+ },
+ {
+  "year": 1681,
+  "when": "Mar-Apr",
+  "title": "Broom star at Zhen",
+  "rank": 2,
+  "gap": 25,
+  "image": "1681-hoorn",
+  "w": 1000,
+  "h": 236,
+  "box": [
+   [
+    0.7,
+    0.2,
+    0.28,
+    0.2
+   ],
+   [
+    0.01,
+    0.4,
+    0.97,
+    0.2
+   ],
+   [
+    0.01,
+    0.6,
+    0.97,
+    0.2
+   ],
+   [
+    0.01,
+    0.8,
+    0.89,
+    0.19
+   ]
+  ],
+  "at": "Hoorn",
+  "who": "A chronicler of Hoorn",
+  "work": "Kronijk van Hoorn, p. 249",
+  "short": "Chronicle of Hoorn, 1681",
+  "how": "From a chronicle of the town that goes on to 1706. The writer had seen the great comet of the winter.",
+  "print": "Getty Research Institute, by way of the Internet Archive.",
+  "url": "https://archive.org/details/gri_33125010718365/page/n304",
+  "lang": "nl",
+  "text": "Dit duurde tot in de Maant February 1681. wanneer hy geheel verdwenen is. ==Naderhand is ’er op den 9. Maart en ook op den 21. April wederom een Comeet gesien / ’t geen eenige meenden deselve / en sommige een andere te wesen.==",
+  "en": "This lasted until the month of February 1681, when it was gone altogether. ==Afterwards a comet was seen again on 9 March and also on 21 April, which some thought to be the same and some another.=="
+ },
+ {
+  "year": 1702,
+  "when": "Apr",
+  "title": "Comet 1702",
+  "rank": 1,
+  "gap": 0,
+  "image": "1702-bianchini",
+  "w": 1000,
+  "h": 357,
+  "box": [
+   [
+    0.03,
+    0.1,
+    0.95,
+    0.09
+   ],
+   [
+    0.03,
+    0.19,
+    0.95,
+    0.09
+   ],
+   [
+    0.03,
+    0.28,
+    0.8,
+    0.09
+   ],
+   [
+    0.54,
+    0.74,
+    0.44,
+    0.09
+   ],
+   [
+    0.03,
+    0.83,
+    0.95,
+    0.09
+   ],
+   [
+    0.03,
+    0.92,
+    0.43,
+    0.08
+   ]
+  ],
+  "at": "Rome",
+  "who": "Francesco Bianchini",
+  "work": "Astronomicae ac geographicae observationes selectae (Selected observations), p. 21",
+  "short": "Bianchini, Rome, 20 April 1702",
+  "how": "From Bianchini’s own observing diary, printed after Bianchini’s death.",
+  "print": "Verona, 1737. Internet Archive.",
+  "url": "https://archive.org/details/francisciblanch00bian/page/n52",
+  "lang": "la",
+  "text": "Dum attenderem eius appulsum ad meridianum intuens Orientem ==versus vidi paucis gradibus supra horizontem inter Asterismos Delphini, Cygni, & Aquilae speciem quandam stellae nebulosae, quam ibi cum non meminissem antea observasse suspicatus sum Cometam esse.== … Ab hora igitur 12. 25. ad horam 15. 30. circiter ==cum observassem, reperi horis tribus processisse contra ordinem signorum per gradus circuli maximi circiter duos.==",
+  "en": "While I waited for its [the star Spica’s] arrival at the meridian and looked toward the east, ==I saw a few degrees above the horizon, among the constellations of the Dolphin, the Swan and the Eagle, the likeness of a nebulous star. As I did not remember having seen one there before, I suspected that it was a comet.== … So ==when I had observed it== from 12:25 to about 15:30, ==I found that in three hours it had moved about two degrees of a great circle, against the order of the signs.==",
+  "note": "The hours are counted from noon."
+ },
+ {
+  "year": 1556,
+  "when": "Mar 1",
+  "title": "Broom star beside Jinxian",
+  "rank": 3,
+  "gap": 0,
+  "image": "1556-beninga",
+  "w": 1000,
+  "h": 167,
+  "box": [
+   [
+    0.2,
+    0.53,
+    0.79,
+    0.22
+   ],
+   [
+    0.02,
+    0.76,
+    0.7,
+    0.23
+   ]
+  ],
+  "at": "East Frisia",
+  "who": "Eggerik Beninga",
+  "work": "Volledige chronyk van Oostfrieslant (Chronicle of East Frisia), p. 836",
+  "short": "Beninga, East Frisia, 1556",
+  "how": "Beninga, a nobleman of East Frisia, was alive when the comet was seen.",
+  "print": "Emden, 1723. Google Books, by way of the Internet Archive.",
+  "url": "https://archive.org/details/volledigechrony00benigoog/page/n872",
+  "lang": "nds",
+  "text": "==Den 5. Martii heft sick een grouwelicke Cometa mit eenen langen Schwantz XIV. daege laten sehen.==",
+  "en": "==On 5 March a dreadful comet with a long tail let itself be seen, for 14 days.=="
  }
 ]

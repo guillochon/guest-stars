@@ -559,7 +559,7 @@ Vanden Broecke 2006) not read.*
 *Likely. Added before 2026-12-21. Not found in SciX.*
 - **Evidence.** Saturn, at magnitude 0.6, stood 0.9° from the Moon before dawn on 5 January, the day the Korean record says
   that a guest star trespassed against the Moon. Stephenson & Green (2009) find a nova plausible.
-- **Could be wrong.** Court astronomers should have known Saturn.
+- **Could be wrong.** Court astronomers should have known Saturn. But they missed it in two other cases (no. 233).
 - **Register.** 1399 Jan 5.
 
 ### 12. The guest star of 5 April 1527 was probably Jupiter
@@ -1047,14 +1047,17 @@ paper, so we do not know what they say of it. Not found elsewhere in SciX.*
 
 ### 134. Two Korean guest stars, of April 1702 and February 1760, are known comets
 
-*Strong for 1760, likely for 1702. Added 2026-12-23. Not searched.*
+*Strong. Added 2026-12-23; 1702 tested against a diary from Rome 2026-12-24. Not searched.*
 
 - **Claim.** The guest star of 22-23 April 1702 is the comet C/1702 H1, and the one of 9-19 February 1760 is C/1760 B1.
 - **Evidence.** We computed both comets from their published orbits. In 1702 the comet was 0.06 of the Earth's distance away
   and moved about 10 degrees in a day, from Aquila to Ophiuchus, as the Korean star did. In February 1760 C/1760 B1 climbed
   from beside Eta Leonis to the north, along Xuanyuan, on the dates of the Korean reports.
-- **Could be wrong.** The Korean place for 22 April 1702 is only a lodge, a strip of the whole sky.
-- **Register and code.** 1702 Apr; 1760 Jan (Comet 1759 II). `research/tianjun_1759.py`. See also no. 118.
+- **Test for 1702.** JPL's orbit uses data from 23 April on. Bianchini in Rome measured the comet on 20 and 21 April (*Observationes*, 1737, p. 21); the
+  orbit misses those places by 2.0° and 0.1°. The Korean measurement of 23 April (10 du from Dou, 49 du from the pole) lies more than 20° off the path. Read
+  as 79 du, and west of Dou, it lies 0.9° from the path. That reading is our conjecture: 四 for 七, and a free choice of side.
+- **Could be wrong.** The comet left the lodge Nü on 20 April, two days before the Korean date. The Korean place for 22 April 1702 is only a lodge, a strip of the whole sky.
+- **Register and code.** 1702 Apr; 1760 Jan (Comet 1759 II). `research/tianjun_1759.py`, `research/comet_1702.py`. See also no. 118.
 
 ### 137. A Korean encyclopedia files Kepler's supernova twice, the second time 60 years late
 
@@ -1861,6 +1864,66 @@ the first Persian identification is not ours. Iranian journals were not searched
 - With modern magnitudes for 20 Ophiuchi, HD 155078 and HD 153021, the steps give V 4.9 (7-11 May), 5.6 (21-23 May) and 6.0 (4 June), each to 0.15-0.2 (`research/nova_oph_1848.py`).
 - From October 1848 to April 1849 the star fell from about 7.7 to 8.8. This rests on two comparison stars that we identified from rounded places. If a fainter pair is meant, these six points are 2 magnitudes too bright.
 
+### 233. Three of four Korean guest stars beside the Moon or Venus were Saturn
+
+*Likely. Added 2026-12-24. The match of 1163 is known (Guo et al. 2026); the set as a whole was not searched for.*
+
+- **Claim.** Before 1600 four dated Korean records say that a guest star trespassed against the Moon or Venus: January 868, 10 August 1163, 3 May 1356
+  and 5 January 1399. In all but that of 1356 the star was Saturn, which the record did not recognize.
+- **Evidence.** Saturn stood 1.0°, 0.6° and 0.9° from the place. We ran the same test on 600 other months at the same age of the Moon, or on 120 other
+  Januaries for Venus. Within 3°, 0.37 matches are expected by chance, and three or more come up about once in 500 trials.
+- **Could be wrong.** The set is small, and each match was known before we made the test.
+- **Consequence.** A Korean guest star "against the Moon" is a poor candidate for a supernova or nova until the planets are checked. This bears on 1163, for
+  which an earlier outburst at the place of Kepler's supernova and the remnant G4.8+6.2 have been proposed.
+- **Also.** The guest star of 1437 has no planet within 25°, so it stays a nova candidate.
+- **Register and code.** 868 Jan; 1163 Aug 10; 1399 Jan 5. `research/korean_guest_stars.py`. See nos. 11 and 179.
+
+### 234. The great star in Cancer of the Bustan al-jami' was Halley's comet of 1066
+
+*Likely. Added 2026-12-24. No study of the notice found in SciX.*
+
+- **Claim.** The Syrian chronicle (about 1196) reports under AH 457 (1064-65) a great star in Cancer with a lock of hair behind it and in front of it. It was
+  Halley's comet, under a year one too early.
+- **Evidence.** By our calculation the comet was in the sign of Cancer on the evenings of about 25 to 27 April 1066, days after it was nearest to the Earth. The next
+  entry, AH 458, reports a conjunction in Virgo; Jupiter and Saturn met there in September 1067, in AH 459. So the chronicle is a year early at this point.
+- **Also.** Its star with a lock under AH 328 is probably the comet of autumn 941, because the deaths in that entry belong to AH 330 and 331. It tells the comet of
+  1106 twice, under AH 497 and 499, as we had concluded for the row of 1104.
+- **Could be wrong.** The conjunction does not name its planets, and two elements of our orbit are interpolated.
+- **Register and code.** 1066 Apr 2; 941 Aug-Sep; 1104; 1145 Apr 15. `research/halley_1066.py`.
+
+### 235. The tailed star over Egypt "in 1053" is probably the comet of 1056
+
+*Suggestive. Added 2026-12-24. Not searched.*
+
+- **Claim.** Mukhtar Pasha's table of dates (1893, p. 223) puts a star with a long tail over Egypt from the 12th to the 15th of Jumada II AH 445 (autumn 1053). It is the
+  comet of AH 448 under the wrong year.
+- **Evidence.** Ibn al-Jawzi's comet of 1056 began in the second ten days of the same month, ended in the middle of the next, and is said to have been seen in Egypt. The table
+  has no comet under AH 448, and we know no other report for autumn 1053.
+- **Could be wrong.** The table names no source, and a comet seen for four days in 1053 is possible.
+- **Consequence.** It is no witness to the supernova of 1054.
+- **Register.** 1056 Aug-Sep.
+
+### 236. A Dutch chronicle may confirm the Vietnamese comet of 18 April 1681
+
+*Suggestive. Added 2026-12-24. No other report found in Pingré, SciX or about 290 Dutch and German texts.*
+
+- **Claim.** The Toan thu's broom star at Zhen on 18 April 1681, which nobody else was known to report, may be the comet seen at Hoorn in Holland on 21 April.
+- **Evidence.** The chronicle of Hoorn (1706, p. 249) says that a comet was seen again on 9 March and 21 April, "which some thought to be the same and some another". The great comet
+  of 1680 was then of about magnitude 11 by a simple brightness law. Zhen stood 16° to 22° high at Hoorn that evening.
+- **Could be wrong.** Hoorn gives no place in the sky. Venus was brilliant in the evening, with Jupiter beside it, and may have been taken for a comet.
+- **Register.** 1681 Mar-Apr.
+
+### 237. A diary of November 1572 in Seoul may mention Tycho's supernova
+
+*Suggestive. Added 2026-12-24. No study found in SciX; Korean papers not searched.*
+
+- **Claim.** On 25 November 1572 Yu Hui-chun wrote in the diary Miam ilgi that "changes in the stars have been many of late". The guest star, which Yi I puts in the same lunar
+  month without a day, is probably meant.
+- **Evidence.** The remark stands alone at the end of the day (vol. 3, p. 284, read on the page). In the next days the diary has officials and the king speaking of omens that come one
+  upon another.
+- **Could be wrong.** The diary names no guest star and no place, and "many" suggests more than one sign.
+- **Register.** 1572 Nov 8.
+
 ## Tests over many records
 
 | No. | Question | Result | Code |
@@ -1884,7 +1947,7 @@ the first Persian identification is not ours. Iranian journals were not searched
 | 104 | Is the supernova that left Vela Junior in the register? | *Null.* With the distance and age of Suherli et al. (2026), it exploded between about 1300 BCE and 400 CE, peaked near magnitude -3 to -6 with up to three magnitudes of dust, and culminated 15 to 20 degrees high at Luoyang, Babylon and Memphis. Two southern stars of China fall in the window. The guest star of 107, south-west of Hu, was placed by Stephenson & Green near declination -45 and galactic latitude -20 to -25, about 20 degrees from the remnant, which lies south-east of Hu. The torch-like star of 178-184 stood low in the south-east, where the remnant's place rises, but for little more than ten days, when a supernova this bright would last for months. Most of the window has no surviving systematic watch of the sky, so the silence says little. | `research/vela_junior.py` |
 | 108 | Do comets that nobody has tied to a known one come back at even intervals, on one orbit? | *Null, and a weak test.* 376 records up to 1700 have a season and a named place. The best set, 15 comets 41.7 years apart from 730 to 1314, is no better than chance: 17% of 200 shuffles of the years do as well, and 26% with another set of random orbits. For periods over 100 years 37% do. The records are too loose for this: the 20 usable returns of Halley's comet, taken alone, would not pass the 95% level either, so a lost comet with three to ten returns could be there unseen. | `research/comet_periods.py` |
 | 109 | Were the stars that vanished from the catalogs of 1612-1894 asteroids, or Uranus or Neptune? | *Null.* For 18 vanished stars, from Scheiner's of 1612 to Shackleton's of 1894, none of 148 bright asteroids, nor Uranus or Neptune, was within 3° of the place and bright enough. As a check, the same code puts Neptune 0.02° from the star that Lalande logged in 1795. It could still be wrong where a date is off; comets and fainter asteroids were not tried. Not searched. | `research/vanished_stars.py` |
-| 110 | Do the wrong planets that Guo et al. (2026) list as possible guest stars have a guest star beside them in the register? | *Null.* They count 17 entries (18 dates, 466-1334) where the Moon is said to have hidden a planet that was not there and no copying slip explains it. No comet or guest star of the register was in the same place within about four months. So we have not added them: nothing in the texts says guest star. | not kept |
+| 110 | Do the wrong planets that Guo et al. (2026) list as possible guest stars have a guest star beside them in the register? | *Null.* They count 17 entries (18 dates, 466-1334) where the Moon is said to have hidden a planet that was not there and no copying slip explains it. No comet or guest star of the register was in the same place within about four months. Nor do the places of all their wrong records lie near supernova remnants (15 of 135 within 3°, 9 by chance, up to 16 in 17 shifts) or cataloged novae (26, 20 by chance, up to 28). So we have not added them: nothing in the texts says guest star. | not kept |
 | 111 | Was the bushy star of 1523 the supernova that left Kes 75? | *Null.* Wang et al. (1986) paired them, and the expansion of the nebula measured since (Reynolds et al. 2018) dates the remnant to 1486-1586, so the date fits. But at 5.8 kpc, behind the gas they measure, an ordinary supernova would have peaked at magnitude 12 to 17, at least six too faint for the eye, and even a superluminous one at 8 or fainter. The remnant also lies 4° outside the Tianshi enclosure. The match in time is chance. | `research/kes75_1523.py` |
 | 117 | Do the big chronicle volumes of the Monumenta Germaniae Historica hold a "new star" that nobody has noticed? | *Null.* We searched the scanned text of 22 volumes (SS 7, 11-15, 18-24, 26-32 and two half volumes) for a new, strange, unknown or wonderful star, for a star by day, a star near the Moon, and any star or comet that "appeared". All the hits we could judge were comets, falling stars, eclipses, planets or church metaphors; one planet record was new to the register (Mars and Regulus, October 1285). Misread letters in the scans, and wording we did not think of, could hide more. Not searched for earlier studies. | not kept |
 | 119 | Does the diary of Korea's Royal Secretariat (Seungjeongwon ilgi, 1623-1910) hold a nova? | *Null.* We searched the copy on Chinese Wikisource for "guest star" (28 months), for the appointment of special star observers (76 months) and for other names of strange stars. We read every guest-star month and the seven months with observers but no known comet. All were comets or routine; the novae of 1670, 1783 and 1848 do not appear. The copy may lack months, and the hits for "baleful star" were judged from their dates only. **Again on 2026-12-24, with the whole text** (Song et al. 2025): 48 of the 55 comets of 1623-1910 that the register lists for Korea are in the diary, but no star that stayed in place. A star brighter than third magnitude for a month in 1660-1690, such as Cassiopeia A could have been, would probably have been noted. For CK Vulpeculae the rainy season of 1670 proves nothing, and the silence of 1671 is only a fair null. Not searched for earlier studies. | not kept |
@@ -1909,3 +1972,5 @@ the first Persian identification is not ours. Iranian journals were not searched
 | 174 | Do the collected works of Korean writers (Hanguk munjip chonggan) hold a nova or supernova that the lists lack? | *No nova.* We searched the full text of all 652,000 pieces (Song et al. 2025) for about 70 star words, and read some 630 prose passages with a date nearby and the titles of poems. Every "guest star" was in the register, a comet, a planet or a figure of speech. Most poems were read by title only, and prose without a date nearby was not read. A nameless "new star" brighter than the Pleiades in a poem of Kim Sin-gyeom belongs to about November 1729, from its place in the book; Jupiter, at magnitude -2.2, rose late that evening and probably explains it. | not kept |
 | 175 | Were the Bonn stars BD+24 1111, +57 2594, +45 639 and +5 4542, or Thome's 33 stars missing from the Cape plates, novae? | *Null.* We compared them with Gaia, Tycho-2, VSX, X-ray and Hα catalogs and with 176 asteroids. BD+24 1111 loses its witness of 1851, which was BD+24 1109. +57 2594 and +45 639 are probably ordinary stars. +5 4542 stays open. Three of Thome's stars are Mira variables, and none lies near a known nova. | not kept |
 | 176 | Do the chronicle of Susenyos, the Fezleke of Kâtib Çelebi or Iskandar Beg report the supernova of 1604? | *Null.* Word searches of the first and the last; the Fezleke for AH 1013 read on the page. In 1604 Susenyos was a rebel and no court record was kept. | not kept |
+| 177 | Was Christian Mayer's small star beside Venus on 20 April 1777 new? | *Probably not.* HIP 22903, of magnitude 7.5, stood 12' from Venus that evening and 35' to 40' away the evenings before and after. A star this bright lies so near on about 8% of evenings. | not kept |
+| 178 | Was Tuttle's star of tenth magnitude in Eridanus (Harvard, morning of 25 September 1851) an asteroid, a comet or a known variable? | *Null.* None fits, and Gaia has nothing brighter than 13.6 within 3'. One observer on one night. | not kept |

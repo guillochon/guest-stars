@@ -167,6 +167,13 @@
   }
  },
  {
+  "year": 1056,
+  "when": "Aug-Sep",
+  "title": "White broom star at Ziwei",
+  "summary": "A comet with a long white tail was seen from late August until late September 1056 in China, Japan, Iraq and Egypt.",
+  "move": {}
+ },
+ {
   "year": 1066,
   "when": "Apr 2",
   "title": "Halley's comet",
@@ -175,7 +182,8 @@
    "Cook reads the Coptic": "meso",
    "From these sightings": "meso",
    "By our own calculation": "rome",
-   "A painted inscription in the Georgian": "meso"
+   "A painted inscription in the Georgian": "meso",
+   "By our calculation Halley's comet stood in Cancer": "meso"
   }
  },
  {
@@ -242,7 +250,10 @@
   "when": "Jan 6",
   "title": "Comet in the south",
   "summary": "This comet of January and February 1299 was seen in Asia, Egypt and Europe. Some chroniclers put it under 1298, because their year began in March.",
-  "move": {}
+  "move": {
+   "The Georgian chronicles": "meso",
+   "The later historian Vakhushti": "meso"
+  }
  },
  {
   "year": 1402,
@@ -299,7 +310,10 @@
   "title": "Broom star at Tiantian",
   "summary": "This great comet of the winter of 1471-72 was seen from Korea and Japan to Egypt and Russia, and in China at midday.",
   "move": {
-   "The Myohoji": "japan"
+   "The Myohoji": "japan",
+   "The town chronicle of Iglau": "rome",
+   "Beninga's chronicle of East Frisia": "rome",
+   "It puts the comet under 1478": "rome"
   }
  },
  {
@@ -327,7 +341,8 @@
   "title": "Halley's comet",
   "summary": "Halley's comet was seen in the summer of 1531 in China, Korea, Japan, Kashmir, Armenia, Russia, Italy and Mexico.",
   "move": {
-   "The Voskresensk chronicle under": "rome"
+   "The Voskresensk chronicle under": "rome",
+   "The town chronicle of Iglau": "rome"
   }
  },
  {
@@ -335,7 +350,9 @@
   "when": "Jul 1",
   "title": "Broom star at Wuche",
   "summary": "This comet of the summer of 1533 was seen from China to Russia. In Peru the captive Atahualpa took it for a sign of his death.",
-  "move": {}
+  "move": {
+   "The town chronicle of Iglau": "rome"
+  }
  },
  {
   "year": 1533,
@@ -373,7 +390,9 @@
    "In Korea the scholar Kim": "korea",
    "By our calculation the star never set": "meso",
    "Early in 1574 King": "korea",
-   "Another version of Yi I": "korea"
+   "Another version of Yi I": "korea",
+   "Yu Hui-chun, an official": "korea",
+   "Yu does not name": "korea"
   }
  },
  {
@@ -385,7 +404,8 @@
    "At Safed in Galilee": "study",
    "Hayakawa et al. (2021) match": "study",
    "At Leuven": "study",
-   "A history of Aizu": "japan"
+   "A history of Aizu": "japan",
+   "The town chronicle of Iglau": "rome"
   }
  },
  {
@@ -650,7 +670,8 @@
    "We know of no comet": "japan",
    "The first two fit": "rome",
    "The third appeared about": "rome",
-   "By our calculation it was probably Venus": "rome"
+   "By our calculation it was probably Venus": "rome",
+   "The town chronicle of Iglau": "rome"
   }
  },
  {
