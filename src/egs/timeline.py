@@ -226,6 +226,10 @@ details.centtable tbody tr:hover td { background: none; }
 #chart .ev.g-uncertain use { opacity: .45; }
 #chart .ev.g-story use { opacity: .3; filter: grayscale(1); }
 #chart .ev .conf { fill: none; stroke: currentColor; stroke-width: 1.2; stroke-opacity: .55; }
+/* a recorded event's icon brightens under the pointer; a dim one also becomes more solid */
+#chart .ev:not(.ghost):hover use { filter: brightness(1.35); }
+#chart .ev.g-uncertain:hover use { opacity: .8; }
+#chart .ev.g-story:not(.ghost):hover use { opacity: .65; filter: grayscale(1) brightness(1.35); }
 #chart .ev.below, #chart .join.below { display: none; }
 /* The filters stick to the top of the page once it scrolls past them; the notes on the levels scroll away beneath. */
 html { scroll-padding-top: calc(var(--bar, 0px) + 12px); }
