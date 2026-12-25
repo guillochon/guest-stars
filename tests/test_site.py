@@ -4,7 +4,7 @@ import csv
 import json
 import re
 
-from egs.timeline import CSV_FIELDS, TYPE_LABEL, build, unpack
+from egs.timeline import CSV_FIELDS, OPEN, TYPE_LABEL, build, unpack
 
 
 def test_csv_matches_register():
@@ -28,6 +28,10 @@ def test_csv_matches_register():
         # Every source is linked: add a pattern to CITATIONS in src/egs/timeline.py for a new one.
         assert all(c["url"].startswith("http") for c in e["cites"]), (e["year"], e["title"], e["source"])
         assert (r["trust"], r["description"]) == (e["grade"], e["detail"])
+    # No two date ranges of computed markers overlap on a track.
+    spans = sorted((e["track"], e["lo"], e["lo"] + OPEN if e["hi"] is None else e["hi"])
+                   for e in events if e.get("computed") and e.get("lo") is not None)
+    assert all(a[0] != b[0] or a[2] < b[1] for a, b in zip(spans, spans[1:]))
     # The page takes its type names, lanes and regions from the same Python definitions.
     assert "const TYPES = " + json.dumps(TYPE_LABEL) + ";" in page
     assert "__" + "LANES__" not in page and "__" + "REGIONS__" not in page

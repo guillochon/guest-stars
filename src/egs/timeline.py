@@ -686,7 +686,8 @@ function setAxis() {
 const xOf = y => { const t = Math.min(Math.max(y - Y0, 0), Y1 - Y0), k = Math.floor(t); return AT[k] + (t - k) * (AT[k + 1] - AT[k]); };
 const yearAt = x => { let a = 0, b = Y1 - Y0; while (b - a > 1) { const m = (a + b) >> 1; AT[m] <= x ? a = m : b = m; } return Y0 + Math.min(Y1 - Y0, Math.max(0, a + (x - AT[a]) / (AT[a + 1] - AT[a]))); };
 // Tracks above the lanes hold computed markers that no record matches: one per periodic comet,
-// then the supernova remnants, T CrB, the long-period comets and solar storms, and the meteorite craters. TRACK(k) is the middle of track k.
+// then T CrB, then the supernova remnants, long-period comets, solar storms and meteorite craters, packed so that no two
+// ranges of dates overlap on a track. TRACK(k) is the middle of track k.
 const NTR = 1 + Math.max(...EVENTS.filter(e => e.computed).map(e => e.track));
 const TRACK = k => 44 + k * 17;
 const LH = 84, TOP = TRACK(NTR) - 2, H = TOP + LANES.length * LH + 34;
@@ -782,7 +783,7 @@ function layOut() {
     r.pts.forEach(t => arcLayer.append(el("line", {class: "loose", "data-g": p.i, "data-r": li, "data-t": EVENTS[p.i].type, x1: g.x, y1: g.pts[0].y + 7, x2: r.x, y2: t.y - 11})));
   })));
   marks.forEach(m => { if (m.e.computed && m.e.lo != null && !m.hid) {
-    const x1 = xOf(m.e.lo), x2 = m.e.hi == null ? Math.min(W - 4, xOf(m.e.lo) + 160) : xOf(m.e.hi), y = m.pts[0].y;
+    const x1 = xOf(m.e.lo), x2 = m.e.hi == null ? xOf(Math.min(Y1, m.e.lo + __OPEN__)) : xOf(m.e.hi), y = m.pts[0].y;
     arcLayer.append(el("line", {class: "span" + (m.e.hi == null ? " open" : ""), x1, x2, y1: y, y2: y}));
   } });
 }
@@ -3725,14 +3726,14 @@ def sep(ra1: float, dec1: float, ra2: float, dec2: float) -> float:
     return math.degrees(math.acos(max(-1, min(1, math.sin(b) * math.sin(d) + math.cos(b) * math.cos(d) * math.cos(a - c)))))
 
 
-def remnants(events: list[dict], first_track: int) -> list[dict]:
+def remnants(events: list[dict], track: int) -> list[dict]:
     """Supernovae dated from their remnants, with no record of their own: a marker at the
     estimated year, a bar over its range, and loose ties to the record proposed for it in the
     literature and to any guest star in that range recorded near its place in the sky."""
     out = []
     data = json.loads((DATA / "remnants.json").read_text(encoding="utf-8"))
     known = {x["record"]["year"] for x in data if x["record"] and x["record"]["strength"] == "identified"}
-    for k, r in enumerate(x for x in data if x["year_lo"] != x["year_hi"] and (x["year_hi"] is None or x["year_hi"] - x["year_lo"] <= 1000 or x.get("wide"))):
+    for r in (x for x in data if x["year_lo"] != x["year_hi"] and (x["year_hi"] is None or x["year_hi"] - x["year_lo"] <= 1000 or x.get("wide"))):
         lo, hi = r["year_lo"], r["year_hi"]
         rng = f"after about {yr(lo)}" if hi is None else f"between {yr(lo)} and {yr(hi)}"
         near = []
@@ -3754,11 +3755,11 @@ def remnants(events: list[dict], first_track: int) -> list[dict]:
             detail += "No guest-star record on this timeline falls in that range near its place in the sky."
         source = "; ".join(x["short"] for x in r["refs"])
         events.append({"year": r["year"], "when": "", "type": "supernova", "cultures": [], "computed": True,
-                       "track": first_track + k % 2, "lo": lo, "hi": hi,
+                       "track": track, "lo": lo, "hi": hi,
                        "title": f"Supernova that left {r['name']}", "detail": detail.strip(), "status": "computed",
                        "source": source, "cites": [{"text": x["short"], "url": x["url"]} for x in r["refs"]],
                        "sky": [{"name": r["name"].split(" (")[0], "ra": r["ra"], "dec": r["dec"], "r": 2}]})
-        out.append({"name": r["name"], "label": r["name"], "kind": "remnant", "track": first_track + k % 2,
+        out.append({"name": r["name"], "label": r["name"], "kind": "remnant", "track": track,
                     "pts": [{"i": len(events) - 1, "date": f"about {yr(r['year'])}", "loose": near}]})
     return out
 
@@ -4705,6 +4706,27 @@ def unpack(d: dict) -> list[dict]:
     return out
 
 
+OPEN = 30  # years drawn for a date range with no known end
+
+
+def to_tracks(events: list[dict], arcs: list[dict], first: int) -> None:
+    """Give each computed marker on track `first` or below it the first track where its whole range of dates is free."""
+    def room(e: dict) -> tuple[float, float]:
+        lo = e["year"] if e.get("lo") is None else e["lo"]
+        hi = e["year"] if e.get("lo") is None else lo + OPEN if e["hi"] is None else e["hi"]
+        icon = 20 if e["year"] < -1100 else 15 if e["year"] < -250 else 3  # half an icon, in years on the axis
+        return min(lo, e["year"] - icon), max(hi, e["year"] + icon)
+    ends = []
+    for e in sorted((e for e in events if e.get("computed") and e["track"] >= first), key=room):
+        lo, hi = room(e)
+        k = next((k for k, end in enumerate(ends) if lo > end + 2), len(ends))
+        ends[k:k + 1] = [hi]
+        e["track"] = first + k
+    for a in arcs:
+        if a["track"] >= first:
+            a["track"] = next((events[p["i"]]["track"] for p in a["pts"] if events[p["i"]].get("computed")), first)
+
+
 def build() -> Path:
     events = []
     over = overrides(DATA / "grades.csv")
@@ -4718,11 +4740,12 @@ def build() -> Path:
             events.append(r)
     events.sort(key=lambda r: r["year"])
     arcs = periodic(events)
-    arcs += remnants(events, 4)
-    arcs += recurrent(events, 6)
-    arcs += visits(events, 7)
-    arcs += storms(events, 7)
-    arcs += craters(events, 8)
+    arcs += remnants(events, 5)
+    arcs += recurrent(events, 4)
+    arcs += visits(events, 5)
+    arcs += storms(events, 5)
+    arcs += craters(events, 5)
+    to_tracks(events, arcs, 5)
     # Common names: those in data/names.csv, and the periodic comet of each recorded return.
     with (DATA / "names.csv").open(encoding="utf-8") as f:
         names = {(int(r["year"]), r["when"], r["title"]): r["name"] for r in csv.DictReader(f)}
@@ -4753,7 +4776,7 @@ def build() -> Path:
     page = (PAGE.replace("__DATA__", json.dumps(pack(events), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
             .replace("__SKY__", json.dumps({"stars": stars["stars"], "lines": stars["lines"]}, separators=(",", ":")))
             .replace("__ARCS__", json.dumps(arcs))
-            .replace("__TYPES__", json.dumps(TYPE_LABEL)).replace("__LANES__", json.dumps(LANES, ensure_ascii=False))
+            .replace("__TYPES__", json.dumps(TYPE_LABEL)).replace("__OPEN__", str(OPEN)).replace("__LANES__", json.dumps(LANES, ensure_ascii=False))
             .replace("__OCEANIA__", json.dumps(OCEANIA, ensure_ascii=False))
             .replace("__REGIONS__", json.dumps(REGIONS))
             .replace("__PLACES__", json.dumps(places(), ensure_ascii=False, separators=(",", ":"))).replace("__LAND__", land())
