@@ -27,7 +27,6 @@ book,Xuan & Xia 1988,Xuan & Xia,1988,[the Chinese meteorite-fall list],Chinese,t
 book,Tumanyan 1968,Tumanyan,1968,History of Armenian astronomy,,comets and meteors,
 book,Vsekhsvyatskij & Tumanyan 1971,Vsekhsvyatskij & Tumanyan,1971,[on comets in Armenian sources],,the comet records,
 article,Stephenson & Willis 2008,Stephenson & Willis,2008,"""Vapours like fire light"" are Korean aurorae","Astronomy & Geophysics 49, 3.34",the case that the Korean fire vapors are aurorae,https://doi.org/10.1111/j.1468-4004.2008.49334.x
-article,Failler 1981,Failler,1981,Chronologie et composition dans l'Histoire de Georges Pachymère,Revue des études byzantines 39,the dates of the comets in Pachymeres,https://www.persee.fr/doc/rebyz_0766-5598_1981_num_39_1_2121
 article,Steele & Ganguli 2022,Steele & Ganguli,2022,Babylonian records of transient astronomical phenomena,"Astronomische Nachrichten 343, e20220031","the catalog of halos, meteors and comets",https://doi.org/10.1002/asna.20220031
 article,Yong-Ki et al. 2019,Yong-Ki et al.,2019,Comet 27P/Crommelin observed in ancient Korea,"Journal for the History of Astronomy 50, 447-455",the early returns,https://doi.org/10.1177/0021828619877965
 article,Köhler 2002,Köhler,2002,Meteors and comets in ancient Mexico,Geological Society of America Special Paper 356,the Aztec records,https://doi.org/10.1130/0-8137-2356-6.1
@@ -35,9 +34,26 @@ article,Silverman 2005,Silverman,2005,The earliest recorded aurora in North Amer
 article,Yershova 2001,Yershova,2001,Comets and meteors in the beliefs of ancient mayas,"Astronomical and Astrophysical Transactions 20, 1017",any dated records,https://doi.org/10.1080/10556790108221607
 book,Esquivel y Navia 1980,Esquivel y Navia,1980,Noticias cronológicas de la gran ciudad del Cuzco,Lima,"sky signs, 1600–1749",
 book,Robles,Robles,1665–1703,Diario de sucesos notables,Mexico City,comets and other sky signs,
-book,Henry 1928,Henry,1928,Ancient Tahiti,Bishop Museum Bulletin 48,"comets, meteors and eclipses",
 book,Mangrai 1981,Sao Saimong Mangrai,1981,The Padaeng Chronicle and the Jengtung State Chronicle Translated,University of Michigan,"a strange star of 1574, perhaps Tycho's supernova",https://doi.org/10.3998/mpub.19301
 article,Bekli,Bekli et al.,2019,Théorie des comètes et observations inédites en Occident musulman,Arabic Sciences and Philosophy,unpublished comet observations from the Maghreb,https://doi.org/10.1017/s0957423918000103
-article,Harrington 2026,Harrington,2026,[on two luminous variable stars in an old drawing of the Triangulum Galaxy],Journal for the History of Astronomy 57,the full paper,https://doi.org/10.1177/00218286251388662
+article,Harrington 2026,Harrington,2026,The earliest recorded eruption of luminous blue variables in Messier 33,Journal for the History of Astronomy 57,the full paper,https://doi.org/10.1177/00218286251388662
 article,Chen & Lü 2022,Chen & Lü,2022,Astronomical or political: Interpretation of comets in times of crisis in Qing China,Journal for the History of Astronomy,the comets of 1881 and 1882 in the newspaper Shenbao,https://doi.org/10.1177/00218286211070275
 book,Warner & Warner 1984,Warner & Warner,1984,Maclear & Herschel: Letters & Diaries at the Cape of Good Hope,Cape Town,the letter of 28 January 1838 on Eta Carinae,
+article,Meskens 2020,Meskens,2020,"Astronomy and the Archduke: Unpublished Letters on SN1604 by Brengger, Coignet, and Kepler",Journal for the History of Astronomy,dates and brightness of the supernova of 1604 in the letters,https://doi.org/10.1177/0021828620943990
+article,Zsoldos 2010,Zsoldos,2010,"Starting the Classification: New and Old Stars, and Sometimes Comets, Too",Journal for the History of Astronomy 41,"what it quotes on P Cygni, the new star of 1600",https://doi.org/10.1177/002182861004100105
+article,Zsoldos 2020,Zsoldos,2020,From Mythology to Astronomy: Lists and Catalogues of Variable Stars,Journal for the History of Astronomy,what it quotes on P Cygni,https://doi.org/10.1177/0021828620912872
+article,Cui et al. 2025,Cui et al.,2025,[the case for the comet 322P/SOHO as the comet of 254],"Icarus 429, 116382",the full paper,https://doi.org/10.1016/j.icarus.2024.116382
+article,Shiba 2024,Shiba,2024,Geminid meteors in ancient Chinese records,"WGN 52, 42-45",the records from the 11th to the 15th century,https://ui.adsabs.harvard.edu/abs/2024JIMO...52...42S
+article,McMurry et al. 2007,McMurry et al.,2007,Fire scars reveal source of New England's 1780 Dark Day,"International Journal of Wildland Fire 16, 266",the full paper,https://doi.org/10.1071/WF05095
+article,Winkler 2013,Winkler,2013,A Royal Star: On the 'Miracle of the Star' in Thutmoses III's Gebel Barkal Stela,Revue d'Égyptologie 64,what the star of the stela may have been,https://doi.org/10.2143/RE.64.0.3011336
+article,Grekyan,Grekyan,2019,Evidence of celestial phenomena in Urartian cuneiform texts?,Aramazd 13(1),the text that may name a comet,https://doi.org/10.32028/ajnes.v13i1.952
+book,Müller & Hartwig,Müller & Hartwig,1918,"Geschichte und Literatur des Lichtwechsels der veränderlichen Sterne, vol. 1",Leipzig,the pages on P Cygni (p. 444 and the next),
+book,Mulerius,Mulerius,1618,Hemelsche Trompet Morgenwecker,Groningen,the page on the new star by the Swan's breast (P Cygni),
+book,Struyck 1753,Struyck,1753,Vervolg van de beschryving der staartsterren,Amsterdam,"p. 66, a star as large as Venus in October 1741",https://data.cerl.org/stcn/186417403
+book,Backhouse 1905,Backhouse,1905,Observations of Variable Stars Made in the Years 1866-1904,Sunderland,the observations of T Coronae Borealis,
+book,Kronk 1999,Kronk,1999,"Cometography, vol. 1",Cambridge,the comets to 1799,
+book,Kanda 1935,Kanda,1935,Nihon tenmon shiryō,Japanese,the Japanese records before 1600,https://dl.ndl.go.jp/pid/1063788
+book,Schove 1984,Schove,1984,Chronology of Eclipses and Comets AD 1–1000,,the tables of comets,https://archive.org/details/chronologyofecli0000scho
+book,Zinner 1926,Zinner,1926,[a list of new stars],German,the entry for Richer's star of 1673,
+article,Winnecke 1878,Winnecke,1878,[on the star that Scheiner saw in 1612],"Vierteljahrsschrift der Astronomischen Gesellschaft 13, 283-288",which star it was,
+book,Kirwitzer 1620,Kirwitzer,1620,[on the comets of 1618 seen from Goa],Latin,the observations,

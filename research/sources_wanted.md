@@ -41,8 +41,10 @@ If a site shows a login that you do not have, skip the item. A finished item com
     The page with Takasuke's diary (孝亮宿禰日次記) for 八月二日 is in part 12, in the section on the sky at the end of the year. Did Takasuke see the comet, where, and for how long?
 14. **Müller & Hartwig, *Geschichte und Literatur des Lichtwechsels der veränderlichen Sterne* 1 (Leipzig 1918)**, p. 444 and the next page (10 minutes): search the title at
     https://catalog.hathitrust.org/ or https://books.google.com/. Which book stands behind each old estimate of P Cygni between 1607 and 1626?
-15. **Three papers in the Journal for the History of Astronomy** (5 minutes with a library login): Zsoldos 2010, Zsoldos 2020 and Meskens 2020. Search author and year at
-    https://journals.sagepub.com/home/jha. Do they already quote Liceti, Chiaramonti, Froidmont or Mulerius on P Cygni?
+15. **Meskens 2020**, "Astronomy and the Archduke: Unpublished Letters on SN1604 by Brengger, Coignet, and Kepler", Journal for the History of Astronomy (2 minutes with a
+    library login): https://doi.org/10.1177/0021828620943990. Any date, brightness or color of the supernova of 1604 that is not in Kepler's book, and what it says of P Cygni.
+    With the same login: **Zsoldos 2010** (https://doi.org/10.1177/002182861004100105) and **Zsoldos 2020** (https://doi.org/10.1177/0021828620912872). Do they already quote Liceti,
+    Chiaramonti, Froidmont or Mulerius on P Cygni?
 16. **Mulerius, *Hemelsche Trompet Morgenwecker* (Groningen 1618)** (10 minutes; it may not be there): https://www.delpher.nl/nl/boeken, search `Morgenwecker`. The title page and the pages with `Swaneborst`.
 17. **Pogson 1908**, Memoirs of the Royal Astronomical Society 58, introduction and Appendix I from p. xxi (10 minutes, low priority): HathiTrust or Google Books. Pogson's observations of the cluster M80 after May 1860.
 
@@ -112,6 +114,7 @@ If a site shows a login that you do not have, skip the item. A finished item com
 
 ## Books (library, interlibrary loan or purchase)
 
+- **Backhouse 1905**, *Observations of Variable Stars Made in the Years 1866-1904* (Sunderland): the observer's own series on T Coronae Borealis.
 - **Kronk 1999**, *Cometography* vol. 1, comets to 1799 (print only; Cambridge Core has only vols. 4 and 6 online)
   (only a 24-page sample of front matter is in papers/processed/).
 - **Ho Peng Yoke 1966**, *The Astronomical Chapters of the Chin Shu* (Mouton): English check on the Jinshu readings.

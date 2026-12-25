@@ -109,7 +109,7 @@ Zhaoxiang, the Zhou kings) is attached to the nearest Lu duke. Tier B has
 been checked against Ho (1962): each candidate after 250 BCE is a known comet,
 a record misdated by our year mapping, or a passage of rhetoric.
 
-One lead stands: the comet of 210 BCE; see `LEADS.md`. The Assyrian,
+One lead stands: the comet of 210 BCE; see `research/closed_leads.md`. The Assyrian,
 Babylonian and Roman branches gave no new event.
 
 `data/timeline.csv` holds about 5,000 events up to 1900, firmly dated from 687 BCE, and
@@ -146,7 +146,7 @@ one row per catalog entry:
 - aurorae of 1720-1882 over Europe: Angot (1897), only nights seen very widely or far south, dated from the page images;
   `research/rio_aurorae.py` compares his list with the aurorae noted at Rio de Janeiro.
 
-LEADS.md lists the catalog errors corrected along the way. `FINDINGS.md` tracks the results that are our own:
+`research/closed_leads.md` lists the catalog errors corrected along the way. `FINDINGS.md` tracks the results that are our own:
 records we linked to one another, dates we corrected, and tests we ran.
 
 Arcs join the returns of six periodic comets: Halley from 1404 BCE, Swift-Tuttle
@@ -206,4 +206,4 @@ the hand judgments that override it. About 2,500 rows were reviewed by hand on 2
 before 500, everything outside East Asia, and every uncertain or sky row.
 
 Research notes: `research/sources_wanted.md` lists the works we could not reach; `LEADS.md` lists open
-questions and `FINDINGS.md` our own results; `research/factcheck_2026-12-20.md` is a check of 50 sampled rows against their sources.
+questions, `research/closed_leads.md` those that are settled, and `FINDINGS.md` our own results; `research/factcheck_2026-12-20.md` is a check of 50 sampled rows against their sources.

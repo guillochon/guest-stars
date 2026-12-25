@@ -60,7 +60,7 @@ only that our sources do not say it. Neither proves that a claim is new. None of
 - **Claim.** The broom star that the Kaiyuan zhanjing puts in the 5th month of the year the First Emperor died may be the comet of the
   Babylonian tablet BM 45608, seen before about 6 July 210 BCE. Neither Ho (1962), Hasegawa (1980) nor Yau (1988) has a Chinese record for that year.
 - **Could be wrong.** The Chinese text is a late omen book, the two places in the sky are some 50° apart, and the entry may double that of
-  204 BCE. The full argument is in `LEADS.md`.
+  204 BCE. The full argument is in `research/closed_leads.md`.
 
 ### 6. Comet Bennett and the bushy star of 19 November 374
 *Suggestive. Added before 2026-12-21. Not found in SciX.*
@@ -240,7 +240,7 @@ Vanden Broecke 2006) not read.*
   The row still stands under 10 May, with a note.
 - **1377.** Al-Trabulsy takes the month Tammuz for June. It is July, and his stars of 27 Tammuz over Egypt are Basurah's of 27 July.
 - **773.** Ho dates the long star at Shen by the day jiazi, which is that of a Venus entry. Both Tang histories have bingyin, 17 January.
-- `LEADS.md` ("Catalog errors corrected while extracting") lists misprints in Hasegawa and Yau.
+- `research/closed_leads.md` ("Catalog errors corrected while extracting") lists misprints in Hasegawa and Yau.
 
 ### 9. The Dresden fire signs of 2 September 1583 were seen on 12 September
 *Likely. Added 2026-12-21. Not searched.*
@@ -1998,7 +1998,7 @@ the first Persian identification is not ours. Iranian journals were not searched
 | 16 | Do possible auroras of 960-10 BCE follow the solar cycle in tree rings? | *Null.* No closer to the peaks than chance. | `research/solar_cycles_bce.py` |
 | 17 | The same for 976-1441 | *Suggestive.* European and Syrian glows fall in stronger cycles (2 of 116 random shifts do as well); East Asian glows show little. | `research/solar_cycles_medieval.py` |
 | 18 | Do the records of 1559-1640 follow the cycles that Petrovay et al. (2026) found? | *Weak* for European glows (67% of years in the active part, 60% by chance, 7 of 80 shifts do as well), and the sources overlap. It was 71% and 4 of 80 before the diaries of Tycho and Fabricius were added. *Null* for sunspots and Korean glows. | `research/solar_cycles_1540_1640.py` |
-| 19 | Did dimmed or blood-red Suns of 180-800 follow eruptions? | *Suggestive.* 6 of 17 fall near a large eruption in the ice record of Sigl et al. (2022), against 2.6 by chance. Two of the six, 536 and 626, were known. | see `LEADS.md` |
+| 19 | Did dimmed or blood-red Suns of 180-800 follow eruptions? | *Suggestive.* 6 of 17 fall near a large eruption in the ice record of Sigl et al. (2022), against 2.6 by chance. Two of the six, 536 and 626, were known. | see `research/closed_leads.md` |
 | 20 | Do great comets, taken back one orbit, match old records? | *Null* as a whole: 18 of 55, about 11 by chance. The best single case is no. 6. | `research/previous_visits.py` |
 | 21 | When did the planets really gather in the years the texts name? | The Han founder's gathering came in May 205 BCE, not 207; that of 1186 was too near the Sun to see. The Songshu's undated gathering under Duke Huan fits best on 10 January 661 BCE. The figures are ours; we have not searched for earlier studies of these two dates. | `research/planet_gatherings.py` |
 | 25 | Do East Asia and the West record glows on the same nights, 300-1770? | *Null.* 7 of 316 western nights have an East Asian glow within a day, against 4.1 by chance; 12 of 80 shifts do as well. A first run without Tycho's diary looked better (2 of 80), so do not lean on it. | `research/glows_two_continents.py` |
