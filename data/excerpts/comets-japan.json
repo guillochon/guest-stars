@@ -1769,6 +1769,39 @@
   "url": "https://dl.ndl.go.jp/pid/1879557/1/459"
  },
  {
+  "year": 1029,
+  "when": "Feb 17",
+  "title": "A comet for ten nights",
+  "rank": 1,
+  "image": "cj-1029-100-moroto",
+  "w": 160,
+  "h": 900,
+  "box": [
+   [
+    0.54,
+    0.42,
+    0.32,
+    0.57
+   ],
+   [
+    0.12,
+    0.015,
+    0.29,
+    0.07
+   ]
+  ],
+  "who": "Nakahara no Moroto, secretary of the Japanese court",
+  "work": "Shodo kanmon (Opinions of the specialists), chapter 45",
+  "short": "Nakahara no Moroto, 1106",
+  "how": "From a list of earlier comets that the secretary drew up for the emperor in 1106 from the court records.",
+  "print": "Printed in Tokyo in 1901. National Diet Library.",
+  "lang": "zh",
+  "text": "長元二年二月二日，==彗星見，長六七尺，經十箇夜==。",
+  "en": "2nd year of Chogen, 2nd month, 2nd day [17 February 1029]: ==a broom star was seen. It was 6 or 7 chi long, and it lasted ten nights==.",
+  "gap": 77,
+  "url": "https://dl.ndl.go.jp/pid/1879557/1/459"
+ },
+ {
   "year": 1033,
   "when": "Mar 5",
   "title": "Hanyu star in the northeast",

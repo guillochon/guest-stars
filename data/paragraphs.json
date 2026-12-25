@@ -830,5 +830,14 @@
   "title": "P Cygni, Blaeu's new star",
   "summary": "A new star of the third magnitude was found in Cygnus in August 1600. It slowly faded from sight by the winter of 1622-23, and came back in 1655.",
   "move": {}
+ },
+ {
+  "year": 1663,
+  "when": "Oct 31",
+  "title": "A possible sungrazing comet seen for 89 days",
+  "summary": "A Chinese record reports a comet that was followed for 89 days from 31 October 1663. It may have passed very close to the Sun, or it may be the great comet of 1664 under a wrong year.",
+  "move": {
+   "Both begin on the first": "study", "That history gives": "japan"
+  }
  }
 ]

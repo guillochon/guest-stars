@@ -1979,6 +1979,16 @@ the first Persian identification is not ours. Iranian journals were not searched
 - **Could be wrong.** Mulerius gives no magnitude, and "18 years" may be a count of years rather than a sighting that winter. The tract itself has not been seen.
 - **Register.** 1600 Aug 18, with a point without a brightness on the curve.
 
+### 243. The Japanese comet of 17 February 1029 is not the comet of 1033
+
+*Likely. Added 2026-12-25. Ho (1962) lists the two apart; Hasegawa (1980) merges them.*
+
+- **Claim.** Hasegawa takes the record of 1029 as the comet of March 1033 under a wrong year. They were probably two comets.
+- **Evidence.** One court list, the *Shodō kanmon*, gives both, with different lengths and events of 1029 to 1031 between them (read on the page). The day names fit each its own year: xinyou is 17 February 1029, jihai is 6 March 1033.
+- **Could be wrong.** All the texts are later lists. The two entries are alike in month, day (2/2 and 2/3) and length.
+- **Possible second witness.** A comet reported at Mosul in AH 420 (January 1029 to January 1030).
+- **Register.** 1029 Feb 17 (new), 1033 Mar 5.
+
 ## Tests over many records
 
 | No. | Question | Result | Code |

@@ -452,6 +452,7 @@ take from Pisa, Siena, Venice or England need the same check.
   days, over 20 zhang), which speaks for a second comet; the path from Santai to Tianshi is the same.
 - **Kreutz candidates of 1588, 1663 and 1666.** Hasegawa and Nakano (2001) cite Chinese records that our other catalogs lack. We have their
   table but not the texts, which should be in the Beijing Observatory compilation of 1988.
+  For 1663, a copy of the *Zoku ōdai ichiran* 續王代一覽 for Kanbun 3 and 4 would decide what the Japanese record of a comet in the south is worth.
 - Nogata meteorite: the Meteoritical Society's table has 860, our row 19 May 861.
 
 ## Comets of 400-842 and 1582, from the Sormano-Valencia group (2026-12-21)
@@ -678,7 +679,6 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **Pillar of fire in the Hebrew list (finding 226):** Kronk's entry for 418 has not been read.
 - **Day of Leverger's meteor of 1846 over Paraguay:** a blog gives 5 July and cites the Gazeta Official of 26 November 1846. Neither that issue nor Leverger's journal has been seen.
 - **Comet of 7 September 1622** (new row): the full entry in Takasuke's diary is in a volume of Dai Nihon shiryo that we have not seen (see `research/sources_wanted.md`).
-- **Comet in the south, 10th month of 1663** (Nihon saiishi 1893, p. 9): perhaps the comet of 1664 a year early, or a second record of the Chinese comet of 31 October 1663.
 - **Guest star of July or August 1744 in Scorpius** (Ota Nanpo's list): no day, no brightness. Its source, the *Hoeiki* (泡影記), is not found. The gazetteers and Japanese books within our reach have no second record (test 185); most Qing gazetteers are not among them.
 - **The Sun half hidden for ten months in Armenian chronicles**, under 614 and 618 (Sauter 2018, p. 52, from Semenov 1941): probably the dark Sun of 626-627 under wrong years. The Armenian text has not been read.
 - **Stars like hail on the 8th of a month in 1866** (Georgian manuscript Q-885, Sauter 2018, pp. 50-51): the note names no month, and 8 November fits the Leonid storm in neither calendar.

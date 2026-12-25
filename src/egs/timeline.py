@@ -4132,6 +4132,10 @@ CITATIONS += [  # light curves of the supernovae, 2026-12-23
     (r"Cadonau & Leibundgut 1990", "https://ui.adsabs.harvard.edu/abs/1990A%26AS...82..145C/abstract"),
 ]
 CITATIONS[:0] = [  # sources beyond the standard catalogs, 2026-12-24
+    (r"Shodo kanmon, Gunsho ruiju 462, p\. 90[89]", "https://dl.ndl.go.jp/pid/1879557/1/459"),
+    (r"Chuyuki, 1132", "https://dl.ndl.go.jp/pid/1229323/1/173"),
+    (r"Shiryo soran 2, p\. 45", "https://dl.ndl.go.jp/pid/2989087/1/28"),
+    (r"Yashi 13, p\. 148", "https://dl.ndl.go.jp/pid/1173149/1/81"),
     (r"our calculation \(moon_hides\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/moon_hides.py"),
     (r"Setsuyo kikan 42", "https://dl.ndl.go.jp/pid/3436496/1/130"),
     (r"Nihon saiishi 1893, p\. 9", "https://dl.ndl.go.jp/pid/770752/1/437"),
