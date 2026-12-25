@@ -19,7 +19,7 @@ If a site shows a login that you do not have, skip the item. A finished item com
    Save each entry with a star and its date. Did anyone outside the court see the stars of 1592, or the supernova of 1604?
 2. **Schaefer 2023**, supplementary table (3 minutes). Open https://doi.org/10.1093/mnras/stad735, then "Supplementary data", and download the file of
    visual magnitudes of T Coronae Borealis (2,621 lines). We have Schönfeld's from the printed notes; the table adds Schmidt's and Backhouse's of 1866-1879 on the modern scale.
-3. **Shylaja 2026** (2 minutes), PDF: https://doi.org/10.1007/s12036-026-10162-3. Did astrolabes mark earlier eruptions of T Coronae Borealis? Details below.
+3. **Shylaja 2026** (2 minutes), PDF: https://doi.org/10.1007/s12036-026-10162-3, or the journal's own site, https://www.ias.ac.in/article/fulltext/joaa/047/0039 (we built this link). Did astrolabes mark earlier eruptions of T Coronae Borealis? Details below.
 4. **Dutch newspapers of spring 1681** (10 minutes): https://www.delpher.nl/nl/kranten. Search `comeet`, `staartster` and `komeet`, 1 March to 30 June 1681.
    Was a comet seen about 21 April, as at Hoorn and in Vietnam?
 5. **Hartford Courant**, 12 May to 30 June 1866 (10 minutes): https://www.proquest.com/hnphartfordcourant or https://www.newspapers.com/paper/hartford-courant/4465/.
@@ -64,7 +64,7 @@ If a site shows a login that you do not have, skip the item. A finished item com
   accepted manuscript is free. https://www.sciencedirect.com/science/article/am/pii/S0273117722000229
 - **Strom 2002**, "Daytime observations of sungrazing comets in Chinese annals", Astronomy & Astrophysics 387, L17: about a dozen Kreutz
   comets seen beside the Sun from 15 CE on, nearly half of them in the 17th century. Read only in abstract.
-  https://doi.org/10.1051/0004-6361:20020496
+  https://www.aanda.org/articles/aa/pdf/2002/20/aaeb073.pdf
 
 ## No open copy found
 
@@ -77,7 +77,7 @@ If a site shows a login that you do not have, skip the item. A finished item com
 
 - **D'Orazio 2007**, "Meteorite records in the ancient Greek and Latin literature", Geological Society Special Publications 273,
   215-225: a catalog that sorts likely falls from myths; needed to grade Livy's rains of stones.
-  https://doi.org/10.1144/gsl.sp.2007.273.01.17
+  https://doi.org/10.1144/gsl.sp.2007.273.01.17 (the author's university also has a record: https://arpi.unipi.it/handle/11568/114186)
 - **Bekli, Chadou & Aïssani 2019**, "Théorie des comètes et observations inédites en Occident musulman", Arabic Sciences and
   Philosophy: unpublished comet observations from the Maghreb. https://doi.org/10.1017/s0957423918000103
 - **Yong-Ki et al. 2019**, "Comet 27P/Crommelin observed in ancient Korea", Journal for the History of Astronomy 50, 447-455: a
@@ -87,7 +87,7 @@ If a site shows a login that you do not have, skip the item. A finished item com
 - **Ramsey 2006**, "A descriptive catalogue of Greco-Roman comets from 500 B.C. to A.D. 400", Syllecta Classica 17:
   the full catalog behind the 2007 summary. We need only the summary table (pp. 29-46) and appendix 1, objects judged not
   to be comets (pp. 191-214), which may hold the 193 and 208 items.
-  https://doi.org/10.1353/syl.2006.0004
+  https://doi.org/10.1353/syl.2006.0006 (appendix 1; the table is another file of the same issue)
 - **Shylaja 2026**, "Astrolabes as records of previous eruptions of the recurrent nova T Coronae Borealis", JApA 47,
   39: only the abstract is read. Star dials that may show T CrB in eruption about 1450, about 1570 and after 1650;
   which astrolabes, and how far the pointers are from Alphecca. https://doi.org/10.1007/s12036-026-10162-3
@@ -96,7 +96,8 @@ If a site shows a login that you do not have, skip the item. A finished item com
 - **Yershova 2001**, "Comets and meteors in the beliefs of ancient mayas", Astronomical and Astrophysical Transactions 20, 1017.
   https://doi.org/10.1080/10556790108221607
 - **McMurry et al. 2007**, "Fire scars reveal source of New England's 1780 Dark Day", International Journal of Wildland Fire 16, 266:
-  read only in abstract. https://doi.org/10.1071/WF05095
+  read only in abstract. https://doi.org/10.1071/WF05095; perhaps free at
+  https://www.fs.usda.gov/nrs/pubs/jrnl/2007/nrs_2007_mcmurry_001.pdf (refuses scripts)
 
 - **Grekyan**, "Evidence of celestial phenomena in Urartian cuneiform texts?", Aramazd 13(1): a possible comet, which would be
   the first record from Urartu; read only in abstract.
