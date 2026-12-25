@@ -61,7 +61,7 @@ If a site shows a login that you do not have, skip the item. A finished item com
 - **Failler 1980** and **Failler 1981**, "Chronologie et composition dans l'Histoire de Georges Pachymère", *Revue des études byzantines*
   38 and 39, free on Persée: for the comets of his history. https://www.persee.fr/doc/rebyz_0766-5598_1981_num_39_1_2121
 - **van der Sluijs & Hayakawa 2023**, "A candidate auroral report in the Bamboo Annals", Adv. Space Res.: read only in abstract; the
-  accepted manuscript is free. https://www.sciencedirect.com/science/article/am/pii/S0273117722000229
+  free manuscript page is gone (2026-12-25), so it needs a login. https://doi.org/10.1016/j.asr.2022.01.010
 - **Strom 2002**, "Daytime observations of sungrazing comets in Chinese annals", Astronomy & Astrophysics 387, L17: about a dozen Kreutz
   comets seen beside the Sun from 15 CE on, nearly half of them in the 17th century. Read only in abstract.
   https://www.aanda.org/articles/aa/pdf/2002/20/aaeb073.pdf
