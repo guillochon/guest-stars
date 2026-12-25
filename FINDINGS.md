@@ -2030,6 +2030,11 @@ the first Persian identification is not ours. Iranian journals were not searched
 
 - **The records.** Goryeosa 47 has a red Sun without light on 6 May 1109, one the color of blood on 7 April 1110, and a red one on 1 May 1111. Guillet et al. (2020) tie the dark lunar eclipse of 5 May 1110 to eruptions of 1108-1110 and
   write that no dimming of the Sun could be found for these years. The second Korean Sun is four weeks before that eclipse.
+- **Kyoto saw nothing (checked 2026-12-25).** The diary of the regent Fujiwara no Tadazane (Denryaku, in Dai Nihon shiryo 3-10 and 3-11) has only "clear" on all three days: 6 May 1109, 7 April 1110 and 1 May 1111. The Chuyuki has nothing on
+  the last day either, and is not extant in print for the first two. A veil high in the air should have reached Japan, so this leans toward local haze. It is weak: "clear" is the word on about four days in five there, the diary even uses it on a day
+  of rain, and a diarist need not remark on a dull Sun. Dai Nihon shiryo prints extracts, and we read its machine text.
+- **No dust report either.** The Goryeosa lists dust falls and yellow fog in its chapter 55, and has none within 10 days before or after the three Suns. That is usual: only 3 of its 23 dated dim Suns have one. The Songshi (annals 20, omens 61-67, and
+  the Sun in 52) has no dust and no dim Sun in 1109-1111.
 - **A second case.** The same treatise has a Sun "blue, without light" on 18 March 1258 and a blood-red one on 22 April, the spring after Samalas. The Mingshi has a Sun "blue, without light" on 7 March 1641, two months after Mount Parker.
 - **The fair test finds no link.** Two Chinese encyclopedias and the Goryeosa list strange Suns in every year, so they cannot favor years of eruptions. 11 of 92 years in China (400-1644) match an eruption of 5 Tg, against 8.6 by chance, and 3 of 19 in Korea
   (1105-1392), against 2.3. After 1171, 1191, 1276, 1286 and 1345 neither list has one. Most of these Suns fall in spring, the season of desert dust.

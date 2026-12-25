@@ -4132,6 +4132,8 @@ CITATIONS += [  # light curves of the supernovae, 2026-12-23
     (r"Cadonau & Leibundgut 1990", "https://ui.adsabs.harvard.edu/abs/1990A%26AS...82..145C/abstract"),
 ]
 CITATIONS[:0] = [  # sources beyond the standard catalogs, 2026-12-24
+    (r"Dai Nihon shiryo 3-10(,|$).*", "https://dl.ndl.go.jp/pid/3450558"),
+    (r"Dai Nihon shiryo 3-11(,|$).*", "https://dl.ndl.go.jp/pid/3450559"),
     (r"Qinding Xu Wenxian tongkao 212", "https://zh.wikisource.org/wiki/欽定續文獻通考_(四庫全書本)/卷212"),
     (r"Annales Pegavienses", "https://www.dmgh.de/mgh_ss_16/index.htm#page/254/mode/1up"),
     (r"Matthew Paris, Chronica majora 5", "https://archive.org/details/matthiparisiensi05pari"),

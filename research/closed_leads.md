@@ -555,3 +555,4 @@ the Polychronicon continuation do not seem to have them (searched by word in sca
 - **Iceland, 1572:** the annals of Skarðsá mention the star only from Tycho's book, so they are not a sighting.
 - **Nijmegen, 7 December 1895:** a comet beside Venus that nobody else could find (AN 139, 319), probably a reflection. Not a row.
 - **Guest star of 19 August 722 (Shoku Nihongi):** five days in Gedao, in Cassiopeia. No planet can stand there. It is still a fair candidate for a fast nova or a comet without a tail. Tang and Silla histories have no second record (test 182).
+- Red Suns of 1109-1111 in Korea: dust or a volcanic veil? Kyoto diaries have only "clear" on the three days, and neither the Goryeosa nor the Songshi reports dust near them (finding 247). Open, but no source is left that we know of.

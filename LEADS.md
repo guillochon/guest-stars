@@ -162,5 +162,4 @@ get goes to `research/sources_wanted.md`. None of what follows is confirmed.
 - **Lucky star with a drawing, Edo, 18 March 1744** (Buko nenpyo): not explained.
 - **Great eruptions without a dim Sun (findings 246 and 247):** nothing yet for 266, 574, 1171, 1230, 1345, 1453, 1600 and 1695. Searched: the MGH volumes that we hold, some English and Bohemian annals, the Chinese encyclopedias, the
   Goryeosa and part of the Joseon annals. Not searched: the Italian, French and Russian chronicles, the Japanese annals, and the Joseon annals after 1601 for 1602-1603 and 1695-1698.
-- **Red Suns of 1109-1111 in Korea (finding 247):** Japanese or Chinese diaries of the same springs could show whether it was desert dust. Fujiwara no Munetada's Chuyuki covers these years.
 - **Haze with a strong smell at Prague, July 1139:** polar ice has a small northern eruption (1.1 Tg of sulfur) dated to about 1137, within the error of the date. A second witness would help.
