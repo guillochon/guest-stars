@@ -1,0 +1,959 @@
+[
+ {
+  "year": -134,
+  "when": "",
+  "title": "All the stars of heaven shook",
+  "rank": 1,
+  "who": "Ban Gu",
+  "work": "Treatise on astronomy, in the Hanshu, chapter 26",
+  "short": "Hanshu, about 100",
+  "how": "Ban Gu finished the history of the Western Han about 100 from the records of the court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "元光中，==天星盡搖==，上以問候星者。對曰：「星搖者，民勞也。」",
+  "en": "In the Yuanguang era [134-129 BCE] ==all the stars of heaven shook==. The emperor asked the star watchers about it. They answered: \"When the stars shake, the people are worn out.\"",
+  "gap": 234,
+  "image": "uncertain-bce134--hs26",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.142,
+    0.927,
+    0.195
+   ]
+  ],
+  "url": "https://archive.org/details/06060803.cn/page/n77"
+ },
+ {
+  "year": -76,
+  "when": "May-Jun",
+  "title": "Candle star between Kui and Lou",
+  "rank": 1,
+  "who": "Ban Gu",
+  "work": "Treatise on astronomy, in the Hanshu, chapter 26",
+  "short": "Hanshu, about 100",
+  "how": "Ban Gu finished the history of the Western Han about 100 from the records of the court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "五年四月，==燭星見奎、婁間==。",
+  "en": "In the 5th year [of Yuanfeng], 4th month [May-June 76 BCE], ==a candle star was seen between Kui and Lou== [in Andromeda and Aries].",
+  "gap": 176,
+  "image": "uncertain-bce76-mayjun-hs26",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.858,
+    0.481,
+    0.141
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.147
+   ]
+  ],
+  "url": "https://archive.org/details/06060803.cn/page/n81"
+ },
+ {
+  "year": -48,
+  "when": "May",
+  "title": "Guest star as large as a melon near Nandou",
+  "rank": 1,
+  "who": "Ban Gu",
+  "work": "Treatise on astronomy, in the Hanshu, chapter 26",
+  "short": "Hanshu, about 100",
+  "how": "Ban Gu finished the history of the Western Han about 100 from the records of the court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "元帝初元元年四月，==客星大如瓜，色青白，在南斗第二星東可四尺==。",
+  "en": "In the 1st year of Chuyuan of Emperor Yuan, 4th month [May 48 BCE], ==a guest star as large as a melon, blue-white in color, was about four chi east of the second star of Nandou== [in Sagittarius].",
+  "gap": 148,
+  "image": "uncertain-bce48-may-hs26",
+  "w": 154,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.381,
+    0.481,
+    0.618
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.242
+   ]
+  ],
+  "url": "https://archive.org/details/06060803.cn/page/n85"
+ },
+ {
+  "year": -5,
+  "when": "Jan-Feb",
+  "title": "White vapor rose below Shen through Tiance",
+  "rank": 1,
+  "who": "Ban Gu",
+  "work": "Treatise on astronomy, in the Hanshu, chapter 26",
+  "short": "Hanshu, about 100",
+  "how": "Ban Gu finished the history of the Western Han about 100 from the records of the court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "十二月，==白氣出西南，從地上至天，出參下，貫天廁，廣如一疋布，長十餘丈，十餘日去==。",
+  "en": "In the 12th month [of the 1st year of Jianping, January-February 5 BCE], ==a white vapor came out in the southwest and rose from the ground to the sky. It came out below Shen [in Orion] and ran through Tiance [in Lepus]. It was as wide as a bolt of cloth and more than ten zhang long, and it left after more than ten days.==",
+  "gap": 105,
+  "image": "uncertain-bce5-janfeb-hs26",
+  "w": 154,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.381,
+    0.48,
+    0.618
+   ],
+   [
+    0.019,
+    0,
+    0.48,
+    0.767
+   ]
+  ],
+  "url": "https://archive.org/details/06060803.cn/page/n93"
+ },
+ {
+  "year": 23,
+  "when": "",
+  "title": "Camp-head star fell on Wang Mang's army",
+  "rank": 1,
+  "who": "Sima Biao",
+  "work": "Treatise on astronomy, in the Hou Hanshu, chapter 20 (treatise 10)",
+  "short": "Hou Hanshu, treatise of about 300",
+  "how": "Sima Biao wrote the treatises about 300 from the records of the Later Han.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "==晝有雲氣如壞山，墮軍上，軍人皆厭，所謂營頭之星也==。",
+  "en": "==By day there was a cloud like a collapsing mountain. It fell on the army, and the soldiers were all crushed with fear. It is what is called a camp-head star.==",
+  "gap": 277,
+  "image": "uncertain-23--hh20",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.285,
+    0.481,
+    0.714
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.29
+   ]
+  ],
+  "url": "https://archive.org/details/06079829.cn/page/n74"
+ },
+ {
+  "year": 150,
+  "when": "",
+  "title": "The yellow star that foretold Cao Cao",
+  "rank": 1,
+  "who": "Chen Shou",
+  "work": "Annals of Cao Cao, in the Sanguozhi, chapter 1",
+  "short": "Sanguozhi, about 290",
+  "how": "Chen Shou wrote the history of the Three Kingdoms between about 280 and 297.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "初，桓帝時==有黃星見於楚、宋之分==。",
+  "en": "Earlier, in the time of Emperor Huan [147-168], ==a yellow star was seen over the lands of Chu and Song==. [The astronomer Yin Kui of Liaodong said that fifty years later a true ruler would rise there.]",
+  "gap": 140,
+  "image": "uncertain-150--sg1",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.095,
+    0.481,
+    0.434
+   ]
+  ],
+  "url": "https://archive.org/details/06079868.cn/page/n88"
+ },
+ {
+  "year": 154,
+  "when": "Jan 31",
+  "title": "Guest star invaded the moon",
+  "rank": 1,
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 15",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "晦，==客星犯月==。",
+  "en": "[In the 8th year of King Chadae of Goguryeo, 12th month], on the last day of the month [31 January 154], ==a guest star trespassed against the Moon==.",
+  "gap": 991,
+  "image": "uncertain-154-jan31-sg",
+  "w": 43,
+  "h": 900,
+  "box": [
+   [
+    0.017,
+    0.508,
+    0.967,
+    0.149
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/84"
+ },
+ {
+  "year": 181,
+  "when": "",
+  "title": "Guohuang star like a torch",
+  "rank": 1,
+  "who": "Sima Biao",
+  "work": "Treatise on astronomy, in the Hou Hanshu, chapter 22 (treatise 12)",
+  "short": "Hou Hanshu, treatise of about 300",
+  "how": "Sima Biao wrote the treatises about 300 from the records of the Later Han.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "光和中，==國皇星東南角去地一二丈，如炬火狀，十餘日不見==。",
+  "en": "In the Guanghe era [178-184] ==a guohuang star was in the southeast corner, one or two zhang above the ground, shaped like the flame of a torch. After more than ten days it was not seen.==",
+  "gap": 119,
+  "image": "uncertain-181--hh22",
+  "w": 156,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.142,
+    0.481,
+    0.857
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.099
+   ]
+  ],
+  "url": "https://archive.org/details/06079830.cn/page/n14"
+ },
+ {
+  "year": 222,
+  "when": "Nov 4",
+  "title": "Guest star inside the left gate of Taiwei",
+  "rank": 1,
+  "who": "Shen Yue",
+  "work": "Treatise on astronomy, in the Songshu, chapter 23",
+  "short": "Songshu, about 500",
+  "how": "Shen Yue finished the treatises about 500, partly from older works.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "魏文帝黄初三年九月甲辰，==客星見太微左掖門內==。",
+  "en": "In the 3rd year of Huangchu of Emperor Wen of Wei, 9th month, day jiachen [4 November 222], ==a guest star was seen inside the Zuoye gate of Taiwei== [in Virgo].",
+  "gap": 278,
+  "image": "uncertain-222-nov4-ss23",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.524,
+    0.924,
+    0.434
+   ]
+  ],
+  "url": "https://archive.org/details/06058839.cn/page/n21"
+ },
+ {
+  "year": 222,
+  "when": "Nov 4",
+  "title": "Guest star inside the left gate of Taiwei",
+  "rank": 2,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "魏文帝黄初三年九月甲辰，==客星見太微左掖門內==。",
+  "en": "In the 3rd year of Huangchu of Emperor Wen of Wei, 9th month, day jiachen [4 November 222], ==a guest star was seen inside the Zuoye gate of Taiwei== [in Virgo].",
+  "gap": 426,
+  "image": "uncertain-222-nov4-js13",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.524,
+    0.927,
+    0.434
+   ]
+  ],
+  "url": "https://archive.org/details/06079086.cn/page/n80"
+ },
+ {
+  "year": 290,
+  "when": "May",
+  "title": "Guest star in Ziwei",
+  "rank": 1,
+  "who": "Shen Yue",
+  "work": "Treatise on astronomy, in the Songshu, chapter 23",
+  "short": "Songshu, about 500",
+  "how": "Shen Yue finished the treatises about 500, partly from older works.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "太熙元年四月，==客星在紫宮==。",
+  "en": "In the 1st year of Taixi, 4th month [May 290], ==a guest star was in Zigong== [the region around the pole].",
+  "gap": 210,
+  "image": "uncertain-290-may-ss23",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.667,
+    0.926,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06058839.cn/page/n59"
+ },
+ {
+  "year": 290,
+  "when": "May",
+  "title": "Guest star in Ziwei",
+  "rank": 2,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "太熙元年四月，==客星在紫宮==。",
+  "en": "In the 1st year of Taixi, 4th month [May 290], ==a guest star was in Zigong== [the region around the pole].",
+  "gap": 358,
+  "image": "uncertain-290-may-js13",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.285,
+    0.928,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06079086.cn/page/n92"
+ },
+ {
+  "year": 299,
+  "when": "Oct-Nov",
+  "title": "Guest star trespassed on the moon",
+  "rank": 1,
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 17",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "八年秋九月，鬼哭于烽山，==客星犯月==。",
+  "en": "In the 8th year [of King Bongsang of Goguryeo], in autumn, the 9th month, ghosts wailed on Mount Bong, and ==a guest star trespassed against the Moon==.",
+  "gap": 846,
+  "image": "uncertain-299-octnov-sg",
+  "w": 38,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.347,
+    0.963,
+    0.137
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/91"
+ },
+ {
+  "year": 300,
+  "when": "Apr-May",
+  "title": "Ominous star in the south",
+  "rank": 1,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 13",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "永康元年三月，==妖星見南方==。",
+  "en": "In the 1st year of Yongkang, 3rd month [April-May 300], ==an ominous star was seen in the south==.",
+  "gap": 348,
+  "image": "uncertain-300-aprmay-js13",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.285,
+    0.924,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06079086.cn/page/n93"
+ },
+ {
+  "year": 396,
+  "when": "Dec-Jan",
+  "title": "A large yellow star in Taurus, for a new emperor",
+  "rank": 1,
+  "who": "Court history of the Northern Wei",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, finished 554",
+  "how": "Compiled by Wei Shou and others in 551-554 from the records of the Northern Wei.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "先是，==有大黄星出於昴畢之分，五十餘日==。慕容氏太史丞王先曰：「當有真人起於燕代之間，大兵鏘鏘，其鋒不可當。」冬十一月，==黄星又見，天下莫敵==。",
+  "en": "Before this ==a large yellow star came out in the region of Mao and Bi [in Taurus], for more than fifty days==. Wang Xian, assistant astronomer of the Murong, said: \"A true ruler will rise between Yan and Dai with a great clang of arms, and nobody will be able to stand against him.\" In winter, the 11th month, ==the yellow star was seen again, and nobody under heaven could match him==.",
+  "gap": 158,
+  "image": "uncertain-396-decjan-ws105",
+  "w": 307,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0,
+    0.245,
+    0.672
+   ],
+   [
+    0.01,
+    0.19,
+    0.245,
+    0.386
+   ]
+  ],
+  "url": "https://archive.org/details/06079233.cn/page/n3"
+ },
+ {
+  "year": 421,
+  "when": "Jan-Feb",
+  "title": "Guest star at Yi",
+  "rank": 1,
+  "at": "China",
+  "who": "Court history of the Northern Wei",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, finished 554",
+  "how": "Compiled by Wei Shou and others in 551-554 from the records of the Northern Wei.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "是月，==客星見于翼==。",
+  "en": "In this month ==a guest star was seen at Yi== [in Crater].",
+  "gap": 133,
+  "image": "uncertain-421-janfeb-ws105",
+  "w": 78,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.572,
+    0.927,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06079233.cn/page/n28"
+ },
+ {
+  "year": 537,
+  "when": "Feb",
+  "title": "Guest star at Ziwei",
+  "rank": 1,
+  "who": "Court history of the Northern Wei",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, finished 554",
+  "how": "Compiled by Wei Shou and others in 551-554 from the records of the Northern Wei.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "至四年正月，==客星出于紫宮==。占曰：國有大變。",
+  "en": "In the 4th year [of Tianping], 1st month, ==a guest star came out at Zigong== [the region around the pole]. The omen reads: the state will see a great change.",
+  "gap": 17,
+  "image": "uncertain-537-feb-ws105",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.095,
+    0.481,
+    0.291
+   ]
+  ],
+  "url": "https://archive.org/details/06079233.cn/page/n150"
+ },
+ {
+  "year": 561,
+  "when": "Sep 26",
+  "title": "Guest star at Yi",
+  "rank": 1,
+  "who": "Court history of the Northern Zhou",
+  "work": "Annals of Emperor Wu, in the Zhoushu, chapter 5",
+  "short": "Zhoushu, finished 636",
+  "how": "Compiled by 636 at the Tang court from the records of the Northern Zhou.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "乙巳，==客星見於翼==。",
+  "en": "[In the 1st year of Baoding, 9th month], day yisi [26 September 561], ==a guest star was seen at Yi== [in Crater].",
+  "gap": 75,
+  "image": "uncertain-561-sep26-zs5",
+  "w": 77,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.428,
+    0.923,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06058902.cn/page/n7"
+ },
+ {
+  "year": 561,
+  "when": "Sep 26",
+  "title": "Guest star at Yi",
+  "rank": 2,
+  "who": "Court history of the Sui dynasty",
+  "work": "Treatise on astronomy, in the Suishu, chapter 21",
+  "short": "Suishu, treatises finished 656",
+  "how": "The treatises were finished in 656 at the Tang court. They cover the dynasties from the Liang to the Sui.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "武帝保定元年九月乙巳，==客星見於翼==。",
+  "en": "In the 1st year of Baoding of Emperor Wu, 9th month, day yisi [26 September 561], ==a guest star was seen at Yi== [in Crater].",
+  "gap": 95,
+  "image": "uncertain-561-sep26-su21",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.476,
+    0.922,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06079176.cn/page/n165"
+ },
+ {
+  "year": 868,
+  "when": "Jan",
+  "title": "Guest star trespassed against Venus",
+  "rank": 1,
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 11",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "十二月，==客星犯太白==。",
+  "en": "[In the 7th year of King Gyeongmun of Silla] in the 12th month, ==a guest star trespassed against Venus==.",
+  "gap": 277,
+  "image": "uncertain-868-jan-sg",
+  "w": 33,
+  "h": 900,
+  "box": [
+   [
+    0.022,
+    0.243,
+    0.957,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/67"
+ },
+ {
+  "year": 868,
+  "when": "Nov 25",
+  "title": "A star like a bolt of silk that turned into a cloud",
+  "rank": 1,
+  "who": "Court history of the Tang dynasty",
+  "work": "Annals of Emperor Yizong, in the Jiu Tangshu, chapter 19",
+  "short": "Jiu Tangshu, finished 945",
+  "how": "Compiled by 945 from the records of the Tang court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "丁酉，戌時，==妖星初出，如匹練亘空，化為雲沒==，在楚分。",
+  "en": "[In the 9th year of Xiantong, 11th month], day dingyou [25 November 868], at the hour xu [from 7 to 9 in the evening], ==a strange star first came out, like a bolt of silk stretched across the sky, turned into a cloud and vanished==, in the part of the sky that stands for Chu.",
+  "gap": 77,
+  "image": "uncertain-868-nov25-jt19",
+  "w": 149,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.047,
+    0.481,
+    0.625
+   ]
+  ],
+  "url": "https://archive.org/details/06058956.cn/page/n38"
+ },
+ {
+  "year": 868,
+  "when": "Nov 25",
+  "title": "A star like a bolt of silk that turned into a cloud",
+  "rank": 2,
+  "who": "Court history of the Tang dynasty (new version)",
+  "work": "Xin Tangshu, chapter 32",
+  "short": "Xin Tangshu, finished 1060",
+  "how": "Compiled by 1060 at the Song court from older histories and records of the Tang.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "九年十一月丁酉，==有星出如匹練，亘空化為雲而沒==，在楚分，是謂長庚，見則兵起。",
+  "en": "In the 9th year [of Xiantong], 11th month, day dingyou [25 November 868], ==a star came out like a bolt of silk stretched across the sky, turned into a cloud and vanished==, in the part of the sky that stands for Chu. This is called Changgeng. When it is seen, war begins.",
+  "gap": 192,
+  "image": "uncertain-868-nov25-xt32",
+  "w": 234,
+  "h": 900,
+  "box": [
+   [
+    0.369,
+    0.284,
+    0.309,
+    0.622
+   ]
+  ],
+  "url": "https://archive.org/details/06060821.cn/page/n159",
+  "note": "The passage runs over two pages: the picture puts their columns side by side, and the link opens the first."
+ },
+ {
+  "year": 881,
+  "when": "",
+  "title": "A strange star at Yugui",
+  "rank": 1,
+  "who": "Court history of the Tang dynasty (new version)",
+  "work": "Xin Tangshu, chapter 32",
+  "short": "Xin Tangshu, finished 1060",
+  "how": "Compiled by 1060 at the Song court from older histories and records of the Tang.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "中和元年，==有異星出于輿鬼==，占者以為惡星。",
+  "en": "In the 1st year of Zhonghe [881], ==a strange star came out at Yugui== [in Cancer]. The diviners held it to be an evil star.",
+  "gap": 179,
+  "image": "uncertain-881--xt32",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.619,
+    0.48,
+    0.339
+   ]
+  ],
+  "url": "https://archive.org/details/06060821.cn/page/n160"
+ },
+ {
+  "year": 894,
+  "when": "Aug",
+  "title": "Ominous star, neither broom nor bushy",
+  "rank": 1,
+  "who": "Court history of the Tang dynasty (new version)",
+  "work": "Xin Tangshu, chapter 32",
+  "short": "Xin Tangshu, finished 1060",
+  "how": "Compiled by 1060 at the Song court from older histories and records of the Tang.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "七月，==妖星見，非彗非孛，不知其名，時人謂之妖星==，或曰惡星。",
+  "en": "[In the 1st year of Qianning], 7th month [August 894], ==an ominous star was seen, neither a broom nor a bushy star. Nobody knew its name, and the people of the time called it an ominous star==. Some said an evil star.",
+  "gap": 166,
+  "image": "uncertain-894-aug-xt32",
+  "w": 154,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0,
+    0.481,
+    0.814
+   ]
+  ],
+  "url": "https://archive.org/details/06060821.cn/page/n146"
+ },
+ {
+  "year": 971,
+  "when": "Sep 20",
+  "title": "An auspicious star that was probably Canopus",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Annals of Emperor Taizu, in the Songshi, chapter 2",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "辛卯，==景星見==。",
+  "en": "[In the 4th year of Kaibao, 8th month], day xinmao [20 September 971], ==an auspicious star was seen==.",
+  "gap": 374,
+  "image": "uncertain-971-sep20-so2",
+  "w": 77,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.333,
+    0.925,
+    0.148
+   ]
+  ],
+  "url": "https://archive.org/details/06059068.cn/page/n77"
+ },
+ {
+  "year": 971,
+  "when": "Sep 20",
+  "title": "An auspicious star that was probably Canopus",
+  "rank": 2,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 56",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "景星，開寶四年八月癸卯，==景星見==。",
+  "en": "Auspicious stars: in the 4th year of Kaibao, 8th month, day guimao [2 October 971], ==an auspicious star was seen==.",
+  "gap": 374,
+  "image": "uncertain-971-sep20-so56",
+  "w": 152,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.381,
+    0.481,
+    0.148
+   ]
+  ],
+  "url": "https://archive.org/details/06060924.cn/page/n49"
+ },
+ {
+  "year": 1016,
+  "when": "May 15",
+  "title": "The Zhou Bo star seen again, ten years after the supernova",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Annals of Emperor Zhenzong, in the Songshi, chapter 8",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "夏四月庚辰，==周伯星見==。",
+  "en": "[In the 9th year of Dazhong Xiangfu], in summer, the 4th month, day gengchen [15 May 1016], ==the Zhou Bo star was seen==.",
+  "gap": 329,
+  "image": "uncertain-1016-may15-so8",
+  "w": 78,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.619,
+    0.928,
+    0.195
+   ]
+  ],
+  "url": "https://archive.org/details/06059070.cn/page/n93"
+ },
+ {
+  "year": 1063,
+  "when": "Aug 22",
+  "title": "Star with a tail that ended at Di",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "七月乙丑，==有星尾，長數尺，出坎，孛于氐，大如斗==。",
+  "en": "In the 7th month [of the 17th year of King Munjong], day yichou [22 August 1063], ==there was a star with a tail several chi long. It came out in the north and swept to Di [in Libra], as large as a bowl.==",
+  "gap": 388,
+  "image": "uncertain-1063-aug22-gs",
+  "w": 94,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.327,
+    0.962,
+    0.582
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/10"
+ },
+ {
+  "year": 1069,
+  "when": "Jul 12",
+  "title": "Guest star in the lodge of Ji",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 56",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "熙寧二年六月丙辰，==出箕度中，至七月丁卯，犯箕乃散==。",
+  "en": "In the 2nd year of Xining, 6th month, day bingchen [12 July 1069], ==[a guest star] came out in the degrees of Ji [in Sagittarius]. On day dingmao of the 7th month [23 July] it trespassed on Ji and then dispersed.==",
+  "gap": 276,
+  "image": "uncertain-1069-jul12-so56",
+  "w": 150,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0,
+    0.482,
+    0.624
+   ]
+  ],
+  "url": "https://archive.org/details/06060924.cn/page/n59"
+ },
+ {
+  "year": 1072,
+  "when": "Oct 14",
+  "title": "Fiery star at Yingshi",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "九月丙午，==有星如火，犯營室==。",
+  "en": "In the 9th month [of the 26th year of King Munjong], day bingwu [14 October 1072], ==there was a star like fire, which trespassed on Yingshi== [in Pegasus].",
+  "gap": 379,
+  "image": "uncertain-1072-oct14-gs",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.012,
+    0.01,
+    0.439,
+    0.297
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/11"
+ },
+ {
+  "year": 1082,
+  "when": "Aug 4",
+  "title": "Star in Ziwei by the pole star",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "七月丁亥，==有星出紫微，犯北辰==。",
+  "en": "In the 7th month [of the 36th year of King Munjong], day dinghai [4 August 1082], ==a star came out of Ziwei [the region around the pole] and trespassed on the pole star==.",
+  "gap": 369,
+  "image": "uncertain-1082-aug4-gs",
+  "w": 154,
+  "h": 900,
+  "box": [
+   [
+    0.012,
+    0.019,
+    0.453,
+    0.336
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/11"
+ },
+ {
+  "year": 1113,
+  "when": "Aug 15",
+  "title": "Bushy star at Yingshi",
+  "rank": 1,
+  "at": "Korea",
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "七月辛巳，==有星孛于營室==。",
+  "en": "In the 7th month [of the 8th year of King Yejong], day xinsi [15 August 1113], ==a star was bushy at Yingshi== [in Pegasus].",
+  "gap": 338,
+  "image": "uncertain-1113-aug15-gs",
+  "w": 70,
+  "h": 900,
+  "box": [
+   [
+    0.026,
+    0.512,
+    0.949,
+    0.251
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/13"
+ },
+ {
+  "year": 1221,
+  "when": "Jan",
+  "title": "Bushy star at the Northern Dipper",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十二月，==有星孛于北斗==。",
+  "en": "In the 12th month [of the 7th year of King Gojong, January 1221], ==a star was bushy at the Northern Dipper==.",
+  "gap": 230,
+  "image": "uncertain-1221-jan-gs",
+  "w": 63,
+  "h": 900,
+  "box": [
+   [
+    0.029,
+    0.569,
+    0.942,
+    0.253
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/23"
+ },
+ {
+  "year": 1382,
+  "when": "Sep 5",
+  "title": "Auspicious star in the west",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "七月甲戌，星見于晝。夜，==瑞星見于西方==。",
+  "en": "In the 7th month [of the 8th year of Sin U], day jiaxu [5 September 1382], a star was seen in daylight. At night ==an auspicious star was seen in the west==.",
+  "gap": 69,
+  "image": "uncertain-1382-sep5-gs",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.012,
+    0.187,
+    0.494,
+    0.253
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/36"
+ }
+]

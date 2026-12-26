@@ -2,7 +2,9 @@
 
 Each `*.json` file here is a list of excerpts, which the page shows below the maps of an event. The images are in
 `out/timeline/excerpts/`. `src/egs/excerpts.py` checks every excerpt when the page is built, and `python -m egs.excerpts FILE.json` checks one file.
-`research/make_excerpt.py` makes the images.
+`research/make_excerpt.py` makes the images. Two scripts find a passage in a scanned book and cut it out with its marks:
+`research/siku_excerpt.py` for the Siku Quanshu volumes on archive.org and `research/ndl_excerpt.py` for the books of the
+National Diet Library. Look at every picture that they make: a page can be off by one.
 
 ## What to show
 

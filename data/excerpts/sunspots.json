@@ -1,0 +1,3223 @@
+[
+ {
+  "year": -32,
+  "when": "Mar-Apr",
+  "title": "Black vapor in the Sun under an orange sky",
+  "rank": 1,
+  "who": "Ban Gu",
+  "work": "Biography of Zheng Chong, in the Hanshu, chapter 77",
+  "short": "Hanshu, about 100",
+  "how": "Ban Gu finished the history of the Western Han about 100 from the records of the court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "孝成皇帝封親舅五侯，==天為赤黃，晝昏，日中有黑氣==。",
+  "en": "[Zheng Chong said to Emperor Ai:] \"When Emperor Cheng ennobled five of his mother's brothers as marquises, ==the sky turned red and yellow, the day grew dark, and there was a black vapor in the Sun==.\"",
+  "gap": 132,
+  "image": "sun-bce32-marap-hs77",
+  "w": 78,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.428,
+    0.928,
+    0.529
+   ]
+  ],
+  "url": "https://archive.org/details/06058739.cn/page/n110"
+ },
+ {
+  "year": -28,
+  "when": "Apr 4-May 10",
+  "title": "A blood-red Sun, then a spot like a coin",
+  "rank": 1,
+  "who": "Ban Gu",
+  "work": "Treatise on the five phases, in the Hanshu, chapter 27",
+  "short": "Hanshu, about 100",
+  "how": "Ban Gu finished the history of the Western Han about 100 from the records of the court.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "日朝赤，且入又赤，夜月赤。甲申，==日出赤如血，亡光==，漏上四刻半，乃頗有光，燭地赤黃，食後乃復。",
+  "en": "[In the 1st year of Heping, 1st month] the Sun was red in the morning and red again when it was about to set, and at night the Moon was red. On day jiashen [5 April 28 BCE] ==the Sun rose red as blood, without light==. Only when the water clock had risen by four and a half marks did it have some light. It lit the ground red and yellow, and it was as before only after mealtime.",
+  "gap": 128,
+  "image": "sun-bce28-apr4m-hs27",
+  "w": 236,
+  "h": 900,
+  "box": [
+   [
+    0.674,
+    0.904,
+    0.313,
+    0.094
+   ],
+   [
+    0.32,
+    0,
+    0.308,
+    0.242
+   ]
+  ],
+  "url": "https://archive.org/details/06079782.cn/page/n116",
+  "note": "The passage runs over two pages: the picture puts their columns side by side, and the link opens the first."
+ },
+ {
+  "year": -28,
+  "when": "Apr 4-May 10",
+  "title": "A blood-red Sun, then a spot like a coin",
+  "rank": 2,
+  "who": "Ban Gu",
+  "work": "Treatise on the five phases, in the Hanshu, chapter 27",
+  "short": "Hanshu, about 100",
+  "how": "Ban Gu finished the history of the Western Han about 100 from the records of the court.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "三月乙未，日出黃，==有黑氣大如錢，居日中央==。",
+  "en": "In the 3rd month, day yiwei, the Sun rose yellow, and ==there was a black vapor as large as a coin in the middle of the Sun==.",
+  "gap": 128,
+  "note": "There was no day yiwei in that month.",
+  "image": "sun-bce28-apr4m-hs27b",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.142,
+    0.482,
+    0.481
+   ]
+  ],
+  "url": "https://archive.org/details/06079782.cn/page/n117"
+ },
+ {
+  "year": 15,
+  "when": "Mar-Apr",
+  "title": "A star seen inside the Sun",
+  "rank": 1,
+  "who": "Ban Gu",
+  "work": "Biography of Wang Mang, in the Hanshu, chapter 99",
+  "short": "Hanshu, about 100",
+  "how": "Ban Gu finished the history of the Western Han about 100 from the records of the court.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "是時==日中見星==。",
+  "en": "At this time ==a star was seen in the Sun==.",
+  "gap": 85,
+  "image": "sun-15-marap-hs99",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.238,
+    0.925,
+    0.195
+   ]
+  ],
+  "url": "https://archive.org/details/06079818.cn/page/n76"
+ },
+ {
+  "year": 20,
+  "when": "Mar 17",
+  "title": "The middle of the Sun was black",
+  "rank": 1,
+  "who": "Ban Gu",
+  "work": "Biography of Wang Mang, in the Hanshu, chapter 99",
+  "short": "Hanshu, about 100",
+  "how": "Ban Gu finished the history of the Western Han about 100 from the records of the court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "二月壬申，==日正黑==。莽惡之，下書曰：「廼者日中見昧，隂薄陽，黑氣為變。」",
+  "en": "In the 2nd month, day renshen [17 March 20], ==the Sun was quite black==. Wang Mang disliked it and issued an edict: \"Lately darkness was seen in the Sun. Yin pressed on yang, and a black vapor made this strange sign.\"",
+  "gap": 80,
+  "image": "sun-20-mar17-hs99b",
+  "w": 150,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.381,
+    0.481,
+    0.148
+   ]
+  ],
+  "url": "https://archive.org/details/06058752.cn/page/n110"
+ },
+ {
+  "year": 187,
+  "when": "Mar-Apr",
+  "title": "Black vapor like a melon in the Sun",
+  "rank": 1,
+  "who": "Sima Biao",
+  "work": "Treatise on the five phases, in the Hou Hanshu, chapter 28 (treatise 18)",
+  "short": "Hou Hanshu, treatise of about 300",
+  "how": "Sima Biao wrote the treatises about 300 from the records of the Later Han.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "中平四年三月丙申，==黑氣大如瓜，在日中==。",
+  "en": "In the 4th year of Zhongping, 3rd month, day bingshen, ==a black vapor as large as a melon was in the Sun==.",
+  "gap": 113,
+  "image": "sun-187-marap-hh28",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.381,
+    0.926,
+    0.386
+   ]
+  ],
+  "url": "https://archive.org/details/06079831.cn/page/n84"
+ },
+ {
+  "year": 188,
+  "when": "Feb-Mar",
+  "title": "Black vapor like a flying magpie in the Sun",
+  "rank": 1,
+  "who": "Sima Biao",
+  "work": "Treatise on the five phases, in the Hou Hanshu, chapter 28 (treatise 18)",
+  "short": "Hou Hanshu, treatise of about 300",
+  "how": "Sima Biao wrote the treatises about 300 from the records of the Later Han.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "五年正月，日色赤黃，==中有黑氣如飛鵲，數月乃銷==。",
+  "en": "In the 5th year [of Zhongping], 1st month [February-March 188], the Sun was red and yellow in color. ==In it was a black vapor like a flying magpie, which dispersed only after several months.==",
+  "gap": 112,
+  "image": "sun-188-febma-hh28",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.381,
+    0.925,
+    0.529
+   ]
+  ],
+  "url": "https://archive.org/details/06079831.cn/page/n85"
+ },
+ {
+  "year": 299,
+  "when": "Feb-Mar",
+  "title": "A flying swallow inside the Sun",
+  "rank": 1,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 12",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "九年正月，==日中有若飛鷰者，數日乃消==。",
+  "en": "In the 9th year [of Yuankang], 1st month [February-March 299], ==in the Sun there was something like a flying swallow. It dispersed only after several days.==",
+  "gap": 349,
+  "image": "sun-299-febma-js12",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.19,
+    0.925,
+    0.529
+   ]
+  ],
+  "url": "https://archive.org/details/06079085.cn/page/n67"
+ },
+ {
+  "year": 299,
+  "when": "Feb-Mar",
+  "title": "A flying swallow inside the Sun",
+  "rank": 2,
+  "who": "Shen Yue",
+  "work": "Treatise on the five phases, in the Songshu, chapter 34",
+  "short": "Songshu, about 500",
+  "how": "Shen Yue finished the treatises about 500, partly from older works on the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "晉惠帝元康九年正月，==日中有若飛鷰者，數月乃消==。",
+  "en": "In the 9th year of Yuankang of Emperor Hui of Jin, 1st month [February-March 299], ==in the Sun there was something like a flying swallow. It dispersed only after several months.==",
+  "gap": 201,
+  "image": "sun-299-febma-ss34",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.429,
+    0.924,
+    0.529
+   ]
+  ],
+  "url": "https://archive.org/details/06079145.cn/page/n160"
+ },
+ {
+  "year": 301,
+  "when": "Jan 19",
+  "title": "Black vapor in the Sun",
+  "rank": 1,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 12",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "十二月庚戌，==日中有黑氣==。",
+  "en": "In the 12th month [of the 1st year of Yongkang], day gengxu [19 January 301], ==there was a black vapor in the Sun==.",
+  "gap": 347,
+  "image": "sun-301-jan19-js12",
+  "w": 157,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.905,
+    0.481,
+    0.094
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.147
+   ]
+  ],
+  "url": "https://archive.org/details/06079085.cn/page/n68"
+ },
+ {
+  "year": 301,
+  "when": "Oct 20",
+  "title": "Black spot in the Sun",
+  "rank": 1,
+  "who": "Shen Yue",
+  "work": "Treatise on the five phases, in the Songshu, chapter 34",
+  "short": "Songshu, about 500",
+  "how": "Shen Yue finished the treatises about 500, partly from older works on the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "晉惠帝永寧元年九月甲申，==日有黑子==。",
+  "en": "In the 1st year of Yongning of Emperor Hui of Jin, 9th month, day jiashen [20 October 301], ==the Sun had a black spot==.",
+  "gap": 199,
+  "image": "sun-301-oct20-ss34",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.524,
+    0.926,
+    0.195
+   ]
+  ],
+  "url": "https://archive.org/details/06079145.cn/page/n161"
+ },
+ {
+  "year": 302,
+  "when": "Dec",
+  "title": "Black vapor in the Sun",
+  "rank": 1,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 12",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "太安元年十一月，==日中有黑氣==。",
+  "en": "In the 1st year of Tai'an, 11th month [December 302 to January 303], ==there was a black vapor in the Sun==.",
+  "gap": 346,
+  "image": "sun-302-dec-js12",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.333,
+    0.925,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06079085.cn/page/n68"
+ },
+ {
+  "year": 304,
+  "when": "Dec",
+  "title": "Black vapor divided the Sun",
+  "rank": 1,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 12",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "永興元年十一月，==日中有黑氣，分日==。",
+  "en": "In the 1st year of Yongxing, 11th month [December 304 to January 305], ==there was a black vapor in the Sun, which divided the Sun==.",
+  "gap": 344,
+  "image": "sun-304-dec-js12",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.333,
+    0.928,
+    0.339
+   ]
+  ],
+  "url": "https://archive.org/details/06079085.cn/page/n69"
+ },
+ {
+  "year": 321,
+  "when": "May 7",
+  "title": "Black spot in the Sun",
+  "rank": 1,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 12",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "三月癸未，==日中有黑子==。",
+  "en": "In the 3rd month [of the 4th year of Taixing], day guiwei [7 May 321], ==there was a black spot in the Sun==.",
+  "gap": 327,
+  "image": "sun-321-may7-js12",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.572,
+    0.926,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06079085.cn/page/n71"
+ },
+ {
+  "year": 321,
+  "when": "May 7",
+  "title": "Black spot in the Sun",
+  "rank": 2,
+  "who": "Shen Yue",
+  "work": "Treatise on the five phases, in the Songshu, chapter 34",
+  "short": "Songshu, about 500",
+  "how": "Shen Yue finished the treatises about 500, partly from older works on the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "晉元帝太興四年三月癸亥，==日有黑子==。",
+  "en": "In the 4th year of Taixing of Emperor Yuan of Jin, 3rd month, day guihai, ==the Sun had a black spot==.",
+  "gap": 179,
+  "note": "The Jinshu gives the day guiwei instead.",
+  "image": "sun-321-may7-ss34",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.524,
+    0.926,
+    0.195
+   ]
+  ],
+  "url": "https://archive.org/details/06079145.cn/page/n161"
+ },
+ {
+  "year": 322,
+  "when": "Nov 6",
+  "title": "Black spot in the Sun",
+  "rank": 1,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 12",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "永昌元年十月辛卯，==日中有黑子==。",
+  "en": "In the 1st year of Yongchang, 10th month, day xinmao [6 November 322], ==there was a black spot in the Sun==.",
+  "gap": 326,
+  "image": "sun-322-nov6-js12",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.381,
+    0.925,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06079085.cn/page/n72"
+ },
+ {
+  "year": 342,
+  "when": "Mar 7-11",
+  "title": "Black spot in the Sun for five days",
+  "rank": 1,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 12",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "八年正月壬申，==日中有黑子，景子乃滅==。",
+  "en": "In the 8th year [of Xiankang], 1st month, day renshen [7 March 342], ==there was a black spot in the Sun. It went out only on day bingzi== [11 March].",
+  "gap": 306,
+  "note": "The Jinshu writes jing for bing, because the grandfather of the first Tang emperor was called Bing.",
+  "image": "sun-342-mar71-js12",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.285,
+    0.926,
+    0.434
+   ]
+  ],
+  "url": "https://archive.org/details/06079085.cn/page/n73"
+ },
+ {
+  "year": 342,
+  "when": "Mar 7-11",
+  "title": "Black spot in the Sun for five days",
+  "rank": 2,
+  "who": "Shen Yue",
+  "work": "Treatise on the five phases, in the Songshu, chapter 34",
+  "short": "Songshu, about 500",
+  "how": "Shen Yue finished the treatises about 500, partly from older works on the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "咸康八年正月壬申，==日中有黑子，丙子乃滅==。",
+  "en": "In the 8th year of Xiankang, 1st month, day renshen [7 March 342], ==there was a black spot in the Sun. It went out only on day bingzi== [11 March].",
+  "gap": 158,
+  "image": "sun-342-mar71-ss34",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.381,
+    0.926,
+    0.434
+   ]
+  ],
+  "url": "https://archive.org/details/06079145.cn/page/n162"
+ },
+ {
+  "year": 352,
+  "when": "",
+  "title": "A crow in a Sun red as fire",
+  "rank": 1,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 12",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "穆帝永和八年，張重華在涼州，==日暴赤如火，中有三足烏，形見分明，五日乃止==。",
+  "en": "In the 8th year of Yonghe of Emperor Mu [352], when Zhang Chonghua was in Liangzhou, ==the Sun suddenly turned red as fire. In it was a three-legged crow, whose shape was seen distinctly. It ended only after five days.==",
+  "gap": 296,
+  "image": "sun-352--js12",
+  "w": 156,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.571,
+    0.481,
+    0.428
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.433
+   ]
+  ],
+  "url": "https://archive.org/details/06079085.cn/page/n73"
+ },
+ {
+  "year": 354,
+  "when": "Nov 7",
+  "title": "Black spot like a hen's egg in the Sun",
+  "rank": 1,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 12",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "十年十月庚辰，==日中有黑子，大如雞卵==。",
+  "en": "In the 10th year [of Yonghe], 10th month, day gengchen [7 November 354], ==there was a black spot in the Sun, as large as a hen's egg==.",
+  "gap": 294,
+  "image": "sun-354-nov7-js12",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.285,
+    0.924,
+    0.434
+   ]
+  ],
+  "url": "https://archive.org/details/06079085.cn/page/n74"
+ },
+ {
+  "year": 355,
+  "when": "Apr 4",
+  "title": "Two black spots like peaches in the Sun",
+  "rank": 1,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 12",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "十一年三月戊申，==日中有黑子，大如桃，二枚==。",
+  "en": "In the 11th year [of Yonghe], 3rd month, day wushen [4 April 355], ==there were black spots in the Sun, as large as peaches, two of them==.",
+  "gap": 293,
+  "image": "sun-355-apr4-js12",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.333,
+    0.924,
+    0.482
+   ]
+  ],
+  "url": "https://archive.org/details/06079085.cn/page/n74"
+ },
+ {
+  "year": 359,
+  "when": "Nov 7",
+  "title": "Black spot like a hen's egg in the Sun",
+  "rank": 1,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 12",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "升平三年十月景午，==日中有黑子，大如雞卵==。",
+  "en": "In the 3rd year of Shengping, 10th month, day bingwu [7 November 359], ==there was a black spot in the Sun, as large as a hen's egg==.",
+  "gap": 289,
+  "image": "sun-359-nov7-js12",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.381,
+    0.924,
+    0.434
+   ]
+  ],
+  "url": "https://archive.org/details/06079085.cn/page/n74"
+ },
+ {
+  "year": 369,
+  "when": "Nov 27",
+  "title": "Black spot in the Sun",
+  "rank": 1,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 12",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "十月乙未，==日中有黑子==。",
+  "en": "In the 10th month [of the 4th year of Taihe], day yiwei, ==there was a black spot in the Sun==.",
+  "gap": 279,
+  "image": "sun-369-nov27-js12",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.953,
+    0.48,
+    0.046
+   ],
+   [
+    0.019,
+    0,
+    0.48,
+    0.195
+   ]
+  ],
+  "url": "https://archive.org/details/06079085.cn/page/n74"
+ },
+ {
+  "year": 370,
+  "when": "Mar 29",
+  "title": "Black spot like a plum in the Sun",
+  "rank": 1,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 12",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "五年二月辛酉，==日中有黑子，大如李==。",
+  "en": "In the 5th year [of Taihe], 2nd month, day xinyou [29 March 370], ==there was a black spot in the Sun, as large as a plum==.",
+  "gap": 278,
+  "image": "sun-370-mar29-js12",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.285,
+    0.928,
+    0.386
+   ]
+  ],
+  "url": "https://archive.org/details/06079085.cn/page/n75"
+ },
+ {
+  "year": 373,
+  "when": "Jan 28",
+  "title": "Black spot in the Sun",
+  "rank": 1,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 12",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "簡文咸安二年十一月丁丑，==日中有黑子==。",
+  "en": "In the 2nd year of Xian'an of Emperor Jianwen, 11th month, day dingchou, ==there was a black spot in the Sun==.",
+  "gap": 275,
+  "image": "sun-373-jan28-js12",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.524,
+    0.924,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06079085.cn/page/n75"
+ },
+ {
+  "year": 373,
+  "when": "Dec 26",
+  "title": "Black spot like a plum in the Sun",
+  "rank": 1,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 12",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "孝武寧康元年十一月己酉，==日中有黑子，大如李==。",
+  "en": "In the 1st year of Ningkang of Emperor Xiaowu, 11th month, day jiyou [26 December 373], ==there was a black spot in the Sun, as large as a plum==.",
+  "gap": 275,
+  "image": "sun-373-dec26-js12",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.524,
+    0.928,
+    0.386
+   ]
+  ],
+  "url": "https://archive.org/details/06079085.cn/page/n75"
+ },
+ {
+  "year": 374,
+  "when": "Apr 6",
+  "title": "Two black spots like duck's eggs in the Sun",
+  "rank": 1,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 12",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "年三月庚寅，==日中有黑子二枚，大如鴨卵==。",
+  "en": "[In the 2nd] year [of Ningkang], 3rd month, day gengyin [6 April 374], ==there were two black spots in the Sun, as large as duck's eggs==.",
+  "gap": 274,
+  "note": "This copy writes the 3rd year, which is a slip for the 2nd.",
+  "image": "sun-374-apr6-js12",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.285,
+    0.928,
+    0.529
+   ]
+  ],
+  "url": "https://archive.org/details/06079085.cn/page/n75"
+ },
+ {
+  "year": 375,
+  "when": "Jan 10",
+  "title": "Black spot like a hen's egg in the Sun",
+  "rank": 1,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 12",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "十一月己巳，==日中有黑子，大如雞卵==。",
+  "en": "In the 11th month, day jisi [10 January 375], ==there was a black spot in the Sun, as large as a hen's egg==.",
+  "gap": 273,
+  "image": "sun-375-jan10-js12",
+  "w": 156,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.047,
+    0.481,
+    0.434
+   ]
+  ],
+  "url": "https://archive.org/details/06079085.cn/page/n75"
+ },
+ {
+  "year": 388,
+  "when": "Apr 2",
+  "title": "Two black spots like plums in the Sun",
+  "rank": 1,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 12",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "太元十三年二月庚子，==日中有黑子二，大如李==。",
+  "en": "In the 13th year of Taiyuan, 2nd month, day gengzi [2 April 388], ==there were two black spots in the Sun, as large as plums==.",
+  "gap": 260,
+  "image": "sun-388-apr2-js12",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.429,
+    0.928,
+    0.434
+   ]
+  ],
+  "url": "https://archive.org/details/06079085.cn/page/n76"
+ },
+ {
+  "year": 389,
+  "when": "Jul 17",
+  "title": "Black spot like a plum in the Sun",
+  "rank": 1,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 12",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "十四年六月辛卯，==日中又有黑子，大如李==。",
+  "en": "In the 14th year [of Taiyuan], 6th month, day xinmao [17 July 389], ==there was again a black spot in the Sun, as large as a plum==.",
+  "gap": 259,
+  "image": "sun-389-jul17-js12",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.333,
+    0.928,
+    0.434
+   ]
+  ],
+  "url": "https://archive.org/details/06079085.cn/page/n76"
+ },
+ {
+  "year": 395,
+  "when": "Dec 13",
+  "title": "Black spot in the Sun",
+  "rank": 1,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 12",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "二十年十一月辛卯，==日中又有黑子==。",
+  "en": "In the 20th year [of Taiyuan], 11th month, day xinmao [13 December 395], ==there was again a black spot in the Sun==.",
+  "gap": 253,
+  "image": "sun-395-dec13-js12",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.381,
+    0.923,
+    0.291
+   ]
+  ],
+  "url": "https://archive.org/details/06079085.cn/page/n76"
+ },
+ {
+  "year": 400,
+  "when": "Dec 6",
+  "title": "Black spot in the Sun",
+  "rank": 1,
+  "who": "Court history of the Jin dynasty",
+  "work": "Treatise on astronomy, in the Jinshu, chapter 12",
+  "short": "Jinshu, finished 648",
+  "how": "Compiled by 648 at the Tang court from older histories and records of the Jin.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "四年十一月辛亥，==日中有黑子==。",
+  "en": "In the 4th year [of Long'an], 11th month, day xinhai [6 December 400], ==there was a black spot in the Sun==.",
+  "gap": 248,
+  "image": "sun-400-dec6-js12",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.333,
+    0.928,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06079085.cn/page/n76"
+ },
+ {
+  "year": 499,
+  "when": "Jul 4",
+  "title": "Black vapor in the Sun",
+  "rank": 1,
+  "who": "Court history of the Northern Wei",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, finished 554",
+  "how": "Compiled by Wei Shou and others in 551-554 from the records of the Northern Wei.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "二十三年六月己卯，==日中有黑氣==。占曰：內有逆謀。",
+  "en": "In the 23rd year [of Taihe], 6th month, day jimao, ==there was a black vapor in the Sun==. The omen reads: there is a plot of rebellion within.",
+  "gap": 55,
+  "image": "sun-499-jul4-ws105",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.381,
+    0.922,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06079232.cn/page/n14"
+ },
+ {
+  "year": 500,
+  "when": "Jan 29-30",
+  "title": "Spots seen from two rival courts",
+  "rank": 1,
+  "who": "Court history of the Northern Wei",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, finished 554",
+  "how": "Compiled by Wei Shou and others in 551-554 from the records of the Northern Wei.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "十二月甲申，==日中有黑氣，大如桃==。",
+  "en": "In the 12th month [of the 23rd year of Taihe], day jiashen [29 January 500], ==there was a black vapor in the Sun, as large as a peach==.",
+  "gap": 54,
+  "image": "sun-500-jan29-ws105",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.238,
+    0.927,
+    0.386
+   ]
+  ],
+  "url": "https://archive.org/details/06079232.cn/page/n15"
+ },
+ {
+  "year": 500,
+  "when": "Jan 29-30",
+  "title": "Spots seen from two rival courts",
+  "rank": 2,
+  "who": "Xiao Zixian",
+  "work": "Treatise on astronomy, in the Nan Qi shu, chapter 12",
+  "short": "Nan Qi shu, before 537",
+  "how": "Written by Xiao Zixian, a prince of the Southern Qi, who died in 537.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "永元元年十二月乙酉，==日中有三黑子==。",
+  "en": "In the 1st year of Yongyuan, 12th month, day yiyou [30 January 500], ==there were three black spots in the Sun==.",
+  "gap": 30,
+  "image": "sun-500-jan29-nq12",
+  "w": 78,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.428,
+    0.925,
+    0.291
+   ]
+  ],
+  "url": "https://archive.org/details/06054566.cn/page/n127"
+ },
+ {
+  "year": 501,
+  "when": "Sep 4",
+  "title": "Black spot in a dim red Sun",
+  "rank": 1,
+  "who": "Court history of the Northern Wei",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, finished 554",
+  "how": "Compiled by Wei Shou and others in 551-554 from the records of the Northern Wei.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "八月戊辰，==日赤無光，中有黑子一==。",
+  "en": "In the 8th month [of the 2nd year of Jingming], day wuchen [4 September 501], ==the Sun was red and without light. In it was one black spot.==",
+  "gap": 53,
+  "image": "sun-501-sep4-ws105",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.19,
+    0.927,
+    0.434
+   ]
+  ],
+  "url": "https://archive.org/details/06079232.cn/page/n15"
+ },
+ {
+  "year": 502,
+  "when": "Feb 8-12",
+  "title": "Black vapor like a goose's egg in the Sun",
+  "rank": 1,
+  "who": "Court history of the Northern Wei",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, finished 554",
+  "how": "Compiled by Wei Shou and others in 551-554 from the records of the Northern Wei.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "三年正月乙巳，==日中有黑氣如鵝子，申酉復見，又有二黑氣橫貫日==。",
+  "en": "In the 3rd year [of Jingming], 1st month, day yisi [8 February 502], ==there was a black vapor in the Sun like a goose's egg. On days shen and you [11 and 12 February] it was seen again, and two more black vapors ran across through the Sun.==",
+  "gap": 52,
+  "image": "sun-502-feb81-ws105",
+  "w": 165,
+  "h": 900,
+  "box": [
+   [
+    0.533,
+    0.283,
+    0.45,
+    0.71
+   ],
+   [
+    0.018,
+    0,
+    0.45,
+    0.242
+   ]
+  ],
+  "url": "https://archive.org/details/06079232.cn/page/n15",
+  "note": "The passage runs over two pages: the picture puts their columns side by side, and the link opens the first."
+ },
+ {
+  "year": 502,
+  "when": "Mar 26",
+  "title": "Another black vapor like a goose's egg in the Sun",
+  "rank": 1,
+  "who": "Court history of the Northern Wei",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, finished 554",
+  "how": "Compiled by Wei Shou and others in 551-554 from the records of the Northern Wei.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "二月辛卯，==日中有黑氣，大如鵝子==。",
+  "en": "In the 2nd month [of the 3rd year of Jingming], day xinmao, ==there was a black vapor in the Sun, as large as a goose's egg==.",
+  "gap": 52,
+  "image": "sun-502-mar26-ws105",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.19,
+    0.928,
+    0.434
+   ]
+  ],
+  "url": "https://archive.org/details/06079232.cn/page/n16"
+ },
+ {
+  "year": 505,
+  "when": "Jan 4",
+  "title": "Black vapor threaded through the Sun",
+  "rank": 1,
+  "who": "Court history of the Northern Wei",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, finished 554",
+  "how": "Compiled by Wei Shou and others in 551-554 from the records of the Northern Wei.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "正始元年十二月丙戌，==黑氣貫日==。",
+  "en": "In the 1st year of Zhengshi, 12th month, day bingxu [4 January 505], ==a black vapor ran through the Sun==.",
+  "gap": 49,
+  "image": "sun-505-jan4-ws105",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.428,
+    0.928,
+    0.195
+   ]
+  ],
+  "url": "https://archive.org/details/06079232.cn/page/n16"
+ },
+ {
+  "year": 510,
+  "when": "Mar 17",
+  "title": "Two black vapors in the Sun",
+  "rank": 1,
+  "who": "Court history of the Northern Wei",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, finished 554",
+  "how": "Compiled by Wei Shou and others in 551-554 from the records of the Northern Wei.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "三年二月甲子，==日中有黑氣二==。",
+  "en": "In the 3rd year [of Yongping], 2nd month, day jiazi [17 March 510], ==there were two black vapors in the Sun==.",
+  "gap": 44,
+  "image": "sun-510-mar17-ws105",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.285,
+    0.924,
+    0.291
+   ]
+  ],
+  "url": "https://archive.org/details/06079232.cn/page/n18"
+ },
+ {
+  "year": 511,
+  "when": "Dec 16",
+  "title": "Two black vapors like peaches in the Sun",
+  "rank": 1,
+  "who": "Court history of the Northern Wei",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, finished 554",
+  "how": "Compiled by Wei Shou and others in 551-554 from the records of the Northern Wei.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "四年十一月癸卯，==日中有黑氣二，大如桃==。占曰：天子崩。",
+  "en": "In the 4th year [of Yongping], 11th month, day guimao [16 December 511], ==there were two black vapors in the Sun, as large as peaches==. The omen reads: the Son of Heaven dies.",
+  "gap": 43,
+  "image": "sun-511-dec16-ws105",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.333,
+    0.928,
+    0.434
+   ]
+  ],
+  "url": "https://archive.org/details/06079232.cn/page/n18"
+ },
+ {
+  "year": 513,
+  "when": "Apr 17",
+  "title": "Black vapor in the Sun",
+  "rank": 1,
+  "who": "Court history of the Northern Wei",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, finished 554",
+  "how": "Compiled by Wei Shou and others in 551-554 from the records of the Northern Wei.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "二年閏月辛亥，==日中有黑氣==。占曰：內有逆謀。",
+  "en": "In the 2nd year [of Yanchang], intercalary month, day xinhai [17 April 513], ==there was a black vapor in the Sun==. The omen reads: there is a plot of rebellion within.",
+  "gap": 41,
+  "image": "sun-513-apr17-ws105",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.285,
+    0.925,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06079232.cn/page/n19"
+ },
+ {
+  "year": 566,
+  "when": "Mar 29",
+  "title": "A crow in a faint, flickering Sun",
+  "rank": 1,
+  "who": "Court history of the Northern Zhou",
+  "work": "Annals of Emperor Wu, in the Zhoushu, chapter 5",
+  "short": "Zhoushu, finished 636",
+  "how": "Compiled by 636 at the Tang court from the records of the Northern Zhou.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "庚午，日鬭，==光遂微，日裏烏見==。",
+  "en": "[In the 1st year of Tianhe, 2nd month], day gengwu [29 March 566], the Sun flickered, ==its light then grew faint, and a crow was seen in the Sun==.",
+  "gap": 70,
+  "image": "sun-566-mar29-zs5",
+  "w": 76,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.667,
+    0.926,
+    0.332
+   ]
+  ],
+  "url": "https://archive.org/details/06058902.cn/page/n21"
+ },
+ {
+  "year": 567,
+  "when": "Dec 10-18",
+  "title": "Black vapors like cups in the Sun",
+  "rank": 1,
+  "who": "Court history of the Northern Zhou",
+  "work": "Annals of Emperor Wu, in the Zhoushu, chapter 5",
+  "short": "Zhoushu, finished 636",
+  "how": "Compiled by 636 at the Tang court from the records of the Northern Zhou.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "冬十月辛卯，==日出入時，有黑氣一，大如盃，在日中。甲午，又加一焉，經六日乃滅==。",
+  "en": "[In the 2nd year of Tianhe], winter, 10th month, day xinmao [10 December 567], ==at sunrise and sunset there was one black vapor, as large as a cup, in the Sun. On day jiawu [13 December] one more joined it. They went out only after six days.==",
+  "gap": 69,
+  "image": "sun-567-dec10-zs5",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.285,
+    0.48,
+    0.714
+   ],
+   [
+    0.019,
+    0,
+    0.48,
+    0.481
+   ]
+  ],
+  "url": "https://archive.org/details/06058902.cn/page/n26"
+ },
+ {
+  "year": 567,
+  "when": "Dec 10-18",
+  "title": "Black vapors like cups in the Sun",
+  "rank": 2,
+  "who": "Court history of the Sui dynasty",
+  "work": "Treatise on astronomy, in the Suishu, chapter 21",
+  "short": "Suishu, treatises finished 656",
+  "how": "The treatises were finished in 656 at the Tang court. They cover the dynasties from the Liang to the Sui.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "十月辛卯，==有黑氣一，大如杯，在日中。甲午，又加一，經六日乃滅==。",
+  "en": "In the 10th month [of the 2nd year of Tianhe], day xinmao [10 December 567], ==there was one black vapor, as large as a cup, in the Sun. On day jiawu [13 December] one more joined it. They went out only after six days.==",
+  "gap": 89,
+  "image": "sun-567-dec10-su21",
+  "w": 152,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.572,
+    0.481,
+    0.427
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.529
+   ]
+  ],
+  "url": "https://archive.org/details/06079176.cn/page/n168"
+ },
+ {
+  "year": 577,
+  "when": "Dec 30",
+  "title": "Black spot like a cup in the afternoon Sun",
+  "rank": 1,
+  "who": "Court history of the Sui dynasty",
+  "work": "Treatise on astronomy, in the Suishu, chapter 21",
+  "short": "Suishu, treatises finished 656",
+  "how": "The treatises were finished in 656 at the Tang court. They cover the dynasties from the Liang to the Sui.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "十一月甲辰，晡時，==日中有黑子，大如杯==。",
+  "en": "In the 11th month [of the 6th year of Jiande], day jiachen, in the late afternoon, ==there was a black spot in the Sun, as large as a cup==.",
+  "gap": 79,
+  "image": "sun-577-dec30-su21",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.381,
+    0.926,
+    0.386
+   ]
+  ],
+  "url": "https://archive.org/details/06079176.cn/page/n178"
+ },
+ {
+  "year": 826,
+  "when": "May 7",
+  "title": "Black vapor like a cup in the Sun",
+  "rank": 1,
+  "who": "Court history of the Tang dynasty (new version)",
+  "work": "Xin Tangshu, chapter 32",
+  "short": "Xin Tangshu, finished 1060",
+  "how": "Compiled by 1060 at the Song court from older histories and records of the Tang.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "二年三月甲午，==日中有黑氣如柸==。",
+  "en": "In the 2nd year [of Baoli], 3rd month, day jiawu [7 May 826], ==there was a black vapor like a cup in the Sun==.",
+  "gap": 234,
+  "image": "sun-826-may7-xt32",
+  "w": 154,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.762,
+    0.481,
+    0.237
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.099
+   ]
+  ],
+  "url": "https://archive.org/details/06060821.cn/page/n130"
+ },
+ {
+  "year": 826,
+  "when": "May 24",
+  "title": "Black spot in the Sun",
+  "rank": 1,
+  "who": "Court history of the Tang dynasty (new version)",
+  "work": "Xin Tangshu, chapter 32",
+  "short": "Xin Tangshu, finished 1060",
+  "how": "Compiled by 1060 at the Song court from older histories and records of the Tang.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "辛亥，==日中有黑子==。",
+  "en": "[In the 2nd year of Baoli, 3rd month], day xinhai [24 May 826], ==there was a black spot in the Sun==.",
+  "gap": 234,
+  "image": "sun-826-may24-xt32",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.19,
+    0.923,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06060821.cn/page/n130"
+ },
+ {
+  "year": 832,
+  "when": "Apr 21",
+  "title": "Black spot in the Sun",
+  "rank": 1,
+  "who": "Court history of the Tang dynasty (new version)",
+  "work": "Xin Tangshu, chapter 32",
+  "short": "Xin Tangshu, finished 1060",
+  "how": "Compiled by 1060 at the Song court from older histories and records of the Tang.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "六年三月，有黑祲與日如鬭。庚戌，==日中有黑子==。",
+  "en": "In the 6th year [of Taihe], 3rd month, there was a dark haze that seemed to fight with the Sun. On day gengxu [21 April 832] ==there was a black spot in the Sun==.",
+  "gap": 228,
+  "image": "sun-832-apr21-xt32",
+  "w": 154,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.19,
+    0.481,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06060821.cn/page/n130"
+ },
+ {
+  "year": 837,
+  "when": "Dec 22-24",
+  "title": "Black spot in an ochre Sun",
+  "rank": 1,
+  "who": "Court history of the Tang dynasty (new version)",
+  "work": "Xin Tangshu, chapter 32",
+  "short": "Xin Tangshu, finished 1060",
+  "how": "Compiled by 1060 at the Song court from older histories and records of the Tang.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "二年十一月辛巳，==日中有黑子，大如雞卵，日赤如赭，晝昏至于癸未==。",
+  "en": "In the 2nd year [of Kaicheng], 11th month, day xinsi [22 December 837], ==there was a black spot in the Sun, as large as a hen's egg. The Sun was red as ochre, and the day was like dusk, until day guiwei== [24 December].",
+  "gap": 223,
+  "image": "sun-837-dec22-xt32",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.762,
+    0.481,
+    0.237
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.672
+   ]
+  ],
+  "url": "https://archive.org/details/06060821.cn/page/n131"
+ },
+ {
+  "year": 841,
+  "when": "Dec 30",
+  "title": "Black spot in the Sun",
+  "rank": 1,
+  "who": "Court history of the Tang dynasty (new version)",
+  "work": "Xin Tangshu, chapter 32",
+  "short": "Xin Tangshu, finished 1060",
+  "how": "Compiled by 1060 at the Song court from older histories and records of the Tang.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "會昌元年十一月庚戌，==日中有黑子==。",
+  "en": "In the 1st year of Huichang, 11th month, day gengxu [30 December 841], ==there was a black spot in the Sun==.",
+  "gap": 219,
+  "image": "sun-841-dec30-xt32",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.142,
+    0.481,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06060821.cn/page/n131"
+ },
+ {
+  "year": 865,
+  "when": "Feb",
+  "title": "Black vapor like a hen's egg in the Sun",
+  "rank": 1,
+  "who": "Court history of the Tang dynasty (new version)",
+  "work": "Xin Tangshu, chapter 32",
+  "short": "Xin Tangshu, finished 1060",
+  "how": "Compiled by 1060 at the Song court from older histories and records of the Tang.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "咸通六年正月，白虹貫日，==中有黑氣如雞卵==。",
+  "en": "In the 6th year of Xiantong, 1st month [February 865], a white rainbow ran through the Sun, and ==in it was a black vapor like a hen's egg==.",
+  "gap": 195,
+  "image": "sun-865-feb-xt32",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.429,
+    0.481,
+    0.339
+   ]
+  ],
+  "url": "https://archive.org/details/06060821.cn/page/n131"
+ },
+ {
+  "year": 874,
+  "when": "",
+  "title": "Black spot in the Sun",
+  "rank": 1,
+  "who": "Court history of the Tang dynasty (new version)",
+  "work": "Xin Tangshu, chapter 32",
+  "short": "Xin Tangshu, finished 1060",
+  "how": "Compiled by 1060 at the Song court from older histories and records of the Tang.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "乾符元年，==日中有黑子==。",
+  "en": "In the 1st year of Qianfu [874], ==there was a black spot in the Sun==.",
+  "gap": 186,
+  "image": "sun-874--xt32",
+  "w": 78,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.667,
+    0.926,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06060821.cn/page/n132"
+ },
+ {
+  "year": 875,
+  "when": "",
+  "title": "A flying swallow inside the Sun",
+  "rank": 1,
+  "who": "Court history of the Tang dynasty (new version)",
+  "work": "Xin Tangshu, chapter 32",
+  "short": "Xin Tangshu, finished 1060",
+  "how": "Compiled by 1060 at the Song court from older histories and records of the Tang.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "二年，==日中有若飛鷰者==。",
+  "en": "In the 2nd year [of Qianfu, 875], ==in the Sun there was something like a flying swallow==.",
+  "gap": 185,
+  "image": "sun-875--xt32",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0,
+    0.48,
+    0.338
+   ]
+  ],
+  "url": "https://archive.org/details/06060821.cn/page/n132"
+ },
+ {
+  "year": 904,
+  "when": "Feb 19",
+  "title": "The Northern Dipper seen in the Sun",
+  "rank": 1,
+  "who": "Court history of the Tang dynasty (new version)",
+  "work": "Xin Tangshu, chapter 32",
+  "short": "Xin Tangshu, finished 1060",
+  "how": "Compiled by 1060 at the Song court from older histories and records of the Tang.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "天祐元年二月丙寅，==日中見北斗==，其占重。",
+  "en": "In the 1st year of Tianyou, 2nd month, day bingyin [19 February 904], ==the Northern Dipper was seen in the Sun==. The omen was grave.",
+  "gap": 156,
+  "image": "sun-904-feb19-xt32",
+  "w": 150,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.715,
+    0.48,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06060821.cn/page/n133"
+ },
+ {
+  "year": 974,
+  "when": "Mar 3",
+  "title": "Two black spots on the Sun",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "開寳七年正月丙戌，==日中有黑子二==。",
+  "en": "In the 7th year of Kaibao, 1st month, day bingxu [3 March 974], ==there were two black spots in the Sun==.",
+  "gap": 371,
+  "note": "The day belongs to the 2nd month, as the annals in the same history have it.",
+  "image": "sun-974-mar3-so52",
+  "w": 78,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.667,
+    0.925,
+    0.291
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n47"
+ },
+ {
+  "year": 1077,
+  "when": "Mar 7-21",
+  "title": "Black spot like a plum in the Sun for 15 days",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "熈寧十年二月辛卯，==日中有黑子如李，至乙巳散==。",
+  "en": "In the 10th year of Xining, 2nd month, day xinmao [7 March 1077], ==there was a black spot like a plum in the Sun. It dispersed by day yisi== [21 March].",
+  "gap": 268,
+  "image": "sun-1077-mar72-so52",
+  "w": 78,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.428,
+    0.929,
+    0.529
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n48"
+ },
+ {
+  "year": 1077,
+  "when": "Jun 7",
+  "title": "Black spot in the Sun",
+  "rank": 1,
+  "who": "Court history of the Liao dynasty",
+  "work": "Annals of Emperor Daozong, in the Liaoshi, chapter 23",
+  "short": "Liaoshi, finished 1344",
+  "how": "Compiled in 1343-1344 under the Yuan from the records of the Liao court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "癸亥，==日中有黑子==。",
+  "en": "[In the 3rd year of Dakang, 5th month], day guihai [7 June 1077], ==there was a black spot in the Sun==.",
+  "gap": 267,
+  "image": "sun-1077-jun7-li23",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.285,
+    0.925,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06054584.cn/page/n119"
+ },
+ {
+  "year": 1078,
+  "when": "Mar 11-29",
+  "title": "Black spot like a plum in the Sun for 19 days",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "元豐元年閏正月庚子，==日中有黑子如李，至二月戊午散==。",
+  "en": "In the 1st year of Yuanfeng, intercalary 1st month, day gengzi [11 March 1078], ==there was a black spot like a plum in the Sun. It dispersed by day wuwu of the 2nd month== [29 March].",
+  "gap": 267,
+  "image": "sun-1078-mar11-so52",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.381,
+    0.481,
+    0.618
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n48"
+ },
+ {
+  "year": 1079,
+  "when": "Jan 11-22",
+  "title": "Black spot like a plum in the Sun for 12 days",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "十二月丙午，==日中有黑子如李大，至丁巳散==。",
+  "en": "In the 12th month [of the 1st year of Yuanfeng], day bingwu [11 January 1079], ==there was a black spot in the Sun, as large as a plum. It dispersed by day dingsi== [22 January].",
+  "gap": 266,
+  "image": "sun-1079-jan11-so52",
+  "w": 78,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.238,
+    0.929,
+    0.577
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n48"
+ },
+ {
+  "year": 1079,
+  "when": "Mar 20-29",
+  "title": "Black spot like a plum in the Sun for ten days",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "二年二月甲寅，==日中有黑子如李，至癸亥散==。",
+  "en": "In the 2nd year [of Yuanfeng], 2nd month, day jiayin [20 March 1079], ==there was a black spot like a plum in the Sun. It dispersed by day guihai== [29 March].",
+  "gap": 266,
+  "image": "sun-1079-mar20-so52",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.095,
+    0.481,
+    0.529
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n48"
+ },
+ {
+  "year": 1105,
+  "when": "Dec 6",
+  "title": "Black spot like a date in the Sun",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "三年十月壬辰，==日中有黑子如棗大==。",
+  "en": "In the 3rd year [of Chongning], 10th month, day renchen, ==there was a black spot in the Sun, as large as a date==.",
+  "gap": 240,
+  "note": "The annals in the same history put it in the 4th year, on 6 December 1105.",
+  "image": "sun-1105-dec6-so52",
+  "w": 78,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.524,
+    0.929,
+    0.386
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n48"
+ },
+ {
+  "year": 1112,
+  "when": "May 2",
+  "title": "Two or three black spots like chestnuts in the Sun",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "政和二年四月辛卯，==日中有黑子，乍二乍三，如栗大==。",
+  "en": "In the 2nd year of Zhenghe, 4th month, day xinmao [2 May 1112], ==there were black spots in the Sun, now two, now three, as large as chestnuts==.",
+  "gap": 233,
+  "image": "sun-1112-may2-so52",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.285,
+    0.481,
+    0.577
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n48"
+ },
+ {
+  "year": 1118,
+  "when": "Dec 17",
+  "title": "Black spot like a plum in the Sun",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "八年十一月辛亥，==日中有黑子如李大==。",
+  "en": "In the 8th year [of Zhenghe], 11th month, day xinhai [17 December 1118], ==there was a black spot in the Sun, as large as a plum==.",
+  "gap": 227,
+  "image": "sun-1118-dec17-so52",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.19,
+    0.48,
+    0.386
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n48"
+ },
+ {
+  "year": 1120,
+  "when": "Jun 7",
+  "title": "Black spot like a date in the Sun",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "五月己酉，==日中有黑子如棗大==。",
+  "en": "In the 5th month [of the 2nd year of Xuanhe], day jiyou [7 June 1120], ==there was a black spot in the Sun, as large as a date==.",
+  "gap": 225,
+  "image": "sun-1120-jun7-so52",
+  "w": 78,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.381,
+    0.925,
+    0.386
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n48"
+ },
+ {
+  "year": 1122,
+  "when": "Jan 10",
+  "title": "Black spot like a plum in the Sun",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "三年十二月辛卯，==日中有黑子如李大==。",
+  "en": "In the 3rd year [of Xuanhe], 12th month, day xinmao [10 January 1122], ==there was a black spot in the Sun, as large as a plum==.",
+  "gap": 223,
+  "image": "sun-1122-jan10-so52",
+  "w": 162,
+  "h": 900,
+  "box": [
+   [
+    0.018,
+    0.094,
+    0.449,
+    0.382
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n48",
+  "note": "The passage runs over two pages: the picture puts their columns side by side, and the link opens the first."
+ },
+ {
+  "year": 1129,
+  "when": "Mar 22-Apr 14",
+  "title": "Black spot in the Sun for 24 days",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "建炎三年三月己卯，==日中有黑子，至壬寅始消==。",
+  "en": "In the 3rd year of Jianyan, 3rd month, day jimao [22 March 1129], ==there was a black spot in the Sun. It dispersed only on day renyin== [14 April].",
+  "gap": 216,
+  "image": "sun-1129-mar22-so52",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.142,
+    0.48,
+    0.482
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n49"
+ },
+ {
+  "year": 1129,
+  "when": "Mar 22-Apr 14",
+  "title": "Black spot in the Sun for 24 days",
+  "rank": 2,
+  "who": "Court history of the Jin dynasty of the Jurchens",
+  "work": "Jinshi, chapter 20",
+  "short": "Jinshi, finished 1344",
+  "how": "Compiled in 1343-1344 under the Yuan from the records of the Jin court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "太宗天㑹七年三月己卯朔，==日中有黑子==。",
+  "en": "In the 7th year of Tianhui of Emperor Taizong, 3rd month, day jimao, the first of the month [22 March 1129], ==there was a black spot in the Sun==.",
+  "gap": 215,
+  "image": "sun-1129-mar22-ji20",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.524,
+    0.923,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06056835.cn/page/n60"
+ },
+ {
+  "year": 1131,
+  "when": "Mar 12-15",
+  "title": "Black spot like a plum in the Sun for three or four days",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "紹興元年二月己卯，==日中有黑子如李大，三日乃伏==。",
+  "en": "In the 1st year of Shaoxing, 2nd month, day jimao [12 March 1131], ==there was a black spot in the Sun, as large as a plum. It was hidden only after three days.==",
+  "gap": 214,
+  "image": "sun-1131-mar12-so52",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0,
+    0.48,
+    0.576
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n49"
+ },
+ {
+  "year": 1136,
+  "when": "Nov 23-27",
+  "title": "Black spots that moved aslant across the Sun",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "六年十月壬戌，==日中有黑子如李大，至十一月丙寅始消==。",
+  "en": "In the 6th year [of Shaoxing], 10th month, day renxu [23 November 1136], ==there was a black spot in the Sun, as large as a plum. It dispersed only on day bingyin of the 11th month== [27 November].",
+  "gap": 209,
+  "image": "sun-1136-nov23-so52",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.501,
+    0.858,
+    0.481,
+    0.141
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.624
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n49"
+ },
+ {
+  "year": 1136,
+  "when": "Nov 23-27",
+  "title": "Black spots that moved aslant across the Sun",
+  "rank": 2,
+  "who": "Court history of the Jin dynasty of the Jurchens",
+  "work": "Jinshi, chapter 20",
+  "short": "Jinshi, finished 1344",
+  "how": "Compiled in 1343-1344 under the Yuan from the records of the Jin court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "熙宗天會十四年十一月丙寅，==日中有黑子，斜角交行==。",
+  "en": "In the 14th year of Tianhui of Emperor Xizong, 11th month, day bingyin [27 November 1136], ==there were black spots in the Sun, which moved aslant and crossed each other==.",
+  "gap": 208,
+  "image": "sun-1136-nov23-ji20",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.572,
+    0.927,
+    0.427
+   ]
+  ],
+  "url": "https://archive.org/details/06056835.cn/page/n60"
+ },
+ {
+  "year": 1137,
+  "when": "Mar 1-10",
+  "title": "Black spot like a plum in the Sun for ten days",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "七年二月庚子，==日中有黑子如李大，旬日始消==。",
+  "en": "In the 7th year [of Shaoxing], 2nd month, day gengzi [1 March 1137], ==there was a black spot in the Sun, as large as a plum. It dispersed only after ten days.==",
+  "gap": 208,
+  "image": "sun-1137-mar11-so52",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.501,
+    0.905,
+    0.481,
+    0.094
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.481
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n49"
+ },
+ {
+  "year": 1137,
+  "when": "May 8-22",
+  "title": "Black spot in the Sun for two weeks or more",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "四月戊申，==日中有黑子，至五月乃消==。",
+  "en": "In the 4th month [of the 7th year of Shaoxing], day wushen [8 May 1137], ==there was a black spot in the Sun. It dispersed only in the 5th month== [which began on 22 May].",
+  "gap": 208,
+  "image": "sun-1137-may82-so52",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.667,
+    0.48,
+    0.332
+   ],
+   [
+    0.019,
+    0,
+    0.48,
+    0.147
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n49"
+ },
+ {
+  "year": 1138,
+  "when": "Mar 16-17",
+  "title": "Black spot in the Sun",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "八年二月辛酉，==日中有黑子==。",
+  "en": "In the 8th year [of Shaoxing], 2nd month, day xinyou [17 March 1138], ==there was a black spot in the Sun==.",
+  "gap": 207,
+  "image": "sun-1138-mar16-so52",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.428,
+    0.924,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n49"
+ },
+ {
+  "year": 1138,
+  "when": "Nov 26",
+  "title": "Black spot in the Sun again",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "十月乙亥，==日中黑子==。",
+  "en": "In the 10th month [of the 8th year of Shaoxing], day yihai [26 November 1138], ==there was a black spot in the Sun==.",
+  "gap": 207,
+  "image": "sun-1138-nov26-so52",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.858,
+    0.48,
+    0.1
+   ],
+   [
+    0.019,
+    0,
+    0.48,
+    0.099
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n49"
+ },
+ {
+  "year": 1145,
+  "when": "Jun-Jul",
+  "title": "Black vapor rocking in a dim Sun",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "十五年六月丙午，==日中有黑氣往來。丁未，日中有黑子，日無光==。",
+  "en": "In the 15th year [of Shaoxing], 6th month, day bingwu, ==a black vapor went to and fro in the Sun. On day dingwei there was a black spot in the Sun, and the Sun was without light.==",
+  "gap": 200,
+  "image": "sun-1145-junju-so52",
+  "w": 162,
+  "h": 900,
+  "box": [
+   [
+    0.532,
+    0.424,
+    0.449,
+    0.566
+   ],
+   [
+    0.018,
+    0,
+    0.448,
+    0.242
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n49",
+  "note": "The passage runs over two pages: the picture puts their columns side by side, and the link opens the first."
+ },
+ {
+  "year": 1151,
+  "when": "Mar 21-Apr 1",
+  "title": "Black spot like a hen's egg on the Sun",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "五年三月癸酉，==日有黑子，大如雞卵==。癸未，==日中有黑子，大如雞卵。翌日，亦如之==。",
+  "en": "In the 5th year [of King Uijong], 3rd month, day guiyou [21 March 1151], ==the Sun had a black spot, as large as a hen's egg==. On day guiwei [31 March] ==there was a black spot in the Sun, as large as a hen's egg. The next day it was the same.==",
+  "gap": 300,
+  "image": "sun-1151-mar21-goryeosa",
+  "w": 119,
+  "h": 900,
+  "box": [
+   [
+    0.515,
+    0.394,
+    0.469,
+    0.593
+   ],
+   [
+    0.015,
+    0.008,
+    0.469,
+    0.428
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/6"
+ },
+ {
+  "year": 1160,
+  "when": "Sep 26-29",
+  "title": "Black spot shaped like a man in the Sun",
+  "rank": 1,
+  "at": "China",
+  "who": "Court history of the Jin dynasty of the Jurchens",
+  "work": "Jinshi, chapter 20",
+  "short": "Jinshi, finished 1344",
+  "how": "Compiled in 1343-1344 under the Yuan from the records of the Jin court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "庚午，==日中有黑子，狀如人==。",
+  "en": "[In the 5th year of Zhenglong, 8th month], day gengwu [26 September 1160], ==there was a black spot in the Sun, shaped like a man==.",
+  "gap": 184,
+  "image": "sun-1160-sep26-ji20",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.19,
+    0.925,
+    0.386
+   ]
+  ],
+  "url": "https://archive.org/details/06056835.cn/page/n62"
+ },
+ {
+  "year": 1160,
+  "when": "Feb 28-Mar 1",
+  "title": "Strange vapor in the Sun for three days",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十四年正月己亥，==日中有怪氣三日==。",
+  "en": "In the 14th year [of King Uijong], 1st month, day jihai [28 February 1160], ==there was a strange vapor in the Sun, for three days==.",
+  "gap": 291,
+  "image": "sun-1160-feb28-goryeosa",
+  "w": 131,
+  "h": 900,
+  "box": [
+   [
+    0.493,
+    0.815,
+    0.493,
+    0.172
+   ],
+   [
+    0.014,
+    0.008,
+    0.451,
+    0.127
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/6"
+ },
+ {
+  "year": 1160,
+  "when": "Sep 26-29",
+  "title": "Black spot shaped like a man in the Sun",
+  "rank": 2,
+  "at": "Korea",
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "八月丙午朔，日食。癸酉，==日中有黑子==。",
+  "en": "In the 8th month [of the 14th year of King Uijong], on day bingwu, the first of the month, the Sun was eclipsed. On day guiyou [29 September 1160] ==there was a black spot in the Sun==.",
+  "gap": 291,
+  "image": "sun-1160-sep26-goryeosa",
+  "w": 63,
+  "h": 900,
+  "box": [
+   [
+    0.029,
+    0.517,
+    0.942,
+    0.212
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/6"
+ },
+ {
+  "year": 1171,
+  "when": "Oct 20",
+  "title": "Black spot like a peach on the Sun",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "明宗元年九月辛卯，==日有黑子，大如桃==。十月戊午，==日有黑子，大如桃==。",
+  "en": "In the 1st year of King Myeongjong, 9th month, day xinmao [20 October 1171], ==the Sun had a black spot, as large as a peach==. In the 10th month, day wuwu [16 November], ==the Sun had a black spot, as large as a peach==.",
+  "gap": 280,
+  "image": "sun-1171-oct20-goryeosa",
+  "w": 124,
+  "h": 900,
+  "box": [
+   [
+    0.522,
+    0.353,
+    0.463,
+    0.636
+   ],
+   [
+    0.015,
+    0.012,
+    0.478,
+    0.144
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/6"
+ },
+ {
+  "year": 1183,
+  "when": "Dec 4-5",
+  "title": "Black spot on the Sun for two days",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "己卯，==日有黑子二日==。十二月壬午，日暈有珥。",
+  "en": "[In the 13th year of King Myeongjong, 11th month], day jimao [4 December 1183], ==the Sun had a black spot, for two days==. In the 12th month, day renwu, the Sun had a halo with ear-rings [bright patches at its sides].",
+  "gap": 268,
+  "image": "sun-1183-dec45-goryeosa",
+  "w": 128,
+  "h": 900,
+  "box": [
+   [
+    0.507,
+    0.69,
+    0.479,
+    0.254
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/7"
+ },
+ {
+  "year": 1185,
+  "when": "Feb 10-27",
+  "title": "Black spot in the Sun, seen from two courts",
+  "rank": 1,
+  "at": "China",
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "淳熈十二年正月癸巳，==日中生黑子，大如棗。戊戌至庚戌，日中皆有黑子==。",
+  "en": "In the 12th year of Chunxi, 1st month, day guisi [10 February 1185], ==a black spot arose in the Sun, as large as a date. From day wuxu [15 February] to gengxu [27 February] there was a black spot in the Sun on every day.==",
+  "gap": 160,
+  "image": "sun-1185-feb10-so52",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.501,
+    0.428,
+    0.481,
+    0.571
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.338
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n50"
+ },
+ {
+  "year": 1185,
+  "when": "Feb 10-27",
+  "title": "Black spot in the Sun, seen from two courts",
+  "rank": 2,
+  "at": "Korea",
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十五年正月甲午，==日有黑子，大如梨==。",
+  "en": "In the 15th year [of King Myeongjong], 1st month, day jiawu [11 February 1185], ==the Sun had a black spot, as large as a pear==.",
+  "gap": 266,
+  "image": "sun-1185-feb10-goryeosa",
+  "w": 129,
+  "h": 900,
+  "box": [
+   [
+    0.014,
+    0.184,
+    0.5,
+    0.296
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/7"
+ },
+ {
+  "year": 1185,
+  "when": "Mar 27",
+  "title": "Black spot like a pear on the Sun",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "二月戊寅，==日有黑子，大如梨==。辛巳，日無光。",
+  "en": "In the 2nd month [of the 15th year of King Myeongjong], day wuyin [27 March 1185], ==the Sun had a black spot, as large as a pear==. On day xinsi the Sun was without light.",
+  "gap": 266,
+  "image": "sun-1185-mar27-goryeosa",
+  "w": 135,
+  "h": 900,
+  "box": [
+   [
+    0.507,
+    0.649,
+    0.48,
+    0.296
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/7"
+ },
+ {
+  "year": 1185,
+  "when": "Apr 18-19",
+  "title": "Black spot on the Sun for two days in April",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "三月庚子，==日有黑子。辛丑，亦如之==。",
+  "en": "In the 3rd month [of the 15th year of King Myeongjong], day gengzi [18 April 1185], ==the Sun had a black spot. On day xinchou it was the same.==",
+  "gap": 266,
+  "image": "sun-1185-apr18-goryeosa",
+  "w": 67,
+  "h": 900,
+  "box": [
+   [
+    0.027,
+    0.35,
+    0.945,
+    0.38
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/7"
+ },
+ {
+  "year": 1185,
+  "when": "Nov 14",
+  "title": "Black spot on the Sun in November",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十月庚戌朔，日食。庚午，==日有黑子==。",
+  "en": "In the 10th month [of the 15th year of King Myeongjong], on day gengxu, the first of the month, the Sun was eclipsed. On day gengwu [14 November 1185] ==the Sun had a black spot==.",
+  "gap": 266,
+  "image": "sun-1185-nov14-goryeosa",
+  "w": 136,
+  "h": 900,
+  "box": [
+   [
+    0.013,
+    0.137,
+    0.483,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/7"
+ },
+ {
+  "year": 1186,
+  "when": "May 23-27",
+  "title": "Black spot like a date in the Sun",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "十三年五月庚辰，==日中生黑子，大如棗==。",
+  "en": "In the 13th year [of Chunxi], 5th month, day gengchen [23 May 1186], ==a black spot arose in the Sun, as large as a date==.",
+  "gap": 159,
+  "image": "sun-1186-may23-so52",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.667,
+    0.48,
+    0.332
+   ],
+   [
+    0.019,
+    0,
+    0.48,
+    0.051
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n50"
+ },
+ {
+  "year": 1193,
+  "when": "Dec 3-12",
+  "title": "Black spot in the Sun for ten days",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "紹興四年十一月辛未，==日中有黑子，至庚辰始消==。",
+  "en": "In the 4th year of Shaoxi, 11th month, day xinwei [3 December 1193], ==there was a black spot in the Sun. It dispersed only on day gengchen== [12 December].",
+  "gap": 152,
+  "note": "This copy writes the era name Shaoxing by mistake for Shaoxi.",
+  "image": "sun-1193-dec31-so52",
+  "w": 78,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.476,
+    0.926,
+    0.481
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n50"
+ },
+ {
+  "year": 1200,
+  "when": "Sep 19-26",
+  "title": "Black spot in the Sun",
+  "rank": 1,
+  "at": "China",
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "慶元六年八月乙未，==日中有黑子如棗大，至庚子日消==。",
+  "en": "In the 6th year of Qingyuan, 8th month, day yiwei [21 September 1200], ==there was a black spot in the Sun, as large as a date. It dispersed by day gengzi== [26 September].",
+  "gap": 145,
+  "image": "sun-1200-sep19-so52",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.333,
+    0.48,
+    0.624
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n50"
+ },
+ {
+  "year": 1200,
+  "when": "Sep 19-26",
+  "title": "Black spot in the Sun",
+  "rank": 2,
+  "at": "Korea",
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "八月癸巳，==日有黑子，大如李==。",
+  "en": "In the 8th month [of the 3rd year of King Sinjong], day guisi [19 September 1200], ==the Sun had a black spot, as large as a plum==.",
+  "gap": 251,
+  "image": "sun-1200-sep19-goryeosa",
+  "w": 69,
+  "h": 900,
+  "box": [
+   [
+    0.026,
+    0.315,
+    0.947,
+    0.299
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/7"
+ },
+ {
+  "year": 1201,
+  "when": "Jan 9-29",
+  "title": "Black spot in the Sun for 21 days",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "十二月乙酉又生，==至乙巳始消==。",
+  "en": "In the 12th month [of the 6th year of Qingyuan], day yiyou [9 January 1201], another [black spot] arose. ==It dispersed only on day yisi== [29 January].",
+  "gap": 144,
+  "image": "sun-1201-jan92-so52",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.285,
+    0.481,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n50"
+ },
+ {
+  "year": 1201,
+  "when": "Apr 6",
+  "title": "Black spot like a plum in the Sun",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "四年三月壬子，==日中有黑子，大如李==。",
+  "en": "In the 4th year [of King Sinjong], 3rd month, day renzi [6 April 1201], ==there was a black spot in the Sun, as large as a plum==.",
+  "gap": 250,
+  "image": "sun-1201-apr6-goryeosa",
+  "w": 132,
+  "h": 900,
+  "box": [
+   [
+    0.552,
+    0.905,
+    0.434,
+    0.086
+   ],
+   [
+    0.014,
+    0.02,
+    0.51,
+    0.252
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/7"
+ },
+ {
+  "year": 1202,
+  "when": "Dec 19-31",
+  "title": "Black spot like a date in the Sun",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "嘉泰二年十二月甲戌，==日中生黑子，大如棗，丙戌始消==。",
+  "en": "In the 2nd year of Jiatai, 12th month, day jiaxu [19 December 1202], ==a black spot arose in the Sun, as large as a date. It dispersed only on day bingxu== [31 December].",
+  "gap": 143,
+  "image": "sun-1202-dec19-so52",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.953,
+    0.48,
+    0.046
+   ],
+   [
+    0.019,
+    0,
+    0.48,
+    0.528
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n50"
+ },
+ {
+  "year": 1202,
+  "when": "Aug 23",
+  "title": "Black spot like a pear in the Sun",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "五年八月丙子，==日中有黑子，大如梨==。",
+  "en": "In the 5th year [of King Sinjong], 8th month, day bingzi [23 August 1202], ==there was a black spot in the Sun, as large as a pear==.",
+  "gap": 249,
+  "image": "sun-1202-aug23-goryeosa",
+  "w": 139,
+  "h": 900,
+  "box": [
+   [
+    0.542,
+    0.774,
+    0.444,
+    0.212
+   ],
+   [
+    0.013,
+    0.012,
+    0.503,
+    0.127
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/7"
+ },
+ {
+  "year": 1204,
+  "when": "Feb 21",
+  "title": "Black spot like a date in the Sun",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "四年正月癸未、開禧元年四月辛丑，==日中皆有黑子，大如棗==。",
+  "en": "In the 4th year [of Jiatai], 1st month, day guiwei [21 February 1204], and in the 1st year of Kaixi, 4th month, day xinchou [4 May 1205], ==there was each time a black spot in the Sun, as large as a date==.",
+  "gap": 141,
+  "image": "sun-1204-feb21-so52",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.19,
+    0.48,
+    0.434
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n50"
+ },
+ {
+  "year": 1204,
+  "when": "Feb 3-5",
+  "title": "Black spot like a plum in the Sun",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "七年正月乙丑朔，==日中有黑子，大如李，凡三日==。太史以晉咸康八年正月日中有黑子，夏帝崩，惡其徵，不敢斥言。",
+  "en": "In the 7th year [of King Sinjong], 1st month, day yichou, the first of the month [3 February 1204], ==there was a black spot in the Sun, as large as a plum, for three days in all==. In the 1st month of the 8th year of Xiankang of the Jin [342], there had been a black spot in the Sun, and the emperor died that summer. So the astronomers disliked the sign and did not dare to say it openly.",
+  "gap": 247,
+  "image": "sun-1204-feb35-goryeosa",
+  "w": 152,
+  "h": 900,
+  "box": [
+   [
+    0.503,
+    0.395,
+    0.485,
+    0.466
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/7"
+ },
+ {
+  "year": 1205,
+  "when": "May 4",
+  "title": "Black spot like a date in the Sun",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "開禧元年四月辛丑，==日中皆有黑子，大如棗==。",
+  "en": "[On a day in 1204 and] in the 1st year of Kaixi, 4th month, day xinchou [4 May 1205], ==there was each time a black spot in the Sun, as large as a date==.",
+  "gap": 140,
+  "image": "sun-1205-may4-so52",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.19,
+    0.48,
+    0.434
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n50"
+ },
+ {
+  "year": 1238,
+  "when": "Dec 5",
+  "title": "Black spot in the Sun",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "嘉熈二年十月己巳，==日中有黑子==。",
+  "en": "In the 2nd year of Jiaxi, 10th month, day jisi [5 December 1238], ==there was a black spot in the Sun==.",
+  "gap": 107,
+  "image": "sun-1238-dec5-so52",
+  "w": 162,
+  "h": 900,
+  "box": [
+   [
+    0.018,
+    0,
+    0.449,
+    0.24
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n50",
+  "note": "The passage runs over two pages: the picture puts their columns side by side, and the link opens the first."
+ },
+ {
+  "year": 1258,
+  "when": "Sep 15-16",
+  "title": "Black spot in the Sun, then shaped like a man",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "八月癸巳，==日中黑子大如雞子。翼日，又如人形==。",
+  "en": "In the 8th month [of the 45th year of King Gojong], day guisi [15 September 1258], ==there was a black spot in the Sun, as large as a hen's egg. The next day it was like the shape of a man.==",
+  "gap": 193,
+  "image": "sun-1258-sep15-goryeosa",
+  "w": 132,
+  "h": 900,
+  "box": [
+   [
+    0.014,
+    0.094,
+    0.472,
+    0.6
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/7"
+ },
+ {
+  "year": 1276,
+  "when": "Feb 17",
+  "title": "Black spots like goose eggs jostling in the Sun",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 52",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "德祐二年二月丁酉朔，==日中有黑子如鵝卵，相盪==。",
+  "en": "In the 2nd year of Deyou, 2nd month, day dingyou, the first of the month [17 February 1276], ==there were black spots like goose's eggs in the Sun, which jostled each other==.",
+  "gap": 69,
+  "image": "sun-1276-feb17-so52",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.501,
+    0.667,
+    0.481,
+    0.332
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.147
+   ]
+  ],
+  "url": "https://archive.org/details/06060922.cn/page/n51"
+ },
+ {
+  "year": 1278,
+  "when": "Aug 31",
+  "title": "Black spot like a hen's egg in the Sun",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "四年八月癸亥，==日中有黑子，大如雞卵==。",
+  "en": "In the 4th year [of King Chungnyeol], 8th month, day guihai [31 August 1278], ==there was a black spot in the Sun, as large as a hen's egg==.",
+  "gap": 173,
+  "image": "sun-1278-aug31-goryeosa",
+  "w": 66,
+  "h": 900,
+  "box": [
+   [
+    0.028,
+    0.395,
+    0.944,
+    0.386
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/7"
+ },
+ {
+  "year": 1356,
+  "when": "Apr 4-6",
+  "title": "Black spot in a dim Sun",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "三月甲申，==日無光，中有黑子。乙酉，亦如之==。",
+  "en": "In the 3rd month [of the 5th year of King Gongmin], day jiashen [4 April 1356], ==the Sun was without light, and in it there was a black spot. On day yiyou it was the same.==",
+  "gap": 95,
+  "image": "sun-1356-apr46-goryeosa",
+  "w": 129,
+  "h": 900,
+  "box": [
+   [
+    0.504,
+    0.735,
+    0.482,
+    0.255
+   ],
+   [
+    0.014,
+    0.011,
+    0.461,
+    0.255
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/8"
+ },
+ {
+  "year": 1361,
+  "when": "Mar 16",
+  "title": "Black spot on the Sun",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十年二月辛卯，==日有黑子==。",
+  "en": "In the 10th year [of King Gongmin], 2nd month, day xinmao [16 March 1361], ==the Sun had a black spot==.",
+  "gap": 90,
+  "image": "sun-1361-mar16-goryeosa",
+  "w": 128,
+  "h": 900,
+  "box": [
+   [
+    0.014,
+    0.137,
+    0.507,
+    0.171
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/8"
+ },
+ {
+  "year": 1362,
+  "when": "Oct 5",
+  "title": "Black spot on the Sun",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "九月己未，==日有黑子==。",
+  "en": "In the 9th month [of the 11th year of King Gongmin], day jiwei [5 October 1362], ==the Sun had a black spot==.",
+  "gap": 89,
+  "image": "sun-1362-oct5-goryeosa",
+  "w": 69,
+  "h": 900,
+  "box": [
+   [
+    0.026,
+    0.434,
+    0.947,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/8"
+ },
+ {
+  "year": 1371,
+  "when": "Jan 2",
+  "title": "Black spot on the Sun",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十九年十二月庚午，==日有黑子==。",
+  "en": "In the 19th year [of King Gongmin], 12th month, day gengwu [2 January 1371], ==the Sun had a black spot==.",
+  "gap": 80,
+  "image": "sun-1371-jan2-goryeosa",
+  "w": 126,
+  "h": 900,
+  "box": [
+   [
+    0.014,
+    0.23,
+    0.464,
+    0.172
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/8"
+ },
+ {
+  "year": 1372,
+  "when": "May 8",
+  "title": "Black spot on the Sun",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "二十一年四月壬午，==日有黑子==。",
+  "en": "In the 21st year [of King Gongmin], 4th month, day renwu [8 May 1372], ==the Sun had a black spot==.",
+  "gap": 79,
+  "image": "sun-1372-may8-goryeosa",
+  "w": 119,
+  "h": 900,
+  "box": [
+   [
+    0.531,
+    0.945,
+    0.454,
+    0.042
+   ],
+   [
+    0.015,
+    0.015,
+    0.485,
+    0.134
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/8"
+ },
+ {
+  "year": 1373,
+  "when": "Apr 26-27",
+  "title": "Black spot on the Sun for two days",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "四月乙亥，==日有黑子二日==。",
+  "en": "In the 4th month [of the 22nd year of King Gongmin], day yihai [26 April 1373], ==the Sun had a black spot, for two days==.",
+  "gap": 78,
+  "image": "sun-1373-apr26-goryeosa",
+  "w": 70,
+  "h": 900,
+  "box": [
+   [
+    0.026,
+    0.31,
+    0.948,
+    0.255
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/8"
+ },
+ {
+  "year": 1373,
+  "when": "Oct 23",
+  "title": "Black spot on the Sun in October 1373",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十月乙亥，==日有黑子==。",
+  "en": "In the 10th month [of the 22nd year of King Gongmin], day yihai [23 October 1373], ==the Sun had a black spot==.",
+  "gap": 78,
+  "image": "sun-1373-oct23-goryeosa",
+  "w": 70,
+  "h": 900,
+  "box": [
+   [
+    0.026,
+    0.735,
+    0.948,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/8"
+ },
+ {
+  "year": 1375,
+  "when": "Mar 20-22",
+  "title": "Black spot on the Sun",
+  "rank": 1,
+  "at": "Korea",
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "辛禑元年二月戊申，==日有黑子。己酉，亦如之==。",
+  "en": "In the 1st year of Sin U, 2nd month, day wushen [20 March 1375], ==the Sun had a black spot. On day jiyou it was the same.==",
+  "gap": 76,
+  "image": "sun-1375-mar20-goryeosa",
+  "w": 74,
+  "h": 900,
+  "box": [
+   [
+    0.025,
+    0.347,
+    0.951,
+    0.382
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/8"
+ },
+ {
+  "year": 1381,
+  "when": "Mar 22-25",
+  "title": "Black spot in the Sun",
+  "rank": 1,
+  "at": "Korea",
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "癸未，==日有黑子==。三月甲午，日暈。",
+  "en": "[In the 7th year of Sin U, 2nd month], day guiwei [23 March 1381], ==the Sun had a black spot==. In the 3rd month, day jiawu, the Sun had a halo.",
+  "gap": 70,
+  "image": "sun-1381-mar22-goryeosa",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.023,
+    0.183,
+    0.955,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/8"
+ },
+ {
+  "year": 1382,
+  "when": "Mar 9-11",
+  "title": "Black spot like a hen's egg on the Sun",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "八年二月甲戌，==日有黑子，大如雞卵，凡三日==。",
+  "en": "In the 8th year [of Sin U], 2nd month, day jiaxu [9 March 1382], ==the Sun had a black spot, as large as a hen's egg, for three days in all==.",
+  "gap": 69,
+  "image": "sun-1382-mar91-goryeosa",
+  "w": 143,
+  "h": 900,
+  "box": [
+   [
+    0.013,
+    0.015,
+    0.558,
+    0.467
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/8"
+ },
+ {
+  "year": 1387,
+  "when": "Apr 15",
+  "title": "Black spot on the Sun",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十三年三月丁丑，==日有黑子==。",
+  "en": "In the 13th year [of Sin U], 3rd month, day dingchou [15 April 1387], ==the Sun had a black spot==.",
+  "gap": 64,
+  "image": "sun-1387-apr15-goryeosa",
+  "w": 120,
+  "h": 900,
+  "box": [
+   [
+    0.015,
+    0.196,
+    0.489,
+    0.168
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/9"
+ }
+]

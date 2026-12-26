@@ -1,0 +1,4441 @@
+[
+ {
+  "year": -661,
+  "when": "Jan 10",
+  "title": "Five planets gathered as Duke Huan rose",
+  "rank": 1,
+  "who": "Shen Yue",
+  "work": "Treatise on astronomy, in the Songshu, chapter 25",
+  "short": "Songshu, about 500",
+  "how": "Shen Yue finished the treatises about 500, partly from older works.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "齊桓將霸，==五星聚箕==。",
+  "en": "When Duke Huan of Qi was about to become overlord, ==the five planets gathered in Ji== [in Sagittarius].",
+  "gap": 1161,
+  "image": "planet-bce661-jan10-ss25",
+  "w": 78,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.238,
+    0.926,
+    0.195
+   ]
+  ],
+  "url": "https://archive.org/details/06058839.cn/page/n161"
+ },
+ {
+  "year": -205,
+  "when": "May",
+  "title": "Five planets gathered as the Han began",
+  "rank": 1,
+  "who": "Ban Gu",
+  "work": "Treatise on astronomy, in the Hanshu, chapter 26",
+  "short": "Hanshu, about 100",
+  "how": "Ban Gu finished the history of the Western Han about 100 from the records of the court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "漢元年十月，==五星聚于東井==，以歷推之，從歲星也。",
+  "en": "In the 1st year of Han, 10th month [November 207 BCE], ==the five planets gathered in Dongjing== [in Gemini]. By calculation they followed Jupiter.",
+  "gap": 305,
+  "image": "planet-bce205-may-hs26",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.238,
+    0.928,
+    0.291
+   ]
+  ],
+  "url": "https://archive.org/details/06060803.cn/page/n67"
+ },
+ {
+  "year": -185,
+  "when": "autumn",
+  "title": "A star seen by day",
+  "rank": 1,
+  "who": "Ban Gu",
+  "work": "Annals of Empress Lü, in the Hanshu, chapter 3",
+  "short": "Hanshu, about 100",
+  "how": "Ban Gu finished the history of the Western Han about 100 from the records of the court.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "秋，==星晝見==。",
+  "en": "[In the 3rd year of Empress Lü] in autumn, ==a star was seen in daylight==.",
+  "gap": 285,
+  "image": "planet-bce185-autumn-hs3",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.905,
+    0.481,
+    0.094
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.052
+   ]
+  ],
+  "url": "https://archive.org/details/06073028.cn/page/n95"
+ },
+ {
+  "year": -182,
+  "when": "spring",
+  "title": "A star seen by day",
+  "rank": 1,
+  "who": "Ban Gu",
+  "work": "Annals of Empress Lü, in the Hanshu, chapter 3",
+  "short": "Hanshu, about 100",
+  "how": "Ban Gu finished the history of the Western Han about 100 from the records of the court.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "六年春，==星晝見==。",
+  "en": "In the 6th year [of Empress Lü], in spring, ==a star was seen in daylight==.",
+  "gap": 282,
+  "image": "planet-bce182-spring-hs3",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.142,
+    0.929,
+    0.148
+   ]
+  ],
+  "url": "https://archive.org/details/06073028.cn/page/n97"
+ },
+ {
+  "year": 108,
+  "when": "Feb 20",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Sima Biao",
+  "work": "Treatise on astronomy, in the Hou Hanshu, chapter 21 (treatise 11)",
+  "short": "Hou Hanshu, treatise of about 300",
+  "how": "Sima Biao wrote the treatises about 300 from the records of the Later Han.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "二年正月戊子，==太白晝見==。",
+  "en": "In the 2nd year [of Yongchu], 1st month, day wuzi [20 February 108], ==Venus was seen in daylight==.",
+  "gap": 192,
+  "image": "planet-108-feb20-hh21",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.285,
+    0.926,
+    0.195
+   ]
+  ],
+  "url": "https://archive.org/details/06079829.cn/page/n112"
+ },
+ {
+  "year": 111,
+  "when": "Jul-Aug",
+  "title": "Venus seen by day across the sky",
+  "rank": 1,
+  "who": "Sima Biao",
+  "work": "Treatise on astronomy, in the Hou Hanshu, chapter 21 (treatise 11)",
+  "short": "Hou Hanshu, treatise of about 300",
+  "how": "Sima Biao wrote the treatises about 300 from the records of the Later Han.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "五年六月辛丑，==太白晝見，經天==。",
+  "en": "In the 5th year [of Yongchu], 6th month, day xinchou, ==Venus was seen in daylight, crossing the sky==.",
+  "gap": 189,
+  "image": "planet-111-julaug-hh21",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.285,
+    0.926,
+    0.291
+   ]
+  ],
+  "url": "https://archive.org/details/06079829.cn/page/n114"
+ },
+ {
+  "year": 117,
+  "when": "Mar 11",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Sima Biao",
+  "work": "Treatise on astronomy, in the Hou Hanshu, chapter 21 (treatise 11)",
+  "short": "Hou Hanshu, treatise of about 300",
+  "how": "Sima Biao wrote the treatises about 300 from the records of the Later Han.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "乙未，==太白晝見丙上==。",
+  "en": "[In the 4th year of Yuanchu, 1st month], day yiwei [11 March 117], ==Venus was seen in daylight above Bing== [the south-southeast].",
+  "gap": 183,
+  "image": "planet-117-mar11-hh21",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.142,
+    0.925,
+    0.291
+   ]
+  ],
+  "url": "https://archive.org/details/06079829.cn/page/n115"
+ },
+ {
+  "year": 127,
+  "when": "Mar-May",
+  "title": "Venus seen by day for two long spells",
+  "rank": 1,
+  "who": "Sima Biao",
+  "work": "Treatise on astronomy, in the Hou Hanshu, chapter 21 (treatise 11)",
+  "short": "Hou Hanshu, treatise of about 300",
+  "how": "Sima Biao wrote the treatises about 300 from the records of the Later Han.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "孝順永建二年二月癸未，==太白晝見三十九日==。",
+  "en": "In the 2nd year of Yongjian of Emperor Shun, 2nd month, day guiwei, ==Venus was seen in daylight, for thirty-nine days==.",
+  "gap": 173,
+  "image": "planet-127-marmay-hh21",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.476,
+    0.926,
+    0.386
+   ]
+  ],
+  "url": "https://archive.org/details/06079829.cn/page/n121"
+ },
+ {
+  "year": 131,
+  "when": "Nov-Dec",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Sima Biao",
+  "work": "Treatise on astronomy, in the Hou Hanshu, chapter 21 (treatise 11)",
+  "short": "Hou Hanshu, treatise of about 300",
+  "how": "Sima Biao wrote the treatises about 300 from the records of the Later Han.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "十月乙卯，==太白晝見==。",
+  "en": "In the 10th month [of the 6th year of Yongjian], day yimao, ==Venus was seen in daylight==.",
+  "gap": 169,
+  "image": "planet-131-novdec-hh21",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.19,
+    0.93,
+    0.195
+   ]
+  ],
+  "url": "https://archive.org/details/06079829.cn/page/n122"
+ },
+ {
+  "year": 137,
+  "when": "Jun-Jul",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Sima Biao",
+  "work": "Treatise on astronomy, in the Hou Hanshu, chapter 21 (treatise 11)",
+  "short": "Hou Hanshu, treatise of about 300",
+  "how": "Sima Biao wrote the treatises about 300 from the records of the Later Han.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "永和二年五月戊申，==太白晝見==。",
+  "en": "In the 2nd year of Yonghe, 5th month, day wushen, ==Venus was seen in daylight==.",
+  "gap": 163,
+  "image": "planet-137-junjul-hh21",
+  "w": 77,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.381,
+    0.926,
+    0.195
+   ]
+  ],
+  "url": "https://archive.org/details/06079829.cn/page/n124"
+ },
+ {
+  "year": 138,
+  "when": "Mar-Oct",
+  "title": "Venus seen by day five times",
+  "rank": 1,
+  "who": "Sima Biao",
+  "work": "Treatise on astronomy, in the Hou Hanshu, chapter 21 (treatise 11)",
+  "short": "Hou Hanshu, treatise of about 300",
+  "how": "Sima Biao wrote the treatises about 300 from the records of the Later Han.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "三年二月辛巳，==太白晝見==，戊子，在熒惑西南，光芒相犯。",
+  "en": "In the 3rd year [of Yonghe], 2nd month, day xinsi, ==Venus was seen in daylight==. On day wuzi it was southwest of Mars, and their rays touched.",
+  "gap": 162,
+  "image": "planet-138-maroct-hh21",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.285,
+    0.926,
+    0.195
+   ]
+  ],
+  "url": "https://archive.org/details/06079829.cn/page/n125"
+ },
+ {
+  "year": 140,
+  "when": "Jun 1",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Sima Biao",
+  "work": "Treatise on astronomy, in the Hou Hanshu, chapter 21 (treatise 11)",
+  "short": "Hou Hanshu, treatise of about 300",
+  "how": "Sima Biao wrote the treatises about 300 from the records of the Later Han.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "五年四月戊午，==太白晝見==。",
+  "en": "In the 5th year [of Yonghe], 4th month, day wuwu [1 June 140], ==Venus was seen in daylight==.",
+  "gap": 160,
+  "image": "planet-140-jun1-hh21",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0,
+    0.48,
+    0.195
+   ]
+  ],
+  "url": "https://archive.org/details/06079829.cn/page/n127"
+ },
+ {
+  "year": 143,
+  "when": "Feb-Aug",
+  "title": "Venus seen by day twice",
+  "rank": 1,
+  "who": "Sima Biao",
+  "work": "Treatise on astronomy, in the Hou Hanshu, chapter 21 (treatise 11)",
+  "short": "Hou Hanshu, treatise of about 300",
+  "how": "Sima Biao wrote the treatises about 300 from the records of the Later Han.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "二年正月己亥，==太白晝見==。",
+  "en": "In the 2nd year [of Han'an], 1st month, day jihai, ==Venus was seen in daylight==.",
+  "gap": 157,
+  "image": "planet-143-febaug-hh21",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.047,
+    0.481,
+    0.195
+   ]
+  ],
+  "url": "https://archive.org/details/06079829.cn/page/n129"
+ },
+ {
+  "year": 151,
+  "when": "Mar-Apr",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Sima Biao",
+  "work": "Treatise on astronomy, in the Hou Hanshu, chapter 22 (treatise 12)",
+  "short": "Hou Hanshu, treatise of about 300",
+  "how": "Sima Biao wrote the treatises about 300 from the records of the Later Han.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "元嘉元年二月戊子，==太白晝見==。",
+  "en": "In the 1st year of Yuanjia, 2nd month, day wuzi, ==Venus was seen in daylight==.",
+  "gap": 149,
+  "image": "planet-151-marapr-hh22",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.381,
+    0.924,
+    0.195
+   ]
+  ],
+  "url": "https://archive.org/details/06079830.cn/page/n3"
+ },
+ {
+  "year": 154,
+  "when": "",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Sima Biao",
+  "work": "Treatise on astronomy, in the Hou Hanshu, chapter 22 (treatise 12)",
+  "short": "Hou Hanshu, treatise of about 300",
+  "how": "Sima Biao wrote the treatises about 300 from the records of the Later Han.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "永興二年閏月丁酉，==太白晝見==。",
+  "en": "In the 2nd year of Yongxing, intercalary month, day dingyou, ==Venus was seen in daylight==.",
+  "gap": 146,
+  "image": "planet-154--hh22",
+  "w": 154,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.953,
+    0.481,
+    0.046
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.147
+   ]
+  ],
+  "url": "https://archive.org/details/06079830.cn/page/n3"
+ },
+ {
+  "year": 163,
+  "when": "Dec 27",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Sima Biao",
+  "work": "Treatise on astronomy, in the Hou Hanshu, chapter 22 (treatise 12)",
+  "short": "Hou Hanshu, treatise of about 300",
+  "how": "Sima Biao wrote the treatises about 300 from the records of the Later Han.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "六年十一月丁亥，==太白晝見==。",
+  "en": "In the 6th year [of Yanxi], 11th month, day dinghai [27 December 163], ==Venus was seen in daylight==.",
+  "gap": 137,
+  "image": "planet-163-dec27-hh22",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.333,
+    0.924,
+    0.195
+   ]
+  ],
+  "url": "https://archive.org/details/06079830.cn/page/n6"
+ },
+ {
+  "year": 167,
+  "when": "Aug-Sep",
+  "title": "Venus seen by day across the sky",
+  "rank": 1,
+  "who": "Sima Biao",
+  "work": "Treatise on astronomy, in the Hou Hanshu, chapter 22 (treatise 12)",
+  "short": "Hou Hanshu, treatise of about 300",
+  "how": "Sima Biao wrote the treatises about 300 from the records of the Later Han.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "七月丙戌，==太白晝見，經天==。",
+  "en": "In the 7th month [of the 1st year of Yongkang], day bingxu, ==Venus was seen in daylight, crossing the sky==.",
+  "gap": 133,
+  "image": "planet-167-augsep-hh22",
+  "w": 154,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.953,
+    0.481,
+    0.046
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.242
+   ]
+  ],
+  "url": "https://archive.org/details/06079830.cn/page/n9"
+ },
+ {
+  "year": 200,
+  "when": "Jul-Aug",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 2",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "五年秋七月，==太白晝見==。隕霜殺草。",
+  "en": "In the 5th year [of King Naehae of Silla], in autumn, the 7th month, ==Venus was seen in daylight==. Frost fell and killed the grass.",
+  "gap": 945,
+  "image": "planet-200-julaug-sg",
+  "w": 48,
+  "h": 900,
+  "box": [
+   [
+    0.015,
+    0.188,
+    0.971,
+    0.137
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/17"
+ },
+ {
+  "year": 224,
+  "when": "Nov 4",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "at": "China",
+  "who": "Chen Shou",
+  "work": "Annals of Emperor Wen, in the Sanguozhi, chapter 2",
+  "short": "Sanguozhi, about 290",
+  "how": "Chen Shou wrote the history of the Three Kingdoms between about 280 and 297.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "lang": "zh",
+  "text": "冬十月乙卯，==太白晝見==。",
+  "en": "[In the 5th year of Huangchu] in winter, 10th month, day yimao [4 November 224], ==Venus was seen in daylight==.",
+  "gap": 66,
+  "image": "planet-224-nov4-sg2",
+  "w": 156,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.047,
+    0.481,
+    0.195
+   ]
+  ],
+  "url": "https://archive.org/details/06079869.cn/page/n58"
+ },
+ {
+  "year": 224,
+  "when": "Nov 4",
+  "title": "Venus seen by day",
+  "rank": 2,
+  "at": "Korea",
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 24",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "冬十月，==太白晝見==。",
+  "en": "[In the 11th year of King Gusu of Baekje] in winter, the 10th month, ==Venus was seen in daylight==.",
+  "gap": 921,
+  "image": "planet-224-nov4-sg",
+  "w": 73,
+  "h": 900,
+  "box": [
+   [
+    0.461,
+    0.96,
+    0.529,
+    0.035
+   ],
+   [
+    0.01,
+    0.003,
+    0.431,
+    0.102
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/121"
+ },
+ {
+  "year": 321,
+  "when": "Aug-Sep",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 24",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "秋七月，==太白晝見==，國南蝗害穀。",
+  "en": "[In the 18th year of King Biryu of Baekje] in autumn, the 7th month, ==Venus was seen in daylight==. In the south of the country locusts damaged the grain.",
+  "gap": 824,
+  "image": "planet-321-augsep-sg",
+  "w": 39,
+  "h": 900,
+  "box": [
+   [
+    0.018,
+    0.689,
+    0.964,
+    0.137
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/122"
+ },
+ {
+  "year": 394,
+  "when": "Aug-Sep",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 25",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "秋七月，與高句麗戰於水谷城下，敗績。==太白晝見==。",
+  "en": "[In the 3rd year of King Asin of Baekje] in autumn, the 7th month, [the king] fought Goguryeo below the fortress of Sugok and was defeated. ==Venus was seen in daylight.==",
+  "gap": 751,
+  "image": "planet-394-augsep-sg",
+  "w": 72,
+  "h": 900,
+  "box": [
+   [
+    0.01,
+    0.347,
+    0.485,
+    0.137
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/125"
+ },
+ {
+  "year": 555,
+  "when": "Dec",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 19",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "十一月，==太白晝見==，遣使入北齊朝貢。",
+  "en": "[In the 11th year of King Yangwon of Goguryeo] in the 11th month, ==Venus was seen in daylight==. An embassy was sent to the Northern Qi with tribute.",
+  "gap": 590,
+  "image": "planet-555-dec-sg",
+  "w": 34,
+  "h": 900,
+  "box": [
+   [
+    0.021,
+    0.523,
+    0.958,
+    0.138
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/100"
+ },
+ {
+  "year": 702,
+  "when": "Dec 28",
+  "title": "A star seen by day",
+  "rank": 1,
+  "who": "Court chronicle of Japan",
+  "work": "Shoku Nihongi, chapter 2",
+  "short": "Shoku Nihongi, finished 797",
+  "how": "Compiled at the Japanese court from its records and finished in 797.",
+  "print": "Printed in Tokyo in 1897. National Diet Library.",
+  "lang": "zh",
+  "text": "戊戌，==星晝見==。",
+  "en": "[In the 2nd year of Taiho, 12th month], day wuxu [28 December 702], ==a star was seen in daylight==.",
+  "gap": 95,
+  "image": "planet-702-dec28-sn",
+  "w": 46,
+  "h": 900,
+  "box": [
+   [
+    0.023,
+    0.517,
+    0.955,
+    0.102
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991092/1/18"
+ },
+ {
+  "year": 725,
+  "when": "Aug 4",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court chronicle of Japan",
+  "work": "Shoku Nihongi, chapter 9",
+  "short": "Shoku Nihongi, finished 797",
+  "how": "Compiled at the Japanese court from its records and finished in 797.",
+  "print": "Printed in Tokyo in 1897. National Diet Library.",
+  "lang": "zh",
+  "text": "==太白晝見==。",
+  "en": "[In the 2nd year of Jinki, 6th month, day guiyou, 4 August 725] ==Venus was seen in daylight==.",
+  "gap": 72,
+  "image": "planet-725-aug4-sn",
+  "w": 35,
+  "h": 900,
+  "box": [
+   [
+    0.025,
+    0.647,
+    0.949,
+    0.116
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991092/1/76"
+ },
+ {
+  "year": 728,
+  "when": "Jul 1",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court chronicle of Japan",
+  "work": "Shoku Nihongi, chapter 10",
+  "short": "Shoku Nihongi, finished 797",
+  "how": "Compiled at the Japanese court from its records and finished in 797.",
+  "print": "Printed in Tokyo in 1897. National Diet Library.",
+  "lang": "zh",
+  "text": "乙卯，==太白晝見==。",
+  "en": "[In the 5th year of Jinki, 5th month], day yimao [1 July 728], ==Venus was seen in daylight==.",
+  "gap": 69,
+  "image": "planet-728-jul1-sn",
+  "w": 41,
+  "h": 900,
+  "box": [
+   [
+    0.025,
+    0.378,
+    0.95,
+    0.142
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991092/1/88"
+ },
+ {
+  "year": 750,
+  "when": "Sep-Oct",
+  "title": "Five planets gathered in Scorpius",
+  "rank": 1,
+  "who": "Court history of the Tang dynasty (new version)",
+  "work": "Xin Tangshu, chapter 33",
+  "short": "Xin Tangshu, finished 1060",
+  "how": "Compiled by 1060 at the Song court from older histories and records of the Tang.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "天寳九載八月，==五星聚于尾、箕，熒惑先至而又先去==。",
+  "en": "In the 9th year of Tianbao, 8th month [September-October 750], ==the five planets gathered in Wei and Ji [in Scorpius and Sagittarius]. Mars came first and also left first.==",
+  "gap": 310,
+  "image": "planet-750-sepoct-xt33",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.906,
+    0.481,
+    0.093
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.576
+   ]
+  ],
+  "url": "https://archive.org/details/06060822.cn/page/n36"
+ },
+ {
+  "year": 768,
+  "when": "Aug 17",
+  "title": "Five planets in a row in the east before dawn",
+  "rank": 1,
+  "who": "Court history of the Tang dynasty",
+  "work": "Treatise on astronomy, in the Jiu Tangshu, chapter 36",
+  "short": "Jiu Tangshu, finished 945",
+  "how": "Compiled by 945 from the records of the Tang court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "七月壬申夜，==五星並列東方==。占云：中國之利。",
+  "en": "On the night of day renshen of the 7th month [of the 3rd year of Dali, 17 August 768], ==the five planets stood side by side in the east==. The omen reads: a benefit for China.",
+  "gap": 177,
+  "image": "planet-768-aug17-jt36",
+  "w": 150,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.619,
+    0.481,
+    0.291
+   ]
+  ],
+  "url": "https://archive.org/details/06058969.cn/page/n82"
+ },
+ {
+  "year": 776,
+  "when": "Jun 24",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court chronicle of Japan",
+  "work": "Shoku Nihongi, chapter 34",
+  "short": "Shoku Nihongi, finished 797",
+  "how": "Compiled at the Japanese court from its records and finished in 797.",
+  "print": "Printed in Tokyo in 1897. National Diet Library.",
+  "lang": "zh",
+  "text": "六月庚申，==太白晝見==。",
+  "en": "[In the 7th year of Hoki] in the 6th month, day gengshen [24 June 776], ==Venus was seen in daylight==.",
+  "gap": 21,
+  "image": "planet-776-jun24-sn",
+  "w": 33,
+  "h": 900,
+  "box": [
+   [
+    0.027,
+    0.422,
+    0.946,
+    0.106
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991092/1/304"
+ },
+ {
+  "year": 781,
+  "when": "Jul 19",
+  "title": "Venus seen by day through the month",
+  "rank": 1,
+  "who": "Court chronicle of Japan",
+  "work": "Shoku Nihongi, chapter 36",
+  "short": "Shoku Nihongi, finished 797",
+  "how": "Compiled at the Japanese court from its records and finished in 797.",
+  "print": "Printed in Tokyo in 1897. National Diet Library.",
+  "lang": "zh",
+  "text": "==大白晝見==。",
+  "en": "[In the 1st year of Ten'o, 6th month, day xinhai, 19 July 781] ==Venus was seen in daylight==.",
+  "gap": 16,
+  "image": "planet-781-jul19-sn",
+  "w": 38,
+  "h": 900,
+  "box": [
+   [
+    0.023,
+    0.329,
+    0.954,
+    0.103
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991092/1/337"
+ },
+ {
+  "year": 784,
+  "when": "Oct 15",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court chronicle of Japan",
+  "work": "Shoku Nihongi, chapter 38",
+  "short": "Shoku Nihongi, finished 797",
+  "how": "Compiled at the Japanese court from its records and finished in 797.",
+  "print": "Printed in Tokyo in 1897. National Diet Library.",
+  "lang": "zh",
+  "text": "乙未，==太白晝見==。",
+  "en": "[In the 3rd year of Enryaku, 9th month], day yiwei [15 October 784], ==Venus was seen in daylight==.",
+  "gap": 13,
+  "image": "planet-784-oct15-sn",
+  "w": 32,
+  "h": 900,
+  "box": [
+   [
+    0.028,
+    0.384,
+    0.944,
+    0.116
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991092/1/356"
+ },
+ {
+  "year": 787,
+  "when": "May-Jun",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 10",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "夏五月，==太白晝見==。",
+  "en": "[In the 3rd year of King Wonseong of Silla] in summer, the 5th month, ==Venus was seen in daylight==.",
+  "gap": 358,
+  "image": "planet-787-mayjun-sg",
+  "w": 44,
+  "h": 900,
+  "box": [
+   [
+    0.016,
+    0.614,
+    0.968,
+    0.135
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/59"
+ },
+ {
+  "year": 808,
+  "when": "Oct 4",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court chronicle of Japan",
+  "work": "Nihon koki, chapter 17",
+  "short": "Nihon koki, 840",
+  "how": "Compiled at the Japanese court from its records and finished in 840. This chapter is known only from extracts.",
+  "print": "Printed in Tokyo between 1897 and 1901. National Diet Library.",
+  "lang": "zh",
+  "text": "庚寅，==大白晝見==。",
+  "en": "[In the 3rd year of Daido, 9th month], day gengyin [4 October 808], ==Venus was seen in daylight==.",
+  "gap": 32,
+  "image": "planet-808-oct4-nk",
+  "w": 40,
+  "h": 900,
+  "box": [
+   [
+    0.026,
+    0.495,
+    0.948,
+    0.129
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991093/1/52"
+ },
+ {
+  "year": 827,
+  "when": "Aug-Sep",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 10",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "秋八月，==太白晝見==，京都大旱。",
+  "en": "[In the 2nd year of King Heungdeok of Silla] in autumn, the 8th month, ==Venus was seen in daylight==. There was a great drought in the capital.",
+  "gap": 318,
+  "image": "planet-827-augsep-sg",
+  "w": 66,
+  "h": 900,
+  "box": [
+   [
+    0.522,
+    0.926,
+    0.467,
+    0.068
+   ],
+   [
+    0.011,
+    0.006,
+    0.489,
+    0.068
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/63"
+ },
+ {
+  "year": 867,
+  "when": "Aug 27",
+  "title": "A star seen by day",
+  "rank": 1,
+  "who": "Court chronicle of Japan",
+  "work": "Nihon sandai jitsuroku, chapter 14",
+  "short": "Sandai jitsuroku, 901",
+  "how": "Compiled at the Japanese court from its records and finished in 901.",
+  "print": "Printed in Tokyo between 1897 and 1901. National Diet Library.",
+  "lang": "zh",
+  "text": "廿四日辛酉，==星晝見==。",
+  "en": "[In the 9th year of Jogan, 7th month], the 24th, day xinyou [27 August 867], ==a star was seen in daylight==.",
+  "gap": 34,
+  "image": "planet-867-aug27-sj",
+  "w": 35,
+  "h": 900,
+  "box": [
+   [
+    0.025,
+    0.697,
+    0.95,
+    0.084
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991094/1/135"
+ },
+ {
+  "year": 875,
+  "when": "Jun 20",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court chronicle of Japan",
+  "work": "Nihon sandai jitsuroku, chapter 27",
+  "short": "Sandai jitsuroku, 901",
+  "how": "Compiled at the Japanese court from its records and finished in 901.",
+  "print": "Printed in Tokyo between 1897 and 1901. National Diet Library.",
+  "lang": "zh",
+  "text": "十四日乙未，==太白晝見經天，卽歷軒轅，留宿少微==。",
+  "en": "[In the 17th year of Jogan, 5th month], the 14th, day yiwei [20 June 875], ==Venus was seen in daylight, crossing the sky. It passed Xuanyuan and stayed at Shaowei== [both in Leo].",
+  "gap": 26,
+  "image": "planet-875-jun20-sj",
+  "w": 37,
+  "h": 900,
+  "box": [
+   [
+    0.024,
+    0.515,
+    0.952,
+    0.416
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991094/1/214"
+ },
+ {
+  "year": 885,
+  "when": "Nov 11",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Kim Busik",
+  "work": "Samguk sagi, chapter 11",
+  "short": "Samguk sagi, 1145",
+  "how": "Compiled in 1145 from older annals that are now lost.",
+  "print": "Printed in Seoul in 1928. National Diet Library.",
+  "lang": "zh",
+  "text": "冬十月壬子，==太白晝見==。",
+  "en": "[In the 11th year of King Heongang of Silla] in winter, the 10th month, day renzi [11 November 885], ==Venus was seen in daylight==.",
+  "gap": 260,
+  "image": "planet-885-nov11-sg",
+  "w": 35,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.718,
+    0.96,
+    0.135
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/1920811/1/68"
+ },
+ {
+  "year": 967,
+  "when": "Apr-May",
+  "title": "Five planets like strung pearls",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Songshi, chapter 56",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "乾德五年三月，==五星如連珠，聚于奎、婁之次==。",
+  "en": "In the 5th year of Qiande, 3rd month [April-May 967], ==the five planets were like strung pearls, gathered in the station of Kui and Lou== [in Pisces and Aries].",
+  "gap": 378,
+  "image": "planet-967-aprmay-so56",
+  "w": 77,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.285,
+    0.928,
+    0.529
+   ]
+  ],
+  "url": "https://archive.org/details/06060924.cn/page/n42"
+ },
+ {
+  "year": 1014,
+  "when": "Jun 6",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "五月辛卯，==太白晝見==，鎭星犯鍵閉。",
+  "en": "In the 5th month [of the 5th year of King Hyeonjong], day xinmao [6 June 1014], ==Venus was seen in daylight==, and Saturn trespassed on Jianbi [in Scorpius].",
+  "gap": 437,
+  "image": "planet-1014-jun6-goryeosa",
+  "w": 152,
+  "h": 900,
+  "box": [
+   [
+    0.476,
+    0.9,
+    0.512,
+    0.084
+   ],
+   [
+    0.012,
+    0.025,
+    0.441,
+    0.083
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/9"
+ },
+ {
+  "year": 1016,
+  "when": "Apr 6",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "辛丑，==太白經天==。",
+  "en": "[In the 7th year of King Hyeonjong, 2nd month], day xinchou [6 April 1016], ==Venus crossed the sky== [in daylight].",
+  "gap": 435,
+  "image": "planet-1016-apr6-goryeosa",
+  "w": 148,
+  "h": 900,
+  "box": [
+   [
+    0.512,
+    0.931,
+    0.476,
+    0.042
+   ],
+   [
+    0.012,
+    0.01,
+    0.476,
+    0.125
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/9"
+ },
+ {
+  "year": 1019,
+  "when": "Jun 15",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "五月丙寅，==太白晝見==。",
+  "en": "In the 5th month [of the 10th year of King Hyeonjong], day bingyin [15 June 1019], ==Venus was seen in daylight==.",
+  "gap": 432,
+  "image": "planet-1019-jun15-goryeosa",
+  "w": 73,
+  "h": 900,
+  "box": [
+   [
+    0.025,
+    0.351,
+    0.951,
+    0.169
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/9"
+ },
+ {
+  "year": 1024,
+  "when": "Feb 21",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十五年正月戊戌，==太白晝見==。",
+  "en": "In the 15th year [of King Hyeonjong], 1st month, day wuxu [21 February 1024], ==Venus was seen in daylight==.",
+  "gap": 427,
+  "image": "planet-1024-feb21-goryeosa",
+  "w": 135,
+  "h": 900,
+  "box": [
+   [
+    0.013,
+    0.223,
+    0.517,
+    0.168
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/9"
+ },
+ {
+  "year": 1031,
+  "when": "Oct 4",
+  "title": "Mars in the Ghost, written as a great star",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "九月庚申，==大星入輿鬼==。",
+  "en": "In the 9th month [of the 22nd year of King Hyeonjong], day gengshen [4 October 1031], ==a great star entered Yugui== [in Cancer].",
+  "gap": 420,
+  "image": "planet-1031-oct4-goryeosa",
+  "w": 69,
+  "h": 900,
+  "box": [
+   [
+    0.026,
+    0.687,
+    0.948,
+    0.21
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/10"
+ },
+ {
+  "year": 1032,
+  "when": "Mar 19",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "二月丁未，==太白晝見夜犯昴星==。",
+  "en": "In the 2nd month [of the 1st year of King Deokjong], day dingwei [19 March 1032], ==Venus was seen in daylight, and at night it trespassed on Mao== [the Pleiades].",
+  "gap": 419,
+  "image": "planet-1032-mar19-goryeosa",
+  "w": 140,
+  "h": 900,
+  "box": [
+   [
+    0.51,
+    0.768,
+    0.477,
+    0.21
+   ],
+   [
+    0.013,
+    0.012,
+    0.471,
+    0.126
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/10"
+ },
+ {
+  "year": 1035,
+  "when": "Jul 11",
+  "title": "Venus seen by day twice",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "六月丙辰，==太白晝見==。",
+  "en": "In the 6th month [of the 1st year of King Jeongjong], day bingchen [11 July 1035], ==Venus was seen in daylight==.",
+  "gap": 416,
+  "image": "planet-1035-jul11-goryeosa",
+  "w": 75,
+  "h": 900,
+  "box": [
+   [
+    0.024,
+    0.694,
+    0.952,
+    0.168
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/10"
+ },
+ {
+  "year": 1038,
+  "when": "Aug 9",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "七月辛丑，==太白晝見==。",
+  "en": "In the 7th month [of the 4th year of King Jeongjong], day xinchou [9 August 1038], ==Venus was seen in daylight==.",
+  "gap": 413,
+  "image": "planet-1038-aug9-goryeosa",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.615,
+    0.883,
+    0.373,
+    0.083
+   ],
+   [
+    0.012,
+    0.008,
+    0.58,
+    0.083
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/10"
+ },
+ {
+  "year": 1053,
+  "when": "Feb 6",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "丙辰，==太白晝見==。",
+  "en": "[In the 7th year of King Munjong, 1st month], day bingchen [6 February 1053], ==Venus was seen in daylight==.",
+  "gap": 398,
+  "image": "planet-1053-feb6-goryeosa",
+  "w": 171,
+  "h": 900,
+  "box": [
+   [
+    0.526,
+    0.93,
+    0.464,
+    0.042
+   ],
+   [
+    0.01,
+    0.015,
+    0.495,
+    0.125
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/10"
+ },
+ {
+  "year": 1061,
+  "when": "Jan 27",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十五年正月戊子，==太白晝見==。",
+  "en": "In the 15th year [of King Munjong], 1st month, day wuzi [27 January 1061], ==Venus was seen in daylight==.",
+  "gap": 390,
+  "image": "planet-1061-jan27-goryeosa",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.022,
+    0.611,
+    0.956,
+    0.167
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/10"
+ },
+ {
+  "year": 1067,
+  "when": "Aug 29",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "癸巳，==太白晝見==。",
+  "en": "[In the 21st year of King Munjong, 7th month], day guisi [29 August 1067], ==Venus was seen in daylight==.",
+  "gap": 384,
+  "image": "planet-1067-aug29-goryeosa",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.022,
+    0.772,
+    0.955,
+    0.167
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/11"
+ },
+ {
+  "year": 1073,
+  "when": "Sep 10",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "八月丁丑，==太白晝見==。客星見于東璧星南。",
+  "en": "In the 8th month [of the 27th year of King Munjong], day dingchou [10 September 1073], ==Venus was seen in daylight==. A guest star was seen south of Dongbi [in Pegasus and Andromeda].",
+  "gap": 378,
+  "image": "planet-1073-sep10-goryeosa",
+  "w": 161,
+  "h": 900,
+  "box": [
+   [
+    0.506,
+    0.701,
+    0.483,
+    0.166
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/11"
+ },
+ {
+  "year": 1080,
+  "when": "Mar 2",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "二月壬寅，==太白晝見==。",
+  "en": "In the 2nd month [of the 34th year of King Munjong], day renyin [2 March 1080], ==Venus was seen in daylight==.",
+  "gap": 371,
+  "image": "planet-1080-mar2-goryeosa",
+  "w": 149,
+  "h": 900,
+  "box": [
+   [
+    0.527,
+    0.845,
+    0.461,
+    0.125
+   ],
+   [
+    0.012,
+    0.012,
+    0.491,
+    0.042
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/11"
+ },
+ {
+  "year": 1083,
+  "when": "Jun 16",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "五月癸卯，==太白晝見==。",
+  "en": "In the 5th month [of the 37th year of King Munjong], day guimao [16 June 1083], ==Venus was seen in daylight==.",
+  "gap": 368,
+  "image": "planet-1083-jun16-goryeosa",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.023,
+    0.358,
+    0.955,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/11"
+ },
+ {
+  "year": 1086,
+  "when": "Jul 3",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "三年五月丙子，==太白晝見==。",
+  "en": "In the 3rd year [of King Seonjong], 5th month, day bingzi [3 July 1086], ==Venus was seen in daylight==.",
+  "gap": 365,
+  "image": "planet-1086-jul3-goryeosa",
+  "w": 156,
+  "h": 900,
+  "box": [
+   [
+    0.549,
+    0.896,
+    0.44,
+    0.086
+   ],
+   [
+    0.011,
+    0.023,
+    0.514,
+    0.084
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/11"
+ },
+ {
+  "year": 1087,
+  "when": "Mar 27",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "四年二月癸卯，==太白晝見==。",
+  "en": "In the 4th year [of King Seonjong], 2nd month, day guimao [27 March 1087], ==Venus was seen in daylight==.",
+  "gap": 364,
+  "image": "planet-1087-mar27-goryeosa",
+  "w": 74,
+  "h": 900,
+  "box": [
+   [
+    0.024,
+    0.4,
+    0.952,
+    0.167
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/11"
+ },
+ {
+  "year": 1091,
+  "when": "May 21",
+  "title": "Red Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "五月己未朔，==太白赤色搖光，晝見經天，至十七日乃滅==。",
+  "en": "In the 5th month [of the 8th year of King Seonjong], day jiwei, the first of the month [21 May 1091], ==Venus, red in color and with flickering light, was seen in daylight, crossing the sky. It went out only on the 17th day.==",
+  "gap": 360,
+  "image": "planet-1091-may21-goryeosa",
+  "w": 140,
+  "h": 900,
+  "box": [
+   [
+    0.442,
+    0.344,
+    0.545,
+    0.629
+   ],
+   [
+    0.013,
+    0.011,
+    0.404,
+    0.058
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/11"
+ },
+ {
+  "year": 1092,
+  "when": "Dec 22",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十一月庚子，==太白晝見經天，犯壘壁陣==。太史奏曰：「太白晝見，三年必有大喪。」",
+  "en": "In the 11th month [of the 9th year of King Seonjong], day gengzi [22 December 1092], ==Venus was seen in daylight, crossing the sky, and trespassed on Leibizhen== [in Capricornus and Aquarius]. The court astronomer reported: \"When Venus is seen in daylight, there will surely be a great mourning within three years.\"",
+  "gap": 359,
+  "image": "planet-1092-dec22-goryeosa",
+  "w": 237,
+  "h": 900,
+  "box": [
+   [
+    0.337,
+    0.096,
+    0.322,
+    0.42
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/11"
+ },
+ {
+  "year": 1096,
+  "when": "Feb-Apr",
+  "title": "Venus seen by day twice",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "己亥，==太白晝見==。",
+  "en": "[In the 1st year of King Sukjong, 2nd month], day jihai, ==Venus was seen in daylight==.",
+  "gap": 355,
+  "image": "planet-1096-febapr-goryeosa",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.021,
+    0.572,
+    0.959,
+    0.168
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/11"
+ },
+ {
+  "year": 1099,
+  "when": "Sep 9",
+  "title": "Venus and Jupiter seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "八月壬辰，==太白歲星晝見==。",
+  "en": "In the 8th month [of the 4th year of King Sukjong], day renchen [9 September 1099], ==Venus and Jupiter were seen in daylight==.",
+  "gap": 352,
+  "image": "planet-1099-sep9-goryeosa",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.023,
+    0.397,
+    0.955,
+    0.251
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/12"
+ },
+ {
+  "year": 1106,
+  "when": "Jan 11",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "戊辰，==太白晝見，經天==",
+  "en": "[In the 12th year of King Sukjong, 12th month], day wuchen, ==Venus was seen in daylight, crossing the sky==.",
+  "gap": 345,
+  "image": "planet-1106-jan11-goryeosa",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.023,
+    0.218,
+    0.955,
+    0.252
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/12"
+ },
+ {
+  "year": 1110,
+  "when": "Nov 22",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十月甲辰，==太白晝見經天==。",
+  "en": "In the 10th month [of the 5th year of King Yejong], day jiachen [22 November 1110], ==Venus was seen in daylight, crossing the sky==.",
+  "gap": 341,
+  "image": "planet-1110-nov22-goryeosa",
+  "w": 70,
+  "h": 900,
+  "box": [
+   [
+    0.026,
+    0.695,
+    0.949,
+    0.253
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/13"
+ },
+ {
+  "year": 1115,
+  "when": "Sep 6",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "八月癸丑，==太白晝見==。",
+  "en": "In the 8th month [of the 10th year of King Yejong], day guichou [6 September 1115], ==Venus was seen in daylight==.",
+  "gap": 336,
+  "image": "planet-1115-sep6-goryeosa",
+  "w": 132,
+  "h": 900,
+  "box": [
+   [
+    0.479,
+    0.945,
+    0.507,
+    0.042
+   ],
+   [
+    0.014,
+    0.014,
+    0.438,
+    0.138
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/13"
+ },
+ {
+  "year": 1121,
+  "when": "Nov-Dec",
+  "title": "Venus crossed the sky by day for a month",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十月，==太白晝見經天，三十餘日==。",
+  "en": "In the 10th month [of the 16th year of King Yejong], ==Venus was seen in daylight, crossing the sky, for more than thirty days==.",
+  "gap": 330,
+  "image": "planet-1121-novdec-goryeosa",
+  "w": 134,
+  "h": 900,
+  "box": [
+   [
+    0.493,
+    0.823,
+    0.493,
+    0.169
+   ],
+   [
+    0.014,
+    0.016,
+    0.453,
+    0.255
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/14"
+ },
+ {
+  "year": 1123,
+  "when": "Jul 21",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "六月戊申，==太白晝見==。",
+  "en": "In the 6th month [of the 1st year of King Injong], day wushen [21 July 1123], ==Venus was seen in daylight==.",
+  "gap": 328,
+  "image": "planet-1123-jul21-goryeosa",
+  "w": 136,
+  "h": 900,
+  "box": [
+   [
+    0.513,
+    0.902,
+    0.473,
+    0.085
+   ],
+   [
+    0.013,
+    0.012,
+    0.473,
+    0.085
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/14"
+ },
+ {
+  "year": 1124,
+  "when": "Oct 29",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "九月甲午，==太白晝見，經天六日==。",
+  "en": "In the 9th month [of the 2nd year of King Injong], day jiawu [29 October 1124], ==Venus was seen in daylight, crossing the sky, for six days==.",
+  "gap": 327,
+  "image": "planet-1124-oct29-goryeosa",
+  "w": 128,
+  "h": 900,
+  "box": [
+   [
+    0.546,
+    0.822,
+    0.44,
+    0.17
+   ],
+   [
+    0.014,
+    0.016,
+    0.504,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/14"
+ },
+ {
+  "year": 1126,
+  "when": "Oct 15",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "庚寅，月，入太微，犯屛星。太白、歲星、鎭星合行翼度。歲星，入太微，犯謁者。==太白晝見經天==。",
+  "en": "[In the 4th year of King Injong, 9th month], day gengyin [15 October 1126], the Moon entered Taiwei [in Leo and Virgo] and trespassed on the star Ping. Venus, Jupiter and Saturn moved together in the degrees of Yi [in Crater]. Jupiter entered Taiwei and trespassed on Yezhe. ==Venus was seen in daylight, crossing the sky.==",
+  "gap": 325,
+  "image": "planet-1126-oct15-goryeosa",
+  "w": 200,
+  "h": 900,
+  "box": [
+   [
+    0.009,
+    0.093,
+    0.318,
+    0.254
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/14"
+ },
+ {
+  "year": 1128,
+  "when": "Jan-Sep",
+  "title": "Venus crossed the sky by day for months",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "六年正月丁亥，熒惑犯軒轅。==自丁未年十二月，太白晝見經天，光芒日大==。",
+  "en": "In the 6th year [of King Injong], 1st month, day dinghai [4 February 1128], Mars trespassed on Xuanyuan [in Leo]. ==From the 12th month of the year dingwei [January 1128] Venus was seen in daylight, crossing the sky, and its rays grew day by day.==",
+  "gap": 323,
+  "image": "planet-1128-jansep-goryeosa",
+  "w": 142,
+  "h": 900,
+  "box": [
+   [
+    0.526,
+    0.773,
+    0.462,
+    0.213
+   ],
+   [
+    0.013,
+    0.012,
+    0.487,
+    0.509
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/14"
+ },
+ {
+  "year": 1129,
+  "when": "Jul 18",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "七月丁丑朔，==太白晝見經天，凡十五日乃滅==。",
+  "en": "In the 7th month [of the 7th year of King Injong], day dingchou, the first of the month [18 July 1129], ==Venus was seen in daylight, crossing the sky. It went out only after fifteen days in all.==",
+  "gap": 322,
+  "image": "planet-1129-jul18-goryeosa",
+  "w": 68,
+  "h": 900,
+  "box": [
+   [
+    0.027,
+    0.356,
+    0.947,
+    0.505
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/15"
+ },
+ {
+  "year": 1131,
+  "when": "Jun 26",
+  "title": "Venus crossed the sky by day for 100 days",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "五月乙丑，==太白晝見經天，百餘日==。",
+  "en": "In the 5th month [of the 9th year of King Injong], day yichou [26 June 1131], ==Venus was seen in daylight, crossing the sky, for more than a hundred days==.",
+  "gap": 320,
+  "image": "planet-1131-jun26-goryeosa",
+  "w": 132,
+  "h": 900,
+  "box": [
+   [
+    0.517,
+    0.89,
+    0.469,
+    0.084
+   ],
+   [
+    0.014,
+    0.011,
+    0.476,
+    0.292
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/15"
+ },
+ {
+  "year": 1134,
+  "when": "Jun 26",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "六月辛巳，==太白晝見經天==，",
+  "en": "In the 6th month [of the 12th year of King Injong], day xinsi [26 June 1134], ==Venus was seen in daylight, crossing the sky==.",
+  "gap": 317,
+  "image": "planet-1134-jun26-goryeosa",
+  "w": 71,
+  "h": 900,
+  "box": [
+   [
+    0.026,
+    0.523,
+    0.949,
+    0.256
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/16"
+ },
+ {
+  "year": 1136,
+  "when": "Jan 22",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "丙辰，熒惑犯房星，==太白晝見經天==。",
+  "en": "[In the 13th year of King Injong, 12th month], day bingchen [22 January 1136], Mars trespassed on the star Fang [in Scorpius], and ==Venus was seen in daylight, crossing the sky==.",
+  "gap": 315,
+  "image": "planet-1136-jan22-goryeosa",
+  "w": 123,
+  "h": 900,
+  "box": [
+   [
+    0.015,
+    0.097,
+    0.47,
+    0.26
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/16"
+ },
+ {
+  "year": 1138,
+  "when": "Jan 12",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 47",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "丁巳，==太白晝見經天==。",
+  "en": "[In the 15th year of King Injong, 11th month], day dingsi [12 January 1138], ==Venus was seen in daylight, crossing the sky==.",
+  "gap": 313,
+  "image": "planet-1138-jan12-goryeosa",
+  "w": 77,
+  "h": 900,
+  "box": [
+   [
+    0.024,
+    0.73,
+    0.952,
+    0.255
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/16"
+ },
+ {
+  "year": 1147,
+  "when": "Jul-Oct",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "七月，太史奏：「==太白自六月望後，晨見經天，今又連日晝見==。」",
+  "en": "In the 7th month [of the 1st year of King Uijong], the court astronomer reported: ==\"Since the full moon of the 6th month Venus has been seen at dawn, crossing the sky, and now it is seen in daylight day after day.\"==",
+  "gap": 304,
+  "image": "planet-1147-juloct-goryeosa",
+  "w": 168,
+  "h": 900,
+  "box": [
+   [
+    0.522,
+    0.907,
+    0.468,
+    0.085
+   ],
+   [
+    0.011,
+    0.019,
+    0.489,
+    0.632
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/17"
+ },
+ {
+  "year": 1150,
+  "when": "Sep 26",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "九月丁丑，==太白晝見經天二日==。",
+  "en": "In the 9th month [of the 4th year of King Uijong], day dingchou [26 September 1150], ==Venus was seen in daylight, crossing the sky, for two days==.",
+  "gap": 301,
+  "image": "planet-1150-sep26-goryeosa",
+  "w": 170,
+  "h": 900,
+  "box": [
+   [
+    0.492,
+    0.817,
+    0.497,
+    0.169
+   ],
+   [
+    0.011,
+    0.013,
+    0.46,
+    0.169
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/17"
+ },
+ {
+  "year": 1158,
+  "when": "Jul 28",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "七月己未，==太白晝見==。",
+  "en": "In the 7th month [of the 12th year of King Uijong], day jiwei [28 July 1158], ==Venus was seen in daylight==.",
+  "gap": 293,
+  "image": "planet-1158-jul28-goryeosa",
+  "w": 70,
+  "h": 900,
+  "box": [
+   [
+    0.026,
+    0.694,
+    0.948,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/17"
+ },
+ {
+  "year": 1161,
+  "when": "Sep 19",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "八月戊辰，==太白經天==。",
+  "en": "In the 8th month [of the 15th year of King Uijong], day wuchen [19 September 1161], ==Venus crossed the sky== [in daylight].",
+  "gap": 290,
+  "image": "planet-1161-sep19-goryeosa",
+  "w": 73,
+  "h": 900,
+  "box": [
+   [
+    0.025,
+    0.733,
+    0.95,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/17"
+ },
+ {
+  "year": 1163,
+  "when": "Aug 10",
+  "title": "Guest star that trespassed against the Moon",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "七月戊戌，==客星犯月==。",
+  "en": "In the 7th month [of the 17th year of King Uijong], day wuxu [10 August 1163], ==a guest star trespassed against the Moon==.",
+  "gap": 288,
+  "image": "planet-1163-aug10-goryeosa",
+  "w": 77,
+  "h": 900,
+  "box": [
+   [
+    0.024,
+    0.65,
+    0.953,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/17"
+ },
+ {
+  "year": 1163,
+  "when": "Jan 7",
+  "title": "Venus crossed the sky for four days",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十二月癸亥朔，==太白經天四日==。",
+  "en": "In the 12th month [of the 16th year of King Uijong], day guihai, the first of the month [7 January 1163], ==Venus crossed the sky for four days==.",
+  "gap": 288,
+  "image": "planet-1163-jan7-goryeosa",
+  "w": 78,
+  "h": 900,
+  "box": [
+   [
+    0.023,
+    0.651,
+    0.953,
+    0.256
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/17"
+ },
+ {
+  "year": 1164,
+  "when": "Oct 22",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十月丁巳，==太白晝見==。",
+  "en": "In the 10th month [of the 18th year of King Uijong], day dingsi [22 October 1164], ==Venus was seen in daylight==.",
+  "gap": 287,
+  "image": "planet-1164-oct22-goryeosa",
+  "w": 66,
+  "h": 900,
+  "box": [
+   [
+    0.028,
+    0.182,
+    0.944,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/18"
+ },
+ {
+  "year": 1172,
+  "when": "Nov 9",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十月丁巳，==太白經天==。",
+  "en": "In the 10th month [of the 2nd year of King Myeongjong], day dingsi [9 November 1172], ==Venus crossed the sky== [in daylight].",
+  "gap": 279,
+  "image": "planet-1172-nov9-goryeosa",
+  "w": 131,
+  "h": 900,
+  "box": [
+   [
+    0.014,
+    0.138,
+    0.503,
+    0.174
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/18"
+ },
+ {
+  "year": 1176,
+  "when": "Jan 19",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十二月癸未，==太白晝見經天==。",
+  "en": "In the 12th month [of the 5th year of King Myeongjong], day guiwei [19 January 1176], ==Venus was seen in daylight, crossing the sky==.",
+  "gap": 275,
+  "image": "planet-1176-jan19-goryeosa",
+  "w": 130,
+  "h": 900,
+  "box": [
+   [
+    0.014,
+    0.01,
+    0.476,
+    0.257
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/18"
+ },
+ {
+  "year": 1179,
+  "when": "Aug 22",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "甲戌，==太白經天六日==。",
+  "en": "[In the 9th year of King Myeongjong, 7th month], day jiaxu [22 August 1179], ==Venus crossed the sky for six days==.",
+  "gap": 272,
+  "image": "planet-1179-aug22-goryeosa",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.023,
+    0.14,
+    0.955,
+    0.254
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/19"
+ },
+ {
+  "year": 1180,
+  "when": "Dec 14",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "甲戌，==太白晝見==。",
+  "en": "[In the 10th year of King Myeongjong, 11th month], day jiaxu [14 December 1180], ==Venus was seen in daylight==.",
+  "gap": 271,
+  "image": "planet-1180-dec14-goryeosa",
+  "w": 60,
+  "h": 900,
+  "box": [
+   [
+    0.03,
+    0.35,
+    0.939,
+    0.171
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/19"
+ },
+ {
+  "year": 1182,
+  "when": "Jun 20",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "丁亥，==太白晝見==。",
+  "en": "[In the 12th year of King Myeongjong, 5th month], day dinghai [20 June 1182], ==Venus was seen in daylight==.",
+  "gap": 269,
+  "image": "planet-1182-jun20-goryeosa",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.021,
+    0.654,
+    0.959,
+    0.169
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/19"
+ },
+ {
+  "year": 1183,
+  "when": "Oct-Mar",
+  "title": "Venus by day through the winter",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十四年正月甲午，==太白經天==。",
+  "en": "In the 14th year [of King Myeongjong], 1st month, day jiawu [17 February 1184], ==Venus crossed the sky== [in daylight].",
+  "gap": 268,
+  "image": "planet-1183-octmar-goryeosa",
+  "w": 131,
+  "h": 900,
+  "box": [
+   [
+    0.014,
+    0.235,
+    0.524,
+    0.169
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/20"
+ },
+ {
+  "year": 1185,
+  "when": "Sep 1",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "八月丙辰，==太白經天==。",
+  "en": "In the 8th month [of the 15th year of King Myeongjong], day bingchen [1 September 1185], ==Venus crossed the sky== [in daylight].",
+  "gap": 266,
+  "image": "planet-1185-sep1-goryeosa",
+  "w": 76,
+  "h": 900,
+  "box": [
+   [
+    0.024,
+    0.318,
+    0.953,
+    0.168
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/20"
+ },
+ {
+  "year": 1186,
+  "when": "Sep 15",
+  "title": "Sun, Moon and five planets gathered in Corvus",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Annals of Emperor Xiaozong, in the Songshi, chapter 35",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "己未，五星皆伏。八月乙亥朔，==日月五星聚于軫==。",
+  "en": "[In the 13th year of Chunxi, 7th month], day jiwei, the five planets were all hidden. In the 8th month, on day yihai, the first of the month [15 September 1186], ==the Sun, the Moon and the five planets gathered in Zhen== [in Corvus].",
+  "gap": 159,
+  "image": "planet-1186-sep15-so35",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.476,
+    0.481,
+    0.339
+   ]
+  ],
+  "url": "https://archive.org/details/06059078.cn/page/n44"
+ },
+ {
+  "year": 1187,
+  "when": "Sep 2",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "丁卯，==太白晝見經天==。",
+  "en": "[In the 17th year of King Myeongjong, 7th month], day dingmao [2 September 1187], ==Venus was seen in daylight, crossing the sky==.",
+  "gap": 264,
+  "image": "planet-1187-sep2-goryeosa",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.022,
+    0.722,
+    0.956,
+    0.25
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/20"
+ },
+ {
+  "year": 1188,
+  "when": "Nov 19",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "辛卯，==太白晝見==。",
+  "en": "[In the 18th year of King Myeongjong, 10th month], day xinmao [19 November 1188], ==Venus was seen in daylight==.",
+  "gap": 263,
+  "image": "planet-1188-nov19-goryeosa",
+  "w": 77,
+  "h": 900,
+  "box": [
+   [
+    0.023,
+    0.712,
+    0.953,
+    0.166
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/20"
+ },
+ {
+  "year": 1190,
+  "when": "Oct 27",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "戊寅，==太白晝見二日==。",
+  "en": "[In the 20th year of King Myeongjong, 9th month], day wuyin [27 October 1190], ==Venus was seen in daylight for two days==.",
+  "gap": 261,
+  "image": "planet-1190-oct27-goryeosa",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.021,
+    0.395,
+    0.959,
+    0.249
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/20"
+ },
+ {
+  "year": 1192,
+  "when": "Sep 30",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "壬戌，==太白經天==。",
+  "en": "[In the 22nd year of King Myeongjong, 8th month], day renxu [30 September 1192], ==Venus crossed the sky== [in daylight].",
+  "gap": 259,
+  "image": "planet-1192-sep30-goryeosa",
+  "w": 144,
+  "h": 900,
+  "box": [
+   [
+    0.013,
+    0.054,
+    0.494,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/21"
+ },
+ {
+  "year": 1193,
+  "when": "Jul-Aug",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "是月，==太白晝見經天==。",
+  "en": "[In the 23rd year of King Myeongjong, 7th month] In this month ==Venus was seen in daylight, crossing the sky==.",
+  "gap": 258,
+  "image": "planet-1193-julaug-goryeosa",
+  "w": 139,
+  "h": 900,
+  "box": [
+   [
+    0.507,
+    0.857,
+    0.48,
+    0.127
+   ],
+   [
+    0.013,
+    0.011,
+    0.467,
+    0.127
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/21"
+ },
+ {
+  "year": 1194,
+  "when": "Jan 3",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "壬寅，==太白晝見經天==。",
+  "en": "[In the 23rd year of King Myeongjong, 12th month], day renyin [3 January 1194], ==Venus was seen in daylight, crossing the sky==.",
+  "gap": 257,
+  "image": "planet-1194-jan3-goryeosa",
+  "w": 73,
+  "h": 900,
+  "box": [
+   [
+    0.025,
+    0.31,
+    0.95,
+    0.255
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/21"
+ },
+ {
+  "year": 1198,
+  "when": "Jul 6",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "六月丁卯朔，==太白晝見==。",
+  "en": "In the 6th month [of the 1st year of King Sinjong], day dingmao, the first of the month [6 July 1198], ==Venus was seen in daylight==.",
+  "gap": 253,
+  "image": "planet-1198-jul6-goryeosa",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.023,
+    0.517,
+    0.955,
+    0.168
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/22"
+ },
+ {
+  "year": 1199,
+  "when": "Aug 21",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "戊午，==太白晝見==。",
+  "en": "[In the 2nd year of King Sinjong, 7th month], day wuwu [21 August 1199], ==Venus was seen in daylight==.",
+  "gap": 252,
+  "image": "planet-1199-aug21-goryeosa",
+  "w": 70,
+  "h": 900,
+  "box": [
+   [
+    0.026,
+    0.238,
+    0.949,
+    0.167
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/22"
+ },
+ {
+  "year": 1200,
+  "when": "Feb 23",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "二月甲子，==太白經天==。",
+  "en": "In the 2nd month [of the 3rd year of King Sinjong], day jiazi [23 February 1200], ==Venus crossed the sky== [in daylight].",
+  "gap": 251,
+  "image": "planet-1200-feb23-goryeosa",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.023,
+    0.228,
+    0.954,
+    0.169
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/22"
+ },
+ {
+  "year": 1201,
+  "when": "Mar 29",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "甲辰，==太白晝見==。",
+  "en": "[In the 4th year of King Sinjong, 2nd month], day jiachen [29 March 1201], ==Venus was seen in daylight==.",
+  "gap": 250,
+  "image": "planet-1201-mar29-goryeosa",
+  "w": 135,
+  "h": 900,
+  "box": [
+   [
+    0.013,
+    0.053,
+    0.477,
+    0.169
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/22"
+ },
+ {
+  "year": 1203,
+  "when": "Jan 18",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "閏月甲辰，==太白晝見==。",
+  "en": "In the intercalary 12th month [of the 5th year of King Sinjong], day jiachen [18 January 1203], ==Venus was seen in daylight==.",
+  "gap": 248,
+  "image": "planet-1203-jan18-goryeosa",
+  "w": 71,
+  "h": 900,
+  "box": [
+   [
+    0.026,
+    0.695,
+    0.949,
+    0.169
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/22"
+ },
+ {
+  "year": 1208,
+  "when": "Mar 3",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "四年二月乙卯，==太白晝見經天==。",
+  "en": "In the 4th year [of King Huijong], 2nd month, day yimao [3 March 1208], ==Venus was seen in daylight, crossing the sky==.",
+  "gap": 243,
+  "image": "planet-1208-mar3-goryeosa",
+  "w": 137,
+  "h": 900,
+  "box": [
+   [
+    0.52,
+    0.864,
+    0.467,
+    0.127
+   ],
+   [
+    0.013,
+    0.024,
+    0.48,
+    0.126
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/23"
+ },
+ {
+  "year": 1219,
+  "when": "Jul 14",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "六月乙丑，==太白晝見經天，十四日乃滅==。",
+  "en": "In the 6th month [of the 6th year of King Gojong], day yichou [14 July 1219], ==Venus was seen in daylight, crossing the sky. It went out only after fourteen days.==",
+  "gap": 232,
+  "image": "planet-1219-jul14-goryeosa",
+  "w": 67,
+  "h": 900,
+  "box": [
+   [
+    0.027,
+    0.222,
+    0.945,
+    0.469
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/23"
+ },
+ {
+  "year": 1220,
+  "when": "Jul 4",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "六月辛酉，==太白晝見經天==。",
+  "en": "In the 6th month [of the 7th year of King Gojong], day xinyou [4 July 1220], ==Venus was seen in daylight, crossing the sky==.",
+  "gap": 231,
+  "image": "planet-1220-jul4-goryeosa",
+  "w": 61,
+  "h": 900,
+  "box": [
+   [
+    0.03,
+    0.224,
+    0.94,
+    0.254
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/23"
+ },
+ {
+  "year": 1221,
+  "when": "Jun 23",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "八年六月乙卯，==太白晝見經天==。",
+  "en": "In the 8th year [of King Gojong], 6th month, day yimao [23 June 1221], ==Venus was seen in daylight, crossing the sky==.",
+  "gap": 230,
+  "image": "planet-1221-jun23-goryeosa",
+  "w": 130,
+  "h": 900,
+  "box": [
+   [
+    0.014,
+    0.14,
+    0.514,
+    0.255
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/23"
+ },
+ {
+  "year": 1222,
+  "when": "Sep 9",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "戊寅，晝見。==又太白晝見經天==。",
+  "en": "[In the 9th year of King Gojong, 8th month], day wuyin [9 September 1222], [the broom star] was seen in daylight. ==Venus, too, was seen in daylight, crossing the sky.==",
+  "gap": 229,
+  "image": "planet-1222-sep9-goryeosa",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.022,
+    0.435,
+    0.956,
+    0.297
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/24"
+ },
+ {
+  "year": 1224,
+  "when": "Feb 18",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "乙丑，==太白晝見==。",
+  "en": "[In the 11th year of King Gojong, 1st month], day yichou [18 February 1224], ==Venus was seen in daylight==.",
+  "gap": 227,
+  "image": "planet-1224-feb18-goryeosa",
+  "w": 74,
+  "h": 900,
+  "box": [
+   [
+    0.025,
+    0.772,
+    0.951,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/24"
+ },
+ {
+  "year": 1225,
+  "when": "Aug 3",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "六月丁巳，==太白經天==。",
+  "en": "In the 6th month [of the 12th year of King Gojong], day dingsi [3 August 1225], ==Venus crossed the sky== [in daylight].",
+  "gap": 226,
+  "image": "planet-1225-aug3-goryeosa",
+  "w": 61,
+  "h": 900,
+  "box": [
+   [
+    0.03,
+    0.694,
+    0.94,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/24"
+ },
+ {
+  "year": 1227,
+  "when": "Jul 13",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "丙午，==太白晝見==。",
+  "en": "[In the 14th year of King Gojong, intercalary 5th month], day bingwu [13 July 1227], ==Venus was seen in daylight==.",
+  "gap": 224,
+  "image": "planet-1227-jul13-goryeosa",
+  "w": 64,
+  "h": 900,
+  "box": [
+   [
+    0.029,
+    0.561,
+    0.943,
+    0.169
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/24"
+ },
+ {
+  "year": 1228,
+  "when": "Nov 27",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "己巳，==太白晝見經天==。",
+  "en": "[In the 15th year of King Gojong, 10th month], day jisi [27 November 1228], ==Venus was seen in daylight, crossing the sky==.",
+  "gap": 223,
+  "image": "planet-1228-nov27-goryeosa",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.022,
+    0.183,
+    0.956,
+    0.254
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/25"
+ },
+ {
+  "year": 1243,
+  "when": "Feb 24",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "三十年二月辛亥，==太白晝見==。",
+  "en": "In the 30th year [of King Gojong], 2nd month, day xinhai [24 February 1243], ==Venus was seen in daylight==.",
+  "gap": 208,
+  "image": "planet-1243-feb24-goryeosa",
+  "w": 146,
+  "h": 900,
+  "box": [
+   [
+    0.013,
+    0.226,
+    0.537,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/25"
+ },
+ {
+  "year": 1251,
+  "when": "Jul 4",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "六月癸卯，==太白晝見經天==。",
+  "en": "In the 6th month [of the 38th year of King Gojong], day guimao [4 July 1251], ==Venus was seen in daylight, crossing the sky==.",
+  "gap": 200,
+  "image": "planet-1251-jul4-goryeosa",
+  "w": 69,
+  "h": 900,
+  "box": [
+   [
+    0.026,
+    0.523,
+    0.947,
+    0.253
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/25"
+ },
+ {
+  "year": 1254,
+  "when": "Sep 6",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "癸亥，==太白晝見經天==。",
+  "en": "[In the 41st year of King Gojong, 7th month], day guihai [6 September 1254], ==Venus was seen in daylight, crossing the sky==.",
+  "gap": 197,
+  "image": "planet-1254-sep6-goryeosa",
+  "w": 63,
+  "h": 900,
+  "box": [
+   [
+    0.029,
+    0.136,
+    0.942,
+    0.255
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/26"
+ },
+ {
+  "year": 1256,
+  "when": "Feb 11",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "丙午，==太白晝見經天==。",
+  "en": "[In the 43rd year of King Gojong, 1st month], day bingwu [11 February 1256], ==Venus was seen in daylight, crossing the sky==.",
+  "gap": 195,
+  "image": "planet-1256-feb11-goryeosa",
+  "w": 65,
+  "h": 900,
+  "box": [
+   [
+    0.028,
+    0.308,
+    0.944,
+    0.257
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/26"
+ },
+ {
+  "year": 1259,
+  "when": "Jun 24",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "六月乙亥，==太白晝見==。",
+  "en": "In the 6th month [of the 46th year of King Gojong], day yihai [24 June 1259], ==Venus was seen in daylight==.",
+  "gap": 192,
+  "image": "planet-1259-jun24-goryeosa",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.023,
+    0.481,
+    0.955,
+    0.168
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/26"
+ },
+ {
+  "year": 1260,
+  "when": "Aug 22",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "庚辰，==太白晝見==。",
+  "en": "[In the 1st year of King Wonjong, 7th month], day gengchen [22 August 1260], ==Venus was seen in daylight==.",
+  "gap": 191,
+  "image": "planet-1260-aug22-goryeosa",
+  "w": 70,
+  "h": 900,
+  "box": [
+   [
+    0.026,
+    0.561,
+    0.948,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/27"
+ },
+ {
+  "year": 1262,
+  "when": "Oct 11",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "庚辰，==太白犯月，晝見==。",
+  "en": "[In the 3rd year of King Wonjong, 9th month], day gengchen [11 October 1262], ==Venus trespassed against the Moon and was seen in daylight==.",
+  "gap": 189,
+  "image": "planet-1262-oct11-goryeosa",
+  "w": 75,
+  "h": 900,
+  "box": [
+   [
+    0.024,
+    0.516,
+    0.951,
+    0.254
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/27"
+ },
+ {
+  "year": 1263,
+  "when": "Dec 20",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "乙未，==太白晝見經天==。",
+  "en": "[In the 4th year of King Wonjong, 11th month], day yiwei [20 December 1263], ==Venus was seen in daylight, crossing the sky==.",
+  "gap": 188,
+  "image": "planet-1263-dec20-goryeosa",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.021,
+    0.555,
+    0.958,
+    0.252
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/27"
+ },
+ {
+  "year": 1264,
+  "when": "May 21",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "四月戊辰，==太白晝見經天==，月與熒惑同舍于奎。",
+  "en": "In the 4th month [of the 5th year of King Wonjong], day wuchen [21 May 1264], ==Venus was seen in daylight, crossing the sky==. The Moon and Mars were in the same lodge, Kui [in Andromeda and Pisces].",
+  "gap": 187,
+  "image": "planet-1264-may21-goryeosa",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.022,
+    0.349,
+    0.957,
+    0.251
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/27"
+ },
+ {
+  "year": 1269,
+  "when": "May 29",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "壬寅，==太白晝見經天==，與月同舍。",
+  "en": "[In the 10th year of King Wonjong, 4th month], day renyin [29 May 1269], ==Venus was seen in daylight, crossing the sky==, in the same lodge as the Moon.",
+  "gap": 182,
+  "image": "planet-1269-may29-goryeosa",
+  "w": 88,
+  "h": 900,
+  "box": [
+   [
+    0.021,
+    0.186,
+    0.958,
+    0.253
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/27"
+ },
+ {
+  "year": 1272,
+  "when": "May 25",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十三年四月甲寅，==太白經天==，與月同舍。",
+  "en": "In the 13th year [of King Wonjong], 4th month, day jiayin [25 May 1272], ==Venus crossed the sky==, in the same lodge as the Moon.",
+  "gap": 179,
+  "image": "planet-1272-may25-goryeosa",
+  "w": 78,
+  "h": 900,
+  "box": [
+   [
+    0.023,
+    0.518,
+    0.953,
+    0.168
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/28"
+ },
+ {
+  "year": 1273,
+  "when": "Nov 15",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 48",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "癸丑，==太白晝見==。",
+  "en": "[In the 14th year of King Wonjong, 10th month], day guichou [15 November 1273], ==Venus was seen in daylight==.",
+  "gap": 178,
+  "image": "planet-1273-nov15-goryeosa",
+  "w": 84,
+  "h": 900,
+  "box": [
+   [
+    0.022,
+    0.569,
+    0.957,
+    0.168
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/28"
+ },
+ {
+  "year": 1276,
+  "when": "Nov 11",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "乙丑，==太白晝見==，夜又與月同舍。",
+  "en": "[In the 2nd year of King Chungnyeol, 10th month], day yichou [11 November 1276], ==Venus was seen in daylight==, and at night it was also in the same lodge as the Moon.",
+  "gap": 175,
+  "image": "planet-1276-nov11-goryeosa",
+  "w": 171,
+  "h": 900,
+  "box": [
+   [
+    0.532,
+    0.733,
+    0.457,
+    0.167
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/28"
+ },
+ {
+  "year": 1277,
+  "when": "May 25",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "庚辰，==太白晝見==。",
+  "en": "[In the 3rd year of King Chungnyeol, 4th month], day gengchen [25 May 1277], ==Venus was seen in daylight==.",
+  "gap": 174,
+  "image": "planet-1277-may25-goryeosa",
+  "w": 84,
+  "h": 900,
+  "box": [
+   [
+    0.022,
+    0.515,
+    0.957,
+    0.168
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/28"
+ },
+ {
+  "year": 1278,
+  "when": "Mar 28",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "三月丁亥，==太白晝見==，夜又犯月。",
+  "en": "In the 3rd month [of the 4th year of King Chungnyeol], day dinghai [28 March 1278], ==Venus was seen in daylight==, and at night it also trespassed against the Moon.",
+  "gap": 173,
+  "image": "planet-1278-mar28-goryeosa",
+  "w": 76,
+  "h": 900,
+  "box": [
+   [
+    0.024,
+    0.406,
+    0.952,
+    0.167
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/28"
+ },
+ {
+  "year": 1288,
+  "when": "Jan 14",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十二月丙寅，==太白晝見==。",
+  "en": "In the 12th month [of the 13th year of King Chungnyeol], day bingyin [14 January 1288], ==Venus was seen in daylight==.",
+  "gap": 163,
+  "image": "planet-1288-jan14-goryeosa",
+  "w": 67,
+  "h": 900,
+  "box": [
+   [
+    0.027,
+    0.235,
+    0.945,
+    0.176
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/29"
+ },
+ {
+  "year": 1289,
+  "when": "Jul 23",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "七月壬午，==太白晝見==。",
+  "en": "In the 7th month [of the 15th year of King Chungnyeol], day renwu [23 July 1289], ==Venus was seen in daylight==.",
+  "gap": 162,
+  "image": "planet-1289-jul23-goryeosa",
+  "w": 151,
+  "h": 900,
+  "box": [
+   [
+    0.012,
+    0.05,
+    0.5,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/29"
+ },
+ {
+  "year": 1294,
+  "when": "May 30",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "五月甲寅，==太白晝見。翼日，亦如之==。",
+  "en": "In the 5th month [of the 20th year of King Chungnyeol], day jiayin [30 May 1294], ==Venus was seen in daylight. The next day it was the same.==",
+  "gap": 157,
+  "image": "planet-1294-may30-goryeosa",
+  "w": 152,
+  "h": 900,
+  "box": [
+   [
+    0.506,
+    0.905,
+    0.482,
+    0.085
+   ],
+   [
+    0.012,
+    0.02,
+    0.47,
+    0.295
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/29"
+ },
+ {
+  "year": 1296,
+  "when": "Jan 20",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "甲寅，==太白晝見三日==。",
+  "en": "[In the 21st year of King Chungnyeol, 12th month], day jiayin [20 January 1296], ==Venus was seen in daylight for three days==.",
+  "gap": 155,
+  "image": "planet-1296-jan20-goryeosa",
+  "w": 67,
+  "h": 900,
+  "box": [
+   [
+    0.026,
+    0.2,
+    0.947,
+    0.249
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/30"
+ },
+ {
+  "year": 1297,
+  "when": "Jul 24",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "七月乙丑，==太白晝見==。",
+  "en": "In the 7th month [of the 23rd year of King Chungnyeol], day yichou [24 July 1297], ==Venus was seen in daylight==.",
+  "gap": 154,
+  "image": "planet-1297-jul24-goryeosa",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.022,
+    0.765,
+    0.955,
+    0.167
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/30"
+ },
+ {
+  "year": 1303,
+  "when": "Dec 14",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "己未，==太白晝見==。",
+  "en": "[In the 29th year of King Chungnyeol, 11th month], day jiwei [14 December 1303], ==Venus was seen in daylight==.",
+  "gap": 148,
+  "image": "planet-1303-dec14-goryeosa",
+  "w": 63,
+  "h": 900,
+  "box": [
+   [
+    0.029,
+    0.689,
+    0.942,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/30"
+ },
+ {
+  "year": 1304,
+  "when": "Jan 27",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "癸卯，==太白晝見==。",
+  "en": "[In the 29th year of King Chungnyeol, 12th month], day guimao [27 January 1304], ==Venus was seen in daylight==.",
+  "gap": 147,
+  "image": "planet-1304-jan27-goryeosa",
+  "w": 69,
+  "h": 900,
+  "box": [
+   [
+    0.027,
+    0.558,
+    0.947,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/30"
+ },
+ {
+  "year": 1305,
+  "when": "Nov 15",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "辛丑，==太白晝見==。",
+  "en": "[In the 31st year of King Chungnyeol, 10th month], day xinchou [15 November 1305], ==Venus was seen in daylight==.",
+  "gap": 146,
+  "image": "planet-1305-nov15-goryeosa",
+  "w": 68,
+  "h": 900,
+  "box": [
+   [
+    0.027,
+    0.273,
+    0.946,
+    0.173
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/30"
+ },
+ {
+  "year": 1307,
+  "when": "Mar 7",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "三十三年二月戊戌，==太白晝見==。",
+  "en": "In the 33rd year [of King Chungnyeol], 2nd month, day wuxu [7 March 1307], ==Venus was seen in daylight==.",
+  "gap": 144,
+  "image": "planet-1307-mar7-goryeosa",
+  "w": 67,
+  "h": 900,
+  "box": [
+   [
+    0.027,
+    0.518,
+    0.945,
+    0.168
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/30"
+ },
+ {
+  "year": 1310,
+  "when": "Sep 8",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "八月己未，==太白晝見==。",
+  "en": "In the 8th month [of the 2nd year of King Chungseon], day jiwei [8 September 1310], ==Venus was seen in daylight==.",
+  "gap": 141,
+  "image": "planet-1310-sep8-goryeosa",
+  "w": 90,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.438,
+    0.96,
+    0.166
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/31"
+ },
+ {
+  "year": 1312,
+  "when": "Jan 1",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "己未，==太白晝見經天==。",
+  "en": "[In the 3rd year of King Chungseon, 11th month], day jiwei [1 January 1312], ==Venus was seen in daylight, crossing the sky==.",
+  "gap": 139,
+  "image": "planet-1312-jan1-goryeosa",
+  "w": 71,
+  "h": 900,
+  "box": [
+   [
+    0.025,
+    0.116,
+    0.949,
+    0.253
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/31"
+ },
+ {
+  "year": 1315,
+  "when": "Jan 15",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "己丑，==太白晝見==。",
+  "en": "[In the 1st year of King Chungsuk, 12th month], day jichou [15 January 1315], ==Venus was seen in daylight==.",
+  "gap": 136,
+  "image": "planet-1315-jan15-goryeosa",
+  "w": 69,
+  "h": 900,
+  "box": [
+   [
+    0.027,
+    0.649,
+    0.947,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/31"
+ },
+ {
+  "year": 1321,
+  "when": "Aug 29",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "八月丁未，==太白晝見，五日==。",
+  "en": "In the 8th month [of the 8th year of King Chungsuk], day dingwei [29 August 1321], ==Venus was seen in daylight, for five days==.",
+  "gap": 130,
+  "image": "planet-1321-aug29-goryeosa",
+  "w": 132,
+  "h": 900,
+  "box": [
+   [
+    0.014,
+    0.097,
+    0.479,
+    0.253
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/31"
+ },
+ {
+  "year": 1323,
+  "when": "Feb 21",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "戊申，==太白晝見經天==。",
+  "en": "[In the 10th year of King Chungsuk, 1st month], day wushen [21 February 1323], ==Venus was seen in daylight, crossing the sky==.",
+  "gap": 128,
+  "image": "planet-1323-feb21-goryeosa",
+  "w": 130,
+  "h": 900,
+  "box": [
+   [
+    0.536,
+    0.946,
+    0.45,
+    0.042
+   ],
+   [
+    0.014,
+    0.011,
+    0.493,
+    0.213
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/31"
+ },
+ {
+  "year": 1325,
+  "when": "Jan 5",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "壬申，==太白晝見==。",
+  "en": "[In the 11th year of King Chungsuk, 12th month], day renshen [5 January 1325], ==Venus was seen in daylight==.",
+  "gap": 126,
+  "image": "planet-1325-jan5-goryeosa",
+  "w": 137,
+  "h": 900,
+  "box": [
+   [
+    0.461,
+    0.887,
+    0.526,
+    0.083
+   ],
+   [
+    0.013,
+    0.014,
+    0.421,
+    0.084
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/32"
+ },
+ {
+  "year": 1329,
+  "when": "Jun 28",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "六月丁亥，==太白晝見==。",
+  "en": "In the 6th month [of the 16th year of King Chungsuk], day dinghai [28 June 1329], ==Venus was seen in daylight==.",
+  "gap": 122,
+  "image": "planet-1329-jun28-goryeosa",
+  "w": 134,
+  "h": 900,
+  "box": [
+   [
+    0.014,
+    0.095,
+    0.486,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/32"
+ },
+ {
+  "year": 1345,
+  "when": "Aug 3",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "丁亥，==太白晝見==。",
+  "en": "[In the 1st year of King Chungmok, 7th month], day dinghai [3 August 1345], ==Venus was seen in daylight==.",
+  "gap": 106,
+  "image": "planet-1345-aug3-goryeosa",
+  "w": 63,
+  "h": 900,
+  "box": [
+   [
+    0.029,
+    0.227,
+    0.942,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/32"
+ },
+ {
+  "year": 1347,
+  "when": "Feb 27",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "三年正月庚申，==太白晝見==。",
+  "en": "In the 3rd year [of King Chungmok], 1st month, day gengshen [27 February 1347], ==Venus was seen in daylight==.",
+  "gap": 104,
+  "image": "planet-1347-feb27-goryeosa",
+  "w": 139,
+  "h": 900,
+  "box": [
+   [
+    0.013,
+    0.141,
+    0.552,
+    0.167
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/33"
+ },
+ {
+  "year": 1350,
+  "when": "Aug 27-28",
+  "title": "A star seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "七月丁丑，==有星晝見==。",
+  "en": "In the 7th month [of the 2nd year of King Chungjeong], day dingchou [27 August 1350], ==a star was seen in daylight==.",
+  "gap": 101,
+  "image": "planet-1350-aug2728-goryeosa",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.021,
+    0.806,
+    0.958,
+    0.168
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/33"
+ },
+ {
+  "year": 1353,
+  "when": "Aug 5",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "辛未，==太白晝見==。",
+  "en": "[In the 2nd year of King Gongmin, 7th month], day xinwei [5 August 1353], ==Venus was seen in daylight==.",
+  "gap": 98,
+  "image": "planet-1353-aug5-goryeosa",
+  "w": 67,
+  "h": 900,
+  "box": [
+   [
+    0.027,
+    0.69,
+    0.945,
+    0.169
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/33"
+ },
+ {
+  "year": 1355,
+  "when": "Jan-Feb",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "四年正月壬辰，==太白晝見==。",
+  "en": "In the 4th year [of King Gongmin], 1st month, day renchen, ==Venus was seen in daylight==.",
+  "gap": 96,
+  "image": "planet-1355-janfeb-goryeosa",
+  "w": 74,
+  "h": 900,
+  "box": [
+   [
+    0.025,
+    0.271,
+    0.951,
+    0.169
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/33"
+ },
+ {
+  "year": 1358,
+  "when": "Aug 7",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "七月己亥，==太白晝見，凡三日==。",
+  "en": "In the 7th month [of the 7th year of King Gongmin], day jihai [7 August 1358], ==Venus was seen in daylight, for three days in all==.",
+  "gap": 93,
+  "image": "planet-1358-aug7-goryeosa",
+  "w": 145,
+  "h": 900,
+  "box": [
+   [
+    0.013,
+    0.012,
+    0.475,
+    0.295
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/34"
+ },
+ {
+  "year": 1361,
+  "when": "Jul 7",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "六月甲申，==太白晝見，二日==。",
+  "en": "In the 6th month [of the 10th year of King Gongmin], day jiashen [7 July 1361], ==Venus was seen in daylight, for two days==.",
+  "gap": 90,
+  "image": "planet-1361-jul7-goryeosa",
+  "w": 121,
+  "h": 900,
+  "box": [
+   [
+    0.489,
+    0.858,
+    0.496,
+    0.126
+   ],
+   [
+    0.015,
+    0.019,
+    0.444,
+    0.13
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/34"
+ },
+ {
+  "year": 1363,
+  "when": "Jun 9",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "丙寅，==太白晝見經天二日==。",
+  "en": "[In the 12th year of King Gongmin, 4th month], day bingyin [9 June 1363], ==Venus was seen in daylight, crossing the sky, for two days==.",
+  "gap": 88,
+  "image": "planet-1363-jun9-goryeosa",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.021,
+    0.137,
+    0.958,
+    0.338
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/34"
+ },
+ {
+  "year": 1366,
+  "when": "Sep 11",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "丙辰，==太白晝見經天，至于九月==。",
+  "en": "[In the 15th year of King Gongmin, 8th month], day bingchen [11 September 1366], ==Venus was seen in daylight, crossing the sky, until the 9th month==.",
+  "gap": 85,
+  "image": "planet-1366-sep11-goryeosa",
+  "w": 144,
+  "h": 900,
+  "box": [
+   [
+    0.516,
+    0.818,
+    0.471,
+    0.17
+   ],
+   [
+    0.013,
+    0.01,
+    0.478,
+    0.255
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/34"
+ },
+ {
+  "year": 1371,
+  "when": "Jan 2",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十二月庚午，==太白晝見==。",
+  "en": "In the 12th month [of the 19th year of King Gongmin], day gengwu [2 January 1371], ==Venus was seen in daylight==.",
+  "gap": 80,
+  "image": "planet-1371-jan2-goryeosa",
+  "w": 126,
+  "h": 900,
+  "box": [
+   [
+    0.486,
+    0.858,
+    0.5,
+    0.126
+   ],
+   [
+    0.014,
+    0.011,
+    0.442,
+    0.079
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/34"
+ },
+ {
+  "year": 1373,
+  "when": "Jan 24",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "二十二年正月癸卯朔，==太白晝見==。",
+  "en": "In the 22nd year [of King Gongmin], 1st month, day guimao, the first of the month [24 January 1373], ==Venus was seen in daylight==.",
+  "gap": 78,
+  "image": "planet-1373-jan24-goryeosa",
+  "w": 58,
+  "h": 900,
+  "box": [
+   [
+    0.032,
+    0.803,
+    0.937,
+    0.179
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/34"
+ },
+ {
+  "year": 1374,
+  "when": "May 29",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "癸丑，月暈。==太白經天三日==。",
+  "en": "[In the 23rd year of King Gongmin, 4th month], day guichou [29 May 1374], the Moon had a halo. ==Venus crossed the sky for three days.==",
+  "gap": 77,
+  "image": "planet-1374-may29-goryeosa",
+  "w": 123,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.944,
+    0.485,
+    0.042
+   ],
+   [
+    0.015,
+    0.01,
+    0.455,
+    0.213
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/35"
+ },
+ {
+  "year": 1379,
+  "when": "May 28",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "五月戊寅，==太白晝見，凡二十五日==。",
+  "en": "In the 5th month [of the 5th year of Sin U], day wuyin [28 May 1379], ==Venus was seen in daylight, for twenty-five days in all==.",
+  "gap": 72,
+  "image": "planet-1379-may28-goryeosa",
+  "w": 74,
+  "h": 900,
+  "box": [
+   [
+    0.024,
+    0.275,
+    0.951,
+    0.38
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/35"
+ },
+ {
+  "year": 1380,
+  "when": "Aug 3",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "七月辛卯，==太白晝見經天==。",
+  "en": "In the 7th month [of the 6th year of Sin U], day xinmao [3 August 1380], ==Venus was seen in daylight, crossing the sky==.",
+  "gap": 71,
+  "image": "planet-1380-aug3-goryeosa",
+  "w": 156,
+  "h": 900,
+  "box": [
+   [
+    0.514,
+    0.854,
+    0.474,
+    0.127
+   ],
+   [
+    0.012,
+    0.01,
+    0.48,
+    0.127
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/35"
+ },
+ {
+  "year": 1382,
+  "when": "Jun 30",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "丁卯，==太白晝見==。",
+  "en": "[In the 8th year of Sin U, 5th month], day dingmao [30 June 1382], ==Venus was seen in daylight==.",
+  "gap": 69,
+  "image": "planet-1382-jun30-goryeosa",
+  "w": 78,
+  "h": 900,
+  "box": [
+   [
+    0.023,
+    0.399,
+    0.953,
+    0.169
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/36"
+ },
+ {
+  "year": 1383,
+  "when": "Dec 28",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十二月癸酉，==太白晝見==。",
+  "en": "In the 12th month [of the 9th year of Sin U], day guiyou [28 December 1383], ==Venus was seen in daylight==.",
+  "gap": 68,
+  "image": "planet-1383-dec28-goryeosa",
+  "w": 136,
+  "h": 900,
+  "box": [
+   [
+    0.013,
+    0.052,
+    0.416,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/36"
+ },
+ {
+  "year": 1385,
+  "when": "Jul 13",
+  "title": "Venus crossed the sky by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "丙申，==太白經天==。",
+  "en": "[In the 11th year of Sin U, 6th month], day bingshen [13 July 1385], ==Venus crossed the sky== [in daylight].",
+  "gap": 66,
+  "image": "planet-1385-jul13-goryeosa",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.023,
+    0.271,
+    0.955,
+    0.168
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/36"
+ },
+ {
+  "year": 1387,
+  "when": "Jul 12",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "十三年六月乙巳，==太白晝見==。",
+  "en": "In the 13th year [of Sin U], 6th month, day yisi [12 July 1387], ==Venus was seen in daylight==.",
+  "gap": 64,
+  "image": "planet-1387-jul12-goryeosa",
+  "w": 71,
+  "h": 900,
+  "box": [
+   [
+    0.026,
+    0.825,
+    0.949,
+    0.167
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/36"
+ },
+ {
+  "year": 1388,
+  "when": "May 30",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "戊辰，==太白晝見==。",
+  "en": "[In the 14th year of Sin U, 4th month], day wuchen [30 May 1388], ==Venus was seen in daylight==.",
+  "gap": 63,
+  "image": "planet-1388-may30-goryeosa",
+  "w": 131,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.864,
+    0.486,
+    0.127
+   ],
+   [
+    0.014,
+    0.015,
+    0.458,
+    0.042
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/36"
+ },
+ {
+  "year": 1390,
+  "when": "Apr 20",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court history of the Goryeo dynasty",
+  "work": "Goryeosa, chapter 49",
+  "short": "Goryeosa, finished 1451",
+  "how": "Compiled by 1451 from the records of the Goryeo court.",
+  "print": "Printed in Tokyo in 1909. National Diet Library.",
+  "lang": "zh",
+  "text": "戊戌，==太白晝見==。",
+  "en": "[In the 2nd year of King Gongyang, 4th month], day wuxu [20 April 1390], ==Venus was seen in daylight==.",
+  "gap": 61,
+  "image": "planet-1390-apr20-goryeosa",
+  "w": 69,
+  "h": 900,
+  "box": [
+   [
+    0.026,
+    0.773,
+    0.947,
+    0.169
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991069/1/36"
+ }
+]
