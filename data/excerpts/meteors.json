@@ -13076,6 +13076,64 @@
   "url": "https://dl.ndl.go.jp/pid/991069/1/106"
  },
  {
+  "year": 1298,
+  "when": "Jul-Aug",
+  "title": "Green round stone fell at Chongren",
+  "rank": 1,
+  "who": "Court history of the Yuan dynasty",
+  "work": "Yuanshi, chapter 50",
+  "short": "Yuanshi, finished 1370",
+  "how": "Compiled in 1369-1370 from the records of the Yuan court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "二年六月，撫州崇仁縣辛陂村==有星隕于地，爲緑色員石==，邑人張椿以状聞。",
+  "en": "2nd year, 6th month [July-August 1298]. In the village of Xinpi in Chongren county, Fuzhou, ==a star fell to the ground and became a round green stone==. Zhang Chun, a man of the place, reported it in writing.",
+  "image": "meteor-1298-julaug-yuanshi",
+  "w": 156,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0,
+    0.481,
+    0.481
+   ]
+  ],
+  "url": "https://archive.org/details/06056889.cn/page/n102"
+ },
+ {
+  "year": 1299,
+  "when": "Oct 9",
+  "title": "Red meteor from Hegu with thunder",
+  "rank": 1,
+  "who": "Court history of the Yuan dynasty",
+  "work": "Yuanshi, chapter 48",
+  "short": "Yuanshi, finished 1370",
+  "how": "Compiled in 1369-1370 from the records of the Yuan court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "九月壬辰，==流星色赤，尾長尺餘，其光燭地，起自河鼓，沒於牽牛之西，有聲如雷==。",
+  "en": "9th month, day renchen [9 October 1299]. ==A red meteor with a tail more than 1 chi long lit up the ground. It rose at Hegu [in Aquila] and sank west of Qianniu [in Capricornus], with a sound like thunder==.",
+  "image": "meteor-1299-oct9-yuanshi",
+  "w": 162,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.619,
+    0.481,
+    0.38
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.863
+   ]
+  ],
+  "url": "https://archive.org/details/06056888.cn/page/n98"
+ },
+ {
   "year": 1301,
   "when": "Oct 9",
   "title": "Celestial dog fell to earth",
@@ -13101,6 +13159,45 @@
    ]
   ],
   "url": "https://dl.ndl.go.jp/pid/991069/1/30"
+ },
+ {
+  "year": 1308,
+  "when": "Jul 21",
+  "title": "Meteor trail became a wheel of white vapor",
+  "rank": 1,
+  "who": "Court history of the Yuan dynasty",
+  "work": "Yuanshi, chapter 48",
+  "short": "Yuanshi, finished 1370",
+  "how": "Compiled in 1369-1370 from the records of the Yuan court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "七月庚申，==流星起自勾陳，南至於大角傍，尾跡約三尺，化爲白氣，聚於七公，南行，圓若車輪，㣲有銳，經貫索滅==。",
+  "en": "7th month, day gengshen [21 July 1308]. ==A meteor rose at Gouchen [around the north pole of the sky] and went south as far as the side of Dajiao [Arcturus]. Its trail, about 3 chi long, turned into white vapor, gathered at Qigong [between Hercules and Boötes] and moved south. It was round like a cartwheel and a little pointed, and it passed Guansuo [Corona Borealis] and vanished==.",
+  "image": "meteor-1308-jul21-yuanshi",
+  "w": 244,
+  "h": 900,
+  "box": [
+   [
+    0.677,
+    0.755,
+    0.311,
+    0.235
+   ],
+   [
+    0.366,
+    0,
+    0.311,
+    0.99
+   ],
+   [
+    0.012,
+    0,
+    0.308,
+    0.576
+   ]
+  ],
+  "url": "https://archive.org/details/06056888.cn/page/n107",
+  "note": "The passage runs over two pages: the picture puts their columns side by side, and the link opens the first."
  },
  {
   "year": 1309,
@@ -13298,6 +13395,77 @@
   "url": "https://dl.ndl.go.jp/pid/991069/1/33"
  },
  {
+  "year": 1350,
+  "when": "Feb 25",
+  "title": "Black stone fell at Dizhou by day",
+  "rank": 1,
+  "who": "Court history of the Yuan dynasty",
+  "work": "Yuanshi, chapter 51",
+  "short": "Yuanshi, finished 1370",
+  "how": "Compiled in 1369-1370 from the records of the Yuan court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "至正十年正月甲戌，棣州==白晝空中有聲自西北而來，距州二十里，隕於地，化爲石，其色黑，微有金星散布其上==，有司以進，遂蔵之司天監。",
+  "en": "Zhizheng 10th year, 1st month, day jiaxu [25 February 1350]. At Dizhou ==a sound came through the air from the north-west in broad daylight. 20 li from the town something fell to the ground and became a stone. Its color was black, with a few golden stars scattered over it==. The officials sent it to the court, and it was kept at the Bureau of Astronomy.",
+  "image": "meteor-1350-feb25-yuanshi",
+  "w": 251,
+  "h": 900,
+  "box": [
+   [
+    0.679,
+    0.476,
+    0.31,
+    0.523
+   ],
+   [
+    0.369,
+    0,
+    0.31,
+    0.999
+   ],
+   [
+    0.012,
+    0,
+    0.311,
+    0.051
+   ]
+  ],
+  "url": "https://archive.org/details/06056890.cn/page/n37",
+  "note": "The passage runs over two pages: the picture puts their columns side by side, and the link opens the first."
+ },
+ {
+  "year": 1350,
+  "when": "Dec",
+  "title": "Axe-shaped stone fell at Yaozhou",
+  "rank": 1,
+  "who": "Court history of the Yuan dynasty",
+  "work": "Yuanshi, chapter 51",
+  "short": "Yuanshi, finished 1370",
+  "how": "Compiled in 1369-1370 from the records of the Yuan court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "十一月冬至夜，陜西耀州==有星墜於西原，光耀燭地，聲如雷鳴者三，化爲石，形如斧，一面如鐵，一面如錫，削之有屑，擊之有聲==。",
+  "en": "11th month, the night of the winter solstice [December 1350]. At Yaozhou in Shaanxi ==a star fell on the western plain. Its brightness lit up the ground, and there were three sounds like thunder. It became a stone in the shape of an axe, one face like iron and one face like tin. It gave shavings when it was cut, and it rang when it was struck==.",
+  "image": "meteor-1350-dec-yuanshi",
+  "w": 241,
+  "h": 900,
+  "box": [
+   [
+    0.338,
+    0,
+    0.325,
+    0.999
+   ],
+   [
+    0.013,
+    0,
+    0.325,
+    0.815
+   ]
+  ],
+  "url": "https://archive.org/details/06056890.cn/page/n38"
+ },
+ {
   "year": 1354,
   "when": "Aug 21",
   "title": "Jar-sized meteor from Wangliang",
@@ -13331,6 +13499,70 @@
   "url": "https://dl.ndl.go.jp/pid/991069/1/33"
  },
  {
+  "year": 1356,
+  "when": "Nov-Dec",
+  "title": "Dog-headed stone at Daming: a celestial dog",
+  "rank": 1,
+  "who": "Court history of the Yuan dynasty",
+  "work": "Yuanshi, chapter 51",
+  "short": "Yuanshi, finished 1370",
+  "how": "Compiled in 1369-1370 from the records of the Yuan court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "十六年冬十一月，大名路大名縣==有星如火，自東南流，尾如曵篲，墜入於地，化爲石，青黑光瑩，狀如狗頭==，其斷處類新割者。有司以進，太史驗視云：「天狗也。」命蔵於庫。",
+  "en": "16th year, winter, 11th month [November-December 1356]. In Daming county ==a star like fire flowed from the south-east, with a tail like a trailing broom. It fell into the ground and became a stone, blue-black and glossy, in the shape of a dog's head==. Where it was broken it looked freshly cut. The officials sent it to the court. The court astronomer examined it and said: \"It is a celestial dog.\" It was ordered to be kept in the storehouse.",
+  "image": "meteor-1356-novdec-yuanshi",
+  "w": 320,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.428,
+    0.245,
+    0.571
+   ],
+   [
+    0.255,
+    0,
+    0.245,
+    0.719
+   ]
+  ],
+  "url": "https://archive.org/details/06056890.cn/page/n38"
+ },
+ {
+  "year": 1356,
+  "when": "Dec 3",
+  "title": "Cup-sized meteor with thunder",
+  "rank": 1,
+  "who": "Court history of the Yuan dynasty",
+  "work": "Yuanshi, chapter 49",
+  "short": "Yuanshi, finished 1370",
+  "how": "Compiled in 1369-1370 from the records of the Yuan court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "十一月丁亥，==流星如酒盃大，色青白，尾跡約長五尺餘，光明燭地，起自西北，東南行，沒於近濁，有聲如雷==。",
+  "en": "11th month, day dinghai [3 December 1356]. ==A meteor as big as a wine cup, blue-white, with a trail a little over 5 chi long, lit up the ground. It rose in the north-west, went south-east and sank near the haze of the horizon, with a sound like thunder==.",
+  "image": "meteor-1356-dec3-yuanshi",
+  "w": 233,
+  "h": 900,
+  "box": [
+   [
+    0.338,
+    0.142,
+    0.325,
+    0.857
+   ],
+   [
+    0.013,
+    0,
+    0.325,
+    0.815
+   ]
+  ],
+  "url": "https://archive.org/details/06056889.cn/page/n33"
+ },
+ {
   "year": 1359,
   "when": "Oct 6",
   "title": "Meteor bright as a mirror",
@@ -13356,6 +13588,110 @@
    ]
   ],
   "url": "https://dl.ndl.go.jp/pid/991069/1/34"
+ },
+ {
+  "year": 1359,
+  "when": "May 24",
+  "title": "A star fell at Ouning and became stone",
+  "rank": 1,
+  "who": "Court history of the Yuan dynasty",
+  "work": "Yuanshi, chapter 51",
+  "short": "Yuanshi, finished 1370",
+  "how": "Compiled in 1369-1370 from the records of the Yuan court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "十九年四月己丑，建寧路甌寧縣==有星墜於營山前，其聲如雷，化爲石==。",
+  "en": "19th year, 4th month, day jichou [24 May 1359]. In Ouning county, Jianning, ==a star fell in front of Mount Ying. Its sound was like thunder, and it became a stone==.",
+  "image": "meteor-1359-may24-yuanshi",
+  "w": 241,
+  "h": 900,
+  "box": [
+   [
+    0.338,
+    0.428,
+    0.325,
+    0.571
+   ],
+   [
+    0.013,
+    0,
+    0.325,
+    0.099
+   ]
+  ],
+  "url": "https://archive.org/details/06056890.cn/page/n38"
+ },
+ {
+  "year": 1359,
+  "when": "Feb 17",
+  "title": "Meteor burst with thunder where it fell",
+  "rank": 1,
+  "who": "Court history of the Yuan dynasty",
+  "work": "Yuanshi, chapter 49",
+  "short": "Yuanshi, finished 1370",
+  "how": "Compiled in 1369-1370 from the records of the Yuan court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "癸丑，==流星如酒盂大，色赤，尾跡約長五尺餘，起自南河，沒於騰蛇，其星將沒，迸散，随落處有聲如雷==。",
+  "en": "Day guichou [17 February 1359]. ==A meteor as big as a wine bowl, red, with a trail a little over 5 chi long, rose at Nanhe [in Canis Minor] and sank at Tengshe [in Lacerta]. As the star was about to sink it burst apart, and from the place where it fell came a sound like thunder==.",
+  "image": "meteor-1359-feb17-yuanshi",
+  "w": 168,
+  "h": 900,
+  "box": [
+   [
+    0.534,
+    0.094,
+    0.448,
+    0.896
+   ],
+   [
+    0.018,
+    0,
+    0.45,
+    0.814
+   ]
+  ],
+  "url": "https://archive.org/details/06056889.cn/page/n36",
+  "note": "The passage runs over two pages: the picture puts their columns side by side, and the link opens the first."
+ },
+ {
+  "year": 1363,
+  "when": "Jul 23",
+  "title": "Brick-like stone dug up at Linqu",
+  "rank": 1,
+  "who": "Court history of the Yuan dynasty",
+  "work": "Yuanshi, chapter 51",
+  "short": "Yuanshi, finished 1370",
+  "how": "Compiled in 1369-1370 from the records of the Yuan court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "二十三年六月庚戌，益都臨朐縣龍山==有星墜入於地，掘之深五尺，得石如磚，褐色，上有星如銀，破碎不完==。",
+  "en": "23rd year, 6th month, day gengxu [23 July 1363]. At Mount Long in Linqu county, Yidu, ==a star fell into the ground. People dug 5 chi deep and found a stone like a brick. It was brown, with stars like silver on it, and it was broken and not whole==.",
+  "image": "meteor-1363-jul23-yuanshi",
+  "w": 252,
+  "h": 900,
+  "box": [
+   [
+    0.677,
+    0.808,
+    0.311,
+    0.189
+   ],
+   [
+    0.322,
+    0,
+    0.31,
+    0.999
+   ],
+   [
+    0.012,
+    0,
+    0.31,
+    0.052
+   ]
+  ],
+  "url": "https://archive.org/details/06056890.cn/page/n38",
+  "note": "The passage runs over two pages: the picture puts their columns side by side, and the link opens the first."
  },
  {
   "year": 1366,
@@ -13410,6 +13746,83 @@
    ]
   ],
   "url": "https://dl.ndl.go.jp/pid/991069/1/34"
+ },
+ {
+  "year": 1368,
+  "when": "Mar-Apr",
+  "title": "Great meteor with small ones and a loud roar",
+  "rank": 1,
+  "who": "Court history of the Yuan dynasty",
+  "work": "Yuanshi, chapter 47",
+  "short": "Yuanshi, finished 1370",
+  "how": "Compiled in 1369-1370 from the records of the Yuan court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "是月，==有流星于東北，衆小星隨之，其聲大震==。",
+  "en": "In this month [March-April 1368] ==there was a meteor in the north-east. Many small stars followed it, and its sound was a great shock==.",
+  "image": "meteor-1368-marapr-yuanshi",
+  "w": 157,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.476,
+    0.481,
+    0.523
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.195
+   ]
+  ],
+  "url": "https://archive.org/details/06056888.cn/page/n27"
+ },
+ {
+  "year": 1370,
+  "when": "Nov 13",
+  "title": "Red meteor burst, lit the sky, then sound",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 27",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "洪武三年十月庚辰，==有赤星如桃，起天桴，至壘壁陣，扺羽林軍，爆散有聲，五小星隨之。至土司空旁，發光燭天，忽大如椀，曵赤尾，至天倉没。須㬰，東南有聲==。",
+  "en": "Hongwu 3rd year, 10th month, day gengchen [13 November 1370]. ==A red star like a peach rose at Tianfu [in Aquila], reached Leibizhen [in Capricornus and Aquarius] and came up to Yulinjun [in Aquarius], where it burst with a sound, and five small stars followed it. Beside Tusikong [in Cetus] it gave out a light that lit up the sky. Suddenly it was as big as a bowl, trailing a red tail, and it sank at Tiancang [in Cetus]. A moment later there was a sound in the south-east==.",
+  "image": "meteor-1370-nov13-mingshi",
+  "w": 322,
+  "h": 900,
+  "box": [
+   [
+    0.755,
+    0.953,
+    0.235,
+    0.046
+   ],
+   [
+    0.519,
+    0,
+    0.235,
+    0.999
+   ],
+   [
+    0.284,
+    0,
+    0.235,
+    0.999
+   ],
+   [
+    0.01,
+    0,
+    0.239,
+    0.378
+   ]
+  ],
+  "url": "https://archive.org/details/06056952.cn/page/n111",
+  "note": "The passage runs over two pages: the picture puts their columns side by side, and the link opens the first."
  },
  {
   "year": 1372,
@@ -13470,6 +13883,70 @@
    ]
   ],
   "url": "https://dl.ndl.go.jp/pid/991069/1/35"
+ },
+ {
+  "year": 1388,
+  "when": "Mar 29",
+  "title": "Star at Dongbi",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 27",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "二十一年二月丙寅，==有星出東壁==。占曰：「文士効用。」帝大喜，以爲將䇿進士兆也。",
+  "en": "21st year, 2nd month, day bingyin [29 March 1388]. ==A star came out at Dongbi [the Wall, in Pegasus]==. The reading was: \"Men of letters will be of service.\" The emperor was very pleased and took it as a sign for the palace examination that he was about to hold.",
+  "image": "meteor-1388-mar29-mingshi",
+  "w": 159,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.524,
+    0.48,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06056952.cn/page/n81"
+ },
+ {
+  "year": 1388,
+  "when": "Sep 4",
+  "title": "Meteor split, rejoined and split again",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 27",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "二十一年八月乙巳，==赤星如杯，自北斗杓東南行三丈餘，分爲二，又五丈餘，分爲三，經昴宿，復爲二，經天廩，合爲一，没於天苑==。",
+  "en": "21st year, 8th month, day yisi [4 September 1388]. ==A red star like a cup went south-east from the handle of the Northern Dipper for more than 3 zhang and split into two. After more than 5 zhang again it split into three. Passing Mao [the Pleiades] it was two again, passing Tianlin [in Taurus] it joined into one, and it sank at Tianyuan [in Eridanus]==.",
+  "image": "meteor-1388-sep4-mingshi",
+  "w": 242,
+  "h": 900,
+  "box": [
+   [
+    0.662,
+    0.762,
+    0.325,
+    0.237
+   ],
+   [
+    0.338,
+    0,
+    0.325,
+    0.999
+   ],
+   [
+    0.013,
+    0,
+    0.325,
+    0.672
+   ]
+  ],
+  "url": "https://archive.org/details/06056952.cn/page/n112"
  },
  {
   "year": 1394,
@@ -16642,6 +17119,38 @@
   ]
  },
  {
+  "year": 1470,
+  "when": "Jul 23",
+  "title": "A stone fell and broke in three at Yangxin",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 28",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "隕石。成化六年六月壬申，==陽信雷聲如嘯，隕石一，碎爲三，外黒内青==。",
+  "en": "Fallen stones. Chenghua 6th year, 6th month, day renshen [23 July 1470]. ==At Yangxin there was a noise of thunder like a whistle, and one stone fell. It broke into three, black outside and blue-green inside==.",
+  "image": "meteor-1470-jul23-mingshi",
+  "w": 158,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.572,
+    0.481,
+    0.427
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.242
+   ]
+  ],
+  "url": "https://archive.org/details/06056953.cn/page/n49"
+ },
+ {
   "year": 1471,
   "when": "Dec 11",
   "title": "Meteor like a bowl",
@@ -16846,6 +17355,38 @@
     0.345
    ]
   ]
+ },
+ {
+  "year": 1478,
+  "when": "Jul 20",
+  "title": "A black stone fell near Linjin",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 28",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "十四年六月辛亥，==臨晉天鳴，隕石縣東南三十里，入地三尺，大如升，色黒==。",
+  "en": "14th year, 6th month, day xinhai [20 July 1478]. ==At Linjin the sky sounded, and a stone fell 30 li south-east of the county town. It went 3 chi into the ground. It was as big as a pint measure, and its color was black==.",
+  "image": "meteor-1478-jul20-mingshi",
+  "w": 159,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.572,
+    0.48,
+    0.427
+   ],
+   [
+    0.019,
+    0,
+    0.48,
+    0.576
+   ]
+  ],
+  "url": "https://archive.org/details/06056953.cn/page/n49"
  },
  {
   "year": 1481,
@@ -17157,6 +17698,44 @@
   ]
  },
  {
+  "year": 1487,
+  "when": "May 25",
+  "title": "Two black stones dug up at Shulu",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 28",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "二十三年五月壬寅，==束鹿空中響如雷，青氣墜地，掘之得黒石二，一如椀，一如鷄卵==。",
+  "en": "23rd year, 5th month, day renyin [25 May 1487]. ==At Shulu there was a noise like thunder in the air, and a blue-green vapor fell to the ground. People dug there and found two black stones, one like a bowl and one like a hen's egg==.",
+  "image": "meteor-1487-may25-mingshi",
+  "w": 234,
+  "h": 900,
+  "box": [
+   [
+    0.663,
+    0.953,
+    0.325,
+    0.046
+   ],
+   [
+    0.338,
+    0,
+    0.325,
+    0.999
+   ],
+   [
+    0.013,
+    0,
+    0.325,
+    0.099
+   ]
+  ],
+  "url": "https://archive.org/details/06056953.cn/page/n49"
+ },
+ {
   "year": 1488,
   "when": "May 29",
   "title": "Long meteor from Ji to Nu",
@@ -17335,6 +17914,38 @@
     0.728
    ]
   ]
+ },
+ {
+  "year": 1490,
+  "when": "Feb-Mar",
+  "title": "Stones fell like rain at Qingyang",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 28",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "𢎞治三年三月，==慶陽雨石無數，大小不一，大者如鵝卵，小者如芡實==。",
+  "en": "Hongzhi 3rd year, 3rd month [March-April 1490]. ==At Qingyang it rained stones without number. They were of different sizes, the large ones like goose eggs and the small ones like fox nuts==.",
+  "image": "meteor-1490-febmar-mingshi",
+  "w": 158,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.381,
+    0.481,
+    0.618
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.338
+   ]
+  ],
+  "url": "https://archive.org/details/06056953.cn/page/n49"
  },
  {
   "year": 1491,
@@ -18061,6 +18672,39 @@
   ]
  },
  {
+  "year": 1491,
+  "when": "Nov 15",
+  "title": "Red light and a stone at Guangshan",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 28",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "四年十月丁巳，==光山有紅光如電，自西南徃東北，聲如鼓，久之，入地化爲石，大如斗==。",
+  "en": "4th year, 10th month, day dingsi [15 November 1491]. ==At Guangshan there was a red light like lightning that went from the south-west to the north-east, with a sound like a drum. After a good while it went into the ground and became a stone as big as a peck measure==.",
+  "image": "meteor-1491-nov15-mingshi",
+  "w": 167,
+  "h": 900,
+  "box": [
+   [
+    0.529,
+    0.616,
+    0.453,
+    0.379
+   ],
+   [
+    0.018,
+    0,
+    0.444,
+    0.862
+   ]
+  ],
+  "url": "https://archive.org/details/06056953.cn/page/n49",
+  "note": "The passage runs over two pages: the picture puts their columns side by side, and the link opens the first."
+ },
+ {
   "year": 1492,
   "when": "Sep 12",
   "title": "Bowl-sized meteor in the north-east",
@@ -18512,6 +19156,143 @@
   ]
  },
  {
+  "year": 1497,
+  "when": "Mar 27",
+  "title": "A black vapor became a stone at Xiuwu",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 28",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "十年二月丙申，==修武黒氣入地，化爲石，壯如羊首==。",
+  "en": "10th year, 2nd month, day bingshen [27 March 1497]. ==At Xiuwu a black vapor went into the ground and became a stone in the shape of a sheep's head==.",
+  "image": "meteor-1497-mar27-mingshi",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.142,
+    0.48,
+    0.625
+   ]
+  ],
+  "url": "https://archive.org/details/06056953.cn/page/n50",
+  "note": "The copy writes 壯 (strong) where 狀 (shape) is meant."
+ },
+ {
+  "year": 1499,
+  "when": "Jun 27",
+  "title": "Three large stones fell at Shuozhou",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 28",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "十二年五月戊寅，==朔州有聲如迅雷，白氣上騰，隕大石三==。",
+  "en": "12th year, 5th month, day wuyin [27 June 1499]. ==At Shuozhou there was a noise like sudden thunder. A white vapor rose, and three large stones fell==.",
+  "image": "meteor-1499-jun27-mingshi",
+  "w": 154,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.095,
+    0.481,
+    0.72
+   ]
+  ],
+  "url": "https://archive.org/details/06056953.cn/page/n50"
+ },
+ {
+  "year": 1506,
+  "when": "Sep 2",
+  "title": "A fiery light left a green stone at Jimo",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 28",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "正德元年八月壬戌，==夜有火光落即墨，化爲緑石，圓，髙尺餘==。",
+  "en": "Zhengde 1st year, 8th month, day renxu [2 September 1506]. ==At night a fiery light fell at Jimo and became a green stone, round and more than 1 chi high==.",
+  "image": "meteor-1506-sep2-mingshi",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.19,
+    0.48,
+    0.72
+   ]
+  ],
+  "url": "https://archive.org/details/06056953.cn/page/n50"
+ },
+ {
+  "year": 1514,
+  "when": "Jun 9",
+  "title": "A stone fell with a noise at Binzhou",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 28",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "九年五月己夘，==濵州有聲隕石==。",
+  "en": "9th year, 5th month, day jimao [9 June 1514]. ==At Binzhou there was a noise, and a stone fell==.",
+  "image": "meteor-1514-jun9-mingshi",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.19,
+    0.48,
+    0.291
+   ]
+  ],
+  "url": "https://archive.org/details/06056953.cn/page/n50"
+ },
+ {
+  "year": 1518,
+  "when": "Feb 28",
+  "title": "A stone fell at Linshui",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 28",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "十三年正月己未，==鄰水隕石一==。",
+  "en": "13th year, 1st month, day jiwei [28 February 1518]. ==At Linshui one stone fell==.",
+  "image": "meteor-1518-feb28-mingshi",
+  "w": 154,
+  "h": 900,
+  "box": [
+   [
+    0.501,
+    0.81,
+    0.481,
+    0.189
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.052
+   ]
+  ],
+  "url": "https://archive.org/details/06056953.cn/page/n50"
+ },
+ {
   "year": 1519,
   "when": "Jul 5",
   "title": "Flashes like meteors over Gyeongju",
@@ -18542,6 +19323,38 @@
     0.866
    ]
   ]
+ },
+ {
+  "year": 1521,
+  "when": "Feb 7",
+  "title": "Star like a fire in the southeast",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 27",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "正德十六年正月甲寅朔，==東南有星如火，變白，長可六七尺，横亘東西，復變勾屈状，良乆乃散==。",
+  "en": "Zhengde 16th year, 1st month, day jiayin, the first of the month [7 February 1521]. ==In the south-east there was a star like fire. It turned white, about 6 or 7 chi long, and stretched from east to west. Then it took a bent shape like a hook, and after a good while it dispersed==.",
+  "image": "meteor-1521-feb7-mingshi",
+  "w": 235,
+  "h": 900,
+  "box": [
+   [
+    0.338,
+    0.19,
+    0.325,
+    0.809
+   ],
+   [
+    0.013,
+    0,
+    0.325,
+    0.433
+   ]
+  ],
+  "url": "https://archive.org/details/06056952.cn/page/n84"
  },
  {
   "year": 1532,
@@ -18601,6 +19414,38 @@
    ]
   ],
   "at": "Korea"
+ },
+ {
+  "year": 1533,
+  "when": "May 28",
+  "title": "Fire flowed to the ground at Qixian",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 28",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "嘉靖十二年五月丁未，==祁縣有聲如鼓，火流墜地爲石==。",
+  "en": "Jiajing 12th year, 5th month, day dingwei [28 May 1533]. ==At Qixian there was a noise like a drum, and fire flowed and fell to the ground as a stone==.",
+  "image": "meteor-1533-may28-mingshi",
+  "w": 154,
+  "h": 900,
+  "box": [
+   [
+    0.501,
+    0.476,
+    0.481,
+    0.523
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.052
+   ]
+  ],
+  "url": "https://archive.org/details/06056953.cn/page/n50"
  },
  {
   "year": 1538,
@@ -18699,6 +19544,118 @@
   ]
  },
  {
+  "year": 1563,
+  "when": "Apr 17",
+  "title": "A stone fell at Huaiqing",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 28",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "四十二年三月癸夘，==懐慶隕石==。",
+  "en": "42nd year, 3rd month, day guimao [17 April 1563]. ==At Huaiqing a stone fell==.",
+  "image": "meteor-1563-apr17-mingshi",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.428,
+    0.925,
+    0.195
+   ]
+  ],
+  "url": "https://archive.org/details/06056953.cn/page/n50"
+ },
+ {
+  "year": 1568,
+  "when": "Apr 6",
+  "title": "Two black stones fell at Xincheng",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 28",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "隆慶二年三月己未，==保定新城隕黒石二==。",
+  "en": "Longqing 2nd year, 3rd month, day jiwei [6 April 1568]. ==At Xincheng in Baoding two black stones fell==.",
+  "image": "meteor-1568-apr6-mingshi",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0,
+    0.48,
+    0.385
+   ]
+  ],
+  "url": "https://archive.org/details/06056953.cn/page/n50"
+ },
+ {
+  "year": 1575,
+  "when": "Jul 3",
+  "title": "Two daylight meteors became black stones at Jingzhou",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 28",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "萬厯三年五月癸亥，==有二流星晝隕景州城北，化爲黒石==。",
+  "en": "Wanli 3rd year, 5th month, day guihai [3 July 1575]. ==Two meteors fell by day north of the town of Jingzhou and became black stones==.",
+  "image": "meteor-1575-jul3-mingshi",
+  "w": 167,
+  "h": 900,
+  "box": [
+   [
+    0.538,
+    0.762,
+    0.444,
+    0.237
+   ],
+   [
+    0.018,
+    0,
+    0.452,
+    0.43
+   ]
+  ],
+  "url": "https://archive.org/details/06056953.cn/page/n50",
+  "note": "The passage runs over two pages: the picture puts their columns side by side, and the link opens the first."
+ },
+ {
+  "year": 1578,
+  "when": "Feb 22",
+  "title": "Large star like the sun from the west",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 27",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "萬厯六年正月戊辰，==有大星如日，出自西方，衆星皆西環==。",
+  "en": "Wanli 6th year, 1st month, day wuchen [22 February 1578]. ==There was a large star like the Sun that came out of the west, and the many stars all circled it in the west==.",
+  "image": "meteor-1578-feb22-mingshi",
+  "w": 169,
+  "h": 900,
+  "box": [
+   [
+    0.018,
+    0.284,
+    0.446,
+    0.67
+   ]
+  ],
+  "url": "https://archive.org/details/06056952.cn/page/n84",
+  "note": "The passage runs over two pages: the picture puts their columns side by side, and the link opens the first."
+ },
+ {
   "year": 1588,
   "when": "Jul 24",
   "title": "Lump of fire flew north with a crack",
@@ -18729,6 +19686,90 @@
     0.641
    ]
   ]
+ },
+ {
+  "year": 1589,
+  "when": "Oct 22",
+  "title": "A stone fell beside the drill hall at Wanzai",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 28",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "十七年九月戊午，==萬載黒烟騰起，隕石演武㕔畔==。",
+  "en": "17th year, 9th month, day wuwu [22 October 1589]. ==At Wanzai black smoke rose, and a stone fell beside the drill hall==.",
+  "image": "meteor-1589-oct22-mingshi",
+  "w": 159,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.762,
+    0.48,
+    0.237
+   ],
+   [
+    0.019,
+    0,
+    0.48,
+    0.338
+   ]
+  ],
+  "url": "https://archive.org/details/06056953.cn/page/n51"
+ },
+ {
+  "year": 1591,
+  "when": "Jun 17",
+  "title": "Two stones fell at Zunhua",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 28",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "十九年四月辛酉，==遵化隕石二==。",
+  "en": "19th year, 4th month, day xinyou [17 June 1591]. ==At Zunhua two stones fell==.",
+  "image": "meteor-1591-jun17-mingshi",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.667,
+    0.924,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06056953.cn/page/n51"
+ },
+ {
+  "year": 1616,
+  "when": "Feb 22",
+  "title": "A light turned to stone at Yizhou and Zijing Pass",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 28",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "四十四年正月丁丑，==易州及紫荆關有光化石崩裂==。",
+  "en": "44th year, 1st month, day dingchou [22 February 1616]. ==At Yizhou and the Zijing Pass there was a light that turned into stone and burst apart==.",
+  "image": "meteor-1616-feb22-mingshi",
+  "w": 159,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.285,
+    0.48,
+    0.577
+   ]
+  ],
+  "url": "https://archive.org/details/06056953.cn/page/n51"
  },
  {
   "year": 1625,
@@ -18769,6 +19810,32 @@
   ]
  },
  {
+  "year": 1636,
+  "when": "Oct 4",
+  "title": "A stone fell at Taikang",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 28",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "崇禎九年九月丁未，==太康隕石==。",
+  "en": "Chongzhen 9th year, 9th month, day dingwei [4 October 1636]. ==At Taikang a stone fell==.",
+  "image": "meteor-1636-oct4-mingshi",
+  "w": 158,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.238,
+    0.481,
+    0.195
+   ]
+  ],
+  "url": "https://archive.org/details/06056953.cn/page/n51"
+ },
+ {
   "year": 1645,
   "when": "Dec 18",
   "title": "A great star lights the ground at Seoul",
@@ -18795,6 +19862,116 @@
   ]
  },
  {
+  "year": 1648,
+  "when": "Jul-Aug",
+  "title": "Stone fell at Guichi",
+  "rank": 1,
+  "who": "Draft history of the Qing dynasty",
+  "work": "Qingshi gao, chapter 40",
+  "short": "Qingshi gao, printed 1928",
+  "how": "Compiled in 1914-1927 from the records of the Qing court.",
+  "print": "The first printing, from Peking, 1928.",
+  "lang": "zh",
+  "text": "順治五年六月，==貴池隕石==。",
+  "en": "Shunzhi 5th year, 6th month [July-August 1648]. ==At Guichi a stone fell==.",
+  "image": "meteor-1648-julaug-qingshigao",
+  "w": 94,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.203,
+    0.484,
+    0.134
+   ]
+  ],
+  "url": "https://archive.org/details/02078278.cn/page/n77"
+ },
+ {
+  "year": 1653,
+  "when": "Apr-May",
+  "title": "Star became a stone at Luzhou",
+  "rank": 1,
+  "who": "Draft history of the Qing dynasty",
+  "work": "Qingshi gao, chapter 40",
+  "short": "Qingshi gao, printed 1928",
+  "how": "Compiled in 1914-1927 from the records of the Qing court.",
+  "print": "The first printing, from Peking, 1928.",
+  "lang": "zh",
+  "text": "十年四月，==瀘州星隕，化爲石，大如斗==。",
+  "en": "10th year, 4th month [April-May 1653]. ==At Luzhou a star fell and became a stone as big as a peck measure==.",
+  "image": "meteor-1653-aprmay-qingshigao",
+  "w": 94,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.466,
+    0.484,
+    0.331
+   ]
+  ],
+  "url": "https://archive.org/details/02078278.cn/page/n77"
+ },
+ {
+  "year": 1674,
+  "when": "Jun-Jul",
+  "title": "Two stars became red stones at Ningyuan",
+  "rank": 1,
+  "who": "Draft history of the Qing dynasty",
+  "work": "Qingshi gao, chapter 40",
+  "short": "Qingshi gao, printed 1928",
+  "how": "Compiled in 1914-1927 from the records of the Qing court.",
+  "print": "The first printing, from Peking, 1928.",
+  "lang": "zh",
+  "text": "康熙十三年五月，==甯遠墜二星，化爲紅石==。",
+  "en": "Kangxi 13th year, 5th month [June-July 1674]. ==At Ningyuan two stars fell and became red stones==.",
+  "image": "meteor-1674-junjul-qingshigao",
+  "w": 94,
+  "h": 900,
+  "box": [
+   [
+    0.015,
+    0.039,
+    0.484,
+    0.298
+   ]
+  ],
+  "url": "https://archive.org/details/02078278.cn/page/n77"
+ },
+ {
+  "year": 1676,
+  "when": "Jun 19",
+  "title": "Hot black stone dug up at Qingpu",
+  "rank": 1,
+  "who": "Draft history of the Qing dynasty",
+  "work": "Qingshi gao, chapter 40",
+  "short": "Qingshi gao, printed 1928",
+  "how": "Compiled in 1914-1927 from the records of the Qing court.",
+  "print": "The first printing, from Peking, 1928.",
+  "lang": "zh",
+  "text": "十五年五月，==靑蒲星隕，墜地有聲，居民掘之，見一黑石，按之尙熱，重九十斤，擊碎，刀摩之，火光四射==。",
+  "en": "15th year, 5th month [June-July 1676]. ==At Qingpu a star fell and struck the ground with a noise. The people who lived there dug and found a black stone. It was still hot to the touch and weighed 90 jin. When it was broken up and rubbed with a knife, sparks flew out on all sides==.",
+  "image": "meteor-1676-jun19-qingshigao",
+  "w": 94,
+  "h": 900,
+  "box": [
+   [
+    0.501,
+    0.499,
+    0.486,
+    0.495
+   ],
+   [
+    0.015,
+    0.007,
+    0.486,
+    0.594
+   ]
+  ],
+  "url": "https://archive.org/details/02078278.cn/page/n77"
+ },
+ {
   "year": 1680,
   "when": "Feb 18",
   "title": "Meteors for more than 30 days",
@@ -18819,6 +19996,38 @@
     0.627
    ]
   ]
+ },
+ {
+  "year": 1681,
+  "when": "Mar 9",
+  "title": "Three-cornered stone fell at Haifeng",
+  "rank": 1,
+  "who": "Draft history of the Qing dynasty",
+  "work": "Qingshi gao, chapter 40",
+  "short": "Qingshi gao, printed 1928",
+  "how": "Compiled in 1914-1927 from the records of the Qing court.",
+  "print": "The first printing, from Peking, 1928.",
+  "lang": "zh",
+  "text": "二十年正月二十日，==海豐有星隕，化爲石，其形三角，重九斤==。",
+  "en": "20th year, 1st month, 20th day [9 March 1681]. ==At Haifeng a star fell and became a stone. Its shape was three-cornered, and it weighed 9 jin==.",
+  "image": "meteor-1681-mar9-qingshigao",
+  "w": 94,
+  "h": 900,
+  "box": [
+   [
+    0.501,
+    0.859,
+    0.486,
+    0.134
+   ],
+   [
+    0.015,
+    0.007,
+    0.486,
+    0.364
+   ]
+  ],
+  "url": "https://archive.org/details/02078278.cn/page/n77"
  },
  {
   "year": 1683,
@@ -18905,6 +20114,38 @@
   ]
  },
  {
+  "year": 1685,
+  "when": "Feb 9",
+  "title": "Star fell in a harbor at Raoping",
+  "rank": 1,
+  "who": "Draft history of the Qing dynasty",
+  "work": "Qingshi gao, chapter 40",
+  "short": "Qingshi gao, printed 1928",
+  "how": "Compiled in 1914-1927 from the records of the Qing court.",
+  "print": "The first printing, from Peking, 1928.",
+  "lang": "zh",
+  "text": "二十四年正月初六，==饒平星隕黃岡五丈港，聲聞數十里，化爲石，其大如斗，其色外靑內白==。",
+  "en": "24th year, 1st month, 6th day [9 February 1685]. ==At Raoping a star fell in the Wuzhang harbor at Huanggang. The noise was heard for tens of li. It became a stone as big as a peck measure, blue-green outside and white within==.",
+  "image": "meteor-1685-feb9-qingshigao",
+  "w": 94,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.63,
+    0.484,
+    0.364
+   ],
+   [
+    0.015,
+    0.007,
+    0.484,
+    0.528
+   ]
+  ],
+  "url": "https://archive.org/details/02078278.cn/page/n77"
+ },
+ {
   "year": 1705,
   "when": "Nov",
   "title": "A star became a stone at Geumseong",
@@ -18936,5 +20177,314 @@
    ]
   ],
   "at": "Geumseong, Gangwon"
+ },
+ {
+  "year": 1730,
+  "when": "Sep-Oct",
+  "title": "Black stone dug up at Fugu",
+  "rank": 1,
+  "who": "Draft history of the Qing dynasty",
+  "work": "Qingshi gao, chapter 40",
+  "short": "Qingshi gao, printed 1928",
+  "how": "Compiled in 1914-1927 from the records of the Qing court.",
+  "print": "The first printing, from Peking, 1928.",
+  "lang": "zh",
+  "text": "雍正八年八月，==府谷星隕，入土四尺，掘之得一黑石==。",
+  "en": "Yongzheng 8th year, 8th month [September-October 1730]. ==At Fugu a star fell and went 4 chi into the ground. People dug and found a black stone==.",
+  "image": "meteor-1730-sepoct-qingshigao",
+  "w": 94,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.728,
+    0.484,
+    0.266
+   ],
+   [
+    0.015,
+    0.007,
+    0.484,
+    0.2
+   ]
+  ],
+  "url": "https://archive.org/details/02078278.cn/page/n77"
+ },
+ {
+  "year": 1770,
+  "when": "Mar-Apr",
+  "title": "Iron-colored stone dug up at Le'an",
+  "rank": 1,
+  "who": "Draft history of the Qing dynasty",
+  "work": "Qingshi gao, chapter 40",
+  "short": "Qingshi gao, printed 1928",
+  "how": "Compiled in 1914-1927 from the records of the Qing court.",
+  "print": "The first printing, from Peking, 1928.",
+  "lang": "zh",
+  "text": "乾隆三十五年三月，==樂安空中有光如炬，掘地得一石，鐵色，大如斗，叩之有聲==。欲舁之，不語則擧，語則雖大力不能擧。",
+  "en": "Qianlong 35th year, 3rd month [March-April 1770]. ==At Le'an there was a light like a torch in the air. People dug in the ground and found a stone, the color of iron and as big as a peck measure, which rang when it was struck==. When they wanted to carry it, they could lift it if they did not speak, but if they spoke, even great strength could not lift it.",
+  "image": "meteor-1770-marapr-qingshigao",
+  "w": 94,
+  "h": 900,
+  "box": [
+   [
+    0.501,
+    0.466,
+    0.486,
+    0.528
+   ],
+   [
+    0.015,
+    0.007,
+    0.486,
+    0.2
+   ]
+  ],
+  "url": "https://archive.org/details/02078278.cn/page/n77"
+ },
+ {
+  "year": 1775,
+  "when": "Aug-Sep",
+  "title": "Star became a black stone at Wujiaji",
+  "rank": 1,
+  "who": "Draft history of the Qing dynasty",
+  "work": "Qingshi gao, chapter 40",
+  "short": "Qingshi gao, printed 1928",
+  "how": "Compiled in 1914-1927 from the records of the Qing court.",
+  "print": "The first printing, from Peking, 1928.",
+  "lang": "zh",
+  "text": "四十年八月，==鉅縣屬吳家集隕星一，化爲黑石==。",
+  "en": "40th year, 8th month [August-September 1775]. ==At the market of Wujia in the county of Ju[…], one star fell and became a black stone==.",
+  "image": "meteor-1775-augsep-qingshigao",
+  "w": 102,
+  "h": 900,
+  "box": [
+   [
+    0.542,
+    0.859,
+    0.447,
+    0.134
+   ],
+   [
+    0.013,
+    0.007,
+    0.447,
+    0.296
+   ]
+  ],
+  "url": "https://archive.org/details/02078278.cn/page/n77",
+  "note": "A character of the name of the county is missing in the print."
+ },
+ {
+  "year": 1782,
+  "when": "Sep-Oct",
+  "title": "Stone full of holes fell in a courtyard at Tengxian",
+  "rank": 1,
+  "who": "Draft history of the Qing dynasty",
+  "work": "Qingshi gao, chapter 40",
+  "short": "Qingshi gao, printed 1928",
+  "how": "Compiled in 1914-1927 from the records of the Qing court.",
+  "print": "The first printing, from Peking, 1928.",
+  "lang": "zh",
+  "text": "四十七年八月，==滕縣星隕忠三保楊氏院中，化爲石，色靑白，重約百斤，孔數百，大容拳，小容粟==。",
+  "en": "47th year, 8th month [September-October 1782]. ==At Tengxian a star fell in the courtyard of the Yang family in the third ward of Zhong and became a stone. It was blue-white and weighed about 100 jin. It had several hundred holes: the large ones would take a fist, and the small ones a grain of millet==.",
+  "image": "meteor-1782-sepoct-qingshigao",
+  "w": 95,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.498,
+    0.485,
+    0.495
+   ],
+   [
+    0.015,
+    0.007,
+    0.485,
+    0.495
+   ]
+  ],
+  "url": "https://archive.org/details/02078278.cn/page/n78"
+ },
+ {
+  "year": 1793,
+  "when": "May-Jun",
+  "title": "Black stone fell in a field at Fenyi",
+  "rank": 1,
+  "who": "Draft history of the Qing dynasty",
+  "work": "Qingshi gao, chapter 40",
+  "short": "Qingshi gao, printed 1928",
+  "how": "Compiled in 1914-1927 from the records of the Qing court.",
+  "print": "The first printing, from Peking, 1928.",
+  "lang": "zh",
+  "text": "五十八年四月，==分宜隕石于田，巨聲如雷，黑色==。",
+  "en": "58th year, 4th month [May-June 1793]. ==At Fenyi a stone fell in a field with a great noise like thunder. It was black==.",
+  "image": "meteor-1793-mayjun-qingshigao",
+  "w": 95,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.695,
+    0.485,
+    0.298
+   ],
+   [
+    0.015,
+    0.007,
+    0.485,
+    0.102
+   ]
+  ],
+  "url": "https://archive.org/details/02078278.cn/page/n78"
+ },
+ {
+  "year": 1818,
+  "when": "Dec 22",
+  "title": "Long star left a stone in a pit",
+  "rank": 1,
+  "who": "Draft history of the Qing dynasty",
+  "work": "Qingshi gao, chapter 40",
+  "short": "Qingshi gao, printed 1928",
+  "how": "Compiled in 1914-1927 from the records of the Qing court.",
+  "print": "The first printing, from Peking, 1928.",
+  "lang": "zh",
+  "text": "嘉慶二十三年十一月二十五日，==長星落，有聲如雷，土人視其隕處成一坑，掘之，得一石，長二尺餘，闊尺餘，形方而角圓，擊碎之，中分五色==。",
+  "en": "Jiaqing 23rd year, 11th month, 25th day [22 December 1818]. ==A long star fell with a noise like thunder. The people of the place saw that there was a pit where it had fallen. They dug there and found a stone more than 2 chi long and more than 1 chi wide, square in shape with rounded corners. When it was broken, it showed five colors inside==.",
+  "image": "meteor-1818-dec22-qingshigao",
+  "w": 95,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.531,
+    0.485,
+    0.462
+   ],
+   [
+    0.015,
+    0.007,
+    0.485,
+    0.856
+   ]
+  ],
+  "url": "https://archive.org/details/02078278.cn/page/n78"
+ },
+ {
+  "year": 1861,
+  "when": "Sep 4",
+  "title": "Three stars became stones at Guanghua",
+  "rank": 1,
+  "who": "Draft history of the Qing dynasty",
+  "work": "Qingshi gao, chapter 40",
+  "short": "Qingshi gao, printed 1928",
+  "how": "Compiled in 1914-1927 from the records of the Qing court.",
+  "print": "The first printing, from Peking, 1928.",
+  "lang": "zh",
+  "text": "咸豐十一年七月三十日，==光化隕星三，化爲石==。",
+  "en": "Xianfeng 11th year, 7th month, 30th day [4 September 1861]. ==At Guanghua three stars fell and became stones==.",
+  "image": "meteor-1861-sep4-qingshigao",
+  "w": 95,
+  "h": 900,
+  "box": [
+   [
+    0.015,
+    0.203,
+    0.487,
+    0.266
+   ]
+  ],
+  "url": "https://archive.org/details/02078278.cn/page/n78"
+ },
+ {
+  "year": 1873,
+  "when": "Jul 8",
+  "title": "Three stones fell at Zhangxian",
+  "rank": 1,
+  "who": "Draft history of the Qing dynasty",
+  "work": "Qingshi gao, chapter 40",
+  "short": "Qingshi gao, printed 1928",
+  "how": "Compiled in 1914-1927 from the records of the Qing court.",
+  "print": "The first printing, from Peking, 1928.",
+  "lang": "zh",
+  "text": "同治十二年六月十四日，==漳縣馬成龍川有巨聲三作，聞數十里，空中墜石三塊，高可四尺五寸==。",
+  "en": "Tongzhi 12th year, 6th month, 14th day [8 July 1873]. ==At Machenglongchuan in Zhangxian there were three great noises, which were heard for tens of li, and three stones fell from the air, about 4 chi 5 cun high==.",
+  "image": "meteor-1873-jul8-qingshigao",
+  "w": 95,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.794,
+    0.485,
+    0.2
+   ],
+   [
+    0.015,
+    0.007,
+    0.485,
+    0.692
+   ]
+  ],
+  "url": "https://archive.org/details/02078278.cn/page/n78"
+ },
+ {
+  "year": 1873,
+  "when": "Nov-Dec",
+  "title": "Stone broke as it fell at Luotian",
+  "rank": 1,
+  "who": "Draft history of the Qing dynasty",
+  "work": "Qingshi gao, chapter 40",
+  "short": "Qingshi gao, printed 1928",
+  "how": "Compiled in 1914-1927 from the records of the Qing court.",
+  "print": "The first printing, from Peking, 1928.",
+  "lang": "zh",
+  "text": "十月，==羅田隕石，觸地而碎==。",
+  "en": "10th month [November-December 1873]. ==At Luotian a stone fell and broke as it struck the ground==.",
+  "image": "meteor-1873-novdec-qingshigao",
+  "w": 95,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.761,
+    0.485,
+    0.233
+   ],
+   [
+    0.015,
+    0.007,
+    0.485,
+    0.036
+   ]
+  ],
+  "url": "https://archive.org/details/02078278.cn/page/n78"
+ },
+ {
+  "year": 1894,
+  "when": "Feb 27",
+  "title": "Iron egg from a fireball at Gaolan",
+  "rank": 1,
+  "who": "Draft history of the Qing dynasty",
+  "work": "Qingshi gao, chapter 40",
+  "short": "Qingshi gao, printed 1928",
+  "how": "Compiled in 1914-1927 from the records of the Qing court.",
+  "print": "The first printing, from Peking, 1928.",
+  "lang": "zh",
+  "text": "光緒二十年正月二十二日，==皋蘭隕星如火毬，土人識其處，掘之，得一鐵卵==。",
+  "en": "Guangxu 20th year, 1st month, 22nd day [27 February 1894]. ==At Gaolan a star like a ball of fire fell. The people of the place marked the spot, dug there and found an iron egg==.",
+  "image": "meteor-1894-feb27-qingshigao",
+  "w": 95,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.4,
+    0.485,
+    0.594
+   ]
+  ],
+  "url": "https://archive.org/details/02078278.cn/page/n78"
  }
 ]

@@ -8,7 +8,8 @@ The page number in the scan is found by comparing the lengths of the columns, an
 
 FILE.json is a list of excerpts (see data/excerpts/README.md) which have, in place of image, w, h, box and url:
 `name` (of the image), `scan` (archive.org item), `kr` (Kanripo text) and `juan`. `text` must agree with the Kanripo text apart from
-punctuation; the == marks give the highlight. The finished excerpts go to FILE.done.json, the images where research/make_excerpt.py puts them.
+punctuation; the == marks give the highlight. Where the border of a page is too broken to be found, `frames` gives it by hand, in pixels of the
+image: {"39": [left, top, right, bottom]}. The finished excerpts go to FILE.done.json, the images where research/make_excerpt.py puts them.
 """
 import concurrent.futures
 import functools
@@ -202,7 +203,11 @@ def cut(r):
         first = n if first is None else first
         notes.append(f"p{page}=n{n} ({score:.2f}, next {second:.2f})")
         im = fetch(r["scan"], n)
-        x0, y0, x1, y1 = edges(im)[1]
+        if str(n) in r.get("frames", {}):
+            x0, y0, x1, y1 = r["frames"][str(n)]
+            y0, y1 = y0 + .0155 * (y1 - y0), y1 - .0155 * (y1 - y0)
+        else:
+            x0, y0, x1, y1 = edges(im)[1]
         cw, rh = (x1 - x0) / COLS, (y1 - y0) / ROWS
         here = [(c, row, half, m) for (_, p, c, row, half), m in zip(place, marks) if p == page]
         c0, c1 = min(h[0] for h in here), max(h[0] for h in here)
@@ -235,7 +240,7 @@ def cut(r):
         xa, xb = max(0, (xa + xs[s]) / W), min(.999, (xb + xs[s]) / W)
         ya, yb = max(0, ya / H), min(.999, yb / H)
         box.append([round(xa, 3), round(ya, 3), round(xb - xa, 3), round(yb - ya, 3)])
-    done = {k: v for k, v in r.items() if k not in ("name", "scan", "kr", "juan", "nth", "shift")}
+    done = {k: v for k, v in r.items() if k not in ("name", "scan", "kr", "juan", "nth", "shift", "frames")}
     done |= {"image": r["name"], "w": small.width, "h": small.height, "box": box, "url": f"https://archive.org/details/{r['scan']}/page/n{first}"}
     if len(strips) > 1:
         extra = "The passage runs over two pages: the picture puts their columns side by side, and the link opens the first."
