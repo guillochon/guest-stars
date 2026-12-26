@@ -613,6 +613,9 @@ const EVENTS = (() => {
 })();
 const SKY = __SKY__;
 const ARCS = __ARCS__;
+// A record that arcs join to other returns of a comet or eruptions of a nova shows under that type too, whatever its
+// own type, so that the type filter does not break the chain.
+ARCS.forEach(a => a.pts.length > 1 && a.pts.forEach(p => { const e = EVENTS[p.i], t = a.kind === "nova" ? "nova" : "comet"; if (e.type !== t) e.series = t; }));
 const TYPES = __TYPES__;
 const LANES = __LANES__;
 // Any culture not listed (the peoples of the Americas, and of Australia and New Zealand)
@@ -657,7 +660,8 @@ const compactBox = document.getElementById("compact");
 let AT = [X0], W = 0, picked = -1, filter = null, trust = 3;  // filter: the set of types to show, or null for all
 const RANK = {confirmed: 0, record: 1, uncertain: 2, story: 3};
 const isBelow = e => !e.computed && RANK[e.grade] > trust;
-const isHidden = e => compactBox.checked && (isBelow(e) || (filter && !filter.has(e.type)));
+const ofType = (e, types = filter) => !types || types.has(e.type) || types.has(e.series);
+const isHidden = e => compactBox.checked && (isBelow(e) || !ofType(e));
 function setAxis() {
   const byYear = new Map(), wide = [], shown = new Set(), emptied = new Set();
   EVENTS.forEach((e, i) => {
@@ -832,10 +836,10 @@ function slice() {
   live.clear(); evLayer.replaceChildren(); joinLayer.replaceChildren();
 }
 slice();
-const stateOf = m => (filter?.has(m.e.type) ? " match" : "") + (isBelow(m.e) ? " below" : "");
+const stateOf = m => (filter && ofType(m.e) ? " match" : "") + (isBelow(m.e) ? " below" : "");
 function iconOf(m, p) {
   const ghost = m.e.computed, name = `${yr(m.e.year)}: ${ghost ? m.e.title : full(m.e)}`;
-  const g = el("g", {class: (ghost ? "ev ghost" : "ev g-" + m.e.grade) + stateOf(m) + (m.idx === picked ? " on" : ""), "data-t": m.e.type, tabindex: 0, role: "button", "data-i": m.idx, "aria-label": name});
+  const g = el("g", {class: (ghost ? "ev ghost" : "ev g-" + m.e.grade) + stateOf(m) + (m.idx === picked ? " on" : ""), "data-t": m.e.type, "data-s": m.e.series || "", tabindex: 0, role: "button", "data-i": m.idx, "aria-label": name});
   if (ghost) {
     g.append(el("circle", {class: "hit", cx: m.x, cy: p.y, r: 10}));
     g.append(el("use", {href: `#i-${m.e.type}`, x: m.x - 7.5, y: p.y - 7.5, width: 15, height: 15}));
@@ -863,7 +867,7 @@ function drawChart(left, width) {
     if (live.has(k)) continue;
     const s = {ev: el("g"), join: el("g")};
     slices[k].forEach(m => {
-      if (m.pts.length > 1) s.join.append(el("line", {class: "join" + stateOf(m) + (m.idx === picked ? " hot" : ""), "data-i": m.idx, "data-t": m.e.type, x1: m.x, x2: m.x, y1: m.pts[0].y, y2: m.pts[m.pts.length - 1].y, stroke: "var(--muted)", "stroke-width": 1}));
+      if (m.pts.length > 1) s.join.append(el("line", {class: "join" + stateOf(m) + (m.idx === picked ? " hot" : ""), "data-i": m.idx, "data-t": m.e.type, "data-s": m.e.series || "", x1: m.x, x2: m.x, y1: m.pts[0].y, y2: m.pts[m.pts.length - 1].y, stroke: "var(--muted)", "stroke-width": 1}));
       m.pts.forEach(p => s.ev.append(iconOf(m, p)));
     });
     // Slices stay in order, so icons that overlap across an edge stack by year.
@@ -969,7 +973,7 @@ function relayOut() {
   const left = scroller.scrollLeft, m = marks[picked], keep = m && !m.hid && !isHidden(m.e) && m.x > left && m.x < left + view;
   const at = keep ? m.x - left : view / 2, year = yearAt(left + at);
   layOut(); slice(); drawScrub(); heat(picked);
-  chart.querySelectorAll("[data-t]").forEach(n => n.classList.toggle("match", !!filter?.has(n.dataset.t)));
+  chart.querySelectorAll("[data-t]").forEach(n => n.classList.toggle("match", !!(filter?.has(n.dataset.t) || filter?.has(n.dataset.s))));
   scroller.scrollLeft = (keep ? m.x : xOf(year)) - at;
   isCompact = marks.some(m => m.hid);
 }
@@ -1589,7 +1593,7 @@ function resetRows() {
   placeRows();
 }
 function drawRows() {
-  order = EVENTS.map((e, i) => i).filter(i => { const e = EVENTS[i]; return !(e.computed || (filter && !filter.has(e.type)) || RANK[e.grade] > trust || !matches(i)); })
+  order = EVENTS.map((e, i) => i).filter(i => { const e = EVENTS[i]; return !(e.computed || !ofType(e) || RANK[e.grade] > trust || !matches(i)); })
     .sort((p, q) => sortDir * (SORTS[sortKey](EVENTS[p], EVENTS[q]) || (sortKey === "year" ? 0 : sortDir * (EVENTS[p].year - EVENTS[q].year))));
   resetRows();
   const shown = order.length;
@@ -1604,7 +1608,7 @@ function refit() {
 }
 const fb = document.getElementById("types");
 [["", "All"], ...Object.entries(TYPES)].forEach(([t, label]) => {
-  const n = EVENTS.filter(e => !e.computed && (!t || e.type === t)).length;
+  const n = EVENTS.filter(e => !e.computed && ofType(e, t ? new Set([t]) : null)).length;
   const b = document.createElement("button");
   b.type = "button"; b.innerHTML = (t ? icon(t) : "") + `${label} <span>${n.toLocaleString("en")}</span>`;
   b.setAttribute("aria-pressed", t ? "false" : "true");
@@ -1625,7 +1629,7 @@ function setTypes(types) {
   filter = chosen.size && chosen.size < Object.keys(TYPES).length ? chosen : null;
   fb.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x.dataset.t ? !!filter?.has(x.dataset.t) : !filter));
   chart.classList.toggle("focus", !!filter);
-  chart.querySelectorAll("[data-t]").forEach(n => n.classList.toggle("match", !!filter?.has(n.dataset.t)));
+  chart.querySelectorAll("[data-t]").forEach(n => n.classList.toggle("match", !!(filter?.has(n.dataset.t) || filter?.has(n.dataset.s))));
   refresh();
   drawRows();
   drawCent();
@@ -1690,7 +1694,7 @@ addEventListener("claude:export", e => e.detail.setRows("#rows", EVENTS.filter(v
   const count = () => {
     const by = new Map();
     EVENTS.forEach(e => {
-      if (e.computed || isBelow(e) || (filter && !filter.has(e.type))) return;
+      if (e.computed || isBelow(e) || !ofType(e)) return;
       const c = cent(e.year);
       if (!by.has(c)) by.set(c, {c, n: Object.fromEntries(KINDS.map(([k]) => [k, 0])), events: 0, total: 0});
       const d = by.get(c); d.events++;
