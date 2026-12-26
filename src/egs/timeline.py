@@ -292,6 +292,7 @@ html { scroll-padding-top: calc(var(--bar, 0px) + 12px); }
 #chart .arc.hot, #chart .arc.over { opacity: 1; stroke-width: 2; }
 #chart .arclabel.over { opacity: 1; }
 #chart .archit { fill: none; stroke: transparent; stroke-width: 10; pointer-events: stroke; }
+#chart .archit, #chart .arclabel { cursor: pointer; }
 #chart .arclabel { fill: var(--accent); font-family: var(--display); font-style: italic; font-size: 13px; }
 #chart.focus .arc:not(.match), #chart.focus .arclabel:not(.match) { opacity: .08; }
 #chart .pos, .legend .pos { fill: var(--panel); stroke: var(--ink); stroke-width: 1.1; }
@@ -783,9 +784,10 @@ function layOut() {
     const path = el("path", {class: "arc", "data-t": a.kind === "nova" ? "nova" : "comet", "data-a": ai, d: `M${x1},${y1 - 11} C${x1 + dx * .3},${apex} ${x2 - dx * .3},${apex} ${x2},${y2 - 11}`});
     const t = el("title"); t.textContent = `${a.label}: ${yr(m1.e.year)} to ${yr(m2.e.year)}`; 
     // a wide unseen copy of the arc, so that the pointer need not be on the thin line
-    const reach = el("path", {class: "archit", "data-a": ai, "data-t": a.kind === "nova" ? "nova" : "comet", d: path.getAttribute("d")}); reach.append(t);
+    const ends = {"data-p": p.i, "data-q": q.i};
+    const reach = el("path", {...ends, class: "archit", "data-a": ai, "data-t": a.kind === "nova" ? "nova" : "comet", d: path.getAttribute("d")}); reach.append(t);
     arcLayer.append(path, reach);
-    arcLayer.append(el("text", {class: "arclabel", "data-a": ai, "data-t": a.kind === "nova" ? "nova" : "comet", x: (x1 + x2) / 2, y: .25 * (y1 + y2 - 22) / 2 + .75 * apex + 13, "text-anchor": "middle"}, `${m2.e.year - m1.e.year - (m1.e.year < 0 && m2.e.year > 0 ? 1 : 0)} yr`));
+    arcLayer.append(el("text", {...ends, class: "arclabel", "data-a": ai, "data-t": a.kind === "nova" ? "nova" : "comet", x: (x1 + x2) / 2, y: .25 * (y1 + y2 - 22) / 2 + .75 * apex + 13, "text-anchor": "middle"}, `${m2.e.year - m1.e.year - (m1.e.year < 0 && m2.e.year > 0 ? 1 : 0)} yr`));
   }));
   // loose ties: a dotted line from a computed return to each record within a year of it
   ARCS.forEach((a, ai) => a.pts.forEach((p, n) => p.loose.forEach(li => {
@@ -1128,7 +1130,16 @@ function deselect() {
   chart.querySelectorAll(".hot").forEach(x => x.classList.remove("hot"));
   detail.innerHTML = '<p class="none">Select an event on the timeline, or a row of the register, to read its record and see where it was in the sky and who saw it.</p>'; drawn = null;
 }
-chart.addEventListener("click", ev => { const g = ev.target.closest(".ev"); if (g) select(+g.dataset.i, true); else deselect(); });
+// A click on an arc or its interval selects the return at the end nearer the pointer, and brings it into view.
+chart.addEventListener("click", ev => {
+  const g = ev.target.closest(".ev"), a = ev.target.closest("[data-p]");
+  if (g) select(+g.dataset.i, true);
+  else if (a) {
+    const x = ev.clientX - chart.getBoundingClientRect().left, {p, q} = a.dataset;
+    const i = Math.abs(marks[p].x - x) <= Math.abs(marks[q].x - x) ? +p : +q, at = marks[i].x - scroller.scrollLeft;
+    select(i, at > 0 && at < scroller.clientWidth);
+  } else deselect();
+});
 
 // Sky map: equirectangular, right ascension increasing to the left as on the sky,
 // declination -60 to +90. One unit per degree.

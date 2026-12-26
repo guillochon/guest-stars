@@ -13480,12 +13480,28 @@
   "work": "Taejo sillok, book 6",
   "short": "Taejo sillok, 1413",
   "how": "Compiled by 1413 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kaa_10309025_001",
   "lang": "zh",
   "text": "壬戌，==天狗墮地，聲如雷==。",
   "en": "Day renxu [20 October 1394]. ==A Heavenly Dog [tiangou, a large fireball] fell to the ground with a sound like thunder==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1394-oct20-taejo",
+  "w": 86,
+  "h": 900,
+  "box": [
+   [
+    0.513,
+    0.755,
+    0.471,
+    0.229
+   ],
+   [
+    0.02,
+    0.013,
+    0.487,
+    0.059
+   ]
+  ]
  },
  {
   "year": 1396,
@@ -13496,12 +13512,22 @@
   "work": "Taejo sillok, book 10",
   "short": "Taejo sillok, 1413",
   "how": "Compiled by 1413 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kaa_10510013_001",
   "lang": "zh",
   "text": "丁酉，==流星出胃，入天將軍==。",
   "en": "Day dingyou [13 November 1396]. ==A meteor came out of the lodge Wei [in Aries] and entered Tianjiangjun [in Andromeda]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1396-nov13-taejo",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.477,
+    0.471,
+    0.316
+   ]
+  ]
  },
  {
   "year": 1396,
@@ -13512,12 +13538,28 @@
   "work": "Taejo sillok, book 10",
   "short": "Taejo sillok, 1413",
   "how": "Compiled by 1413 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kaa_10507013_001",
   "lang": "zh",
   "text": "戊辰，大雨。==夜，流星出紫薇南門，入五帝座==。",
   "en": "Day wuchen [16 August 1396]. There was heavy rain. ==At night a meteor came out of the south gate of Ziwei [the enclosure around the pole] and entered Wudizuo [in Leo]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1396-aug16-taejo",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.504,
+    0.913,
+    0.476,
+    0.071
+   ],
+   [
+    0.021,
+    0.01,
+    0.476,
+    0.42
+   ]
+  ]
  },
  {
   "year": 1397,
@@ -13528,12 +13570,28 @@
   "work": "Taejo sillok, book 11",
   "short": "Taejo sillok, 1413",
   "how": "Compiled by 1413 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kaa_10602025_002",
   "lang": "zh",
   "text": "==流星出天市東垣，入西垣，長二尺許==。",
   "en": "==A meteor about two chi long came out of the east wall of the Tianshi enclosure [Hercules, Serpens and Ophiuchus] and entered its west wall==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1397-mar24-taejo",
+  "w": 86,
+  "h": 900,
+  "box": [
+   [
+    0.53,
+    0.573,
+    0.454,
+    0.426
+   ],
+   [
+    0.02,
+    0.016,
+    0.504,
+    0.174
+   ]
+  ]
  },
  {
   "year": 1397,
@@ -13544,13 +13602,29 @@
   "work": "Taejo sillok, book 11",
   "short": "Taejo sillok, 1413",
   "how": "Compiled by 1413 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kaa_10601016_001",
   "lang": "zh",
   "text": "己巳，==流星出心火星，南流==。",
   "en": "Day jisi [13 February 1397]. ==A meteor came out of the Great Star of Xin [Antares] and flowed south==.",
   "note": "The modern editors correct 火 to 大.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1397-feb13-taejo",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.493,
+    0.829,
+    0.482,
+    0.158
+   ],
+   [
+    0.021,
+    0.008,
+    0.465,
+    0.179
+   ]
+  ]
  },
  {
   "year": 1397,
@@ -13561,12 +13635,22 @@
   "work": "Taejo sillok, book 11",
   "short": "Taejo sillok, 1413",
   "how": "Compiled by 1413 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kaa_10602005_001",
   "lang": "zh",
   "text": "戊子，==流星長如一尺，出軒轅落地==。",
   "en": "Day wuzi [4 March 1397]. ==A meteor about one chi long came out of Xuanyuan [in Leo] and fell to the earth==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1397-mar4-taejo",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.141,
+    0.474,
+    0.446
+   ]
+  ]
  },
  {
   "year": 1397,
@@ -13603,12 +13687,22 @@
   "work": "Taejo sillok, book 13",
   "short": "Taejo sillok, 1413",
   "how": "Compiled by 1413 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kaa_10702023_003",
   "lang": "zh",
   "text": "==流星出天市東垣，入西垣，長二尺許==。",
   "en": "==A meteor about two chi long came out of the east wall of the Tianshi enclosure [Hercules, Serpens and Ophiuchus] and entered its west wall==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1398-mar11-taejo",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.418,
+    0.471,
+    0.561
+   ]
+  ]
  },
  {
   "year": 1398,
@@ -13619,12 +13713,28 @@
   "work": "Taejo sillok, book 15",
   "short": "Taejo sillok, 1413",
   "how": "Compiled by 1413 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kaa_10711016_001",
   "lang": "zh",
   "text": "戊子，==流星晝見，大如甁==。",
   "en": "Day wuzi [24 December 1398]. ==A meteor as big as a jar was seen by day==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1398-dec24-taejo",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.504,
+    0.913,
+    0.476,
+    0.081
+   ],
+   [
+    0.021,
+    0.022,
+    0.476,
+    0.217
+   ]
+  ]
  },
  {
   "year": 1398,
@@ -13635,12 +13745,22 @@
   "work": "Taejo sillok, book 14",
   "short": "Taejo sillok, 1413",
   "how": "Compiled by 1413 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kaa_10705015_001",
   "lang": "zh",
   "text": "辛酉，隕霜。==流星出王良星，北流==。",
   "en": "Day xinyou [31 May 1398]. Frost fell. ==A meteor came out of the star Wangliang [in Cassiopeia] and flowed north==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1398-may31-taejo",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.058,
+    0.488,
+    0.333
+   ]
+  ]
  },
  {
   "year": 1398,
@@ -13651,12 +13771,22 @@
   "work": "Taejo sillok, book 12",
   "short": "Taejo sillok, 1413",
   "how": "Compiled by 1413 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kaa_10612025_001",
   "lang": "zh",
   "text": "癸卯，==夜，流星出井東，入五車西南隅==。",
   "en": "Day guimao [13 January 1398]. ==At night a meteor came out of the east of Jing [in Gemini] and entered the south-west corner of Wuche [Auriga]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1398-jan13-taejo",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.507,
+    0.471,
+    0.483
+   ]
+  ]
  },
  {
   "year": 1398,
@@ -13667,12 +13797,22 @@
   "work": "Taejo sillok, book 14",
   "short": "Taejo sillok, 1413",
   "how": "Compiled by 1413 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kaa_10708025_001",
   "lang": "zh",
   "text": "戊辰，==流星出亢入南斗==。",
   "en": "Day wuchen [5 October 1398]. ==A meteor came out of Kang [in Virgo] and entered Nandou [in Sagittarius]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1398-oct5-taejo",
+  "w": 84,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.662,
+    0.482,
+    0.279
+   ]
+  ]
  },
  {
   "year": 1398,
@@ -13683,12 +13823,28 @@
   "work": "Taejo sillok, book 14",
   "short": "Taejo sillok, 1413",
   "how": "Compiled by 1413 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kaa_10705026_001",
   "lang": "zh",
   "text": "壬申，==流星出南斗，入箕星==。",
   "en": "Day renshen [11 June 1398]. ==A meteor came out of Nandou and entered Ji [both in Sagittarius]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1398-jun11-taejo",
+  "w": 88,
+  "h": 900,
+  "box": [
+   [
+    0.473,
+    0.754,
+    0.508,
+    0.232
+   ],
+   [
+    0.019,
+    0.007,
+    0.447,
+    0.103
+   ]
+  ]
  },
  {
   "year": 1398,
@@ -13699,12 +13855,22 @@
   "work": "Taejo sillok, book 15",
   "short": "Taejo sillok, 1413",
   "how": "Compiled by 1413 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kaa_10709012_001",
   "lang": "zh",
   "text": "甲申，==流星出輦道入虛==。",
   "en": "Day jiashen [21 October 1398]. ==A meteor came out of Niandao [in Cygnus and Lyra] and entered Xu [in Aquarius]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1398-oct21-taejo",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.021,
+    0.65,
+    0.453,
+    0.266
+   ]
+  ]
  },
  {
   "year": 1398,
@@ -13715,12 +13881,22 @@
   "work": "Taejo sillok, book 15",
   "short": "Taejo sillok, 1413",
   "how": "Compiled by 1413 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kaa_10709021_001",
   "lang": "zh",
   "text": "癸巳，==流星出織女入河鼓==。",
   "en": "Day guisi [30 October 1398]. ==A meteor came out of Zhinü [Vega] and entered Hegu [Altair]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1398-oct30-taejo",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.284,
+    0.471,
+    0.315
+   ]
+  ]
  },
  {
   "year": 1398,
@@ -13731,12 +13907,22 @@
   "work": "Taejo sillok, book 13",
   "short": "Taejo sillok, 1413",
   "how": "Compiled by 1413 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kaa_10702005_001",
   "lang": "zh",
   "text": "壬午，==夜，流星長如一尺，出軒轅落地==。",
   "en": "Day renwu [21 February 1398]. ==At night a meteor about one chi long came out of Xuanyuan [in Leo] and fell to the earth==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1398-feb21-taejo",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.022,
+    0.488,
+    0.481
+   ]
+  ]
  },
  {
   "year": 1398,
@@ -13747,13 +13933,23 @@
   "work": "Taejo sillok, book 14",
   "short": "Taejo sillok, 1413",
   "how": "Compiled by 1413 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kaa_10705023_001",
   "lang": "zh",
   "text": "己巳，==流星出紫薇，入靈星==。",
   "en": "Day jisi [8 June 1398]. ==A meteor came out of Ziwei [the enclosure around the pole] and entered Lingxing==.",
   "note": "The modern editors correct 薇 to 微.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1398-jun8-taejo",
+  "w": 84,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.39,
+    0.482,
+    0.309
+   ]
+  ]
  },
  {
   "year": 1398,
@@ -13764,12 +13960,28 @@
   "work": "Taejo sillok, book 14",
   "short": "Taejo sillok, 1413",
   "how": "Compiled by 1413 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kaa_10705013_001",
   "lang": "zh",
   "text": "己未，雨。==流星出自紫微東垣，入虛星==。",
   "en": "Day jiwei [29 May 1398]. It rained. ==A meteor came out of the east wall of Ziwei [the enclosure around the pole] and entered Xu [in Aquarius]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1398-may29-taejo",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.511,
+    0.598,
+    0.465,
+    0.393
+   ],
+   [
+    0.02,
+    0.022,
+    0.485,
+    0.053
+   ]
+  ]
  },
  {
   "year": 1398,
@@ -13780,12 +13992,22 @@
   "work": "Taejo sillok, book 15",
   "short": "Taejo sillok, 1413",
   "how": "Compiled by 1413 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kaa_10709001_001",
   "lang": "zh",
   "text": "癸酉朔，日有五色。金星晝見。==夜，流星出奎==，火入婁。",
   "en": "Day guiyou [10 October 1398], the first of the month. The Sun had five colors. Venus was seen by day. ==At night a meteor came out of Kui [in Andromeda]==, and Mars entered Lou [in Aries].",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1398-oct10-taejo",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.608,
+    0.471,
+    0.191
+   ]
+  ]
  },
  {
   "year": 1398,
@@ -13796,12 +14018,28 @@
   "work": "Taejo sillok, book 15",
   "short": "Taejo sillok, 1413",
   "how": "Compiled by 1413 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kaa_10709005_001",
   "lang": "zh",
   "text": "丁丑，月犯土星。==流星出句陳西流，又出五車入八穀==。金在太微右掖門中。",
   "en": "Day dingchou [14 October 1398]. The Moon trespassed on Saturn. ==A meteor came out of Gouchen [near the pole] and flowed west, and another came out of Wuche [in Auriga] and entered Bagu==. Venus was in the right side gate of Taiwei.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1398-oct14-taejo",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.585,
+    0.479,
+    0.401
+   ],
+   [
+    0.02,
+    0.012,
+    0.479,
+    0.163
+   ]
+  ]
  },
  {
   "year": 1399,
@@ -13812,12 +14050,28 @@
   "work": "Jeongjong sillok, book 2",
   "short": "Jeongjong sillok, 1426",
   "how": "Compiled by 1426 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kba_10108019_001",
   "lang": "zh",
   "text": "丙辰，==流星大如盆，自西流于東==。",
   "en": "Day bingchen [18 September 1399]. ==A meteor as big as a basin flowed from west to east==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1399-sep18-jeongjong",
+  "w": 76,
+  "h": 900,
+  "box": [
+   [
+    0.469,
+    0.694,
+    0.514,
+    0.288
+   ],
+   [
+    0.022,
+    0.014,
+    0.439,
+    0.13
+   ]
+  ]
  },
  {
   "year": 1399,
@@ -13828,12 +14082,22 @@
   "work": "Jeongjong sillok, book 1",
   "short": "Jeongjong sillok, 1426",
   "how": "Compiled by 1426 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kba_10102026_001",
   "lang": "zh",
   "text": "丁卯，==流星大如杯，出角北，入氐西==。",
   "en": "Day dingmao [2 April 1399]. ==A meteor as big as a cup came out north of Jiao [in Virgo] and entered west of Di [in Libra]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1399-apr2-jeongjong",
+  "w": 86,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.14,
+    0.49,
+    0.437
+   ]
+  ]
  },
  {
   "year": 1399,
@@ -13844,12 +14108,28 @@
   "work": "Jeongjong sillok, book 1",
   "short": "Jeongjong sillok, 1426",
   "how": "Compiled by 1426 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kba_10105021_001",
   "lang": "zh",
   "text": "庚寅，==流星出河鼓入天屛，狀如雞卵==。",
   "en": "Day gengyin [24 June 1399]. ==A meteor shaped like a hen's egg came out of Hegu [Altair] and entered Tianping==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1399-jun24-jeongjong",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.486,
+    0.892,
+    0.493,
+    0.083
+   ],
+   [
+    0.02,
+    0.014,
+    0.459,
+    0.407
+   ]
+  ]
  },
  {
   "year": 1399,
@@ -13860,12 +14140,28 @@
   "work": "Jeongjong sillok, book 2",
   "short": "Jeongjong sillok, 1426",
   "how": "Compiled by 1426 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kba_10111008_001",
   "lang": "zh",
   "text": "甲戌，==流星出柳星南，大如鉢，光芒如火==。",
   "en": "Day jiaxu [5 December 1399]. ==A meteor as big as a bowl came out south of Liu [in Hydra], its rays like fire==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1399-dec5-jeongjong",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.538,
+    0.712,
+    0.442,
+    0.279
+   ],
+   [
+    0.021,
+    0.023,
+    0.511,
+    0.259
+   ]
+  ]
  },
  {
   "year": 1399,
@@ -13876,12 +14172,22 @@
   "work": "Jeongjong sillok, book 1",
   "short": "Jeongjong sillok, 1426",
   "how": "Compiled by 1426 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kba_10105020_001",
   "lang": "zh",
   "text": "己丑，慶尙道固城縣，==天狗星落，海水沸湧，赤如血==。",
   "en": "Day jichou [23 June 1399]. At Goseong county in Gyeongsang province ==a Heavenly Dog star fell, and the sea boiled up, red as blood==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1399-jun23-jeongjong",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.329,
+    0.493,
+    0.439
+   ]
+  ]
  },
  {
   "year": 1399,
@@ -13892,12 +14198,22 @@
   "work": "Jeongjong sillok, book 2",
   "short": "Jeongjong sillok, 1426",
   "how": "Compiled by 1426 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kba_10108006_001",
   "lang": "zh",
   "text": "癸卯，慶尙道海水，自蔚州至東萊長三十里、廣二十里，赤如血，水族盡死，凡四日。人云==天狗星落海中所致==，命設道場于通度寺以禳之。",
   "en": "Day guimao [5 September 1399]. In Gyeongsang province the sea water, for 30 li from Ulju to Dongnae and 20 li across, was red as blood, and all the creatures in it died. It lasted four days. ==People said that a Heavenly Dog star had fallen into the sea and caused it==. The king ordered a ritual at the temple Tongdosa to avert harm.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1399-jun23-jeongjong2",
+  "w": 126,
+  "h": 900,
+  "box": [
+   [
+    0.013,
+    0.069,
+    0.325,
+    0.329
+   ]
+  ]
  },
  {
   "year": 1399,
@@ -13908,12 +14224,22 @@
   "work": "Jeongjong sillok, book 1",
   "short": "Jeongjong sillok, 1426",
   "how": "Compiled by 1426 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kba_10104003_001",
   "lang": "zh",
   "text": "癸卯，==流星出氐南，入騎官北==。",
   "en": "Day guimao [8 May 1399]. ==A meteor came out south of Di [in Libra] and entered north of Qiguan [in Lupus]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1399-may8-jeongjong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.23,
+    0.471,
+    0.358
+   ]
+  ]
  },
  {
   "year": 1399,
@@ -13924,12 +14250,22 @@
   "work": "Taejo sillok, book 15",
   "short": "Taejo sillok, 1413",
   "how": "Compiled by 1413 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kaa_10712015_001",
   "lang": "zh",
   "text": "丁巳，==流星出九游入坤方==。",
   "en": "Day dingsi [22 January 1399]. ==A meteor came out of Jiuyou [in Eridanus] and went into the south-west==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1399-jan22-taejo",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.515,
+    0.471,
+    0.312
+   ]
+  ]
  },
  {
   "year": 1399,
@@ -13940,12 +14276,22 @@
   "work": "Taejo sillok, book 15",
   "short": "Taejo sillok, 1413",
   "how": "Compiled by 1413 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kaa_10712004_001",
   "lang": "zh",
   "text": "丙午，==流星出太微西，大如杯，光芒紅赤，小流星又隨而隕==。",
   "en": "Day bingwu [11 January 1399]. ==A meteor as big as a cup came out of the west of Taiwei [in Leo and Virgo], its rays red; a small meteor followed it and fell==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1399-jan11-taejo",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.133,
+    0.471,
+    0.777
+   ]
+  ]
  },
  {
   "year": 1400,
@@ -13956,12 +14302,22 @@
   "work": "Jeongjong sillok, book 5",
   "short": "Jeongjong sillok, 1426",
   "how": "Compiled by 1426 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kba_10207001_001",
   "lang": "zh",
   "text": "甲子朔，==流星落東北間，大如盆==。",
   "en": "Day jiazi [22 July 1400], the first of the month. ==A meteor as big as a basin fell in the north-east==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1400-jul22-jeongjong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.373,
+    0.471,
+    0.336
+   ]
+  ]
  },
  {
   "year": 1401,
@@ -13972,12 +14328,22 @@
   "work": "Taejong sillok, book 2",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_10109006_001",
   "lang": "zh",
   "text": "壬辰，==流星大如斗，出軒轅入于太微==。",
   "en": "Day renchen [13 October 1401]. ==A meteor as big as a dou measure came out of Xuanyuan [in Leo] and entered Taiwei==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1401-oct13-taejong",
+  "w": 123,
+  "h": 900,
+  "box": [
+   [
+    0.014,
+    0.309,
+    0.324,
+    0.48
+   ]
+  ]
  },
  {
   "year": 1401,
@@ -13988,12 +14354,22 @@
   "work": "Taejong sillok, book 2",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_10109021_001",
   "lang": "zh",
   "text": "丁未，==流星入太微==。雷。",
   "en": "Day dingwei [28 October 1401]. ==A meteor entered Taiwei [in Leo and Virgo]==. There was thunder.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1401-oct28-taejong",
+  "w": 84,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.057,
+    0.485,
+    0.213
+   ]
+  ]
  },
  {
   "year": 1402,
@@ -14004,12 +14380,22 @@
   "work": "Taejong sillok, book 4",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_10209006_001",
   "lang": "zh",
   "text": "丙戌，暴雨震電。==流星出北極，入尙書星==。",
   "en": "Day bingxu [2 October 1402]. There was a storm of rain and lightning. ==A meteor came out of Beiji [the pole stars] and entered the star Shangshu==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1402-oct2-taejong",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.021,
+    0.061,
+    0.476,
+    0.358
+   ]
+  ]
  },
  {
   "year": 1402,
@@ -14020,12 +14406,28 @@
   "work": "Taejong sillok, book 4",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_10209014_002",
   "lang": "zh",
   "text": "遣藝文館大提學李詹，行醮于昭格殿。初，上命金科進《續通鑑》，覽孝宗隆興、乾道年間天變雷動等事，蓋欲祈禳變異。至是，行醮禳==流星雷電之變==，且祈時令調和。",
   "en": "The king sent Yi Cheom, the head of the Office of Royal Decrees, to hold a Taoist rite at the hall Sogyeokjeon. Earlier he had ordered Kim Gwa to bring him the Continued Comprehensive Mirror and had read about the changes in the sky and the thunder of the Longxing and Qiandao years of Emperor Xiaozong of Song, because he wished to pray against such changes. Now the rite was held to avert ==the portent of the meteor, the thunder and the lightning==, and to pray that the seasons keep their order.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1402-oct2-taejong2",
+  "w": 162,
+  "h": 900,
+  "box": [
+   [
+    0.256,
+    0.78,
+    0.245,
+    0.202
+   ],
+   [
+    0.01,
+    0.023,
+    0.245,
+    0.042
+   ]
+  ]
  },
  {
   "year": 1402,
@@ -14036,12 +14438,22 @@
   "work": "Taejong sillok, book 4",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_10210025_001",
   "lang": "zh",
   "text": "乙亥，沈霧。==夜，流星大如木瓜==。",
   "en": "Day yihai [20 November 1402]. There was thick fog. ==At night there was a meteor as big as a quince==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1402-nov20-taejong",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.668,
+    0.483,
+    0.272
+   ]
+  ]
  },
  {
   "year": 1405,
@@ -14052,13 +14464,29 @@
   "work": "Taejong sillok, book 9",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_10503003_001",
   "lang": "zh",
   "text": "戊戌，夜，金星犯木星。==流星出太微東藩上將，入庫樓，大如升，其色靑黃==。上召書雲觀丞朴恬問曰：「流星，何星也？」對曰：「兵車之府也。」「然則其應何如？」對曰：「流星大則使大，流星小則使小，意朝廷之使來也。」上取《文獻通考》，命知申事朴錫命，編觀歷代星變之事以聞。",
   "en": "Day wuxu [1 April 1405]. At night Venus trespassed on Jupiter. ==A meteor came out of the Upper General in the east wall of Taiwei and entered Kulou [in Centaurus]. It was as big as a sheng measure, and its color was blue-yellow==. The king called Bak Yeom, an official of the Bureau of Astronomy, and asked: \"What star is this meteor?\" Bak answered: \"It is the store of the war chariots.\" \"Then what does it foretell?\" \"When a meteor is large, the envoy is great; when it is small, the envoy is small. I think that an envoy of the [Ming] court is coming.\" The king took up the Wenxian tongkao and ordered Bak Seokmyeong to go through the star portents of every age and report on them.",
   "note": "The modern editors correct 編觀 to 徧觀.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1405-apr1-taejong",
+  "w": 209,
+  "h": 900,
+  "box": [
+   [
+    0.795,
+    0.868,
+    0.197,
+    0.111
+   ],
+   [
+    0.598,
+    0.023,
+    0.197,
+    0.66
+   ]
+  ]
  },
  {
   "year": 1405,
@@ -14069,12 +14497,28 @@
   "work": "Taejong sillok, book 9",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_10505015_001",
   "lang": "zh",
   "text": "己酉，==流星出卯方，大如升==。",
   "en": "Day jiyou [11 June 1405]. ==A meteor as big as a sheng measure came out of the east==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1405-jun11-taejong",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.475,
+    0.941,
+    0.511,
+    0.038
+   ],
+   [
+    0.02,
+    0.026,
+    0.449,
+    0.278
+   ]
+  ]
  },
  {
   "year": 1406,
@@ -14085,12 +14529,28 @@
   "work": "Taejong sillok, book 11",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_10602029_001",
   "lang": "zh",
   "text": "庚寅，==流星出大角南，入天掊星南，大如杯==。",
   "en": "Day gengyin [19 March 1406]. ==A meteor as big as a cup came out south of Dajiao [Arcturus] and entered south of Tianbang==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1406-mar19-taejong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.494,
+    0.664,
+    0.488,
+    0.322
+   ],
+   [
+    0.02,
+    0.018,
+    0.467,
+    0.252
+   ]
+  ]
  },
  {
   "year": 1406,
@@ -14101,12 +14561,28 @@
   "work": "Taejong sillok, book 11",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_10601024_001",
   "lang": "zh",
   "text": "乙卯，==流星出井入昴，形如龍，色正靑==。書雲司辰魏思玉當直，不之覺，下巡禁司杖六十，罷之。",
   "en": "Day yimao [12 February 1406]. ==A meteor came out of Jing [in Gemini] and entered Mao [the Pleiades]. It was shaped like a dragon, and its color was pure blue==. The astronomer Wi Sa-ok was on duty and did not notice it. He was handed to the patrol office, given 60 strokes and dismissed.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1406-feb12-taejong",
+  "w": 121,
+  "h": 900,
+  "box": [
+   [
+    0.664,
+    0.777,
+    0.325,
+    0.208
+   ],
+   [
+    0.339,
+    0.018,
+    0.325,
+    0.278
+   ]
+  ]
  },
  {
   "year": 1408,
@@ -14117,12 +14593,28 @@
   "work": "Taejong sillok, book 16",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_10810017_001",
   "lang": "zh",
   "text": "辛卯，虹見。==流星出軒轅入太微，狀如升==。",
   "en": "Day xinmao [4 November 1408]. A rainbow was seen. ==A meteor came out of Xuanyuan [in Leo] and entered Taiwei [in Leo and Virgo]. It was shaped like a sheng measure==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1408-nov4-taejong",
+  "w": 97,
+  "h": 900,
+  "box": [
+   [
+    0.605,
+    0.935,
+    0.379,
+    0.043
+   ],
+   [
+    0.018,
+    0.021,
+    0.408,
+    0.395
+   ]
+  ]
  },
  {
   "year": 1410,
@@ -14133,12 +14625,28 @@
   "work": "Taejong sillok, book 20",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11011028_001",
   "lang": "zh",
   "text": "庚寅，==有星出于斗魁，入于貫索==。",
   "en": "Day gengyin [23 December 1410]. ==There was a star that came out of the bowl of the Dipper and entered Guansuo [Corona Borealis]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1410-dec23-taejong",
+  "w": 99,
+  "h": 900,
+  "box": [
+   [
+    0.593,
+    0.863,
+    0.389,
+    0.12
+   ],
+   [
+    0.017,
+    0.023,
+    0.4,
+    0.283
+   ]
+  ]
  },
  {
   "year": 1410,
@@ -14149,12 +14657,34 @@
   "work": "Taejong sillok, book 19",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11001012_001",
   "lang": "zh",
   "text": "己卯，火在井東，月在火北，隔一尺。==是日夜半，黃州仇畓村，天明方一里，俄而雷起東方。初如蒺藜炮聲，次如鍾聲，後如灘聲，衆星搖動==。",
   "en": "Day jimao [15 February 1410]. Mars was east of Jing [in Gemini], and the Moon was north of Mars, one chi away. ==At midnight of this day, at Gudap village in Hwangju, the sky grew bright for one li around. Soon thunder rose in the east. First it was like the sound of caltrop bombs, then like the sound of a bell, and then like the sound of rapids. All the stars shook==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1410-feb15-taejong",
+  "w": 127,
+  "h": 900,
+  "box": [
+   [
+    0.661,
+    0.955,
+    0.324,
+    0.024
+   ],
+   [
+    0.337,
+    0.019,
+    0.324,
+    0.96
+   ],
+   [
+    0.013,
+    0.019,
+    0.324,
+    0.464
+   ]
+  ]
  },
  {
   "year": 1410,
@@ -14165,12 +14695,22 @@
   "work": "Taejong sillok, book 19",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11001011_001",
   "lang": "zh",
   "text": "戊寅，==流星出柳入箕，狀如升==。",
   "en": "Day wuyin [14 February 1410]. ==A meteor shaped like a sheng measure came out of Liu [in Hydra] and entered Ji [in Sagittarius]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1410-feb14-taejong",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.142,
+    0.489,
+    0.354
+   ]
+  ]
  },
  {
   "year": 1411,
@@ -14181,12 +14721,28 @@
   "work": "Taejong sillok, book 22",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11108021_001",
   "lang": "zh",
   "text": "庚戌，==夜，流星出八轂，入天北際，狀如升==。",
   "en": "Day gengxu [9 September 1411]. ==At night a meteor shaped like a sheng measure came out of Bagu and went down to the northern edge of the sky==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1411-sep9-taejong",
+  "w": 99,
+  "h": 900,
+  "box": [
+   [
+    0.583,
+    0.617,
+    0.4,
+    0.37
+   ],
+   [
+    0.017,
+    0.019,
+    0.389,
+    0.156
+   ]
+  ]
  },
  {
   "year": 1412,
@@ -14197,12 +14753,28 @@
   "work": "Taejong sillok, book 24",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11209030_001",
   "lang": "zh",
   "text": "壬子，==申時，流星自南而東，狀如火塊==。",
   "en": "Day renzi [4 November 1412]. ==In the shen hour [mid-afternoon] a meteor like a lump of fire went from the south to the east==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1412-nov4-taejong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.505,
+    0.537,
+    0.471,
+    0.443
+   ],
+   [
+    0.02,
+    0.012,
+    0.477,
+    0.039
+   ]
+  ]
  },
  {
   "year": 1412,
@@ -14213,12 +14785,22 @@
   "work": "Taejong sillok, book 23",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11206002_001",
   "lang": "zh",
   "text": "乙卯，==流星出五帝座，入小輔，狀如升==。",
   "en": "Day yimao [10 July 1412]. ==A meteor shaped like a sheng measure came out of Wudizuo [in Leo] and entered Xiaofu==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1412-jul10-taejong",
+  "w": 88,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.096,
+    0.505,
+    0.488
+   ]
+  ]
  },
  {
   "year": 1413,
@@ -14229,12 +14811,28 @@
   "work": "Taejong sillok, book 25",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11301005_001",
   "lang": "zh",
   "text": "乙酉，==流星出天市垣，入建星度，形如甁，色靑==。",
   "en": "Day yiyou [5 February 1413]. ==A blue meteor shaped like a jar came out of the Tianshi enclosure and entered the lodge of Jian [in Sagittarius]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1413-feb5-taejong",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.488,
+    0.599,
+    0.494,
+    0.389
+   ],
+   [
+    0.02,
+    0.021,
+    0.462,
+    0.222
+   ]
+  ]
  },
  {
   "year": 1413,
@@ -14245,13 +14843,29 @@
   "work": "Taejong sillok, book 25",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11306022_001",
   "lang": "zh",
   "text": "己巳，==流星出璧南入室中，狀如甁，靑赤色==。",
   "en": "Day jisi [19 July 1413]. ==A meteor came out south of Bi [in Pegasus] and entered the middle of Shi [in Pegasus]. It was shaped like a jar, and its color was blue-red==.",
   "note": "The modern editors correct 璧 to 壁.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1413-jul19-taejong",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.516,
+    0.504,
+    0.459,
+    0.48
+   ],
+   [
+    0.02,
+    0.018,
+    0.489,
+    0.086
+   ]
+  ]
  },
  {
   "year": 1413,
@@ -14262,12 +14876,28 @@
   "work": "Taejong sillok, book 25",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11306029_001",
   "lang": "zh",
   "text": "丙子，==流星出天中入乾方，狀如甁，靑赤色==。",
   "en": "Day bingzi [26 July 1413]. ==A blue-red meteor shaped like a jar came out of the middle of the sky and went into the north-west==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1413-jul26-taejong",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.523,
+    0.911,
+    0.459,
+    0.073
+   ],
+   [
+    0.02,
+    0.018,
+    0.496,
+    0.479
+   ]
+  ]
  },
  {
   "year": 1413,
@@ -14278,12 +14908,22 @@
   "work": "Taejong sillok, book 25",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11304030_001",
   "lang": "zh",
   "text": "戊寅，==流星出壁南入室中，狀如升==。",
   "en": "Day wuyin [29 May 1413]. ==A meteor shaped like a sheng measure came out south of Bi and entered the middle of Shi [both in Pegasus]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1413-may29-taejong",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.103,
+    0.493,
+    0.448
+   ]
+  ]
  },
  {
   "year": 1413,
@@ -14294,12 +14934,22 @@
   "work": "Taejong sillok, book 25",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11306030_001",
   "lang": "zh",
   "text": "丁丑，==流星出壁南入室中，狀如升==。",
   "en": "Day dingchou [27 July 1413]. ==A meteor shaped like a sheng measure came out south of Bi and entered the middle of Shi [both in Pegasus]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1413-jul27-taejong",
+  "w": 84,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.017,
+    0.495,
+    0.423
+   ]
+  ]
  },
  {
   "year": 1413,
@@ -14310,12 +14960,22 @@
   "work": "Taejong sillok, book 25",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11304029_001",
   "lang": "zh",
   "text": "丁丑，==朝，流星出天中，入乾方，狀如甁==。",
   "en": "Day dingchou [28 May 1413]. ==In the morning a meteor shaped like a jar came out of the middle of the sky and went into the north-west==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1413-may28-taejong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.094,
+    0.471,
+    0.491
+   ]
+  ]
  },
  {
   "year": 1413,
@@ -14326,12 +14986,28 @@
   "work": "Taejong sillok, book 26",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11307022_001",
   "lang": "zh",
   "text": "己亥，==初昏，孛星見於北方，旋回流轉，俄而無迹，其大如鉢，靑赤色==。上親見之，問於書雲觀守更者趙好璇，對以不知，命下獄，翼日釋之。",
   "en": "Day jihai [18 August 1413]. ==At nightfall a bushy star was seen in the north. It whirled and rolled, and soon it left no trace. It was as big as a bowl, and its color was blue-red==. The king saw it himself and asked Jo Hoseon, who kept the watch at the Bureau of Astronomy. Jo answered that he did not know, and the king put him in prison and released him the next day.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1413-aug18-taejong",
+  "w": 132,
+  "h": 900,
+  "box": [
+   [
+    0.665,
+    0.829,
+    0.326,
+    0.16
+   ],
+   [
+    0.339,
+    0.019,
+    0.326,
+    0.784
+   ]
+  ]
  },
  {
   "year": 1414,
@@ -14342,12 +15018,28 @@
   "work": "Taejong sillok, book 27",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11402018_001",
   "lang": "zh",
   "text": "壬戌，==流星出鬼南入天社，狀如甁，靑赤色==。",
   "en": "Day renxu [9 March 1414]. ==A blue-red meteor shaped like a jar came out south of Gui [in Cancer] and entered Tianshe [in Vela]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1414-mar9-taejong",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.526,
+    0.952,
+    0.459,
+    0.035
+   ],
+   [
+    0.02,
+    0.019,
+    0.499,
+    0.531
+   ]
+  ]
  },
  {
   "year": 1414,
@@ -14358,12 +15050,28 @@
   "work": "Taejong sillok, book 27",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11405028_001",
   "lang": "zh",
   "text": "庚子，氣爽如秋。是昏，==流星出天中，東流有聲。初如甁，至終差大，靑赤色，火焰四散，明如月光==。至夜半，亦如之。",
   "en": "Day gengzi [15 June 1414]. The air was as fresh as in autumn. This evening ==a meteor came out of the middle of the sky and flowed east with a sound. At first it was like a jar, and at the end it was somewhat larger. It was blue-red, its flames scattered on all sides, and it was as bright as moonlight==. At midnight it was the same again.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1414-jun15-taejong",
+  "w": 141,
+  "h": 900,
+  "box": [
+   [
+    0.395,
+    0.3,
+    0.295,
+    0.685
+   ],
+   [
+    0.012,
+    0.023,
+    0.263,
+    0.395
+   ]
+  ]
  },
  {
   "year": 1414,
@@ -14374,12 +15082,22 @@
   "work": "Taejong sillok, book 27",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11403028_002",
   "lang": "zh",
   "text": "==流星出河鼓南，狀如甁==。",
   "en": "==A meteor shaped like a jar came out south of Hegu [Altair]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1414-apr17-taejong",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.189,
+    0.489,
+    0.348
+   ]
+  ]
  },
  {
   "year": 1414,
@@ -14390,12 +15108,22 @@
   "work": "Taejong sillok, book 28",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11409018_001",
   "lang": "zh",
   "text": "戊子，==流星出大陵入閣道，狀如大升==。",
   "en": "Day wuzi [1 October 1414]. ==A meteor shaped like a large sheng measure came out of Daling [in Perseus] and entered Gedao [in Cassiopeia]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1414-oct1-taejong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.431,
+    0.471,
+    0.476
+   ]
+  ]
  },
  {
   "year": 1414,
@@ -14406,12 +15134,28 @@
   "work": "Taejong sillok, book 28",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11407007_001",
   "lang": "zh",
   "text": "戊寅，日暈日珥。==流星出斗、牛間，入南方天際，狀如升==。",
   "en": "Day wuyin [23 July 1414]. The Sun had a halo and ear rings. ==A meteor came out between Dou and Niu [in Sagittarius and Capricornus] and entered the edge of the sky in the south. It was shaped like a sheng measure==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1414-jul23-taejong",
+  "w": 90,
+  "h": 900,
+  "box": [
+   [
+    0.503,
+    0.538,
+    0.478,
+    0.449
+   ],
+   [
+    0.019,
+    0.024,
+    0.478,
+    0.113
+   ]
+  ]
  },
  {
   "year": 1414,
@@ -14422,12 +15166,28 @@
   "work": "Taejong sillok, book 27",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11406006_001",
   "lang": "zh",
   "text": "丁未，==流星出句陳中，直下北方，狀如小杯==。",
   "en": "Day dingwei [22 June 1414]. ==A meteor shaped like a small cup came out of Gouchen [in Ursa Minor] and went straight down in the north==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1414-jun22-taejong",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.537,
+    0.449,
+    0.442,
+    0.535
+   ],
+   [
+    0.02,
+    0.023,
+    0.511,
+    0.043
+   ]
+  ]
  },
  {
   "year": 1414,
@@ -14438,12 +15198,22 @@
   "work": "Taejong sillok, book 28",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11409008_001",
   "lang": "zh",
   "text": "戊寅，雷電。==流星出奎入胃東，狀如甁==。",
   "en": "Day wuyin [21 September 1414]. There was thunder and lightning. ==A meteor came out of Kui [in Andromeda] and entered the east of Wei [in Aries]. It was shaped like a jar==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1414-sep21-taejong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.505,
+    0.461,
+    0.471,
+    0.392
+   ]
+  ]
  },
  {
   "year": 1414,
@@ -14454,12 +15224,22 @@
   "work": "Taejong sillok, book 27",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11401007_001",
   "lang": "zh",
   "text": "壬午，==流星出自北極，南直下，其狀如杯==。",
   "en": "Day renwu [28 January 1414]. ==A meteor shaped like a cup came out of Beiji [the pole stars] and went straight down to the south==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1414-jan28-taejong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.227,
+    0.471,
+    0.516
+   ]
+  ]
  },
  {
   "year": 1414,
@@ -14470,12 +15250,28 @@
   "work": "Taejong sillok, book 28",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11409024_001",
   "lang": "zh",
   "text": "甲午，驟雨而雷。==流星出河北東，入上台，狀如升，赤色==。",
   "en": "Day jiawu [7 October 1414]. There was a sudden rain with thunder. ==A meteor came out east of Beihe [in Gemini] and entered Shangtai [in Ursa Major]. It was shaped like a sheng measure, and its color was red==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1414-oct7-taejong",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.705,
+    0.476,
+    0.285
+   ],
+   [
+    0.021,
+    0.017,
+    0.473,
+    0.287
+   ]
+  ]
  },
  {
   "year": 1414,
@@ -14486,12 +15282,28 @@
   "work": "Taejong sillok, book 27",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11405011_001",
   "lang": "zh",
   "text": "癸未，==小流星出北斗直下，狀如小梨==。",
   "en": "Day guiwei [29 May 1414]. ==A small meteor shaped like a small pear came out of the Northern Dipper and went straight down==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1414-may29-taejong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.511,
+    0.828,
+    0.471,
+    0.161
+   ],
+   [
+    0.02,
+    0.021,
+    0.484,
+    0.32
+   ]
+  ]
  },
  {
   "year": 1414,
@@ -14502,12 +15314,28 @@
   "work": "Taejong sillok, book 28",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11407011_001",
   "lang": "zh",
   "text": "壬午，==小流星出王良星，入離珠星南，狀如小梨==。",
   "en": "Day renwu [27 July 1414]. ==A small meteor shaped like a small pear came out of Wangliang [in Cassiopeia] and entered south of Lizhu==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1414-jul27-taejong",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.95,
+    0.482,
+    0.036
+   ],
+   [
+    0.021,
+    0.017,
+    0.472,
+    0.614
+   ]
+  ]
  },
  {
   "year": 1414,
@@ -14518,12 +15346,22 @@
   "work": "Taejong sillok, book 28",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11407008_001",
   "lang": "zh",
   "text": "己卯，==小流星出五車北，入井東，狀如金星==。",
   "en": "Day jimao [24 July 1414]. ==A small meteor, like Venus in appearance, came out north of Wuche [Auriga] and entered east of Jing [in Gemini]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1414-jul24-taejong",
+  "w": 90,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.027,
+    0.478,
+    0.56
+   ]
+  ]
  },
  {
   "year": 1415,
@@ -14534,12 +15372,28 @@
   "work": "Taejong sillok, book 30",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11509019_001",
   "lang": "zh",
   "text": "癸丑，==流星出大陵，入閣道，大如升==。",
   "en": "Day guichou [21 October 1415]. ==A meteor as big as a sheng measure came out of Daling [in Perseus] and entered Gedao [in Cassiopeia]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1415-oct21-taejong",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.491,
+    0.778,
+    0.494,
+    0.209
+   ],
+   [
+    0.02,
+    0.017,
+    0.465,
+    0.251
+   ]
+  ]
  },
  {
   "year": 1415,
@@ -14550,12 +15404,28 @@
   "work": "Taejong sillok, book 30",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11509008_001",
   "lang": "zh",
   "text": "壬寅，==流星出奎入胃東，狀如甁==。",
   "en": "Day renyin [10 October 1415]. ==A meteor shaped like a jar came out of Kui [in Andromeda] and entered east of Wei [in Aries]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1415-oct10-taejong",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.519,
+    0.664,
+    0.459,
+    0.32
+   ],
+   [
+    0.02,
+    0.017,
+    0.493,
+    0.08
+   ]
+  ]
  },
  {
   "year": 1415,
@@ -14566,12 +15436,28 @@
   "work": "Taejong sillok, book 29",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11501007_001",
   "lang": "zh",
   "text": "丙午，==流星出北極南，直下而滅，狀如杯==。",
   "en": "Day bingwu [16 February 1415]. ==A meteor shaped like a cup came out south of Beiji [the pole stars] and went straight down and vanished==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1415-feb16-taejong",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.516,
+    0.665,
+    0.459,
+    0.316
+   ],
+   [
+    0.02,
+    0.015,
+    0.489,
+    0.208
+   ]
+  ]
  },
  {
   "year": 1415,
@@ -14582,12 +15468,22 @@
   "work": "Taejong sillok, book 30",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11509025_003",
   "lang": "zh",
   "text": "上王遊幸于交河等處。是夜，風雨、雷電、雨雹，至三更，==流星出北河東，入上台西，狀如升，色赤==。",
   "en": "The retired king went on an outing to Gyoha and other places. That night there were wind, rain, thunder, lightning and hail. In the third watch ==a meteor came out east of Beihe [in Gemini] and entered the west of Shangtai [in Ursa Major]. It was shaped like a sheng measure, and its color was red==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1415-oct27-taejong",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.027,
+    0.481,
+    0.6
+   ]
+  ]
  },
  {
   "year": 1416,
@@ -14598,12 +15494,28 @@
   "work": "Taejong sillok, book 32",
   "short": "Taejong sillok, 1431",
   "how": "Compiled by 1431 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kca_11607003_009",
   "lang": "zh",
   "text": "==流星出貫索入氐，狀如梨==。",
   "en": "==A meteor shaped like a pear came out of Guansuo [Corona Borealis] and entered Di [in Libra]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1416-jul26-taejong",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.516,
+    0.888,
+    0.459,
+    0.083
+   ],
+   [
+    0.02,
+    0.026,
+    0.489,
+    0.319
+   ]
+  ]
  },
  {
   "year": 1419,
@@ -14614,12 +15526,28 @@
   "work": "Sejong sillok, book 4",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_10106019_001",
   "lang": "zh",
   "text": "壬辰，太白晝見。==夜有星出室星，流于東北，大如壺==。",
   "en": "Day renchen [11 July 1419]. Venus was seen by day. ==At night there was a star that came out of the stars of Shi [in Pegasus] and flowed to the north-east. It was as big as a jar==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1419-jul11-sejong",
+  "w": 84,
+  "h": 900,
+  "box": [
+   [
+    0.487,
+    0.867,
+    0.497,
+    0.109
+   ],
+   [
+    0.02,
+    0.007,
+    0.461,
+    0.36
+   ]
+  ]
  },
  {
   "year": 1419,
@@ -14630,12 +15558,22 @@
   "work": "Sejong sillok, book 5",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_10108013_001",
   "lang": "zh",
   "text": "乙酉，==夜，流星出天市垣南門入箕星==。",
   "en": "Day yiyou [2 September 1419]. ==At night a meteor came out of the southern gate of the Tianshi enclosure and entered Ji [Sagittarius]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1419-sep2-sejong",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.165,
+    0.471,
+    0.439
+   ]
+  ]
  },
  {
   "year": 1419,
@@ -14646,12 +15584,22 @@
   "work": "Sejong sillok, book 4",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_10107004_001",
   "lang": "zh",
   "text": "丁未，日暈。==夜，流星出紫微垣南門，入丑方，狀如升==。",
   "en": "Day dingwei [26 July 1419]. The Sun had a halo. ==At night a meteor came out of the south gate of Ziwei [the enclosure around the pole] and entered the direction chou [north-north-east]. It was shaped like a sheng measure==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1419-jul26-sejong",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.021,
+    0.03,
+    0.505,
+    0.522
+   ]
+  ]
  },
  {
   "year": 1420,
@@ -14662,12 +15610,28 @@
   "work": "Sejong sillok, book 7",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_10201004_001",
   "lang": "zh",
   "text": "癸卯，==有異氣狀如銀甁，起自東北，入于西南，有聲如雷==。日者不察，下司曆魏思玉于獄，治其罪。",
   "en": "Day guimao [18 January 1420]. ==There was a strange vapor shaped like a silver bottle. It rose in the north-east and entered the south-west, with a sound like thunder==. The astronomer had not observed it, and Wi Sa-ok of the calendar office was put in prison and punished.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1420-jan18-sejong",
+  "w": 92,
+  "h": 900,
+  "box": [
+   [
+    0.605,
+    0.352,
+    0.379,
+    0.64
+   ],
+   [
+    0.018,
+    0.014,
+    0.4,
+    0.065
+   ]
+  ]
  },
  {
   "year": 1421,
@@ -14678,12 +15642,28 @@
   "work": "Sejong sillok, book 11",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_10303003_001",
   "lang": "zh",
   "text": "乙丑，==流星出軒轅，入東方天際==。",
   "en": "Day yichou [4 April 1421]. ==A meteor came out of Xuanyuan [Leo] and went into the eastern horizon==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1421-apr4-sejong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.523,
+    0.788,
+    0.46,
+    0.202
+   ],
+   [
+    0.02,
+    0.011,
+    0.496,
+    0.185
+   ]
+  ]
  },
  {
   "year": 1422,
@@ -14694,12 +15674,28 @@
   "work": "Sejong sillok, book 18",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_10412001_001",
   "lang": "zh",
   "text": "甲申朔，==流星出奎度入天際==。",
   "en": "Day jiashen [14 December 1422], the first of the month. ==A meteor came out of Kui [Andromeda] and went into the horizon==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1422-dec14-sejong",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.505,
+    0.795,
+    0.477,
+    0.189
+   ],
+   [
+    0.021,
+    0.011,
+    0.477,
+    0.078
+   ]
+  ]
  },
  {
   "year": 1423,
@@ -14710,12 +15706,22 @@
   "work": "Sejong sillok, book 18",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_10412128_001",
   "lang": "zh",
   "text": "辛巳，==流星出軫入張==。",
   "en": "Day xinsi [9 February 1423]. ==A meteor came out of Zhen [Corvus] and entered Zhang [Hydra]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1423-feb9-sejong",
+  "w": 84,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.158,
+    0.49,
+    0.198
+   ]
+  ]
  },
  {
   "year": 1423,
@@ -14726,12 +15732,22 @@
   "work": "Sejong sillok, book 18",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_10412121_001",
   "lang": "zh",
   "text": "甲戌，==流星出參闕入丘，又流星出王良入壁==。",
   "en": "Day jiaxu [2 February 1423]. ==A meteor came out of Shen [in Orion] and entered Que qiu [in Monoceros], and another meteor came out of Wangliang [in Cassiopeia] and entered Bi [in Pegasus and Andromeda]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1423-feb2-sejong",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.234,
+    0.482,
+    0.521
+   ]
+  ]
  },
  {
   "year": 1423,
@@ -14742,12 +15758,22 @@
   "work": "Sejong sillok, book 22",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_10510001_002",
   "lang": "zh",
   "text": "==隕石于黃海道江陰縣，聲如雷==。遣官行解怪祭。",
   "en": "==A stone fell from the sky at Gangeum county in Hwanghae province, with a sound like thunder==. An official was sent to hold a rite against portents.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1423-nov3-sejong",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.345,
+    0.471,
+    0.415
+   ]
+  ]
  },
  {
   "year": 1426,
@@ -14758,12 +15784,22 @@
   "work": "Sejong sillok, book 31",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_10803004_001",
   "lang": "zh",
   "text": "戊戌，==流星出大陵西，入西方，狀如拳，色紅==。",
   "en": "Day wuxu [11 April 1426]. ==A red meteor like a fist came out west of Daling [Perseus] and went into the west==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1426-apr11-sejong",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.315,
+    0.471,
+    0.49
+   ]
+  ]
  },
  {
   "year": 1426,
@@ -14774,12 +15810,28 @@
   "work": "Sejong sillok, book 30",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_10712019_001",
   "lang": "zh",
   "text": "甲申，==流星出中台，入郞位，大如杯，色白==。",
   "en": "Day jiashen [27 January 1426]. ==A white meteor as big as a cup came out of Zhongtai [in Ursa Major] and entered Langwei [in Coma Berenices]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1426-jan27-sejong",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.515,
+    0.844,
+    0.468,
+    0.149
+   ],
+   [
+    0.02,
+    0.022,
+    0.488,
+    0.325
+   ]
+  ]
  },
  {
   "year": 1427,
@@ -14790,12 +15842,28 @@
   "work": "Sejong sillok, book 37",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_10908008_001",
   "lang": "zh",
   "text": "癸亥，==流星出文昌入軒轅，狀如拳==。",
   "en": "Day guihai [29 August 1427]. ==A meteor like a fist came out of Wenchang [in Ursa Major] and entered Xuanyuan [Leo]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1427-aug29-sejong",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.501,
+    0.682,
+    0.477,
+    0.303
+   ],
+   [
+    0.021,
+    0.038,
+    0.474,
+    0.072
+   ]
+  ]
  },
  {
   "year": 1428,
@@ -14806,12 +15874,28 @@
   "work": "Sejong sillok, book 38",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_10912024_001",
   "lang": "zh",
   "text": "丁丑，==流星出大陵直下，大如缶==。",
   "en": "Day dingchou [10 January 1428]. ==A meteor as big as an earthen jar came out of Daling [Perseus] and fell straight down==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1428-jan10-sejong",
+  "w": 96,
+  "h": 900,
+  "box": [
+   [
+    0.601,
+    0.916,
+    0.377,
+    0.071
+   ],
+   [
+    0.017,
+    0.034,
+    0.406,
+    0.292
+   ]
+  ]
  },
  {
   "year": 1428,
@@ -14822,12 +15906,22 @@
   "work": "Sejong sillok, book 42",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_11011013_001",
   "lang": "zh",
   "text": "辛酉，==流星出羽林，入南方天際，狀如拳，赤尾二尺許==。",
   "en": "Day xinyou [19 December 1428]. ==A meteor like a fist with a red tail about 2 chi long came out of Yulin [Aquarius] and went into the southern horizon==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1428-dec19-sejong",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.281,
+    0.471,
+    0.619
+   ]
+  ]
  },
  {
   "year": 1428,
@@ -14838,12 +15932,22 @@
   "work": "Sejong sillok, book 40",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_11004111_001",
   "lang": "zh",
   "text": "壬辰，月暈。==流星出房北，入心東，狀如拳，色白==。",
   "en": "Day renchen [24 May 1428]. The Moon had a halo. ==A meteor came out north of Fang [in Scorpius] and entered the east of Xin [in Scorpius]. It was shaped like a fist, and its color was white==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1428-may24-sejong",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.279,
+    0.471,
+    0.433
+   ]
+  ]
  },
  {
   "year": 1428,
@@ -14854,12 +15958,28 @@
   "work": "Sejong sillok, book 41",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_11009001_001",
   "lang": "zh",
   "text": "庚戌朔，==流星出河鼓東，入天田南，狀如拳，色白，尾長五六尺==。",
   "en": "Day gengxu [9 October 1428], the first of the month. ==A meteor came out east of Hegu [in Aquila] and entered the south of Tiantian. It was shaped like a fist, its color was white, and its tail was 5 or 6 chi long==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1428-oct9-sejong",
+  "w": 78,
+  "h": 900,
+  "box": [
+   [
+    0.502,
+    0.459,
+    0.48,
+    0.524
+   ],
+   [
+    0.021,
+    0.026,
+    0.48,
+    0.212
+   ]
+  ]
  },
  {
   "year": 1428,
@@ -14870,12 +15990,22 @@
   "work": "Sejong sillok, book 39",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_11001011_001",
   "lang": "zh",
   "text": "甲午，==流星出翼南，入東區北，狀如拳，色白==。",
   "en": "Day jiawu [27 January 1428]. ==A white meteor like a fist came out south of Yi [Crater] and entered north of Dongou==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1428-jan27-sejong",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.021,
+    0.057,
+    0.474,
+    0.504
+   ]
+  ]
  },
  {
   "year": 1429,
@@ -14886,12 +16016,28 @@
   "work": "Sejong sillok, book 44",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_11105023_001",
   "lang": "zh",
   "text": "戊辰，日暈。==有星如火，自天中流東方，聲如雷==。",
   "en": "Day wuchen [24 June 1429]. The Sun had a halo. ==There was a star like fire that flowed from the middle of the sky to the east, with a sound like thunder==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1429-jun24-sejong",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.489,
+    0.915,
+    0.486,
+    0.071
+   ],
+   [
+    0.02,
+    0.04,
+    0.462,
+    0.396
+   ]
+  ]
  },
  {
   "year": 1429,
@@ -14902,12 +16048,28 @@
   "work": "Sejong sillok, book 42",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_11011027_001",
   "lang": "zh",
   "text": "乙亥，==流星出北斗南入大角西==。",
   "en": "Day yihai [2 January 1429]. ==A meteor came out south of the Northern Dipper and entered west of Dajiao [Arcturus]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1429-jan2-sejong",
+  "w": 94,
+  "h": 900,
+  "box": [
+   [
+    0.581,
+    0.711,
+    0.397,
+    0.277
+   ],
+   [
+    0.018,
+    0.026,
+    0.377,
+    0.078
+   ]
+  ]
  },
  {
   "year": 1429,
@@ -14918,13 +16080,29 @@
   "work": "Sejong sillok, book 46",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_11110005_001",
   "lang": "zh",
   "text": "戊寅，==流星出室，入西房天際，狀如拳，色赤，尾三尺許==。",
   "en": "Day wuyin [1 November 1429]. ==A red meteor like a fist, with a tail about 3 chi long, came out of Shi [Pegasus] and went into the western horizon==.",
   "note": "The text writes 西房 (western house) for 西方 (the west).",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1429-nov1-sejong",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.509,
+    0.63,
+    0.465,
+    0.35
+   ],
+   [
+    0.02,
+    0.041,
+    0.482,
+    0.262
+   ]
+  ]
  },
  {
   "year": 1429,
@@ -14935,13 +16113,23 @@
   "work": "Sejong sillok, book 43",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_11101005_001",
   "lang": "zh",
   "text": "壬子，==流星出張南，入大廟南，狀如拳，色白==。",
   "en": "Day renzi [8 February 1429]. ==A meteor came out south of Zhang [in Hydra] and entered the south of Tianmiao. It was shaped like a fist, and its color was white==.",
   "note": "The modern editors correct 大廟 to 天廟.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1429-feb8-sejong",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.173,
+    0.471,
+    0.457
+   ]
+  ]
  },
  {
   "year": 1429,
@@ -14952,12 +16140,22 @@
   "work": "Sejong sillok, book 42",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_11012009_001",
   "lang": "zh",
   "text": "丙戌，==流星出北斗入柳北，狀如拳，色白==。",
   "en": "Day bingxu [13 January 1429]. ==A white meteor like a fist came out of the Northern Dipper and entered north of Liu [Hydra]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1429-jan13-sejong",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.021,
+    0.102,
+    0.462,
+    0.446
+   ]
+  ]
  },
  {
   "year": 1429,
@@ -14968,12 +16166,28 @@
   "work": "Sejong sillok, book 45",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_11109025_001",
   "lang": "zh",
   "text": "戊辰，==流星出南斗柄，入西方天際，狀如甁，色白，尾長六尺許==。",
   "en": "Day wuchen [22 October 1429]. ==A white meteor like a bottle, with a tail about 6 chi long, came out of the handle of Nandou [Sagittarius] and went into the western horizon==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1429-oct22-sejong",
+  "w": 78,
+  "h": 900,
+  "box": [
+   [
+    0.535,
+    0.742,
+    0.447,
+    0.246
+   ],
+   [
+    0.021,
+    0.034,
+    0.507,
+    0.484
+   ]
+  ]
  },
  {
   "year": 1430,
@@ -14984,12 +16198,22 @@
   "work": "Sejong sillok, book 48",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_11205008_001",
   "lang": "zh",
   "text": "丁未，==流星出天中下，狀如甁，尾長五尺許==。",
   "en": "Day dingwei [29 May 1430]. ==A meteor like a bottle, with a tail about 5 chi long, came out below the zenith==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1430-may29-sejong",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.021,
+    0.473,
+    0.463,
+    0.472
+   ]
+  ]
  },
  {
   "year": 1433,
@@ -15000,12 +16224,28 @@
   "work": "Sejong sillok, book 61",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_11508006_001",
   "lang": "zh",
   "text": "丙戌，==日出時，流星出乾方，向艮方橫下，狀如大梨，色白，尾長三四尺許==。",
   "en": "Day bingxu [20 August 1433]. ==At sunrise a white meteor as big as a large pear, with a tail 3-4 chi long, came out of the north-west and went down crosswise toward the north-east==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1433-aug20-sejong",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.497,
+    0.356,
+    0.477,
+    0.635
+   ],
+   [
+    0.02,
+    0.008,
+    0.477,
+    0.296
+   ]
+  ]
  },
  {
   "year": 1435,
@@ -15016,12 +16256,34 @@
   "work": "Sejong sillok, book 69",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_11709003_002",
   "lang": "zh",
   "text": "==流星狀如升，尾長三尺，入紫薇垣，度天樞星下，入北斗、危星。又流星狀如斗魁，尾長十尺，出奎星，下南方天際==。",
   "en": "==A meteor shaped like a sheng measure, with a tail 3 chi long, entered Ziwei [the enclosure around the pole], passed below the star Tianshu [Dubhe] and entered the Northern Dipper and the star Wei. Another meteor, shaped like the bowl of the Dipper, with a tail 10 chi long, came out of Kui [in Andromeda] and went down to the edge of the sky in the south==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1435-sep24-sejong",
+  "w": 123,
+  "h": 900,
+  "box": [
+   [
+    0.661,
+    0.512,
+    0.324,
+    0.469
+   ],
+   [
+    0.337,
+    0,
+    0.324,
+    0.981
+   ],
+   [
+    0.014,
+    0,
+    0.324,
+    0.044
+   ]
+  ]
  },
  {
   "year": 1436,
@@ -15032,12 +16294,28 @@
   "work": "Sejong sillok, book 74",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_11807030_001",
   "lang": "zh",
   "text": "癸亥，==初昏，有流星大如盆，尾如一布長，色如電光，出于天中，入于北極而散。俄而有聲如雷，其氣如白雲之散，久乃滅==。",
   "en": "Day guihai [10 September 1436]. ==At nightfall there was a meteor as big as a basin, with a tail as long as a bolt of cloth and a color like lightning. It came out of the middle of the sky, entered Beiji [the pole stars] and scattered. Soon there was a sound like thunder. Its vapor was like white cloud that scatters, and it took a long time to vanish==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1436-sep10-sejong",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.497,
+    0.206,
+    0.476,
+    0.783
+   ],
+   [
+    0.021,
+    0.027,
+    0.476,
+    0.733
+   ]
+  ]
  },
  {
   "year": 1436,
@@ -15048,12 +16326,22 @@
   "work": "Sejong sillok, book 72",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_11806005_002",
   "lang": "zh",
   "text": "==流星出織女，入河鼓==。",
   "en": "==A meteor came out of Zhinü [Vega] and entered Hegu [Aquila]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1436-jun19-sejong",
+  "w": 84,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.242,
+    0.478,
+    0.27
+   ]
+  ]
  },
  {
   "year": 1436,
@@ -15064,13 +16352,23 @@
   "work": "Sejong sillok, book 71",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_11802019_001",
   "lang": "zh",
   "text": "乙卯，==夜，流星入太微西藩，入轅轅==。",
   "en": "Day yimao [6 March 1436]. ==At night a meteor entered the west wall of Taiwei [in Leo and Virgo] and went into Xuanyuan [in Leo]==.",
   "note": "The modern editors correct 轅轅 to 軒轅.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1436-mar6-sejong",
+  "w": 86,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.513,
+    0.49,
+    0.352
+   ]
+  ]
  },
  {
   "year": 1437,
@@ -15081,12 +16379,28 @@
   "work": "Sejong sillok, book 76",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_11901026_001",
   "lang": "zh",
   "text": "丙辰，雷。==流星出東方天際，向南橫入，狀如甁，色靑白，尾長一丈餘==。",
   "en": "Day bingchen [2 March 1437]. There was thunder. ==A meteor came out of the edge of the sky in the east and went crosswise into the south. It was shaped like a bottle, its color was blue-white, and its tail was more than 1 zhang long==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1437-mar2-sejong",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.497,
+    0.802,
+    0.476,
+    0.187
+   ],
+   [
+    0.021,
+    0.027,
+    0.469,
+    0.591
+   ]
+  ]
  },
  {
   "year": 1437,
@@ -15097,12 +16411,28 @@
   "work": "Sejong sillok, book 76",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_11902005_001",
   "lang": "zh",
   "text": "乙丑，==流星出自天中，向東北入，尾長四五尺==。日暈，兩珥。客星始見尾第二三星間，近第三星，隔半尺許，凡十四日。",
   "en": "Day yichou [11 March 1437]. ==A meteor came out of the middle of the sky and went into the north-east. Its tail was 4 or 5 chi long==. The Sun had a halo and two ear rings. A guest star was first seen between the second and the third star of Wei [the tail of Scorpius], near the third star, about half a chi away. It lasted 14 days in all.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1437-mar11-sejong",
+  "w": 121,
+  "h": 900,
+  "box": [
+   [
+    0.66,
+    0.876,
+    0.323,
+    0.112
+   ],
+   [
+    0.337,
+    0.023,
+    0.323,
+    0.416
+   ]
+  ]
  },
  {
   "year": 1438,
@@ -15113,12 +16443,28 @@
   "work": "Sejong sillok, book 83",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_12011022_001",
   "lang": "zh",
   "text": "壬寅，==流星出自天中向北，大如壺，有白氣==。",
   "en": "Day renyin [8 December 1438]. ==A meteor as big as a jar came out of the zenith and went north, leaving a white vapor==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1438-dec8-sejong",
+  "w": 78,
+  "h": 900,
+  "box": [
+   [
+    0.501,
+    0.51,
+    0.475,
+    0.472
+   ],
+   [
+    0.022,
+    0.004,
+    0.472,
+    0.043
+   ]
+  ]
  },
  {
   "year": 1438,
@@ -15129,13 +16475,23 @@
   "work": "Sejong sillok, book 82",
   "short": "Sejong sillok, 1454",
   "how": "Compiled by 1454 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kda_12009010_001",
   "lang": "zh",
   "text": "辛未，==夜，流星出畢、昻間，入天苑，色赤，狀如拳，尾長五六尺許==。",
   "en": "Day xinmao [28 September 1438]. ==At night a meteor came out between Bi and Mao [the Hyades and the Pleiades] and entered Tianyuan [in Eridanus]. Its color was red, it was shaped like a fist, and its tail was about 5 or 6 chi long==.",
   "note": "The modern editors correct 辛未 to 辛卯 and 昻 to 昴.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1438-sep28-sejong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.188,
+    0.471,
+    0.748
+   ]
+  ]
  },
  {
   "year": 1454,
@@ -15146,12 +16502,28 @@
   "work": "Danjong sillok, book 11",
   "short": "Danjong sillok, 1469",
   "how": "Compiled by 1469 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kfa_10204029_001",
   "lang": "zh",
   "text": "庚戌，==夜，流星出紫微入艮方，狀如梨，尾長一尺許，色紅==。",
   "en": "Day gengxu [26 May 1454]. ==At night a red meteor shaped like a pear, with a tail about 1 chi long, came out of Ziwei [the enclosure around the pole] and went into the north-east==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1454-may26-danjong",
+  "w": 84,
+  "h": 900,
+  "box": [
+   [
+    0.502,
+    0.414,
+    0.478,
+    0.566
+   ],
+   [
+    0.02,
+    0.012,
+    0.475,
+    0.203
+   ]
+  ]
  },
  {
   "year": 1456,
@@ -15162,12 +16534,28 @@
   "work": "Sejo sillok, book 4",
   "short": "Sejo sillok, 1471",
   "how": "Compiled by 1471 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kga_10205010_001",
   "lang": "zh",
   "text": "戊寅，彗星見，==有星流于南方，狀如拳尾，長一丈==。書雲觀啓：「《開元占》甘氏曰，『流星晝行，大旱。』」",
   "en": "Day wuyin [12 June 1456]. The broom star [Halley's comet] was seen. ==There was a star that flowed in the south. It was shaped like a fist, and its tail was 1 zhang long==. The Bureau of Astronomy reported: \"In the Kaiyuan zhanjing, Gan's book says: 'When a meteor goes by day, there is a great drought.'\"",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1456-jun12-sejo",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.71,
+    0.479,
+    0.286
+   ],
+   [
+    0.02,
+    0.003,
+    0.479,
+    0.243
+   ]
+  ]
  },
  {
   "year": 1457,
@@ -15178,12 +16566,22 @@
   "work": "Sejo sillok, book 7",
   "short": "Sejo sillok, 1471",
   "how": "Compiled by 1471 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kga_10304028_001",
   "lang": "zh",
   "text": "辛酉，==流星見坤方，色靑，狀如小甁==。",
   "en": "Day xinyou [21 May 1457]. ==A blue meteor shaped like a small bottle was seen in the south-west==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1457-may21-sejo",
+  "w": 86,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.428,
+    0.497,
+    0.444
+   ]
+  ]
  },
  {
   "year": 1457,
@@ -15194,12 +16592,28 @@
   "work": "Sejo sillok, book 7",
   "short": "Sejo sillok, 1471",
   "how": "Compiled by 1471 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kga_10303021_001",
   "lang": "zh",
   "text": "甲申，==夜流星出紫薇垣大帝座，大如甁，光芒耀地，有聲==。",
   "en": "Day jiashen [14 April 1457]. ==At night a meteor as big as a bottle came out of the Emperor's Seat [Dadi zuo] in Ziwei [the enclosure around the pole]; its light lit up the ground and it made a sound==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1457-apr14-sejo",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.494,
+    0.521,
+    0.484,
+    0.478
+   ],
+   [
+    0.02,
+    0.014,
+    0.467,
+    0.302
+   ]
+  ]
  },
  {
   "year": 1457,
@@ -15210,12 +16624,22 @@
   "work": "Sejo sillok, book 7",
   "short": "Sejo sillok, 1471",
   "how": "Compiled by 1471 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kga_10304008_001",
   "lang": "zh",
   "text": "辛丑，==夜流星出織女，色赤、狀如小甁==。",
   "en": "Day xinchou [1 May 1457]. ==At night a red meteor shaped like a small bottle came out of Zhinü [Vega]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1457-may1-sejo",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.229,
+    0.471,
+    0.467
+   ]
+  ]
  },
  {
   "year": 1471,
@@ -15226,12 +16650,22 @@
   "work": "Seongjong sillok, book 12",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_10210030_001",
   "lang": "zh",
   "text": "戊戌，==夜有流星，狀如鉢==。",
   "en": "Day wuxu [11 December 1471]. ==At night there was a meteor shaped like a bowl==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1471-dec11-seongjong",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.327,
+    0.498,
+    0.276
+   ]
+  ]
  },
  {
   "year": 1471,
@@ -15242,12 +16676,28 @@
   "work": "Seongjong sillok, book 11",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_10208007_001",
   "lang": "zh",
   "text": "丁未，西方==流星出南斗天弁星，入虛星度，狀如鉢，色赤而白，尾長一丈許==。",
   "en": "Day dingwei [22 August 1471]. In the west ==a meteor came out of the star Tianbian in Nandou [in Sagittarius] and entered the degrees of Xu [in Aquarius]. It was shaped like a bowl, its color was red and white, and its tail was about 1 zhang long==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1471-aug22-seongjong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.503,
+    0.264,
+    0.482,
+    0.717
+   ],
+   [
+    0.02,
+    0.012,
+    0.482,
+    0.253
+   ]
+  ]
  },
  {
   "year": 1472,
@@ -15258,12 +16708,28 @@
   "work": "Seongjong sillok, book 18",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_10305009_001",
   "lang": "zh",
   "text": "乙巳，==夜，有流星出天中，入巽方。大如鉢，尾長二、三尺許==。",
   "en": "Day yisi [15 June 1472]. ==At night a meteor as big as a bowl, with a tail 2-3 chi long, came out of the zenith and went into the south-east==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1472-jun15-seongjong",
+  "w": 88,
+  "h": 900,
+  "box": [
+   [
+    0.502,
+    0.71,
+    0.479,
+    0.278
+   ],
+   [
+    0.019,
+    0.005,
+    0.476,
+    0.47
+   ]
+  ]
  },
  {
   "year": 1474,
@@ -15274,12 +16740,22 @@
   "work": "Seongjong sillok, book 38",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_10501019_001",
   "lang": "zh",
   "text": "乙巳，==流星，出紫微，沒于斗柄==。",
   "en": "Day yisi [5 February 1474]. ==A meteor came out of Ziwei [the enclosure around the pole] and vanished at the handle of the Northern Dipper==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1474-feb5-seongjong",
+  "w": 84,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.181,
+    0.482,
+    0.36
+   ]
+  ]
  },
  {
   "year": 1474,
@@ -15290,12 +16766,28 @@
   "work": "Seongjong sillok, book 49",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_10511011_001",
   "lang": "zh",
   "text": "壬戌，==流星出昴入東方，狀如甁，色赤，尾長七八尺==。",
   "en": "Day renxu [19 December 1474]. ==A red meteor shaped like a bottle, with a tail 7-8 chi long, came out of Mao [the Pleiades] and went into the east==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1474-dec19-seongjong",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.503,
+    0.505,
+    0.476,
+    0.48
+   ],
+   [
+    0.02,
+    0.02,
+    0.476,
+    0.21
+   ]
+  ]
  },
  {
   "year": 1475,
@@ -15306,12 +16798,28 @@
   "work": "Seongjong sillok, book 49",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_10511027_001",
   "lang": "zh",
   "text": "戊寅，==流星出鬼星分度，入巽方，尾長一丈，狀如甁，色赤==。俄而雷動北方。",
   "en": "Day wuyin [4 January 1475]. ==A meteor came out of the degrees of Gui [in Cancer] and entered the south-east. Its tail was 1 zhang long, it was shaped like a bottle, and its color was red==. Soon thunder rolled in the north.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1475-jan4-seongjong",
+  "w": 102,
+  "h": 900,
+  "box": [
+   [
+    0.575,
+    0.639,
+    0.405,
+    0.348
+   ],
+   [
+    0.017,
+    0.025,
+    0.391,
+    0.407
+   ]
+  ]
  },
  {
   "year": 1477,
@@ -15322,12 +16830,22 @@
   "work": "Seongjong sillok, book 77",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_10802123_001",
   "lang": "zh",
   "text": "辛酉，==有星出角入艮，狀如甁==。",
   "en": "Day xinyou [6 April 1477]. ==There was a star that came out of Jiao [in Virgo] and entered the north-east. It was shaped like a bottle==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1477-apr6-seongjong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.3,
+    0.471,
+    0.345
+   ]
+  ]
  },
  {
   "year": 1481,
@@ -15338,12 +16856,22 @@
   "work": "Seongjong sillok, book 131",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_11207008_001",
   "lang": "zh",
   "text": "辛巳，==夜四更，流星出天津星，入織女星，尾長一丈許==。",
   "en": "Day xinsi [3 August 1481]. ==In the fourth watch of the night a meteor came out of the star Tianjin [in Cygnus] and entered the star Zhinü [Vega]. Its tail was about 1 zhang long==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1481-aug3-seongjong",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.018,
+    0.228,
+    0.536,
+    0.75
+   ]
+  ]
  },
  {
   "year": 1481,
@@ -15354,12 +16882,22 @@
   "work": "Seongjong sillok, book 129",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_11205006_001",
   "lang": "zh",
   "text": "庚辰，==有流星出斗，入東方，狀如甁，長三尺許==。",
   "en": "Day gengchen [3 June 1481]. ==A meteor shaped like a bottle, about 3 chi long, came out of the Dipper and went into the east==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1481-jun3-seongjong",
+  "w": 86,
+  "h": 900,
+  "box": [
+   [
+    0.017,
+    0.007,
+    0.456,
+    0.601
+   ]
+  ]
  },
  {
   "year": 1482,
@@ -15370,12 +16908,22 @@
   "work": "Seongjong sillok, book 144",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_11308006_002",
   "lang": "zh",
   "text": "==夜，流星出房星，入亢星，狀如拳，尾長半尺許==。",
   "en": "==At night a meteor like a fist, with a tail about half a chi long, came out of Fang [Scorpius] and entered Kang [Virgo]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1482-aug19-seongjong",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.021,
+    0.03,
+    0.466,
+    0.658
+   ]
+  ]
  },
  {
   "year": 1483,
@@ -15386,12 +16934,28 @@
   "work": "Seongjong sillok, book 155",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_11406022_001",
   "lang": "zh",
   "text": "癸未，==流星出天津星，入婁星==。",
   "en": "Day guiwei [26 July 1483]. ==A meteor came out of Tianjin [Cygnus] and entered Lou [Aries]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1483-jul26-seongjong",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.519,
+    0.687,
+    0.459,
+    0.283
+   ],
+   [
+    0.02,
+    0.017,
+    0.493,
+    0.085
+   ]
+  ]
  },
  {
   "year": 1483,
@@ -15402,12 +16966,28 @@
   "work": "Seongjong sillok, book 155",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_11406023_001",
   "lang": "zh",
   "text": "甲申，==流星出天市垣，入氐星度==。",
   "en": "Day jiashen [27 July 1483]. ==A meteor came out of the Tianshi enclosure and entered the degrees of Di [Libra]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1483-jul27-seongjong",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.53,
+    0.612,
+    0.449,
+    0.354
+   ],
+   [
+    0.02,
+    0.013,
+    0.504,
+    0.047
+   ]
+  ]
  },
  {
   "year": 1485,
@@ -15418,14 +16998,30 @@
   "work": "Seongjong sillok, book 175",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_11602028_001",
   "lang": "zh",
   "text": "上曰：「卿之在京時，有變乎？」對曰：「==十二月二十五日夜，有聲如雷，疑其地震，乃星隕也。雖不至如震雷，然其聲甚大==。」",
   "en": "The king said: \"While you were in the capital [Beijing], was there any portent?\" Yi Geukdon answered: \"==On the night of the 25th day of the 12th month there was a sound like thunder. We suspected that it was an earthquake, but it was a star that fell. It was not as loud as a clap of thunder, but its sound was very great==\"",
   "note": "The modern editors correct 日 to 白.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit.",
-  "at": "China"
+  "at": "China",
+  "image": "meteor-1485-jan11-seongjong",
+  "w": 131,
+  "h": 900,
+  "box": [
+   [
+    0.336,
+    0.353,
+    0.323,
+    0.636
+   ],
+   [
+    0.013,
+    0.011,
+    0.323,
+    0.611
+   ]
+  ]
  },
  {
   "year": 1485,
@@ -15436,13 +17032,23 @@
   "work": "Seongjong sillok, book 175",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_11602018_003",
   "lang": "zh",
   "text": "勑諭在廷文、武群臣曰：『玆者上天垂戒，災異迭見，==去歲暮及今正朝，星變有聲如雷==。朕甚驚懼。",
   "en": "[The emperor's edict] told the officials at court: \"Heaven above sends down warnings, and portents appear again and again. ==At the end of last year and now at New Year there were changes in the stars, with a sound like thunder==. We are greatly alarmed.\"",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit.",
-  "at": "China"
+  "at": "China",
+  "image": "meteor-1485-jan11-seongjong2",
+  "w": 128,
+  "h": 900,
+  "box": [
+   [
+    0.337,
+    0.309,
+    0.324,
+    0.519
+   ]
+  ]
  },
  {
   "year": 1485,
@@ -15453,13 +17059,29 @@
   "work": "Seongjong sillok, book 175",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_11602018_003",
   "lang": "zh",
   "text": "正朝使先來通事啓聞見事目。其略曰：「==正月初一日，有星隕于西方，白氣如布練而下，俄而有聲如大雷==。是夕，六部尙書及諸大臣，皆詣闕。",
   "en": "The interpreter who came ahead of the New Year envoys reported what they had heard and seen. In brief: \"==On the first day of the first month a star fell in the west. A white vapor came down like a band of cloth, and soon there was a sound like great thunder==. That evening the ministers of the six boards and the high officials all went to the palace.\"",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit.",
-  "at": "China"
+  "at": "China",
+  "image": "meteor-1485-jan17-seongjong",
+  "w": 169,
+  "h": 900,
+  "box": [
+   [
+    0.501,
+    0.606,
+    0.245,
+    0.386
+   ],
+   [
+    0.256,
+    0.017,
+    0.245,
+    0.622
+   ]
+  ]
  },
  {
   "year": 1485,
@@ -15470,14 +17092,36 @@
   "work": "Seongjong sillok, book 175",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_11602028_001",
   "lang": "zh",
-  "text": "==正月初一日晡時，有星隕于西方，日氣如練而下，茫無畔涯，其氣或有還騰之者，未至地四、五尺，有聲如霆==。是夕聞六部尙書、諸大臣，奔走詣闕，臣問曰：『何以如此』，人皆曰：『災異至此，朝夕必有大事』，喜爲妖言，略不隱諱。",
+  "text": "==正月初一日晡時，有星隕于西方，白氣如練而下，茫無畔涯，其氣或有還騰之者，未至地四、五尺，有聲如霆==。是夕聞六部尙書、諸大臣，奔走詣闕，臣問曰：『何以如此』，人皆曰：『災異至此，朝夕必有大事』，喜爲妖言，略不隱諱。",
   "en": "[Yi Geukdon answered:] \"==On the first day of the first month, in the late afternoon, a star fell in the west. A white vapor like a band of silk came down, vast and without limit, and part of the vapor rose again. Before it reached the ground, at 4 or 5 chi, there was a sound like a thunderclap==. That evening we heard that the ministers of the six boards and the high officials were hurrying to the palace. I asked why, and everyone said: 'With such a portent there must soon be some great event.' They liked to speak of omens and hid nothing.\"",
   "note": "The modern editors correct 日 to 白.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit.",
-  "at": "China"
+  "at": "China",
+  "image": "meteor-1485-jan17-seongjong2",
+  "w": 230,
+  "h": 900,
+  "box": [
+   [
+    0.808,
+    0.628,
+    0.184,
+    0.363
+   ],
+   [
+    0.624,
+    0.011,
+    0.184,
+    0.98
+   ],
+   [
+    0.439,
+    0.011,
+    0.184,
+    0.319
+   ]
+  ]
  },
  {
   "year": 1487,
@@ -15488,13 +17132,29 @@
   "work": "Seongjong sillok, book 198",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_11712023_001",
   "lang": "zh",
   "text": "甲午，==流星出紫薇入華蓋，狀如甁，尾長四五尺許==。",
   "en": "Day jiawu [17 January 1487]. ==A meteor came out of Ziwei [the enclosure around the pole] and entered Huagai [in Cassiopeia]. It was shaped like a bottle, and its tail was about 4 or 5 chi long==.",
   "note": "The modern editors correct 薇 to 微.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1487-jan17-seongjong",
+  "w": 86,
+  "h": 900,
+  "box": [
+   [
+    0.53,
+    0.882,
+    0.454,
+    0.117
+   ],
+   [
+    0.02,
+    0.008,
+    0.504,
+    0.567
+   ]
+  ]
  },
  {
   "year": 1488,
@@ -15505,12 +17165,28 @@
   "work": "Seongjong sillok, book 215",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_11904019_001",
   "lang": "zh",
   "text": "壬子，==流星出箕星入女星。狀如甁，長二十餘尺==。",
   "en": "Day renzi [29 May 1488]. ==A meteor like a bottle, over 20 chi long, came out of Ji [Sagittarius] and entered Nü [Aquarius]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1488-may29-seongjong",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.537,
+    0.471,
+    0.449,
+    0.498
+   ],
+   [
+    0.02,
+    0.004,
+    0.511,
+    0.175
+   ]
+  ]
  },
  {
   "year": 1488,
@@ -15521,12 +17197,22 @@
   "work": "Seongjong sillok, book 215",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_11904014_001",
   "lang": "zh",
   "text": "丁未，==流星出角星入天際，狀如鉢，長七八尺許==。",
   "en": "Day dingwei [24 May 1488]. ==A meteor like a bowl, 7-8 chi long, came out of Jiao [Virgo] and went into the horizon==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1488-may24-seongjong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.505,
+    0.22,
+    0.471,
+    0.675
+   ]
+  ]
  },
  {
   "year": 1488,
@@ -15537,12 +17223,22 @@
   "work": "Seongjong sillok, book 217",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_11906017_001",
   "lang": "zh",
   "text": "己酉，==流星出女星入斗，長五尺許==。",
   "en": "Day jiyou [25 July 1488]. ==A meteor about 5 chi long came out of Nü [Aquarius] and entered Dou [Sagittarius]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1488-jul25-seongjong",
+  "w": 84,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.142,
+    0.482,
+    0.44
+   ]
+  ]
  },
  {
   "year": 1488,
@@ -15553,12 +17249,28 @@
   "work": "Seongjong sillok, book 214",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_11903024_001",
   "lang": "zh",
   "text": "戊子，==流星出軫星，入庫樓星，狀如鉢，尾長十尺許==。",
   "en": "Day wuzi [5 May 1488]. ==A meteor like a bowl, with a tail about 10 chi long, came out of Zhen [Corvus] and entered Kulou [Centaurus]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1488-may5-seongjong",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.488,
+    0.528,
+    0.498,
+    0.437
+   ],
+   [
+    0.02,
+    0.006,
+    0.462,
+    0.248
+   ]
+  ]
  },
  {
   "year": 1489,
@@ -15569,12 +17281,28 @@
   "work": "Seongjong sillok, book 232",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12009020_001",
   "lang": "zh",
   "text": "乙亥，==流星入天際。狀如甁，尾長三丈許==。",
   "en": "Day yihai [14 October 1489]. ==A meteor entered the edge of the sky. It was shaped like a bottle, and its tail was about 3 zhang long==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1489-oct14-seongjong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.511,
+    0.814,
+    0.471,
+    0.162
+   ],
+   [
+    0.02,
+    0,
+    0.484,
+    0.386
+   ]
+  ]
  },
  {
   "year": 1489,
@@ -15585,12 +17313,28 @@
   "work": "Seongjong sillok, book 232",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12009020_005",
   "lang": "zh",
   "text": "日沒時，==西方有白氣直下。長三十尺許，大如臂，狀如蛇。袞袞然若有生氣，良久乃銷==。",
   "en": "At sunset ==there was a white vapor in the west that came straight down. It was about 30 chi long, as thick as an arm and shaped like a snake. It writhed as if it were alive, and it took a long time to fade==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1489-oct14-seongjong2",
+  "w": 89,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.535,
+    0.48,
+    0.442
+   ],
+   [
+    0.019,
+    0,
+    0.48,
+    0.728
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15601,12 +17345,28 @@
   "work": "Seongjong sillok, book 260",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12212001_001",
   "lang": "zh",
   "text": "朔癸卯，==申時，流星出坤方入東方，狀如甁，尾長四、五尺許，有聲如雷==。",
   "en": "The first of the month, day guimao [31 December 1491]. ==In the hour shen [3 to 5 in the afternoon] a meteor came out of the south-west and entered the east. It was shaped like a bottle, its tail was about 4 or 5 chi long, and it had a sound like thunder==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-dec31-seongjong",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.289,
+    0.479,
+    0.686
+   ],
+   [
+    0.02,
+    0.003,
+    0.479,
+    0.217
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15617,12 +17377,40 @@
   "work": "Seongjong sillok, book 248",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12112007_001",
   "lang": "zh",
   "text": "甲寅，金應箕等書啓曰：去夜，彗星移在室星度內，雲雨星東第一星南三四尺許。觀象監書啓曰：==二更，流星出參星左肩，入天側星下，狀如拳，尾長三四尺許。四更三點，流星出攝提星，入天紀星東，狀如大梨，尾長二三尺許。四點，流星出貫索星，入闓陽星北，狀如拳，尾長三四尺許。五更，流星出貫索星，入天市東垣，狀如拳，尾長二三尺許==。傳于觀象監曰：「其曰大如梨者，其狀幾許？」觀象監回啓曰：「臣等直以斟酌啓之也。」",
   "en": "Day jiayin [16 January 1491]. Kim Eunggi and others reported that last night the broom star [comet] moved to about 3 or 4 chi south of the first star in the east of Yunyu, in the degrees of Shi [in Pegasus]. The Bureau of Astronomy reported: \"==In the second watch a meteor came out of the left shoulder of Shen [Orion] and entered below the star Tiance [in Lepus]. It was shaped like a fist, and its tail was about 3 or 4 chi long. At the third point of the fourth watch a meteor came out of the star Sheti [in Boötes] and entered the east of the star Tianji. It was shaped like a large pear, and its tail was about 2 or 3 chi long. At the fourth point a meteor came out of the star Guansuo [Corona Borealis] and entered the north of the star Kaiyang [Mizar]. It was shaped like a fist, and its tail was about 3 or 4 chi long. In the fifth watch a meteor came out of the star Guansuo and entered the east wall of Tianshi. It was shaped like a fist, and its tail was about 2 or 3 chi long==.\" The Bureau was asked: \"You say as large as a large pear. How large is that?\" It replied: \"We only reported our estimate.\"",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-jan15-seongjong",
+  "w": 337,
+  "h": 900,
+  "box": [
+   [
+    0.624,
+    0.148,
+    0.124,
+    0.832
+   ],
+   [
+    0.501,
+    0.01,
+    0.124,
+    0.97
+   ],
+   [
+    0.377,
+    0.01,
+    0.124,
+    0.97
+   ],
+   [
+    0.253,
+    0.01,
+    0.124,
+    0.966
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15633,12 +17421,28 @@
   "work": "Seongjong sillok, book 252",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12204010_001",
   "lang": "zh",
   "text": "乙卯，==夜一更，流星出亢星度大角星上，入太微東垣北第一星上，狀如拳，尾長四五尺許==。",
   "en": "Day yimao [17 May 1491]. ==In the first watch of the night a meteor came out above the star Dajiao [Arcturus] in the degrees of Kang and entered above the first star in the north of the east wall of Taiwei. It was shaped like a fist, and its tail was about 4 or 5 chi long==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-may17-seongjong",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.503,
+    0.216,
+    0.483,
+    0.764
+   ],
+   [
+    0.02,
+    0.002,
+    0.483,
+    0.523
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15649,12 +17453,28 @@
   "work": "Seongjong sillok, book 248",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12112001_003",
   "lang": "zh",
   "text": "金應箕、趙之瑞書啓曰：去夜彗星移入危十四度，去極七十九度。觀象監書啓曰：==五更流星出角星度，入尾星度，狀如拳，長三四尺許==。",
   "en": "Kim Eunggi and Jo Jiseo reported that last night the broom star [comet] moved into 14 degrees of Wei [in Aquarius], 79 degrees from the pole. The Bureau of Astronomy reported: \"==In the fifth watch a meteor came out of the degrees of Jiao [in Virgo] and entered the degrees of Wei [in Scorpius]. It was shaped like a fist and about 3 or 4 chi long==\"",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-jan10-seongjong",
+  "w": 129,
+  "h": 900,
+  "box": [
+   [
+    0.339,
+    0.586,
+    0.325,
+    0.394
+   ],
+   [
+    0.013,
+    0.015,
+    0.325,
+    0.408
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15665,12 +17485,28 @@
   "work": "Seongjong sillok, book 247",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12111025_001",
   "lang": "zh",
   "text": "癸卯，太白晝見。「金應箕、趙之瑞書啓曰：去夜微光星，移入危星度，==又有流星，狀如小甁，尾長二三尺許，出自參星度，入于柳星度而滅==。",
   "en": "Day guimao [5 January 1491]. Venus was seen by day. Kim Eunggi and Jo Jiseo reported: \"Last night the star of faint light moved into the degrees of Wei [in Aquarius]. ==There was also a meteor, shaped like a small bottle, with a tail about 2 or 3 chi long. It came out of the degrees of Shen [in Orion], entered the degrees of Liu [in Hydra] and vanished==\"",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-jan4-seongjong",
+  "w": 127,
+  "h": 900,
+  "box": [
+   [
+    0.339,
+    0.37,
+    0.325,
+    0.613
+   ],
+   [
+    0.013,
+    0.01,
+    0.325,
+    0.431
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15681,12 +17517,28 @@
   "work": "Seongjong sillok, book 248",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12112012_001",
   "lang": "zh",
   "text": "己未，金應箕等書啓曰：去夜彗星，移在天倉西第一星上。觀象監書啓曰：「夜一更，彗星移在天倉西第一星上，==流星出天船星，入壘壁星上，狀如大梨，長二三尺==。",
   "en": "Day jiwei [21 January 1491]. Kim Eunggi and others reported that last night the broom star [comet] moved above the first star in the west of Tiancang [in Cetus]. The Bureau of Astronomy reported: \"In the first watch of the night the broom star moved above the first star in the west of Tiancang. ==A meteor came out of the star Tianchuan [in Perseus] and entered above the star Leibi. It was shaped like a large pear and was 2 or 3 chi long==\"",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-jan20-seongjong",
+  "w": 149,
+  "h": 900,
+  "box": [
+   [
+    0.414,
+    0.817,
+    0.287,
+    0.167
+   ],
+   [
+    0.011,
+    0.011,
+    0.284,
+    0.606
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15697,12 +17549,28 @@
   "work": "Seongjong sillok, book 248",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12112011_001",
   "lang": "zh",
   "text": "戊午，金應箕等書啓曰：去夜彗星，移在壘壁星、天溷星間。觀象監書啓曰：夜一更，彗星移在壘壁星、天溷星間，==流星出天船星，入室星上，狀如拳，長三四尺許==。",
   "en": "Day wuwu [20 January 1491]. Kim Eunggi and others reported that last night the broom star [comet] moved to between the stars Leibi and Tianhun. The Bureau of Astronomy reported: \"In the first watch of the night the broom star moved to between the stars Leibi and Tianhun. ==A meteor came out of the star Tianchuan [in Perseus] and entered above the star Shi [in Pegasus]. It was shaped like a fist and about 3 or 4 chi long==\"",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-jan19-seongjong",
+  "w": 172,
+  "h": 900,
+  "box": [
+   [
+    0.255,
+    0.299,
+    0.245,
+    0.682
+   ],
+   [
+    0.01,
+    0.018,
+    0.245,
+    0.038
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15713,12 +17581,28 @@
   "work": "Seongjong sillok, book 248",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12112025_001",
   "lang": "zh",
   "text": "壬申，觀象監啓曰：「昨日太白，自午時至申時見巳、午、未地，是夜一更，彗星移在天倉東第一星東，==流星出天床星西，入于相星下，狀如大梨，長二三尺許==。",
   "en": "Day renshen [3 February 1491]. The Bureau of Astronomy reported: \"Yesterday Venus was seen from the hour wu to the hour shen, from the south-south-east to the south-south-west. In the first watch of this night the broom star [comet] moved to the east of the first star in the east of Tiancang [in Cetus]. ==A meteor came out west of the star Tianchuang [in Draco] and entered below the star Xiang [in Ursa Major]. It was shaped like a large pear and about 2 or 3 chi long==\"",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-feb2-seongjong",
+  "w": 129,
+  "h": 900,
+  "box": [
+   [
+    0.339,
+    0.637,
+    0.326,
+    0.341
+   ],
+   [
+    0.013,
+    0.006,
+    0.326,
+    0.517
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15729,12 +17613,22 @@
   "work": "Seongjong sillok, book 248",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12112026_001",
   "lang": "zh",
   "text": "癸酉，金應箕等書啓曰：去夜初更，彗星移在天倉東第一星。東觀象監書啓曰：去夜一更，彗星移在天倉東第一星東，==流星出天床星西，入于相星下，狀如大梨，長二三尺許==。",
   "en": "Day guiyou [4 February 1491]. Kim Eunggi and others reported that in the first watch of last night the broom star [comet] moved to the first star in the east of Tiancang [in Cetus]. The Bureau of Astronomy reported: \"In the first watch of last night the broom star moved to the east of the first star in the east of Tiancang. ==A meteor came out west of the star Tianchuang [in Draco] and entered below the star Xiang [in Ursa Major]. It was shaped like a large pear and about 2 or 3 chi long==\"",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-feb2-seongjong2",
+  "w": 131,
+  "h": 900,
+  "box": [
+   [
+    0.013,
+    0.007,
+    0.324,
+    0.851
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15745,12 +17639,22 @@
   "work": "Seongjong sillok, book 256",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12208001_001",
   "lang": "zh",
   "text": "朔乙巳，==初更，流星出天津星入奎星，狀如拳，尾長三、四尺許==。",
   "en": "The first of the month, day yisi [4 September 1491]. ==In the first watch a meteor came out of the star Tianjin [in Cygnus] and entered the star Kui [in Andromeda]. It was shaped like a fist, and its tail was about 3 or 4 chi long==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-sep4-seongjong",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.212,
+    0.493,
+    0.716
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15761,12 +17665,28 @@
   "work": "Seongjong sillok, book 250",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12202007_001",
   "lang": "zh",
   "text": "癸丑，太白晝見。一更，火星見張星二度半，去極七十四度。==四更，流星出天市東垣第二星，入于尾星，狀如拳，尾長三四尺許==。",
   "en": "Day guichou [16 March 1491]. Venus was seen by day. In the first watch Mars was seen in two and a half degrees of Zhang, 74 degrees from the pole. ==In the fourth watch a meteor came out of the second star of the east wall of Tianshi and entered the star Wei [in Scorpius]. It was shaped like a fist, and its tail was about 3 or 4 chi long==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-mar16-seongjong",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.403,
+    0.247,
+    0.293,
+    0.73
+   ],
+   [
+    0.011,
+    0,
+    0.279,
+    0.28
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15777,12 +17697,22 @@
   "work": "Seongjong sillok, book 249",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12201008_001",
   "lang": "zh",
   "text": "乙酉，太白晝見。==流星出天園星，入天倉星西，狀如拳，長二三尺許==。",
   "en": "Day yiyou [16 February 1491]. Venus was seen by day. ==A meteor came out of the star Tianyuan [in Eridanus] and entered the west of the star Tiancang [in Cetus]. It was shaped like a fist and about 2 or 3 chi long==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-feb16-seongjong",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.189,
+    0.48,
+    0.785
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15793,12 +17723,28 @@
   "work": "Seongjong sillok, book 248",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12112006_001",
   "lang": "zh",
   "text": "癸丑，金應箕等書啓曰：去夜彗星，移在室星度內，雲雨星東第一星下。觀象監書啓曰：==流星出天苑星，入天園星，狀如拳，尾長三四尺==，四更，火星在太微西垣南第二星上西。",
   "en": "Day guichou [15 January 1491]. Kim Eunggi and others reported that last night the broom star [comet] moved below the first star in the east of Yunyu, in the degrees of Shi [in Pegasus]. The Bureau of Astronomy reported: \"==A meteor came out of the star Tianyuan [the Celestial Meadow, in Eridanus] and entered the star Tianyuan [the Celestial Orchard, in Eridanus]. It was shaped like a fist, and its tail was 3 or 4 chi long==. In the fourth watch Mars was to the west, above the second star in the south of the west wall of Taiwei.\"",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-jan14-seongjong",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.423,
+    0.609,
+    0.284,
+    0.369
+   ],
+   [
+    0.011,
+    0.009,
+    0.3,
+    0.374
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15809,12 +17755,28 @@
   "work": "Seongjong sillok, book 253",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12205015_001",
   "lang": "zh",
   "text": "庚寅，==夜五更，流星出胃星北，入于昴星北，狀如拳，尾長三四尺==。",
   "en": "Day gengyin [21 June 1491]. ==In the fifth watch of the night a meteor came out north of the star Wei [in Aries] and entered the north of the star Mao [the Pleiades]. It was shaped like a fist, and its tail was 3 or 4 chi long==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-jun21-seongjong",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.503,
+    0.584,
+    0.483,
+    0.397
+   ],
+   [
+    0.02,
+    0.005,
+    0.483,
+    0.534
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15825,12 +17787,28 @@
   "work": "Seongjong sillok, book 255",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12207026_001",
   "lang": "zh",
   "text": "庚子，雨。==四更流星出五車星，入井星東，大如梨，尾長三尺許==。",
   "en": "Day gengzi [30 August 1491]. It rained. ==In the fourth watch a meteor came out of the star Wuche [in Auriga] and entered the east of the star Jing [in Gemini]. It was as big as a pear, and its tail was about 3 chi long==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-aug30-seongjong",
+  "w": 89,
+  "h": 900,
+  "box": [
+   [
+    0.518,
+    0.4,
+    0.464,
+    0.578
+   ],
+   [
+    0.019,
+    0.007,
+    0.493,
+    0.228
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15841,12 +17819,28 @@
   "work": "Seongjong sillok, book 251",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12203015_001",
   "lang": "zh",
   "text": "辛卯，==流星出虛星東，入河皷上，狀如拳，長六七尺許==。火星見張星七度餘軒轅南第一星東，相距四尺許。",
   "en": "Day xinmao [23 April 1491]. ==A meteor came out east of the star Xu [in Aquarius] and entered above Hegu [in Aquila]. It was shaped like a fist and about 6 or 7 chi long==. Mars was seen in a little more than 7 degrees of Zhang, about 4 chi east of the first star in the south of Xuanyuan.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-apr23-seongjong",
+  "w": 131,
+  "h": 900,
+  "box": [
+   [
+    0.663,
+    0.477,
+    0.325,
+    0.5
+   ],
+   [
+    0.338,
+    0.01,
+    0.325,
+    0.216
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15857,12 +17851,28 @@
   "work": "Seongjong sillok, book 254",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12206023_001",
   "lang": "zh",
   "text": "戊辰，==夜二更，流星出織女星西，入紫薇院東垣小輔星西，狀如甁，尾長二仗許==。",
   "en": "Day wuchen [29 July 1491]. ==In the second watch of the night a meteor came out west of the star Zhinü [Vega] and entered the west of the star Shaofu in the east wall of Ziwei [in Draco]. It was shaped like a bottle, and its tail was about 2 zhang long==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-jul29-seongjong",
+  "w": 86,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.219,
+    0.479,
+    0.761
+   ],
+   [
+    0.02,
+    0.01,
+    0.479,
+    0.32
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15873,12 +17883,22 @@
   "work": "Seongjong sillok, book 249",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12201024_001",
   "lang": "zh",
   "text": "辛丑，太白晝見。==流星出左旗，入鼓旗星上北，狀如拳，尾長四五尺許==。",
   "en": "Day xinchou [4 March 1491]. Venus was seen by day. ==A meteor came out of Zuoqi [in Sagitta] and entered above the star Guqi [in Aquila], in the north. It was shaped like a fist, and its tail was about 4 or 5 chi long==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-mar4-seongjong",
+  "w": 86,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.049,
+    0.48,
+    0.805
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15889,12 +17909,28 @@
   "work": "Seongjong sillok, book 248",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12112008_001",
   "lang": "zh",
   "text": "乙卯，金應箕等書啓曰：去夜，彗星移在壁星南。觀象監書啓曰：==三更，流星出井星度水位星下，入長星北，狀如拳，尾長三四尺許==。",
   "en": "Day yimao [17 January 1491]. Kim Eunggi and others reported that last night the broom star [comet] moved to the south of the star Bi [in Pegasus and Andromeda]. The Bureau of Astronomy reported: \"==In the third watch a meteor came out below the star Shuiwei in the degrees of Jing [in Gemini] and entered the north of the star Changxing. It was shaped like a fist, and its tail was about 3 or 4 chi long==\"",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-jan16-seongjong",
+  "w": 130,
+  "h": 900,
+  "box": [
+   [
+    0.338,
+    0.602,
+    0.325,
+    0.378
+   ],
+   [
+    0.013,
+    0.01,
+    0.325,
+    0.625
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15905,12 +17941,22 @@
   "work": "Seongjong sillok, book 249",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12201028_001",
   "lang": "zh",
   "text": "乙巳，==一更，流星出太薇墻，入五諸侯下，狀如拳，長二三尺許==。二更，火星見張星四度，軒轅東第二星，相去二尺許。",
   "en": "Day yisi [8 March 1491]. ==In the first watch a meteor came out of the wall of Taiwei [in Leo and Virgo] and entered below Wuzhuhou. It was shaped like a fist and about 2 or 3 chi long==. In the second watch Mars was seen in 4 degrees of Zhang, about 2 chi from the second star in the east of Xuanyuan.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-mar8-seongjong",
+  "w": 131,
+  "h": 900,
+  "box": [
+   [
+    0.338,
+    0.01,
+    0.326,
+    0.85
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15921,12 +17967,28 @@
   "work": "Seongjong sillok, book 248",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12112005_002",
   "lang": "zh",
   "text": "金應箕等書啓曰：去夜彗星，在室星度內雲雨星上。觀象監書啓：==二更，流星出北斗當二三星間，入闓陽星西，狀如拳，長二三尺許==。",
   "en": "Kim Eunggi and others reported that last night the broom star [comet] was above the star Yunyu in the degrees of Shi [in Pegasus]. The Bureau of Astronomy reported: \"==In the second watch a meteor came out between the second and the third star of the Northern Dipper and entered the west of the star Kaiyang [Mizar]. It was shaped like a fist and about 2 or 3 chi long==\"",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-jan13-seongjong",
+  "w": 147,
+  "h": 900,
+  "box": [
+   [
+    0.307,
+    0.873,
+    0.296,
+    0.117
+   ],
+   [
+    0.012,
+    0.014,
+    0.296,
+    0.898
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15937,12 +17999,28 @@
   "work": "Seongjong sillok, book 249",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12201027_001",
   "lang": "zh",
   "text": "甲辰，一更，流星出柳，入于星，狀如拳。二更，火星見張星三度，軒轅南第二星本，相距二尺許，五更，==流星出北斗星柄下，入于亢，狀如拳，長三四尺許==。",
   "en": "Day jiachen [7 March 1491]. In the first watch a meteor came out of Liu and entered Xing [both in Hydra]. It was shaped like a fist. In the second watch Mars was seen in 3 degrees of Zhang, about 2 chi from the second star in the south of Xuanyuan. In the fifth watch ==a meteor came out below the handle of the Northern Dipper and entered Kang [in Virgo]. It was shaped like a fist and about 3 or 4 chi long==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-mar7-seongjong",
+  "w": 170,
+  "h": 900,
+  "box": [
+   [
+    0.256,
+    0.348,
+    0.246,
+    0.628
+   ],
+   [
+    0.01,
+    0,
+    0.246,
+    0.128
+   ]
+  ]
  },
  {
   "year": 1491,
@@ -15953,12 +18031,34 @@
   "work": "Seongjong sillok, book 254",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12206021_001",
   "lang": "zh",
   "text": "丙寅，==夜一更，流星出玄弋星上，入氐星下，狀如拳，尾長一丈許。又流星出天津星，入斗星上，狀如鉢，尾長二丈許==。",
   "en": "Day bingyin [27 July 1491]. ==In the first watch of the night a meteor came out above the star Xuange [in Boötes] and entered below the star Di [in Libra]. It was shaped like a fist, and its tail was about 1 zhang long. Another meteor came out of the star Tianjin [in Cygnus] and entered above the star Dou [in Sagittarius]. It was shaped like a bowl, and its tail was about 2 zhang long==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1491-jul27-seongjong",
+  "w": 132,
+  "h": 900,
+  "box": [
+   [
+    0.663,
+    0.513,
+    0.325,
+    0.469
+   ],
+   [
+    0.338,
+    0.013,
+    0.325,
+    0.968
+   ],
+   [
+    0.013,
+    0.013,
+    0.325,
+    0.203
+   ]
+  ]
  },
  {
   "year": 1492,
@@ -15969,12 +18069,22 @@
   "work": "Seongjong sillok, book 268",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12308021_001",
   "lang": "zh",
   "text": "己未，==艮方有流星，狀如鉢，尾長四尺許==。",
   "en": "Day jiwei [12 September 1492]. ==In the north-east there was a meteor. It was shaped like a bowl, and its tail was about 4 chi long==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1492-sep12-seongjong",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.122,
+    0.493,
+    0.54
+   ]
+  ]
  },
  {
   "year": 1492,
@@ -15985,12 +18095,28 @@
   "work": "Seongjong sillok, book 270",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12310017_001",
   "lang": "zh",
   "text": "甲寅，==流星出亢度大角入艮方，狀如甁，尾長一丈許==。",
   "en": "Day jiayin [6 November 1492]. ==A meteor like a bottle, with a tail about 1 zhang long, came out of Dajiao [Arcturus] in the Kang degrees and went into the north-east==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1492-nov6-seongjong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.508,
+    0.929,
+    0.471,
+    0.047
+   ],
+   [
+    0.02,
+    0.004,
+    0.481,
+    0.647
+   ]
+  ]
  },
  {
   "year": 1492,
@@ -16001,12 +18127,22 @@
   "work": "Seongjong sillok, book 270",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12310012_001",
   "lang": "zh",
   "text": "己酉，==流星出星度入鬼度天社星，狀如拳，尾長一丈許==。",
   "en": "Day jiyou [1 November 1492]. ==A meteor like a fist, with a tail about 1 zhang long, came out of the degrees of Xing [Hydra] and entered Tianshe [Vela] in the degrees of Gui==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1492-nov1-seongjong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.184,
+    0.471,
+    0.754
+   ]
+  ]
  },
  {
   "year": 1492,
@@ -16017,13 +18153,23 @@
   "work": "Seongjong sillok, book 270",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12310020_001",
   "lang": "zh",
   "text": "丁巳，==流星出翼入軫，狀如奉，尾長四、五尺許==。",
   "en": "Day dingsi [9 November 1492]. ==A meteor like a fist, with a tail 4-5 chi long, came out of Yi [Crater] and entered Zhen [Corvus]==.",
   "note": "The text writes 奉 for 拳 (fist).",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1492-nov9-seongjong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.346,
+    0.471,
+    0.587
+   ]
+  ]
  },
  {
   "year": 1492,
@@ -16034,12 +18180,22 @@
   "work": "Seongjong sillok, book 269",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12309020_001",
   "lang": "zh",
   "text": "戊子，==巽方有流星，狀如梨，尾長一尺許==。",
   "en": "Day wuzi [11 October 1492]. ==In the south-east there was a meteor. It was shaped like a pear, and its tail was about 1 chi long==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1492-oct11-seongjong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.211,
+    0.471,
+    0.525
+   ]
+  ]
  },
  {
   "year": 1492,
@@ -16050,12 +18206,34 @@
   "work": "Seongjong sillok, book 265",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12305016_004",
   "lang": "zh",
   "text": "慶尙道觀察使李克墩馳啓曰：「==去四月初一日，雷雨有石，隕于晋州，陷入地一尺，正兵姜繼孫掘地得之，色如雷禊，狀如茯苓，以爪刮之，隨爪落屑==。」下書曰：「非雷斧之比，其勿上送。」",
   "en": "The governor of Gyeongsang province, Yi Geukdon, reported: \"==On the first of last fourth month, during thunder and rain, there was a stone that fell at Jinju and sank 1 chi into the ground. The soldier Gang Gyeson dug and found it. Its color was like that of a thunder wedge, and its shape was like a fuling fungus. When it was scraped with a fingernail, flakes came off==.\" The king wrote back: \"It is nothing like a thunder axe. Do not send it up.\"",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1492-apr27-seongjong",
+  "w": 178,
+  "h": 900,
+  "box": [
+   [
+    0.744,
+    0.756,
+    0.245,
+    0.233
+   ],
+   [
+    0.499,
+    0.015,
+    0.245,
+    0.975
+   ],
+   [
+    0.254,
+    0.015,
+    0.245,
+    0.595
+   ]
+  ]
  },
  {
   "year": 1493,
@@ -16066,12 +18244,22 @@
   "work": "Seongjong sillok, book 274",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12402025_001",
   "lang": "zh",
   "text": "庚申，==流星出織女星南入敗苽星，狀如大梨，尾長五、六尺許==。",
   "en": "Day gengshen [12 March 1493]. ==A meteor like a large pear, with a tail 5-6 chi long, came out south of Zhinü [Vega] and entered Baigua [Delphinus]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1493-mar12-seongjong",
+  "w": 84,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.081,
+    0.485,
+    0.866
+   ]
+  ]
  },
  {
   "year": 1493,
@@ -16082,12 +18270,22 @@
   "work": "Seongjong sillok, book 274",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12402013_001",
   "lang": "zh",
   "text": "戊申，==夜初鼓，流星出河入參，尾長一丈許==。",
   "en": "Day wushen [28 February 1493]. ==In the first watch of the night a meteor came out of the River [the Milky Way] and entered Shen [in Orion]. Its tail was about 1 zhang long==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1493-feb28-seongjong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.342,
+    0.471,
+    0.556
+   ]
+  ]
  },
  {
   "year": 1493,
@@ -16098,12 +18296,22 @@
   "work": "Seongjong sillok, book 282",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12409015_001",
   "lang": "zh",
   "text": "丙午，夜雷。==流星出北斗魁星，入艮方，狀如甁，尾長六尺許==。",
   "en": "Day bingwu [24 October 1493]. There was thunder at night. ==A meteor came out of the bowl of the Northern Dipper and entered the north-east. It was shaped like a bottle, and its tail was about 6 chi long==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1493-oct24-seongjong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.204,
+    0.477,
+    0.737
+   ]
+  ]
  },
  {
   "year": 1493,
@@ -16114,12 +18322,34 @@
   "work": "Seongjong sillok, book 282",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12409009_001",
   "lang": "zh",
   "text": "庚子，==流星出婁星度天庫星入胃星，狀如鉢，長尺許。又流星出鉤陳入北極第一星，狀如鉢，尾長四尺許==。",
   "en": "Day gengzi [18 October 1493]. ==A meteor like a bowl, about 1 chi long, came out of Tianku in the Lou degrees [Aries] and entered Wei [Aries]; another like a bowl, with a tail about 4 chi long, came out of Gouchen [Ursa Minor] and entered the first star of Beiji==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1493-oct18-seongjong",
+  "w": 127,
+  "h": 900,
+  "box": [
+   [
+    0.664,
+    0.546,
+    0.325,
+    0.428
+   ],
+   [
+    0.339,
+    0,
+    0.325,
+    0.974
+   ],
+   [
+    0.013,
+    0,
+    0.325,
+    0.091
+   ]
+  ]
  },
  {
   "year": 1494,
@@ -16130,12 +18360,28 @@
   "work": "Seongjong sillok, book 294",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12509003_001",
   "lang": "zh",
   "text": "戊子，==流星出畢星下，入于狼星下，狀如甁，尾長五六尺許==。",
   "en": "Day wuzi [1 October 1494]. ==A meteor like a bottle, with a tail 5-6 chi long, came out below Bi [the Hyades] and entered below Lang [Sirius]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1494-oct1-seongjong",
+  "w": 86,
+  "h": 900,
+  "box": [
+   [
+    0.504,
+    0.278,
+    0.477,
+    0.691
+   ],
+   [
+    0.02,
+    0.003,
+    0.477,
+    0.086
+   ]
+  ]
  },
  {
   "year": 1494,
@@ -16146,12 +18392,28 @@
   "work": "Seongjong sillok, book 292",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12507024_001",
   "lang": "zh",
   "text": "庚戌，==夜一皷，流星出天市東垣，入危星下，狀如鉢，尾長一丈二尺許==。",
   "en": "Day gengxu [24 August 1494]. ==In the first watch of the night a meteor came out of the east wall of Tianshi and entered below the star Wei [in Aquarius and Pegasus]. It was shaped like a bowl, and its tail was about 1 zhang 2 chi long==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1494-aug24-seongjong",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.098,
+    0.479,
+    0.874
+   ],
+   [
+    0.02,
+    0.01,
+    0.479,
+    0.092
+   ]
+  ]
  },
  {
   "year": 1494,
@@ -16162,12 +18424,28 @@
   "work": "Seongjong sillok, book 289",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12504021_001",
   "lang": "zh",
   "text": "己卯，==流星出於天樞星，入王良，狀如鉢，尾長五、六尺許==。",
   "en": "Day jimao [25 May 1494]. ==A meteor like a bowl, with a tail 5-6 chi long, came out of Tianshu [Dubhe] and entered Wangliang [Cassiopeia]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1494-may25-seongjong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.505,
+    0.466,
+    0.471,
+    0.512
+   ],
+   [
+    0.02,
+    0.006,
+    0.477,
+    0.244
+   ]
+  ]
  },
  {
   "year": 1494,
@@ -16178,12 +18456,28 @@
   "work": "Seongjong sillok, book 291",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12506025_001",
   "lang": "zh",
   "text": "壬午，==有流星出於織女星，西入于心星，狀如拳，尾長一丈許==。",
   "en": "Day renwu [27 July 1494]. ==A meteor like a fist, with a tail about 1 zhang long, came out of Zhinü [Vega] and went west into Xin [Scorpius]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1494-jul27-seongjong",
+  "w": 84,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.886,
+    0.48,
+    0.082
+   ],
+   [
+    0.02,
+    0,
+    0.48,
+    0.77
+   ]
+  ]
  },
  {
   "year": 1494,
@@ -16194,11 +18488,453 @@
   "work": "Seongjong sillok, book 287",
   "short": "Seongjong sillok, 1499",
   "how": "Compiled by 1499 from the daily records of the Joseon court.",
-  "print": "The text is that of the National Institute of Korean History, from the Taebaeksan copy.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
   "url": "https://sillok.history.go.kr/id/kia_12502023_001",
   "lang": "zh",
   "text": "壬午，==夜流星見三台星中階間，狀如小甁，尾長四五尺許==。",
   "en": "Day renwu [29 March 1494]. ==At night a meteor like a small bottle, with a tail 4-5 chi long, was seen between the middle steps of Santai [Ursa Major]==.",
-  "held": "We have only the text so far. The institute shows the page of the old copy and marks its pictures as free to use with credit."
+  "image": "meteor-1494-mar29-seongjong",
+  "w": 84,
+  "h": 900,
+  "box": [
+   [
+    0.515,
+    0.212,
+    0.465,
+    0.758
+   ],
+   [
+    0.02,
+    0,
+    0.489,
+    0.049
+   ]
+  ]
+ },
+ {
+  "year": 1519,
+  "when": "Jul 5",
+  "title": "Flashes like meteors over Gyeongju",
+  "rank": 1,
+  "who": "Court record of King Jungjong",
+  "work": "Jungjong sillok, book 36",
+  "short": "Jungjong sillok, 1550",
+  "how": "Compiled by 1550 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kka_11406009_006",
+  "lang": "zh",
+  "text": "是日夜，慶尙道慶州府有天變，==初昏月光甚明，西方微有雲氣，雲間有光，似電非電似火，或如流矢漫空，或如流星突過，或如赤蛇騰躍，或如火點飛散==，或曲如張弓，或岐如釵股，變幻百狀。乍見乍隱，交馳急逐，更發迭出，連屬不絶，大槪如放砲之狀。光甚閃爍，照燭幽室，自西而始，漸向東北，至三更乃滅云。",
+  "en": "On the night of this day there was a change in the sky at Gyeongju in Gyeongsang province. ==At nightfall the moonlight was very bright, and in the west there was a little cloud. Among the clouds there were lights, like lightning and yet not lightning, like fire. Some were like flying arrows that fill the sky, some like meteors that dart past, some like red snakes that leap, and some like sparks that scatter==. Some were bent like a drawn bow, and some were forked like a hairpin, in a hundred changing shapes. They appeared and vanished, chased one another and came one after another without a break, for the most part like the firing of guns. The light flashed strongly and lit up dark rooms. It began in the west and moved slowly to the north-east, and it ended at the third watch.",
+  "image": "meteor-1519-jul5-jungjong",
+  "w": 257,
+  "h": 900,
+  "box": [
+   [
+    0.691,
+    0.188,
+    0.151,
+    0.8
+   ],
+   [
+    0.471,
+    0.002,
+    0.155,
+    0.866
+   ]
+  ]
+ },
+ {
+  "year": 1532,
+  "when": "Oct 24",
+  "title": "Stars flew like rain",
+  "rank": 1,
+  "who": "Court record of King Jungjong",
+  "work": "Jungjong sillok, book 73",
+  "short": "Jungjong sillok, 1550",
+  "how": "Compiled by 1550 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kka_12709026_002",
+  "lang": "zh",
+  "text": "又出昴星，入天囷星下，長五、六尺許，色赤，尾色光直，良久化爲雲乃滅，==星隕如雨==。彗星見於卯地，尾長四、五尺許，色白。",
+  "en": "[24 October 1532, at night.] Another came out of the star Mao [the Pleiades] and entered below the star Tianqun [in Cetus]. It was about 5 or 6 chi long and red, and its tail was bright and straight; after a long while it turned into cloud and vanished. ==Stars fell like rain==. The broom star [comet] was seen in the east. Its tail was about 4 or 5 chi long, and its color was white.",
+  "image": "meteor-1532-oct24-jungjong",
+  "w": 119,
+  "h": 900,
+  "box": [
+   [
+    0.338,
+    0.426,
+    0.324,
+    0.166
+   ]
+  ]
+ },
+ {
+  "year": 1533,
+  "when": "Oct 24-25",
+  "title": "Leonid storm of 1533",
+  "rank": 1,
+  "who": "Court record of King Jungjong",
+  "work": "Jungjong sillok, book 76",
+  "short": "Jungjong sillok, 1550",
+  "how": "Compiled by 1550 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kka_12810007_004",
+  "lang": "zh",
+  "text": "==流星飛星，四面如雨，出入星度，未及測候，隕亦如雨==，電光。",
+  "en": "[24 October 1533, in the fifth watch.] ==Meteors and flying stars were like rain on all four sides. They went in and out of the lodges before they could be measured, and they also fell like rain==. There was lightning.",
+  "image": "meteor-1533-oct2425-jungjong",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.502,
+    0.777,
+    0.481,
+    0.212
+   ],
+   [
+    0.021,
+    0.0,
+    0.481,
+    0.52
+   ]
+  ],
+  "at": "Korea"
+ },
+ {
+  "year": 1538,
+  "when": "Oct 26",
+  "title": "Red meteor from Wuche, and lightning",
+  "rank": 1,
+  "who": "Court record of King Jungjong",
+  "work": "Jungjong sillok, book 88",
+  "short": "Jungjong sillok, 1550",
+  "how": "Compiled by 1550 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kka_13310004_003",
+  "lang": "zh",
+  "text": "==流星出五車星，入參星下，色赤，四方電光==。申時，雨雹交下，大如豆。南方乾方天中，雷動電光。",
+  "en": "==A meteor came out of the star Wuche [in Auriga] and entered below the star Shen [in Orion]. Its color was red. There was lightning in all four directions==. In the hour shen [3 to 5 in the afternoon] rain and hail as big as beans fell together. There was thunder and lightning in the south, in the north-west and in the middle of the sky.",
+  "image": "meteor-1538-oct26-jungjong",
+  "w": 96,
+  "h": 900,
+  "box": [
+   [
+    0.66,
+    0.091,
+    0.322,
+    0.644
+   ]
+  ]
+ },
+ {
+  "year": 1554,
+  "when": "Oct 24",
+  "title": "Meteors at intervals",
+  "rank": 1,
+  "who": "Court record of King Myeongjong",
+  "work": "Myeongjong sillok, book 17",
+  "short": "Myeongjong sillok, 1571",
+  "how": "Compiled by 1571 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kma_10909028_002",
+  "lang": "zh",
+  "text": "傳曰：「==近者月暈、流星相繼而出==，今見慶尙監司狀啓，月暈有異，尤爲悶慮。十四日內外，觀象監不啓何也？候望不謹事，推問可也。」",
+  "en": "[24 October 1554.] The king said: \"==Of late halos around the Moon and meteors have come out one after another==. Now I see from a report of the governor of Gyeongsang that there was a strange halo around the Moon, and I am still more worried. Why did the Office of Astronomy report nothing for the days around the 14th? Let it be questioned for its careless watch.\"",
+  "image": "meteor-1554-oct24-myeongjong",
+  "w": 87,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.431,
+    0.48,
+    0.422
+   ]
+  ]
+ },
+ {
+  "year": 1554,
+  "when": "Oct 24",
+  "title": "Meteors at intervals",
+  "rank": 2,
+  "who": "Court record of King Myeongjong",
+  "work": "Myeongjong sillok, book 17",
+  "short": "Myeongjong sillok, 1571",
+  "how": "Compiled by 1571 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kma_10909029_004",
+  "lang": "zh",
+  "text": "==夜，流星出天苑星，入南方天際，狀如梨，尾長二三尺許，色白。流星出外屛，入天倉星，狀如拳，長四五尺許，色赤。流星出參星，入天苑星，狀如拳，尾長三四尺許，色赤==。",
+  "en": "[The next day, 25 October 1554.] ==At night a meteor came out of the star Tianyuan [in Eridanus] and entered the edge of the sky in the south. It was shaped like a pear, with a tail about 2 or 3 chi long, and its color was white. A meteor came out of Waiping [in Pisces] and entered the star Tiancang [in Cetus]. It was shaped like a fist, about 4 or 5 chi long, and its color was red. A meteor came out of the star Shen [in Orion] and entered the star Tianyuan. It was shaped like a fist, with a tail about 3 or 4 chi long, and its color was red==.",
+  "image": "meteor-1554-oct24-myeongjong2",
+  "w": 194,
+  "h": 900,
+  "box": [
+   [
+    0.772,
+    0.844,
+    0.22,
+    0.142
+   ],
+   [
+    0.458,
+    0,
+    0.225,
+    0.982
+   ],
+   [
+    0.233,
+    0,
+    0.225,
+    0.982
+   ],
+   [
+    0.009,
+    0,
+    0.225,
+    0.347
+   ]
+  ]
+ },
+ {
+  "year": 1588,
+  "when": "Jul 24",
+  "title": "Lump of fire flew north with a crack",
+  "rank": 1,
+  "who": "Court record of King Seonjo",
+  "work": "Seonjo sillok, book 22",
+  "short": "Seonjo sillok, 1616",
+  "how": "Compiled by 1616 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kna_12106124_001",
+  "lang": "zh",
+  "text": "乙巳，北兵使啓本：「穩城美錢鎭呈：『==本月初二日二更，有火塊形體如人坐於圓方席，又若佩持弓矢，空中浮飛向北，隨有震雷，如氷坼之聲，風氣燻于人面==。』變怪非常事。」",
+  "en": "Day yisi [15 August 1588]. The army commander of the north reported: \"The garrison of Mijeon at Onseong writes: '==On the 2nd of this month [24 July], at the second watch, there was a lump of fire whose shape was like a person sitting on a round mat, and who also seemed to carry a bow and arrows. It floated through the air toward the north. Then there was a thunderclap with a sound like cracking ice, and the wind was hot on people's faces==.' This is an extraordinary portent.\"",
+  "image": "meteor-1588-jul24-seonjo",
+  "w": 123,
+  "h": 900,
+  "box": [
+   [
+    0.339,
+    0.051,
+    0.325,
+    0.94
+   ],
+   [
+    0.014,
+    0.009,
+    0.325,
+    0.641
+   ]
+  ]
+ },
+ {
+  "year": 1625,
+  "when": "Nov 4-6",
+  "title": "Many meteors over the whole sky",
+  "rank": 1,
+  "who": "Court record of King Injo",
+  "work": "Injo sillok, book 10",
+  "short": "Injo sillok, 1653",
+  "how": "Compiled by 1653 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kpa_10310007_002",
+  "lang": "zh",
+  "text": "夜，月犯牽牛南星。==流星十餘，出於中天，散入四方天際，其大或如拳、或如杯，長各數三丈，光照地。又有流星三十餘，散入天際，有光==。",
+  "en": "At night the Moon trespassed on the southern star of Qianniu [in Capricornus]. ==More than ten meteors came out of the middle of the sky and scattered to the edge of the sky in all four directions. Some were as big as a fist and some as big as a cup, each 2 or 3 zhang long, and their light lit up the ground. There were also more than 30 meteors that scattered to the edge of the sky, with light==.",
+  "image": "meteor-1625-nov46-injo",
+  "w": 106,
+  "h": 900,
+  "box": [
+   [
+    0.663,
+    0.768,
+    0.325,
+    0.225
+   ],
+   [
+    0.339,
+    0.007,
+    0.325,
+    0.986
+   ],
+   [
+    0.014,
+    0.007,
+    0.325,
+    0.2
+   ]
+  ]
+ },
+ {
+  "year": 1645,
+  "when": "Dec 18",
+  "title": "A great star lights the ground at Seoul",
+  "rank": 1,
+  "who": "Court record of King Injo",
+  "work": "Injo sillok, book 46",
+  "short": "Injo sillok, 1653",
+  "how": "Compiled by 1653 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kpa_12311001_001",
+  "lang": "zh",
+  "text": "朔己酉，地震。==有大星出天街星下，隕於西方，其光燭地，有聲如雷==。",
+  "en": "The first of the month, day jiyou [18 December 1645]. There was an earthquake. ==There was a great star that came out below the star Tianjie [in Taurus] and fell in the west. Its light lit up the ground, and there was a sound like thunder==.",
+  "image": "meteor-1645-dec18-injo",
+  "w": 74,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.3,
+    0.486,
+    0.653
+   ]
+  ]
+ },
+ {
+  "year": 1680,
+  "when": "Feb 18",
+  "title": "Meteors for more than 30 days",
+  "rank": 1,
+  "who": "Court record of King Sukjong",
+  "work": "Sukjong sillok, book 9",
+  "short": "Sukjong sillok, 1728",
+  "how": "Compiled by 1728 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/ksa_10601019_001",
+  "lang": "zh",
+  "text": "己酉，==流星出。是後，連日而出，或間日，至三十餘日而止==。",
+  "en": "Day jiyou [18 February 1680]. ==A meteor came out. After this they came out day after day, or every other day, and after more than 30 days they stopped==.",
+  "image": "meteor-1680-feb18-sukjong",
+  "w": 69,
+  "h": 900,
+  "box": [
+   [
+    0.018,
+    0.006,
+    0.482,
+    0.627
+   ]
+  ]
+ },
+ {
+  "year": 1683,
+  "when": "Sep 25",
+  "title": "Meteors seen twice",
+  "rank": 1,
+  "who": "Court record of King Sukjong",
+  "work": "Sukjong sillok, book 14",
+  "short": "Sukjong sillok, 1728",
+  "how": "Compiled by 1728 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/ksa_10908005_003",
+  "lang": "zh",
+  "text": "==流星出北斗星下，入乾方，又出參星下，入南方。是後屢見==。",
+  "en": "[25 September 1683.] ==A meteor came out below the Northern Dipper and entered the north-west. Another came out below the star Shen [in Orion] and entered the south. After this they were seen repeatedly==.",
+  "image": "meteor-1683-sep25-sukjong",
+  "w": 69,
+  "h": 900,
+  "box": [
+   [
+    0.503,
+    0.602,
+    0.477,
+    0.392
+   ],
+   [
+    0.019,
+    0.007,
+    0.477,
+    0.332
+   ]
+  ]
+ },
+ {
+  "year": 1683,
+  "when": "Oct 23-25",
+  "title": "Meteors on several nights",
+  "rank": 1,
+  "who": "Court record of King Sukjong",
+  "work": "Sukjong sillok, book 14",
+  "short": "Sukjong sillok, 1728",
+  "how": "Compiled by 1728 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/ksa_10909004_001",
+  "lang": "zh",
+  "text": "壬申，==流星出紫微西垣內==。",
+  "en": "Day renshen [23 October 1683]. ==A meteor came out inside the western wall of Ziwei [around the north pole of the sky]==.",
+  "image": "meteor-1683-oct2325-sukjong",
+  "w": 64,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.688,
+    0.47,
+    0.268
+   ]
+  ]
+ },
+ {
+  "year": 1683,
+  "when": "Nov-Dec",
+  "title": "Meteors night after night",
+  "rank": 1,
+  "who": "Court record of King Sukjong",
+  "work": "Sukjong sillok, book 14",
+  "short": "Sukjong sillok, 1728",
+  "how": "Compiled by 1728 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/ksa_10912006_001",
+  "lang": "zh",
+  "text": "癸卯，連日大霧，==自十月流星連出==。",
+  "en": "Day guimao [22 January 1684]. There was thick fog for days. ==Since the 10th month meteors have come out one after another==.",
+  "image": "meteor-1683-novdec-sukjong",
+  "w": 64,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.689,
+    0.47,
+    0.236
+   ]
+  ]
+ },
+ {
+  "year": 1705,
+  "when": "Nov",
+  "title": "A star became a stone at Geumseong",
+  "rank": 1,
+  "who": "Court record of King Sukjong",
+  "work": "Sukjong sillok, book 42",
+  "short": "Sukjong sillok, 1728",
+  "how": "Compiled by 1728 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/ksa_13111015_001",
+  "lang": "zh",
+  "text": "己亥，==金城東面，十月初一日星隕爲石==。道臣狀聞。",
+  "en": "Day jihai [a slip for yihai, 30 December 1705]. ==In the eastern district of Geumseong, on the 1st of the 10th month [16 November], a star fell and became a stone==. The governor of the province reported it.",
+  "image": "meteor-1705-nov-sukjong",
+  "w": 68,
+  "h": 900,
+  "box": [
+   [
+    0.532,
+    0.956,
+    0.443,
+    0.038
+   ],
+   [
+    0.019,
+    0.006,
+    0.507,
+    0.381
+   ]
+  ],
+  "at": "Geumseong, Gangwon"
  }
 ]

@@ -8,6 +8,9 @@ Input: a JSON list of excerpts with two more fields, `_id` (the number of the ar
 The pages of the site must be in the folder: sil/<id>.v (the answer of /popup/viewer.do) and simg/<page>.jpg
 (/images/org_images/...). The site stops answering when it is asked too fast: ask for one thing at a time.
 
+Where the count goes wrong (a wrong outline, or many blanks in a long article), `_mark` gives the marks by hand:
+a list of [column of the picture, counted from the right, from 0 (the column added for context comes last); top; bottom], with the picture 900 pixels high.
+
 Run: python research/sillok_excerpt.py FOLDER LIST.json   (needs Pillow; writes LIST.done.json and FOLDER/ex/*.webp)
 """
 import json
@@ -19,7 +22,8 @@ from pathlib import Path
 from PIL import Image
 
 COLUMN = 142  # usual width of a column, in pixels of the page pictures
-SPAN = {3744: (320, 3450), 3808: (310, 3515), 4416: (329, 3971)}  # the text area of a page, by the height of its picture
+SPAN = {3744: (320, 3450), 3808: (310, 3515), 4416: (329, 3971), 3712: (311, 3412),
+        4608: (634, 4210), 4912: (485, 4561)}  # the text area of a page, by the height of its picture
 
 
 def chars(s):
@@ -72,16 +76,24 @@ def cut(folder, r):
         s = strips[0]
         x0, x1, _ = s["cols"][0]
         s["cols"].append((x1, x1 + COLUMN, None) if x1 < 2200 else (x0 - COLUMN, x0, None))
-    pics, boxes = [], []
+    pics, boxes, seen = [], [], 0
     for s in strips:
         im = Image.open(folder / "simg" / f"{s['image']}.jpg").convert("RGB")
         k = im.height / s["tall"]
         top, end = SPAN[s["tall"]]
+        high, low = (f(v for c in cols if c[0] == s["image"] for v in c[3:5]) for f in (min, max))
+        if high < top - 60 or low > end + 60:  # some pages hold more characters to a column than others
+            top, end = min(top, high), max(end, low)
         top, end = top - 25, end + 25
         left, right = min(c[0] for c in s["cols"]) - 6, min(max(c[1] for c in s["cols"]) + 6, im.width / k)
         left = max(0, left)
         z = 900 / (end - top)
         pics.append(im.crop((round(left * k), round(top * k), round(right * k), round(end * k))).resize((round((right - left) * z), 900), Image.LANCZOS))
+        by_hand = [(c, m) for i, c in enumerate(s["cols"], seen) for m in r.get("_mark", []) if m[0] == i]
+        seen += len(s["cols"])
+        boxes += [(len(pics) - 1, (c[0] - left) * z, m[1], (c[1] - left) * z, m[2]) for c, m in by_hand]
+        if r.get("_mark"):
+            continue
         boxes += [(len(pics) - 1, (x0 - left) * z, (m[0] - top) * z, (x1 - left) * z, (m[1] - top) * z) for x0, x1, m in s["cols"] if m]
     gap = 14
     sheet = Image.new("RGB", (sum(p.width for p in pics) + gap * (len(pics) - 1), 900), (205, 205, 205))
