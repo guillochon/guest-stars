@@ -1055,7 +1055,7 @@
  {
   "year": -138,
   "when": "May-Jun",
-  "title": "Broom star from Tianji to Zhinü",
+  "title": "Bushy star from Tianji to Zhinü",
   "rank": 1,
   "image": "cce-bce138-may",
   "w": 82,
@@ -1229,8 +1229,8 @@
  },
  {
   "year": -110,
-  "when": "Jun-Jul",
-  "title": "Broom stars at Dongjing and Santai",
+  "when": "May-Jun",
+  "title": "Bushy star at Dongjing and Santai",
   "rank": 1,
   "image": "cce-bce110",
   "w": 149,
@@ -1255,7 +1255,7 @@
   "lang": "zh",
   "how": "Written about 200 years later from the records of the Han court.",
   "text": "元封元年五月，==有星孛于東井，又孛于三台==。",
-  "en": "In the 1st year of Yuanfeng, 5th month [June-July 110 BCE], ==there was a bushy star at Dongjing [in Gemini], and again a bushy star at Santai [in Ursa Major]==.",
+  "en": "In the 1st year of Yuanfeng, 5th month [May-June 110 BCE], ==there was a bushy star at Dongjing [in Gemini], and again a bushy star at Santai [in Ursa Major]==.",
   "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
   "url": "https://archive.org/details/06079782.cn/page/n135",
   "gap": 199
@@ -1376,8 +1376,8 @@
  },
  {
   "year": -69,
-  "when": "Feb-Mar",
-  "title": "Broom star in the west near Venus",
+  "when": "Jan-Feb",
+  "title": "Bushy star in the west near Venus",
   "rank": 1,
   "image": "cce-bce069-feb",
   "w": 149,
@@ -1402,7 +1402,7 @@
   "lang": "zh",
   "how": "Written about 150 years later from the records of the Han court.",
   "text": "宣帝地節元年正月，==有星孛于西方，去太白二丈所==。",
-  "en": "In the 1st year of Dijie of Emperor Xuan, 1st month [February-March 69 BCE], ==there was a bushy star in the west, about two zhang from Venus==.",
+  "en": "In the 1st year of Dijie of Emperor Xuan, 1st month [January-February 69 BCE], ==there was a bushy star in the west, about two zhang from Venus==.",
   "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
   "url": "https://archive.org/details/06079782.cn/page/n135",
   "gap": 158
@@ -1652,8 +1652,8 @@
  },
  {
   "year": 22,
-  "when": "Dec-Jan",
-  "title": "Broom star at Zhang",
+  "when": "Nov-Dec",
+  "title": "Bushy star at Zhang",
   "rank": 1,
   "image": "cce-022",
   "w": 153,
@@ -1672,7 +1672,7 @@
   "lang": "zh",
   "how": "Written about 300 years later from the records of the Han court.",
   "text": "王莽地皇三年十一月，==有星孛于張，東南行五日不見==。孛星者，惡氣所生，為亂兵。",
-  "en": "In the 3rd year of Dihuang of Wang Mang, 11th month [December 22], ==there was a bushy star at Zhang [in Hydra]. It moved southeast for five days and was not seen==. A bushy star is born of evil vapors and stands for disorder and war.",
+  "en": "In the 3rd year of Dihuang of Wang Mang, 11th month [November-December 22], ==there was a bushy star at Zhang [in Hydra]. It moved southeast for five days and was not seen==. A bushy star is born of evil vapors and stands for disorder and war.",
   "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
   "url": "https://archive.org/details/06079829.cn/page/n71",
   "gap": 278
@@ -2496,7 +2496,7 @@
  {
   "year": 178,
   "when": "Aug-Sep",
-  "title": "Broom star from Kang into Tianshi for 80 days",
+  "title": "Broom star from Kang into Tianshi for more than 80 days",
   "rank": 1,
   "image": "cce-178",
   "w": 157,

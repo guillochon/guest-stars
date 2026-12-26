@@ -240,6 +240,9 @@ Vanden Broecke 2006) not read.*
   The row still stands under 10 May, with a note.
 - **1377.** Al-Trabulsy takes the month Tammuz for June. It is July, and his stars of 27 Tammuz over Egypt are Basurah's of 27 July.
 - **773.** Ho dates the long star at Shen by the day jiazi, which is that of a Venus entry. Both Tang histories have bingyin, 17 January.
+- **1261, 1518, 1568.** Yau (1988, App. V) converts three days wrongly. No. 287, the red vapor of day xinwei of the 1st month of Zhongtong 2
+  (Yuanshi 4), belongs to 9 February 1261, not 1262. No. 398, day guiyou of the 4th month (Jungjong sillok, year 13), is
+  13 May 1518, not 18 May. No. 664, day jiachen of the 8th month (Mingshi 27), is 18 September 1568, not 25 August.
 - `research/closed_leads.md` ("Catalog errors corrected while extracting") lists misprints in Hasegawa and Yau.
 
 ### 9. The Dresden fire signs of 2 September 1583 were seen on 12 September

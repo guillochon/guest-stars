@@ -11,7 +11,7 @@ import re
 import shutil
 from pathlib import Path
 
-from . import DATA, OUT, ROOT, excerpts, lightcurves
+from . import DATA, OUT, ROOT, citations, excerpts, lightcurves
 from .grade import LANE, grade, overrides
 from .paragraphs import GROUPS, arrangements, paragraphs
 from .places import land, observers, packed, places
@@ -417,6 +417,7 @@ td:nth-child(5) { font-style: italic; }
 tr.rowlead td { background: color-mix(in srgb, var(--lead) 13%, transparent); }
 tbody tr { cursor: pointer; }
 tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent); }
+#detail .src .page, td .page { color: var(--muted); white-space: nowrap; }
 #detail .src a, td a { color: inherit; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 2px; }
 #detail .src a:hover, td a:hover { color: var(--rubric); text-decoration-color: currentColor; }
 .note { color: var(--muted); font-size: 15px; font-style: italic; }
@@ -574,6 +575,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <div class="findrow"><label class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" id="search" placeholder="Search the register: a year, name, culture or source" aria-label="Search the register" autocomplete="off" spellcheck="false"></label><span id="found" class="found" aria-live="polite"></span><a class="dl" href="guest-stars.csv" download type="text/csv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10.5l5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Download CSV</a></div>
     <div class="frame regframe"><div class="tablewrap" id="tablewrap"><table><thead><tr><th data-k="year" aria-sort="ascending"><button type="button">Year</button></th><th data-k="type" aria-sort="none"><button type="button" aria-label="Type">Type</button></th><th data-k="title" aria-sort="none"><button type="button">Event</button></th><th data-k="cultures" aria-sort="none"><button type="button">Recorded in</button></th><th data-k="source" aria-sort="none"><button type="button">Source</button></th></tr></thead><tbody class="pad" hidden><tr><td colspan="5"></td></tr></tbody><tbody id="rows"></tbody><tbody class="pad" hidden><tr><td colspan="5"></td></tr></tbody></table></div><div class="vbar" id="vbar" aria-hidden="true"><div class="thumb"></div></div></div>
     <p class="note">We assigned each type from the wording of the record: we class an object with a tail or motion as a comet, a guest star that stayed in one place as a nova candidate, and a bare “guest star” without more detail as uncertain. Korean dates follow the traditional reign years of the Samguk sagi, and many of its early entries are copied from Chinese histories. The time axis stretches where records crowd together, so a span of fifty years takes more room in a busy century than in a quiet one. While “Compact hidden” is checked, the years that a filter leaves empty are drawn closer together. After 1700 the comets are those that Hasegawa lists as seen by eye, most of them found with telescopes.</p>
+    <p class="note">A page number after the link of a citation, which is not part of the link, is the page of the source that was read for the entry. An AI model did this reading, not a specialist. The CSV file says of each citation how it was checked: the finished entry was read against the source (“checked”), the source was read for the entry (“used”), or a script matched the date (“matched”). It is empty where we have kept no record.</p>
   </section>
   <section style="display:flex;flex-direction:column;gap:12px">
     <h2>Records by century</h2>
@@ -598,7 +600,7 @@ __REQUESTS__
 const EVENTS = (() => {
   const node = document.getElementById("data"), {events, cites, whys, skies} = JSON.parse(node.textContent);
   node.remove();
-  const types = __TYPES__, own = cites.map(([text, url]) => ({text, url}));
+  const types = __TYPES__, own = cites.map(([text, url, where, level]) => ({text, url, where, level}));
   events.forEach(e => {
     e.cites = e.cites.map(k => own[k]); e.sky = (e.sky || []).map(k => skies[k]);
     if (e.why != null) e.why = whys[e.why];
@@ -634,11 +636,13 @@ const yr = y => y < 0 ? (-y) + " BCE" : y + " CE";
 const NS = "http://www.w3.org/2000/svg";
 const el = (n, a = {}, t) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); if (t != null) e.textContent = t; return e; };
 const region = k => `<svg class="region" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--c-${k})"><use href="#r-${k}"/></svg>`;
+// A citation whose source was read for the entry ends in its page. data/citations.csv holds the checks.
 const cites = e => { const f = document.createDocumentFragment(); e.cites.forEach((c, i) => {
   if (i) f.append("; ");
   if (!c.url) { f.append(c.text); return; }
+  const page = () => { if (!["used", "checked"].includes(c.level) || !/^pp?\. /.test(c.where) || /\bpp?\. ?\d/.test(c.text)) return; const s = document.createElement("span"); s.className = "page"; s.textContent = ", " + c.where; s.title = c.level === "checked" ? "This entry was checked against this page" : "This page was read for this entry"; f.append(s); };
   const a = document.createElement("a"); a.href = c.url; a.textContent = c.text; a.target = "_blank"; a.rel = "noopener";
-  a.addEventListener("click", ev => ev.stopPropagation()); f.append(a);
+  a.addEventListener("click", ev => ev.stopPropagation()); f.append(a); page();
 }); return f; };
 const icon = (type, cls) => `<svg class="${cls || ""}" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-${type}"/></svg>`;
 
@@ -4638,7 +4642,7 @@ TYPE_LABEL = {"comet": "Comet", "nova": "Guest star (nova candidate)", "supernov
               "meteor": "Meteor or fireball", "sky": "Sky glow or dimming", "sunspot": "Spot on the Sun", "planet": "Planet by day or planets together",
               "uncertain": "Comet or nova, unclear"}
 CSV_FIELDS = ["year", "year_label", "date", "type", "type_label", "event", "common_name", "recorded_in", "regions",
-              "trust", "description", "sources", "source_urls", "sources_markdown"]
+              "trust", "description", "sources", "source_urls", "sources_markdown", "source_pages", "source_checks"]
 LD = {"@context": "https://schema.org", "@type": "Dataset", "name": "Guest stars: annals of the sky, from antiquity to 1900",
       "description": "Comets, guest stars (novae and supernovae), meteors and fireballs, aurorae, sunspots and other sky events "
                      "recorded in the histories, catalogs and oral traditions of Asia, the Near East, India, Africa, "
@@ -4667,6 +4671,11 @@ Columns:
 - description: what the sources say, with dates worked out.
 - sources: the citations, separated by "; ". source_urls: one URL per citation, in the same order, separated by
   " ; ". sources_markdown: the same pairs as Markdown links.
+- source_pages: the page of each citation, in the same order, separated by " ; "; empty where we have not recorded it.
+  "PDF p. N" counts the pages of the file and not the printed numbers.
+- source_checks: how each citation was checked, in the same order: "checked" (the finished entry was read against the
+  text of the source), "used" (the source was read for the entry), "matched" (a script matched the date with the record in
+  the source), or empty (no record kept). An AI model did the reading, not a specialist.
 
 Notes: the first row with a firm date is 687 BCE; earlier ones are legends, omens told later or undated finds, with a
 nominal year explained in the description. A record seen in several cultures is one row. Events computed from orbits, remnants and tree
@@ -4683,7 +4692,9 @@ def csv_row(e: dict) -> dict:
             "trust": e["grade"], "description": e["detail"],
             "sources": "; ".join(c["text"] for c in e["cites"]),
             "source_urls": " ; ".join(c["url"] for c in e["cites"]),
-            "sources_markdown": "; ".join(f"[{c['text']}]({c['url']})" if c["url"] else c["text"] for c in e["cites"])}
+            "sources_markdown": "; ".join(f"[{c['text']}]({c['url']})" if c["url"] else c["text"] for c in e["cites"]),
+            "source_pages": " ; ".join(c.get("where", "") for c in e["cites"]),
+            "source_checks": " ; ".join(c.get("level", "") for c in e["cites"])}
 
 
 def write_csv(events: list[dict], path: Path) -> None:
@@ -4725,7 +4736,7 @@ def pack(events: list[dict]) -> dict:
     out = []
     for e in events:
         r = {k: v for k, v in e.items() if k not in ("source", "year_label", "type_label", "sky") and not (v == "" and k in BLANK)}
-        r["cites"] = [key(cites, [c["text"], c["url"]]) for c in e["cites"]]
+        r["cites"] = [key(cites, [c["text"], c["url"]] + ([c["where"], c["level"]] if c.get("where") or c.get("level") else [])) for c in e["cites"]]
         if e["sky"]:
             r["sky"] = [key(skies, s) for s in e["sky"]]
         if "why" in r:
@@ -4739,7 +4750,7 @@ def unpack(d: dict) -> list[dict]:
     out = []
     for r in d["events"]:
         e = BLANK | r
-        e["cites"] = [{"text": d["cites"][k][0], "url": d["cites"][k][1]} for k in r["cites"]]
+        e["cites"] = [dict(zip(("text", "url", "where", "level"), d["cites"][k])) for k in r["cites"]]
         e["sky"] = [d["skies"][k] for k in r.get("sky", [])]
         if "why" in r:
             e["why"] = d["whys"][r["why"]]
@@ -4772,12 +4783,12 @@ def to_tracks(events: list[dict], arcs: list[dict], first: int) -> None:
 
 def build() -> Path:
     events = []
-    over = overrides(DATA / "grades.csv")
+    over, checks = overrides(DATA / "grades.csv"), citations.load()
     with (DATA / "timeline.csv").open(encoding="utf-8") as f:
         for r in csv.DictReader(f):
             r["year"] = int(r["year"])
             r["cultures"] = r["cultures"].split("|")
-            r["cites"] = cite(r["source"])
+            r["cites"] = [c | citations.check(r, c["text"], checks) for c in cite(r["source"])]
             r["sky"] = sky(r)
             r["grade"], r["why"] = grade(r, over)
             events.append(r)

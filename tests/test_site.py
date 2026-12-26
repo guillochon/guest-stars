@@ -28,6 +28,8 @@ def test_csv_matches_register():
         # Every source is linked: add a pattern to CITATIONS in src/egs/timeline.py for a new one.
         assert all(c["url"].startswith("http") for c in e["cites"]), (e["year"], e["title"], e["source"])
         assert (r["trust"], r["description"]) == (e["grade"], e["detail"])
+        assert r["source_pages"].split(" ; ") == [c.get("where", "") for c in e["cites"]]
+        assert r["source_checks"].split(" ; ") == [c.get("level", "") for c in e["cites"]]
     # No two date ranges of computed markers overlap on a track.
     spans = sorted((e["track"], e["lo"], e["lo"] + OPEN if e["hi"] is None else e["hi"])
                    for e in events if e.get("computed") and e.get("lo") is not None)

@@ -20,6 +20,11 @@ Columns:
 - description: what the sources say, with dates worked out.
 - sources: the citations, separated by "; ". source_urls: one URL per citation, in the same order, separated by
   " ; ". sources_markdown: the same pairs as Markdown links.
+- source_pages: the page of each citation, in the same order, separated by " ; "; empty where we have not recorded it.
+  "PDF p. N" counts the pages of the file and not the printed numbers.
+- source_checks: how each citation was checked, in the same order: "checked" (the finished entry was read against the
+  text of the source), "used" (the source was read for the entry), "matched" (a script matched the date with the record in
+  the source), or empty (no record kept). An AI model did the reading, not a specialist.
 
 Notes: the first row with a firm date is 687 BCE; earlier ones are legends, omens told later or undated finds, with a
 nominal year explained in the description. A record seen in several cultures is one row. Events computed from orbits, remnants and tree

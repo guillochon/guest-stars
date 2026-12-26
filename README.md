@@ -89,6 +89,13 @@ every push to `main`. Each citation in its source column links to the cited
 work; the patterns are `CITATIONS` in `src/egs/timeline.py`, and `egs timeline`
 prints any citation that matches none of them.
 
+`data/citations.csv` records how the citations have been checked: the text that was used, the page, and the level
+(`matched`: a script matched the date; `used`: the source was read for the entry; `checked`: the finished entry was read
+against the source). An AI model did the reading. After an edit to an entry's date, title or description, `matched` no longer
+counts and `checked` counts as `used`. `research/ho1962_check.py` and `research/match_citations.py` match the numbered
+catalogs (both need `bibctl`), and `research/match_histories.py` matches the Chinese dynastic histories by the day.
+`research/recheck_list.py` ranks the entries by how much a new reading of their sources would add. When you write or change an entry, record its sources with `egs.citations.record`.
+
 `egs infographic` draws the numbers of the catalog as one picture for a post on X (2160 by 2700 pixels), with
 its alt text in the `.txt` file. Run it again whenever the catalog has grown. It needs Chrome or Chromium, and
 a network connection for the fonts. `social/` is not in git. The count of new findings comes from the grades in
