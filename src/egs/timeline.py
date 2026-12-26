@@ -226,10 +226,10 @@ details.centtable tbody tr:hover td { background: none; }
 #chart .ev.g-uncertain use { opacity: .45; }
 #chart .ev.g-story use { opacity: .3; filter: grayscale(1); }
 #chart .ev .conf { fill: none; stroke: currentColor; stroke-width: 1.2; stroke-opacity: .55; }
-/* a recorded event's icon brightens under the pointer; a dim one also becomes more solid */
-#chart .ev:not(.ghost):hover use { filter: brightness(1.35); }
-#chart .ev.g-uncertain:hover use { opacity: .8; }
-#chart .ev.g-story:not(.ghost):hover use { opacity: .65; filter: grayscale(1) brightness(1.35); }
+/* a recorded event's icon brightens under the pointer, or under one of its object's arcs; a dim one also becomes more solid */
+#chart .ev:not(.ghost):hover use, #chart .ev.over:not(.ghost) use { filter: brightness(1.35); }
+#chart .ev.g-uncertain:hover use, #chart .ev.g-uncertain.over use { opacity: .8; }
+#chart .ev.g-story:not(.ghost):hover use, #chart .ev.g-story.over:not(.ghost) use { opacity: .65; filter: grayscale(1) brightness(1.35); }
 #chart .ev.below, #chart .join.below { display: none; }
 /* The filters stick to the top of the page once it scrolls past them; the notes on the levels scroll away beneath. */
 html { scroll-padding-top: calc(var(--bar, 0px) + 12px); }
@@ -285,7 +285,7 @@ html { scroll-padding-top: calc(var(--bar, 0px) + 12px); }
 #chart .span { stroke: var(--muted); stroke-width: 3; opacity: .22; stroke-linecap: round; }
 #chart .span.open { stroke-dasharray: 3 4; }
 #chart .ghost use { color: var(--muted); opacity: .42; }
-#chart .ghost:hover use, #chart .ghost.on use { opacity: .8; }
+#chart .ghost:hover use, #chart .ghost.over use, #chart .ghost.on use { opacity: .8; }
 .ghosticon { width: 19px; height: 19px; color: var(--muted); opacity: .5; }
 .lanes .tracklabel { font-family: var(--body); font-style: italic; font-size: 12px;  letter-spacing: 0; color: var(--muted); }
 .lanes .tracklabel svg.region { width: 18px; height: 18px; }
@@ -700,7 +700,10 @@ const yearAt = x => { let a = 0, b = Y1 - Y0; while (b - a > 1) { const m = (a +
 // then T CrB, then the supernova remnants, long-period comets, solar storms and meteorite craters, packed so that no two
 // ranges of dates overlap on a track. TRACK(k) is the middle of track k.
 const NTR = 1 + Math.max(...EVENTS.filter(e => e.computed).map(e => e.track));
-const TRACK = k => 44 + k * 17;
+// The first tracks hold the periodic comets and T CrB (to_tracks leaves them be). Each stands far enough
+// from the next for its arcs and their intervals; the tracks below hold single markers and lie closer.
+const BOWED = 5;
+const TRACK = k => 60 + Math.min(k, BOWED - 1) * 32 + Math.max(0, k - BOWED + 1) * 17;
 const LH = 84, TOP = TRACK(NTR) - 2, H = TOP + LANES.length * LH + 34;
 
 const chart = document.getElementById("chart");
@@ -780,14 +783,22 @@ function layOut() {
     // a cubic whose two control points sit at the same height, so the arc rises from both ends
     // without overshooting; it stays below the year labels at the top
     const x1 = m1.x, x2 = m2.x, top = Math.min(y1, y2) - 11, dx = x2 - x1;
-    const apex = Math.max(30, top - Math.min(60, dx * .22));
+    // Among the unrecorded events the bow is low, to stay clear of the track above.
+    const high = top < TOP, apex = Math.max(30, top - Math.min(high ? 18 : 60, dx * .22));
     const path = el("path", {class: "arc", "data-t": a.kind === "nova" ? "nova" : "comet", "data-a": ai, d: `M${x1},${y1 - 11} C${x1 + dx * .3},${apex} ${x2 - dx * .3},${apex} ${x2},${y2 - 11}`});
     const t = el("title"); t.textContent = `${a.label}: ${yr(m1.e.year)} to ${yr(m2.e.year)}`; 
     // a wide unseen copy of the arc, so that the pointer need not be on the thin line
     const ends = {"data-p": p.i, "data-q": q.i};
     const reach = el("path", {...ends, class: "archit", "data-a": ai, "data-t": a.kind === "nova" ? "nova" : "comet", d: path.getAttribute("d")}); reach.append(t);
     arcLayer.append(path, reach);
-    arcLayer.append(el("text", {...ends, class: "arclabel", "data-a": ai, "data-t": a.kind === "nova" ? "nova" : "comet", x: (x1 + x2) / 2, y: .25 * (y1 + y2 - 22) / 2 + .75 * apex + 13, "text-anchor": "middle"}, `${m2.e.year - m1.e.year - (m1.e.year < 0 && m2.e.year > 0 ? 1 : 0)} yr`));
+    // The interval sits under the middle of the bow. Where one end is far below, among the records, the middle
+    // of the curve runs through other tracks, so the interval stays by the upper end.
+    const labelAt = () => {
+      if (!high || Math.abs(y2 - y1) < 20) return {x: (x1 + x2) / 2, y: .25 * (y1 + y2 - 22) / 2 + .75 * apex + 13};
+      const [from, to] = y1 < y2 ? [x1, x2] : [x2, x1];
+      return {x: from + .19 * (to - from), y: top - .5};
+    };
+    arcLayer.append(el("text", {...ends, class: "arclabel", "data-a": ai, "data-t": a.kind === "nova" ? "nova" : "comet", ...labelAt(), "text-anchor": "middle"}, `${m2.e.year - m1.e.year - (m1.e.year < 0 && m2.e.year > 0 ? 1 : 0)} yr`));
   }));
   // loose ties: a dotted line from a computed return to each record within a year of it
   ARCS.forEach((a, ai) => a.pts.forEach((p, n) => p.loose.forEach(li => {
@@ -803,7 +814,11 @@ function layOut() {
 }
 layOut();
 // Pointing at an arc or its interval lights all the arcs of that object, as selecting one of its events does.
-const overArcs = ai => arcLayer.querySelectorAll(".arc, .arclabel").forEach(x => x.classList.toggle("over", x.dataset.a === ai));
+const overArcs = ai => {
+  const linked = new Set(ARCS[ai]?.pts.map(p => p.i));
+  arcLayer.querySelectorAll(".arc, .arclabel").forEach(x => x.classList.toggle("over", x.dataset.a === ai));
+  chart.querySelectorAll(".ev").forEach(g => g.classList.toggle("over", linked.has(+g.dataset.i)));
+};
 arcLayer.addEventListener("pointerover", ev => overArcs(ev.target.closest("[data-a]")?.dataset.a));
 arcLayer.addEventListener("pointerout", () => overArcs());
 // The icons and the lines that join them exist only near the span in view: the chart is cut into
