@@ -50,10 +50,8 @@ Articles (ask for a scan; they are short):
 | Article | Look up |
 |---|---|
 | **Ramsey 2006**, Syllecta Classica 17 | The whole catalog, and the appendix of non-comets for the items of 193 and 208. |
-| **Link 1962 and 1964**; **Seydl 1955** | The aurora catalogs: 155 rows titled "Aurora listed in …" and 18 that cite Seydl have no description without them. |
 | **Hattori et al. 2021**, PASJ 73, 1367 | The 1788 aurora at Mizuhara. |
 | **Jun Yong Hoon 2020**, KJHS 42(1), 29 | Which early Samguk sagi records copy Chinese ones. |
 | **Okazaki & Yokoo 1983** | The Việt sử lược records, 1040–1225. |
-| **Vernet 1982**, Rev. Inst. Egipcio 21 | The Andalusian sky records. |
 | **Green & Orchiston 2004** | Mahutonga as a possible supernova record. |
 | **Giorgobiani & Ramishvili 2002** | Comets in Georgian sources. |

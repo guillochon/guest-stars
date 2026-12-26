@@ -26,7 +26,6 @@ get goes to `research/sources_wanted.md`. None of what follows is confirmed.
 - **Remnants to watch:** Perun (G329.9-0.5) and G15.9+0.2, whose expansion has not been measured; 3C 58, 3,700 to 7,000 years.
 - **1690 (finding 132):** a search of variable-star, X-ray and Gaia catalogs within 0.5° found no old nova. Ultraviolet and
   hydrogen-light images were not checked.
-- **1741 star at Krommenie:** the original is Struyck 1753, p. 66. How long was it seen?
 - **Guest star of July or August 1744 in Scorpius** (Ota Nanpo's list): no day, no brightness. Its source, the *Hoeiki* (泡影記), is not found. The gazetteers and Japanese books within our reach have no second record (test 185); most Qing gazetteers are not among them.
 - **Mayer's star beside Venus, 20 April 1777:** probably HIP 22903 (test 177). Mayer's printed account, with the angle and distance, would decide it.
 - **Bonn star that vanished:** BD+5 4542, logged on 26 and 31 October 1853. Nothing brighter than 12.9 is near the place now. Only the zone sheets in Bonn could take it further. The other three checked are probably slips (test 175).
@@ -37,7 +36,7 @@ get goes to `research/sources_wanted.md`. None of what follows is confirmed.
 - **T Coronae Borealis in 1866:** a boy at Hartford, Augustus Taft, is said to have found it while it still brightened. The dates contradict each other; look for the *Hartford Times* and *Courant* of May 1866.
 - **T Coronae Borealis, 1866-1879:** Schönfeld's series is on the curve (test 188). Backhouse's own series (*Observations of Variable Stars Made in the Years 1866-1904*, Sunderland 1905) and Krueger's 12 estimates were not found; Schaefer's table (2023) has them.
 - **T Aurigae in 1892:** American newspapers give 5.3 on 9 February (Vassar), a brightening after 16 February and 10.5 in August (Lick). Only the scanned text was read (`papers/reports/res-europe-5.md`, item 50).
-- **P Cygni, 1607-1626:** the originals behind the table of de Groot et al. (2001) are not traced (Kepler 1609, Mayer, Bayer, Schiller). It puts Brengger in June 1602, while Kepler's letters have him in 1607. Müller & Hartwig (1918), p. 444, should name each source. The tract of Mulerius itself (Royal Library, The Hague) may say more.
+- **P Cygni, 1607-1626:** Müller & Hartwig (1920), pp. 444-446, name the observers but not always the book. Not traced: Mayr in 1613, Bayer in January 1625, Schiller in 1625 and 1626, and Carolus Piso (1619), p. 10, on the star seen in Rome in 1603.
 - **Eta Carinae:** Australian newspapers of the 1840s may hold more estimates than Mitchell's of 13 February 1846.
 - **S Andromedae:** S. M. Blake of Bellows Falls, Vermont, is said to have found it on 27 August 1885.
 - **Was there a star in 1016?** The Chinese court reported the Zhou Bo star seen again on 15 May 1016, with no position. It stands alone: the Moroccan and Japanese witnesses are copying errors (findings 129 and 229).
@@ -56,7 +55,6 @@ get goes to `research/sources_wanted.md`. None of what follows is confirmed.
 - **1580 comet:** Pskov year 7088 ended in Aug 1580; the October comet falls in 7089.
 - The Armenian date of the comet of 989 (5 August) places it before the Chinese discovery. The conversion rests on the feast of the
   Dormition, which Armenians keep near 15 August, so it needs a check.
-- An Urartian cuneiform text may name a comet (Grekyan, Aramazd 13); it would be the first from Urartu.
 - **893.** Is the comet of 6 May 893 (Ho 315, Hasegawa 487) a copy of the one of 12 May 891, as Neuhäuser and co-authors hold? We keep it
   in the row of 891. The day yiyou fits both years, so it decides nothing. The entry of 893 has its own weather and its own length (37
   days, over 20 zhang), which speaks for a second comet; the path from Santai to Tianshi is the same.
@@ -137,8 +135,6 @@ get goes to `research/sources_wanted.md`. None of what follows is confirmed.
   (361 CE); not yet a row.
 - **Hydatius numbering:** two rows of the 450s both cite "Hydatius 151"; Burgess 1993 would settle it.
 - **1530:** Margaret of Austria died Dec 1, 1530 by most accounts; the row follows Pingré's Nov 30.
-- 955 June (Link) may be the headless dragon that the Chronicon Aquitanicum has in 956.
-- 1309 Feb 26 (Link) is 1307 Feb 26 in Fritz, with the same day and place.
 - Fritz lists some fireballs as auroras: 17 November 1623, and probably 19 July 1686.
 - Tycho Brahe's log (Historia coelestis, 1666) has three nights with "chasmata" that a search of its scanned text can find (1590, 1592,
   1595). It should be read for more. His weather diary (printed 1876) is in the register in full: 77 nights, matching la Cour's table.

@@ -159,6 +159,7 @@ year,title,grade,reason
 916,Comet seen from England,uncertain,A bare entry in Chambers's list with no text or description.
 931,Fighting stars before the Hungarians came,uncertain,Told by a 14th-century writer as an omen of the Hungarian invasion; no contemporary description.
 932,Fire from the sky over Connacht,uncertain,Fire from the sky in a 17th-century compilation; it may have been lightning rather than an aurora.
+941,A wonderful sign at Saint Gall,uncertain,The annals say only that a sign appeared; they do not say what was seen.
 943,Broom star at Jiao pointing west,record,Only Pingré's listing supports the European side; the single strongest report is a dated chronicle entry.
 951,A meteorite fell on Kairouan,record,"A chronicle reports a stone fall, but no meteorite was recovered; a dated observation."
 951,An inflamed stone at Augsburg,record,"A chronicle describes a stone fall dated 950 or 952, but no meteorite was recovered."
@@ -198,11 +199,11 @@ year,title,grade,reason
 1098,A shower over the battle at Antioch,uncertain,Told by Matthew Paris over a century later as a shower during a crusader battle.
 1098,Comet reported in Asia Minor,record,"Robert the Monk, a contemporary, describes a comet on the night Antioch fell."
 1103,Comet in the west reported in Europe,uncertain,A bare entry in Chambers's list; Hasegawa queries the year.
-1106,Aurora listed in Syria,uncertain,Catalog entries with no description; the two catalogs are not independent observers.
 1109,Comet in the Milky Way reported in Europe,record,Several English chroniclers report this comet; more than a bare Pingré listing.
 1114,Comet reported in Europe,record,The Anglo-Saxon Chronicle describes a star with a long train for many nights in late May.
 1115,Comet reported in Europe,record,The Annals of Margam note the comet in the year; a contemporary annal entry.
-1119,Aurora listed in Armenia and Asia Minor,uncertain,Catalog entries with no description; no independent observers are named.
+1106,Fiery armies in the sky,record,The catalogs that list it under Syria and Europe are not independent observers.
+1119,Pillars of fire before the Field of Blood,record,Only one chronicle describes it; the catalogs are not independent observers.
 1155,Comet reported in Europe,record,The Chronicle of Admont dates a comet to 5 May; Pingré's Halley guess does not fit.
 1157,Comet reported in Nuremberg,uncertain,Known only from Chambers' late list as cited by Hasegawa; no contemporary text in hand.
 1165,Comet in the north reported in Europe,record,The Chronicle of Melrose reports two comets in August before sunrise.
@@ -283,8 +284,6 @@ year,title,grade,reason
 1533,Smoking star glossed as Venus,uncertain,"The codex's own gloss calls the smoking star Venus, so whether it was a comet is unclear."
 1534,Star at Tengshe,record,"The Chinese record is solid, but the European side is only a bare Pingré listing, so one region stands."
 1535,"Sky sign of 4 Reed, still smoking in 1537",uncertain,A painted sky sign shown still smoking two years later; whether it was a meteor or comet is unclear.
-1536,Aurora from 6 to 7 in the evening,uncertain,Only cited years later in another broadsheet's list of earlier aurorae; no description of its own.
-1536,Aurora in the early evening,uncertain,Only cited years later in another broadsheet's list of earlier aurorae; no description of its own.
 1536,Star beside Tianbang,record,A Mingshi star with a dated track through named asterisms; the rule flagged 'Milky Way' as milk rain.
 1538,Broom star in the west,record,Apian observed and measured the comet from 17 to 21 January 1538.
 1541,Comet in Europe,uncertain,Known only through Pingré and later writers or compilers; no contemporary eyewitness account survives.

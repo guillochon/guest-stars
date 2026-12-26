@@ -95,12 +95,15 @@
   {"date": "1574-03-15", "who": "Tycho Brahe", "culture": "Europe", "source": "Ruiz-Lapuente 2004", "mag": 6.0, "limit": "fainter", "at": "Herrevad Abbey, Scania", "about": true}
 ]},
 {"year": 1600, "when": "Aug 18", "title": "P Cygni, Blaeu's new star", "note": "The star stayed at the third magnitude for six years or more and then faded slowly. Observers disagree about when the naked eye lost it: Schickard and Chiaramonti could not see it in 1623, but Froidmont wrote in about 1626 that it could still be seen.", "points": [
+  {"date": "1602-03-15", "who": "David Fabricius", "culture": "Europe", "source": "Müller & Hartwig 1920, p. 444", "mag": 3, "label": "March 1602"},
+  {"date": "1602-06-15", "who": "Johann Georg Brengger", "culture": "Europe", "source": "Müller & Hartwig 1920, p. 444", "mag": 3, "label": "June 1602"},
+  {"date": "1625-01-05", "who": "Johann Bayer, not quite of the sixth magnitude", "culture": "Europe", "source": "Müller & Hartwig 1920, p. 445", "mag": 6, "label": "January 1625"},
   {"date": "1600-08-18", "who": "Willem Blaeu", "culture": "Europe", "source": "de Groot 1969", "mag": 3, "at": "Amsterdam"},
   {"date": "1601-11-15", "who": "Johannes Kepler", "culture": "Europe", "source": "Kepler, Opera omnia 2, ed. Frisch 1859", "label": "November 1601"},
   {"date": "1604-12-20", "who": "Michiel Coignet, who says that it has not yet disappeared", "culture": "Europe", "source": "Meskens 2020", "at": "Antwerp"},
   {"date": "1607-09-01", "who": "Johann Georg Brengger, who found it unchanged after six years", "culture": "Europe", "source": "Kepler, Opera omnia 2, ed. Frisch 1859", "mag": 3, "at": "Kaufbeuren"},
   {"date": "1622-12-21", "who": "Wilhelm Schickard, out of sight for the naked eye", "culture": "Europe", "source": "Kepler, Opera omnia 2, ed. Frisch 1859", "mag": 6, "at": "Tübingen", "label": "winter of 1622-23", "limit": "fainter"},
-  {"date": "1618-12-18", "who": "Nicolaus Mulerius, who found it had grown less", "culture": "Europe", "source": "Mulerius 1618, in Reitsma 1858, p. 183", "at": "Groningen", "label": "December 1618"},
+  {"date": "1618-12-18", "who": "Nicolaus Mulerius, who found it had grown less", "culture": "Europe", "source": "Mulerius 1618, p. 24", "at": "Groningen", "label": "December 1618"},
   {"date": "1621-07-01", "who": "Fortunio Liceti, who relied on others", "culture": "Europe", "source": "Liceti 1623, p. 264", "at": "Padua", "label": "1621"},
   {"date": "1623-07-01", "who": "Scipione Chiaramonti, who found no trace", "culture": "Europe", "source": "Chiaramonti 1628, p. 388", "mag": 6, "at": "Cesena", "label": "1623", "limit": "fainter"},
   {"date": "1626-07-01", "who": "Libert Froidmont", "culture": "Europe", "source": "Froidmont 1627, p. 143", "at": "Louvain", "label": "about 1626"}
@@ -155,6 +158,11 @@
   {"date": "1605-10-08", "who": "European astronomers, Kepler among them", "culture": "Europe", "source": "Clark & Stephenson 1977", "mag": 4.7, "err": 0.25, "at": "Prague"}
 ]},
 {"year": 1655, "when": "", "title": "P Cygni's second outburst", "note": "The old records give only whole magnitudes. The naked eye sees no star fainter than about the sixth.", "points": [
+  {"date": "1654-07-01", "who": "Giovanni Battista Hodierna", "culture": "Europe", "source": "Müller & Hartwig 1920, p. 445", "mag": 6, "label": "1654"},
+  {"date": "1655-07-01", "who": "Giovanni Battista Hodierna", "culture": "Europe", "source": "Müller & Hartwig 1920, p. 445", "mag": 5, "label": "1655"},
+  {"date": "1660-07-01", "who": "Ismaël Boulliau, barely of the fourth magnitude", "culture": "Europe", "source": "Müller & Hartwig 1920, p. 445", "mag": 4, "label": "middle of 1660"},
+  {"date": "1660-12-15", "who": "Ismaël Boulliau, barely of the sixth magnitude", "culture": "Europe", "source": "Müller & Hartwig 1920, p. 445", "mag": 6, "label": "end of 1660"},
+  {"date": "1661-07-01", "who": "Ismaël Boulliau, who could not see it", "culture": "Europe", "source": "Müller & Hartwig 1920, p. 445", "mag": 6, "label": "1661", "limit": "fainter"},
   {"date": "1657-07-01", "who": "Johannes Hevelius", "culture": "Europe", "source": "Hevelius 1677", "mag": 3, "at": "Danzig", "label": "1657"},
   {"date": "1658-07-01", "who": "Johannes Hevelius", "culture": "Europe", "source": "Hevelius 1677", "mag": 3, "at": "Danzig", "label": "1658"},
   {"date": "1659-07-01", "who": "Johannes Hevelius", "culture": "Europe", "source": "Hevelius 1677", "mag": 3, "at": "Danzig", "label": "1659"},

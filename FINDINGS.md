@@ -445,7 +445,7 @@ Vanden Broecke 2006) not read.*
 *Strong. Checked 2026-12-21. One web search found nothing*
 - **Claim.** Lists of aurorae have a night of many-colored battle lines on 1 February in France under 917 (Orderic Vitalis, in Martínez Usó & Marco Castillo 2017), 918 (Link), 919 (annals of Sainte-Colombe at Sens) and 923 (Newton). It is one night, and 919 is right.
 - **Evidence.** The words are nearly the same in all the texts we could read (the annals of Sens, SS 1, p. 104, and the Historia Francorum Senonensis, SS 9, p. 365). The history gives no year, but says the quarrel of king and magnates came then and
-  that Duke Richard died in the third year after it. He died on 1 September 921. The annals have 919 outright.
+  that Duke Richard died in the third year after it. He died on 1 September 921. The annals have 919 outright. Link reaches 918 by the same count, back from a death in 921.
 - **Why it matters.** Counts of aurorae by year took this one as two to four.
 - **Register.** 919 Feb 1 (merged from 918 and 923).
 
@@ -470,12 +470,12 @@ Vanden Broecke 2006) not read.*
 
 ### 90. The "aurora" of 13 January 888 is a sign of heaven at an emperor's death
 *Strong for the source. Checked 2026-12-21 in the text only*
-- **Claim.** Link lists an aurora on 13 January 888. That is the day Emperor Charles the Fat died. The Bavarian continuation of the Annals of Fulda (SS 1, p. 405) says that many saw "the sky open" from then until his burial at Reichenau, to show that God
+- **Claim.** Link lists an aurora on 13 January 888, from this same passage. That is the day Emperor Charles the Fat died. The Bavarian continuation of the Annals of Fulda (SS 1, p. 405) says that many saw "the sky open" from then until his burial at Reichenau, to show that God
   took him in. It gives no color or light and no single night. An aurora may lie behind it, but it should not be counted as a dated one.
 - **Register.** 888 Jan 13 (now uncertain).
 
 ### 91. The aurora of "953" over Brescia was seen on 31 October 970
-*Strong that it is one text, likely for the year. Checked 2026-12-21 in the texts only; Link's own entry not read*
+*Strong that it is one text, likely for the year. Checked 2026-12-21 in the texts; Link's entry read 2026-12-25: it quotes Malvezzi, and dates the words to February 962 by the coronation of Otto I*
 - **Claim.** Jacopo Malvezzi's fifteenth-century chronicle of Brescia has a white pillar up to the pole star in a flaming, dawn-like sky, in a chapter that opens with Otto I and "about 953". Dall'Olmo and our register had it there. The words come from a note in a
   Monza manuscript of Paul the Deacon, which Muratori printed in the preface to his edition (RIS 1): 31 October, indiction 14, "in the reign of Otto, father of Otto the younger".
 - **The year.** Otto I was emperor from 962 to 973. Indiction 14 then ran from September 970 to August 971, or through 971 where it began in January. North Italy commonly began it in September, so 970 is likelier. The Moon was nearly new in 970, and had set by cockcrow in 971.
@@ -1539,8 +1539,9 @@ the first Persian identification is not ours. Iranian journals were not searched
 
 ### 190. Scheiner's "nova" of 1612 was an ordinary star that Jupiter passed
 
-*Strong. Added 2026-12-23 (`research/scheiner_1612.py`). Winnecke (1878), who worked out the place, is unread and may have named the star.*
+*Strong, but not new: Winnecke (1878) named the same star. Added 2026-12-23 (`research/scheiner_1612.py`), corrected 2026-12-25.*
 
+- **Known before.** Winnecke (Vierteljahrsschrift der Astronomischen Gesellschaft 13, 283-288) found the star Lalande 18886, of magnitude 7.8. Its place, brought to our epoch, is HD 83225 within about 45". Winnecke still thought that it might have been a variable or new star in 1612. Ours is the fit to the drawings and the case that it was an ordinary star.
 - Eight drawings fit HD 83225 (magnitude 8.0) to 2.5' with one scale; the three other stars near do worse. The Moon stood 4 degrees from Jupiter on 10 April.
 - **Could be wrong.** Scheiner called it as bright as the moons of Jupiter, 2.5 magnitudes brighter than this star is.
 
@@ -1981,13 +1982,13 @@ the first Persian identification is not ours. Iranian journals were not searched
 
 ### 242. Mulerius saw P Cygni fading by December 1618, and writers disagreed about when it vanished
 
-*Likely; the fading itself was known. Added 2026-12-24, corrected 2026-12-25. We first wrote that Mulerius dates the first fading. De Groot, Sterken & van Genderen (2001), after Müller & Hartwig (1918), already have the star near magnitude 4 in about 1609 and near 5 to 5.5 in 1613-1617.*
+*Likely; the fading itself was known. Added 2026-12-24, corrected 2026-12-25. We first wrote that Mulerius dates the first fading. De Groot, Sterken & van Genderen (2001), after Müller & Hartwig (1920), already have the star near magnitude 4 in about 1609 and near 5 to 5.5 in 1613-1617.*
 
 - **Claim.** Nicolaus Mulerius of Groningen wrote in a tract on the comet of 1618 that the new star "by the Swan's breast" had stood for 18 years and had "little by little" grown less. We found no paper that cites this for P Cygni.
 - **When it vanished.** Schickard at Tübingen lost it in the winter of 1622-23, and Chiaramonti at Cesena could not find it in 1623, even with a telescope. Froidmont at Louvain wrote in about 1626 that it could still be seen. A star near the limit of the eye would give such a split.
 - **Known before.** Riccioli (1651) already set Liceti, Chiaramonti, Gloriosi and Argoli side by side. Froidmont is not in Riccioli's passage nor in the table of 2001.
-- **Evidence.** All passages were read on page images; Mulerius is quoted by Reitsma in *Album der Natuur* 1858, p. 183.
-- **Could be wrong.** Mulerius gives no magnitude. Froidmont mentions the star in passing, and "26 years" may be a sum. Chiaramonti wanted the star gone. Zsoldos (2010, 2020) and Meskens (2020) name P Cygni but quote none of these four on it. Müller & Hartwig is unread.
+- **Evidence.** All passages were read on page images; Mulerius is at p. 24 of the tract, which Reitsma quotes in *Album der Natuur* 1858, p. 183. The tract puts the star "in the Milky Way".
+- **Could be wrong.** Mulerius gives no magnitude. Froidmont mentions the star in passing, and "26 years" may be a sum. Chiaramonti wanted the star gone. Zsoldos (2010, 2020) and Meskens (2020) name P Cygni but quote none of these four on it. Müller & Hartwig (1920, pp. 444-446, read 2026-12-25) do not name Mulerius or Froidmont. By their account Schickard's pupils still saw the star by eye in the spring of 1623, and Schiller believed that it was there in August 1626, which fits a star at the limit of sight.
 - **Register.** 1600 Aug 18, 1655.
 
 ### 243. The Japanese comet of 17 February 1029 is not the comet of 1033
@@ -2021,7 +2022,7 @@ the first Persian identification is not ours. Iranian journals were not searched
 
 ### 246. Most unexplained dim or colored Suns in the register are not volcanic, and neither are the blue Suns of 1095 and 1270
 
-*That few of them follow a large eruption: strong. That 1095 and 1270 were smoke: likely. Added 2026-12-25. Bauch (2023) already notes that the ice dates do not fit the blue Sun of 1465. We found no such test of a whole list in SciX, but Stothers & Rampino (1983) compared dry fogs with Greenland ice and is not read.*
+*That few of them follow a large eruption: strong. That 1095 and 1270 were smoke: likely. Added 2026-12-25. Bauch (2023) already notes that the ice dates do not fit the blue Sun of 1465. We found no such test of a whole list in SciX, but Stothers & Rampino (1983) compared dry fogs with Greenland ice. Their fogs of 44 BCE, 536 and 626 are among our known cases; they add 217 BCE, 1258 and a fog after 469.*
 
 - **The test.** We took the 48 rows from 200 BCE to 1883 in which the Sun itself was dim, blue or blood-red, and the eruptions of HolVol 1.1 (Sigl & Toohey 2024). A match is an eruption from two years before to one year after. The rule was fixed before the matches were run.
 - **It finds the known ones.** Of 12 Suns that studies already tie to eruptions, 10 match an eruption of 5 Tg of sulfur or more, against 1.0 by chance. (1256 matches Samalas by accident: its smoke came from Medina.) Some of these eruptions were dated with the help of the same texts.
@@ -2124,7 +2125,7 @@ the first Persian identification is not ours. Iranian journals were not searched
 | 186 | Was U Leonis ("Nova Leonis 1855") an asteroid? | *Null.* None of 446 of the first 450 asteroids stood within 1.5 degrees on 22 January 1854 or 18 January 1855. The observer doubted the first sighting, so it is probably a slip. | not kept |
 | 187 | Do the records that Hasegawa (1980) merges with a neighbor hide a lost comet or guest star? | *Only 1029 (no. 243).* The Japanese comets of 5 September 1057 and 28 August 1223 fit their years by day name, but are probably those of 1056 and 1222 entered a year late. The day names come from the *Dainihonshi*; the older chronicles have none. For 1057, the eclipse three days before was visible at Kyoto in 1056 (0.37 of the Sun's width), not in 1057. Seven merges stay open (349, 501, 864, 1382, 1399, 1576, 1624). Ho's numbers were matched by machine text, so a case could be missed. | `research/eclipse_1056.py` |
 | 188 | How did T Coronae Borealis fade after 1866? | *A long tail, known from Schaefer (2023).* Schönfeld's 473 step comparisons at Mannheim, put on Tycho-2 magnitudes, give V 9.35 in 1867, 9.7 to 9.8 in 1869-1871 and 10.2 from November 1871 to June 1875. The zero point may be off by about 0.2. | `research/tcrb_schonfeld.py` |
-| 189 | Do the tracts on the comets of 1618 mention P Cygni? | *Null.* 16 works in the machine-read text of archive.org: none names the star in the Swan. That text is poor for old German type, and the tract of Mulerius was not among them. | not kept |
+| 189 | Do the tracts on the comets of 1618 mention P Cygni? | *Null.* 16 works in the machine-read text of archive.org: none names the star in the Swan. That text is poor for old German type, and the tract of Mulerius, which does name it (finding 242), was not among them. | not kept |
 | 190 | Was the star that Pogson reports in M80 in 1863 and 1864 an asteroid? | *Not one of the first 300.* None brighter than magnitude 14 stood within 1.2 degrees on those nights. A second outburst of T Scorpii is not confirmed; Wehlau et al. (1990) already discuss the report. | not kept |
 | 191 | Do dimmed, blue or blood-red Suns follow eruptions dated in polar ice? | *Not the unexplained ones (no. 246).* 5 of 36 fall near an eruption of 1 Tg of sulfur or more, against 10.9 by chance; for 5 Tg, 2 against 3.4. | `research/dim_suns.py` |
 | 192 | Do the full lists of strange Suns in China and Korea follow eruptions dated in polar ice? | *No link found (no. 247).* 11 of 92 years in China and 3 of 19 in Korea fall near an eruption of 5 Tg of sulfur or more, against 8.6 and 2.3 by chance. | `research/strange_suns.py` |

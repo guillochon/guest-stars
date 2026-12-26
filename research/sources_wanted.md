@@ -19,30 +19,25 @@ If a site shows a login that you do not have, skip the item. A finished item com
    Save each entry with a star and its date. Did anyone outside the court see the stars of 1592, or the supernova of 1604?
 2. **Schaefer 2023**, supplementary table (3 minutes). Open https://doi.org/10.1093/mnras/stad735, then "Supplementary data", and download the file of
    visual magnitudes of T Coronae Borealis (2,621 lines). We have Schönfeld's from the printed notes; the table adds Schmidt's and Backhouse's of 1866-1879 on the modern scale.
-3. **Shylaja 2026** (2 minutes), PDF: https://doi.org/10.1007/s12036-026-10162-3, or the journal's own site, https://www.ias.ac.in/article/fulltext/joaa/047/0039 (we built this link). Did astrolabes mark earlier eruptions of T Coronae Borealis? Details below.
-4. **Dutch newspapers of spring 1681** (10 minutes): https://www.delpher.nl/nl/kranten. Search `comeet`, `staartster` and `komeet`, 1 March to 30 June 1681.
+3. **Dutch newspapers of spring 1681** (10 minutes): https://www.delpher.nl/nl/kranten. Search `comeet`, `staartster` and `komeet`, 1 March to 30 June 1681.
    Was a comet seen about 21 April, as at Hoorn and in Vietnam?
-5. **Hartford Courant**, 12 May to 30 June 1866 (10 minutes): https://www.proquest.com/hnphartfordcourant or https://www.newspapers.com/paper/hartford-courant/4465/.
+4. **Hartford Courant**, 12 May to 30 June 1866 (10 minutes): https://www.proquest.com/hnphartfordcourant or https://www.newspapers.com/paper/hartford-courant/4465/.
    Search `Taft` with `star`, `"new star"`, `"Northern Crown"`. Was T Coronae Borealis seen before 12 May?
-6. **Korean Historical Materials** (15 minutes): https://db.history.go.kr/diachronic/level.do?itemId=sa. In this series only (사료총서) search `客星`, `妖星`, `星變`. Save the
+5. **Korean Historical Materials** (15 minutes): https://db.history.go.kr/diachronic/level.do?itemId=sa. In this series only (사료총서) search `客星`, `妖星`, `星變`. Save the
    hits of 1592-1594 and 1604-1605, above all from the diaries Swaemirok 瑣尾錄 and Gyeam illok 溪巖日錄.
-7. **Trove, Eta Carinae 1842-1850** (15 minutes, then stop):
+6. **Trove, Eta Carinae 1842-1850** (15 minutes, then stop):
    https://trove.nla.gov.au/search/category/newspapers?keyword=%22Eta%20Argus%22&dateFrom=1842-01-01&dateTo=1850-12-31. Also try `Argus Canopus Sirius star` and `"Robur Caroli"`.
    Any comparison of its brightness with another star.
-8. **Struyck 1753**, pp. 65-67 and the title page (8 minutes): https://www.delpher.nl/nl/boeken/results?query=Struyck+staartsterren+Krommenie&coll=boeken. The star of 30 October 1741. Details below.
-9. **Annals of King Jungjong**, 26 January 1529 (10 minutes): https://sillok.history.go.kr/id/kka_12312017_001 (we built this link; otherwise choose 23년, 12월 at
+7. **Annals of King Jungjong**, 26 January 1529 (10 minutes): https://sillok.history.go.kr/id/kka_12312017_001 (we built this link; otherwise choose 23년, 12월 at
    https://sillok.history.go.kr/search/inspectionMonthList.do?id=kka). From 23년 12월 13일 to 24년 1월 20일 look for `白氣`, `長庚`, `長星`, `彗`, `星變`.
-10. **Klint's omen book** (20 minutes): https://www.alvin-portal.org/alvin/view.jsf?pid=alvin-record:112185 (link not certain). The whole PDF, or the pages for 1572, 1577 and 1580 with a star or comet.
-11. **Thoren, The Lord of Uraniborg** (5 minutes): https://www.google.com/search?tbm=bks&q=%22Lord+of+Uraniborg%22+Thoren+Skanderborg+%22new+star%22+1578. Search inside for
+8. **Klint's omen book** (20 minutes): https://www.alvin-portal.org/alvin/view.jsf?pid=alvin-record:112185 (link not certain). The whole PDF, or the pages for 1572, 1577 and 1580 with a star or comet.
+9. **Thoren, The Lord of Uraniborg** (5 minutes): https://www.google.com/search?tbm=bks&q=%22Lord+of+Uraniborg%22+Thoren+Skanderborg+%22new+star%22+1578. Search inside for
     `Skanderborg` and `Mars 1578`. Was the king's star of 1578 already known to be Mars?
-12. **Seonjo sillok**, picture of the old page for 16 November 1604 (1 minute): https://sillok.history.go.kr/id/wna_13709125_001. The Mount Taebaek copy, book 101, chapter 179, leaf 8.
+10. **Seonjo sillok**, picture of the old page for 16 November 1604 (1 minute): https://sillok.history.go.kr/id/wna_13709125_001. The Mount Taebaek copy, book 101, chapter 179, leaf 8.
     The site marks these pictures as free to use with credit; ours shows only the text.
-13. **Dai Nihon shiryo, the comet of 7 September 1622** (10 minutes): https://wwwap.hi.u-tokyo.ac.jp/ships/ (we have not opened this site). In the database of 大日本史料 search `彗星` for 元和八年 (1622).
+11. **Dai Nihon shiryo, the comet of 7 September 1622** (10 minutes): https://wwwap.hi.u-tokyo.ac.jp/ships/ (we have not opened this site). In the database of 大日本史料 search `彗星` for 元和八年 (1622).
     The page with Takasuke's diary (孝亮宿禰日次記) for 八月二日 is in part 12, in the section on the sky at the end of the year. Did Takasuke see the comet, where, and for how long?
-14. **Müller & Hartwig, *Geschichte und Literatur des Lichtwechsels der veränderlichen Sterne* 1 (Leipzig 1918)**, p. 444 and the next page (10 minutes): search the title at
-    https://catalog.hathitrust.org/ or https://books.google.com/. Which book stands behind each old estimate of P Cygni between 1607 and 1626?
-15. **Mulerius, *Hemelsche Trompet Morgenwecker* (Groningen 1618)** (10 minutes; it may not be there): https://www.delpher.nl/nl/boeken, search `Morgenwecker`. The title page and the pages with `Swaneborst`.
-16. **Pogson 1908**, Memoirs of the Royal Astronomical Society 58, introduction and Appendix I from p. xxi (10 minutes, low priority): HathiTrust or Google Books. Pogson's observations of the cluster M80 after May 1860.
+12. **Pogson 1908**, Memoirs of the Royal Astronomical Society 58, introduction and Appendix I from p. xxi (10 minutes, low priority): HathiTrust or Google Books. Pogson's observations of the cluster M80 after May 1860.
 
 ## Free in a normal browser (our scripts were stopped by bot checks)
 
@@ -59,8 +54,6 @@ If a site shows a login that you do not have, skip the item. A finished item com
 
 ## No open copy found
 
-- **Struyck 1753**, *Vervolg van de beschryving der staartsterren* (Amsterdam), p. 66: the original report of the star as large as Venus seen from
-  Krommenie and Haarlem on 30 October 1741. Read only through Pingré. Catalog record: https://data.cerl.org/stcn/186417403
 - **Noël 1710**, *Observationes mathematicae et physicae in India et China factae* (Prague): comets, the zodiacal light and perhaps new stars seen
   by a Jesuit in Asia.
 
@@ -77,18 +70,9 @@ If a site shows a login that you do not have, skip the item. A finished item com
   the full catalog behind the 2007 summary. We need only the summary table (pp. 29-46) and appendix 1, objects judged not
   to be comets (pp. 191-214), which may hold the 193 and 208 items.
   https://doi.org/10.1353/syl.2006.0006 (appendix 1; the table is another file of the same issue)
-- **Shylaja 2026**, "Astrolabes as records of previous eruptions of the recurrent nova T Coronae Borealis", JApA 47,
-  39: only the abstract is read. Star dials that may show T CrB in eruption about 1450, about 1570 and after 1650;
-  which astrolabes, and how far the pointers are from Alphecca. https://doi.org/10.1007/s12036-026-10162-3
 - **Yershova 2001**, "Comets and meteors in the beliefs of ancient mayas", Astronomical and Astrophysical Transactions 20, 1017.
   https://doi.org/10.1080/10556790108221607
-- **McMurry et al. 2007**, "Fire scars reveal source of New England's 1780 Dark Day", International Journal of Wildland Fire 16, 266:
-  read only in abstract. https://doi.org/10.1071/WF05095; perhaps free at
-  https://www.fs.usda.gov/nrs/pubs/jrnl/2007/nrs_2007_mcmurry_001.pdf (refuses scripts)
 
-- **Grekyan**, "Evidence of celestial phenomena in Urartian cuneiform texts?", Aramazd 13(1): a possible comet, which would be
-  the first record from Urartu; read only in abstract.
-  https://archaeopresspublishing.com/ojs/index.php/aramazd/article/view/952
 - **Shiba 2024**, "Geminid meteors in ancient Chinese records", WGN 52, 42-45: Geminids from the 11th to the 15th century; read
   only in abstract. https://ui.adsabs.harvard.edu/abs/2024JIMO...52...42S
 - **Stephenson et al. 2023**, "Investigation of Shang Dynasty Oracle Bones and Eclipses": read only in abstract.
@@ -108,7 +92,7 @@ If a site shows a login that you do not have, skip the item. A finished item com
 - **Sachs & Hunger**, *ADART* II (1989): the printed reconstruction of diary −165A, with the restored "torch" line.
 - **Vaquero & Vázquez 2009**, *The Sun Recorded Through History* (Springer): https://doi.org/10.1007/978-0-387-92790-9
 - **Telelis 2004**, *Μετεωρολογικά φαινόμενα και κλίμα στο Βυζάντιο* (Academy of Athens): the published catalog
-  (his 1995 thesis, which it grew from, is in papers/processed/).
+  that grew from the 1995 thesis (`Telelis:1995a` in bibctl). Read: the cover, the contents and the English summary. Unread: the catalog itself.
 - **Nahua annal editions** cited by McDonough 2026, to move the Nahua rows from unchecked to known:
   Townsend 2010, *Here in This Year* (Stanford; only the introduction is free); Tena 2012, *Tres crónicas
   mexicanas*; Sepúlveda y Herrera 1995, *Anales mexicanos*; Zapata y Mendoza 1995, *Historia cronológica de
@@ -136,19 +120,12 @@ If a site shows a login that you do not have, skip the item. A finished item com
 
 ## Not online anywhere (specialist libraries)
 
-- **Link 1962 and 1964**, the European aurora catalogs: 46 rows titled "Aurora listed in …"
-  have no description without them. Link: Travaux de l'Institut Géophysique de l'Académie Tchécoslovaque des Sciences
-  nos. 173 (1962), p. 297, and 212 (1964), p. 501. Czech Academy of Sciences library.
-- **Seydl 1954**, "A list of 402 northern lights observed in Bohemia, Moravia and Slovakia", same series no. 17, p. 159: the nights that
-  his article of 1955, which describes 80 of them, leaves out.
 - **Tumanyan 1968**, *History of Armenian astronomy*; **Vsekhsvyatskij & Tumanyan 1971** (Armenian comets;
   other papers cite it as 1970, Uchenye zapiski of Yerevan State University, natural sciences, no. 3, 52-71);
   **Astapovich & Tumanyan 1969** (Armenian meteors; Scientific Works of the same university 111, 40-47): Yerevan State University, National Library of Armenia.
 - **Chen Zungui 1984**, *Zhongguo tianwenxue shi* vol. 3, and **Xuan & Xia 1988**: the Chinese meteorite-fall lists.
 - **Okazaki & Yokoo 1983** (Việt sử lược records 1040–1225, Journal of Oriental Studies 21, 40-44, Hong Kong) and
   **Okazaki & Tanokura 2011** (*Mapping the Oriental Sky*, NAOJ, 77-81; only occultations and planets, so low value).
-- **Vernet 1982**, Andalusian sky records from Ibn Hayyan and Ibn 'Idhari (Revista del Instituto Egipcio de
-  Estudios Islámicos 21).
 - **Şemdanizade**'s Ottoman chronicle, for the comets of the 18th century (Raşid is readable at MDZ,
   bsb10251825–29).
 - Unpublished Babylonian diary fragments in the British Museum.
@@ -182,15 +159,12 @@ Sources for regions with few or no records, from a search on 2026-12-21.
 - **Mustafa Ali**, *Künhü'l-ahbar*, reign of Selim II: probably the source of Peçevi's great star of AH 980 (the supernova of 1572), perhaps with a month and a place.
 - **Storm 1888**, *Islandske Annaler indtil 1578*: the better edition of the Icelandic annals, for the comets of 1066 to 1385.
 - **Brethauer 1974** on Johannes Krabbe: whether the measurements of 1604 have been used.
-- **Winnecke 1878**, Vierteljahrsschrift der Astronomischen Gesellschaft 13, 283-288, on Scheiner's star of 1612: whether it was already matched to HD 83225 (finding 190).
 - **Zinner 1926**, the list of new stars that took up Richer's star of 1673 (finding 191).
 - **Lodovico delle Colombe 1606**, *Discorso* on the star of 1604: open at https://archive.org/details/bub_gb_J2NvkYpRHbAC, not read; it may hold a report from Florence.
 - **Xi Wei shu** (Xie Qikun, 18th century), chapter 5: whether its guest star of 541 is the record of 537 (finding 194).
 - **Warner & Warner 1984**, *Maclear & Herschel: Letters & Diaries at the Cape of Good Hope*: Maclear's letter of 28 January 1838 on Eta Carinae.
 - **Beijing Astronomical Observatory 1988**, *Zhongguo gudai tianxiang jilu zongji* (Nanjing): the sections on sunspots and on uncertain records, for the words of
   Strom's stars beside the Sun (finding 244), and the comets of 1539, 1564, 1625, 1644 and 1665.
-- **Stothers & Rampino 1983**, "Historic Volcanism, European Dry Fogs, and Greenland Acid Precipitation, 1500 B.C. to A.D. 1500", Science 222, 411: their list of dim Suns, to compare
-  with ours (finding 246). https://doi.org/10.1126/science.222.4622.411
 - **Hu Guang's collected works**, chapter 9: the memorial on the star of 1408, in full.
 - **Hevelius 1668**, *Cometographia* (Danzig): the observer's own words on the comets of 1647, 1652 and 1661.
 - **Celoria 1921**, *Sulle osservazioni di comete fatte da Paolo dal Pozzo Toscanelli* (Milan): the drawings of the comets of 1433, 1449, 1456, June 1457 and 1472.

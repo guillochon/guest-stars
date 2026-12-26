@@ -371,7 +371,7 @@ the Moon covering a planet that may hide guest stars; we have not checked them a
 1618, from the Jesuit positions taken in India. It passed the Sun on 8 November at 0.007 au and seems to have broken up.
 
 **Medieval annals read in the Monumenta Germaniae Historica.** Some 25 rows known only as "Aurora listed in ..." now have a
-description. Matching an annal to a catalog entry is by date and place, since Link is still unread. Points to settle:
+description. Matching an annal to a catalog entry is by date and place, made before Link was read. Points to settle:
 - 937: 14 or 24 February. The 14th is the night of the great Chinese aurora.
 - 923 Feb 1 (Newton) may be the display the Sens annals put under 919.
 - 888 Jan 13 may be a deathbed vision in Hermann of Reichenau.
@@ -384,6 +384,8 @@ took much from late compilers (Frobesius, Lycosthenes, Schönning), so these say
 - Towns that kept the old calendar need ten days added between 1582 and 1699. Hellmann's Nuremberg and Württemberg dates were wrong for this
   reason (FINDINGS.md 26 and 27). Fritz had already converted his Kassel dates: the nights he puts at and near new Moon in 1627 fit only the
   new calendar.
+- 955 June (Link) is the headless dragon of the chronicle of Fleury, in the year of the total lunar eclipse of 4 September 955. The Chronicon Aquitanicum has it a year late.
+- 1309 Feb 26 (Link) or 1307 (Fritz): two of the eclipses that Lycosthenes names fit 1309 and none fits 1307, but the text may repeat 807.
 - 1182 (Link, Silverman) is the snake in the sky of Nicetas Choniates, already here as a possible comet.
 
 **Florentine years.** Florence began its year on 25 March, so a date from January to March is one year later for us. Two of Dall'Olmo's

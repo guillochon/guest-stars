@@ -30,10 +30,10 @@ CATALOGS = re.compile(r"""(?:
     Chambers\ (?:1867|1902) | Chladni\ 1819 | Cook\ 1999 | Dall'Olmo\ (?:1978|1979|1980) | Downes\ &\ Szkody\ 1989 | Duerbeck\ 1987 |
     Farrington\ (?:1900|1915) | Flight\ 1887 | Fritz\ 1873 | Greg\ 1860 | Hasegawa\ (?:1980|2002) | Hasegawa\ &\ Nakano\ 2001 |
     Hayakawa\ et\ al\.\ (?:2015|2016|2017) | Hellmann\ 1921 | Ho\ (?:1962|1964) | Imoto\ &\ Hasegawa\ 1958 | Jenniskens\ 1995 |
-    Kataoka\ et\ al\.\ 2017 | Kirkwood\ 1867 | Kronk\ 1999 | Link\ 1962 | Lowe\ 1870 | Lundmark\ 1921 |
+    Kataoka\ et\ al\.\ 2017 | Kirkwood\ 1867 | Kronk\ 1999 | Link\ (?:1962|1964) | Lowe\ 1870 | Lundmark\ 1921 |
     Martínez\ Usó\ &\ Marco\ Castillo\ 2017 | Newton\ 1972 | Nihon\ saiishi\ 1893 | Nihon\ temmon\ shiryo | Okazaki\ 2023 |
     Phipson\ 1867 | Rada\ &\ Stephenson\ 1992 | Ramsey\ 2007 | Rico\ Sinobas\ 1855 | Rius\ 1998 | Roupas\ 2010 | Schove\ (?:1955|1984) |
-    Seydl\ 1955 | Shiryo\ soh?ran | Sicoli\ et\ al\.\ 2023 | Silverman\ 1998 | Simpson\ 2020 | Stephenson\ &\ Green\ 2009 | Stephenson\ (?:2013|2014) |
+    Seydl\ (?:1954|1955) | Shiryo\ soh?ran | Sicoli\ et\ al\.\ 2023 | Silverman\ 1998 | Simpson\ 2020 | Stephenson\ &\ Green\ 2009 | Stephenson\ (?:2013|2014) |
     Stothers\ 1979 | Tamazawa\ et\ al\.\ 2017 | Vaquero\ et\ al\.\ 2010 | Vyssotsky\ 1949 | Yau\ 1988 | Yau\ &\ Stephenson\ 1988 |
     Yau\ et\ al\.\ 1994
     )\b""", re.X)

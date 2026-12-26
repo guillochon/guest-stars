@@ -2319,6 +2319,15 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Neuhäuser & Kunitzsch 2014", "https://ui.adsabs.harvard.edu/abs/2014AN....335..968N"),
     (r"Basurah 2012", "https://arxiv.org/abs/1210.3941"),
     (r"Fischer et al\. 2025", "https://ui.adsabs.harvard.edu/abs/2025AN....34670024F"),
+    (r"Link 1964", "https://kramerius.lib.cas.cz/view/uuid:1a9fb260-911d-475d-9bf9-d52276e74831"),
+    (r"Seydl 1954(?:, nos?\. [\d-]+)?", "https://kramerius.lib.cas.cz/view/uuid:06858785-bff9-4083-956a-9b126bc7eb75"),
+    (r"Winnecke 1878, pp?\. [\d-]+", "https://books.google.com/books?id=LpEYAQAAIAAJ&pg=PA283"),
+    (r"Müller & Hartwig 1920, pp?\. [\d-]+", "https://babel.hathitrust.org/cgi/pt?id=pst.000004069959&seq=456"),
+    (r"Struyck 1753, p\. 66", "https://babel.hathitrust.org/cgi/pt?id=mdp.39015006988854&seq=82"),
+    (r"Mulerius 1618, p\. 24", "https://www.dbnl.org/tekst/mule001heme01_01/mule001heme01_01_0006.php"),
+    (r"Vernet 1982, p\. \d+", "https://web.archive.org/web/20220419192716/https://www.institutoegipcio.es/wp-content/uploads/2020/12/Vol.-XXI-Revista-del-Instituto-Egipcio-de-Estudios-Islamicos-1981-1982.pdf"),
+    (r"Vaquero & Gallego 2002", "https://doi.org/10.1023/A:1014994811867"),
+    (r"Grekyan 2019", "https://tert.nla.am/archive/NLA%20AMSAGIR/Aramazd/2019(1)_ocr.pdf"),
     (r"Vaquero & Gallego 2001", "https://angeo.copernicus.org/articles/19/809/2001/"),
     (r"Rius 1998", "http://hdl.handle.net/2445/46945"),
     (r"Rawd al-qirtas.*", "https://ar.wikisource.org/wiki/الأنيس_المطرب_بروض_القرطاس"),
@@ -2629,7 +2638,7 @@ CITATIONS: list[tuple[str, str]] = [
     ('Keckermann', 'https://en.wikipedia.org/wiki/Bartholomäus_Keckermann'),  # 4: Wikipedia on the author
     ('Kritoboulos( \\d+)?', 'https://en.wikipedia.org/wiki/Michael_Critobulus'),  # 4: Wikipedia on the author
     ('Lavater', 'https://en.wikipedia.org/wiki/Ludwig_Lavater'),  # 4: Wikipedia on the author
-    ('Link 1962', 'https://cs.wikipedia.org/wiki/František_Link'),  # 4: Czech Wikipedia on the author (paper not online)
+    ('Link 1962', 'https://kramerius.lib.cas.cz/view/uuid:ec3f35f8-0adf-42ed-9398-d054faf75dc0'),  # 1: page images at the Czech Academy's library
     ('Lowe 1870', 'https://archive.org/details/naturalphenomen00lowegoog'),  # 1: Natural Phenomena and Chronology of the Seasons
     ('Lupus Protospatarius', 'https://www.dmgh.de/mgh_ss_5/'),  # 1: MGH SS 5
     ('Magdeburg Chronicle', 'https://de.wikipedia.org/wiki/Magdeburger_Schöppenchronik'),  # 4: German Wikipedia
@@ -4238,7 +4247,6 @@ CITATIONS[:0] = [  # sources beyond the standard catalogs, 2026-12-24
     (r"Klagendes Teutschland \(1664\)", "https://archive.org/details/10628195bsb/page/n8"),
     (r"Großenhayner Stadtchronik \(1788\), p\. 81", "https://archive.org/details/00103097bsb/page/n126"),
     (r"Zhaoyuan xian xuzhi 1", "https://github.com/garychowcmu/daizhigev20/blob/master/%E5%8F%B2%E8%97%8F/%E5%9C%B0%E7%90%86/%E6%8B%9B%E8%BF%9C%E5%8E%BF%E7%BB%AD%E5%BF%97.txt"),
-    (r"Mulerius 1618, in Reitsma 1858, p\. 183", "https://archive.org/details/albumdernatuur58haar/page/n710"),
     (r"Ryff, Basler Chroniken 1, p\. 174", "https://archive.org/details/baslerchroniken03basegoog/page/n207"),
     (r"Moller, Theatrum Freibergense.*", "https://archive.org/details/bub_gb_Nfs-AAAAcAAJ/page/n347"),
     (r"Haffner, Schaw-Platz \(1666\), p\. 496", "https://archive.org/details/bub_gb_T9c-AAAAcAAJ/page/n523"),
