@@ -150,7 +150,8 @@
   "print": "From the edition by Rémi Siméon, printed in Paris in 1889 (p. 225), with the Nahuatl on the left and a French translation on the right.",
   "url": "https://archive.org/details/annalesdedoming00simgoog/page/n274",
   "gap": 85,
-  "note": "In Nahuatl, a comet is a star that smokes. The two years may join this comet with those that followed it in 1532 and 1533."
+  "note": "In Nahuatl, a comet is a star that smokes. The two years may join this comet with those that followed it in 1532 and 1533.",
+  "cite": "Chimalpahin, Seventh Relation"
  },
  {
   "year": 1533,
@@ -719,7 +720,8 @@
   "at": "Charcas",
   "print": "From the Anales del Cuzco, a chronicle of the city written in the middle of the 18th century and printed in Lima in 1901 (p. 33).",
   "url": "https://archive.org/details/analesdelcuzco1600palm/page/n44",
-  "gap": 45
+  "gap": 45,
+  "cite": "Mendoza, Chronicle of San Antonio de los Charcas 1.25"
  },
  {
   "year": 1664,
@@ -1380,7 +1382,8 @@
   "print": "The picture shows the book printed in London in 1870 (p. 105).",
   "url": "https://archive.org/details/aridethroughdis00meadgoog/page/n130",
   "gap": 5,
-  "note": "The words in brackets are on the page before. The Kingites were Māori who followed the Māori king, and the Queenites were Māori on the side of the British."
+  "note": "The words in brackets are on the page before. The Kingites were Māori who followed the Māori king, and the Queenites were Māori on the side of the British.",
+  "cite": "Meade, A Ride through the Disturbed Districts of New Zealand"
  },
  {
   "year": 1886,

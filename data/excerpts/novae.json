@@ -58,7 +58,8 @@
     "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
     "url": "https://archive.org/details/06073042.cn/page/n138",
     "gap": 240,
-    "at": "China"
+    "at": "China",
+    "cite": "Hanshu 26"
   },
   {
     "year": -47,
@@ -113,7 +114,8 @@
     "en": "[Yan Guang put a foot on the emperor’s] belly. The next day the grand astrologer reported that ==a guest star had pressed hard against the Emperor’s Seat==. The emperor laughed and said: “It was only that my old friend Yan Ziling and I slept side by side.”",
     "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
     "url": "https://archive.org/details/06064191.cn/page/n68",
-    "gap": 410
+    "gap": 410,
+    "cite": "Hou Hanshu 113"
   },
   {
     "year": 70,
@@ -179,7 +181,8 @@
     "en": "In the 13th year [of Yongyuan], 11th month, day yichou [30 December 101], ==there was a small guest star at the fourth star of Xuanyuan, bluish-yellow in color==. Xuanyuan is the palace of the empress. When a star comes out there, it stands for a loss …",
     "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
     "url": "https://archive.org/details/06079829.cn/page/n108",
-    "gap": 200
+    "gap": 200,
+    "cite": "Hou Hanshu 21"
   },
   {
     "year": 107,
@@ -212,7 +215,8 @@
     "en": "In the 8th month, day wushen [13 September 107], ==a guest star was south-west of Dongjing [in Gemini] and the star Hu [in Canis Major and Puppis]==.",
     "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
     "url": "https://archive.org/details/06079829.cn/page/n111",
-    "gap": 195
+    "gap": 195,
+    "cite": "Hou Hanshu 21"
   },
   {
     "year": 125,
@@ -239,7 +243,8 @@
     "en": "In the 11th month [of the 4th year of Yanguang, December 125 to January 126], ==a guest star was seen in Tianshi [the Heavenly Market, around Hercules and Ophiuchus]==.",
     "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
     "url": "https://archive.org/details/06079829.cn/page/n118",
-    "gap": 175
+    "gap": 175,
+    "cite": "Hou Hanshu 21"
   },
   {
     "year": 304,
@@ -939,7 +944,8 @@
     "lang": "en",
     "text": "The Qintianjian [the astronomical bureau] reported: In the sixth year of the Yongle era, on the sixth day of the tenth month [24 October 1408] at early dusk, ==a star was observed in the southern region of the Niandao in the middle of the sky, appearing as large as a Zhan (cup), with pure yellow color, smooth and bright. The star remained stationary and calm over ten days of measurement and observation.==",
     "en": "",
-    "held": "We found no free scan of the collected works of Hu Guang. The study used a modern reprint in facsimile, whose copyright is uncertain. An old Chinese print of the works would be free to show."
+    "held": "We found no free scan of the collected works of Hu Guang. The study used a modern reprint in facsimile, whose copyright is uncertain. An old Chinese print of the works would be free to show.",
+    "cite": "Hu Guang, Hu wenmugong quanji 9"
   },
   {
     "year": 1430,
@@ -1041,7 +1047,8 @@
     "en": "On the change of the era name in the 4th month of the 3rd year of Onin [1469] … The edict: … ==in the 2nd month of this year the strange sight of an unusual star was already seen==.",
     "print": "Printed in Tokyo in 1915. National Diet Library.",
     "url": "https://dl.ndl.go.jp/pid/3450584/1/380",
-    "gap": 0
+    "gap": 0,
+    "cite": "Diary of Machi Hiromitsu, 1469"
   },
   {
     "year": 1469,
@@ -1069,7 +1076,8 @@
     "note": "The editors of 1915 think that “the 5th day of the 3rd month” is probably an error.",
     "print": "Printed in Tokyo in 1915. National Diet Library.",
     "url": "https://dl.ndl.go.jp/pid/3450584/1/380",
-    "gap": 100
+    "gap": 100,
+    "cite": "Zoho Tsutsui kaki"
   },
   {
     "year": 1471,
@@ -1097,7 +1105,8 @@
     "print": "Printed in Tokyo in 1919. National Diet Library.",
     "url": "https://dl.ndl.go.jp/pid/3450587/1/19",
     "gap": 100,
-    "at": "Aizu"
+    "at": "Aizu",
+    "cite": "Tadera nagacho"
   },
   {
     "year": 1592,
@@ -1273,7 +1282,8 @@
     "url": "https://archive.org/details/joanniskeplerias02kepl/page/n774",
     "lang": "la",
     "text": "De stella incognita in asterismo Cygni vix reperio quod dicam. … Verum si nova est, cur non reliquas imitatur decrescendo? ==Cur jam 6 annis continuis eandem immutatam retinet lucem et magnitudinem quam ab initio, praeter morem aliarum novarum?==",
-    "en": "Of the unknown star in the constellation of the Swan I hardly find anything to say. … But if it is new, why does it not do as the others and grow fainter? ==Why has it now kept, for six years on end, the same unchanged light and size as at the beginning, against the custom of other new stars?=="
+    "en": "Of the unknown star in the constellation of the Swan I hardly find anything to say. … But if it is new, why does it not do as the others and grow fainter? ==Why has it now kept, for six years on end, the same unchanged light and size as at the beginning, against the custom of other new stars?==",
+    "cite": "Brengger, Letter to Johannes Kepler, 1607"
   },
   {
     "year": 1600,
@@ -1401,7 +1411,8 @@
     "url": "https://archive.org/details/joanniskeplerias02kepl/page/n775",
     "lang": "la",
     "text": "Animadvertistine disparitionem novae illius in pectore Cygni? ==Aut insigniter me oculi fallunt aut prorsus evanuit. Nam tota hac hieme nusquam comparuit== … Scio enim certissime et mecum recordantur tot studiosi, quibus monstraveram, ==superioribus tribus brumis, quibus hic vivo, apparuisse adhuc, sed paulatim languidius==, ita tamen ut vulgaribus conspicillis cerni a me potuerit; ==proxima vero hieme tantum imminutam, ut prorsus exstinctam putarim==, donec post proximas ad te literas (in quibus jam totaliter disparuisse falso credebam) ==adhibito tubulo iterum exile vestigium ejus vidi.==",
-    "en": "Have you noticed the disappearance of that new star in the breast of the Swan? ==Either my eyes deceive me badly, or it has vanished altogether. For in this whole winter it has appeared nowhere== … [In the second letter:] For I know most certainly, and so many students to whom I showed it remember with me, that ==in the last three winters, in which I have lived here, it still appeared, but fainter little by little==, though so that I could see it with ordinary eyeglasses; ==but last winter it had shrunk so much that I thought it quite extinguished==, until after my last letter to you (in which I wrongly believed that it had wholly disappeared) ==I took a small telescope and again saw a slight trace of it.=="
+    "en": "Have you noticed the disappearance of that new star in the breast of the Swan? ==Either my eyes deceive me badly, or it has vanished altogether. For in this whole winter it has appeared nowhere== … [In the second letter:] For I know most certainly, and so many students to whom I showed it remember with me, that ==in the last three winters, in which I have lived here, it still appeared, but fainter little by little==, though so that I could see it with ordinary eyeglasses; ==but last winter it had shrunk so much that I thought it quite extinguished==, until after my last letter to you (in which I wrongly believed that it had wholly disappeared) ==I took a small telescope and again saw a slight trace of it.==",
+    "cite": "Schickard, Letters to Johannes Kepler, 1623"
   },
   {
     "year": 1612,
@@ -1513,7 +1524,8 @@
       "certainty": "named",
       "date": "1657",
       "culture": "Europe"
-    }
+    },
+    "cite": "Hevelius, The Figure of the Stars in the Constellation of Cygnus, 1666"
   },
   {
     "year": 1670,
@@ -1547,7 +1559,8 @@
     "print": "Printed in the Philosophical Transactions of the Royal Society 5, 2087 (1670).",
     "url": "https://archive.org/details/jstor-101600",
     "gap": 0,
-    "at": "Danzig"
+    "at": "Danzig",
+    "cite": "Hevelius, Letter from Danzig, 17/27 August 1670"
   },
   {
     "year": 1670,
@@ -1587,7 +1600,8 @@
     "print": "Printed in the Philosophical Transactions of the Royal Society 6, 2197 (1671).",
     "url": "https://archive.org/details/jstor-101080",
     "gap": 1,
-    "at": "Danzig"
+    "at": "Danzig",
+    "cite": "Hevelius, Letter from Danzig, 1 May 1671"
   },
   {
     "year": 1670,
@@ -1634,7 +1648,8 @@
     "lang": "en",
     "text": "[The New Star, which Don Anthelme, a Carthusian of Dyon, hath lately discover’d… As this person contemplated the Heavens at night, June 20th of the last year, desirous to discover that admirable Star, which hath appear’d and disappear’d twice since the beginning of this Century in the Constellation of] the Swan; ==he perceived near the same Constellation a Star of the Third Magnitude, which he had never yet observed.== He presently signified it to the Company which assembleth in the Library of the King: And divers of that Assembly having beheld the Heavens about the end of June and the beginning of July, took notice, that there was indeed about the Beak of the Swan a New Star of the third magnitude, not to be met with in any Catalogue of Astronomers, although many other neighbouring Stars, that are much smaller, be exactly marked by them. It was scituate as appears in the following figure.",
     "en": "",
-    "note": "The words in square brackets stand on the page before. In the figure the outline of the Swan is dotted, and the new star is marked “Nova stella”, below the star of the beak."
+    "note": "The words in square brackets stand on the page before. In the figure the outline of the Swan is dotted, and the new star is marked “Nova stella”, below the star of the beak.",
+    "cite": "Anthelme, Philosophical Transactions 6"
   },
   {
     "year": 1670,
@@ -1716,7 +1731,8 @@
     "url": "https://archive.org/details/jstor-101081",
     "lang": "en",
     "text": "But that which is further remarkable, is, that in the beginning of July this Star was observed to decrease. ==In the night of July 3d, it appear’d yet of the Third magnitude, but her Light was sensibly fainter. In the night of the 11th of the same month, she scarce appear’d of the Fourth magnitude. In the night of August 10th, she was but of the Fifth.== And she hath ever since decreased still, so that at last she became so small that she was seen no more. And so she hath remained for six months without shewing her self, and we could not discover her again ==till the night of March 17th last, when Don Anthelme spied her== in the very same place, where she was the year before, ==and found, that she was of the Fourth magnitude.==",
-    "en": ""
+    "en": "",
+    "cite": "Philosophical Transactions 6"
   },
   {
     "year": 1670,
@@ -1763,7 +1779,8 @@
     "lang": "en",
     "text": "The Assembly that meets in the Kings Library, having notice thereof, several of them did observe this Star in the night of the 2d of April last, finding her in the self same place where they had seen her the precedent year. ==The 3d of the same month M. Cassini found her greater than the two Stars of the Third magnitude that are below in the Constellation of Lyra, but a little smaller than that in the Beak of Cygnus.==",
     "en": "",
-    "note": "The report goes on with Cassini’s comparisons on more nights of April and May 1671."
+    "note": "The report goes on with Cassini’s comparisons on more nights of April and May 1671.",
+    "cite": "Cassini, Philosophical Transactions 6"
   },
   {
     "year": 1670,
@@ -1803,7 +1820,8 @@
     "url": "https://archive.org/details/jstor-101080",
     "lang": "la",
     "text": "==Interim magnitudine mihi nunc aliquanto major apparet; quippe excedit illam in Rostro Cygni==, nec non eam quæ est in ancone inferioris alæ Cygni, ==ferèque illi quæ est in Pectore Cygni æquatur==, nisi quod lumine paulò obtusiori & rubicundiori modò luceat.",
-    "en": "==Meanwhile it now looks somewhat greater to me [than in 1670]; for it exceeds the star in the beak of the Swan== [Albireo] and also the one at the bend of its lower wing, ==and almost equals the star in the breast of the Swan== [Sadr], except that it now shines with a slightly duller and redder light."
+    "en": "==Meanwhile it now looks somewhat greater to me [than in 1670]; for it exceeds the star in the beak of the Swan== [Albireo] and also the one at the bend of its lower wing, ==and almost equals the star in the breast of the Swan== [Sadr], except that it now shines with a slightly duller and redder light.",
+    "cite": "Hevelius, Letter from Danzig, 1 May 1671"
   },
   {
     "year": 1670,
@@ -1849,7 +1867,8 @@
     "url": "https://archive.org/details/jstor-100917",
     "lang": "en",
     "text": "Besides, I cannot but advertise you, that ==I have observed again March 6. 1672. the New Star under the Head of the Constellation of the Swan; but it can hardly be seen as yet with the naked Eye.==",
-    "en": ""
+    "en": "",
+    "cite": "Hevelius, Philosophical Transactions 7"
   },
   {
     "year": 1670,
@@ -1889,7 +1908,8 @@
     "url": "https://archive.org/details/Machinacoelesti2Heve/page/n754",
     "lang": "la",
     "text": "==Nova Stella sub Capite Cygni vix ac ne vix videbatur.== [In the margin:] Nova Stella vix ampliùs deprehensa.",
-    "en": "==The new star below the head of the Swan was seen barely, or not even barely.== [In the margin:] The new star was hardly found any more."
+    "en": "==The new star below the head of the Swan was seen barely, or not even barely.== [In the margin:] The new star was hardly found any more.",
+    "cite": "Hevelius, Machina coelestis, part 2"
   },
   {
     "year": 1671,
@@ -2069,7 +2089,8 @@
     "print": "Printed in London in 1725, p. 63. The picture joins the head of the table to the lines for this night.",
     "url": "https://archive.org/details/bub_gb_8q9FAAAAcAAJ/page/n126",
     "gap": 0,
-    "at": "Greenwich"
+    "at": "Greenwich",
+    "cite": "Flamsteed, Historia Coelestis Britannica 1"
   },
   {
     "year": 1690,
@@ -2132,7 +2153,8 @@
     "url": "https://archive.org/details/memoirsofnationa01nati/page/n246",
     "gap": 83,
     "en": "",
-    "at": "Paris"
+    "at": "Paris",
+    "cite": "D'Agelet, Reduction of Observations of Fixed Stars, 1866"
   },
   {
     "year": 1787,
@@ -2202,7 +2224,8 @@
     "url": "https://archive.org/details/resultsofastron00hers/page/n66",
     "gap": 0,
     "en": "",
-    "at": "São Paulo"
+    "at": "São Paulo",
+    "cite": "Burchell, Letter to J. Duncan, 1827"
   },
   {
     "year": 1827,
@@ -2249,7 +2272,8 @@
     "lang": "en",
     "text": "And that on the 20th February, 1828, when I was at the city of Goyaz in Brazil, I measured the angular distance between this star and β Crucis, which I found to be 15° 20′ 19″, and ==on the 29th of the same month==, its distance from β Navis, which was 13° 16′ 29″, and ==made a memorandum that it was then certainly of the second magnitude at least.==",
     "en": "",
-    "note": "Goyaz is the old spelling of Goiás. The page before says that the star was of the first magnitude on 1 February 1827, and as large as α Crucis."
+    "note": "Goyaz is the old spelling of Goiás. The page before says that the star was of the first magnitude on 1 February 1827, and as large as α Crucis.",
+    "cite": "Burchell, Letter to Manuel Johnson, 1845"
   },
   {
     "year": 1837,
@@ -2284,7 +2308,8 @@
     "url": "https://archive.org/details/resultsofastron00hers/page/n65",
     "gap": 0,
     "en": "",
-    "at": "Cape of Good Hope"
+    "at": "Cape of Good Hope",
+    "cite": "Herschel, Results of Observations at the Cape of Good Hope, 1847"
   },
   {
     "year": 1843,
@@ -2312,7 +2337,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1843MNRAS...6....9M",
     "gap": 0,
     "en": "",
-    "at": "Calcutta"
+    "at": "Calcutta",
+    "cite": "Mackay, Letter to the Royal Astronomical Society"
   },
   {
     "year": 1843,
@@ -2387,7 +2413,8 @@
     "print": "Printed at Rio de Janeiro in the 1840s.",
     "url": "https://archive.org/details/revistatrimensa00brasgoog/page/n417",
     "gap": 0,
-    "at": "Buenos Aires"
+    "at": "Buenos Aires",
+    "cite": "Revista trimensal do Instituto Historico 5, p. 408"
   },
   {
     "year": 1843,
@@ -2461,7 +2488,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1845MNRAS...6..244S",
     "lang": "en",
     "text": "“In March 1843, Mr. Mackay wrote from Calcutta to Sir John Herschel that η Argus had become as bright as Canopus, from which Sir John concluded that η was making another step forward, and would in time rival Sirius and the planets. But, ==after having for a few days in the beginning of the above-mentioned month approximated to Canopus, η dwindled down again very rapidly.==",
-    "en": ""
+    "en": "",
+    "cite": "Smyth, MNRAS 6"
   },
   {
     "year": 1843,
@@ -2508,7 +2536,8 @@
     "lang": "fr",
     "text": "Le 1er avril 1843, me trouvant au Cape Coast, j’eus occasion de voir le gouverneur, M. Maclean, qui se livre, avec beaucoup de soin, à l’astronomie. Il me parla d’un fait astronomique qui, selon lui, est au moins autant et peut-être plus intéressant que la vue de la comète, mais que malheureusement les observateurs d’Europe ne pourront pas suivre. Il m’assura que ==l’étoile η de la constellation d’Argo, étoile marquée de deuxième grandeur, augmente chaque jour d’éclat==, et qu’elle se trouvera bientôt de la dimension et de l’éclat d’une étoile de première espèce; il me citait celle de Canopus, qui n’en est pas éloignée. ==Je vis en effet que ces deux étoiles avaient à peu près le même éclat==; mais n’ayant pu faire aucune observation précédente, je ne peux dire si ce fait avancé par cet observateur est bien tel qu’il l’annonce.",
     "en": "On 1 April 1843, when I was at Cape Coast [in present-day Ghana], I had occasion to see the governor, Mr. Maclean, who devotes himself to astronomy with great care. He spoke to me of an astronomical fact which, according to him, is at least as interesting as the sight of the comet, and perhaps more so, but which the observers of Europe will unfortunately not be able to follow. He assured me that ==the star η in the constellation of Argo, marked as a star of the second magnitude, grows brighter every day==, and that it will soon have the size and brightness of a star of the first class; he named that of Canopus, which is not far from it. ==I saw indeed that these two stars had about the same brightness==; but as I had not been able to make any earlier observation, I cannot say whether this fact is just as this observer states it.",
-    "note": "George Maclean governed the British forts on this coast. Leps commanded the ship La Vigie."
+    "note": "George Maclean governed the British forts on this coast. Leps commanded the ship La Vigie.",
+    "cite": "Leps, Comptes rendus 17"
   },
   {
     "year": 1844,
@@ -2548,7 +2577,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1845MNRAS...6..244S",
     "gap": 0,
     "en": "",
-    "at": "Cape of Good Hope"
+    "at": "Cape of Good Hope",
+    "cite": "Smyth, Letter on the magnitudes of stars"
   },
   {
     "year": 1844,
@@ -2594,7 +2624,8 @@
     "url": "https://archive.org/details/resultsofastron00hers/page/n66",
     "lang": "en",
     "text": "for by a subsequent letter dated September 17, 1844. Mr. Maclear referring to these observations, says, “the changes of η Argus are curious, for last April, twelve months it seemed almost equal to Sirius,—I speak as to date without my notes. ==Now the star is stationary and scarcely so bright as Canopus.==” Lastly, on the 3rd January, 1845, Mr. Maclear writes as follows to the Astronomer Royal—“When you see Sir J. Herschel, tell him that ==η Argus has been for some time rather larger than Canopus, and seems again on the decline.==”",
-    "en": ""
+    "en": "",
+    "cite": "Maclear, in Herschel, Results of Astronomical Observations"
   },
   {
     "year": 1844,
@@ -2640,7 +2671,8 @@
     "url": "https://archive.org/details/monthly-notices-of-the-royal-astronomical-society_1862-12-12_23_2/page/n4",
     "lang": "en",
     "text": "==When I left the Southern hemisphere, in 1845, this star was brighter than any in the Northern hemisphere, and was the third brightest in the Southern, being transcended only by Sirius and Canopus, if, indeed, the latter was superior.== It was then, without doubt, brighter than when Sir John Herschel left the Cape in 1838;",
-    "en": ""
+    "en": "",
+    "cite": "Smyth, MNRAS 23"
   },
   {
     "year": 1844,
@@ -2669,7 +2701,8 @@
     "lang": "en",
     "text": "==52. This star now almost vies with Canopus, and is decidedly brighter and redder than Arcturus.== 52,. The star is now a little fainter, scarcely brighter than Arcturus; but there is a slight haze round the horizon.",
     "en": "",
-    "note": "The star numbered 52 in this list is η Argus, now called Eta Carinae. The first observation was made about 18 November 1845, the second a few days later."
+    "note": "The star numbered 52 in this list is η Argus, now called Eta Carinae. The first observation was made about 18 November 1845, the second a few days later.",
+    "cite": "Jacob, Memoirs of the Royal Astronomical Society 16"
   },
   {
     "year": 1844,
@@ -2709,7 +2742,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1849MmRAS..17...79J",
     "lang": "en",
     "text": "==This star continues to fluctuate strangely.== In November 1845 it was decidedly brighter than Arcturus, and after fading a little it became nearly as bright as Canopus. ==In the early part of 1847 it was noted as almost exactly equal to Canopus, perhaps a very little brighter. In March 1848 it is decidedly inferior to Canopus, and scarcely above α Centauri.==",
-    "en": ""
+    "en": "",
+    "cite": "Jacob, Memoirs of the Royal Astronomical Society 17"
   },
   {
     "year": 1844,
@@ -2802,7 +2836,8 @@
     "lang": "en",
     "text": "==1853·991. η Argus slightly inferior to α Centauri, but superior to either α Crucis or β Centauri.== 1854·076. Inferior to α but superior to β Centauri. Rays issue from η as from Rigel. ==1855·967. Not brighter than Procyon, and not quite so bright as Capella==; scarcely brighter than α Crucis, about equal to β Centauri. Colour reddish or yellowish white; star scintillates. 1856·012. Scarcely brighter than β Centauri, a trifle brighter than α Crucis; scintillates more than either, and is reddish. Perhaps equals β Centauri, but, being reddish, strikes the eye more.",
     "en": "",
-    "note": "The dates are given as fractions of the year: 1853.991 is 28 December 1853. By 1861 Powell found the star fainter than θ Argus, a star of about magnitude 2.8."
+    "note": "The dates are given as fractions of the year: 1853.991 is 28 December 1853. By 1861 Powell found the star fainter than θ Argus, a star of about magnitude 2.8.",
+    "cite": "Powell, MNRAS 22, 47-48"
   },
   {
     "year": 1848,
@@ -2842,7 +2877,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1848MNRAS...8..146H",
     "gap": 0,
     "en": "",
-    "at": "London"
+    "at": "London",
+    "cite": "Royal Astronomical Society, New Star in Ophiuchus, 1848"
   },
   {
     "year": 1848,
@@ -3205,7 +3241,8 @@
     "print": "Printed in the Astronomische Nachrichten 53, 293 (1860). Scan from the NASA Astrophysics Data System.",
     "url": "https://articles.adsabs.harvard.edu/pdf/1860AN.....53..293L",
     "gap": 0,
-    "at": "Königsberg"
+    "at": "Königsberg",
+    "cite": "Luther, Report of the star found by Auwers, 1860"
   },
   {
     "year": 1860,
@@ -3258,7 +3295,8 @@
     "lang": "de",
     "text": "»==Mai 21 gegen 11h suchte ich R Scorpii im Cometensucher auf, konnte mich aber gar nicht orientiren, indem ich den Nebel nicht finden konnte, vielmehr immer, wenn ich an der richtigen Stelle zu sein glaubte, einen Stern 7m traf.== Eine Einstellung am Heliometer führte ebenfalls auf diesen Ort, und bei genauer Betrachtung mit 65 f. Vgr. sah ich, dass dieser Stern in dem Nebel, ein wenig auf seine",
     "en": "“==Toward 11 o’clock on 21 May I looked for R Scorpii in the comet seeker [a small telescope with a wide field], but could not find my way at all, because I could not find the nebula [M80]. Instead, whenever I believed that I was at the right place, I met a star of magnitude 7.== The heliometer [a larger telescope], too, led to this place when I set it, and when I looked closely, with a magnification of 65, I saw that this star [stood] in the nebula, a little [behind] its [center, and nearly outshone it].",
-    "note": "The sentence ends at the top of the next column; the words in square brackets at the end come from there."
+    "note": "The sentence ends at the top of the next column; the words in square brackets at the end come from there.",
+    "cite": "Auwers, AN 114"
   },
   {
     "year": 1860,
@@ -3311,7 +3349,8 @@
     "lang": "de",
     "text": "»Juni 3. 10h7. Luft wieder nicht rein in diesen tiefen Regionen, Mondschein und helle Dämmerung. ==Die Nova ist nur noch 10m, = h, und macht sich eigentlich nur dadurch kenntlich, dass der Nebel stärker verdichtet erscheint, als er früher war.== Erst bei genauem Hinsehen erkennt man zuweilen das Sternchen selbst. … »Juni 8. 11h3. Luft sehr gut. Eine grössere Helligkeit in der Mitte des Nebels als sonst; es mag h ½ Kl. > Nova sein. Helle Dämmerung. H. 65.« »Juni 12. 11h0. Nahezu ebenso.« »Juni 16. 11h3. Die Verdichtung des Nebels, d. h. die Helligkeit desselben in der Mitte scheint mir immer noch ein wenig grösser zu sein, als sie wohl früher war; ==ein Stern darin ist aber nicht mehr zu erkennen.==«",
     "en": "“3 June, 10.7 hours. The air is again not clear in these low regions; moonlight and bright twilight. ==The nova is now only of magnitude 10, equal to [the star] h, and really shows itself only in that the nebula looks more condensed than it was before.== Only on looking closely does one at times make out the little star itself. … “8 June, 11.3 hours. The air is very good. There is a greater brightness in the middle of the nebula than usual; h may be half a magnitude brighter than the nova. Bright twilight. … “12 June, 11.0 hours. Nearly the same.” “16 June, 11.3 hours. The condensation of the nebula, that is, its brightness in the middle, still seems to me a little greater than it probably was before; ==but a star can no longer be made out in it.==”",
-    "note": "At the foot of the page Auwers sums up the brightness: magnitude 7.0 on 21 and 22 May, 7.5 on 24 May, 7.8 on 25 May, 9.2 on 3 June, 9.7 on 8 June, 10 on 12 June and 10.5 on 16 June."
+    "note": "At the foot of the page Auwers sums up the brightness: magnitude 7.0 on 21 and 22 May, 7.5 on 24 May, 7.8 on 25 May, 9.2 on 3 June, 9.7 on 8 June, 10 on 12 June and 10.5 on 16 June.",
+    "cite": "Auwers, AN 114"
   },
   {
     "year": 1860,
@@ -3352,7 +3391,8 @@
     "lang": "en",
     "text": "On the 28th of last May, when searching after the two above-named variable stars, neither of which was then visible, ==my attention was arrested by the startling appearance of a star of the 7.6 magnitude in the place which the nebula had previously occupied.== The power used was 118, on the Hartwell equatoreal; and so recently as May 9th—the last night on which R Scorpii was visible—I am able to state positively that the nebula was as usual, and had nothing stellar about it,",
     "en": "",
-    "note": "Pogson did not know then that Auwers had found the star a week earlier."
+    "note": "Pogson did not know then that Auwers had found the star a week earlier.",
+    "cite": "Pogson, Remarkable Changes in the Cluster 80 Messier, 1860"
   },
   {
     "year": 1862,
@@ -3386,7 +3426,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1878MNRAS..38..330T",
     "gap": 16,
     "en": "",
-    "at": "Windsor, New South Wales"
+    "at": "Windsor, New South Wales",
+    "cite": "Tebbutt, Note on a new star of 1862"
   },
   {
     "year": 1863,
@@ -3448,7 +3489,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1866MNRAS..26..310B",
     "gap": 0,
     "en": "",
-    "at": "Tuam, Ireland"
+    "at": "Tuam, Ireland",
+    "cite": "Birmingham, The New Variable near ε Coronæ, 1866"
   },
   {
     "year": 1866,
@@ -3576,7 +3618,8 @@
     "lang": "en",
     "text": "The following Table shows the magnitudes as estimated here, and the comparison stars used at each Observation: Date Mag. … ==May 14 4.0, 18 5.5, 19 6.0, 20 6.3, 21 6.7, 22 7.5, 24 8.2, 30 8.2, June 4 8.6, 6 8.8, 7 9.0, 8 8.8, 11 9.0, 12 9.2, 13 9.0== … Washington, 1866 June 14. C. H. Davis, Rear Admiral U.S.N., Superintendent.",
     "en": "",
-    "note": "A larger number means a fainter star. The numbers on the right are the comparison stars."
+    "note": "A larger number means a fainter star. The numbers on the right are the comparison stars.",
+    "cite": "Davis, AN 67"
   },
   {
     "year": 1866,
@@ -3635,7 +3678,8 @@
     "lang": "en",
     "text": "From the following results it will be seen that ==for several days after my first observation the brightness of the star diminished with great rapidity, and afterwards more gradually, and that on the 26th of June it had sunk to the 9·7 magnitude.== It then remained with little change till about the 20th of August, when another rise commenced, and ==on the 15th of September it had attained the 7·8 magnitude.== On the 10th and 14th of October it was of the 7·5 magnitude, and since the latter date its brightness has again slightly diminished.",
     "en": "",
-    "note": "The curve shows the magnitude from 2 (top) to 10 (bottom) between 14 May and the end of November 1866."
+    "note": "The curve shows the magnitude from 2 (top) to 10 (bottom) between 14 May and the end of November 1866.",
+    "cite": "Baxendell, MNRAS 27"
   },
   {
     "year": 1866,
@@ -3693,7 +3737,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1866AReg....4..229H",
     "lang": "en",
     "text": "The first intimation I had of the new star, if new it may be called, came from the Rev. T. W. Webb, May 18, in a short note warning me of what had happened. ==The same evening, after dusk, I easily detected with the naked eye that a fresh jewel had been appended to the Northern Corona==; … ==On May 19 the star had declined to 5·6, and the next evening it had dropped still further to 6·3, and was not very easily seen with the naked eye.==",
-    "en": ""
+    "en": "",
+    "cite": "Bird, Astronomical Register 4"
   },
   {
     "year": 1873,
@@ -3877,7 +3922,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1889AJ......9...65T",
     "gap": 2,
     "at": "Córdoba, Argentina",
-    "en": ""
+    "en": "",
+    "cite": "Thome, Note on Eta Argus"
   },
   {
     "year": 1887,
@@ -3918,7 +3964,8 @@
       "date": "Apr 23",
       "culture": "Australia"
     },
-    "en": ""
+    "en": "",
+    "cite": "Tebbutt, Increase in the Light of η Argus, 1888"
   },
   {
     "year": 1887,
@@ -3953,7 +4000,8 @@
     "lang": "en",
     "text": "3485. ==The variable star η Carinæ. The residuals are derived from the mean magnitude, 6.32.== The hydrogen lines Hβ, Hγ, and Hδ, are bright in the spectrum of this star. Especial care was taken in identification.",
     "en": "",
-    "note": "The residuals are the differences between each night’s measure and the mean, in tenths of a magnitude."
+    "note": "The residuals are the differences between each night’s measure and the mean, in tenths of a magnitude.",
+    "cite": "Bailey, Harvard Annals 34"
   },
   {
     "year": 1887,
@@ -4009,7 +4057,8 @@
     "print": "Printed in the Astronomische Nachrichten 126, 163 (1891). Scan from the NASA Astrophysics Data System.",
     "url": "https://articles.adsabs.harvard.edu/pdf/1891AN....126..163P",
     "gap": 4,
-    "en": ""
+    "en": "",
+    "cite": "Pickering, Objects of Interest on Spectrum Plates, 1891"
   },
   {
     "year": 1890,
@@ -4048,7 +4097,8 @@
     "print": "Printed in Harvard College Observatory Bulletin 716 (1920). Scan from the NASA Astrophysics Data System.",
     "url": "https://articles.adsabs.harvard.edu/pdf/1920BHarO.716....1B",
     "gap": 30,
-    "en": ""
+    "en": "",
+    "cite": "Harvard College Observatory, Bulletin 716"
   },
   {
     "year": 1892,
@@ -4082,7 +4132,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....129Q..59.",
     "gap": 0,
     "en": "",
-    "at": "Edinburgh"
+    "at": "Edinburgh",
+    "cite": "Copeland, Edinburgh Circular 22"
   },
   {
     "year": 1892,
@@ -4297,7 +4348,8 @@
     "lang": "en",
     "text": "At Dr. Shapley’s request I estimated the brightness of the variable on all available Harvard plates. … ==The observations, 1,054 in number, extend from 1890 to 1940.== Although scanty during the first ten years, they are in sufficient number to provide a reliable light curve (Figure 3) from 1900 on.",
     "en": "",
-    "held": "The bulletin was printed in 1941, and we do not know whether its copyright has run out, so we show no picture of it."
+    "held": "The bulletin was printed in 1941, and we do not know whether its copyright has run out, so we show no picture of it.",
+    "cite": "Jacchia, Harvard College Observatory Bulletin 915, 1941"
   },
   {
     "year": 1895,
@@ -4422,7 +4474,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1908AnHar..60...87L",
     "gap": 11,
     "en": "",
-    "at": "Arequipa"
+    "at": "Arequipa",
+    "cite": "Leavitt, 1777 Variables in the Magellanic Clouds, 1908"
   },
   {
     "year": 1898,
@@ -4598,7 +4651,8 @@
     "print": "Printed in Harvard College Observatory Circular 99 (1905). Scan from the NASA Astrophysics Data System.",
     "url": "https://articles.adsabs.harvard.edu/pdf/1905HarCi..99....1C",
     "gap": 7,
-    "en": ""
+    "en": "",
+    "cite": "Harvard College Observatory, Circular 99"
   },
   {
     "year": 1899,
@@ -4757,7 +4811,8 @@
     "print": "Printed in Harvard College Observatory Circular 163 (1911). Scan from the NASA Astrophysics Data System.",
     "url": "https://articles.adsabs.harvard.edu/pdf/1911HarCi.163....1C",
     "gap": 12,
-    "en": ""
+    "en": "",
+    "cite": "Cannon, Nova Sagittarii, No. 3, 1911"
   },
   {
     "year": 1900,
@@ -4791,7 +4846,8 @@
     "print": "Printed in Harvard College Observatory Bulletin 851 (1927). Scan from the NASA Astrophysics Data System.",
     "url": "https://articles.adsabs.harvard.edu/pdf/1927BHarO.851R...1W",
     "gap": 27,
-    "en": ""
+    "en": "",
+    "cite": "Woods, Nova Sagittarii 1900.7, 1927"
   },
   {
     "year": 1900,
@@ -4819,7 +4875,8 @@
     "lang": "en",
     "text": "==6 | 17 57 16 | −26 28.6 | 11.0 | 12.3 | 1.3==",
     "en": "",
-    "note": "The sixth star of the list is now called AT Sagittarii. The columns give its place for 1900, its brightest and its faintest magnitude and the range between them. In 1904 the star was thought to be a variable star; Henrietta Swope showed in 1940 that it was a nova."
+    "note": "The sixth star of the list is now called AT Sagittarii. The columns give its place for 1900, its brightest and its faintest magnitude and the range between them. In 1904 the star was thought to be a variable star; Henrietta Swope showed in 1940 that it was a nova.",
+    "cite": "Leavitt, Harvard College Observatory Circular 91"
   },
   {
     "year": 1848,
@@ -4854,7 +4911,8 @@
     "lang": "de",
     "text": "Lichtcurven der neuen Sterne von 1848. 1866. 1876. nach eigenen Beobachtungen",
     "en": "Light curves of the new stars of 1848, 1866 and 1876, from my own observations. [The scale at the left gives the magnitude, and the scales at the top give the days. The black stars and the flattest line belong to the star of 1848. The two marked stars stand near magnitude 5.3 on 7 May and near 6.1 on 16 May.]",
-    "map": true
+    "map": true,
+    "cite": "Schmidt, AN 89"
   },
   {
     "year": 1848,
@@ -4895,7 +4953,8 @@
     "lang": "en",
     "text": "In its entire freedom from colour (on which point my colleague Mr. Wiss agrees with me) this star presents a noteworthy contrast to the one detected at Mr. Bishop’s observatory in the constellation Ophiuchus in April 1848, which exhibited red or orange flashes even at its maximum. ==I may mention that this object has not disappeared, as stated in several of our popular treatises on astronomy, but may still be observed as a star of the eleventh magnitude.==",
     "en": "",
-    "note": "The letter is about the new star in Corona Borealis, and Hind compares it with his own star of 1848."
+    "note": "The letter is about the new star in Corona Borealis, and Hind compares it with his own star of 1848.",
+    "cite": "Hind, Letter to the Times"
   },
   {
     "year": 1860,
@@ -4935,7 +4994,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1860AN.....53..293L",
     "lang": "de",
     "text": "Auch Messier und Herschel (M 80 = h 3624) haben den Nebel beobachtet und weder sie, noch Argelander und d’Arrest haben einen besonders hervortretenden Stern in demselben notirt. ==Auwers schätzte ihn am 21sten Mai 7m und ich 6m5; am 22sten Mai war die Helligkeit des Sterns dieselbe; am 25sten Mai erschien sie uns beiden geringer.==",
-    "en": "Messier and Herschel too observed the nebula (M 80 = h 3624), and neither they nor Argelander and d’Arrest noted an especially prominent star in it. ==On 21 May Auwers estimated it at magnitude 7, and I at 6.5. On 22 May the brightness of the star was the same. On 25 May it appeared smaller to both of us.=="
+    "en": "Messier and Herschel too observed the nebula (M 80 = h 3624), and neither they nor Argelander and d’Arrest noted an especially prominent star in it. ==On 21 May Auwers estimated it at magnitude 7, and I at 6.5. On 22 May the brightness of the star was the same. On 25 May it appeared smaller to both of us.==",
+    "cite": "Luther, AN 53"
   },
   {
     "year": 1866,
@@ -4988,7 +5048,8 @@
     "lang": "fr",
     "text": "Hier soir, 13 mai, à 10 heures, étant sur la terrasse de ma maison à regarder les étoiles, suivant mon habitude quand il fait beau, et venant d’admirer dans ma petite lunette la belle étoile double β du Cygne et quelques autres de la Lyre, ==je remarquai avec étonnement dans la Couronne boréale une étoile nouvelle assez brillante, de 3e grandeur au moins, que je n’avais jamais vue==; et je me rappelais avoir regardé cette partie du ciel l’avant-veille, 11 mai, en sortant, à 11h 30m du soir, de la Préfecture maritime, sans avoir fait cette remarque. Le temps avait été couvert le 12 au soir.",
     "en": "Yesterday evening, 13 May, at 10 o’clock, I was on the terrace of my house looking at the stars, as is my habit in fine weather. I had just admired in my small telescope the beautiful double star Beta Cygni and some others in Lyra, when ==I noticed with astonishment in Corona Borealis a new star, rather bright, at least of the 3rd magnitude, which I had never seen==. And I remembered that I had looked at this part of the sky two days before, on 11 May, as I left the naval prefecture at 11:30 in the evening, without noticing it. The sky had been overcast in the evening of the 12th.",
-    "note": "On the next page the letter says that the star was almost as bright as Alpha, the brightest star of Corona Borealis. In a second letter Courbebaisse reported that it did not seem brighter than the 4th magnitude in the evening of 15 May."
+    "note": "On the next page the letter says that the star was almost as bright as Alpha, the brightest star of Corona Borealis. In a second letter Courbebaisse reported that it did not seem brighter than the 4th magnitude in the evening of 15 May.",
+    "cite": "Courbebaisse, Comptes rendus 62"
   },
   {
     "year": 1866,
@@ -5199,7 +5260,8 @@
     "lang": "en",
     "text": "Having observed the new star in Corona Borealis on the 18th and several subsequent nights, I beg to forward to you the results, in hopes they may be in time for comparison with the estimations of other observers. ==On the 18th, at 9h. ±, mag. = 4·7, by comparison with ε and δ Coronæ, which I assumed to be of 4 mag. On the 19th, mag. estimated = 5·2. On the 21st, = 6·3.== On the 23rd, …",
     "en": "",
-    "note": "The next page continues: “I carefully gauged it by limiting apertures, and determined the mag. = 7·2”."
+    "note": "The next page continues: “I carefully gauged it by limiting apertures, and determined the mag. = 7·2”.",
+    "cite": "Dawes, Astronomical Register 4"
   },
   {
     "year": 1866,
@@ -5233,7 +5295,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1866AN.....67...31Q",
     "lang": "fr",
     "text": "Un article de journal intitulé „une nouvelle étoile“ annonçait qu’un M. Courbebaisse, Ingénieur de ponts et chaussées, à Rochefort, avait observé le 13 dans la couronne une étoile nouvelle. On donnait une position approchée de cet astre qui le 13 devait avoir égalé l’éclat de Gemma, tandis que le 11 le même amateur n’avait rien vu dans cette position. ==Hier Samedi j’ai vu effectivement une étoile assez brillante que j’ai estimé de grandeur 5½.==",
-    "en": "A newspaper article entitled “A new star” reported that a Mr. Courbebaisse, an engineer of bridges and roads at Rochefort, had observed a new star in the Crown on the 13th. It gave an approximate position of this star, which was said to have equaled Gemma [the brightest star of Corona Borealis] on the 13th, while on the 11th the same amateur had seen nothing at this position. ==Yesterday, Saturday, I did indeed see a rather bright star, which I estimated at magnitude 5½.=="
+    "en": "A newspaper article entitled “A new star” reported that a Mr. Courbebaisse, an engineer of bridges and roads at Rochefort, had observed a new star in the Crown on the 13th. It gave an approximate position of this star, which was said to have equaled Gemma [the brightest star of Corona Borealis] on the 13th, while on the 11th the same amateur had seen nothing at this position. ==Yesterday, Saturday, I did indeed see a rather bright star, which I estimated at magnitude 5½.==",
+    "cite": "Quetelet, AN 67"
   },
   {
     "year": 1866,
@@ -5262,7 +5325,8 @@
     "lang": "de",
     "text": "==Am 23sten d. M. war der Stern nur noch schwach 7ter Grösse.== — P.",
     "en": "==On the 23rd of this month the star was only faintly of the 7th magnitude.== P.",
-    "note": "Peters added this note below a letter of Ernest Quetelet from Brussels. It is signed with the initial of the editor."
+    "note": "Peters added this note below a letter of Ernest Quetelet from Brussels. It is signed with the initial of the editor.",
+    "cite": "Peters, AN 67"
   },
   {
     "year": 1866,
@@ -5302,7 +5366,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1866AReg....4..164C",
     "lang": "en",
     "text": "May 21. Turned the telescope on to the assigned place of the new star, and found it immediately. Hind speaks of it as free from colour, but to my eye it seemed from the first to have a distinct pale orange tinge. The appearance was peculiarly that of a sharp stellar point, herein conflicting with Talmage’s testimony. ==The magnitude of the stranger was almost exactly equal to that of another star in the field with and south of ε Coronæ, each, I suppose, being about the 6½th.==",
-    "en": ""
+    "en": "",
+    "cite": "Chambers, Astronomical Register 4"
   },
   {
     "year": 1866,
@@ -5348,7 +5413,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1866AN.....67...89W",
     "lang": "de",
     "text": "Director v. Littrow theilte mir gestern aus einem Schreiben des Herrn Stephan aus Paris eine beiläufige Position des Gestirnes mit, das Herr Courbebaisse zu Rochefort am 13. d. M. als Stern zweiter Grösse in der Krone aufleuchten sah. ==Am Abende desselben Tages (23. Mai 11h) bestimmte ich die Grösse dieses Sternes durch Vergleichung mit 4 Nachbarsternen von nahe gleicher Helligkeit zu 8,0==, und seine …",
-    "en": "Yesterday Director von Littrow gave me, from a letter of Mr. Stephan in Paris, the approximate position of the star that Mr. Courbebaisse at Rochefort saw flare up in the Crown on the 13th of this month as a star of the second magnitude. ==On the evening of the same day (23 May, 11 h) I determined the magnitude of this star as 8.0, by comparing it with four neighboring stars of nearly the same brightness==, and its …"
+    "en": "Yesterday Director von Littrow gave me, from a letter of Mr. Stephan in Paris, the approximate position of the star that Mr. Courbebaisse at Rochefort saw flare up in the Crown on the 13th of this month as a star of the second magnitude. ==On the evening of the same day (23 May, 11 h) I determined the magnitude of this star as 8.0, by comparing it with four neighboring stars of nearly the same brightness==, and its …",
+    "cite": "Weiss, AN 67"
   },
   {
     "year": 1866,
@@ -5377,7 +5443,8 @@
     "lang": "de",
     "text": "Der merkwürdige Variabilis in der Krone ist zufolge einer Beobachtung von gestern Nacht noch in einem langsamen Abnehmen. Einige Grössenschätzungen sind die folgenden, wobei im Allgemeinen die der „Durchmusterung“ zu Grunde gelegt sind. ==Mai 23 … 8m0; 25 … 8.1; 31 … 8.4; Juni 4 … 8.7; 10 … 8.8; 20 … 9.1==",
     "en": "According to an observation of last night, the remarkable variable in the Crown is still slowly fading. Some estimates of its magnitude follow, which are in general based on those of the “Durchmusterung” [the Bonn star catalog]: ==23 May, 8.0; 25 May, 8.1; 31 May, 8.4; 4 June, 8.7; 10 June, 8.8; 20 June, 9.1.==",
-    "note": "The middle column of the table gives the hour of each estimate, in mean time."
+    "note": "The middle column of the table gives the hour of each estimate, in mean time.",
+    "cite": "Peters, AN 67"
   },
   {
     "year": 1866,
@@ -5406,7 +5473,8 @@
     "lang": "de",
     "text": "Hiernach ergeben sich also nachstehende Helligkeiten für den neuen Veränderlichen: ==Mai 24 7.6; Juni 1 8.6; 3 8.85; 7 8.9; 9 8.9.== Ueber die Farbe liess sich nach dem 24. Mai Nichts mehr aussagen.",
     "en": "From this follow these magnitudes of the new variable: ==24 May, 7.6; 1 June, 8.6; 3 June, 8.85; 7 June, 8.9; 9 June, 8.9.== Nothing more could be said about its color after 24 May.",
-    "note": "Behrmann compared the star with four neighbors, whose magnitudes came from the Bonn star catalog."
+    "note": "Behrmann compared the star with four neighbors, whose magnitudes came from the Bonn star catalog.",
+    "cite": "Behrmann, AN 67"
   },
   {
     "year": 1876,
@@ -5435,7 +5503,8 @@
     "lang": "de",
     "text": "==Die Grösse des Sternes schätzte ich 3.4==, und halte diese Angabe trotz der sehr ungünstigen Beschaffenheit der Luft für verhältnissmässig sicher, weil sie aus einer Vergleichung seiner Helligkeit mit der Helligkeit des in demselben Gesichtsfelde stehenden Sternes 75 Cygni abgeleitet wurde.",
     "en": "==I estimated the magnitude of the star at 3.4==, and I consider this value relatively certain in spite of the very poor state of the air, because it was derived from a comparison of its brightness with that of the star 75 Cygni, which stands in the same field of view.",
-    "note": "The first column says that bad weather hid the star until the evening of 1 December, when it could be seen for a few moments through thin clouds."
+    "note": "The first column says that bad weather hid the star until the evening of 1 December, when it could be seen for a few moments through thin clouds.",
+    "cite": "Weiss, AN 89"
   },
   {
     "year": 1876,
@@ -5470,7 +5539,8 @@
     "lang": "fr",
     "text": "Depuis la réception de la Lettre de M. Schmidt, le ciel a été presque constamment couvert à Paris. On a profité de quelques rares et demi-éclaircies pour faire les observations suivantes: M. Paul Henry, en comparant l’étoile à 915 Weisse, Hora XXI, trouve la position approchée: … ==L’étoile lui a paru de 5e grandeur. Elle est de couleur verdâtre, presque bleue==, si on la compare à 42304 Lalande, qui se trouve dans son voisinage. M. Cornu a examiné l’étoile, le samedi 2 décembre, en appliquant un spectroscope sur le grand équatorial de la tour de l’Est, qu’il a restauré.",
     "en": "Since we received the letter of Mr. Schmidt, the sky at Paris has been overcast almost all the time. A few rare and partial clearings were used for the following observations. Mr. Paul Henry, comparing the star with 915 Weisse, hour XXI, finds the approximate position: … ==The star appeared to him of the 5th magnitude. It is of a greenish color, almost blue==, when it is compared with 42304 Lalande, which is near it. Mr. Cornu examined the star on Saturday, 2 December, with a spectroscope on the large equatorial telescope of the east tower, which he has restored.",
-    "note": "Alfred Cornu and Achille Cazin studied its light with spectroscopes at the same observatory on 2 December. A later note by Cornu puts the star between the 4th and the 5th magnitude."
+    "note": "Alfred Cornu and Achille Cazin studied its light with spectroscopes at the same observatory on 2 December. A later note by Cornu puts the star between the 4th and the 5th magnitude.",
+    "cite": "Le Verrier, Comptes rendus 83, 1098"
   },
   {
     "year": 1876,
@@ -5510,7 +5580,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1876AN.....89...13B",
     "lang": "de",
     "text": "Von dem von J. Schmidt in Athen entdeckten neuen Sterne im Cygnus erhielt ich gestern, Dec. 5, die folgende Meridianbestimmung: … ==Der Stern erschien bei seinem Durchgang durch das Meridianfernrohr 4.5 Grösse; die Schätzung ist aber unsicher, da der Himmel nicht wolkenfrei war.==",
-    "en": "Yesterday, 5 December, I obtained the following measurement on the meridian of the new star in Cygnus that J. Schmidt discovered at Athens: … ==As it passed through the meridian telescope the star appeared of magnitude 4.5, but the estimate is uncertain, because the sky was not free of clouds.=="
+    "en": "Yesterday, 5 December, I obtained the following measurement on the meridian of the new star in Cygnus that J. Schmidt discovered at Athens: … ==As it passed through the meridian telescope the star appeared of magnitude 4.5, but the estimate is uncertain, because the sky was not free of clouds.==",
+    "cite": "Becker, AN 89"
   },
   {
     "year": 1876,
@@ -5551,7 +5622,8 @@
     "lang": "de",
     "text": "Am 3. December erhielt ich die Nachricht von der Entdeckung des neuen Sterns, jedoch erlaubte die Ungunst der Witterung es nicht, den Stern vor dem 5. Dec. aufzusuchen. ==Der Stern erschien an diesem Tage, wo der Himmel sich auf einige Stunden aufhellte, 4.5 Grösse==, er scheint demnach beträchtlich an Helligkeit abgenommen zu haben, da Schmidt den Stern am 24. Nov. 3. Grösse schätzte. Die Farbe des Sterns ist nicht auffallend — gelbroth; das Spectrum ist eins der interessantesten, das ich kenne.",
     "en": "On 3 December I received the news of the discovery of the new star, but the bad weather did not allow me to look for it before 5 December. ==On that day, when the sky cleared for some hours, the star appeared of magnitude 4.5.== It seems therefore to have faded considerably, since Schmidt estimated it at magnitude 3 on 24 November. The color of the star is not striking, yellowish red. Its spectrum is one of the most interesting that I know.",
-    "note": "Two pages later the report puts the star at the 5th magnitude, or perhaps a little fainter, on 8 December."
+    "note": "Two pages later the report puts the star at the 5th magnitude, or perhaps a little fainter, on 8 December.",
+    "cite": "Vogel, AN 89"
   },
   {
     "year": 1876,
@@ -5638,7 +5710,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1877MNRAS..37..200.",
     "lang": "en",
     "text": "Principally for this reason, but also in consequence of almost continuous unfavourable weather afterwards, very few observations of the star have been made in this country. ==When seen by Mr. Hind on December 13, it had receded to the sixth magnitude, and was without a trace of colour.==",
-    "en": ""
+    "en": "",
+    "cite": "Hind, MNRAS 37, 200"
   },
   {
     "year": 1876,
@@ -5679,7 +5752,8 @@
     "lang": "en",
     "text": "Since the receipt of the first account of Dr. Schmidt’s Nova the weather here has generally been of the most unfavourable character, and it was not until January 2nd that the new star could be examined with the 15-in Refractor of this Observatory. ==On the evening of that day the Nova was of about the 7th magnitude and of a decided red colour.== The spectrum, as shown in a Spectroscope of Dr. Vogel’s construction, was of surprising brilliancy, and consisted of a …",
     "en": "",
-    "note": "On 9 January Copeland again estimated the star at the 7th magnitude, red with a clear tinge of purple."
+    "note": "On 9 January Copeland again estimated the star at the 7th magnitude, red with a clear tinge of purple.",
+    "cite": "Copeland, AN 89"
   },
   {
     "year": 1876,
@@ -5719,7 +5793,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1877AN.....89...61H",
     "lang": "fr",
     "text": "==Hier soir j’ai observé l’étoile de M. Schmidt: elle était de 7ème ou 8ème gr. d’une couleur tendant au verdatre, mais plus jaune que le jour précédent.== Le spectre est formé de deux fortes lignes dont une correspond à l’Hydrogène, l’autre au magnesium.",
-    "en": "==Yesterday evening I observed the star of Mr. Schmidt. It was of the 7th or 8th magnitude, of a color tending to greenish, but yellower than on the day before.== The spectrum is formed of two strong lines, one of which corresponds to hydrogen, the other to magnesium."
+    "en": "==Yesterday evening I observed the star of Mr. Schmidt. It was of the 7th or 8th magnitude, of a color tending to greenish, but yellower than on the day before.== The spectrum is formed of two strong lines, one of which corresponds to hydrogen, the other to magnesium.",
+    "cite": "Secchi, AN 89"
   },
   {
     "year": 1876,
@@ -6049,7 +6124,8 @@
     "lang": "en",
     "text": "In order that our readers may have a record of the magnitudes beginning with the date of discovery, we append the observations made at Edinburgh by Dr. Copeland, Astronomer Royal for Scotland, on the first six days of February: … ==1892, Feb. 1d 6h 5.56 … 6 7 4.55==",
     "en": "",
-    "note": "The star brightened from magnitude 5.56 on 1 February to 4.55 on 6 February."
+    "note": "The star brightened from magnitude 5.56 on 1 February to 4.55 on 6 February.",
+    "cite": "Copeland, PASP 4"
   },
   {
     "year": 1892,
@@ -6084,7 +6160,8 @@
     "lang": "en",
     "text": "1892 February 1, 6h 25m G.M.T., 26 Aurigæ = Nova … February 3, 11h 10m G.M.T., Nova 2 χ Aurigæ. February 4, 6h 40m G.M.T., Nova = χ Aurigæ. February 5, 7h 20m G.M.T., Nova 3, perhaps 5, χ Aurigæ. ==February 6, 7h 10m G.M.T., Nova 7 χ Aurigæ.== … February 22, 10h 48m G.M.T., 26 Aurigæ 3 Nova, Nova = b, Nova is a little red. ==March 23, 11h 0m G.M.T., Nova has become invisible.== … The observations were made with an opera-glass by Schröder.",
     "en": "",
-    "note": "“Nova 7 χ” means that the new star was seven steps brighter than the star Chi Aurigae. Lohse’s table gives this night as magnitude 4.1, the brightest certain estimate of the series. The page does not name the place of observation."
+    "note": "“Nova 7 χ” means that the new star was seven steps brighter than the star Chi Aurigae. Lohse’s table gives this night as magnitude 4.1, the brightest certain estimate of the series. The page does not name the place of observation.",
+    "cite": "Lohse, MNRAS 52"
   },
   {
     "year": 1892,
@@ -6125,7 +6202,8 @@
     "lang": "en",
     "text": "The initials A.E., E.R., A.R., W.C., C. are those of Miss Everett, Miss Rix, Miss Russell, Mr. Christie, and Mr. Criswick respectively. … Photographic Magnitude of Nova Aurigæ from Comparisons with Four Stars, 8–9 Mag. … Mean Adopted Magnitude. … ==Feb. … 3 … 3·57 … Apr. 1 … 14·37 … Aug. 30 … 11·78==",
     "en": "",
-    "note": "The table gives the magnitudes on photographs, which three women on the staff measured for the most part. The star was brightest on the plate of 3 February, had fallen below magnitude 14 on 1 April and was bright enough to be measured again at the end of August."
+    "note": "The table gives the magnitudes on photographs, which three women on the staff measured for the most part. The star was brightest on the plate of 3 February, had fallen below magnitude 14 on 1 April and was bright enough to be measured again at the end of August.",
+    "cite": "Christie, MNRAS 53"
   },
   {
     "year": 1892,
@@ -6178,7 +6256,8 @@
     "lang": "en",
     "text": "The observations were made with a binocular. The star appeared slightly reddish … ==1892—Feb. 3 … 5·3 … 8 … 4·7 … [Mar.] 18 … 9·0 Certainly seen. … Not seen. 19, 20, 21 … Not seen.==",
     "en": "",
-    "note": "The first two sentences stand on the page before the table. The brightest of the estimates is 4.7, on 8 February. On 18 March the star was still seen at 7:30 in the evening, but not at 10."
+    "note": "The first two sentences stand on the page before the table. The brightest of the estimates is 4.7, on 8 February. On 18 March the star was still seen at 7:30 in the evening, but not at 10.",
+    "cite": "Espin, Journal of the British Astronomical Association 2, 331"
   },
   {
     "year": 1892,
@@ -6213,7 +6292,8 @@
     "lang": "en",
     "text": "Observed Magnitude of Nova. … ==Feb. 3 F. B. 4·4 … Transit-circle observation. No colour to star.== … 22 W. 9·6 … Not very red, but occasionally a deep red flicker seemed to pass over the image. … ==31 W. 14·0 … Not continuously seen.==",
     "en": "",
-    "note": "The initials stand for Stone, Wickham, Robinson and Bellamy. The star fell from magnitude 4.4 on 3 February to 14.0 on 31 March."
+    "note": "The initials stand for Stone, Wickham, Robinson and Bellamy. The star fell from magnitude 4.4 on 3 February to 14.0 on 31 March.",
+    "cite": "Stone, MNRAS 52"
   },
   {
     "year": 1892,
@@ -6299,7 +6379,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1892JBAA....2..280B",
     "lang": "en",
     "text": "The star was carefully compared, upon each clear evening, with either χ or 26 Aurigæ (frequently with both). An opera-glass of moderate size was invariably employed. … ==[February] 8 … 4·8 Unquestionably brighter than upon the 6th.== … ==16 … 5·95 Does light of Nova fluctuate somewhat?==",
-    "en": ""
+    "en": "",
+    "cite": "Baxendell, Journal of the British Astronomical Association 2, 280"
   },
   {
     "year": 1892,
@@ -6340,7 +6421,8 @@
     "lang": "de",
     "text": "Die Helligkeitsdifferenz Nova — * (6m0) BD. +30°963 wurde geschätzt: ==Febr. 6 —1m0== … März 3 0.0 … ==15 +1.8== … ==März 30 um 8h5 M. Z. und März 31 um 10h0 M. Z. erschien die Nova 12.5 Grösse.==",
     "en": "The difference in brightness between the nova and the star BD +30°963 (magnitude 6.0) was estimated: ==6 February, 1.0 brighter== … 3 March, no difference … ==15 March, 1.8 fainter== … ==On 30 March at 8.5 hours mean time and on 31 March at 10.0 hours mean time the nova appeared of magnitude 12.5.==",
-    "note": "The words before the table stand at the foot of the page before. In the table a minus sign means that the new star was the brighter one."
+    "note": "The words before the table stand at the foot of the page before. In the table a minus sign means that the new star was the brighter one.",
+    "cite": "Luther, AN 131"
   },
   {
     "year": 1892,
@@ -6386,7 +6468,8 @@
     "url": "https://archive.org/details/sim_astronomy-and-astro-physics_1892-04_11_4/page/n40",
     "lang": "en",
     "text": "==On Feb. 6th the star was easily visible to the naked eye, and was estimated as about a quarter of a magnitude brighter than χ Aurigæ; by the 15th it had fallen off very sensibly, and was about a quarter of a magnitude fainter than χ.== From six meridian circle observations of the star in connection with β Tauri, Mr. Reed has found for its mean place, Jan. 1, 1892, α = 5h 25m 3s.30, δ = + 30° 21′ 49″.2.",
-    "en": ""
+    "en": "",
+    "cite": "Young, Astronomy and Astro-Physics 11, 291"
   },
   {
     "year": 1892,
@@ -6613,7 +6696,8 @@
     "lang": "fr",
     "text": "Ces observations ont été faites au photomètre de Zöllner, adapté à une lunette de 88 mm et le 30 Mars au réfracteur de 10 pouces. … ==Févr. 9 9h 52m … 5m37== … ==[Mars] 30 9 25 … 12.18== Févr. 9. Les conditions atmosphériques étaient très mauvaises. Mars 30. La Nouvelle a été comparée avec une petite étoile de 10 mg.",
     "en": "These observations were made with Zöllner’s photometer, attached to a telescope of 88 mm, and on 30 March to the refractor of 10 inches. … ==9 February, 9h 52m … 5.37== … ==30 March, 9h 25m … 12.18== 9 February: The state of the air was very bad. 30 March: The nova was compared with a small star of magnitude 10.",
-    "note": "The first sentence stands on the page before. The last column of the table gives the magnitude."
+    "note": "The first sentence stands on the page before. The last column of the table gives the magnitude.",
+    "cite": "Ceraski, AN 130"
   },
   {
     "year": 1892,
@@ -6654,7 +6738,8 @@
     "lang": "en",
     "text": "==On the 10th and 11th, the star was about 5th magnitude, comparable with 26 Aurigæ; its color was noted as yellow orange or straw yellow.== The spectrum of the star, which I have examined twice with a spectroscope having a single prism of heavy flint, and mounted on the 14-inch Bordeaux equatorial, consists of a continuous spectrum, in which the red and violet seem very brilliant, with four bright lines or bands in the green.",
     "en": "",
-    "note": "The translation is that of the journal. The French report was printed in the Comptes rendus of 15 February 1892."
+    "note": "The translation is that of the journal. The French report was printed in the Comptes rendus of 15 February 1892.",
+    "cite": "Rayet, Astronomy and Astro-Physics 11, 292"
   },
   {
     "year": 1892,
@@ -7299,7 +7384,8 @@
     "lang": "en",
     "text": "Since the observations published on p. 143 of Vol. XI of this Journal, I have obtained eight more observations of this star, as follows: ==1892 Mar. 13.302 7.9== 4 Moon full … ==24.326 <10.0== eye estimate ==25.340 10.5== 3",
     "en": "",
-    "note": "The sign before 10.0 means that the star was fainter than that magnitude. The last column gives the weight of the estimate."
+    "note": "The sign before 10.0 means that the star was fainter than that magnitude. The last column gives the weight of the estimate.",
+    "cite": "Yendell, AJ 12"
   },
   {
     "year": 1892,
@@ -7391,7 +7477,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....130..237.",
     "lang": "en",
     "text": "==Mr. H. Corder having informed me that the Nova Aurigae has increased, it was examined here Aug. 21 and found to be 9m2==, spectrum monochromatic. One intense line (500?).",
-    "en": ""
+    "en": "",
+    "cite": "Wolsingham Observatory Circular 33, AN 130, 237"
   },
   {
     "year": 1892,
@@ -7444,7 +7531,8 @@
     "lang": "en",
     "text": "Aug. 19 36 in. This was the first time I had seen the Nova in the large telescope. ==The star found to be densely nebulous. A small bright nebula 5″–6″ in diameter with a 10th magnitude nucleus.== … Aug. 20 12 in. … ==The Nova is quite conspicuous, and is ½ mg. brighter than the star F.== Quite easily seen to not be a star.",
     "en": "",
-    "note": "Barnard used two telescopes, of 36 and 12 inches. F is a faint star close by."
+    "note": "Barnard used two telescopes, of 36 and 12 inches. F is a faint star close by.",
+    "cite": "Barnard, AN 131, 379"
   },
   {
     "year": 1892,
@@ -7485,7 +7573,8 @@
     "lang": "de",
     "text": "Auf das Telegramm der Centralstelle vom 24. August, welches die Helligkeitszunahme der Nova Aurigae meldete, habe ich den Stern gleich in der nächsten Nacht und von da an öfters beobachtet, eine Mittheilung aber, da die Aenderungen von einem Tag zum andern sehr gering, fast von der Ordnung der Beobachtungsfehler waren, so lange unterlassen, bis der Sinn der Aenderung aus meinen Beobachtungen allein ganz bestimmt zu erkennen war; ==jetzt beträgt die Zunahme schon nahe eine halbe Grösse.== … ==Aug. 24 13¾h … ang. 9m65.==",
     "en": "After the telegram of the central office of 24 August, which reported the increase in brightness of Nova Aurigae, I observed the star in the very next night and often from then on. But the changes from one day to the next were very small, almost of the order of the errors of observation, and so I put off a report until the direction of the change could be recognized quite definitely from my observations alone. ==Now the increase already amounts to nearly half a magnitude.== … ==24 August, 13¾h … taken as 9.65.==",
-    "note": "The last lines give magnitude 9.3 for 15, 16 and 17 September."
+    "note": "The last lines give magnitude 9.3 for 15, 16 and 17 September.",
+    "cite": "Holetschek, AN 130"
   },
   {
     "year": 1892,
@@ -7526,7 +7615,8 @@
     "lang": "de",
     "text": "==Endlich hat das Wetter eine Beobachtung der Nova gestattet. Ich schätze: Aug. 31 11m4 M. Z. Bonn Nova 3½ Stufen heller als der nördlich folgende Stern 10. Grösse== (Krueger’s Stern von 1858), bei klarer Luft aber tiefem Stand. ==Die Nova ist demnach heute wieder so hell wie März 21.==",
     "en": "==At last the weather has allowed an observation of the nova. I estimate: 31 August, 11.4 hours Bonn mean time, the nova 3½ steps brighter than the star of the 10th magnitude that follows it to the north== (Krueger’s star of 1858), in clear air, but low in the sky. ==So the nova is today again as bright as on 21 March.==",
-    "note": "The page prints “11m4”, but the sense requires hours."
+    "note": "The page prints “11m4”, but the sense requires hours.",
+    "cite": "Küstner, AN 130, 238"
   },
   {
     "year": 1892,
@@ -7567,7 +7657,8 @@
     "lang": "de",
     "text": "Durch die Mittheilung in Nr. 1191 der Nature, dass die Nova Aurigae wieder 9m2 sei, veranlasst, suchte ich am 1. Sept. um 15h5 M. Z. Karlsruhe am 6zölligen Refractor die Stelle auf, wo die Nova stehen musste. Ich fand sie auch sogleich mit Hülfe einer kleinen Skizze, die ich mir im Frühjahr von den umstehenden Sternen gemacht hatte. ==Bei auffallend durchsichtiger Luft schätzte ich die Nova mit Berücksichtigung der Helligkeiten der umstehenden Sterne der BD. zu etwa 9m65 der Bonner Scala.==",
     "en": "Prompted by the report in no. 1191 of Nature that Nova Aurigae was of magnitude 9.2 again, I looked with the 6-inch refractor, on 1 September at 15.5 hours Karlsruhe mean time, for the place where the nova had to be. I found it at once with the help of a small sketch of the stars around it that I had made for myself in the spring. ==In strikingly transparent air I estimated the nova at about 9.65 on the Bonn scale, taking into account the brightness of the surrounding stars of the Bonn catalog.==",
-    "note": "The time 15.5 hours, counted from noon, is 3:30 in the morning of 2 September."
+    "note": "The time 15.5 hours, counted from noon, is 3:30 in the morning of 2 September.",
+    "cite": "Ristenpart, AN 130"
   },
   {
     "year": 1892,
@@ -7620,7 +7711,8 @@
     "lang": "de",
     "text": "1892 Sept. 3 um 12h 25m M. Z. Kiel konnte ich ==die Nova Aurigae mit dem nahestehenden Stern 9m5== (Stern — Nova = +3s5 +1′2) ==vergleichen== bei etwas unruhiger Luft und verwaschenen Bildern. ==Die Nova war um etwa eine Stufe schwächer als der Vergleichstern.==",
     "en": "On 3 September 1892 at 12h 25m Kiel mean time I could ==compare Nova Aurigae with the nearby star of magnitude 9.5== (the star 3.5 seconds east and 1.2 minutes of arc north of the nova), in somewhat unsteady air and with blurred images. ==The nova was about one step fainter than the comparison star.==",
-    "note": "Kroeger adds that the new star was two steps brighter than the comparison star on 4 September and equal to it on 6 September."
+    "note": "Kroeger adds that the new star was two steps brighter than the comparison star on 4 September and equal to it on 6 September.",
+    "cite": "Kroeger, AN 130, 343"
   },
   {
     "year": 1892,
@@ -7661,7 +7753,8 @@
     "lang": "de",
     "text": "==Sept. 6 11h 45m M. Z. Bothk. Die Nova erscheint knapp eine Stufe heller als der in der Nähe stehende Stern 9m5 BD.== Revisionszone 1858 März 23. Ich habe die Nova durch Ringmikrometerbeobachtungen an diesen Stern angeschlossen …",
     "en": "==6 September, 11h 45m Bothkamp mean time. The nova appears barely one step brighter than the nearby star of magnitude 9.5 in the Bonn== revision zone of 23 March 1858. I have connected the nova with this star by observations with the ring micrometer …",
-    "note": "In a second letter, of 1 October, Möller gives 9.49 for 18 September, 9.50 for 27 September and 9.44 for 29 September."
+    "note": "In a second letter, of 1 October, Möller gives 9.49 for 18 September, 9.50 for 27 September and 9.44 for 29 September.",
+    "cite": "Möller, AN 130"
   },
   {
     "year": 1892,
@@ -7713,7 +7806,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....130..423R",
     "lang": "de",
     "text": "==Als ich am 7. Sept. den 15 Zöller auf den neuen Stern in Auriga richtete, fiel mir sein eigenthümlich verwaschenes, cometenkernähnliches Aussehen auf.== … Durch Vergleiche mit dem 1′ nördlicheren und 4s folgenden Stern, dessen Grösse ich 10.0 schätze, liess sich die Helligkeit der Nova, wie folgt, bestimmen: ==Sept. 7. Nova 0.1 Grössenclassen schwächer als der benachbarte Stern.== Sept. 8. Helligkeit sehr wechselnd; sie schwankt zwischen 9.8 und 10.5.",
-    "en": "==When I pointed the 15-inch telescope at the new star in Auriga on 7 September, I was struck by its peculiar blurred look, like the nucleus of a comet.== … By comparison with the star 1 minute of arc farther north and 4 seconds to the east, whose magnitude I estimate as 10.0, the brightness of the nova could be determined as follows: ==7 September: the nova was 0.1 magnitude fainter than the neighboring star.== 8 September: the brightness was very variable; it fluctuates between 9.8 and 10.5."
+    "en": "==When I pointed the 15-inch telescope at the new star in Auriga on 7 September, I was struck by its peculiar blurred look, like the nucleus of a comet.== … By comparison with the star 1 minute of arc farther north and 4 seconds to the east, whose magnitude I estimate as 10.0, the brightness of the nova could be determined as follows: ==7 September: the nova was 0.1 magnitude fainter than the neighboring star.== 8 September: the brightness was very variable; it fluctuates between 9.8 and 10.5.",
+    "cite": "Renz, AN 130"
   },
   {
     "year": 1892,
@@ -7759,7 +7853,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1893MNRAS..53..126S",
     "lang": "en",
     "text": "Estimations of the magnitude of the Nova have been made on the following nights: 1892 November 18, 26; December 9, 12, 22, 23; and 1893 January 2 and 10. ==The mean magnitude given by these observations is 9·7, and it would appear that no sensible changes of magnitude have taken place during the interval over which these observations extend.==",
-    "en": ""
+    "en": "",
+    "cite": "Stone, MNRAS 53"
   },
   {
     "year": 1892,
@@ -7930,7 +8025,8 @@
     "url": "https://archive.org/details/monatsberichtede1877knig/page/n288",
     "lang": "de",
     "text": "==Febr. 17. Stern etwa 8. Grösse.== Spectrum sehr matt, mit Ausnahme der beiden hellen Linien 5 und 6. Die Linie 1 im Roth war nicht mehr zu sehen. ==März 2. Grösse 8.5.== Auf den ersten Blick schien das Spectrum nur aus zwei hellen Linien zu bestehen, so schwach war das continuirliche Spectrum geworden. … ==März 10. Grösse 8.3.==",
-    "en": "==17 February. The star is of about the 8th magnitude.== The spectrum is very faint, except for the two bright lines 5 and 6. Line 1 in the red could no longer be seen. ==2 March. Magnitude 8.5.== At first glance the spectrum seemed to consist of only two bright lines, so faint had the continuous spectrum become. … ==10 March. Magnitude 8.3.=="
+    "en": "==17 February. The star is of about the 8th magnitude.== The spectrum is very faint, except for the two bright lines 5 and 6. Line 1 in the red could no longer be seen. ==2 March. Magnitude 8.5.== At first glance the spectrum seemed to consist of only two bright lines, so faint had the continuous spectrum become. … ==10 March. Magnitude 8.3.==",
+    "cite": "Vogel, Monatsberichte of the Berlin Academy (1877)"
   },
   {
     "year": 1876,
@@ -7977,7 +8073,8 @@
     "url": "https://archive.org/details/monatsberichtede1878knig/page/n339",
     "lang": "de",
     "text": "Am 25. October 1877 gelang es mir jedoch, hier in Potsdam, eine sehr sichere Beobachtung über das Spectrum dieses merkwürdigen Objects anzustellen und zwar mit einem Fernrohr von Grubb in Dublin von 8 engl. Zoll Öffnung, also mit noch geringeren Hülfsmitteln, als die waren, welche mir auf der Berliner Sternwarte zur Verfügung standen. ==Der Stern unterschied sich durch sein mattes Licht von anderen in der Nähe stehenden Sternen, er war etwas schwächer als 10. Grösse.==",
-    "en": "On 25 October 1877, however, I succeeded here in Potsdam in making a very certain observation of the spectrum of this remarkable object, with a telescope by Grubb of Dublin of 8 English inches aperture, that is, with even smaller means than those that I had at the Berlin observatory. ==The star differed from others near it by its dull light; it was a little fainter than the 10th magnitude.=="
+    "en": "On 25 October 1877, however, I succeeded here in Potsdam in making a very certain observation of the spectrum of this remarkable object, with a telescope by Grubb of Dublin of 8 English inches aperture, that is, with even smaller means than those that I had at the Berlin observatory. ==The star differed from others near it by its dull light; it was a little fainter than the 10th magnitude.==",
+    "cite": "Vogel, Monatsberichte of the Berlin Academy (1878)"
   },
   {
     "year": 1876,
@@ -8018,7 +8115,8 @@
     "url": "https://archive.org/details/monatsberichtede1878knig/page/n341",
     "lang": "de",
     "text": "Günstiger waren die atmosphärischen Verhältnisse Febr. 18. An diesem Tage gelang es mir, noch bei 7ʰ 45ᵐ Stundenwinkel, das Spectrum unzweifelhaft als monochromatisch zu erkennen. ==Der neue Stern war 11.5 Grösse==, die schwachen Sternchen in nächster Nähe waren gut zu sehen, obgleich der Himmelsgrund nicht sehr …",
-    "en": "The state of the air was more favorable on 18 February. On this day I succeeded, even at an hour angle of 7h 45m, in recognizing the spectrum without doubt as monochromatic [light of a single color]. ==The new star was of magnitude 11.5==; the faint little stars very near it could be seen well, although the background of the sky was not very …"
+    "en": "The state of the air was more favorable on 18 February. On this day I succeeded, even at an hour angle of 7h 45m, in recognizing the spectrum without doubt as monochromatic [light of a single color]. ==The new star was of magnitude 11.5==; the faint little stars very near it could be seen well, although the background of the sky was not very …",
+    "cite": "Vogel, Monatsberichte of the Berlin Academy (1878)"
   },
   {
     "year": 1876,
@@ -8046,7 +8144,8 @@
     "url": "https://archive.org/details/monatsberichtede1877knig/page/n932",
     "lang": "de",
     "text": "1876, December 27, 6ʰ wurde eine Helligkeitsschätzung des Sterns vorgenommen, er erschien heller, als der benachbarte Stern, welcher in der Bonner Durchmusterung 7.0 Grösse angegeben ist. ==Der neue Stern wurde 6ᵐ6 geschätzt.==",
-    "en": "On 27 December 1876, at 6h, the brightness of the star was estimated. It appeared brighter than the neighboring star that the Bonner Durchmusterung [the star catalog of Bonn] gives as magnitude 7.0. ==The new star was estimated at 6.6.=="
+    "en": "On 27 December 1876, at 6h, the brightness of the star was estimated. It appeared brighter than the neighboring star that the Bonner Durchmusterung [the star catalog of Bonn] gives as magnitude 7.0. ==The new star was estimated at 6.6.==",
+    "cite": "Lohse, Monatsberichte of the Berlin Academy, 1877, p. 829"
   },
   {
     "year": 1876,
@@ -8074,7 +8173,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1878AN.....91R.351B",
     "lang": "de",
     "text": "==1876 Decbr. 21 Helligkeit 7.5 Farbe intensiv gelb Peter; 1877 Jan. 9 [Helligkeit] 7.5 [Farbe] röthlich Bruhns; Febr. 3 [Helligkeit] 8.0 Bruhns.==",
-    "en": "==21 December 1876, brightness 7.5, color intense yellow, [observer] Peter; 9 January 1877, brightness 7.5, color reddish, Bruhns; 3 February, brightness 8.0, Bruhns.=="
+    "en": "==21 December 1876, brightness 7.5, color intense yellow, [observer] Peter; 9 January 1877, brightness 7.5, color reddish, Bruhns; 3 February, brightness 8.0, Bruhns.==",
+    "cite": "Bruhns, AN 91"
   },
   {
     "year": 1876,
@@ -8483,7 +8583,8 @@
     "lang": "de",
     "text": "1892 Febr. 22 … Opernglas … 6.1; März 3 … 6.1; 15 N mit dem Opernglase kaum bemerkt; ==8ʰ 30ᵐ N = ½ (E + F) Cometensucher v. Merz … 8.1; 19 … 8.9; 20 … 9.4; 21 … 9.5; 23 … 9.8; 25 N eine Grössenclasse schwächer als der Begleiter … 10.2; 30 N nur noch als feiner Lichtpunkt, etwa 10. bis 11. Grösse sichtbar … 10.5; April 27 N neben dem Begleiter J nur als winziges Pünktchen bemerkbar==",
     "en": "22 February 1892 … opera glass … 6.1; 3 March … 6.1; 15 March: N [the nova] hardly noticed with the opera glass; ==at 8h 30m N = halfway between E and F, comet seeker by Merz … 8.1; 19 March … 8.9; 20 March … 9.4; 21 March … 9.5; 23 March … 9.8; 25 March: N one magnitude fainter than its companion … 10.2; 30 March: N visible only as a fine point of light of about the 10th to 11th magnitude … 10.5; 27 April: N noticeable beside its companion J only as a tiny point==",
-    "note": "The note of 27 April is doubtful: Newall, with a much larger telescope, did not see the star that night."
+    "note": "The note of 27 April is doubtful: Newall, with a much larger telescope, did not see the star that night.",
+    "cite": "Schur, AN 138"
   },
   {
     "year": 1892,
@@ -8511,7 +8612,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1895AN....138..109S",
     "lang": "de",
     "text": "Die erlangten Resultate waren die folgenden: 1892 Febr. 17 … (Mondschein) Nova = 5.4; März 9 Nova eine halbe Grössenclasse schwächer als BD. +31.955 (6.4) (Mondschein) Nova = 6.9; ==13 Nova erheblich schwächer. Schätzung Nova = 7.5; 15 … Nova = 8.2; 16 Gewiss schwächer als 8. Grösse Nova < 8.0; 17 … Nova = 8.4; 19 … Nova = 9.0; 20 … Nova = 9.1; 21 … Nova = 9.3==; 25 Die Nova ist zwischen die beiden Sterne t und u … eingeschätzt",
-    "en": "The results obtained were the following: 17 February 1892 … (moonlight) nova = 5.4; 9 March: nova half a magnitude fainter than BD +31.955 (6.4) (moonlight), nova = 6.9; ==13 March: nova considerably fainter, estimate, nova = 7.5; 15 March … nova = 8.2; 16 March: certainly fainter than the 8th magnitude, nova < 8.0; 17 March … nova = 8.4; 19 March … nova = 9.0; 20 March … nova = 9.1; 21 March … nova = 9.3==; 25 March: the nova was placed between the two stars t and u …"
+    "en": "The results obtained were the following: 17 February 1892 … (moonlight) nova = 5.4; 9 March: nova half a magnitude fainter than BD +31.955 (6.4) (moonlight), nova = 6.9; ==13 March: nova considerably fainter, estimate, nova = 7.5; 15 March … nova = 8.2; 16 March: certainly fainter than the 8th magnitude, nova < 8.0; 17 March … nova = 8.4; 19 March … nova = 9.0; 20 March … nova = 9.1; 21 March … nova = 9.3==; 25 March: the nova was placed between the two stars t and u …",
+    "cite": "Ambronn, AN 138"
   },
   {
     "year": 1892,
@@ -8540,7 +8642,8 @@
     "lang": "en",
     "text": "Observed Magnitudes of Nova Aurigæ. 1892. Feb. 1. … 5·56 … 7. … 3·80 … χ; moon very near; Nova seen with unaided eye. … Mar. 8. … 6·26 … ==18. … 8·58; 19. … 8·9; 20. … 9·1; 23. … 9·7; 24. … 10·0; 25. … 10·7; 28. … 11·9; 29. … 12·4; 30. … 12·6; Apr. 1. … 12·9==",
     "en": "",
-    "note": "Copeland looked again on 14 and 18 April and saw no trace of the star."
+    "note": "Copeland looked again on 14 and 18 April and saw no trace of the star.",
+    "cite": "Copeland, Transactions of the Royal Society of Edinburgh 37"
   },
   {
     "year": 1844,
@@ -8575,7 +8678,8 @@
     "lang": "en",
     "text": "1859, July 6th, η and κ Argus are now about equal; the latter is estimated at 3d mag. = 3·35 of Herschel. ==1860, Nov. 2d, δ Crucis is scarcely equal to η Argus; if anything more sharply defined; the latter looking sickly, as if dying out.== 1861, March 21st, δ Crucis is certainly very superior to η Argus, being much more readily found in the fading twilight. ==1861, April 8th, at this date η Argus has not more light than ε Crucis, the former having a faint milky appearance.== 1861, April 13th, ε Crucis seen in the evening twilight 10 minutes before η Argus.",
     "en": "",
-    "note": "Eta Argus is the old name of Eta Carinae. Epsilon Crucis is a star of about magnitude 3.6."
+    "note": "Eta Argus is the old name of Eta Carinae. Epsilon Crucis is a star of about magnitude 3.6.",
+    "cite": "Abbott, MNRAS 21"
   },
   {
     "year": 1844,
@@ -8615,7 +8719,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1866MNRAS..26...83T",
     "lang": "en",
     "text": "==1854, July 5. Of α and β Centauri, α Crucis, and η Argûs, the first was by far the brightest; β Centauri and η Argûs were very nearly equal, but I think the latter was somewhat the brighter. η Argûs somewhat exceeded α Crucis. 1860, May 4. 8 P.M. η Argûs was less than β Canis Majoris and about equal to β Canis Minoris.== The standard stars were, however, too near the horizon for a good comparison, and the Moon was very bright. It was also about equal to δ Crucis and θ Argûs.",
-    "en": ""
+    "en": "",
+    "cite": "Tebbutt, MNRAS 26"
   },
   {
     "year": 1844,
@@ -8644,7 +8749,8 @@
     "lang": "en",
     "text": "==1862, January 26. Not so bright as β Canis Minoris or θ Argûs; perhaps slightly less than σ Orionis, and exactly equal to B.A.C. 3740.== 1862, June 23. About equal to ε Crucis and B.A.C. 3526 and 3619, and considerably less than δ Crucis or θ Argûs.",
     "en": "",
-    "note": "The numbers with B.A.C. are those of stars in the catalog of the British Association."
+    "note": "The numbers with B.A.C. are those of stars in the catalog of the British Association.",
+    "cite": "Tebbutt, MNRAS 26"
   },
   {
     "year": 1844,
@@ -8679,7 +8785,8 @@
     "lang": "de",
     "text": "Die Grösse von η Argus habe ich seit Anfang d. J. dann und wann mit der von α Crucis und β Centauri verglichen und nach meiner Schätzung ==hielt ich η Argus immer um dieselbe Stufe grösser als β Centauri, um welche β Centauri== [grösser ist als α Crucis.]",
     "en": "Since the beginning of this year I have now and then compared the brightness of η Argus with that of α Crucis and β Centauri, and by my estimate ==I always held η Argus to be brighter than β Centauri by the same step by which β Centauri== [is brighter than α Crucis.]",
-    "note": "The sentence ends on the next page, which adds that the star seemed not to vary noticeably in that time."
+    "note": "The sentence ends on the next page, which adds that the star seemed not to vary noticeably in that time.",
+    "cite": "Moesta, AN 44"
   },
   {
     "year": 1844,
@@ -8719,7 +8826,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1859AN.....51..123M",
     "lang": "de",
     "text": "==η Argus hat im Laufe des letzten Jahres sehr auffallend an Glanz abgenommen.== Im vorigen und vorvorigen Jahre schien dieser Stern in seiner Lichtstärke ziemlich constant ==und so hell als β Crucis zu bleiben. Jetzt ist er schien [schon] kleiner, als γ Crucis.==",
-    "en": "==In the course of the last year η Argus has lost brightness very strikingly.== In the last year and the year before, this star seemed to stay fairly constant in its light ==and as bright as β Crucis. Now it is already fainter than γ Crucis.=="
+    "en": "==In the course of the last year η Argus has lost brightness very strikingly.== In the last year and the year before, this star seemed to stay fairly constant in its light ==and as bright as β Crucis. Now it is already fainter than γ Crucis.==",
+    "cite": "Moesta, AN 51"
   },
   {
     "year": 1844,
@@ -8761,7 +8869,8 @@
     "lang": "en",
     "text": "“==May 21. In lat. 12° 20′ N., long. 25° 0′ W., η Argus is almost lost in the nebula—quite so to the naked eye.== In binocular, it looks a little brighter than ε Crucis, but far below δ.”",
     "en": "",
-    "note": "Jacob landed at Bombay on 7 August and died soon after. The notes also say that on 17 July, in the Indian Ocean, the star was “scarcely so bright as ε Crucis”."
+    "note": "Jacob landed at Bombay on 7 August and died soon after. The notes also say that on 17 July, in the Indian Ocean, the star was “scarcely so bright as ε Crucis”.",
+    "cite": "Jacob, MNRAS 23"
   },
   {
     "year": 1844,
@@ -8814,7 +8923,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1858MNRAS..18..306S",
     "lang": "en",
     "text": "“My son, the Rev. A. Stock, of Wellington, wishes me to inform you of the following observations made by him at that port in New Zealand. “‘==June 1, η Argus is now less bright than γ Crucis. The light has diminished very suddenly.== I cannot say when, for it has stayed so long at one point that I had neglected to watch it. “‘==Three months ago it was less than α Crucis. Call α Crucis 1, η Argus was 1·3.== A fortnight ago I found it diminished. I will carefully watch the increase of the light. This star is sometimes as bright as Sirius, now it is very dim.’ “His letter is dated June 4, 1858.”",
-    "en": ""
+    "en": "",
+    "cite": "Stock, MNRAS 18"
   },
   {
     "year": 1844,
@@ -8850,7 +8960,8 @@
     "lang": "en",
     "text": "Argo. … ==η 3695 .. 5·41 8 Orange== …",
     "en": "",
-    "note": "The figures are the number of the star in the catalog of the British Association, its magnitude in 1864 and the number of observations. Tupman observed “at Montevideo, in May and June 1864”, on the scale of John Herschel."
+    "note": "The figures are the number of the star in the catalog of the British Association, its magnitude in 1864 and the number of observations. Tupman observed “at Montevideo, in May and June 1864”, on the scale of John Herschel.",
+    "cite": "Tupman, MNRAS 33, 313"
   },
   {
     "year": 1844,
@@ -8892,7 +9003,8 @@
     "lang": "en",
     "text": "Date. Ship’s place. Mag. Comparison. 1861. ==Decr. 7, 4 a.m. 2°45′N 15°10′W 3 Equal to δ Crucis.== … 1862. ==Mar. 21, 9.30 p.m. 19°15′N 112°15′E 3 Equal to δ but less than γ Crucis.== June 18, 7 p.m. 7° 1′S 79°20′E Less than 3 Less than δ Crucis. …",
     "en": "",
-    "note": "On 21 March 1862 the ship was in the South China Sea."
+    "note": "On 21 March 1862 the ship was in the South China Sea.",
+    "cite": "Heelis, Proc. Lit. Phil. Soc. Manchester 3"
   },
   {
     "year": 1848,
@@ -9060,7 +9172,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1861AN.....55...91S",
     "lang": "de",
     "text": "Der von Auwers ==in jenem Sternhaufen entdeckte veränderliche Stern war am Athenischen Refractor unsichtbar: 1860 Juli 21, Aug. 20, Sept. 1, Oct. 8, 1861 Jan. 22, 24 und 31.==",
-    "en": "The variable star that Auwers discovered ==in that star cluster was invisible with the refractor at Athens on 21 July, 20 August, 1 September and 8 October 1860, and on 22, 24 and 31 January 1861.=="
+    "en": "The variable star that Auwers discovered ==in that star cluster was invisible with the refractor at Athens on 21 July, 20 August, 1 September and 8 October 1860, and on 22, 24 and 31 January 1861.==",
+    "cite": "Schmidt, AN 55"
   },
   {
     "year": 1860,
@@ -9299,7 +9412,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1872AReg...10...99B",
     "lang": "en",
     "text": "… it began in the autumn gradually to diminish, and continued doing so till the middle of 1867. Since that time, up to the beginning of this year, its brightness has not changed materially, though there have been slight and irregular variations. The last observation I recorded ==last year was on October 16, when it was just of its usual brightness. On January 14 it appeared to be slightly fainter, but the difference could be fully accounted for by error of estimation. I did not again look at it till March 5, at 11, when I was at once struck by the change, and found it perhaps half a magnitude fainter than usual, and decidedly fainter than I ever before saw it.==",
-    "en": ""
+    "en": "",
+    "cite": "Backhouse, Astronomical Register 10"
   },
   {
     "year": 1866,
@@ -9352,7 +9466,8 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1875AN.....87....1S",
     "lang": "de",
     "text": "Als Nachtrag zu den allgemeinen Angaben über den Lichtwechsel in meinem Catalog ist noch hinzuzufügen, dass ==auch seit dem Juli 1874 die etwaigen Lichtänderungen die Grenzen 9ᵐ2 und 9ᵐ4 nicht überschritten haben und dass eine Periodicität in denselben durchaus nicht bemerkbar ist.==",
-    "en": "As a supplement to the general statements in my catalog about its change of light, it should be added that ==since July 1874, too, any changes of brightness have not gone beyond the limits 9.2 and 9.4, and that no periodicity at all can be noticed in them.=="
+    "en": "As a supplement to the general statements in my catalog about its change of light, it should be added that ==since July 1874, too, any changes of brightness have not gone beyond the limits 9.2 and 9.4, and that no periodicity at all can be noticed in them.==",
+    "cite": "Schönfeld, AN 87"
   },
   {
     "year": 1866,
@@ -9468,7 +9583,8 @@
     "lang": "de",
     "text": "[1866] ==Juni 1, 9.6 [Uhr]: T 4.5 l, k 3.5 T; h 5 k, Dämmerung, I. Juni 2, 10.2: T 4.5 l, k 3 T, I.== Juni 6, 11.1: T 0.5–1 l, k > T, I.",
     "en": "[1866] ==1 June, 9.6h: T 4.5 l, k 3.5 T; h 5 k, twilight, [telescope] I. 2 June, 10.2h: T 4.5 l, k 3 T, I.== 6 June, 11.1h: T 0.5 to 1 l, k > T, I.",
-    "note": "T is the new star, and the small letters are stars near it. “T 4.5 l” means that T was 4.5 steps brighter than star l, and “k 3.5 T” that star k was 3.5 steps brighter than T. One step is about 0.15 magnitude."
+    "note": "T is the new star, and the small letters are stars near it. “T 4.5 l” means that T was 4.5 steps brighter than star l, and “k 3.5 T” that star k was 3.5 steps brighter than T. One step is about 0.15 magnitude.",
+    "cite": "Schönfeld, Veröffentlichungen der Sternwarte zu Heidelberg 1"
   },
   {
     "year": 1600,
@@ -9644,6 +9760,7 @@
     "held": "A photograph of the letter is printed in the article at the link below, but it belongs to the State Archives of Belgium, so we do not show it. The letter lies in Brussels (Duitse Staatssecretarie 323). A reader's own photograph of it would probably be free to show.",
     "note": "In the first letter the word before “dūm” is a correction, which Meskens marks as “no”. We read “nondum”, not yet.",
     "url": "https://doi.org/10.1177/0021828620943990",
-    "whole": "See the article"
+    "whole": "See the article",
+    "cite": "Coignet, Letters to Blasius Hutterus, 20 and 29 December 1604"
   }
 ]

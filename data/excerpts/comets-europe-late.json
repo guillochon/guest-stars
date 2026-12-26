@@ -43,7 +43,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Platina, The Lives of the Popes"
  },
  {
   "year": 1471,
@@ -91,7 +92,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Regiomontanus, Scripta clarissimi mathematici"
  },
  {
   "year": 1531,
@@ -120,7 +122,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Apian, Astronomicum Caesareum"
  },
  {
   "year": 1532,
@@ -168,7 +171,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Apian, Astronomicum Caesareum"
  },
  {
   "year": 1533,
@@ -222,7 +226,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Apian, Astronomicum Caesareum"
  },
  {
   "year": 1538,
@@ -336,7 +341,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Apian, Astronomicum Caesareum"
  },
  {
   "year": 1556,
@@ -392,7 +398,8 @@
    "certainty": "inferred",
    "date": "3 Mar 1556",
    "culture": "Europe"
-  }
+  },
+  "cite": "Hind, On the Expected Return of the Great Comet of 1264 and 1556"
  },
  {
   "year": 1558,
@@ -440,7 +447,8 @@
    "certainty": "inferred",
    "date": "20 Aug 1558",
    "culture": "Europe"
-  }
+  },
+  "cite": "Wilhelm Olbers, sein Leben und seine Werke 1"
  },
  {
   "year": 1558,
@@ -486,7 +494,8 @@
   "print": "Quoted by Olbers; reprinted in 1894.",
   "text": "==Fulsit itaque crinitum sydus circa occasum vesperi, multo pallidius eo, quod praecesserat.== Locum illius vidi primum in 12 Virginis gradu, anno 1558 Augusti 17. distabat 20 die vesperi ab arcturo 30 gradibus 32 minutis, ab extremitate caudae ursae majoris 28 partibus 33 min. ==Stabat in occasu tristi admodum et lugubri vultu==, naturae videlicet saturninae, ==caudam porrigens versus orientalem plagam==: neque diu conspectus est, ut motum observare potuerim, supervenientibus enim pluviis ante 7 dies expiravit.",
   "en": "==So a long-haired star shone near the sunset in the evening, much paler than the one that had gone before.== I first saw its place in the 12th degree of Virgo, on 17 August in the year 1558. In the evening of the 20th it was 30 degrees 32 minutes from Arcturus and 28 degrees 33 minutes from the end of the tail of the Great Bear. ==It stood in the west with a very sad and mournful look==, that is, of the nature of Saturn, ==and stretched its tail toward the east==. It was not seen for long enough that I could observe its motion, for as the rains came on it died out before 7 days had passed.",
-  "at": "Europe"
+  "at": "Europe",
+  "cite": "Wilhelm Olbers, sein Leben und seine Werke 1"
  },
  {
   "year": 1577,
@@ -540,7 +549,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Tycho Brahe, Observationes septem cometarum"
  },
  {
   "year": 1580,
@@ -600,7 +610,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Tycho Brahe, Observationes septem cometarum"
  },
  {
   "year": 1582,
@@ -654,7 +665,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Tycho Brahe, Observationes septem cometarum"
  },
  {
   "year": 1585,
@@ -744,7 +756,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Tycho Brahe, Observationes septem cometarum"
  },
  {
   "year": 1593,
@@ -804,7 +817,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Christiern Johannis, Observationes septem cometarum"
  },
  {
   "year": 1596,
@@ -870,7 +884,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Tycho Brahe, Observationes septem cometarum"
  },
  {
   "year": 1607,
@@ -936,7 +951,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Kepler, De cometis libelli tres"
  },
  {
   "year": 1618,
@@ -996,7 +1012,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Kepler, De cometis libelli tres"
  },
  {
   "year": 1618,
@@ -1050,7 +1067,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Kepler, De cometis libelli tres"
  },
  {
   "year": 1618,
@@ -1127,7 +1145,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Kepler, De cometis libelli tres"
  },
  {
   "year": 1618,
@@ -1150,7 +1169,8 @@
   "text": "effulsit Anno 1618 […] 18 Nou: ad 16 Decemb. Arctophylax. Cauda Ursæ maioris. Virgo.",
   "en": "The right half of a star map with the path of the comet from 18 November to 16 December 1618 (Old Style). The comet rises past the leg and the raised arm of the herdsman (Boötes, here Arctophylax), with Virgo below him and the tail of the Great Bear at the upper right. The long bundles of lines are the tails of the comet on different days.",
   "note": "The scan is made from a microfilm. The left half of the map is on the page before.",
-  "at": "Europe"
+  "at": "Europe",
+  "cite": "Bainbridge, An astronomicall description of the late comet"
  },
  {
   "year": 1625,
@@ -1209,7 +1229,8 @@
    "certainty": "named",
    "date": "26 Jan 1625",
    "culture": "Europe"
-  }
+  },
+  "cite": "Wilhelm Olbers, sein Leben und seine Werke 1"
  },
  {
   "year": 1639,
@@ -1268,7 +1289,8 @@
    "certainty": "named",
    "date": "27 Oct 1639",
    "culture": "Europe"
-  }
+  },
+  "cite": "Wilhelm Olbers, sein Leben und seine Werke 1"
  },
  {
   "year": 1652,
@@ -1297,7 +1319,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Hevelius, Cometographia"
  },
  {
   "year": 1661,
@@ -1362,7 +1385,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Hevelius, Cometographia"
  },
  {
   "year": 1664,
@@ -1403,7 +1427,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "The Diary of Samuel Pepys, 1664"
  },
  {
   "year": 1664,
@@ -1450,7 +1475,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Hevelius, Prodromus cometicus"
  },
  {
   "year": 1664,
@@ -1472,7 +1498,8 @@
   "text": "Decem: 20: 1664. Decem: 22: 1664.",
   "en": "The comet with its tail among the stars, drawn in Rome on two nights: 20 December (above) and 22 December 1664 (below). In two days the comet has moved and the tail has grown longer.",
   "gap": 0,
-  "at": "Europe"
+  "at": "Europe",
+  "cite": "Ray, Philosophical Transactions 25"
  },
  {
   "year": 1665,
@@ -1513,7 +1540,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "The Diary of Samuel Pepys, 1665"
  },
  {
   "year": 1665,
@@ -1566,7 +1594,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Hevelius, Cometographia"
  },
  {
   "year": 1668,
@@ -1607,7 +1636,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Cassini, Philosophical Transactions 3"
  },
  {
   "year": 1672,
@@ -1659,7 +1689,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Hevelius, Philosophical Transactions 7"
  },
  {
   "year": 1677,
@@ -1706,7 +1737,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Flamsteed, Philosophical Transactions 12"
  },
  {
   "year": 1677,
@@ -1753,7 +1785,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Hevelius, Philosophical Transactions 12"
  },
  {
   "year": 1680,
@@ -1812,7 +1845,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "The Diary of John Evelyn, 1680"
  },
  {
   "year": 1680,
@@ -1834,7 +1868,8 @@
   "print": "Printed in New York in the nineteenth century; the Latin original was printed in London in 1687.",
   "text": "its place Dec. 21; O its place Dec. 29; P its place Jan. 5 following; Q its place Jan. 25; R its place Feb. 5; S its place Feb. 25; T its place March 5; and V its place March 9. In determining the length of the tail, I made the following observations.",
   "en": "The orbit of the comet around the Sun (D), with the length and direction of the tail on different days. The comet came in along the line on the left (I, K and L are its places on 4, 11 and 19 November), turned close around the Sun and went out on the right (M is its place on 12 December, V on 9 March).",
-  "at": "Europe"
+  "at": "Europe",
+  "cite": "Newton, Principia, tr. Motte"
  },
  {
   "year": 1680,
@@ -1881,7 +1916,8 @@
    "certainty": "named",
    "date": "4 Nov 1680",
    "culture": "Europe"
-  }
+  },
+  "cite": "Newton, Principia, tr. Motte"
  },
  {
   "year": 1682,
@@ -1928,7 +1964,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "The Diary of John Evelyn, 1682"
  },
  {
   "year": 1682,
@@ -1969,7 +2006,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Hevelius, Philosophical Transactions 13"
  },
  {
   "year": 1682,
@@ -2028,7 +2066,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Halley, Synopsis of the Astronomy of Comets, 1705"
  },
  {
   "year": 1683,
@@ -2069,7 +2108,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Hevelius, Philosophical Transactions 13"
  },
  {
   "year": 1684,
@@ -2122,7 +2162,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Ciampini, Philosophical Transactions 15"
  },
  {
   "year": 1686,
@@ -2181,7 +2222,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Kirch, Acta Eruditorum, in Philosophical Transactions 16"
  },
  {
   "year": 1699,
@@ -2228,7 +2270,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Paris Observatory, Philosophical Transactions 21"
  },
  {
   "year": 1718,
@@ -2281,7 +2324,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Kirch, Philosophical Transactions 32"
  },
  {
   "year": 1723,
@@ -2333,7 +2377,8 @@
   "text": "The small Comet which was seen in these Parts of Europe, in the Months of October, November, and December, 1723. was ==first observed in England by Dr. Halley, on Octob. 9.== between 7 and 8 of the Clock in the Evening; it appearing then ==to the naked Eye not much unlike a Star of the third Magnitude==. Looking at it through a Telescope, he saw some small Telescopical Stars near it, whose Situation he noted together with the Comet’s, in order to see which way it tended. About 9 he again viewed the Comet, and found it considerably moved from its former Station,",
   "note": "9 October in the old calendar is 20 October in ours.",
   "gap": 0,
-  "at": "Europe"
+  "at": "Europe",
+  "cite": "Bradley, Philosophical Transactions 33 (1723)"
  },
  {
   "year": 1723,
@@ -2355,7 +2400,8 @@
   "text": "F.1. Friday Octr. 11th at 7. in the Evening. F.2. Sunday Octr. 13th at 6. ditto. F.3. Tuesday Octr. 15th at 6. ditto.",
   "en": "The head and the tail of the comet in a telescope on 11, 13 and 15 October 1723 (22, 24 and 26 October in our calendar). The tail grows shorter from night to night.",
   "gap": 0,
-  "at": "Europe"
+  "at": "Europe",
+  "cite": "Lord Paisley, Philosophical Transactions 33"
  },
  {
   "year": 1737,
@@ -2408,7 +2454,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Bradley, Philosophical Transactions 40"
  },
  {
   "year": 1739,
@@ -2454,7 +2501,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Zanotti, Philosophical Transactions"
  },
  {
   "year": 1743,
@@ -2495,7 +2543,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Frantz, Philosophical Transactions 42"
  },
  {
   "year": 1744,
@@ -2548,7 +2597,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Betts, Philosophical Transactions 43"
  },
  {
   "year": 1757,
@@ -2612,7 +2662,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Bradley, Philosophical Transactions 50"
  },
  {
   "year": 1758,
@@ -2677,7 +2728,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Messier, Connaissance des temps 1810"
  },
  {
   "year": 1759,
@@ -2730,7 +2782,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Messier, Connaissance des temps 1810"
  },
  {
   "year": 1759,
@@ -2783,7 +2836,8 @@
    "certainty": "named",
    "date": "25 December 1758",
    "culture": "Europe"
-  }
+  },
+  "cite": "Messier, Connaissance des temps 1810"
  },
  {
   "year": 1759,
@@ -2828,7 +2882,8 @@
   "short": "Halley’s prediction, 1705",
   "how": "The prediction of this return, printed 53 years before the comet was found again.",
   "text": "This, moreover, confirms me in my Opinion of its being the same; that in the Year 1456. in the Summer time, a Comet was seen passing Retrograde between the Earth and the Sun, much after the same Manner: Which, tho’ no Body made Observations upon it, yet from its Period, and the Manner of its Transit, I cannot think different from those I have just now mention’d. ==Hence I dare venture to foretell, That it will return again in the Year 1758. And, if it should then return, we shall have no Reason to doubt but the rest must return too:== There-",
-  "at": "Europe"
+  "at": "Europe",
+  "cite": "Halley, Synopsis of the Astronomy of Comets, 1705"
  },
  {
   "year": 1759,
@@ -2874,7 +2929,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Bevis, Philosophical Transactions 51"
  },
  {
   "year": 1760,
@@ -2928,7 +2984,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Connoissance des temps 1762"
  },
  {
   "year": 1760,
@@ -2987,7 +3044,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Short, Philosophical Transactions 51"
  },
  {
   "year": 1760,
@@ -3039,7 +3097,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Munckley, Philosophical Transactions 51"
  },
  {
   "year": 1762,
@@ -3091,7 +3150,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Lalande, Philosophical Transactions"
  },
  {
   "year": 1764,
@@ -3143,7 +3203,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Messier, Philosophical Transactions 54"
  },
  {
   "year": 1766,
@@ -3195,7 +3256,8 @@
   "text": "I Beg leave by this, to acquaint your lordship, that, ==last night and the night before, I observed a comet in the north west, and very near the horizon.== It began to appear at half an hour after 8 o’clock, and set 25 minutes after 9. The tail was very visible to the naked eye; but the nucleus could not be seen by any, that were present with me, without a telescope, thro’ which it appeared very distinctly, like a star of the 4th or 5th magnitude. It was surrounded with a gleam of light, like what is seen round the stars in Orion’s sword, comonly called Janua Coeli. ==The tail stretched upwards, and inclined to the west, and was about 4 degrees long==:",
   "note": "The letter is dated 11 April 1766.",
   "gap": 0,
-  "at": "Europe"
+  "at": "Europe",
+  "cite": "Brice, Philosophical Transactions 56"
  },
  {
   "year": 1766,
@@ -3242,7 +3304,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Messier, Philosophical Transactions 56"
  },
  {
   "year": 1770,
@@ -3288,7 +3351,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Rittenhouse, Transactions of the American Philosophical Society 1"
  },
  {
   "year": 1770,
@@ -3334,7 +3398,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Rittenhouse, Transactions of the American Philosophical Society 1"
  },
  {
   "year": 1771,
@@ -3381,7 +3446,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Lalande, Connoissance des temps 1773"
  },
  {
   "year": 1771,
@@ -3433,7 +3499,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Messier, Philosophical Transactions 61"
  },
  {
   "year": 1780,
@@ -3492,7 +3559,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Montaigne, Astronomisches Jahrbuch for 1804"
  },
  {
   "year": 1784,
@@ -3551,7 +3619,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Méchain, Astronomisches Jahrbuch for 1787"
  },
  {
   "year": 1785,
@@ -3622,7 +3691,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Méchain, Astronomisches Jahrbuch for 1789"
  },
  {
   "year": 1786,
@@ -3681,7 +3751,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Herschel, Philosophical Transactions 77"
  },
  {
   "year": 1786,
@@ -3727,7 +3798,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Memoir and Correspondence of Caroline Herschel"
  },
  {
   "year": 1786,
@@ -3775,7 +3847,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Méchain, Astronomisches Jahrbuch for 1789"
  },
  {
   "year": 1788,
@@ -3822,7 +3895,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Méchain, Astronomisches Jahrbuch for 1793"
  },
  {
   "year": 1790,
@@ -3874,7 +3948,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Memoir and Correspondence of Caroline Herschel"
  },
  {
   "year": 1793,
@@ -3927,7 +4002,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Gregory, Philosophical Transactions 83"
  },
  {
   "year": 1793,
@@ -3961,7 +4037,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Herschel, Philosophical Transactions 84"
  },
  {
   "year": 1795,
@@ -4001,7 +4078,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Herschel, Philosophical Transactions 86"
  },
  {
   "year": 1797,
@@ -4041,7 +4119,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Memoir and Correspondence of Caroline Herschel"
  },
  {
   "year": 1799,
@@ -4100,7 +4179,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Wilhelm Olbers, sein Leben und seine Werke 1"
  },
  {
   "year": 1800,
@@ -4171,7 +4251,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Lalande, Connaissance des temps, year XIII"
  },
  {
   "year": 1805,
@@ -4231,7 +4312,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Wilhelm Olbers, sein Leben und seine Werke 1"
  },
  {
   "year": 1805,
@@ -4273,7 +4355,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Wilhelm Olbers, sein Leben und seine Werke 1"
  },
  {
   "year": 1807,
@@ -4338,7 +4421,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Thulis, Connaissance des temps 1810"
  },
  {
   "year": 1807,
@@ -4378,7 +4462,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Herschel, Philosophical Transactions 98"
  },
  {
   "year": 1811,
@@ -4425,7 +4510,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Herschel, Philosophical Transactions 102"
  },
  {
   "year": 1812,
@@ -4496,7 +4582,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Zach, Monatliche Correspondenz 26"
  },
  {
   "year": 1813,
@@ -4556,7 +4643,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Wilhelm Olbers, sein Leben und seine Werke 1"
  },
  {
   "year": 1815,
@@ -4622,7 +4710,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Wilhelm Olbers, sein Leben und seine Werke 1"
  },
  {
   "year": 1818,
@@ -4687,7 +4776,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Zach, Correspondance astronomique"
  },
  {
   "year": 1818,
@@ -4734,7 +4824,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Zach, Correspondance astronomique"
  },
  {
   "year": 1819,
@@ -4794,7 +4885,8 @@
    "certainty": "named",
    "date": "26 June 1819",
    "culture": "Europe"
-  }
+  },
+  "cite": "Wilhelm Olbers, sein Leben und seine Werke 1"
  },
  {
   "year": 1821,
@@ -4847,7 +4939,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Rümker, Correspondance astronomique"
  },
  {
   "year": 1822,
@@ -4900,7 +4993,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Zach, Correspondance astronomique 7"
  },
  {
   "year": 1822,
@@ -4936,7 +5030,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Rümker, Correspondance astronomique 8"
  },
  {
   "year": 1822,
@@ -5013,7 +5108,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Zach, Correspondance astronomique"
  },
  {
   "year": 1822,
@@ -5072,7 +5168,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Zach, Correspondance astronomique"
  },
  {
   "year": 1824,
@@ -5143,7 +5240,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Zach, Correspondance astronomique"
  },
  {
   "year": 1824,
@@ -5196,7 +5294,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Zach, Correspondance astronomique"
  },
  {
   "year": 1825,
@@ -5261,7 +5360,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Pons, Correspondance astronomique"
  },
  {
   "year": 1825,
@@ -5308,7 +5408,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Rümker, AN 5"
  },
  {
   "year": 1826,
@@ -5362,7 +5463,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Gambart, AN 5"
  },
  {
   "year": 1826,
@@ -5409,7 +5511,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Schumacher, AN 5"
  },
  {
   "year": 1826,
@@ -5469,7 +5572,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Zach, Correspondance astronomique"
  },
  {
   "year": 1826,
@@ -5522,7 +5626,8 @@
    "certainty": "named",
    "date": "27 Feb 1826",
    "culture": "Europe"
-  }
+  },
+  "cite": "Damoiseau, Connaissance des temps 1830"
  },
  {
   "year": 1826,
@@ -5570,7 +5675,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Olbers, AN 5"
  },
  {
   "year": 1827,
@@ -5606,7 +5712,8 @@
    "certainty": "named",
    "date": "3 Aug 1827",
    "culture": "Europe"
-  }
+  },
+  "cite": "Pons, AN 7"
  },
  {
   "year": 1827,
@@ -5653,7 +5760,8 @@
    "certainty": "named",
    "date": "26 Dec 1826",
    "culture": "Europe"
-  }
+  },
+  "cite": "Inghirami, AN 5"
  },
  {
   "year": 1827,
@@ -5706,7 +5814,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Harding, AN 5"
  },
  {
   "year": 1827,
@@ -5765,7 +5874,8 @@
    "certainty": "named",
    "date": "5 July 1827",
    "culture": "Europe"
-  }
+  },
+  "cite": "Valz, AN 7"
  },
  {
   "year": 1828,
@@ -5825,7 +5935,8 @@
    "certainty": "inferred",
    "date": "2 Nov 1828",
    "culture": "Europe"
-  }
+  },
+  "cite": "Olbers, AN 7"
  },
  {
   "year": 1828,
@@ -5884,7 +5995,8 @@
    "certainty": "named",
    "date": "28 Oct 1828",
    "culture": "Europe"
-  }
+  },
+  "cite": "Valz, AN 7"
  },
  {
   "year": 1834,
@@ -5937,7 +6049,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Gambart, AN 11"
  },
  {
   "year": 1835,
@@ -5989,7 +6102,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Herschel, Results of Observations at the Cape of Good Hope"
  },
  {
   "year": 1835,
@@ -6047,7 +6161,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Smyth, MNRAS 3"
  },
  {
   "year": 1835,
@@ -6076,7 +6191,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Herschel, Results of Observations at the Cape of Good Hope"
  },
  {
   "year": 1838,
@@ -6123,7 +6239,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Encke, AN 16"
  },
  {
   "year": 1839,
@@ -6188,7 +6305,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Galle, AN 17"
  },
  {
   "year": 1840,
@@ -6248,7 +6366,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Schumacher, AN 17"
  },
  {
   "year": 1842,
@@ -6302,7 +6421,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Humboldt, Comptes rendus 14"
  },
  {
   "year": 1843,
@@ -6354,7 +6474,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Maclean, MNRAS 6"
  },
  {
   "year": 1843,
@@ -6401,7 +6522,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Faye, Comptes rendus 17"
  },
  {
   "year": 1844,
@@ -6459,7 +6581,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Maclear, MNRAS 6"
  },
  {
   "year": 1844,
@@ -6517,7 +6640,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "MNRAS 6"
  },
  {
   "year": 1844,
@@ -6552,7 +6676,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "de Vico, Comptes rendus 19"
  },
  {
   "year": 1845,
@@ -6592,7 +6717,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Santini, MNRAS 7"
  },
  {
   "year": 1846,
@@ -6639,7 +6765,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Challis, MNRAS 7"
  },
  {
   "year": 1846,
@@ -6680,7 +6807,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "de Vico, Comptes rendus 22"
  },
  {
   "year": 1846,
@@ -6721,7 +6849,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Schumacher, Comptes rendus 22"
  },
  {
   "year": 1847,
@@ -6767,7 +6896,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Hind, MNRAS 7"
  },
  {
   "year": 1847,
@@ -6807,7 +6937,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "MNRAS 8"
  },
  {
   "year": 1848,
@@ -6853,7 +6984,8 @@
    "certainty": "named",
    "date": "20 Sept 1848",
    "culture": "Europe"
-  }
+  },
+  "cite": "Colla, MNRAS 8"
  },
  {
   "year": 1849,
@@ -6893,7 +7025,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "MNRAS 9"
  },
  {
   "year": 1849,
@@ -6951,7 +7084,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "MNRAS 9"
  },
  {
   "year": 1849,
@@ -6991,7 +7125,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Schumacher and Petersen, MNRAS 9"
  },
  {
   "year": 1849,
@@ -7055,7 +7190,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Hind, MNRAS 10"
  },
  {
   "year": 1850,
@@ -7102,7 +7238,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Mauvais, Comptes rendus 30"
  },
  {
   "year": 1851,
@@ -7154,7 +7291,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Liverpool Observatory, MNRAS 12"
  },
  {
   "year": 1852,
@@ -7198,7 +7336,8 @@
   "how": "A summary of the observers’ reports, printed within months.",
   "print": "Printed in London in 1853 (Monthly Notices 13, p. 82). Scan by the Astrophysics Data System.",
   "text": "On the 11th of October M. Fearnley perceived ==a short ray of light, about 1′ in length, issuing from the nucleus in the direction of the tail==. It is worthy of remark, that, this singular appearance was witnessed on the same night by Mr. Hind, at the observatory of Mr. Bishop, Regent’s Park. (Ast. Nach. No. 839, p. 371). It may be mentioned, also, that phenomena of the same nature were perceived by Kepler in the great comet of 1618 (De Cometis, p. 103), and by Sir John Herschel in Halley’s Comet (Ast. Obs. at the Cape of Good Hope, p. 396). ==The comet at one time was distinctly visible to the naked eye.== It was so seen by M. Reslhuber on the 7th of October. It ceased to be generally visible even in telescopes before the middle of December.",
-  "gap": 0
+  "gap": 0,
+  "cite": "MNRAS 13"
  },
  {
   "year": 1853,
@@ -7251,7 +7390,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Vine, MNRAS 13"
  },
  {
   "year": 1853,
@@ -7309,7 +7449,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "MNRAS 13"
  },
  {
   "year": 1853,
@@ -7349,7 +7490,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "MNRAS 13"
  },
  {
   "year": 1854,
@@ -7413,7 +7555,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Argelander, MNRAS 14"
  },
  {
   "year": 1854,
@@ -7458,7 +7601,8 @@
   "print": "Printed in London in 1854 (Monthly Notices 14, p. 152). Scan by the Astrophysics Data System.",
   "text": "A new comet has been discovered, which ==became generally visible to the naked eye on the 29th of March==. Mr. Carrington writes word that ==it was first seen by him, and unexpectedly, at about 7h 38m G.M.T., on the 29th==, and makes the same remark that others have done respecting its general similarity to the one of August last. He obtained two pretty good comparisons with the star B.A.C. 348 before the comet set, and hastened to London on the morning of the 30th to circulate them, when he found that the comet had been already seen elsewhere. He too observed it on the 29th, 30th, 31st of March, and on the 1st and 2d of April; but the observations will not be fully reduced in time for the present Notice.",
   "gap": 0,
-  "at": "Europe"
+  "at": "Europe",
+  "cite": "Carrington, MNRAS 14"
  },
  {
   "year": 1854,
@@ -7509,7 +7653,8 @@
   "print": "Printed in London in 1854 (Monthly Notices 14, p. 223). Scan by the Astrophysics Data System.",
   "text": "At the end of March ==it was as conspicuous to the naked eye as a 2d or 3d magnitude star==, but it soon became less luminous. On March 29th, the nucleus was encompassed by a narrow border of faint yellow light, forming a hemispherical cap or envelope on the side turned to the sun, which seemed to have become less distinctly marked by April 3. From this envelope rose the tail, which was very narrow in proportion to its length, widened very gradually, and exhibited a decided curvature. Its convex side seemed a little better defined than the other on March 29th; this difference, however, on April 3d appeared to have become less sensible. ==Its length, notwithstanding a brilliant moonlight, was estimated on April 4th at least 5° by oblique vision with the naked eye.==",
   "gap": 0,
-  "at": "Europe"
+  "at": "Europe",
+  "cite": "Webb, MNRAS 14"
  },
  {
   "year": 1857,
@@ -7553,7 +7698,8 @@
   "how": "An eyewitness in England, in print within weeks.",
   "print": "Printed in London in 1857 (Monthly Notices 17, p. 171). Scan by the Astrophysics Data System.",
   "text": "“At about 10h mean time on the 3d of April, ==the comet of D’Arrest passed over a small star.== Its appulse was not noticed, the telescope having been turned to another object; but upon returning to the comet, the small star was missed, and with power of 70 was not divisible from the nucleus. On changing to power 140, the small star was instantly visible, about midway between the nucleus and edge of the comet, above the centre (as seen in an inverting telescope). ==The star was of 7th magnitude, and was decidedly much brighter than the nucleus of the comet.”== We learn through Dr. Gould’s Astronomical Journal that the comet of Professor D’Arrest was also discovered independently at Newark in the United States, by Mr. Van Arsdale.",
-  "gap": 0
+  "gap": 0,
+  "cite": "Hodgson, MNRAS 17"
  },
  {
   "year": 1857,
@@ -7600,7 +7746,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Bruhns, Comptes rendus 44"
  },
  {
   "year": 1857,
@@ -7641,7 +7788,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Villarceau, Comptes rendus 45"
  },
  {
   "year": 1857,
@@ -7694,7 +7842,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Klinkerfues, Comptes rendus 45"
  },
  {
   "year": 1858,
@@ -7735,7 +7884,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Bond, MNRAS 19"
  },
  {
   "year": 1858,
@@ -7763,7 +7913,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Bond, Account of the Great Comet of 1858"
  },
  {
   "year": 1858,
@@ -7816,7 +7967,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Dawes, MNRAS 19"
  },
  {
   "year": 1858,
@@ -7862,7 +8014,8 @@
    "certainty": "named",
    "date": "10 Oct 1858",
    "culture": "Europe"
-  }
+  },
+  "cite": "Maclear, Memoirs of the Royal Astronomical Society"
  },
  {
   "year": 1859,
@@ -7903,7 +8056,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Secchi, Comptes rendus 48"
  },
  {
   "year": 1860,
@@ -7968,7 +8122,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Dezautière, Comptes rendus 50"
  },
  {
   "year": 1861,
@@ -8019,7 +8174,8 @@
   "print": "Printed in London in 1862 (Monthly Notices 22, p. 305). Scan by the Astrophysics Data System.",
   "text": "The Nucleus.— On the evening of June 30, when, in common with the great majority of observers, ==I caught the first surprising view of this grand comet, the nucleus==, a mere point in the comet eye-piece, and gradually opening and softening with increase of magnifying power, was expanded with about 460 into a fine luminous disc, estimated by a very rough guess at about 2″ in diameter, ==having an uniformly distributed golden light, intermediate probably between that of Venus and Jupiter==; and a very ill-terminated, but still definite, limb, which would, no doubt, have been much more distinctly marked at a higher altitude. It was quite circular, and showed no tendency whatever to a phasis.",
   "gap": 1,
-  "at": "Europe"
+  "at": "Europe",
+  "cite": "Webb, MNRAS 22"
  },
  {
   "year": 1861,
@@ -8064,7 +8220,8 @@
   "print": "Printed in London in 1861 (Monthly Notices 21, p. 216). Scan by the Astrophysics Data System.",
   "text": "Mr. Gaunt and I observed the Comet at this place on the 4th of May, at 11 P.M. ==It was visible to the naked eye, appearing like an indistinct star of the 2d or 3d magnitude.== It was sufficiently bright to be well seen in the field under an illumination which extinguished stars apparently of the 6th magnitude. ==In the dark field a tail was readily to be traced, extending in the S. F. quadrant to a distance of about a degree==, as far as I could judge. Its rate of progress in declination was so rapid that we watched it approach and pass a star during the hour we were observing. On the 6th and 8th I again saw it, but with difficulty, owing to the mist. Last night (the 9th) was also misty, and the comet could scarcely be seen without the telescope.",
   "note": "“S. F.” means south following: toward the southeast.",
-  "gap": 0
+  "gap": 0,
+  "cite": "Gorton, MNRAS 21"
  },
  {
   "year": 1862,
@@ -8103,7 +8260,8 @@
   "print": "Printed in London in 1862 (Monthly Notices 23, p. 31). Scan by the Astrophysics Data System.",
   "text": "August 27th. A fine evening. ==With the naked eye the tail can be traced for about 20°. In the telescope the tail appears to be double.== The inner edge of the longer and brighter branch is sharply defined; one measure gave its initial position-angle = 75°. The southern branch short and ill-defined.",
   "gap": 0,
-  "at": "Europe"
+  "at": "Europe",
+  "cite": "Knott, MNRAS 23"
  },
  {
   "year": 1862,
@@ -8144,7 +8302,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "MNRAS 22"
  },
  {
   "year": 1862,
@@ -8197,7 +8356,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Villarceau, Comptes rendus 55"
  },
  {
   "year": 1863,
@@ -8244,7 +8404,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Valz, Comptes rendus 58"
  },
  {
   "year": 1864,
@@ -8291,7 +8452,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Valz, Comptes rendus 59"
  },
  {
   "year": 1865,
@@ -8333,7 +8495,8 @@
    "certainty": "named",
    "date": "17 January 1865",
    "culture": "Europe"
-  }
+  },
+  "cite": "French minister of the navy, Comptes rendus 60"
  },
  {
   "year": 1866,
@@ -8387,7 +8550,8 @@
    "certainty": "inferred",
    "date": "8 Jan 1866",
    "culture": "Europe"
-  }
+  },
+  "cite": "Secchi, Comptes rendus 62"
  },
  {
   "year": 1868,
@@ -8434,7 +8598,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Winnecke, Comptes rendus 66"
  },
  {
   "year": 1871,
@@ -8472,7 +8637,8 @@
   "how": "The notes of an eyewitness in England, printed within months.",
   "print": "Printed in London in 1872 (Monthly Notices 32, p. 218). Scan by the Astrophysics Data System.",
   "text": "The comet never seemed to me to lose its elliptical form from the first night I saw it, Oct. 20th. ==I detected a nucleus for the first time on Nov. 7th.== The train mentioned before was much fainter than the main body of the comet, and ==I was able to trace it to a distance of about 32′ from the nucleus.==",
-  "gap": 0
+  "gap": 0,
+  "cite": "Key, MNRAS 32"
  },
  {
   "year": 1873,
@@ -8519,7 +8685,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Rayet and André, Comptes rendus 77"
  },
  {
   "year": 1873,
@@ -8566,7 +8733,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Rayet and André, Comptes rendus 77"
  },
  {
   "year": 1874,
@@ -8607,7 +8775,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Royal Observatory, Greenwich, MNRAS 34"
  },
  {
   "year": 1877,
@@ -8665,7 +8834,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Pritchard, MNRAS 37"
  },
  {
   "year": 1877,
@@ -8735,7 +8905,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Pritchard, MNRAS 37"
  },
  {
   "year": 1880,
@@ -8795,7 +8966,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Bigourdan, Comptes rendus 92"
  },
  {
   "year": 1880,
@@ -8899,7 +9071,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Dun Echt observers, MNRAS 46"
  },
  {
   "year": 1880,
@@ -8951,7 +9124,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Pritchard, MNRAS 41"
  },
  {
   "year": 1881,
@@ -9003,7 +9177,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Maling, MNRAS 42"
  },
  {
   "year": 1881,
@@ -9025,7 +9200,8 @@
   "text": "Comet b 1881. June 24, 11 hrs. June 29, 12 hrs. June 30, 11 hrs. July 1, 11 hrs. July 3, 12 hrs. July 4, 10 hrs. July 6, 11 hrs. July 11, 10½ hrs.",
   "en": "Eight drawings of the head of the comet, from 24 June to 11 July 1881. The jets of light at the nucleus change from night to night.",
   "gap": 0,
-  "at": "Europe"
+  "at": "Europe",
+  "cite": "Knobel, MNRAS 42"
  },
  {
   "year": 1881,
@@ -9072,7 +9248,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Tempel, Comptes rendus 93"
  },
  {
   "year": 1881,
@@ -9119,7 +9296,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Loewy, Comptes rendus 93"
  },
  {
   "year": 1882,
@@ -9177,7 +9355,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Maunder, MNRAS 42"
  },
  {
   "year": 1882,
@@ -9229,7 +9408,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Finlay, MNRAS 43"
  },
  {
   "year": 1882,
@@ -9287,7 +9467,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Gill, MNRAS 43"
  },
  {
   "year": 1884,
@@ -9339,7 +9520,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Tebbutt, MNRAS 44"
  },
  {
   "year": 1885,
@@ -9392,7 +9574,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Trépied, Comptes rendus 100"
  },
  {
   "year": 1886,
@@ -9438,7 +9621,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Wait, MNRAS 46"
  },
  {
   "year": 1886,
@@ -9479,7 +9663,8 @@
    "certainty": "named",
    "date": "6 Dec 1885",
    "culture": "Europe"
-  }
+  },
+  "cite": "Lohse, MNRAS 47"
  },
  {
   "year": 1886,
@@ -9545,7 +9730,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Bigourdan, Comptes rendus 102"
  },
  {
   "year": 1887,
@@ -9653,7 +9839,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Eddie, MNRAS 48"
  },
  {
   "year": 1889,
@@ -9700,7 +9887,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Bigourdan, Comptes rendus 107"
  },
  {
   "year": 1891,
@@ -9746,7 +9934,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Stone, MNRAS 52"
  },
  {
   "year": 1892,
@@ -9798,7 +9987,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Barnard, MNRAS 59"
  },
  {
   "year": 1892,
@@ -9844,7 +10034,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Barnard, MNRAS 59"
  },
  {
   "year": 1893,
@@ -9903,7 +10094,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Quénisset, Comptes rendus 117"
  },
  {
   "year": 1893,
@@ -9962,7 +10154,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Tisserand, Comptes rendus 117"
  },
  {
   "year": 1894,
@@ -10014,7 +10207,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Gale, MNRAS 54"
  },
  {
   "year": 1895,
@@ -10055,7 +10249,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Esmiol, Comptes rendus 121"
  },
  {
   "year": 1899,
@@ -10101,7 +10296,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Eddie, MNRAS 59"
  },
  {
   "year": 1301,
@@ -10291,7 +10487,8 @@
   ],
   "text": "Item Anno Domini MCCCXIV. ==tres simul Lunæ in cælo apparuerunt, & fulgur, quem Cometem dicunt, tribus mensibus emicuit.== (Hæc Florentius.)",
   "url": "https://archive.org/details/bub_gb__kdDAAAAcAAJ/page/n309",
-  "rank": 1
+  "rank": 1,
+  "cite": "Magnum Chronicon Belgicum"
  },
  {
   "year": 1315,
@@ -10578,7 +10775,8 @@
   ],
   "text": "Beati Pauli Primi Eremitæ. ==Apparuit Cometa.==",
   "url": "https://archive.org/details/RerumItalicarumScriptores16/page/n441",
-  "rank": 4
+  "rank": 4,
+  "cite": "Annales Mediolanenses 1381"
  },
  {
   "year": 1382,
@@ -10613,7 +10811,8 @@
   ],
   "text": "fuerunt magnæ nuptiæ. ==Tunc apparuerunt in Cœlo duæ magnæ Cometæ.== Item die XVI. Septembris Ludovicus Hungariæ Rex obiit, &",
   "url": "https://archive.org/details/RerumItalicarumScriptores16/page/n441",
-  "rank": 2
+  "rank": 2,
+  "cite": "Annales Mediolanenses 1382"
  },
  {
   "year": 1385,
@@ -10654,7 +10853,8 @@
   ],
   "text": "„==1385. Treviris apparet terribilis cometa in aëre.==",
   "url": "https://archive.org/details/bub_gb_4d8-AAAAcAAJ/page/n290",
-  "rank": 1
+  "rank": 1,
+  "cite": "Gesta Trevirorum, manuscript leaves"
  },
  {
   "year": 1391,
@@ -10707,7 +10907,8 @@
   ],
   "text": "==De mense Maji Stella Cometes apparuit, obscura & prava, circa stellas Ursæ Majoris, quæ per Cœlum errabat crinibus non multum luminosis.==",
   "url": "https://archive.org/details/RerumItalicarumScriptores22/page/n129",
-  "rank": 4
+  "rank": 4,
+  "cite": "Annales Forolivienses 1391"
  },
  {
   "year": 1402,
@@ -10981,7 +11182,8 @@
   ],
   "text": "Anno autē domini 1432 ==circa purificationem Mariæ, Cometes exiguæ quātitatis in septemtrionē caudam facis suæ porrigens, apparuit==, ex quo, omnes duci Suitrigal mortem aut expulsionem iudicabāt. Nec eos fefellit opinio. Nam",
   "url": "https://archive.org/details/chronicaabortupo00miec/page/n288",
-  "rank": 2
+  "rank": 2,
+  "cite": "Miechowita, Chronica Polonorum 4"
  },
  {
   "year": 1433,
@@ -11016,7 +11218,8 @@
   ],
   "text": "disponeret. ==Apparuit & tunc Cometes notabilis & lucidus, a uespera ad au roram rutilans, quasi tribus mensibus apparēs==, singulorum presumptione regis Wladislai mortem portendens. Vnde prefatus rex minus præcauens",
   "url": "https://archive.org/details/chronicaabortupo00miec/page/n289",
-  "rank": 4
+  "rank": 4,
+  "cite": "Miechowita, Chronica Polonorum 4"
  },
  {
   "year": 1434,
@@ -11052,7 +11255,8 @@
   ],
   "text": "Et anno subsequuto ==conspecta stella Crinita==, & cum",
   "url": "https://archive.org/details/bub_gb_LIXjsfMAGIsC/page/n356",
-  "rank": 1
+  "rank": 1,
+  "cite": "Cavitelli, Annales, 1434"
  },
  {
   "year": 1439,
@@ -11086,7 +11290,8 @@
   ],
   "text": "==Eodem anno Cometes inter occidentem & meridiē apparuit, caudam ad me ridiē dirigens.== Et sub eo tempore Eugenius papa quartus, cum concilio Ba-",
   "url": "https://archive.org/details/chronicaabortupo00miec/page/n307",
-  "rank": 4
+  "rank": 4,
+  "cite": "Miechowita, Chronica Polonorum 4"
  },
  {
   "year": 1454,
@@ -11198,7 +11403,8 @@
   "whole": "See the thesis with the text",
   "held": "The manuscript is not shown in a free image. The text was read in the thesis of Roupas (2010).",
   "print": "The text as printed by Roupas (2010), who quotes the notes from modern editions.",
-  "rank": 5
+  "rank": 5,
+  "cite": "Note in a manuscript near Patras, 1456"
  },
  {
   "year": 1457,
@@ -11238,7 +11444,8 @@
   ],
   "text": "Cometes gradu 15 cancri in oriente mense iunio visus est. ==Inde anno sequenti cometes quam nigrum appellant M.cccc.lvij anno iunio mense gradu 20 piscium per mensem visus varie mortalium mentes affecit.==",
   "url": "https://archive.org/details/LiberChronicarum/page/n571",
-  "rank": 2
+  "rank": 2,
+  "cite": "Schedel, Liber chronicarum"
  },
  {
   "year": 1457,
@@ -11268,7 +11475,8 @@
    ]
   ],
   "text": "==23. Januarij 1457== 24 25 26 27",
-  "rank": 2
+  "rank": 2,
+  "cite": "Toscanelli, drawing of the path of a comet, manuscript leaf 241"
  },
  {
   "year": 1468,
@@ -11310,7 +11518,8 @@
   ],
   "text": "rigensibus, & Principibus Brixelli mouit bellum, ==stellaq́; crinita cōspecta ad principium Octobris== die uigesima tertia Blanca eius matre defuncta in oppido Melignani.",
   "url": "https://archive.org/details/bub_gb_LIXjsfMAGIsC/page/n437",
-  "rank": 3
+  "rank": 3,
+  "cite": "Cavitelli, Annales, 1468"
  },
  {
   "year": 1471,
@@ -11492,7 +11701,8 @@
   ],
   "text": "==Alter Cometes in proximo scilicet in Ianuario, anno Christi 1472 apparuit, solem post occasum suum sequens, caudam uersus orientē post se satis longam trahens== respectu tamen præcedentis multo minor fuit, qui duobus mensibus uel circa perdurauit. Scioq; q; talem Astronomi dominū Astone, de natura Mercurii & parum Saturni nuncupant, ==primo sub Aquario transiit, postea sub piscibus & Ariete, semper solem sequens.==",
   "url": "https://archive.org/details/chronicaabortupo00miec/page/n321",
-  "rank": 1
+  "rank": 1,
+  "cite": "Miechowita, Chronica Polonorum 4"
  },
  {
   "year": 1473,
@@ -11527,7 +11737,8 @@
   ],
   "text": "==Sub eo tempore puta circa festum Epiphaniarum, sydus crinitum quod Cometē uocant, sub tercia facie pisciū apparitione emersit.== Ab astrologis dominus Astone nominatum capite nō magno, cauda uero prolixiore, sed tenui & paruæ lucis, de natura Mercurii, sequebaturq; solem post occasum, cauda post se ad orientem protensa.",
   "url": "https://archive.org/details/chronicaabortupo00miec/page/n324",
-  "rank": 1
+  "rank": 1,
+  "cite": "Miechowita, Chronica Polonorum 4"
  },
  {
   "year": 1476,
@@ -11675,7 +11886,8 @@
   ],
   "text": "==Того же мѣсяца въ 9 [день К.], съ недѣли на понедѣлникъ въ 2 часъ нощи, явися на небеси звѣзда хвостата зъ запада, хвостъ еа на востокъ двѣ сажени.==",
   "url": "https://archive.org/details/polnoesobranierusskihletopisejizdannoep88/page/n234",
-  "rank": 2
+  "rank": 2,
+  "cite": "Voskresensk chronicle 6999"
  },
  {
   "year": 1500,
@@ -11735,7 +11947,8 @@
   ],
   "text": "==Una Cometa in Tramontana apparve in questi giorni verso il Ponente a Venezia a di 25. del mese di Maggio 1500. con una coda lunga una spana, non lucente molto, la quale durò per otto giorni.== Levavasi a tre ore di notte. Significò la perdita di Modone, che dipoi seguì....",
   "url": "https://archive.org/details/RerumItalicarumScriptores24/page/n108",
-  "rank": 4
+  "rank": 4,
+  "cite": "Diario Ferrarese, 1500"
  },
  {
   "year": 1505,
@@ -11853,7 +12066,8 @@
   ],
   "text": "Sub eodē tempore puta ==die Saturni, octaua mensis Augusti. Stella crinita==, nigra nuncupata de natura Saturni, ==circa polum supra septistellium apparuit==. altera nocte inter prædictas septem stellas, quæ currus dicuntur, tandem sub eis aliis noctibus, continuo declinans per Cancrum, Leonem, & Virginem, usq; prope orisontem Septemtrionis inclinata, in uigilia assumptionis Mariæ disparuit.",
   "url": "https://archive.org/details/chronicaabortupo00miec/page/n370",
-  "rank": 4
+  "rank": 4,
+  "cite": "Miechowita, Chronica Polonorum 4"
  },
  {
   "year": 1509,
@@ -12133,7 +12347,8 @@
   ],
   "text": "trouersia, quam habebant pro Regio, & Mutina. ==Stella crinita in Italia, Germania, & Gallia de mensibus Iulij, & Augusti conspecta==. Et Sfortia sibi dimisso dominio Me-",
   "url": "https://archive.org/details/bub_gb_LIXjsfMAGIsC/page/n612",
-  "rank": 2
+  "rank": 2,
+  "cite": "Cavitelli, Annales, 1529"
  },
  {
   "year": 1529,
@@ -12461,7 +12676,8 @@
   ],
   "text": "==Viso comete ad finem mensis Maij usq; ad diem uigesimam secūdam Iunij.== Henricus Rex Francorum, dum hastiludia, quæ exerceri",
   "url": "https://archive.org/details/bub_gb_LIXjsfMAGIsC/page/n707",
-  "rank": 1
+  "rank": 1,
+  "cite": "Cavitelli, Annales, 1559"
  },
  {
   "year": 1569,
@@ -12503,7 +12719,8 @@
   ],
   "text": "==Et in Sicilia, & toto oriente conspecta fuit stella crinita horribilis==. Ex Illustri-",
   "url": "https://archive.org/details/bub_gb_LIXjsfMAGIsC/page/n743",
-  "rank": 3
+  "rank": 3,
+  "cite": "Cavitelli, Annales, 1569"
  },
  {
   "year": 1570,
@@ -12641,7 +12858,8 @@
    ]
   ],
   "text": "==Anno 1577 paa S. Marttens Dag om Affthen daa bleff her siett en farferdelig stuor Komette paa Himelen, som vende sig vdj Sudsuduest och war lige som en Ries.== O Gud naderligen farbarmeg sig offuer ass arme Søndere Amen.",
-  "rank": 6
+  "rank": 6,
+  "cite": "Ditlev Hansen Guldsmed, Yearbook"
  },
  {
   "year": 1577,
@@ -12860,7 +13078,8 @@
   ],
   "text": "==Inde maendt Martius Anno 90. worden ghesien in het Eylandt Tercera een Comeet, ofte Sterre met eenen steert, ende duerde 4. nachten lanck, streckende die steert naer het zuyden.==",
   "url": "https://archive.org/details/b33551182/page/n289",
-  "rank": 3
+  "rank": 3,
+  "cite": "Linschoten, Itinerario 99"
  },
  {
   "year": 1596,
@@ -13018,7 +13237,8 @@
   ],
   "text": "==Тое же зимы, въ великой постъ, явися звѣзда копейнымъ образомъ, съ востока на полдни грядущи, въ нощи являющися съ вечера, заходя на западъ, передъ зарями таяшеся; и пребысть многое время==, проявляя Турскихъ приходъ на Литовскую землю, а на другой годъ Крымской на нихъ пріиде.",
   "url": "https://archive.org/details/Polnoesobranierusskihletopisejizdannoep41/page/n341",
-  "rank": 9
+  "rank": 9,
+  "cite": "Pskov First Chronicle, 1618"
  },
  {
   "year": 1618,
@@ -13167,7 +13387,8 @@
   ],
   "text": "==(҂зров) и вь тоу зимоу ꙗви се опашита звѣзда, дек. ·а·, и многы дни бысть== (ков.)",
   "url": "https://archive.org/details/stari-srpski-rodoslovi-i-letopisi/page/n387",
-  "rank": 2
+  "rank": 2,
+  "cite": "Annals of Kovilj, 7172"
  },
  {
   "year": 1680,
@@ -13462,7 +13683,8 @@
    ]
   ],
   "text": "Men continueert met groote neerstigheyt 't werven van Voetknechten; ==en heeft deser dagen een Comeet-Star in de Lucht gesien.==",
-  "rank": 7
+  "rank": 7,
+  "cite": "Oprechte Haerlemse Courant, 31 January 1690"
  },
  {
   "year": 1698,
@@ -13503,7 +13725,8 @@
   ],
   "text": "==Celle que je découvris à l'Observatoire en 1698, & que je suivis dans tout le tems qu'elle fut visible==, après l'avoir indiquée à tous nos Astronomes, sembloit être la même que celle que M. Cassini avoit observée en Italie en 1652; car elle tenoit la même route, & alloit de même vîtesse dans l'espace du tems qu'il l'observa, comme on le pourra voir par la figure que j'en donne ici, laquelle on peut comparer à celle que M. Cassini en fit imprimer dans ce tems-là. Mais entre le grand nombre des Cométes qu'on",
   "url": "https://archive.org/details/histoiredelacad02laca/page/n276",
-  "rank": 1
+  "rank": 1,
+  "cite": "La Hire, Histoire de l'Académie royale des sciences 1702"
  },
  {
   "year": 1699,
@@ -13549,7 +13772,8 @@
   ],
   "text": "Die Lunæ 16 (26) Octobris 1699. Nocte præcedente cœlum serenum. ==Horâ quarta matutina nudis oculis aliquid nebulosi versus meridiem detexi, in ea lineâ rectâ existens, quæ â Rigel per Sirium producebatur, propius verò Sirio, quam Sirius erat stellæ Rigel.== Contemplabar illud per tubum 2 pedum, & simile mihi videbatur hoc phænomenon stellæ nebulosæ, satis tenue, absque nucleo; sed tamen satis magnum.",
   "url": "https://archive.org/details/miscellaneaberol55preu/page/n63",
-  "rank": 1
+  "rank": 1,
+  "cite": "Kirch, Miscellanea Berolinensia 5 (1737)"
  },
  {
   "year": 1706,
@@ -13602,7 +13826,8 @@
   ],
   "text": "LE Ciel qui a été couvert une grande partie de ce mois de Mars 1706, s'étant éclairci la nuit du 18 au 19, nous donna lieu de chercher s'il ne paroîtroit pas quelque nouveau phenomene. ==Nous en trouvâmes un proche de la Couronne Septentrionale en forme d'une petite étoile nebuleuse, semblable à celle qui est dans la ceinture d'Andromede.== Nous marquâmes sa situation à l'égard des étoiles prochaines, pour reconnoître dans la suite s'il n'auroit point quelque mouvement particulier.",
   "url": "https://archive.org/details/histoiredelacad06laca/page/n270",
-  "rank": 1
+  "rank": 1,
+  "cite": "Cassini and Maraldi, Histoire de l'Académie royale des sciences 1706"
  },
  {
   "year": 1726,
@@ -13643,7 +13868,8 @@
    ]
   ],
   "text": "==Napels den 29 January. Sedert eenige avonden heeft men een lichtende Comeet in 't Oosten gezien.==",
-  "rank": 1
+  "rank": 1,
+  "cite": "Amsterdamse Saturdaegse Courant, 23 February 1726"
  },
  {
   "year": 1729,
@@ -13709,7 +13935,8 @@
   ],
   "text": "==IL a paru cette année une Comete, que le P. Sarabat Jésuite observa le premier en Languedoc le 31 Juillet.== Le Siécle n'est encore guére avancé, & voilà six Cometes que l'on y a vûës en 29 ans*. Il est vrai qu'elles n'ont pas fait de bruit dans le gros du monde, qui ne daigne pas penser à des Cometes, à moins que leur grandeur & des Queües ne les rendent fort remarquables, & qui ne s'en effrayeroit même plus en ce caslà. Mais ces phénomenes reservés aux Astronomes sont toûjours également importants pour eux, & ils ne peuvent devenir trop communs, pour servir l'impatience qu'on auroit d'en trouver le Sistême. ==La Comete de cette année, observée d'abord par le P. Sarabat, étoit fort petite & à peine visible à la vûë simple. Elle étoit entre la Constellation du petit Cheval, & celle du Dauphin.== Le clair de Lune la fit disparoître, mais elle",
   "url": "https://archive.org/details/histoiredelacad29acad/page/n81",
-  "rank": 1
+  "rank": 1,
+  "cite": "Fontenelle, Histoire de l'Académie royale des sciences 1729"
  },
  {
   "year": 1743,
@@ -13757,7 +13984,8 @@
    ]
   ],
   "text": "Haerlem den 21 Augusti. ==Tusschen gepasseerde Zondag en Maandag, 's nachts ten 12 uuren, is door Dirk Klinkenberg alhier een kleyne Comeet geobserveert aan het eynde van de Staart der Draak==; dezelve had toen omtrent 77 Graden en 20 Minuten Noorder Declinatie, en zyn Ascensio recta was ten naasten by 132 Graden: De Comeet door een Newtoniaanse Kyker beschouwt zynde, was geheel in een dikke damp, zo dat de Kern naauwlyks te zien was; echter vertoonde zig dezelve als eenigzins verdeeld te zyn: De Staart was kleyn en flaauw, en na gissing ruym ¼ van een Graad lang",
-  "rank": 1
+  "rank": 1,
+  "cite": "Oprechte Haerlemse Courant, 22 August 1743"
  },
  {
   "year": 1744,
@@ -13792,7 +14020,8 @@
   ],
   "text": "==1744 Ꙗви ся знаменіе на небꙋ: звезда репата с вечера кь западꙋ, глава западꙋ, а репь пладнини==, и тако е исходила и сяла е докле не заиде: ѡдь месеца декем: 25: гѡ: до Февр. 15: гѡ, и тогда у зорꙋ показа се на истоку сея звезда, глава горе, а репь северꙋ, и тако е исходила за 7 днеи са зоромь, и сяла е донде же светь дневна не предꙋзметь ю.",
   "url": "https://archive.org/details/stari-srpski-rodoslovi-i-letopisi/page/n433",
-  "rank": 4
+  "rank": 4,
+  "cite": "Annals of Ravanica, 1744"
  },
  {
   "year": 1744,
@@ -13811,7 +14040,8 @@
   "whole": "See the thesis with the text",
   "held": "The manuscript is not shown in a free image. The text was read in the thesis of Roupas (2010).",
   "print": "The text as printed by Roupas (2010), who quotes the notes from modern editions.",
-  "rank": 5
+  "rank": 5,
+  "cite": "Note in a manuscript at Patras, 1744"
  },
  {
   "year": 1746,
@@ -13858,7 +14088,8 @@
    ]
   ],
   "text": "Gepasseerde Saturdag den 10 's avonds ten negen uuren is ==alhier door Dirk Klinkenbergh, Landmeeter en Lid van het Collegie der Natuur- en Sterrekunde, een Comeet digt by Aquarius waargenomen== en uyt de waarneeming van Sondag avond blykt, dat die na de Son is toegaande, dezelve is zeer kleyn, en zal nu noch niet ligt dan door Liefhebbers der Sterrekunde gezien worden.",
-  "rank": 1
+  "rank": 1,
+  "cite": "Oprechte Haerlemse Courant, 15 September 1746"
  },
  {
   "year": 1748,
@@ -13917,7 +14148,8 @@
    ]
   ],
   "text": "Haerlem den 21 Mey. Gepasseerden Sondag den 19 's avonds ten 11 uuren ==heeft Dirk Klinkenberg, Landmeeter en Sterrekundige alhier, bezig, om de voor eenigen tyd verscheene Comeet te observeeren, noch een andere Comeet waargenomen, dezelve stond in de Constellatie van Cancer, niet ver van Præsepe, en was een weynig klaarder, dan de eerstgenoemde.== Aan deeze nieuwe Comeet was geen Staart te zien, alzo hy digt na den Horisont daalde;",
-  "rank": 1
+  "rank": 1,
+  "cite": "Oprechte Haerlemse Courant, 23 May 1748"
  },
  {
   "year": 1763,
@@ -13963,7 +14195,8 @@
   ],
   "text": "==Le 28 Septembre 1763==, le ciel ayant été serein toute la journée, entre six & sept heures du soir, avant que la Lune parût sous l'horizon, je parcourus le ciel du côté du midi avec une lunette d'un pied, qui étoit fort claire, la même qui avoit déjà servi à découvrir les précédentes Comètes: ==j'aperçus par le secours de cette lunette, sur les sept heures du soir, vers le Nord-ouest, une nébulosité qui avoit peu d'étendue, & qui n'étoit pas visible à la simple vue;== je doutai si cette lumière n'étoit pas une étoile nébuleuse;",
   "url": "https://archive.org/details/histoiredelacad74hist/page/n178",
-  "rank": 1
+  "rank": 1,
+  "cite": "Messier, Mémoires de l'Académie royale des sciences (1774)"
  },
  {
   "year": 1773,
@@ -14022,7 +14255,8 @@
   ],
   "text": "Mais après avoir bien examiné Saturne, je parcourus le ciel avec une lunette de nuit de deux pieds de foyer, & ==je découvris à l'Orient une lumière nébuleuse & foible, qui paroissoit dans la partie du ciel où se trouvoit alors Saturne, entre les constellations du Sextant & du Lion, au-dessous de Régulus.== La lumière ou la nébulosité que j'apercevois au moyen de ma petite lunette, n'étoit pas visible à la vue simple: comme le crépuscule commençoit à devenir sensible, je ne pris que le temps nécessaire pour passer à une lunette ordinaire de trois pieds & demi, montée sur une machine parallactique,",
   "url": "https://archive.org/details/histoiredelacad74hist/page/n428",
-  "rank": 1
+  "rank": 1,
+  "cite": "Messier, Histoire de l'Académie royale des sciences 1774"
  },
  {
   "year": 1774,
@@ -14064,7 +14298,8 @@
   ],
   "text": "« ==Je vis hier, pour la première fois, à 10 heures du soir, une Comète==; je n'en fis pas d'abord grand cas, croyant que c'étoit une nébuleuse que je n'avois pas encore rencontrée; ce ne fut qu'environ deux heures après que je trouvai un léger changement dans sa position. Son mouvement étoit lent & peut-être d'environ vingt minutes sur un grand cercle, en vingt-quatre heures, & contre l'ordre des signes; j'ai présenté ici sa situation relative à plusieurs Étoiles qui l'avoisinoient, & qui sont placées sur le dos du Reëne, & sur la ligne qui va de l'étoile Polaire à la jambe de Cassiopée ε, & au point où cette ligne seroit coupée par la perpendiculaire abaissée sur elle de γ de Céphée; ces Étoiles sont assez remarquables par l'étoile A qui est double, & toutes deux assez brillantes ».",
   "url": "https://archive.org/details/histoiredelacad75hist/page/n544",
-  "rank": 1
+  "rank": 1,
+  "cite": "Messier, Histoire de l'Académie royale des sciences 1775"
  },
  {
   "year": 1779,
@@ -14117,7 +14352,8 @@
   ],
   "text": "LE Ciel étoit parfaitement beau la nuit du 18 au 19 Janvier 1779. On avoit annoncé dans le livre de la Connoissance des Temps, pour le 19 au matin, une immersion du premier satellite de Jupiter: avant de faire l'observation de ce Satellite, je parcourus le ciel avec une lunette ordinaire de 2 pieds de foyer, très-claire & armée de larges oculaires, qui faisoient découvrir un espace dans le ciel de 5 à 6 degrés, ==& je découvris au Levant une nébulosité qui avoit quelques minutes d'étendue, & qu'on ne pouvoit pas apercevoir à la simple vue; je jugeai que cette nébulosité ne pouvoit être qu'une Comète qui paroissoit près de la tête du Cygne==, & auprès d'une Étoile de la cinquième grandeur, la seconde de la constellation du Cygne, suivant l'ordre que les Étoiles tiennent dans le Catalogue de Flamstéed, seconde édition.",
   "url": "https://archive.org/details/histoiredelacad79hist/page/n429",
-  "rank": 1
+  "rank": 1,
+  "cite": "Messier, Histoire de l'Académie royale des sciences 1779"
  },
  {
   "year": 1780,
@@ -14171,7 +14407,8 @@
   ],
   "text": "==La nuit du 26 au 27 Octobre 1780==, le ciel étant parfaitement beau & pur, je voulus parcourir le ciel, pour voir si je ne découvrirois point la Comète annoncée; je me servois d'une lunette achromatique de trois pieds & demi, à grande ouverture, que j'avois fait grossir médiocrement, & à quatre heures & demie du matin ==je découvris au levant & près de la belle étoile β de la queue du Lion, une Comète assez apparente dans la lunette==; le centre assez brillant, étoit environné d'une nébulosité qui sembloit un peu s'étendre suivant le cercle de déclinaison: cette Comète n'étoit pas visible à la vue simple, ni avec une lunette de nuit ordinaire de deux pieds de foyer:",
   "url": "https://archive.org/details/histoiredelacad80hist/page/n626",
-  "rank": 1
+  "rank": 1,
+  "cite": "Messier, Histoire de l'Académie royale des sciences 1780"
  },
  {
   "year": 1781,
@@ -14218,7 +14455,8 @@
   ],
   "text": "==JE découvris cette Comète pendant la nuit du 28 au 29 Juin, vers onze heures; elle étoit placée à la tête de la grande Ourse, entre les Étoiles ν & h de cette Constellation.== Je jugeai d'abord que c'étoit une Comète, parce que je savois que parmi toutes les nébuleuses de la grande Ourse, il n'y en avoit aucune qui eût cette position & qui fût aussi belle.",
   "url": "https://archive.org/details/histoiredelacad82hist/page/n792",
-  "rank": 1
+  "rank": 1,
+  "cite": "Méchain, Histoire de l'Académie royale des sciences 1782"
  },
  {
   "year": 1781,
@@ -14252,7 +14490,8 @@
   ],
   "text": "Le 18, le ciel étoit très-serein, ==j'ai commencé à soupçonner que j'apercevois la Comète à la vue simple;== à 4h 51' 30\", temps moyen, elle passoit 5d 32' 9\"½ avant 1 ξ du Cancer,",
   "url": "https://archive.org/details/histoiredelacad82hist/page/n800",
-  "rank": 1
+  "rank": 1,
+  "cite": "Méchain, Mémoires de l'Académie royale des sciences (1782)"
  },
  {
   "year": 1787,
@@ -14292,7 +14531,8 @@
   ],
   "text": "==Cette Comète, qui paroissoit dans le Taureau, fut découverte à l'Observatoire royal, le 10 Avril au soir, par M. Méchain;== le 11 au matin, M. Méchain m'en fit part, & me donna la position qu'il avoit déterminée la veille.",
   "url": "https://archive.org/details/histoiredelacad87hist/page/n163",
-  "rank": 1
+  "rank": 1,
+  "cite": "Messier, Mémoires de l'Académie royale des sciences (1787)"
  },
  {
   "year": 1790,
@@ -14332,7 +14572,8 @@
   ],
   "text": "==Cette seconde comète de 1790 fut découverte près de l'étoile o du lien des Poissons, par M. Méchain, le 9 janvier au soir;== le 10 dans la matinée, M. Méchain m'en fit part, et me donna les deux positions suivantes de la comète, qu'il avoit déterminées la veille;",
   "url": "https://archive.org/details/histoiredelacad90hist/page/n330",
-  "rank": 1
+  "rank": 1,
+  "cite": "Messier, Mémoires de l'Académie royale des sciences (1790)"
  },
  {
   "year": 1825,
@@ -14378,7 +14619,8 @@
   ],
   "text": "nouvelle battue, pour la recherche de la comète d'Encke; en la faisant ==M. Pons rencontra le 9 août à 2 heures du matin une Troisième comète dans la constellation du Cocher==, mais ce n'était pas non plus celle qu'il fallait",
   "url": "https://archive.org/details/bub_gb_pK1YDkAGThAC/page/n186",
-  "rank": 1
+  "rank": 1,
+  "cite": "Zach, Correspondance astronomique, 1825"
  },
  {
   "year": 1830,
@@ -14412,7 +14654,8 @@
   ],
   "text": "==“In the 5-feet equatorial the comet is nearly circular, and about two minutes in diameter; its nucleus is well defined==, and bears magnifying power better than that of any comet I have seen; although the moon's light was very considerable, it was found on the 1st of May without the slightest difficulty.",
   "url": "https://archive.org/details/monthly-notices-of-the-royal-astronomical-society_1830-05-14_1_28/page/n3",
-  "rank": 1
+  "rank": 1,
+  "cite": "South, MNRAS 1"
  },
  {
   "year": 1843,
@@ -14486,7 +14729,8 @@
   ],
   "text": "==Heute erlaube ich mir Ihnen die Entdeckung eines neuen Cometen anzuzeigen, ich fand ihn heute um 15¾h== und habe ihn folgendermassen beobachtet:",
   "url": "https://archive.org/details/bub_gb_MGQ_AAAAcAAJ/page/n92",
-  "rank": 1
+  "rank": 1,
+  "cite": "Bruhns, AN 42"
  },
  {
   "year": 1862,
@@ -14527,7 +14771,8 @@
   ],
   "text": "“I send you herewith the only good observations I have been enabled to obtain of Encke's Comet. The weather has been cloudy or hazy for the last two months, and ==the Comet was, at the best, very indistinct and ill defined.==",
   "url": "https://archive.org/details/paper-doi-10_1093_mnras_22_7_272/page/n0",
-  "rank": 1
+  "rank": 1,
+  "cite": "Scott, MNRAS 22"
  },
  {
   "year": 1863,
@@ -14567,7 +14812,8 @@
   ],
   "text": "==A beautiful object, very brilliant, and a miniature of Donati's Comet; decided stellar nucleus, and tail of at least a degree in length; visible to the naked eye.==",
   "url": "https://archive.org/details/monthly-notices-of-the-royal-astronomical-society_1863-05-08_23_7/page/n20",
-  "rank": 1
+  "rank": 1,
+  "cite": "Hodgson, MNRAS 23"
  },
  {
   "year": 1863,
@@ -14607,7 +14853,8 @@
   ],
   "text": "==The Comet's appearance is that of a round nebula strongly condensed in the middle, and having a very faint nucleus.== It was easily observed during moonlight.",
   "url": "https://archive.org/details/monthly-notices-of-the-royal-astronomical-society_1863-05-08_23_7/page/n19",
-  "rank": 1
+  "rank": 1,
+  "cite": "Romberg, MNRAS 23"
  },
  {
   "year": 1864,
@@ -14635,7 +14882,8 @@
   ],
   "text": "==Gestern gegen ¾7 Uhr Abends entdeckte ich einen kleinen Cometen==, dessen Kern einem Sterne 8. Grösse glich. Coma 3—4'. Schweif ±30' lang. Im Ganzen ein zartes nettes Bildchen.",
   "url": "https://archive.org/details/astronomischena6163astr_0/page/n161",
-  "rank": 1
+  "rank": 1,
+  "cite": "Cracow Observatory, AN 61"
  },
  {
   "year": 1886,
@@ -14682,7 +14930,8 @@
   ],
   "text": "Comet of Barnard.—The comet discovered here on the morning of October 5, has been regularly observed when the weather permitted. ==On the morning of October 30, it had so increased in brightness as to become visible to the naked eye, as a hazy spot, as bright as a sixth magnitude star.== The same morning I suspected that the broad brush-like tail was bifurcated and on the morning of November 1, I readily detected two tails,",
   "url": "https://archive.org/details/sim_astronomy-and-astro-physics_1886-12_4_10/page/n25",
-  "rank": 1
+  "rank": 1,
+  "cite": "Barnard, The Sidereal Messenger 5 (1886)"
  },
  {
   "year": 1895,
@@ -14723,7 +14972,8 @@
   ],
   "text": "==» Les observations de la comète d'Encke ont été très difficiles, à cause de la faiblesse de l'astre. »==",
   "url": "https://archive.org/details/ComptesRendusAcademieDesSciences0119/page/n1184",
-  "rank": 1
+  "rank": 1,
+  "cite": "Rambaud and Sy, Comptes rendus 119"
  },
  {
   "year": 1681,

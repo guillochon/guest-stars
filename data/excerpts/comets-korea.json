@@ -1081,7 +1081,8 @@
   "text": "六月十二日，==有彗星孛于東方==。",
   "en": "On the 12th day of the 6th month [20 July 693] ==there was a broom star, bushy in the east==.",
   "gap": 587,
-  "url": "https://dl.ndl.go.jp/pid/991990/1/65"
+  "url": "https://dl.ndl.go.jp/pid/991990/1/65",
+  "cite": "Samguk yusa 3"
  },
  {
   "year": 699,
@@ -1787,7 +1788,8 @@
   "lang": "zh",
   "text": "十年十一月，==彗見于軫==。",
   "en": "In the 10th year [of King Munjong of Goryeo], 11th month [December 1056], ==a broom star was seen at Zhen== [in Corvus].",
-  "gap": 714
+  "gap": 714,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1063,
@@ -1826,7 +1828,8 @@
   "lang": "zh",
   "text": "十七年五月庚戌，==有星出大角，孛于氐==。七月乙丑，==有星，尾長數尺，出坎，孛于氐，大如斗==。",
   "en": "In the 17th year [of King Munjong of Goryeo], 5th month, day gengxu [8 June 1063], ==a star came out at Dajiao [Arcturus] and became bushy at Di== [in Libra]. In the 7th month, day yichou [22 August], ==a star with a tail several chi long came out in the north and became bushy at Di. It was as large as a dipper==.",
-  "gap": 707
+  "gap": 707,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1066,
@@ -1913,7 +1916,8 @@
   "lang": "zh",
   "text": "三十四年正月丙子夜，==白氣自昴貫翼、軫==。",
   "en": "In the 34th year [of King Munjong of Goryeo], 1st month, in the night of day bingzi [5 February 1080], ==a white vapor ran from Mao [the Pleiades] through Yi and Zhen== [in Crater and Corvus].",
-  "gap": 690
+  "gap": 690,
+  "cite": "Jeungbo munheon bigo 8"
  },
  {
   "year": 1097,
@@ -2182,7 +2186,8 @@
   "text": "熈宗七年五月丁巳夜，==白氣從星、張、翼、軫、大微、北斗起而滅==。",
   "en": "In the 7th year of King Huijong, 5th month, in the night of day dingsi [18 June 1211], ==a white vapor rose through Xing, Zhang, Yi, Zhen [from Hydra to Corvus], Taiwei [in Leo and Virgo] and the Northern Dipper, and went out==.",
   "gap": 240,
-  "url": "https://dl.ndl.go.jp/pid/991069/1/112"
+  "url": "https://dl.ndl.go.jp/pid/991069/1/112",
+  "cite": "Goryeosa 54"
  },
  {
   "year": 1220,
@@ -2914,7 +2919,8 @@
   "lang": "zh",
   "text": "十六年正月，==彗垂地==。",
   "en": "In the 16th year [of King Gongmin of Goryeo], 1st month [February 1367], ==a broom star hung down to the ground==.",
-  "gap": 403
+  "gap": 403,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1368,
@@ -3268,7 +3274,8 @@
   "text": "本朝太宗二年壬午正月壬寅，==彗見于奎，尾長六尺許。甲辰，光芒漸大，長丈餘，二月己巳乃滅==。",
   "en": "In the 2nd year of King Taejong of the present dynasty, 1st month, day renyin [20 February 1402], ==a broom star was seen at Kui [in Andromeda and Pisces]. Its tail was about 6 chi long. On day jiachen [22 February] its rays had slowly grown and were over 1 zhang long [10 chi]. In the 2nd month, on day jisi [19 March], it went out==.",
   "gap": 368,
-  "at": "Seoul"
+  "at": "Seoul",
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1403,
@@ -3295,7 +3302,8 @@
   "lang": "zh",
   "text": "三年癸未閏十一月戊申，==彗見于東北==。",
   "en": "In the 3rd year [of King Taejong], extra 11th month, day wushen [18 December 1403], ==a broom star was seen in the northeast==.",
-  "gap": 367
+  "gap": 367,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1404,
@@ -3323,7 +3331,8 @@
   "text": "四年甲申正月壬戌，==有星孛于東方==。",
   "en": "In the 4th year [of King Taejong], 1st month, day renxu [1 March 1404], ==a star became bushy in the east==.",
   "gap": 366,
-  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next."
+  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next.",
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1417,
@@ -3350,7 +3359,8 @@
   "lang": "zh",
   "text": "十七年丁酉三月丁亥，==有星孛于東方==。",
   "en": "In the 17th year [of King Taejong], 3rd month, day dinghai [18 March 1417], ==a star became bushy in the east==.",
-  "gap": 353
+  "gap": 353,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1433,
@@ -3378,7 +3388,8 @@
   "text": "世宗十五年癸丑八月己巳，==彗見于貫索。九月戊子，其光漸微==。",
   "en": "In the 15th year of King Sejong, 8th month, day jisi [2 October 1433], ==a broom star was seen at Guansuo [Corona Borealis]. In the 9th month, on day wuzi [21 October], its light grew faint==.",
   "gap": 337,
-  "at": "Seoul"
+  "at": "Seoul",
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1439,
@@ -3405,7 +3416,8 @@
   "lang": "zh",
   "text": "二十一年己未閏二月丙申，==彗見于東井，凡二十二日==。",
   "en": "In the 21st year [of King Sejong], extra 2nd month, day bingshen [1 April 1439], ==a broom star was seen at Dongjing [in Gemini], for 22 days in all==.",
-  "gap": 331
+  "gap": 331,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1449,
@@ -3432,7 +3444,8 @@
   "lang": "zh",
   "text": "三十一年己巳十二月戊午，==彗見于天市內，尾長五六尺，翌年正月癸巳乃滅==。",
   "en": "In the 31st year [of King Sejong], 12th month, day wuwu [26 December 1449], ==a broom star was seen within Tianshi [in Ophiuchus and Serpens]. Its tail was 5 or 6 chi long. It went out only in the 1st month of the next year, on day guisi== [30 January 1450].",
-  "gap": 321
+  "gap": 321,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1456,
@@ -3460,7 +3473,8 @@
   "text": "世祖二年丙子五月，==彗見十日==。補六月甲寅，彗見。",
   "en": "In the 2nd year of King Sejo, 5th month [June 1456], ==a broom star was seen for ten days==. Supplement: in the 6th month, day jiayin [18 July], a broom star was seen.",
   "gap": 314,
-  "at": "Seoul"
+  "at": "Seoul",
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1457,
@@ -3488,7 +3502,8 @@
   "text": "三年丁丑六月甲午，==彗星見==。",
   "en": "In the 3rd year [of King Sejo], 6th month, day jiawu [23 June 1457], ==a broom star was seen==.",
   "gap": 313,
-  "at": "Seoul"
+  "at": "Seoul",
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1458,
@@ -3527,7 +3542,8 @@
   "lang": "zh",
   "text": "四年戊寅十一月庚戌，==彗見十二日==。五年己卯正月丙戌，==彗見于婁，光芒微，至于三月戊子==。",
   "en": "In the 4th year [of King Sejo], 11th month, day gengxu [31 December 1458], ==a broom star was seen, for 12 days==. In the 5th year, 1st month, day bingxu [5 February 1459], ==a broom star was seen at Lou [in Aries]. Its rays were faint. It lasted until day wuzi of the 3rd month== [8 April].",
-  "gap": 312
+  "gap": 312,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1468,
@@ -3554,7 +3570,8 @@
   "lang": "zh",
   "text": "十四年戊子九月癸亥，==彗見天市，尾長三丈許==。",
   "en": "In the 14th year [of King Sejo], 9th month, day guihai [22 September 1468], ==a broom star was seen in Tianshi [in Ophiuchus and Serpens]. Its tail was about 3 zhang long== [30 chi].",
-  "gap": 302
+  "gap": 302,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1471,
@@ -3588,7 +3605,8 @@
   "text": "成宗二年辛卯十一月乙丑，==彗見于角，過周鼎，抵華盖，尾長二丈許。十二月庚寅，歷王良，移奎南。翌年正月丙午乃滅==。",
   "en": "In the 2nd year of King Seongjong, 11th month, day yichou [7 January 1472], ==a broom star was seen at Jiao [in Virgo]. It passed Zhouding and reached Huagai [near the pole], with a tail about 2 zhang long [20 chi]. In the 12th month, on day gengyin [1 February], it passed Wangliang [in Cassiopeia] and moved to the south of Kui [in Andromeda and Pisces]. It went out only in the 1st month of the next year, on day bingwu== [17 February].",
   "gap": 299,
-  "at": "Seoul"
+  "at": "Seoul",
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1490,
@@ -3616,7 +3634,8 @@
   "text": "二十一年庚戌十一月辛丑，==彗見于虛，漸東在危，尾長丈餘，過東壁，抵天倉，翌年正月乃滅==。",
   "en": "In the 21st year [of King Seongjong], 11th month, day xinchou [3 January 1491], ==a broom star was seen at Xu [in Aquarius]. It moved slowly east to Wei, with a tail over 1 zhang long [10 chi], passed Dongbi [in Pegasus] and reached Tiancang [in Cetus]. It went out only in the 1st month of the next year==.",
   "gap": 280,
-  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next."
+  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next.",
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1491,
@@ -4398,7 +4417,8 @@
   "lang": "zh",
   "text": "三十四年辛丑十一月二十六日，==慶尙道熊川縣彗見于子丑間，尾長數尺==。",
   "en": "In the 34th year [of King Seonjo], 11th month, 26th day [20 December 1601], ==at Ungcheon county in Gyeongsang province a broom star was seen between north and north-northeast. Its tail was several chi long==.",
-  "gap": 169
+  "gap": 169,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1602,
@@ -4431,7 +4451,8 @@
   "lang": "zh",
   "text": "三十五年壬寅七月乙巳（補：壬寅七月無乙巳，干支恐誤），==彗見于三台、北極之間，移于郞位下，尾長七八尺，久而不滅==。",
   "en": "In the 35th year [of King Seonjo], 7th month, day yisi [small note: the 7th month of that year had no day yisi, so the day is probably wrong], ==a broom star was seen between Santai [in Ursa Major] and the north pole. It moved to below Langwei [in Coma Berenices]. Its tail was 7 or 8 chi long, and it did not go out for a long time==.",
-  "gap": 168
+  "gap": 168,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1607,
@@ -4459,7 +4480,8 @@
   "text": "十月，==見三台間，尾指文昌及北斗魁，長十餘丈，色蒼白，踰月乃滅==。",
   "en": "[In the 40th year of King Seonjo,] 10th month [November-December 1607], ==it was seen among the stars of Santai. Its tail pointed to Wenchang and to the bowl of the Northern Dipper [all in Ursa Major]. It was over 10 zhang long [100 chi] and bluish white. It went out only after more than a month==.",
   "note": "The book adds this line to the entry on Halley's comet, which was seen from September.",
-  "gap": 163
+  "gap": 163,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1607,
@@ -4486,7 +4508,8 @@
   "lang": "zh",
   "text": "四十年丁未八月癸亥，==彗見三台，尾長七八尺，色蒼白，移于天市，至九月十八日乃滅==。",
   "en": "In the 40th year [of King Seonjo], 8th month, day guihai [23 September 1607], ==a broom star was seen at Santai [in Ursa Major]. Its tail was 7 or 8 chi long and bluish white. It moved to Tianshi [in Ophiuchus and Serpens] and went out only on the 18th day of the 9th month== [7 November].",
-  "gap": 163
+  "gap": 163,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1618,
@@ -4533,7 +4556,8 @@
   "en": "In the 10th year of Gwanghaegun, 9th month, day jiayin [15 November 1618], ==a streak of white vapor pointed to Qingqiu [in Hydra]. The star was like a broom star, 4 or 5 zhang long, and it faded only at daybreak==. Supplement: it also trespassed against Maotou and crossed the sky. In the 10th month, on day dingsi [18 November], ==a white vapor came out in the east. It covered Zhen and ran through Yi [in Corvus and Crater], 8 or 9 zhang long, like a banner of Chiyou. At daybreak it was no longer seen. The next day it was the same, a little longer than before==.",
   "gap": 152,
   "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next.",
-  "at": "Seoul"
+  "at": "Seoul",
+  "cite": "Jeungbo munheon bigo 8"
  },
  {
   "year": 1618,
@@ -4580,7 +4604,8 @@
   "en": "In the 10th year of Gwanghaegun, 10th month, day renxu [23 November 1618], ==a banner of Chiyou was seen at Zhang [in Hydra]. It was over 10 zhang long and over 1 chi wide, yellowish white, with both ends sharp like hooks. On day yichou [26 November] a broom star was seen at Di [in Libra]. Its tail was 20 zhang long and 4 or 5 chi wide, and red. It trespassed against the Northern Dipper and ran through Wenchang [in Ursa Major]==. In the 11th month, on day jiawu [25 December], ==the banner of Chiyou was no longer seen. On day guichou [13 January 1619] the broom star too was gone==.",
   "note": "A banner of Chiyou, named after a war god of legend, was a comet with a curved tail. The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next.",
   "gap": 152,
-  "at": "Seoul"
+  "at": "Seoul",
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1621,
@@ -4607,7 +4632,8 @@
   "lang": "zh",
   "text": "十三年正月庚寅，==彗見，移時相搏==。",
   "en": "In the 13th year [of Gwanghaegun], 1st month, day gengyin [8 February 1621], ==a broom star was seen. It fought for a while==.",
-  "gap": 149
+  "gap": 149,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1621,
@@ -4634,7 +4660,8 @@
   "lang": "zh",
   "text": "十二年十二月癸酉晦，==彗見，如進退相搏之狀==。",
   "en": "In the 12th year [of Gwanghaegun], 12th month, day guiyou, the last of the month [22 January 1621], ==a broom star was seen, as if it moved forward and back in a fight==.",
-  "gap": 149
+  "gap": 149,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1627,
@@ -4661,7 +4688,8 @@
   "lang": "zh",
   "text": "仁祖五年夏，==星孛于太陰==。",
   "en": "In the 5th year of King Injo, in summer [1627], ==a star became bushy at the moon==.",
-  "gap": 143
+  "gap": 143,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1629,
@@ -4688,7 +4716,8 @@
   "lang": "zh",
   "text": "七年九月庚戌，==彗見==。",
   "en": "In the 7th year [of King Injo], 9th month, day gengxu [13 November 1629], ==a broom star was seen==.",
-  "gap": 141
+  "gap": 141,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1638,
@@ -4721,7 +4750,8 @@
   "lang": "zh",
   "text": "十六年五月，==彗見巽方，光芒甚赤，經月乃滅==。",
   "en": "In the 16th year [of King Injo], 5th month [June-July 1638], ==a broom star was seen in the southeast. Its rays were very red. It went out only after a month==.",
-  "gap": 132
+  "gap": 132,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1652,
@@ -4756,7 +4786,8 @@
   "en": "In the 3rd year of King Hyojong, 11th month, day dinghai [19 December 1652], ==a white star came out below Tiance [in Lepus], larger than Mercury. It moved slowly northwest past Shenqi [in Orion], Tianjie and Tianjie [two groups in Taurus], Mao [the Pleiades] and Wei [in Aries], and reached Daling [in Perseus]==. In the 12th month, on day wushen [9 January 1653], it went out.",
   "note": "The book lists it among the guest stars.",
   "gap": 118,
-  "at": "Seoul"
+  "at": "Seoul",
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1653,
@@ -4789,7 +4820,8 @@
   "lang": "zh",
   "text": "孝宗四年癸巳七月壬戌，==彗見紫微西垣外，軆小於北河，漸移入轂下，尾指西南，長七八尺，色蒼白，至八月二十五日不見==。",
   "en": "In the 4th year of King Hyojong [1653], 7th month, day renxu, ==a broom star was seen outside the west wall of Ziwei [the region around the pole]. Its body was smaller than Beihe [Castor and Pollux]. It moved slowly to below Gu. Its tail pointed southwest, 7 or 8 chi long and bluish white. By the 25th day of the 8th month it was no longer seen==.",
-  "gap": 117
+  "gap": 117,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1656,
@@ -4822,7 +4854,8 @@
   "lang": "zh",
   "text": "七年丙申六月庚申（補：丙申六月無庚申，干支恐誤），==彗見于井，狀如五車大星，尾長二三尺，色蒼白，至七月二十九日乃滅==。",
   "en": "In the 7th year [of King Hyojong], 6th month, day gengshen [2 September 1656; small note: the 6th month of that year had no day gengshen, so the day is probably wrong], ==a broom star was seen at Jing [in Gemini]. It was like the large star of Wuche [Capella]. Its tail was 2 or 3 chi long and bluish white. It went out only on the 29th day of the 7th month== [17 September].",
-  "gap": 114
+  "gap": 114,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1661,
@@ -4849,7 +4882,8 @@
   "lang": "zh",
   "text": "顯宗二年辛丑十月戊辰，==客星見于女宿，大如鎭星，十一月丁亥乃滅==。",
   "en": "In the 2nd year of King Hyeonjong, 10th month, day wuchen [13 December 1661], ==a guest star was seen in the lunar lodge Nü [in Aquarius], as large as Saturn. It went out only on day dinghai of the 11th month== [1 January 1662].",
-  "gap": 109
+  "gap": 109,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1661,
@@ -4876,7 +4910,8 @@
   "lang": "zh",
   "text": "顯宗二年辛丑正月丙辰，==彗見于牛，尾長二尺許，色白==。",
   "en": "In the 2nd year of King Hyeonjong, 1st month, day bingchen [4 February 1661], ==a broom star was seen at Niu [in Capricornus]. Its tail was about 2 chi long and white==.",
-  "gap": 109
+  "gap": 109,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1664,
@@ -4922,7 +4957,8 @@
   "text": "星變測候單子。今十一月初十日丁酉夜二更四點，==彗星始出於巽方濁氣中==，而月光且盛，不能測候。及其三更月落之後，詳細測候，則==在星宿初度，外厨星東，去極一百十七度，形色尾跡與昨無異==。",
   "en": "Report sheet on a changing star. This 11th month, 10th day, dingyou [26 December 1664], at night, at the fourth point of the second watch, ==the broom star first came out in the haze in the southeast==, but the light of the moon was strong and it could not be observed. After the moon had set in the third watch we observed it in detail. ==It was in the first degree of the lunar lodge Xing [in Hydra], east of the stars of Waichu, 117 degrees from the pole. Its form, its color and the trace of its tail did not differ from yesterday==.",
   "note": "The drawing shows the comet as a ring with its long tail, among stars joined by lines. Below stand the titles and family names of the five officials who signed: Jeong, Yun, Bak, Bak and Kim. The observatory followed this comet for about 80 days.",
-  "gap": 0
+  "gap": 0,
+  "cite": "Seongbyeon cheukhu danja, 1664"
  },
  {
   "year": 1664,
@@ -4950,7 +4986,8 @@
   "text": "五年甲辰十月丁卯，==彗見于軫，似有尾跡，歷九宿，抵婁，至翌年正月乃滅==。",
   "en": "In the 5th year [of King Hyeonjong], 10th month, day dingmao [26 November 1664], ==a broom star was seen at Zhen [in Corvus], as if with the trace of a tail. It passed through nine lunar lodges and reached Lou [in Aries]. It went out only in the 1st month of the next year==.",
   "gap": 106,
-  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next."
+  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next.",
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1666,
@@ -4984,7 +5021,8 @@
   "text": "七年冬，==彗見==。",
   "en": "In the 7th year [of King Hyeonjong], in winter [between October 1666 and January 1667], ==a broom star was seen==.",
   "note": "The last character is at the head of the next line.",
-  "gap": 104
+  "gap": 104,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1668,
@@ -5030,7 +5068,8 @@
   "text": "顯宗九年戊申正月乙丑初昏，==白氣一道起自西方，直指天中，狀如彗星之尾，長數丈，廣尺餘，隨天西沒==。翌日丁卯亦如之。己巳漸移，==北貫九州，指天苑。二月壬申，長可六七丈，犯昴，指參、井==。其後爲月光所射，漸微不見。",
   "en": "In the 9th year of King Hyeonjong, 1st month, day yichou [8 March 1668], at nightfall, ==a streak of white vapor rose from the west and pointed straight at the middle of the sky. It was like the tail of a broom star, several zhang long and over 1 chi wide, and set in the west with the sky==. The day after, dingmao, it was the same. On day jisi [12 March] it moved slowly. ==In the north it ran through Jiuzhou and pointed to Tianyuan [both in Eridanus]. In the 2nd month, on day renshen [15 March], it was 6 or 7 zhang long, trespassed against Mao [the Pleiades] and pointed to Shen and Jing [in Orion and Gemini]==. Later the light of the moon shone on it, and it grew faint and was no longer seen.",
   "gap": 102,
-  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next."
+  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next.",
+  "cite": "Jeungbo munheon bigo 8"
  },
  {
   "year": 1677,
@@ -5057,7 +5096,8 @@
   "lang": "zh",
   "text": "肅宗三年三月，==彗見==。",
   "en": "In the 3rd year of King Sukjong, 3rd month [April 1677], ==a broom star was seen==.",
-  "gap": 93
+  "gap": 93,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1680,
@@ -5103,7 +5143,8 @@
   "text": "六年庚申十月丙戌，==彗見于太微西垣外，尾長三四尺，歷角、亢，在氐不見==。十一月丙辰初昏，==白氣在西，長三四丈，微見星軆，而在濛氣中，不得測候==。",
   "en": "In the 6th year [of King Sukjong], 10th month, day bingxu [21 November 1680], ==a broom star was seen outside the west wall of Taiwei [in Leo]. Its tail was 3 or 4 chi long. It passed Jiao and Kang [in Virgo], and at Di [in Libra] it was no longer seen==. In the 11th month, day bingchen [21 December], at nightfall, ==there was a white vapor in the west, 3 or 4 zhang long. The body of the star could be seen faintly, but it was in the haze and could not be measured==.",
   "note": "The comet passed the sun between the two sightings.",
-  "gap": 90
+  "gap": 90,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1682,
@@ -5136,7 +5177,8 @@
   "lang": "zh",
   "text": "八年壬戌七月丁卯，==彗見三台，尾長三四尺，大如織女大星，色白，歷右角，抵攝提，至九月乃滅==。",
   "en": "In the 8th year [of King Sukjong], 7th month, day dingmao [24 August 1682], ==a broom star was seen at Santai [in Ursa Major]. Its tail was 3 or 4 chi long. It was as large as the large star of Zhinü [Vega], and white. It passed the right star of Jiao [in Virgo] and reached Sheti [in Bootes]. It went out only in the 9th month==.",
-  "gap": 88
+  "gap": 88,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1686,
@@ -5164,7 +5206,8 @@
   "text": "十二年丙寅七月己酉，==彗見于張==。補至八月辛酉乃滅。",
   "en": "In the 12th year [of King Sukjong], 7th month, day jiyou [14 September 1686], ==a broom star was seen at Zhang [in Hydra]==. Supplement: it went out only on day xinyou of the 8th month [26 September].",
   "gap": 84,
-  "at": "Seoul"
+  "at": "Seoul",
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1695,
@@ -5203,7 +5246,8 @@
   "lang": "zh",
   "text": "二十一年乙亥九月丙戌，==白氣一條起自東方，貫軫右轄，指翼，漸移南，抵張，長二丈許，廣五六寸，狀似彗，而根底則爲曙色所射，不得看候==，至十月甲午乃滅。",
   "en": "In the 21st year [of King Sukjong], 9th month, day bingxu [3 November 1695], ==a line of white vapor rose in the east. It ran through Zhen and Youxia [in Corvus] and pointed to Yi [in Crater]. It moved slowly south and reached Zhang [in Hydra]. It was about 2 zhang long [20 chi] and 5 or 6 cun wide. It was like a broom star, but its root was in the light of dawn and could not be observed==. It went out only in the 10th month, on day jiawu [11 November].",
-  "gap": 75
+  "gap": 75,
+  "cite": "Jeungbo munheon bigo 8"
  },
  {
   "year": 1701,
@@ -5236,7 +5280,8 @@
   "lang": "zh",
   "text": "二十七年辛巳二月丁丑，==彗見危、室，尾長二丈餘，狀如五車大星，色白，移見于奎，至三月初四日不見==。",
   "en": "In the 27th year [of King Sukjong], 2nd month, day dingchou [28 March 1701], ==a broom star was seen at Wei and Shi [in Pegasus and Aquarius]. Its tail was over 2 zhang long [20 chi]. It was like the large star of Wuche [Capella], and white. It moved to Kui [in Andromeda and Pisces]. By the 4th day of the 3rd month [11 April] it was no longer seen==.",
-  "gap": 69
+  "gap": 69,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1701,
@@ -5269,7 +5314,8 @@
   "lang": "zh",
   "text": "九月辛亥，==見太微端門外，過翼，抵張，尾長二三尺，至十月己巳不見==。",
   "en": "[In the 27th year of King Sukjong,] 9th month, day xinhai [28 October 1701], ==it was seen outside the Duanmen gate of Taiwei [in Virgo]. It passed Yi [in Crater] and reached Zhang [in Hydra]. Its tail was 2 or 3 chi long. By day jisi of the 10th month [15 November] it was no longer seen==.",
-  "gap": 69
+  "gap": 69,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1702,
@@ -5308,7 +5354,8 @@
   "lang": "zh",
   "text": "二十八年壬午三月丁未，==客星見于女，大如河鼓中星，色蒼白，移入天市東垣內。四月壬子，抵西垣，乙卯，漸微不見==。",
   "en": "In the 28th year [of King Sukjong], 3rd month, day dingwei [22 April 1702], ==a guest star was seen at Nü [in Aquarius]. It was as large as the middle star of Hegu [Altair], and bluish white. It moved within the east wall of Tianshi [in Ophiuchus and Serpens]. In the 4th month, on day renzi [27 April], it reached the west wall. On day yimao [30 April] it grew faint and was no longer seen==.",
-  "gap": 68
+  "gap": 68,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1702,
@@ -5342,7 +5389,8 @@
   "text": "二十八年壬午二月甲寅初昏，==白氣一道起自西方，直指天中，狀如彗星之尾，長四五丈，隨天而沒==，至壬戌乃滅。",
   "en": "In the 28th year [of King Sukjong], 2nd month, day jiayin [28 February 1702], at nightfall, ==a streak of white vapor rose from the west and pointed straight at the middle of the sky. It was like the tail of a broom star, 4 or 5 zhang long, and set with the sky==. It went out only on day renxu [8 March].",
   "gap": 68,
-  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next."
+  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next.",
+  "cite": "Jeungbo munheon bigo 8"
  },
  {
   "year": 1707,
@@ -5376,7 +5424,8 @@
   "text": "三十三年丁亥十一月己未，==有星見于敗瓜上，軆小，色淡白==，辛酉亦如之。其後雲陰不見。",
   "en": "In the 33rd year [of King Sukjong], 11th month, day jiwei [4 December 1707], ==a star was seen above Baigua [in Delphinus]. Its body was small and its color a pale white==. On day xinyou [6 December] it was the same. After that it was not seen because of clouds.",
   "note": "The book lists it among the guest stars.",
-  "gap": 63
+  "gap": 63,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1723,
@@ -5409,7 +5458,8 @@
   "lang": "zh",
   "text": "景宗三年癸卯九月丁酉，==彗見于女，似有尾跡，移見于牛，至十月十七日不見==。",
   "en": "In the 3rd year of King Gyeongjong, 9th month, day dingyou [19 October 1723], ==a broom star was seen at Nü [in Aquarius], as if with the trace of a tail. It moved to Niu [in Capricornus]. By the 17th day of the 10th month [14 November] it was no longer seen==.",
-  "gap": 47
+  "gap": 47,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1737,
@@ -5442,7 +5492,8 @@
   "lang": "zh",
   "text": "英祖十三年丁巳正月癸卯，==彗見于危，尾長三尺許，色白，軆大於奎大星，歷室、壁、奎，抵天倉西，至二月壬戌漸微不見==。",
   "en": "In the 13th year of King Yeongjo, 1st month, day guimao [13 February 1737], ==a broom star was seen at Wei [in Aquarius and Pegasus]. Its tail was about 3 chi long and white. Its body was larger than the large star of Kui [Mirach]. It passed Shi, Bi and Kui [in Pegasus and Andromeda] and reached the west of Tiancang [in Cetus]. By day renxu of the 2nd month [4 March] it had grown faint and was no longer seen==.",
-  "gap": 33
+  "gap": 33,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1742,
@@ -5475,7 +5526,8 @@
   "lang": "zh",
   "text": "十八年壬戌正月庚寅，==彗見于斗，尾長二三尺許，色白，軆大如河鼓中星，歷牛、女，抵紫微，入垣內，至二月壬子乃滅==。",
   "en": "In the 18th year [of King Yeongjo], 1st month, day gengyin [6 March 1742], ==a broom star was seen at Dou [in Sagittarius]. Its tail was about 2 or 3 chi long and white. Its body was as large as the middle star of Hegu [Altair]. It passed Niu and Nü [in Capricornus and Aquarius], reached Ziwei [the region around the pole] and went inside its wall. It went out only on day renzi of the 2nd month== [28 March].",
-  "gap": 28
+  "gap": 28,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1743,
@@ -5508,7 +5560,8 @@
   "lang": "zh",
   "text": "英祖十九年癸亥正月甲戌，==客星見于軫，軆大如軒轅右角，色白，移見于翼，至壬午不見==。",
   "en": "In the 19th year of King Yeongjo, 1st month, day jiaxu [13 February 1743], ==a guest star was seen at Zhen [in Corvus]. Its body was as large as the right horn of Xuanyuan [in Leo], and white. It moved to Yi [in Crater]. By day renwu [21 February] it was no longer seen==.",
-  "gap": 27
+  "gap": 27,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1744,
@@ -5547,7 +5600,8 @@
   "lang": "zh",
   "text": "十九年癸亥十一月辛丑，==彗見于壁，移室，抵危，尾長二丈許，色淡赤，軆大於太白。至翌年正月辛卯昧爽，反見于東，爲曙色所射，不得看候，庚子乃滅==。",
   "en": "In the 19th year [of King Yeongjo], 11th month, day xinchou [6 January 1744], ==a broom star was seen at Bi [in Pegasus]. It moved to Shi and reached Wei [in Aquarius and Pegasus]. Its tail was about 2 zhang long [20 chi] and pale red. Its body was larger than Venus. In the 1st month of the next year, on day xinmao [25 February], before sunrise, it was seen again, now in the east, but it was in the light of dawn and could not be observed. On day gengzi [5 March] it went out==.",
-  "gap": 26
+  "gap": 26,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1744,
@@ -5613,7 +5667,8 @@
   "lang": "zh",
   "text": "二十四年戊辰四月己未，==彗見于室，大如王良，尾長尺許，色淡赤，過壁在奎==。",
   "en": "In the 24th year [of King Yeongjo], 4th month, day jiwei [2 May 1748], ==a broom star was seen at Shi [in Pegasus]. It was as large as Wangliang [in Cassiopeia]. Its tail was about 1 chi long and pale red. It passed Bi and was at Kui== [in Andromeda and Pisces].",
-  "gap": 22
+  "gap": 22,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1759,
@@ -5659,7 +5714,8 @@
   "text": "三十五年己卯三月乙酉，==彗見于危，大如河鼓中星，尾長二尺許，色蒼白，過虛，抵女，至于戊申乃滅==。補四月癸丑，==見于翼，大如金星，尾長二尺許，至戊寅乃滅==。",
   "en": "In the 35th year [of King Yeongjo], 3rd month, day yiyou [1 April 1759], ==a broom star was seen at Wei [in Aquarius and Pegasus]. It was as large as the middle star of Hegu [Altair]. Its tail was about 2 chi long and bluish white. It passed Xu and reached Nü [in Aquarius]. It went out only on day wushen== [24 April]. Supplement: in the 4th month, on day guichou [29 April], ==it was seen at Yi [in Crater]. It was as large as Venus, with a tail about 2 chi long. It went out only on day wuyin== [24 May].",
   "note": "Halley's comet moved from the morning sky to the evening sky at the end of April, so the two entries describe one comet. The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next.",
-  "gap": 11
+  "gap": 11,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1760,
@@ -5686,7 +5742,8 @@
   "lang": "zh",
   "text": "三十六年正月己酉，==客星見于軒轅第十星上==。",
   "en": "In the 36th year [of King Yeongjo], 1st month, day jiyou [19 February 1760], ==a guest star was seen above the tenth star of Xuanyuan== [in Leo and Lynx].",
-  "gap": 10
+  "gap": 10,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1760,
@@ -5719,7 +5776,8 @@
   "lang": "zh",
   "text": "三十五年己卯十一月丁卯，==客星見于東井，大如太白，色黃白，歷參，抵胃，十二月庚辰漸微不見==。",
   "en": "In the 35th year [of King Yeongjo], 11th month, day dingmao [8 January 1760], ==a guest star was seen at Dongjing [in Gemini]. It was as large as Venus and yellowish white. It passed Shen [in Orion] and reached Wei [in Aries]. In the 12th month, on day gengchen [21 January], it grew faint and was no longer seen==.",
-  "gap": 10
+  "gap": 10,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1769,
@@ -5759,7 +5817,8 @@
   "text": "四十五年己丑七月己酉，==彗見于畢，大如畢大星，尾長三四尺，色白，歷參、井、鬼、柳，尾跡稍長。八月丙寅，星軆漸微。九月丁未初昏，反見于西方房宿上，尾長尺許==。十月甲寅移在心宿，丁巳乃滅。",
   "en": "In the 45th year [of King Yeongjo], 7th month, day jiyou [30 August 1769], ==a broom star was seen at Bi [in Taurus]. It was as large as the large star of Bi [Aldebaran]. Its tail was 3 or 4 chi long and white. It passed Shen, Jing, Gui and Liu [from Orion to Hydra], and the tail grew a little longer. In the 8th month, on day bingyin [16 September], the body of the star grew faint. In the 9th month, day dingwei [27 October], at nightfall, it was seen again, now in the west, above the lunar lodge Fang [in Scorpius], with a tail about 1 chi long==. In the 10th month, on day jiayin [3 November], it moved to the lunar lodge Xin [Antares], and on day dingsi [6 November] it went out.",
   "note": "The comet passed the sun between the two sightings.",
-  "gap": 1
+  "gap": 1,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1770,
@@ -5792,7 +5851,8 @@
   "lang": "zh",
   "text": "四十六年閏五月壬子，==客星見于天市東垣==，癸丑、乙卯亦如之。",
   "en": "In the 46th year [of King Yeongjo], extra 5th month, day renzi [29 June 1770], ==a guest star was seen at the east wall of Tianshi [in Ophiuchus and Serpens]==. On days guichou [30 June] and yimao [2 July] it was the same.",
-  "gap": 138
+  "gap": 138,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1784,
@@ -5819,7 +5879,8 @@
   "lang": "zh",
   "text": "正祖八年正月己丑，==彗見于羽林星==。",
   "en": "In the 8th year of King Jeongjo, 1st month, day jichou [24 January 1784], ==a broom star was seen at the stars of Yulin== [in Aquarius].",
-  "gap": 124
+  "gap": 124,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1807,
@@ -5846,7 +5907,8 @@
   "lang": "zh",
   "text": "純祖七年九月壬寅，==彗見，色蒼白，尾長尺許，三月乃滅==。",
   "en": "In the 7th year of King Sunjo, 9th month, day renyin [4 October 1807], ==a broom star was seen, bluish white, with a tail about 1 chi long. It went out only after three months==.",
-  "gap": 101
+  "gap": 101,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1819,
@@ -5907,7 +5969,8 @@
   "lang": "zh",
   "text": "二十三年十二月一日，==彗見斛、斗兩星之傍，尾長尺許，色蒼白==。",
   "en": "In the 23rd year [of King Sunjo], 12th month, first day [1 January 1824], ==a broom star was seen beside the two groups Hu and Dou [in Hercules and Ophiuchus]. Its tail was about 1 chi long and bluish white==.",
-  "gap": 84
+  "gap": 84,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1831,
@@ -5934,7 +5997,8 @@
   "lang": "zh",
   "text": "三十年十一月癸未，==彗見，尾長尺許，色蒼白==。",
   "en": "In the 30th year [of King Sunjo], 11th month, day guiwei [12 January 1831], ==a broom star was seen. Its tail was about 1 chi long and bluish white==.",
-  "gap": 77
+  "gap": 77,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1854,
@@ -5961,7 +6025,8 @@
   "lang": "zh",
   "text": "五年三月，==彗見==。",
   "en": "In the 5th year [of King Cheoljong], 3rd month [March-April 1854], ==a broom star was seen==.",
-  "gap": 54
+  "gap": 54,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1858,
@@ -5995,7 +6060,8 @@
   "text": "九年八月辛亥，==彗見，尾長尺許，色蒼白==。",
   "en": "In the 9th year [of King Cheoljong], 8th month, day xinhai [15 September 1858], ==a broom star was seen. Its tail was about 1 chi long and bluish white==.",
   "gap": 50,
-  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next."
+  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next.",
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1860,
@@ -6022,7 +6088,8 @@
   "lang": "zh",
   "text": "十一年五月，==彗見==。",
   "en": "In the 11th year [of King Cheoljong], 5th month [June-July 1860], ==a broom star was seen==.",
-  "gap": 48
+  "gap": 48,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1861,
@@ -6049,7 +6116,8 @@
   "lang": "zh",
   "text": "十二年五月壬子，==彗見，尾長丈許==。",
   "en": "In the 12th year [of King Cheoljong], 5th month, day renzi [2 July 1861], ==a broom star was seen. Its tail was about 1 zhang long== [10 chi].",
-  "gap": 47
+  "gap": 47,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1862,
@@ -6077,7 +6145,8 @@
   "text": "十三年七月乙巳，==彗見，尾長尺許，色蒼白==。",
   "en": "In the 13th year [of King Cheoljong], 7th month, day yisi [19 August 1862], ==a broom star was seen. Its tail was about 1 chi long and bluish white==.",
   "gap": 46,
-  "at": "Korea"
+  "at": "Korea",
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1874,
@@ -6104,7 +6173,8 @@
   "lang": "zh",
   "text": "今上十一年五月，==彗見==。",
   "en": "In the 11th year of the present ruler [Gojong], 5th month [June-July 1874], ==a broom star was seen==.",
-  "gap": 34
+  "gap": 34,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1881,
@@ -6131,7 +6201,8 @@
   "lang": "zh",
   "text": "十八年六月辛卯，==彗見于西北==。",
   "en": "In the 18th year [of Gojong], 6th month, day xinmao [26 June 1881], ==a broom star was seen in the northwest==.",
-  "gap": 27
+  "gap": 27,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1882,
@@ -6158,7 +6229,8 @@
   "lang": "zh",
   "text": "十九年八月，==彗星見==。",
   "en": "In the 19th year [of Gojong], 8th month [September-October 1882], ==a broom star was seen==.",
-  "gap": 26
+  "gap": 26,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": 1884,
@@ -6185,7 +6257,8 @@
   "lang": "zh",
   "text": "二十年十二月丁卯，==彗見于室宿，尾長尺許，色蒼白==。",
   "en": "In the 20th year [of Gojong], 12th month, day dingmao [18 January 1884], ==a broom star was seen in the lunar lodge Shi [in Pegasus]. Its tail was about 1 chi long and bluish white==.",
-  "gap": 24
+  "gap": 24,
+  "cite": "Jeungbo munheon bigo 6"
  },
  {
   "year": -49,
@@ -6243,7 +6316,8 @@
   "en": "In the 54th year [of King Hyeokgeose of Silla], spring, 2nd month, day jiyou, ==a star was bushy at Hegu== [Altair and its neighbors].",
   "url": "https://dl.ndl.go.jp/pid/1920811/1/10",
   "at": "Korea",
-  "note": "The 2nd month of 4 BCE had no day jiyou. The Hanshu reports the same star on a day jiyou of the 3rd month, which was 24 April. Stephenson therefore judges that this entry was copied from China, with the month one too early."
+  "note": "The 2nd month of 4 BCE had no day jiyou. The Hanshu reports the same star on a day jiyou of the 3rd month, which was 24 April. Stephenson therefore judges that this entry was copied from China, with the month one too early.",
+  "cite": "Samguk sagi 1"
  },
  {
   "year": 158,
@@ -6300,7 +6374,8 @@
   "en": "In winter ==a bushy broom star was seen in the west. Its pointed rays pointed to the east==. The people congratulated him and said: …",
   "url": "https://dl.ndl.go.jp/pid/1920811/1/223",
   "at": "Korea",
-  "note": "The entry is from the life of the general Kim Yang, who was then at war for the throne of Silla. The next column gives the words of the people: the star sweeps away the old and spreads the new, a good sign for avenging a wrong and wiping out a shame. The entry gives no day."
+  "note": "The entry is from the life of the general Kim Yang, who was then at war for the throne of Silla. The next column gives the words of the people: the star sweeps away the old and spreads the new, a good sign for avenging a wrong and wiping out a shame. The entry gives no day.",
+  "cite": "Samguk sagi 44"
  },
  {
   "year": 1123,
@@ -6450,7 +6525,8 @@
   "en": "[On day gengwu, 2 September 1576,] ==a broom star came out==.",
   "url": "https://kyudb.snu.ac.kr/pf01/rendererImg.do?item_cd=JWS&book_cd=GK12732_00&vol_no=0009&page_no=014b",
   "at": "Korea",
-  "note": "The entry says no more about the star. A reader pasted a slip above it with the words 星變, “change in the stars”."
+  "note": "The entry says no more about the star. A reader pasted a slip above it with the words 星變, “change in the stars”.",
+  "cite": "Seonjo sillok 9/8"
  },
  {
   "year": 1618,
@@ -6567,7 +6643,8 @@
   "en": "==In the fifth watch [before dawn] the broom star had moved to the 6th degree of the lunar lodge Shi [in Pegasus], 65 degrees from the pole. The trace of its tail was more than one zhang long and pointed below the stars of Tianjin [in Cygnus]. Its form did not differ from before, and its color was white==.",
   "url": "https://kyudb.snu.ac.kr/pf01/rendererImg.do?item_cd=SJW&book_cd=GK12788_00&vol_no=0187&page_no=096a",
   "at": "Korea",
-  "note": "The entry is dated to the 24th day of the 2nd month, 9 April 1665. The diary reports the comet from 5 to 14 April. By our calculation it stood about 67 degrees from the pole on this morning."
+  "note": "The entry is dated to the 24th day of the 2nd month, 9 April 1665. The diary reports the comet from 5 to 14 April. By our calculation it stood about 67 degrees from the pole on this morning.",
+  "cite": "Seungjeongwon ilgi, 9 April 1665"
  },
  {
   "year": 1689,
@@ -6678,7 +6755,8 @@
   "en": "==A broom star was seen. At nightfall it was seen in the west-northwest, with a tail about three chi long. In the third watch [about midnight] it set in the north, and in the fifth watch [before dawn] it was seen again in the north-northeast==.",
   "url": "https://kyudb.snu.ac.kr/ImageServlet.do?imgFileNm=KYIL003_0295_0033.jpg&path=/data01/stream/ILS/IMG/GK12813_00/GK12813_00_0295/KYIL003_0295_0033.jpg",
   "at": "Korea",
-  "note": "The entry is dated to the 19th day of the 8th month, 6 October 1811. The two columns to the right report rain, measured with the rain gauge."
+  "note": "The entry is dated to the 19th day of the 8th month, 6 October 1811. The two columns to the right report rain, measured with the rain gauge.",
+  "cite": "Ilseongnok, 1811"
  },
  {
   "year": 1821,
@@ -6713,7 +6791,8 @@
   "en": "==A broom star was seen. At dusk it was seen within the degrees of the lunar lodge Shi [in Pegasus], with a tail about one chi long. In the first watch [the early evening] it set in the west==.",
   "url": "https://kyudb.snu.ac.kr/ImageServlet.do?imgFileNm=KYIL003_0442_0097.jpg&path=/data01/stream/ILS/IMG/GK12813_00/GK12813_00_0442/KYIL003_0442_0097.jpg",
   "at": "Korea",
-  "note": "The entry is dated to the 22nd day of the 1st month, 24 February 1821."
+  "note": "The entry is dated to the 22nd day of the 1st month, 24 February 1821.",
+  "cite": "Ilseongnok, 1821"
  },
  {
   "year": 1825,
@@ -6748,7 +6827,8 @@
   "en": "==A broom star was seen. In the fourth watch [after midnight] it was seen within the degrees of the lunar lodge Bi [in Taurus]. Its color was white, and it stood 87 degrees from the pole==.",
   "url": "https://kyudb.snu.ac.kr/ImageServlet.do?imgFileNm=KYIL003_0511_0019.jpg&path=/data01/stream/ILS/IMG/GK12813_00/GK12813_00_0511/KYIL003_0511_0019.jpg",
   "at": "Korea",
-  "note": "The entry is dated to the 8th day of the 8th month, 19 September 1825."
+  "note": "The entry is dated to the 8th day of the 8th month, 19 September 1825.",
+  "cite": "Ilseongnok, 1825"
  },
  {
   "year": 1835,
@@ -6789,7 +6869,8 @@
   "en": "==A broom star was seen. At nightfall it was seen beside the stars of Tianqiang [in Boötes], in the Purple Forbidden Enclosure [the sky around the pole]. Its color was white, its tail was two chi long, and it stood 32 degrees from the pole. In the fourth watch [after midnight] it set in the west==.",
   "url": "https://kyudb.snu.ac.kr/ImageServlet.do?imgFileNm=KYIL004_0019_0015.jpg&path=/data01/stream/ILS/IMG/GK12814_00/GK12814_00_0019/KYIL004_0019_0015.jpg",
   "at": "Korea",
-  "note": "The entry is dated to the 22nd day of the 8th month, 13 October 1835."
+  "note": "The entry is dated to the 22nd day of the 8th month, 13 October 1835.",
+  "cite": "Ilseongnok, 1835"
  },
  {
   "year": 1843,
@@ -6877,7 +6958,8 @@
   "en": "==A broom star was seen. At nightfall it was seen within the degrees of the lunar lodge Yi [in Crater], with a tail about one chi long. Its color was blue-white, and it stood 67 degrees from the pole. In the first watch [the early evening] it set in the west==.",
   "url": "https://kyudb.snu.ac.kr/ImageServlet.do?imgFileNm=KYIL005_0065_0089.jpg&path=/data01/stream/ILS/IMG/GK12815_00/GK12815_00_0065/KYIL005_0065_0089.jpg",
   "at": "Korea",
-  "note": "The entry is dated to the 19th day of the 7th month, 23 August 1853. The lunar lodge gives only the position from west to east. The distance from the pole places the comet in Leo, north of Crater, and by our calculation it was about 64 degrees from the pole that evening."
+  "note": "The entry is dated to the 19th day of the 7th month, 23 August 1853. The lunar lodge gives only the position from west to east. The distance from the pole places the comet in Leo, north of Crater, and by our calculation it was about 64 degrees from the pole that evening.",
+  "cite": "Ilseongnok, 1853"
  },
  {
   "year": 1862,
@@ -6953,6 +7035,7 @@
   "en": "==A broom star was seen. At daybreak it was seen beside the third star of Right Sheti [in Boötes]. Its tail was four or five cun long and its color was blue-white==.",
   "url": "https://kyudb.snu.ac.kr/ImageServlet.do?imgFileNm=KYIL005_0218_0053.jpg&path=/data01/stream/ILS/IMG/GK12815_00/GK12815_00_0218/KYIL005_0218_0053.jpg",
   "at": "Korea",
-  "note": "The entry is dated to the 12th day of the 10th month, 22 November 1863. By our calculation Tempel’s comet stood near these stars that morning. The columns to the right report that Venus was seen by day."
+  "note": "The entry is dated to the 12th day of the 10th month, 22 November 1863. By our calculation Tempel’s comet stood near these stars that morning. The columns to the right report that Venus was seen by day.",
+  "cite": "Ilseongnok, 1863"
  }
 ]

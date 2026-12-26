@@ -79,12 +79,12 @@
 -120,120 BCE,0,1,2,大事記 資治通鑑,bo,-119,-120,known
 -119,119 BCE,2,2,4,大事記 西漢會要,bo long,-119,-120,known
 -112,112 BCE,9,0,6,西漢會要 記纂淵海,auspicious bo candle guest peng,-112,,known
--110,110 BCE,8,14,13,大事記 玉海 西漢會要,auspicious bo guest,-110,,known
--109,109 BCE,0,0,3,文獻通考 資治通鑑,auspicious bo,-110,,known
+-110,110 BCE,11,20,16,大事記 玉海 西漢會要 記纂淵海,auspicious bo guest,-110,,known
+-109,109 BCE,0,0,8,文獻通考 西漢年紀 資治通鑑,auspicious bo,-110,,known
 -105,105 BCE,0,0,2,錦繡萬花谷,auspicious,,-104,known
 -104,104 BCE,0,0,1,西漢會要,new,,-104,known
 -102,102 BCE,0,1,3,前漢紀 資治通鑑,big bo,,,histories
--101,101 BCE,0,4,2,西漢會要,auspicious,,,histories
+-101,101 BCE,0,5,2,西漢會要,auspicious,,,histories
 -90,90 BCE,0,0,1,太平御覽,auspicious,,,outside
 -87,87 BCE,0,1,0,,bo,,,histories
 -86,86 BCE,0,0,3,唐開元占經,candle,,,histories
@@ -134,7 +134,7 @@
 54,54 CE,0,0,1,資治通鑑,bo,55,,known
 55,55 CE,7,0,2,東漢會要,big guest,55,,known
 59,59 CE,0,0,1,魏書,bo,60,,known
-60,60 CE,4,2,6,唐開元占經 太平御覽 東漢會要,bo hui,60 61,,known
+60,60 CE,4,2,4,唐開元占經 太平御覽 東漢會要,bo hui,60 61,,known
 61,61 CE,2,0,1,東漢會要,guest,60 61,,known
 64,64 CE,2,0,0,,guest,64 65,64,known
 65,65 CE,4,0,1,東漢會要,guest long,64 65 66,64,known
@@ -162,7 +162,7 @@
 122,122 CE,0,0,1,後漢紀,new,,,outside
 124,124 CE,3,0,1,東漢會要,guest,124 125,125,known
 125,125 CE,5,0,0,,big guest,124 125 126,125 126,known
-126,126 CE,1,2,1,册府元龜,bo guest,125 126 127,125 126,known
+126,126 CE,1,2,0,,bo guest,125 126 127,125 126,known
 127,127 CE,1,0,0,,hui,126 127,126,known
 129,129 CE,1,0,0,,guest,129,,known
 131,131 CE,10,1,1,東漢會要,guest hui,131 132,,known
@@ -182,7 +182,7 @@
 162,162 CE,1,0,0,,guest,161 162,,known
 164,164 CE,2,0,2,宋書 東漢會要,big day,164 165,,known
 165,165 CE,1,0,2,後漢書補逸 文獻通考,auspicious,164 165,,known
-167,167 CE,0,0,3,資治通鑑 通鑑紀事本末,new,,,outside
+167,167 CE,0,0,2,資治通鑑,new,,,outside
 169,169 CE,0,0,2,宋書,guest hui,,,outside
 172,172 CE,0,0,1,東漢會要,new,173,,known
 173,173 CE,2,0,0,,new,173,,known

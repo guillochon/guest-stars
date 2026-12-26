@@ -93,7 +93,8 @@
   "by_url": "https://archive.org/details/nihongi2asto/page/n178",
   "note": "Besom-star is an old name for a comet: a besom is a broom.",
   "gap": 81,
-  "url": "https://dl.ndl.go.jp/pid/991091/1/211"
+  "url": "https://dl.ndl.go.jp/pid/991091/1/211",
+  "cite": "Nihon shoki 23"
  },
  {
   "year": 676,
@@ -329,7 +330,8 @@
   "text": "是年六七月，==彗星入於北斗==。",
   "en": "In the 6th and 7th months of this year [770], ==a broom star entered the Northern Dipper==.",
   "gap": 27,
-  "url": "https://dl.ndl.go.jp/pid/991092/1/271"
+  "url": "https://dl.ndl.go.jp/pid/991092/1/271",
+  "cite": "Shoku Nihongi 30"
  },
  {
   "year": 773,
@@ -389,7 +391,8 @@
   "text": "○辛酉，==有星孛于西南，三日而不見==。",
   "en": "Day xinyou [19 February 823]: ==there was a bushy star in the southwest. After three days it was no longer seen==.",
   "gap": 217,
-  "url": "https://dl.ndl.go.jp/pid/991095/1/228"
+  "url": "https://dl.ndl.go.jp/pid/991095/1/228",
+  "cite": "Nihon kiryaku"
  },
  {
   "year": 837,
@@ -545,7 +548,8 @@
   "en": "Day bingzi [10 February 839]: ==a broom star was seen in the west, about one zhang long==.",
   "note": "The word for the direction is dui, a sign of the Book of Changes that stands for the west.",
   "gap": 30,
-  "url": "https://dl.ndl.go.jp/pid/991093/1/134"
+  "url": "https://dl.ndl.go.jp/pid/991093/1/134",
+  "cite": "Shoku Nihon koki 8"
  },
  {
   "year": 841,
@@ -572,7 +576,8 @@
   "text": "〇壬寅，==彗星見西方==。",
   "en": "Day renyin [22 December 841]: ==a broom star was seen in the west==.",
   "gap": 28,
-  "url": "https://dl.ndl.go.jp/pid/991093/1/158"
+  "url": "https://dl.ndl.go.jp/pid/991093/1/158",
+  "cite": "Shoku Nihon koki 11"
  },
  {
   "year": 841,
@@ -599,7 +604,8 @@
   "text": "〇丁巳，==彗星猶見==。",
   "en": "Day dingsi [6 January 842]: ==the broom star was still seen==.",
   "gap": 28,
-  "url": "https://dl.ndl.go.jp/pid/991093/1/159"
+  "url": "https://dl.ndl.go.jp/pid/991093/1/159",
+  "cite": "Shoku Nihon koki 11"
  },
  {
   "year": 852,
@@ -680,7 +686,8 @@
   "text": "○十四日庚子，==慧星見東，在營室宿，長四許尺==。",
   "en": "14th day, gengzi [23 April 864]: ==a broom star was seen in the east, in the lodge Yingshi [in Pegasus], about 4 chi long==.",
   "gap": 37,
-  "url": "https://dl.ndl.go.jp/pid/991094/1/85"
+  "url": "https://dl.ndl.go.jp/pid/991094/1/85",
+  "cite": "Nihon sandai jitsuroku 8"
  },
  {
   "year": 867,
@@ -829,7 +836,8 @@
   "note": "The register dates this night to 11 May 891.",
   "gap": 149,
   "url": "https://dl.ndl.go.jp/pid/991095/1/388",
-  "at": "Kyoto"
+  "at": "Kyoto",
+  "cite": "Nihon kiryaku"
  },
  {
   "year": 894,
@@ -856,7 +864,8 @@
   "text": "寬平六年二月==彗星見==，四月新羅賊來，損人物。",
   "en": "[In 918 the oldest people of the island of Iki said:] in the 2nd month of the 6th year of Kanpyo [March-April 894] ==a broom star was seen==, and in the 4th month raiders from Silla came and did harm to people and goods.",
   "gap": 206,
-  "url": "https://dl.ndl.go.jp/pid/991096/1/354"
+  "url": "https://dl.ndl.go.jp/pid/991096/1/354",
+  "cite": "Fuso ryakki 24"
  },
  {
   "year": 900,
@@ -884,7 +893,8 @@
   "en": "Item: ==a broom star was seen in the autumn of last year==.",
   "note": "It is one of the signs that he lists to show that the year 901 called for a new era.",
   "gap": 1,
-  "url": "https://dl.ndl.go.jp/pid/1879557/1/443"
+  "url": "https://dl.ndl.go.jp/pid/1879557/1/443",
+  "cite": "Miyoshi Kiyoyuki, Kakumei kanmon"
  },
  {
   "year": 905,
@@ -912,7 +922,8 @@
   "en": "25th day, guichou [31 May]: ==the broom star was seen in the northwest, and its length crossed the sky==.",
   "gap": 195,
   "url": "https://dl.ndl.go.jp/pid/991096/1/343",
-  "at": "Kyoto"
+  "at": "Kyoto",
+  "cite": "Fuso ryakki 23"
  },
  {
   "year": 905,
@@ -940,7 +951,8 @@
   "en": "15th day [21 May 905]: the Moon was eclipsed. ==A broom star was seen in the northwest sky==.",
   "gap": 135,
   "url": "https://dl.ndl.go.jp/pid/991095/1/402",
-  "at": "Kyoto"
+  "at": "Kyoto",
+  "cite": "Nihon kiryaku"
  },
  {
   "year": 907,
@@ -967,7 +979,8 @@
   "text": "七年二月廿二日己巳戌刻，==彗星出西戌方==。",
   "en": "7th year [of Engi], 2nd month, 22nd day, jisi, hour of the dog, 7 to 9 p.m. [7 April 907]: ==a broom star came out in the west-northwest==.",
   "gap": 193,
-  "url": "https://dl.ndl.go.jp/pid/991096/1/343"
+  "url": "https://dl.ndl.go.jp/pid/991096/1/343",
+  "cite": "Fuso ryakki 23"
  },
  {
   "year": 907,
@@ -1000,7 +1013,8 @@
   "text": "○二月廿五日辛未，==彗星食太白，長三丈許==。",
   "en": "2nd month, 25th day, xinwei [9 April 907]: ==a broom star covered Taibai [Venus]. It was about three zhang long==.",
   "gap": 193,
-  "url": "https://dl.ndl.go.jp/pid/991096/1/338"
+  "url": "https://dl.ndl.go.jp/pid/991096/1/338",
+  "cite": "Fuso ryakki 23"
  },
  {
   "year": 912,
@@ -1033,7 +1047,8 @@
   "text": "○三日己卯，==戌亥角彗星見，至九日見之==。",
   "en": "3rd day, jimao [19 July 912]: ==a broom star was seen in the northwest. It was seen until the 9th day [25 July]==.",
   "gap": 128,
-  "url": "https://dl.ndl.go.jp/pid/991095/1/406"
+  "url": "https://dl.ndl.go.jp/pid/991095/1/406",
+  "cite": "Nihon kiryaku"
  },
  {
   "year": 912,
@@ -1060,7 +1075,8 @@
   "text": "六月三日己卯，始自今夜==戌亥角彗星見==，五六日同。",
   "en": "6th month, 3rd day, jimao [19 July 912]: from this night ==a broom star was seen in the northwest==, and it was the same on the 5th and 6th days.",
   "gap": 188,
-  "url": "https://dl.ndl.go.jp/pid/991096/1/344"
+  "url": "https://dl.ndl.go.jp/pid/991096/1/344",
+  "cite": "Fuso ryakki 23"
  },
  {
   "year": 918,
@@ -1093,7 +1109,8 @@
   "text": "同十八年十月一日，==彗星始見西南方，經三箇夜==。",
   "en": "18th year of the same era, 10th month, 1st day [7 November 918]: ==a broom star was first seen in the southwest, and it lasted for three nights==.",
   "gap": 188,
-  "url": "https://dl.ndl.go.jp/pid/1879557/1/458"
+  "url": "https://dl.ndl.go.jp/pid/1879557/1/458",
+  "cite": "Shodo kanmon 45"
  },
  {
   "year": 918,
@@ -1120,7 +1137,8 @@
   "text": "==西南方彗星二三夜見==。",
   "en": "[A report from the island of Iki:] ==a broom star was seen in the southwest on two or three nights==.",
   "gap": 182,
-  "url": "https://dl.ndl.go.jp/pid/991096/1/354"
+  "url": "https://dl.ndl.go.jp/pid/991096/1/354",
+  "cite": "Fuso ryakki 24"
  },
  {
   "year": 930,
@@ -1147,7 +1165,8 @@
   "text": "〔一代要記〕醍醐天皇，延長八年五月以後七月以前，==客星入羽林==。",
   "en": "Emperor Daigo, 8th year of Encho, after the 5th and before the 7th month [June to August 930]: ==a guest star entered Yulin [in Aquarius]==.",
   "gap": 370,
-  "url": "https://dl.ndl.go.jp/pid/3450146/1/199"
+  "url": "https://dl.ndl.go.jp/pid/3450146/1/199",
+  "cite": "Ichidai yoki"
  },
  {
   "year": 941,
@@ -1180,7 +1199,8 @@
   "text": "天慶四年辛丑春三月，相當==西方有星，其光如白虹，本細末漸廣，程十里許，經二箇月==，其號曰穗垂星。",
   "en": "In spring, in the 3rd month of the 4th year of Tengyo [April 941], ==there was a star in the west whose light was like a white rainbow. It was thin at its root and grew slowly wider toward its end, for about 10 li. It lasted for two months==. It was called the star of the drooping ear of grain.",
   "gap": 159,
-  "url": "https://dl.ndl.go.jp/pid/991096/1/362"
+  "url": "https://dl.ndl.go.jp/pid/991096/1/362",
+  "cite": "Fuso ryakki 25"
  },
  {
   "year": 947,
@@ -1207,7 +1227,8 @@
   "text": "==恠星見西方，俗人號戈星，有三所==。",
   "en": "==A strange star was seen in the west. The common people called it a lance star. It was in three places==.",
   "gap": 93,
-  "url": "https://dl.ndl.go.jp/pid/991095/1/429"
+  "url": "https://dl.ndl.go.jp/pid/991095/1/429",
+  "cite": "Nihon kiryaku"
  },
  {
   "year": 948,
@@ -1234,7 +1255,8 @@
   "text": "〇十九日己巳，於院定殿上人。今夜==彗星見天==。",
   "en": "19th day, jisi [2 March 948]: the courtiers of the retired emperor's palace were chosen. This night ==a broom star was seen in the sky==.",
   "gap": 92,
-  "url": "https://dl.ndl.go.jp/pid/991095/1/434"
+  "url": "https://dl.ndl.go.jp/pid/991095/1/434",
+  "cite": "Nihon kiryaku"
  },
  {
   "year": 957,
@@ -1267,7 +1289,8 @@
   "text": "戌刻，==如白雲者長一二丈，廣二三寸見天==，世謂之桙星。",
   "en": "Hour of the dog, 7 to 9 p.m.: ==something like a white cloud, one or two zhang long and two or three cun wide, was seen in the sky==. People called it a spear star.",
   "gap": 83,
-  "url": "https://dl.ndl.go.jp/pid/991095/1/443"
+  "url": "https://dl.ndl.go.jp/pid/991095/1/443",
+  "cite": "Nihon kiryaku"
  },
  {
   "year": 961,
@@ -1300,7 +1323,8 @@
   "text": "○廿七日辛卯酉時，==坤方彗星，似野火氣==。",
   "en": "27th day, xinmao [16 March 961], hour of the cock, 5 to 7 p.m.: ==a broom star in the southwest, like the glow of a wildfire==.",
   "gap": 139,
-  "url": "https://dl.ndl.go.jp/pid/991096/1/372"
+  "url": "https://dl.ndl.go.jp/pid/991096/1/372",
+  "cite": "Fuso ryakki 26"
  },
  {
   "year": 967,
@@ -1333,7 +1357,8 @@
   "text": "康保三年十一月廿五日乙卯夜亥時，==彗星見南方==。",
   "en": "3rd year of Koho, 11th month, 25th day, yimao [8 January 967], at night in the hour of the pig, 9 to 11 p.m.: ==a broom star was seen in the south==.",
   "gap": 139,
-  "url": "https://dl.ndl.go.jp/pid/1879557/1/458"
+  "url": "https://dl.ndl.go.jp/pid/1879557/1/458",
+  "cite": "Shodo kanmon 45"
  },
  {
   "year": 972,
@@ -1366,7 +1391,8 @@
   "text": "天祿三年正月十四日乙巳曉寅剋，==白彗貫月，長四尺五寸==。",
   "en": "3rd year of Tenroku, 1st month, 14th day, yisi [1 February 972], before dawn in the hour of the tiger, 3 to 5 a.m.: ==a white broom star passed through the Moon. It was 4 chi 5 cun long==.",
   "gap": 134,
-  "url": "https://dl.ndl.go.jp/pid/1879557/1/458"
+  "url": "https://dl.ndl.go.jp/pid/1879557/1/458",
+  "cite": "Shodo kanmon 45"
  },
  {
   "year": 975,
@@ -1400,7 +1426,8 @@
   "en": "22nd day, guihai [2 August 975], before dawn: ==a broom star was seen in the northeast. Its shape was like a round fan, and it was 5 to 6 chi long. It was seen for a long time, night after night==.",
   "gap": 65,
   "url": "https://dl.ndl.go.jp/pid/991095/1/484",
-  "at": "Kyoto"
+  "at": "Kyoto",
+  "cite": "Nihon kiryaku"
  },
  {
   "year": 975,
@@ -1434,7 +1461,8 @@
   "en": "3rd year of Ten'en, 6th month, 22nd day [2 August 975]: ==a broom star was seen for five days. It was like a round fan, five or six zhang long and white==.",
   "gap": 131,
   "url": "https://dl.ndl.go.jp/pid/1879557/1/458",
-  "at": "Kyoto"
+  "at": "Kyoto",
+  "cite": "Shodo kanmon 45"
  },
  {
   "year": 975,
@@ -1463,7 +1491,8 @@
   "note": "The report goes on to list what the old books of omens say about broom stars: great floods, hunger and war.",
   "gap": 0,
   "url": "https://dl.ndl.go.jp/pid/1879557/1/454",
-  "at": "Kyoto"
+  "at": "Kyoto",
+  "cite": "Shodo kanmon 45"
  },
  {
   "year": 977,
@@ -1490,7 +1519,8 @@
   "text": "○廿四日乙卯戌刻，==艮巽兩方彗星見==。",
   "en": "24th day, yimao [16 March 977], hour of the dog, 7 to 9 p.m.: ==broom stars were seen in both the northeast and the southeast==.",
   "gap": 63,
-  "url": "https://dl.ndl.go.jp/pid/991095/1/488"
+  "url": "https://dl.ndl.go.jp/pid/991095/1/488",
+  "cite": "Nihon kiryaku"
  },
  {
   "year": 977,
@@ -1517,7 +1547,8 @@
   "text": "○廿四日乙卯戌刻，==艮巽兩方彗星見==。",
   "en": "24th day, yimao [16 March 977], hour of the dog, 7 to 9 p.m.: ==broom stars were seen in both the northeast and the southeast==.",
   "gap": 63,
-  "url": "https://dl.ndl.go.jp/pid/991095/1/488"
+  "url": "https://dl.ndl.go.jp/pid/991095/1/488",
+  "cite": "Nihon kiryaku"
  },
  {
   "year": 989,
@@ -1545,7 +1576,8 @@
   "en": "[7th month:] ==in the middle ten days of the month [14 to 23 August 989] a broom star was seen night after night in the eastern and the western sky==.",
   "gap": 51,
   "url": "https://dl.ndl.go.jp/pid/991095/1/512",
-  "at": "Kyoto"
+  "at": "Kyoto",
+  "cite": "Nihon kiryaku"
  },
  {
   "year": 989,
@@ -1579,7 +1611,8 @@
   "en": "3rd year of Eien, 7th month, 13th day [16 August 989]: ==a broom star was seen in the east for several nights, about 5 chi long==. On the 8th day of the 8th month of the same year [10 September] the name of the era was changed to Eiso, because of the broom star.",
   "gap": 117,
   "url": "https://dl.ndl.go.jp/pid/1879557/1/458",
-  "at": "Kyoto"
+  "at": "Kyoto",
+  "cite": "Shodo kanmon 45"
  },
  {
   "year": 989,
@@ -1606,7 +1639,8 @@
   "text": "○六月一日庚戌，其日==彗星見東西天==。",
   "en": "6th month, 1st day, gengxu [6 July 989]: on that day ==a broom star was seen in the eastern and the western sky==.",
   "gap": 51,
-  "url": "https://dl.ndl.go.jp/pid/991095/1/511"
+  "url": "https://dl.ndl.go.jp/pid/991095/1/511",
+  "cite": "Nihon kiryaku"
  },
  {
   "year": 998,
@@ -1639,7 +1673,8 @@
   "text": "長德四年正月廿六日丙戌寅時，==彗星見東方，長四尺許==。",
   "en": "4th year of Chotoku, 1st month, 26th day, bingxu [25 February 998], hour of the tiger, 3 to 5 a.m.: ==a broom star was seen in the east, about 4 chi long==.",
   "gap": 108,
-  "url": "https://dl.ndl.go.jp/pid/1879557/1/458"
+  "url": "https://dl.ndl.go.jp/pid/1879557/1/458",
+  "cite": "Shodo kanmon 45"
  },
  {
   "year": 1014,
@@ -1666,7 +1701,8 @@
   "text": "長和三年正月廿七日，==彗星見，長二尺許==。",
   "en": "3rd year of Chowa, 1st month, 27th day [28 February 1014]: ==a broom star was seen, about 2 chi long==.",
   "gap": 92,
-  "url": "https://dl.ndl.go.jp/pid/1879557/1/459"
+  "url": "https://dl.ndl.go.jp/pid/1879557/1/459",
+  "cite": "Shodo kanmon 45"
  },
  {
   "year": 1018,
@@ -1699,7 +1735,8 @@
   "text": "十九日庚戌，==今夜亥方有長星，彗星云々==。在司天臺勘文。廿日辛亥，==長星如去夜==。",
   "en": "19th day, gengxu [3 August 1018]: ==tonight there was a long star in the north-northwest, said to be a broom star==. It is in the report of the astronomers. 20th day, xinhai [4 August]: ==the long star was as it was last night==.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/1917920/1/104"
+  "url": "https://dl.ndl.go.jp/pid/1917920/1/104",
+  "cite": "Shoyuki, Kannin 2"
  },
  {
   "year": 1018,
@@ -1733,7 +1770,8 @@
   "en": "[23rd day, 7 August 1018:] ==since the 18th day of this month a broom star has come out in the northwest==.",
   "note": "A note in small letters adds that it was below the fourth star of the Northern Dipper and about one zhang long.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/1917934/1/44"
+  "url": "https://dl.ndl.go.jp/pid/1917934/1/44",
+  "cite": "Sakeiki, Kannin 2"
  },
  {
   "year": 1018,
@@ -1766,7 +1804,8 @@
   "text": "寬仁二年六月十九日，==彗星見，經數日，長二丈餘==。",
   "en": "2nd year of Kannin, 6th month, 19th day: ==a broom star was seen for several days. It was more than two zhang long==.",
   "gap": 88,
-  "url": "https://dl.ndl.go.jp/pid/1879557/1/459"
+  "url": "https://dl.ndl.go.jp/pid/1879557/1/459",
+  "cite": "Shodo kanmon 45"
  },
  {
   "year": 1029,
@@ -1859,7 +1898,8 @@
   "text": "八月十三日庚午，==彗星見東方==。",
   "en": "8th month, 13th day, gengwu [28 September 1034]: ==a broom star was seen in the east==.",
   "gap": 6,
-  "url": "https://dl.ndl.go.jp/pid/991095/1/594"
+  "url": "https://dl.ndl.go.jp/pid/991095/1/594",
+  "cite": "Nihon kiryaku"
  },
  {
   "year": 1034,
@@ -1887,7 +1927,8 @@
   "en": "[16th day, 1 October 1034:] The chief secretary told me: ==\"On the 13th day a broom star was seen in the east\"==, and so a secret report was sent to the emperor.",
   "note": "Some said that the star had appeared before the great storm a few days earlier, and that the astronomers had been slow to notice it.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/1917934/1/189"
+  "url": "https://dl.ndl.go.jp/pid/1917934/1/189",
+  "cite": "Sakeiki, Chogen 7"
  },
  {
   "year": 1056,
@@ -1915,7 +1956,8 @@
   "en": "==The guest vapor named above has been seen since before dawn on the 1st day of this month, gengxu [12 September 1056]==. The words of the omen books were therefore reported earlier.",
   "note": "Two experts disagreed. Nakahara no Moroto called the object a broom star. Akichika answered that it was a vapor, because it was white and he could see no star in it.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/1879557/1/454"
+  "url": "https://dl.ndl.go.jp/pid/1879557/1/454",
+  "cite": "Shodo kanmon 45"
  },
  {
   "year": 1056,
@@ -1949,7 +1991,8 @@
   "en": "4th year of Tengi, 7th month, 28th day [10 September 1056], before dawn: ==a broom star was first seen in the east. By the 7th or 8th day of the 8th month [18 or 19 September] it was about two zhang long==.",
   "gap": 50,
   "url": "https://dl.ndl.go.jp/pid/1879557/1/459",
-  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next."
+  "note": "The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next.",
+  "cite": "Shodo kanmon 45"
  },
  {
   "year": 1056,
@@ -2009,7 +2052,8 @@
   "text": "一==彗星從去月廿七日見南方，指北，長五尺，今月四日以後消沒==。",
   "en": "Item: ==a broom star has been seen in the south since the 27th day of last month [22 December 1060]. It points north and is 5 chi long. After the 4th day of this month [29 December] it faded and was gone==.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/1879557/1/454"
+  "url": "https://dl.ndl.go.jp/pid/1879557/1/454",
+  "cite": "Shodo kanmon 45"
  },
  {
   "year": 1066,
@@ -2036,7 +2080,8 @@
   "text": "治曆二年丙午三月六日曉，==彗星東方見==。",
   "en": "2nd year of Jiryaku, 3rd month, 6th day [3 April 1066], before dawn: ==a broom star was seen in the east==.",
   "gap": 34,
-  "url": "https://dl.ndl.go.jp/pid/991096/1/413"
+  "url": "https://dl.ndl.go.jp/pid/991096/1/413",
+  "cite": "Fuso ryakki 29"
  },
  {
   "year": 1066,
@@ -2069,7 +2114,8 @@
   "text": "○四月一日酉剋，==彗星西方見==。司天之所奏，災孽可愼。",
   "en": "4th month, 1st day [late April 1066], hour of the cock, 5 to 7 p.m.: ==a broom star was seen in the west==. The astronomers reported that disasters must be guarded against.",
   "gap": 34,
-  "url": "https://dl.ndl.go.jp/pid/991096/1/413"
+  "url": "https://dl.ndl.go.jp/pid/991096/1/413",
+  "cite": "Fuso ryakki 29"
  },
  {
   "year": 1066,
@@ -2096,7 +2142,8 @@
   "text": "治曆二年三月六日曉，==彗星出東方，長七尺==。",
   "en": "2nd year of Jiryaku, 3rd month, 6th day [3 April 1066], before dawn: ==a broom star came out in the east, 7 chi long==.",
   "gap": 40,
-  "url": "https://dl.ndl.go.jp/pid/1879557/1/459"
+  "url": "https://dl.ndl.go.jp/pid/1879557/1/459",
+  "cite": "Shodo kanmon 45"
  },
  {
   "year": 1075,
@@ -2197,7 +2244,8 @@
   "en": "1st day of this month, xinhai [8 October 1097], at dusk in the hour of the cock, 5 to 7 p.m.: ==a broom star came out in the west. Its rays reached the wall of Tianshi [around Hercules and Ophiuchus]. It was about one zhang long and white==. Afterward it moved east. On the 2nd, 3rd and 4th days it was seen inside the wall of Tianshi and pointed east.",
   "gap": 0,
   "url": "https://dl.ndl.go.jp/pid/1879557/1/454",
-  "at": "Kyoto"
+  "at": "Kyoto",
+  "cite": "Shodo kanmon 45"
  },
  {
   "year": 1097,
@@ -2226,7 +2274,8 @@
   "en": "[4th day, 11 October 1097:] ==For the last four or five days there has been a strange star. It is seen in the west, and its body is thin and long==.",
   "note": "The diary goes on: it was about one zhang long and quite bright. \"Is it a broom star? People find it very strange, but the astronomers do not know what star it is.\"",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/1917947/1/33"
+  "url": "https://dl.ndl.go.jp/pid/1917947/1/33",
+  "cite": "Chuyuki, Eicho 2"
  },
  {
   "year": 1097,
@@ -2260,7 +2309,8 @@
   "en": "2nd year of Eicho, 9th month, 1st day [8 October 1097]: ==a broom star was seen in the west. After the 18th day [25 October] it faded and was no longer seen==.",
   "gap": 9,
   "url": "https://dl.ndl.go.jp/pid/1879557/1/459",
-  "at": "Kyoto"
+  "at": "Kyoto",
+  "cite": "Shodo kanmon 45"
  },
  {
   "year": 1097,
@@ -2288,7 +2338,8 @@
   "text": "○==九月一日以後，彗星見西==。",
   "en": "==After the 1st day of the 9th month [8 October 1097] a broom star was seen in the west==.",
   "gap": 193,
-  "url": "https://dl.ndl.go.jp/pid/991104/1/36"
+  "url": "https://dl.ndl.go.jp/pid/991104/1/36",
+  "cite": "Hyakurensho 5"
  },
  {
   "year": 1106,
@@ -2322,7 +2373,8 @@
   "en": "Item: on the 4th day of this month, dingyou [9 February 1106], at dusk in the hour of the cock, 5 to 7 p.m., ==a broom star came out in the southwest. Its rays pointed east and touched the space between the stars of Tiancang [in Cetus] and Tianyuan [in Eridanus]. It was about 10 zhang long and white==. On the night of the 6th day its rays were already faint, about one zhang long. On the night of the 7th day it had moved well to the east and was about 3 or 4 chi long.",
   "gap": 0,
   "url": "https://dl.ndl.go.jp/pid/1879557/1/455",
-  "at": "Kyoto"
+  "at": "Kyoto",
+  "cite": "Shodo kanmon 45"
  },
  {
   "year": 1106,
@@ -2362,7 +2414,8 @@
   "text": "夜半許事了歸家，==今夕當天西方，奇星出，漸欲入西山之間，其光如白雲，引渡天，萬人見者爲太恠歟==。",
   "en": "[4th day, 9 February 1106:] About midnight the ceremony was over and I went home. ==This evening a strange star came out in the western sky. When it was about to set behind the western hills, its light was like a white cloud drawn across the sky. All the people who saw it found it very strange==.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/1917961/1/49"
+  "url": "https://dl.ndl.go.jp/pid/1917961/1/49",
+  "cite": "Chuyuki, Choji 3"
  },
  {
   "year": 1106,
@@ -2396,7 +2449,8 @@
   "en": "3rd year of Choji, 1st month, 4th day [9 February 1106], at dusk in the hour of the cock, 5 to 7 p.m.: ==a broom star was seen in the southwest, about 10 zhang long. It was seen until the 15th day [20 February], and its light grew slowly fainter==.",
   "gap": 0,
   "url": "https://dl.ndl.go.jp/pid/1879557/1/460",
-  "at": "Kyoto"
+  "at": "Kyoto",
+  "cite": "Shodo kanmon 45"
  },
  {
   "year": 1106,
@@ -2430,7 +2484,8 @@
   "text": "==奇星出天如日者，雲晴天末，星芒渡漢，見者莫不驚歎==。",
   "en": "[7th day, 12 February 1106:] ==The strange star came out in the sky as on the days before. The clouds had cleared at the edge of the sky, and the star's rays crossed the Milky Way. No one who saw it was not amazed==.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/1917961/1/50"
+  "url": "https://dl.ndl.go.jp/pid/1917961/1/50",
+  "cite": "Chuyuki, Choji 3"
  },
  {
   "year": 1110,
@@ -2457,7 +2512,8 @@
   "text": "〇十三日，==彗星見東方，長五尺==。",
   "en": "[5th month,] 13th day [about 1 June 1110]: ==a broom star was seen in the east, 5 chi long==.",
   "gap": 180,
-  "url": "https://dl.ndl.go.jp/pid/991104/1/39"
+  "url": "https://dl.ndl.go.jp/pid/991104/1/39",
+  "cite": "Hyakurensho 5"
  },
  {
   "year": 1118,
@@ -2485,7 +2541,8 @@
   "en": "6th year of Eikyu, 4th month, 1st day [23 April 1118]: Muneaki reported that ==a broom star had come out and been seen for one night==. He said that one seen for many days means little, and one seen for a day or two means much.",
   "note": "The scholar disagreed with the astrologer Muneaki: the older the books, the more they feared a broom star that stayed for a long time.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/1879557/1/457"
+  "url": "https://dl.ndl.go.jp/pid/1879557/1/457",
+  "cite": "Shodo kanmon 45"
  },
  {
   "year": 1126,
@@ -2518,7 +2575,8 @@
   "text": "大治元年七月一日乙丑以後，==彗星見北，長或三尺，或丈餘==。",
   "en": "1st year of Daiji, after the 1st day of the 7th month, yichou [22 July 1126]: ==a broom star was seen in the north. Its length was sometimes 3 chi and sometimes more than one zhang==.",
   "gap": 20,
-  "url": "https://dl.ndl.go.jp/pid/1879557/1/459"
+  "url": "https://dl.ndl.go.jp/pid/1879557/1/459",
+  "cite": "Shodo kanmon 45"
  },
  {
   "year": 1132,
@@ -2564,7 +2622,8 @@
   "en": "[6th day, 16 October 1132:] In the evening the scholar Moroyasu came and said: ==\"On the 25th day of last month, renzi [5 October], before dawn in the hour of the tiger, a broom star was seen in the north. It was 3 chi long and white, and its tail pointed west.== On the 26th day it was cloudy and it was not seen. ==On the night of the 27th [7 October], in the hour of the boar, it was seen in the east-northeast near the third star of Lou [in Aries]. It was more than three zhang long, its light was very strong, and its tail pointed northwest.\"==",
   "note": "He went on: on the 28th it moved south and faded to about one zhang, near Kui [in Andromeda and Pisces]. On the 29th it was 2 or 3 chi long. After the 2nd day of the new month it was no longer seen.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/1917993/1/170"
+  "url": "https://dl.ndl.go.jp/pid/1917993/1/170",
+  "cite": "Chuyuki, Tensho 2"
  },
  {
   "year": 1132,
@@ -2591,7 +2650,8 @@
   "text": "○八月廿五日，==彗星見北方==。",
   "en": "8th month, 25th day [5 October 1132]: ==a broom star was seen in the north==.",
   "gap": 158,
-  "url": "https://dl.ndl.go.jp/pid/991104/1/47"
+  "url": "https://dl.ndl.go.jp/pid/991104/1/47",
+  "cite": "Hyakurensho 6"
  },
  {
   "year": 1138,
@@ -2618,7 +2678,8 @@
   "text": "○七月廿日，==彗星見戌亥方==。",
   "en": "7th month, 20th day [27 August 1138]: ==a broom star was seen in the northwest==.",
   "gap": 152,
-  "url": "https://dl.ndl.go.jp/pid/991104/1/48"
+  "url": "https://dl.ndl.go.jp/pid/991104/1/48",
+  "cite": "Hyakurensho 6"
  },
  {
   "year": 1145,
@@ -2647,7 +2708,8 @@
   "en": "5th day, gengchen [28 April 1145], hour of the tiger, 3 to 5 a.m.: ==a broom star was seen in the east==.",
   "note": "A note in small letters adds that it was one zhang long and white.",
   "gap": 10,
-  "url": "https://dl.ndl.go.jp/pid/991098/1/257"
+  "url": "https://dl.ndl.go.jp/pid/991098/1/257",
+  "cite": "Honcho seiki, Ten'yo 2"
  },
  {
   "year": 1145,
@@ -2681,7 +2743,8 @@
   "text": "今月五日曉，==彗星見東方，貫犯奎宿，旣經數夜，至同廿日，芒氣不見==。天文道奏。然間廿三日夕，==見西方==。",
   "en": "[From the emperor's message to the shrines, 25th day, 18 May 1145:] Before dawn on the 5th day of this month [28 April] ==a broom star was seen in the east. It passed through Kui [in Andromeda and Pisces]. It went on for several nights, and by the 20th day [13 May] its rays were no longer seen==. The astronomers reported this. Then on the evening of the 23rd day [16 May] ==it was seen in the west==.",
   "gap": 10,
-  "url": "https://dl.ndl.go.jp/pid/991098/1/258"
+  "url": "https://dl.ndl.go.jp/pid/991098/1/258",
+  "cite": "Honcho seiki, Ten'yo 2"
  },
  {
   "year": 1145,
@@ -2709,7 +2772,8 @@
   "text": "==彗星出東方==，此後見至二六月",
   "en": "[4th month, 5th day, 28 April 1145:] ==a broom star came out in the east==. After this it was seen until the 6th month.",
   "gap": 145,
-  "url": "https://dl.ndl.go.jp/pid/991104/1/51"
+  "url": "https://dl.ndl.go.jp/pid/991104/1/51",
+  "cite": "Hyakurensho 7"
  },
  {
   "year": 1146,
@@ -2736,7 +2800,8 @@
   "text": "十二月三日戊戌，==彗星在危室之間，光長一丈計也==。",
   "en": "12th month, 3rd day, wuxu [6 January 1147]: ==a broom star was between Wei and Shi [in Aquarius and Pegasus]. Its light was about one zhang long==.",
   "gap": 8,
-  "url": "https://dl.ndl.go.jp/pid/991098/1/286"
+  "url": "https://dl.ndl.go.jp/pid/991098/1/286",
+  "cite": "Honcho seiki, Kyuan 2"
  },
  {
   "year": 1146,
@@ -2763,7 +2828,8 @@
   "text": "〇十二月一日，==彗星見坤方==。",
   "en": "12th month, 1st day [4 January 1147]: ==a broom star was seen in the southwest==.",
   "gap": 143,
-  "url": "https://dl.ndl.go.jp/pid/991104/1/51"
+  "url": "https://dl.ndl.go.jp/pid/991104/1/51",
+  "cite": "Hyakurensho 7"
  },
  {
   "year": 1147,
@@ -2790,7 +2856,8 @@
   "text": "今曉寅刻，==彗星見東方，光長一丈，在女虛間，其光近匏瓜星也==。",
   "en": "[12th day, bingzi, 13 February 1147:] Before dawn today, in the hour of the tiger, ==a broom star was seen in the east. Its light was one zhang long. It was between Nü and Xu [in Aquarius], and its light came near the stars of Paogua [in Delphinus]==.",
   "gap": 8,
-  "url": "https://dl.ndl.go.jp/pid/991098/1/290"
+  "url": "https://dl.ndl.go.jp/pid/991098/1/290",
+  "cite": "Honcho seiki, Kyuan 3"
  },
  {
   "year": 1147,
@@ -2817,7 +2884,8 @@
   "text": "二年正月十二日，==彗星見東方==。",
   "en": "[3rd year of Kyuan,] 1st month, 12th day [13 February 1147]: ==a broom star was seen in the east==.",
   "gap": 143,
-  "url": "https://dl.ndl.go.jp/pid/991104/1/51"
+  "url": "https://dl.ndl.go.jp/pid/991104/1/51",
+  "cite": "Hyakurensho 7"
  },
  {
   "year": 1166,
@@ -2844,7 +2912,8 @@
   "text": "二條院，永萬二年四月廿二日乙丑亥時，==客星彗見大微宮==。",
   "en": "Emperor Nijo, 2nd year of Eiman, 4th month, 22nd day, yichou [23 April 1166], hour of the boar, 9 to 11 p.m.: ==a guest star, a broom star, was seen in the palace of Taiwei [in Virgo and Leo]==.",
   "gap": 64,
-  "url": "https://dl.ndl.go.jp/pid/991255/1/129"
+  "url": "https://dl.ndl.go.jp/pid/991255/1/129",
+  "cite": "Meigetsuki, Kanki 2"
  },
  {
   "year": 1178,
@@ -2877,7 +2946,8 @@
   "text": "==今曉巽方彗星出==，天文參陣，付藏人勘解由次官基親奏之。==去十二月廿四日出，其後不出，今曉又出也==。",
   "en": "[7th day, 27 January 1178:] ==Before dawn today a broom star came out in the southeast==. The astronomers came to the palace and had it reported to the emperor. ==It came out on the 24th day of the 12th month [14 January] and not after that, and before dawn today it came out again==.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/1918034/1/54"
+  "url": "https://dl.ndl.go.jp/pid/1918034/1/54",
+  "cite": "Sankaiki, Jisho 2"
  },
  {
   "year": 1178,
@@ -2911,7 +2981,8 @@
   "en": "[18th day, 7 February 1178:] Yasushige came and said: ==\"On the 7th day a broom star was seen. It had also been seen on the 24th day of the 12th month of last year.\"==",
   "note": "The diary adds that a broom star is the first among all the signs in the sky, but that four other astronomers said it was not one.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/1920201/1/76"
+  "url": "https://dl.ndl.go.jp/pid/1920201/1/76",
+  "cite": "Gyokuyo, Jisho 2"
  },
  {
   "year": 1178,
@@ -2938,7 +3009,8 @@
   "text": "二年正月七日寅刻，==彗星見巽方==之由，泰親朝臣奏聞。又去年十二月廿四日出現云々。",
   "en": "2nd year [of Jisho], 1st month, 7th day [27 January 1178], hour of the tiger, 3 to 5 a.m.: Yasuchika reported to the emperor that ==a broom star had been seen in the southeast==. It is said that it also appeared on the 24th day of the 12th month of last year.",
   "gap": 112,
-  "url": "https://dl.ndl.go.jp/pid/991104/1/71"
+  "url": "https://dl.ndl.go.jp/pid/991104/1/71",
+  "cite": "Hyakurensho 8"
  },
  {
   "year": 1185,
@@ -2972,7 +3044,8 @@
   "en": "[5th day, 6 February 1185:] Hiromoto, doctor of astronomy, came and said: ==\"On New Year's Day [2 February] there was a red vapor in the southeast. Its body was like a broom star. It is what is called the vapor of Chiyou.\"==",
   "note": "Chiyou is a god of war in Chinese legend. \"Its meaning is very grave,\" the astronomer said: \"it sweeps out the old and spreads the new.\"",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/1920220/1/36"
+  "url": "https://dl.ndl.go.jp/pid/1920220/1/36",
+  "cite": "Gyokuyo, Genryaku 2"
  },
  {
   "year": 1185,
@@ -3005,7 +3078,8 @@
   "text": "==去正朔東方有赤氣，而司天之輩各有執論==。泰親子息等，申彗星之由。廣元資元等，申蚩尤旗之由。時晴晴光等，申客氣之由云々。",
   "en": "[12th day, 13 February 1185:] ==On New Year's Day there was a red vapor in the east, and the astronomers all argue about it==. The sons of Yasuchika say that it was a broom star. Hiromoto and Sukemoto say that it was a Chiyou banner. Tokiharu and Harumitsu say that it was a guest vapor.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/1920220/1/37"
+  "url": "https://dl.ndl.go.jp/pid/1920220/1/37",
+  "cite": "Gyokuyo, Genryaku 2"
  },
  {
   "year": 1185,
@@ -3032,7 +3106,8 @@
   "text": "今夜戌時有變異，==彗星出現==云々，或蚩尤旗云々。",
   "en": "[1st day, yiyou, 2 February 1185:] Tonight in the hour of the dog, 7 to 9 p.m., there was a strange sign. ==It is said that a broom star appeared==, or, as others say, a Chiyou banner.",
   "gap": 105,
-  "url": "https://dl.ndl.go.jp/pid/991104/1/83"
+  "url": "https://dl.ndl.go.jp/pid/991104/1/83",
+  "cite": "Hyakurensho 10"
  },
  {
   "year": 1189,
@@ -3080,7 +3155,8 @@
   "en": "28th day [16 March 1189], clear. In the hour of the tiger, 3 to 5 a.m., Masayasu came and said: ==\"Tonight a strange star is seen. Is it a broom star?\"== The lord [the shogun Minamoto no Yoritomo] went out at once from his bedroom into the courtyard and ==looked at it==.",
   "note": "The text goes on: four men with bows and swords stood before and behind him, as they always did when he went out at night. The cyclical day in this copy (gengzi) does not fit the date.",
   "gap": 111,
-  "url": "https://dl.ndl.go.jp/pid/991111/1/171"
+  "url": "https://dl.ndl.go.jp/pid/991111/1/171",
+  "cite": "Azuma kagami 9"
  },
  {
   "year": 1189,
@@ -3108,7 +3184,8 @@
   "en": "17th day, dingwei [4 April 1189]: Suehiro came back to the capital from Tennoji. I had called him in ==to ask him about the broom star==.",
   "note": "They argued about words: the astrologer had written \"broom vapor\", because he could see no star in it.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/1920220/1/277"
+  "url": "https://dl.ndl.go.jp/pid/1920220/1/277",
+  "cite": "Gyokuyo, Bunji 5"
  },
  {
   "year": 1192,
@@ -3141,7 +3218,8 @@
   "text": "同年十月十八日，於閑院，==奉爲公家彗星御祈，被修同法==。",
   "en": "10th month, 18th day of the same year [24 November 1192], at the Kan'in palace: ==the same rite was held for the emperor as a prayer because of the broom star==.",
   "gap": 50,
-  "url": "https://dl.ndl.go.jp/pid/782831/1/136"
+  "url": "https://dl.ndl.go.jp/pid/782831/1/136",
+  "cite": "Kujakukyo mishuho ki"
  },
  {
   "year": 1202,
@@ -3174,7 +3252,8 @@
   "text": "二年二月六日，於二條殿，==依彗星變，爲院御祈被修同法==。",
   "en": "2nd year [of Kennin], 2nd month, 6th day [1 March 1202], at the Nijo palace: ==the same rite was held as a prayer for the retired emperor because of the broom star==.",
   "gap": 50,
-  "url": "https://dl.ndl.go.jp/pid/782834/1/221"
+  "url": "https://dl.ndl.go.jp/pid/782834/1/221",
+  "cite": "Kujakukyo mishuho ki"
  },
  {
   "year": 1210,
@@ -3207,7 +3286,8 @@
   "text": "有天變，不可說々々々，未聞及事也。永万以後未有此例。==彗星出西方也==。十月一日丙辰天晴，==彗星今夜も見西方==，可恐々々。",
   "en": "[30th day, yimao, 19 October 1210:] There is a sign in the sky. It is beyond words. I have never heard of such a thing. There has been nothing like it since the years of Eiman [1165 and 1166]. ==A broom star came out in the west==. 10th month, 1st day, bingchen [20 October], clear: ==tonight too the broom star was seen in the west==. It is terrible, terrible.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/782837/1/468"
+  "url": "https://dl.ndl.go.jp/pid/782837/1/468",
+  "cite": "Gyokuzui, 1210"
  },
  {
   "year": 1210,
@@ -3242,7 +3322,8 @@
   "text": "戌尅，西方天市垣第三星傍，==見奇星，光指東方三尺餘，芒氣殊盛，長一丈計==。",
   "en": "[30th day, yimao, 19 October 1210,] hour of the dog, 7 to 9 p.m.: in the west, beside the third star of the wall of Tianshi [around Hercules and Ophiuchus], ==a strange star was seen. Its light pointed east for more than 3 chi. Its rays were very strong, about one zhang long==.",
   "gap": 90,
-  "url": "https://dl.ndl.go.jp/pid/991111/1/352"
+  "url": "https://dl.ndl.go.jp/pid/991111/1/352",
+  "cite": "Azuma kagami 19"
  },
  {
   "year": 1210,
@@ -3269,7 +3350,8 @@
   "text": "○十月三日，==去夜彗星出現坤方==之由，司天奏之云々。",
   "en": "10th month, 3rd day [22 October 1210]: the astronomers reported that ==a broom star had appeared in the southwest last night==.",
   "gap": 80,
-  "url": "https://dl.ndl.go.jp/pid/991104/1/100"
+  "url": "https://dl.ndl.go.jp/pid/991104/1/100",
+  "cite": "Hyakurensho 11"
  },
  {
   "year": 1220,
@@ -3297,7 +3379,8 @@
   "en": "[From a letter of the astrologer Sukemitsu in the capital:] on the 20th day [27 January 1220], hour of the cock, 5 to 7 p.m., ==a broom star was seen in the west, in Tengshe [in Lacerta and Cassiopeia]==.",
   "note": "The letter reached Kamakura on the 29th day. Eight astrologers there said with one voice that nothing at all had been seen in the east of the country.",
   "gap": 80,
-  "url": "https://dl.ndl.go.jp/pid/991111/1/404"
+  "url": "https://dl.ndl.go.jp/pid/991111/1/404",
+  "cite": "Azuma kagami 24"
  },
  {
   "year": 1222,
@@ -3372,7 +3455,8 @@
   "text": "〇八月一日，==自今夜彗星見乾方==。",
   "en": "8th month, 1st day [7 September 1222]: ==from tonight a broom star was seen in the northwest==.",
   "gap": 68,
-  "url": "https://dl.ndl.go.jp/pid/991104/1/113"
+  "url": "https://dl.ndl.go.jp/pid/991104/1/113",
+  "cite": "Hyakurensho 13"
  },
  {
   "year": 1230,
@@ -3501,7 +3585,8 @@
   "text": "○廿九日，==自昨日夜客星出見==。養和元年以後，無此變歟。",
   "en": "[10th month,] 29th day [5 December 1230]: ==since last night a guest star has been seen==. Has there been such a sign since the first year of Yowa [1181]?",
   "gap": 60,
-  "url": "https://dl.ndl.go.jp/pid/991104/1/118"
+  "url": "https://dl.ndl.go.jp/pid/991104/1/118",
+  "cite": "Hyakurensho 13"
  },
  {
   "year": 1232,
@@ -3528,7 +3613,8 @@
   "text": "○閏九月八日，==彗星見東方，長二丈餘==。",
   "en": "Second 9th month, 8th day [about 22 October 1232]: ==a broom star was seen in the east, more than two zhang long==.",
   "gap": 58,
-  "url": "https://dl.ndl.go.jp/pid/991104/1/119"
+  "url": "https://dl.ndl.go.jp/pid/991104/1/119",
+  "cite": "Hyakurensho 13"
  },
  {
   "year": 1240,
@@ -3564,7 +3650,8 @@
   "en": "4th day, jisi [29 January 1240], clear. Hour of the dog, 7 to 9 p.m.: ==a broom star appeared in the west-southwest. Its rays were 4 chi long and pointed southeast. Its color was white and red==.",
   "note": "The text goes on: \"there was little red in it, and its base was as large as Saturn.\"",
   "gap": 60,
-  "url": "https://dl.ndl.go.jp/pid/991112/1/91"
+  "url": "https://dl.ndl.go.jp/pid/991112/1/91",
+  "cite": "Azuma kagami 33"
  },
  {
   "year": 1240,
@@ -3597,7 +3684,8 @@
   "text": "元年正月四日己巳戌刻，==彗星見坤方，光芒三丈許，万人驚目==。五六日天陰之間，彗星不見。==八日又出見，芒氣著東方二丈餘，或時一丈余也==。",
   "en": "1st year [of Ninji], 1st month, 4th day, jisi [29 January 1240], hour of the dog, 7 to 9 p.m.: ==a broom star was seen in the southwest. Its rays were about three zhang long, and it startled the eyes of everyone==. On the 5th and 6th days it was cloudy and the broom star was not seen. ==On the 8th day it was seen again. Its rays reached more than two zhang to the east, and at times a little over one zhang==.",
   "gap": 50,
-  "url": "https://dl.ndl.go.jp/pid/991104/1/131"
+  "url": "https://dl.ndl.go.jp/pid/991104/1/131",
+  "cite": "Hyakurensho 14"
  },
  {
   "year": 1240,
@@ -3638,7 +3726,8 @@
   "text": "○廿六日辛卯，==戌剋，彗星出現，犯王良第五星，光芒微薄==。",
   "en": "26th day, xinmao [20 February 1240]: ==in the hour of the dog, 7 to 9 p.m., the broom star appeared. It trespassed against the fifth star of Wangliang [in Cassiopeia]. Its rays were faint==.",
   "gap": 60,
-  "url": "https://dl.ndl.go.jp/pid/991112/1/93"
+  "url": "https://dl.ndl.go.jp/pid/991112/1/93",
+  "cite": "Azuma kagami 33"
  },
  {
   "year": 1245,
@@ -3712,7 +3801,8 @@
   "text": "○廿六日壬戌，天晴，==今曉客星出現==云々。",
   "en": "26th day, renxu [24 February 1245], clear: ==before dawn today a guest star appeared==.",
   "gap": 45,
-  "url": "https://dl.ndl.go.jp/pid/991104/1/145"
+  "url": "https://dl.ndl.go.jp/pid/991104/1/145",
+  "cite": "Hyakurensho 15"
  },
  {
   "year": 1245,
@@ -3739,7 +3829,8 @@
   "text": "==今曉彗星見東方==，司天之輩一同奏云々。",
   "en": "[3rd month, 1st day, bingshen, 30 March 1245:] ==before dawn today a broom star was seen in the east==. All the astronomers reported it together.",
   "gap": 45,
-  "url": "https://dl.ndl.go.jp/pid/991104/1/145"
+  "url": "https://dl.ndl.go.jp/pid/991104/1/145",
+  "cite": "Hyakurensho 15"
  },
  {
   "year": 1264,
@@ -3764,8 +3855,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 2",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 2",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -3773,7 +3864,8 @@
   "en": "[6th month,] 26th day, jisi [21 July 1264]: ==there was a broom star in the northeast==.",
   "note": "The chronicle names its source: the Godai monogatari and other tales and annals of the time.",
   "gap": 531,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/50"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/50",
+  "cite": "Zokushi gusho 2"
  },
  {
   "year": 1264,
@@ -3798,15 +3890,16 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 2",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 2",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
   "text": "今曉==彗星見東，光芒三尺所==。〇七日己卯，==彗星晨見，光芒稍大，及半天==。",
   "en": "[7th month, 4th day, 28 July 1264:] before dawn today ==a broom star was seen in the east, its rays about 3 chi long==. 7th day, jimao [31 July]: ==the broom star was seen at dawn. Its rays had grown and reached halfway across the sky==.",
   "gap": 531,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/50"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/50",
+  "cite": "Zokushi gusho 2"
  },
  {
   "year": 1264,
@@ -3825,15 +3918,16 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 2",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 2",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
   "text": "〇十九日庚寅，==彗星滅不見==。",
   "en": "[9th month,] 19th day, gengyin [10 October 1264]: ==the broom star was gone and no longer seen==.",
   "gap": 531,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/50"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/50",
+  "cite": "Zokushi gusho 2"
  },
  {
   "year": 1266,
@@ -3852,8 +3946,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 2",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 2",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -3861,7 +3955,8 @@
   "en": "[12th month,] 11th day, yihai [18 January 1266]: ==there was a broom star in the east, about 2 chi long==.",
   "note": "A note in small letters adds that it was no longer seen after nine days. The chronicle names its source: the Ichidai yoki.",
   "gap": 529,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/53"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/53",
+  "cite": "Zokushi gusho 2"
  },
  {
   "year": 1268,
@@ -3880,8 +3975,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 3",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 3",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -3889,7 +3984,8 @@
   "en": "[7th month,] 4th day, guichou [13 August 1268]: ==a broom star was seen in the north==.",
   "note": "A note in small letters says that others give the 18th day.",
   "gap": 527,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/63"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/63",
+  "cite": "Zokushi gusho 3"
  },
  {
   "year": 1273,
@@ -3908,8 +4004,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 4",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 4",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -3917,7 +4013,8 @@
   "en": "[1st month,] 16th day [5 February 1273]: ==there was a broom star, seen in the west==.",
   "note": "The day name in the print, jiawu, does not fall in this month and must be a misprint. The number of the day fits.",
   "gap": 522,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/78"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/78",
+  "cite": "Zokushi gusho 4"
  },
  {
   "year": 1293,
@@ -3936,8 +4033,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 11",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 11",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -3945,7 +4042,8 @@
   "en": "[10th month,] 29th day, xinhai [28 November 1293]: ==a broom star was seen==.",
   "note": "The chronicle names its source: the short annals of the Kofukuji temple.",
   "gap": 502,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/176"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/176",
+  "cite": "Zokushi gusho 11"
  },
  {
   "year": 1297,
@@ -3976,15 +4074,16 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 12",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 12",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
   "text": "==彗星見==。〇廿四日丁亥，於宮中==爲彗星御祈==",
   "en": "[2nd month of 1297, day not given:] ==a broom star was seen==. 24th day, dinghai: at the palace ==prayers were held because of the broom star==.",
   "gap": 498,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/192"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/192",
+  "cite": "Zokushi gusho 12"
  },
  {
   "year": 1299,
@@ -4009,8 +4108,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 12",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 12",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -4018,7 +4117,8 @@
   "en": "[12th month of 1298, day not given, January 1299:] ==the broom star was no longer seen==.",
   "note": "The compiler adds: \"Was it seen since last month? It is not known.\" The chronicle names its source: the short annals of the Kofukuji temple.",
   "gap": 496,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/198"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/198",
+  "cite": "Zokushi gusho 12"
  },
  {
   "year": 1303,
@@ -4043,8 +4143,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 13",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 13",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -4052,7 +4152,8 @@
   "en": "This year, between spring and summer, ==a broom star was seen==, and there was a drought.",
   "note": "The entry stands at the end of the 6th month of 1303, so its date is only rough. The chronicle names its source: the short annals of the Kofukuji temple.",
   "gap": 492,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/221"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/221",
+  "cite": "Zokushi gusho 13"
  },
  {
   "year": 1304,
@@ -4071,8 +4172,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 13",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 13",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -4080,7 +4181,8 @@
   "en": "[12th month,] 1st day, jimao [28 December 1304]: ==for the last two or three nights a broom star has been seen in the west==.",
   "note": "The chronicle names its source: the diary of Sanemi.",
   "gap": 491,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/228"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/228",
+  "cite": "Zokushi gusho 13"
  },
  {
   "year": 1304,
@@ -4099,8 +4201,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 13",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 13",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -4108,7 +4210,8 @@
   "en": "[12th month,] 28th day, xinhai [4 February 1304]: ==there was a broom star, seen in the west==.",
   "note": "A note in small letters adds that one was seen twice this year. The emperor's visit planned for the New Year was called off because of it.",
   "gap": 491,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/223"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/223",
+  "cite": "Zokushi gusho 13"
  },
  {
   "year": 1305,
@@ -4135,8 +4238,8 @@
    "culture": "Japan"
   },
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 14",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 14",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -4144,7 +4247,8 @@
   "en": "[5th month, 27th day, 19 June 1305:] at Kamakura, ==tonight in the hour of the tiger, 3 to 5 a.m., a broom star was seen in the northeast==.",
   "note": "A note in small letters adds that it was no longer seen after the 9th day of the 6th month [1 July]. The chronicle names its source: the diary of Sanemi and the annals of the warrior houses.",
   "gap": 490,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/232"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/232",
+  "cite": "Zokushi gusho 14"
  },
  {
   "year": 1313,
@@ -4163,15 +4267,16 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 16",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 16",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
   "text": "〇十七日丁未，==有彗星，見西==。",
   "en": "[3rd month,] 17th day, dingwei [13 April 1313]: ==there was a broom star, seen in the west==.",
   "gap": 482,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/261"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/261",
+  "cite": "Zokushi gusho 16"
  },
  {
   "year": 1315,
@@ -4190,8 +4295,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 16",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 16",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -4199,7 +4304,8 @@
   "en": "[12th month,] 20th day, jiawu [15 January 1316]: ==prayers were held because of the broom star==.",
   "note": "A great rite of five altars was begun at the palace for it.",
   "gap": 479,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/270"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/270",
+  "cite": "Zokushi gusho 16"
  },
  {
   "year": 1337,
@@ -4226,7 +4332,8 @@
   "text": "同廿八日，今夜寅刻==彗星見東方==。",
   "en": "28th day of the same month [27 June 1337], tonight in the hour of the tiger, 3 to 5 a.m.: ==a broom star was seen in the east==.",
   "gap": 8,
-  "url": "https://dl.ndl.go.jp/pid/782842/1/150"
+  "url": "https://dl.ndl.go.jp/pid/782842/1/150",
+  "cite": "Moromoriki"
  },
  {
   "year": 1337,
@@ -4245,15 +4352,16 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 20",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 20",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
   "text": "〇廿一日庚寅，==彗星犯北極==。",
   "en": "[8th month,] 21st day, gengyin [17 September 1337]: ==the broom star trespassed against Beiji, the stars at the north pole of the sky==.",
   "gap": 458,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/323"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/323",
+  "cite": "Zokushi gusho 20"
  },
  {
   "year": 1338,
@@ -4280,7 +4388,8 @@
   "text": "一，建武五年四月四日，於將軍==爲客星祈禱==，被修五大虛空藏。",
   "en": "5th year of Kenmu [1338], 4th month, 4th day [24 April]: at the shogun's, the rite of the five great Kokuzo was held ==as a prayer against the guest star==.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/3450567/1/206"
+  "url": "https://dl.ndl.go.jp/pid/3450567/1/206",
+  "cite": "Kenshun, Notes"
  },
  {
   "year": 1340,
@@ -4321,7 +4430,8 @@
   "text": "曆應三三四，今日沐浴潔齋。入夜著束帶，==降庭拜彗星，祈申心中之所存。今夜已犯太微宮東蕃次相星==。",
   "en": "3rd year of Ryakuo, 3rd month, 4th day [1 April 1340]: today I bathed and purified myself. At night I put on court dress, ==went down into the garden, bowed to the broom star and prayed for what was in my heart. Tonight it had already trespassed against the second minister in the eastern wall of Taiwei [in Virgo]==.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/782844/1/72"
+  "url": "https://dl.ndl.go.jp/pid/782844/1/72",
+  "cite": "Gyokuei kisho, 1340"
  },
  {
   "year": 1345,
@@ -4356,7 +4466,8 @@
   "text": "五日，天晴。今日前陰陽頭有俊朝臣幷國弘朝臣等入來。妖星事，已彗星之條，勿論也。以外大變也。殊可有御祈謝之由也。==東北方，光芒已四尺許也，其色白，殊重==云々。",
   "en": "5th day [3 August 1345], clear. Today the former head of the Yin-Yang Bureau, Aritoshi, and Kunihiro came to see me. The strange star is a broom star, there is no doubt of it. It is an extraordinary sign, and special prayers must be offered. ==It is in the northeast. Its rays are already about 4 chi long and it is white, which is especially grave==.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/782847/1/102"
+  "url": "https://dl.ndl.go.jp/pid/782847/1/102",
+  "cite": "Entairyaku, 1345"
  },
  {
   "year": 1345,
@@ -4392,7 +4503,8 @@
   "en": "10th day, renchen [8 August 1345], clear. Thunder after the hour of the rooster, 5 to 7 p.m., and rain at night. ==Tonight the broom star appeared==, they say.",
   "note": "A line above the entry adds that it was in the northeast.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/782847/1/104"
+  "url": "https://dl.ndl.go.jp/pid/782847/1/104",
+  "cite": "Moromoriki"
  },
  {
   "year": 1345,
@@ -4411,8 +4523,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 22",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 22",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -4420,7 +4532,8 @@
   "en": "[7th month, 7th day, 5 August 1345:] tonight in the hour of the tiger, 3 to 5 a.m., ==there was a broom star in the northeast, about 4 chi long and white==. The astronomers said that the emperor must take care.",
   "note": "The chronicle names its source: the Entairyaku, the diary of the nobleman Toin Kinkata.",
   "gap": 450,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/343"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/343",
+  "cite": "Zokushi gusho 22"
  },
  {
   "year": 1362,
@@ -4439,15 +4552,16 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 25",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 25",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
   "text": "==是依彗星地震等事==，爲天下泰平也者。",
   "en": "[6th month, from the 4th day, 26 June 1362: Prince Sondo and other priests held the rite of the five altars.] ==This was because of the broom star and the earthquakes==, for peace in the realm.",
   "gap": 433,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/399"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/399",
+  "cite": "Zokushi gusho 25"
  },
  {
   "year": 1362,
@@ -4466,8 +4580,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 25",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 25",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -4475,7 +4589,8 @@
   "en": "[2nd month of 1362, day not given, March 1362:] ==a broom star and a guest star are said to have been seen side by side==.",
   "note": "The chronicle names its source: short annals and the Taiheiki.",
   "gap": 433,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/399"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/399",
+  "cite": "Zokushi gusho 25"
  },
  {
   "year": 1362,
@@ -4510,7 +4625,8 @@
   "text": "天下安全祈禱事，==就彗星出現==，殊可被致精誠之狀如件。",
   "en": "Prayers for the safety of the realm: ==because a broom star has appeared==, they are to be said with special devotion. So it is ordered.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/3450570/1/43"
+  "url": "https://dl.ndl.go.jp/pid/3450570/1/43",
+  "cite": "Ashikaga Motouji, Letter to the Kakuonji temple, 1362"
  },
  {
   "year": 1368,
@@ -4529,8 +4645,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 26",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 26",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -4538,7 +4654,8 @@
   "en": "[4th month of 1368, day not given, after 9 May:] there was a small round of appointments. ==A broom star was seen in the northeast==.",
   "note": "On the 10th day of the 5th month [26 May] the emperor sent letters in his own hand to the graves of three of his ancestors because of it.",
   "gap": 427,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/414"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/414",
+  "cite": "Zokushi gusho 26"
  },
  {
   "year": 1374,
@@ -4565,8 +4682,8 @@
    "culture": "Japan"
   },
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, the reign of Go-Enyu",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, the reign of Go-Enyu",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -4574,7 +4691,8 @@
   "en": "[1st month, 28th day, jiawu, 11 March 1374:] the illness of the retired emperor grew very grave. ==Tonight a bushy star that sent out rays on all sides was seen in the west==.",
   "note": "The retired emperor Go-Kogon died the next day. A note in small letters adds that the star was never seen again after this.",
   "gap": 421,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/428"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/428",
+  "cite": "Zokushi gusho"
  },
  {
   "year": 1376,
@@ -4593,15 +4711,16 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 27",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 27",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
   "text": "廿三日丙午，==彗星見東北==。",
   "en": "[6th month,] 23rd day, bingwu [10 July 1376]: ==a broom star was seen in the northeast==.",
   "gap": 419,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/436"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/436",
+  "cite": "Zokushi gusho 27"
  },
  {
   "year": 1379,
@@ -4620,15 +4739,16 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 28",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 28",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
   "text": "==彗星見==云。",
   "en": "[3rd month of 1379, day not given, March or April 1379:] ==a broom star is said to have been seen==.",
   "gap": 416,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/442"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/442",
+  "cite": "Zokushi gusho 28"
  },
  {
   "year": 1381,
@@ -4647,15 +4767,16 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 28",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 28",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
   "text": "==有彗星，見==。",
   "en": "[At the end of the year 1381:] ==there was a broom star, and it was seen==.",
   "gap": 414,
-  "url": "https://dl.ndl.go.jp/pid/991108/1/448"
+  "url": "https://dl.ndl.go.jp/pid/991108/1/448",
+  "cite": "Zokushi gusho 28"
  },
  {
   "year": 1385,
@@ -4674,15 +4795,16 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 29",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 29",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
   "text": "◎今年，京官除目無沙汰。==彗星見==。",
   "en": "This year [1385] there were no appointments of officials in the capital. ==A broom star was seen==.",
   "gap": 410,
-  "url": "https://dl.ndl.go.jp/pid/991109/1/28"
+  "url": "https://dl.ndl.go.jp/pid/991109/1/28",
+  "cite": "Zokushi gusho 29"
  },
  {
   "year": 1399,
@@ -4701,8 +4823,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 31",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 31",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -4710,7 +4832,8 @@
   "en": "[9th month of 1399, day not given, October 1399:] ==there was a guest star, seen in the south==.",
   "note": "The chronicle names its source: the Nanpo kiden.",
   "gap": 396,
-  "url": "https://dl.ndl.go.jp/pid/991109/1/52"
+  "url": "https://dl.ndl.go.jp/pid/991109/1/52",
+  "cite": "Zokushi gusho 31"
  },
  {
   "year": 1402,
@@ -4730,8 +4853,8 @@
   ],
   "at": "Kyoto",
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 31",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 31",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -4739,7 +4862,8 @@
   "en": "[1st month, 19th day, guimao, 21 February 1402:] tonight in the hour of the dog, 7 to 9 p.m., ==there was a broom star, seen in the west==.",
   "note": "The chronicle names its source: the diary of Hirohashi Kanenobu and three books of annals.",
   "gap": 393,
-  "url": "https://dl.ndl.go.jp/pid/991109/1/57"
+  "url": "https://dl.ndl.go.jp/pid/991109/1/57",
+  "cite": "Zokushi gusho 31"
  },
  {
   "year": 1433,
@@ -4764,8 +4888,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 34",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 34",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -4773,7 +4897,8 @@
   "en": "[8th month of 1433, day not given, September or October:] tonight ==there was a broom star in the west. Its rays were white and its shape was like a broom==.",
   "note": "A note in small letters adds that it was seen for 20 days in all. The chronicle names its source: the diaries of the monk Eijo and of the courtier Nakayama Sadachika, with other annals.",
   "gap": 362,
-  "url": "https://dl.ndl.go.jp/pid/991109/1/130"
+  "url": "https://dl.ndl.go.jp/pid/991109/1/130",
+  "cite": "Zokushi gusho 34"
  },
  {
   "year": 1439,
@@ -4792,8 +4917,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 35",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 35",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -4801,7 +4926,8 @@
   "en": "[2nd month, 23rd day, xinchou, 6 April 1439:] tonight ==a broom star was seen in Ziwei [the stars around the north pole]==.",
   "note": "The chronicle names its source: the diary of Madenokoji Tokifusa.",
   "gap": 356,
-  "url": "https://dl.ndl.go.jp/pid/991109/1/139"
+  "url": "https://dl.ndl.go.jp/pid/991109/1/139",
+  "cite": "Zokushi gusho 35"
  },
  {
   "year": 1444,
@@ -4820,8 +4946,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 37",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 37",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -4829,7 +4955,8 @@
   "en": "[Second 6th month,] 23rd day, xinwei [7 August 1444]: ==there was a broom star in the west-northwest. It was seen until the first ten days of the next month==.",
   "note": "The chronicle names its source: the diary of the court secretary Nakahara Yasutomi.",
   "gap": 351,
-  "url": "https://dl.ndl.go.jp/pid/991109/1/153"
+  "url": "https://dl.ndl.go.jp/pid/991109/1/153",
+  "cite": "Zokushi gusho 37"
  },
  {
   "year": 1456,
@@ -4849,8 +4976,8 @@
   ],
   "at": "Kyoto",
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 38",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 38",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -4858,7 +4985,8 @@
   "en": "This year [1456] ==a broom star is said to have been seen in the west==.",
   "note": "The chronicle names its source: the Nanpo kiden.",
   "gap": 339,
-  "url": "https://dl.ndl.go.jp/pid/991109/1/178"
+  "url": "https://dl.ndl.go.jp/pid/991109/1/178",
+  "cite": "Zokushi gusho 38"
  },
  {
   "year": 1457,
@@ -4883,8 +5011,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 38",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 38",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -4892,7 +5020,8 @@
   "en": "[7th month of 1457, day not given, July or August:] ==a broom star was seen at dawn in the east, its rays about 8 chi long==.",
   "note": "The chronicle names its source: the diary of Kiyohara Muneaki.",
   "gap": 338,
-  "url": "https://dl.ndl.go.jp/pid/991109/1/179"
+  "url": "https://dl.ndl.go.jp/pid/991109/1/179",
+  "cite": "Zokushi gusho 38"
  },
  {
   "year": 1468,
@@ -4917,8 +5046,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 39",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 39",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -4926,7 +5055,8 @@
   "en": "[9th month,] 10th day, dingmao [26 September 1468]: ==a broom star was seen, its rays about one zhang long==.",
   "note": "A note in small letters adds that it was no longer seen after the first ten days of the 10th month.",
   "gap": 327,
-  "url": "https://dl.ndl.go.jp/pid/991109/1/197"
+  "url": "https://dl.ndl.go.jp/pid/991109/1/197",
+  "cite": "Zokushi gusho 39"
  },
  {
   "year": 1468,
@@ -4961,7 +5091,8 @@
   "text": "九月二十日丁丑，==彗星出於西，光芒丈餘==。僉曰，自上旬某夕而見。",
   "en": "9th month, 20th day, dingchou [6 October 1468]: ==a broom star came out in the west, its rays more than one zhang long==. Everyone says that it has been seen since some evening in the first ten days of the month.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/3450584/1/55"
+  "url": "https://dl.ndl.go.jp/pid/3450584/1/55",
+  "cite": "Hekizan nichiroku, 1468"
  },
  {
   "year": 1469,
@@ -4996,7 +5127,8 @@
   "text": "七月廿七日己酉，霽。一，==彗星東方出==云々。",
   "en": "7th month, 27th day, jiyou [3 September 1469], fair weather. ==A broom star came out in the east==, they say.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/3450584/1/480"
+  "url": "https://dl.ndl.go.jp/pid/3450584/1/480",
+  "cite": "Kyogaku shiyosho, 1469"
  },
  {
   "year": 1471,
@@ -5016,8 +5148,8 @@
   ],
   "at": "Kyoto",
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 39",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 39",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -5025,7 +5157,8 @@
   "en": "[12th month,] 3rd day, xinwei [13 January 1472], hour of the rat, 11 p.m. to 1 a.m.: ==a broom star was seen in Taiwei [in Virgo and Leo]==, about 3 chi long and white.",
   "note": "A few days later Abe no Yasukiyo, doctor of astronomy, reported on it to the emperor. The chronicle names its source: the diary of Kanroji Chikanaga.",
   "gap": 323,
-  "url": "https://dl.ndl.go.jp/pid/991109/1/202"
+  "url": "https://dl.ndl.go.jp/pid/991109/1/202",
+  "cite": "Zokushi gusho 39"
  },
  {
   "year": 1471,
@@ -5053,7 +5186,8 @@
   "text": "十二月四日，晴。==今曉起出見之處，彗星出現==。",
   "en": "12th month, 4th day [14 January 1472], clear. ==Before dawn today I got up and went out to look, and the broom star had appeared==.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/3450587/1/18"
+  "url": "https://dl.ndl.go.jp/pid/3450587/1/18",
+  "cite": "Chikanaga kyoki, 1472"
  },
  {
   "year": 1471,
@@ -5073,8 +5207,8 @@
   ],
   "at": "Kyoto",
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 39",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 39",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -5082,7 +5216,8 @@
   "en": "[1st month, 1st day, 9 February 1472:] ==in the 12th month of last year the broom star was in the east. Then it went round by the north, and this year it is seen in the west==.",
   "note": "The chronicle names its source: the diary of Kanroji Chikanaga.",
   "gap": 323,
-  "url": "https://dl.ndl.go.jp/pid/991109/1/202"
+  "url": "https://dl.ndl.go.jp/pid/991109/1/202",
+  "cite": "Zokushi gusho 39"
  },
  {
   "year": 1471,
@@ -5117,7 +5252,8 @@
   "text": "一，==近日彗星出現，光長サ五丈計，廣サ三四尺計==，希代珍事。御祈禱事被仰出云々。",
   "en": "[10th day, 20 January 1472:] ==these days a broom star has appeared. Its light is about five zhang long and about 3 or 4 chi wide==. It is a strange thing, rare in any age. Prayers have been ordered.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/3450587/1/19"
+  "url": "https://dl.ndl.go.jp/pid/3450587/1/19",
+  "cite": "Daijoin jisha zojiki, 1472"
  },
  {
   "year": 1471,
@@ -5151,7 +5287,8 @@
   "text": "文明四年正月一日，天晴。==今曉見西天，彗星未消。出初之時有東方，次廻北，次廻西訖==。",
   "en": "4th year of Bunmei, 1st month, 1st day [9 February 1472], clear. ==Before dawn today I looked at the western sky, and the broom star had not yet gone. When it first came out it was in the east. Then it went round to the north, and then round to the west==.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/3450587/1/19"
+  "url": "https://dl.ndl.go.jp/pid/3450587/1/19",
+  "cite": "Chikanaga kyoki, 1472"
  },
  {
   "year": 1480,
@@ -5186,7 +5323,8 @@
   "text": "二月六日。一，==彗星東南ニ出現==之由申云々，且如何。",
   "en": "2nd month, 6th day [17 March 1480]. They say that ==a broom star has appeared in the southeast==. What may it mean?",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/3450594/1/423"
+  "url": "https://dl.ndl.go.jp/pid/3450594/1/423",
+  "cite": "Daijoin jisha zojiki, 1480"
  },
  {
   "year": 1490,
@@ -5211,8 +5349,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 41",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 41",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -5220,7 +5358,8 @@
   "en": "[11th month,] 24th day, renyin [4 January 1491]: ==there was a broom star in the west, about 5 chi long==.",
   "note": "A note in small letters adds that on the 27th day [7 January] it looked 3 chi long. The chronicle names its source: the diary of Kanroji Chikanaga.",
   "gap": 304,
-  "url": "https://dl.ndl.go.jp/pid/991109/1/234"
+  "url": "https://dl.ndl.go.jp/pid/991109/1/234",
+  "cite": "Zokushi gusho 41"
  },
  {
   "year": 1500,
@@ -5239,8 +5378,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 43",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 43",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -5248,7 +5387,8 @@
   "en": "[4th month,] 26th day, gengxu [24 May 1500]: ==these days a broom star is seen==.",
   "note": "A note in small letters adds that its head stood in the northeast and its tail pointed southwest. The chronicle names its source: the diary of Higashibojo Kazunaga.",
   "gap": 295,
-  "url": "https://dl.ndl.go.jp/pid/991109/1/251"
+  "url": "https://dl.ndl.go.jp/pid/991109/1/251",
+  "cite": "Zokushi gusho 43"
  },
  {
   "year": 1506,
@@ -5268,8 +5408,8 @@
   ],
   "at": "Kyoto",
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 44",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 44",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -5277,7 +5417,8 @@
   "en": "[7th month,] 18th day, bingshen [7 August 1506]: ==there was a broom star, seen in the northwest==.",
   "note": "The chronicle names its source: the diaries of the courtiers Nobutane and Tamehiro.",
   "gap": 289,
-  "url": "https://dl.ndl.go.jp/pid/991109/1/261"
+  "url": "https://dl.ndl.go.jp/pid/991109/1/261",
+  "cite": "Zokushi gusho 44"
  },
  {
   "year": 1531,
@@ -5296,8 +5437,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 46",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 46",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -5305,7 +5446,8 @@
   "en": "[6th month, 26th day, wushen, 8 August 1531:] tonight in the hour of the tiger, 3 to 5 a.m., ==a broom star was seen in the northeast, 5 chi long and bluish-white. It was seen for several days==.",
   "note": "The chronicle names its source: the Nisuiki, the diary of Washio Takayasu, and several books of annals.",
   "gap": 264,
-  "url": "https://dl.ndl.go.jp/pid/991109/1/296"
+  "url": "https://dl.ndl.go.jp/pid/991109/1/296",
+  "cite": "Zokushi gusho 46"
  },
  {
   "year": 1532,
@@ -5324,8 +5466,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 46",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 46",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -5333,7 +5475,8 @@
   "en": "[8th month,] 26th day, renyin [25 September 1532]: ==a broom star was seen in the east==.",
   "note": "A note in small letters adds that it was no longer seen after the middle of the 10th month. The chronicle names its source: the Nisuiki, the diary of Washio Takayasu, and other annals.",
   "gap": 263,
-  "url": "https://dl.ndl.go.jp/pid/991109/1/298"
+  "url": "https://dl.ndl.go.jp/pid/991109/1/298",
+  "cite": "Zokushi gusho 46"
  },
  {
   "year": 1537,
@@ -5352,8 +5495,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 47",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 47",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -5361,7 +5504,8 @@
   "en": "[1st month,] 27th day, dingwei [8 March 1537]: ==a broom star was seen in the northwest==.",
   "note": "The chronicle names its source: the diary of Yamashina Tokitsugu.",
   "gap": 258,
-  "url": "https://dl.ndl.go.jp/pid/991109/1/304"
+  "url": "https://dl.ndl.go.jp/pid/991109/1/304",
+  "cite": "Zokushi gusho 47"
  },
  {
   "year": 1556,
@@ -5386,8 +5530,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 48",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 48",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -5395,7 +5539,8 @@
   "en": "[1st month,] 23rd day, guiwei [4 March 1556]: ==a broom star was seen in the east==.",
   "note": "The chronicle names its source: the diary of Yamashina Tokitsugu and other annals.",
   "gap": 239,
-  "url": "https://dl.ndl.go.jp/pid/991109/1/324"
+  "url": "https://dl.ndl.go.jp/pid/991109/1/324",
+  "cite": "Zokushi gusho 48"
  },
  {
   "year": 1577,
@@ -5420,15 +5565,16 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 49",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 49",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
   "text": "〇廿八日壬午，==有彗星，見于未申，長五丈，至翌年滅==。",
   "en": "[9th month,] 28th day, renwu [8 November 1577]: ==there was a broom star, seen in the southwest and five zhang long. It was gone in the following year==.",
   "gap": 218,
-  "url": "https://dl.ndl.go.jp/pid/991109/1/345"
+  "url": "https://dl.ndl.go.jp/pid/991109/1/345",
+  "cite": "Zokushi gusho 49"
  },
  {
   "year": 1580,
@@ -5447,15 +5593,16 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 49",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 49",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
   "text": "==彗星見==。",
   "en": "[9th month of 1580, day not given, October 1580:] ==a broom star was seen==.",
   "gap": 215,
-  "url": "https://dl.ndl.go.jp/pid/991109/1/347"
+  "url": "https://dl.ndl.go.jp/pid/991109/1/347",
+  "cite": "Zokushi gusho 49"
  },
  {
   "year": 1596,
@@ -5474,15 +5621,16 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 51",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 51",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
   "text": "==彗星見==。",
   "en": "[5th month of 1596, day not given, June:] ==a broom star was seen==.",
   "gap": 199,
-  "url": "https://dl.ndl.go.jp/pid/991109/1/362"
+  "url": "https://dl.ndl.go.jp/pid/991109/1/362",
+  "cite": "Zokushi gusho 51"
  },
  {
   "year": 1607,
@@ -5517,7 +5665,8 @@
   "text": "八月五日乙丑，晴。==東西客星出，如月光==。希代之由，人々稱之。",
   "en": "8th month, 5th day, yichou [25 September 1607], clear. ==Guest stars came out in the east and in the west, like the light of the Moon==. People say that such a thing is rare in any age.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/782853/1/520"
+  "url": "https://dl.ndl.go.jp/pid/782853/1/520",
+  "cite": "Takasuke sukune hinamiki, 1607"
  },
  {
   "year": 1607,
@@ -5553,7 +5702,8 @@
   "en": "20th day, gengchen [10 October 1607]: ==on the night of the 5th of this month a guest star appeared in the northeast. Two ken of its light were red and the rest was white==.",
   "note": "The ken is a measure of about 2 meters, used here for a length in the sky. The entry goes on to say that the whole was more than seven ken long, and recalls the guest star seen under Emperor Wu of Han.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/782853/1/520"
+  "url": "https://dl.ndl.go.jp/pid/782853/1/520",
+  "cite": "Takasuke sukune hinamiki, 1607"
  },
  {
   "year": 1607,
@@ -5572,15 +5722,16 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 52",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 52",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
   "text": "〇八日戊辰，==客星見寅方，後見坤方==。",
   "en": "[8th month,] 8th day, wuchen [28 September 1607]: ==a guest star was seen in the east-northeast and later in the southwest==.",
   "gap": 188,
-  "url": "https://dl.ndl.go.jp/pid/991109/1/373"
+  "url": "https://dl.ndl.go.jp/pid/991109/1/373",
+  "cite": "Zokushi gusho 52"
  },
  {
   "year": 1618,
@@ -5615,7 +5766,8 @@
   "text": "九日乙未，晴。==此曉，丑寅角彗星出現，三尺，是忠利初所見付也==。東西有客星。",
   "en": "[7th month,] 9th day, yiwei [28 August 1618], clear. ==Before dawn today a broom star appeared in the northeast, 3 chi long. [My son] Tadatoshi was the first to notice it==. There are guest stars in the east and in the west.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/3450649/1/411"
+  "url": "https://dl.ndl.go.jp/pid/3450649/1/411",
+  "cite": "Takasuke sukune hinamiki, 1618"
  },
  {
   "year": 1618,
@@ -5656,7 +5808,8 @@
   "text": "十月八日，曇。==去九月廿二ヨリ，至東辰，白雲氣立也。夜中丑刻終也==。諸人見之，各恠恐怖申了。",
   "en": "10th month, 8th day [24 November 1618], cloudy. ==Since the 22nd day of last month [8 November] a white cloud has been standing in the east-southeast. It ends in the night at the hour of the ox, 1 to 3 a.m.== Everyone has seen it, thinks it strange and is afraid.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/3450649/1/414"
+  "url": "https://dl.ndl.go.jp/pid/3450649/1/414",
+  "cite": "Bonshun nikki, 1618"
  },
  {
   "year": 1618,
@@ -5697,7 +5850,8 @@
   "text": "十三日戊辰，雨天。昨宵五更過ニ==彗星東方より出申候。日出之時光氣やうよ廣大ニて，長一丈半許==",
   "en": "[10th month,] 13th day, wuchen [29 November 1618], rain. Last night after the fifth watch ==the broom star came out in the east. At sunrise its light was vast, about one and a half zhang long==",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/3450649/1/416"
+  "url": "https://dl.ndl.go.jp/pid/3450649/1/416",
+  "cite": "Yasushige kyoki, 1618"
  },
  {
   "year": 1618,
@@ -5732,7 +5886,8 @@
   "text": "十二日，晴。==彗星東方ニ出現，至寅刻現，光氣大也==。諸人恠也。",
   "en": "[10th month,] 12th day [28 November 1618], clear. ==The broom star appeared in the east. It showed at the hour of the tiger, 3 to 5 a.m., and its light was great==. Everyone thought it strange.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/3450649/1/414"
+  "url": "https://dl.ndl.go.jp/pid/3450649/1/414",
+  "cite": "Bonshun nikki, 1618"
  },
  {
   "year": 1618,
@@ -5767,7 +5922,8 @@
   "text": "八日，==彗星東ニ出現，光耀一丈計在之==。晨鐘ヨリ聊已前ニ出現。",
   "en": "[10th month,] 8th day [24 November 1618]: ==a broom star appeared in the east, its light about one zhang long==. It came out a little before the morning bell.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/3450649/1/415"
+  "url": "https://dl.ndl.go.jp/pid/3450649/1/415",
+  "cite": "Gien jugo nikki, 1618"
  },
  {
   "year": 1618,
@@ -5792,8 +5948,8 @@
    ]
   ],
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 53",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 53",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -5801,7 +5957,8 @@
   "en": "[10th month,] 11th day, bingyin [27 November 1618]: ==a broom star was seen in the east at sunrise, more than one zhang long==.",
   "gap": 177,
   "url": "https://dl.ndl.go.jp/pid/991109/1/388",
-  "at": "Edo (Tokyo)"
+  "at": "Edo (Tokyo)",
+  "cite": "Zokushi gusho 53"
  },
  {
   "year": 1618,
@@ -5836,7 +5993,8 @@
   "text": "廿五日庚辰，==曉彗星出，自東方聊如寄北方==。",
   "en": "[10th month,] 25th day, gengchen [11 December 1618]: ==before dawn the broom star came out. From the east it seemed to have drawn a little toward the north==.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/3450649/1/413"
+  "url": "https://dl.ndl.go.jp/pid/3450649/1/413",
+  "cite": "Takasuke sukune hinamiki, 1618"
  },
  {
   "year": 1664,
@@ -5878,7 +6036,8 @@
   "en": "[10th month,] 12th day [29 November 1664]: ==tonight a guest star appeared in the southeast==.",
   "gap": 179,
   "url": "https://dl.ndl.go.jp/pid/772967/1/261",
-  "note": "The two parts stand on different halves of the page and are shown side by side."
+  "note": "The two parts stand on different halves of the page and are shown side by side.",
+  "cite": "Tokugawa jikki, 1664"
  },
  {
   "year": 1664,
@@ -5905,8 +6064,8 @@
    "culture": "Japan"
   },
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, the reign of Reigen",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, the reign of Reigen",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -5914,7 +6073,8 @@
   "en": "[10th month,] 8th day [25 November 1664]: a shooting star, with a sound like thunder. ==These days there is a broom star, seen in the southeast==. It is said to have been gone by the 12th month.",
   "note": "A note in small letters adds that it was perhaps seen at dawn.",
   "gap": 131,
-  "url": "https://dl.ndl.go.jp/pid/991110/1/83"
+  "url": "https://dl.ndl.go.jp/pid/991110/1/83",
+  "cite": "Zokushi gusho"
  },
  {
   "year": 1665,
@@ -5947,8 +6107,8 @@
    "culture": "Japan"
   },
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, the reign of Reigen",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, the reign of Reigen",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -5956,7 +6116,8 @@
   "en": "[2nd month, March or early April 1665:] ==these days there is a broom star, seen in the east-northeast. It is seen at dawn. It was gone by the first ten days of the 3rd month [mid-April to late April]==.",
   "note": "The print has a different character of the same sound for \"broom\". The two parts of the entry stand side by side here; on the page they are at the foot of one block of lines and the head of the next.",
   "gap": 130,
-  "url": "https://dl.ndl.go.jp/pid/991110/1/84"
+  "url": "https://dl.ndl.go.jp/pid/991110/1/84",
+  "cite": "Zokushi gusho"
  },
  {
   "year": 1668,
@@ -5991,7 +6152,8 @@
   "text": "正月二十八日，==乾の方より巽の方に竿の如き白氣立==，夜四時頃消る。",
   "en": "1st month, 28th day [10 March 1668]: ==a white vapor like a pole stood from the northwest toward the southeast==. It faded at about 10 at night.",
   "gap": 181,
-  "url": "https://dl.ndl.go.jp/pid/949631/1/31"
+  "url": "https://dl.ndl.go.jp/pid/949631/1/31",
+  "cite": "Buko nenpyo, 1668"
  },
  {
   "year": 1668,
@@ -6018,15 +6180,16 @@
    "culture": "Japan"
   },
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, the reign of Reigen",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, the reign of Reigen",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
   "text": "〇廿七日丙寅，==西方有白氣，二丈可，如柱，自日初入每夜見，至戌刻消散。至二月上旬滅==。",
   "en": "[1st month,] 27th day, bingyin [9 March 1668]: ==there was a white vapor in the west, about two zhang long and like a pillar. It was seen every night from the time when the Sun had just set, and it melted away by the hour of the dog, 7 to 9 p.m. It was gone by the first ten days of the 2nd month [the second half of March]==.",
   "gap": 127,
-  "url": "https://dl.ndl.go.jp/pid/991110/1/89"
+  "url": "https://dl.ndl.go.jp/pid/991110/1/89",
+  "cite": "Zokushi gusho"
  },
  {
   "year": 1680,
@@ -6053,8 +6216,8 @@
    "culture": "Japan"
   },
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, the reign of Reigen",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, the reign of Reigen",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -6062,7 +6225,8 @@
   "en": "[11th month,] 3rd day, wuwu [23 December 1680]: ==there was a broom star in the west-southwest, more than five zhang long==.",
   "note": "Notes in small letters add that at first no star was seen, only a white vapor, and that the star was seen a little by the middle of the month. The chronicle names its source: the diaries of several court nobles.",
   "gap": 115,
-  "url": "https://dl.ndl.go.jp/pid/991110/1/117"
+  "url": "https://dl.ndl.go.jp/pid/991110/1/117",
+  "cite": "Zokushi gusho"
  },
  {
   "year": 1680,
@@ -6104,7 +6268,8 @@
   "en": "Last day of the 11th month [19 January 1681]: from the hour of the rooster, 5 to 7 p.m., ==there was a white vapor toward the southwest, more than 2 shaku wide and more than 20 ken long==. The star at its root is called the star of the long sky. It was gone in the 12th month.",
   "note": "A shaku is about 30 centimeters and a ken about 2 meters, used here for sizes in the sky.",
   "gap": 169,
-  "url": "https://dl.ndl.go.jp/pid/949631/1/34"
+  "url": "https://dl.ndl.go.jp/pid/949631/1/34",
+  "cite": "Buko nenpyo, 1680"
  },
  {
   "year": 1689,
@@ -6131,8 +6296,8 @@
    "culture": "Japan"
   },
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, the reign of Higashiyama",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, the reign of Higashiyama",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -6182,7 +6347,8 @@
   "en": "[10th month,] 4th day [10 November 1695]: there was a lecture on the Book of Changes. ==The astronomers had reported that before dawn on the 25th of last month [1 November] a white vapor rose in the southeast, about 5 or 6 ken long==, and so",
   "note": "The sentence goes on to say that the shogun ordered the monk Ryuko to pray. A ken is about 2 meters, used here for a length in the sky.",
   "gap": 148,
-  "url": "https://dl.ndl.go.jp/pid/772968/1/259"
+  "url": "https://dl.ndl.go.jp/pid/772968/1/259",
+  "cite": "Tokugawa jikki, 1695"
  },
  {
   "year": 1702,
@@ -6215,8 +6381,8 @@
    "culture": "Japan"
   },
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, the reign of Higashiyama",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, the reign of Higashiyama",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -6224,7 +6390,8 @@
   "en": "[2nd month,] 3rd day, yimao [1 March 1702]: ==when the Sun had just set, there was a white vapor like a pillar, about 20 zhang long, seen in the southwest==.",
   "note": "A note in small letters says that it was seen for a day or two, and that some took it for a broom star.",
   "gap": 93,
-  "url": "https://dl.ndl.go.jp/pid/991110/1/172"
+  "url": "https://dl.ndl.go.jp/pid/991110/1/172",
+  "cite": "Zokushi gusho"
  },
  {
   "year": 1742,
@@ -6260,7 +6427,8 @@
   "en": "==From the last ten days of the 1st month [late February or early March 1742] a broom star came out in the east at about 4 in the morning==.",
   "note": "Small letters give its length as 1 shaku 5 sun, about 45 centimeters.",
   "gap": 107,
-  "url": "https://dl.ndl.go.jp/pid/949631/1/57"
+  "url": "https://dl.ndl.go.jp/pid/949631/1/57",
+  "cite": "Buko nenpyo, 1742"
  },
  {
   "year": 1744,
@@ -6302,7 +6470,8 @@
   "en": "==From the first ten days of the 11th month [the second half of December 1743] a strange star appeared night after night in the west==.",
   "note": "A note in small letters adds: \"It is called the ear-of-rice star.\"",
   "gap": 106,
-  "url": "https://dl.ndl.go.jp/pid/949631/1/57"
+  "url": "https://dl.ndl.go.jp/pid/949631/1/57",
+  "cite": "Buko nenpyo, 1743"
  },
  {
   "year": 1744,
@@ -6329,15 +6498,16 @@
    "culture": "Japan"
   },
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, the reign of Sakuramachi",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, the reign of Sakuramachi",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
   "text": "==頃日有彗星，見西，至翌年正月中旬滅==。",
   "en": "[11th month of 1743, December:] ==these days there is a broom star, seen in the west. It was gone by the middle of the 1st month of the next year [late February 1744]==.",
   "gap": 52,
-  "url": "https://dl.ndl.go.jp/pid/991110/1/290"
+  "url": "https://dl.ndl.go.jp/pid/991110/1/290",
+  "cite": "Zokushi gusho"
  },
  {
   "year": 1759,
@@ -6364,8 +6534,8 @@
    "culture": "Japan"
   },
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, the reign of Momozono",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, the reign of Momozono",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
@@ -6373,7 +6543,8 @@
   "en": "4th month, 1st day, xinhai [27 April 1759]: ==there was a broom star, seen in Kaga, one zhang long==.",
   "note": "Kaga is the province around Kanazawa, on the Sea of Japan. A note in small letters adds that the star was no longer seen by the middle of the month.",
   "gap": 36,
-  "url": "https://dl.ndl.go.jp/pid/991110/1/337"
+  "url": "https://dl.ndl.go.jp/pid/991110/1/337",
+  "cite": "Zokushi gusho"
  },
  {
   "year": 1769,
@@ -6415,7 +6586,8 @@
   "en": "==From the last ten days of the 7th month to the first ten days of the 8th month [late August to mid-September 1769] a strange star appeared, several jo long and like a broom==.",
   "note": "A jo is about 3 meters, used here for a length in the sky. A note in small letters adds: \"It is called the ear-of-rice star.\"",
   "gap": 80,
-  "url": "https://dl.ndl.go.jp/pid/949631/1/71"
+  "url": "https://dl.ndl.go.jp/pid/949631/1/71",
+  "cite": "Buko nenpyo, 1769"
  },
  {
   "year": 1769,
@@ -6451,7 +6623,8 @@
   "en": "[7th month, 10th day, 11 August 1769:] ==these days a broom star came out in the northeast. It grew longer and longer, until it covered half the sky==",
   "note": "One character of the print is blurred. It is read here as \"covered\".",
   "gap": 74,
-  "url": "https://dl.ndl.go.jp/pid/772971/1/156"
+  "url": "https://dl.ndl.go.jp/pid/772971/1/156",
+  "cite": "Tokugawa jikki, 1769"
  },
  {
   "year": 1769,
@@ -6484,15 +6657,16 @@
    "culture": "Japan"
   },
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, the reign of Go-Sakuramachi",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, the reign of Go-Sakuramachi",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
   "text": "〇廿六日丙午，==有彗星，見東，々行，光芒益長三丈==。",
   "en": "[7th month,] 26th day, bingwu [27 August 1769]: ==there was a broom star, seen in the east and moving east. Its rays grew longer, to three zhang==.",
   "gap": 26,
-  "url": "https://dl.ndl.go.jp/pid/991110/1/367"
+  "url": "https://dl.ndl.go.jp/pid/991110/1/367",
+  "cite": "Zokushi gusho"
  },
  {
   "year": 1769,
@@ -6525,15 +6699,16 @@
    "culture": "Japan"
   },
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, the reign of Go-Sakuramachi",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, the reign of Go-Sakuramachi",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
   "text": "〇廿九日戊申，==有彗星，見西，夕見，長二尺，凡七日而不見==。",
   "en": "[9th month,] 29th day, wushen [28 October 1769]: ==there was a broom star in the west, seen in the evening and 2 chi long. After about seven days it was no longer seen==.",
   "gap": 26,
-  "url": "https://dl.ndl.go.jp/pid/991110/1/369"
+  "url": "https://dl.ndl.go.jp/pid/991110/1/369",
+  "cite": "Zokushi gusho"
  },
  {
   "year": 1770,
@@ -6566,15 +6741,16 @@
    "culture": "Japan"
   },
   "who": "Yanagihara Norimitsu, court noble",
-  "work": "Zoku shigusho, the reign of Go-Sakuramachi",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, the reign of Go-Sakuramachi",
+  "short": "Zokushi gusho, 1798",
   "how": "Compiled in the 1790s from diaries and chronicles, which it names after each entry.",
   "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
   "lang": "zh",
   "text": "〇二日丁未，==有孛星，光芒四出一尺所，見牽牛及紫微邊，但夜々異所，凡十日不見==。",
   "en": "[6th month,] 2nd day, dingwei [24 June 1770]: ==there was a bushy star with rays about 1 chi long on all sides. It was seen near Qianniu [in Capricornus] and Ziwei [the stars around the north pole], in a different place each night. After about ten days it was no longer seen==.",
   "gap": 25,
-  "url": "https://dl.ndl.go.jp/pid/991110/1/371"
+  "url": "https://dl.ndl.go.jp/pid/991110/1/371",
+  "cite": "Zokushi gusho"
  },
  {
   "year": 1770,
@@ -6610,7 +6786,8 @@
   "en": "==In the summer of this year [1770] a bushy star came out in the middle of the sky. It had a halo on all sides and was about 1 shaku across==.",
   "note": "A shaku is about 30 centimeters, used here for a size in the sky.",
   "gap": 73,
-  "url": "https://dl.ndl.go.jp/pid/772971/1/169"
+  "url": "https://dl.ndl.go.jp/pid/772971/1/169",
+  "cite": "Tokugawa jikki, 1770"
  },
  {
   "year": 1784,
@@ -6657,7 +6834,8 @@
   "text": "〇==舊冬二十七日頃より，正月三日頃にいたり，彗星坤の方に顯る==。",
   "en": "==From about the 27th of last winter's final month to about the 3rd of the 1st month [19 to 24 January 1784] a broom star appeared in the southwest==.",
   "gap": 65,
-  "url": "https://dl.ndl.go.jp/pid/949631/1/84"
+  "url": "https://dl.ndl.go.jp/pid/949631/1/84",
+  "cite": "Buko nenpyo, 1784"
  },
  {
   "year": 1807,
@@ -6698,7 +6876,8 @@
   "text": "〇==此頃西の方に箒星出る==。",
   "en": "[8th month of 1807, late September:] ==at about this time a broom star came out in the west==.",
   "gap": 42,
-  "url": "https://dl.ndl.go.jp/pid/949631/1/101"
+  "url": "https://dl.ndl.go.jp/pid/949631/1/101",
+  "cite": "Buko nenpyo, 1807"
  },
  {
   "year": 1811,
@@ -6740,7 +6919,8 @@
   "en": "==In the first ten days of the 8th month [the second half of September 1811] a broom star came out in the north every night at dusk==.",
   "note": "A note in small letters adds: \"In the last ten days it is seen in the west, and also before dawn in the east.\"",
   "gap": 38,
-  "url": "https://dl.ndl.go.jp/pid/949631/1/104"
+  "url": "https://dl.ndl.go.jp/pid/949631/1/104",
+  "cite": "Buko nenpyo, 1811"
  },
  {
   "year": 1824,
@@ -6775,7 +6955,8 @@
   "text": "〇==十二月二日より，卯辰の方に彗星現る==。",
   "en": "==From the 2nd day of the 12th month [2 January 1824] a broom star appeared in the east-southeast==.",
   "gap": 25,
-  "url": "https://dl.ndl.go.jp/pid/949631/1/114"
+  "url": "https://dl.ndl.go.jp/pid/949631/1/114",
+  "cite": "Buko nenpyo, 1823"
  },
  {
   "year": 1825,
@@ -6816,7 +6997,8 @@
   "text": "〇==八月東南に彗星現る==。",
   "en": "==In the 8th month [the second half of September or early October 1825] a broom star appeared in the southeast==.",
   "gap": 24,
-  "url": "https://dl.ndl.go.jp/pid/949631/1/115"
+  "url": "https://dl.ndl.go.jp/pid/949631/1/115",
+  "cite": "Buko nenpyo, 1825"
  },
  {
   "year": 1843,
@@ -6869,7 +7051,8 @@
   "text": "==當月七日の初昏，西南の方に當り，其幅一度半，長さ四十度餘の白氣の如き物相見え申候==。尤も四日五日頃よりも，少々雲間に見え申候へ共，聢と見極も仕兼ね候處，==翌八日の夜，長さ五十度に亘り相見え申候。連夜同樣に相見え候上は，全く彗星の芒光にも可有之と奉存候==。",
   "en": "==On the 7th of this month [7 March 1843], as night fell, something like a white vapor was seen in the southwest, 1.5 degrees wide and more than 40 degrees long==. Since about the 4th and 5th it had been glimpsed between the clouds, but we could not make it out for certain. ==On the night of the 8th it was seen stretching over 50 degrees. As it is seen in the same way night after night, we think that it must be the rays of a broom star==.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/3441760/1/187"
+  "url": "https://dl.ndl.go.jp/pid/3441760/1/187",
+  "cite": "Ukiyo no arisama, 1843"
  },
  {
   "year": 1843,
@@ -6904,7 +7087,8 @@
   "text": "當月上旬以來，==昏，白氣出現於申酉之方，其形如布，長數十丈，戌刻後沒==。",
   "en": "Since the first ten days of this month [early March 1843], ==at dusk a white vapor has appeared in the west-southwest. Its shape is like a strip of cloth, several tens of zhang long. It sets after the hour of the dog, 7 to 9 p.m.==",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/3441760/1/143"
+  "url": "https://dl.ndl.go.jp/pid/3441760/1/143",
+  "cite": "Ukiyo no arisama, 1843"
  },
  {
   "year": 1853,
@@ -6946,7 +7130,8 @@
   "en": "==From the 17th day of the same month [the 7th month, 21 August 1853], from dusk, a broom star appeared in the west-northwest==.",
   "note": "A note in small letters adds: \"It is also called the sword star. Until the 22nd it was seen drawing little by little toward the north. After that it was cloudy and it was not seen.\"",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/949631/1/139"
+  "url": "https://dl.ndl.go.jp/pid/949631/1/139",
+  "cite": "Buko nenpyo, 1853"
  },
  {
   "year": 1858,
@@ -6987,7 +7172,8 @@
   "text": "〇==八月初旬より彗星，宵は乾の方，曉は艮の方に現る事毎夜也。光芒北に靡て甚長し==。次第にちいさくなり，坤の方へより光芒南へ靡けるが，九月中旬に至りて見えずなりぬ。",
   "en": "==From the first ten days of the 8th month [September 1858] a broom star appeared every night, in the evening in the northwest and before dawn in the northeast. Its rays streamed to the north and were very long==. Little by little it grew smaller and drew toward the southwest, and its rays streamed to the south. By the middle of the 9th month [the second half of October] it was no longer seen.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/949631/1/153"
+  "url": "https://dl.ndl.go.jp/pid/949631/1/153",
+  "cite": "Buko nenpyo, 1858"
  },
  {
   "year": 1861,
@@ -7029,7 +7215,8 @@
   "en": "==From the night of the 22nd of the same month [the 5th month, 29 June 1861] a strange star appeared in the north-northwest. Its rays stretched upright and were long==.",
   "note": "A note in small letters adds: \"It is called the ear-of-rice star. After that it was cloudy and it was not seen. It appeared again on the night of the 28th.\"",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/949631/1/160"
+  "url": "https://dl.ndl.go.jp/pid/949631/1/160",
+  "cite": "Buko nenpyo, 1861"
  },
  {
   "year": 1862,
@@ -7070,7 +7257,8 @@
   "text": "〇==廿六七日頃，彗星乾の方に現ず。光芒甚微なり==。",
   "en": "[7th month:] ==at about the 26th and 27th [21 and 22 August 1862] a broom star appeared in the northwest. Its rays were very faint==.",
   "gap": 0,
-  "url": "https://dl.ndl.go.jp/pid/949631/1/162"
+  "url": "https://dl.ndl.go.jp/pid/949631/1/162",
+  "cite": "Buko nenpyo, 1862"
  },
  {
   "year": 1090,
@@ -7225,7 +7413,8 @@
    "date": "Mar 29",
    "culture": "Japan"
   },
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Meigetsuki, Karoku 1"
  },
  {
   "year": 1239,
@@ -7293,7 +7482,8 @@
   "text": "[仁治]==二年、正五彗星見==。",
   "en": "[Ninji] ==2nd year, 1st month, 5th day [17 February 1241]: a broom star was seen.==",
   "at": "Japan",
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Konen dairyakki"
  },
  {
   "year": 1273,
@@ -7329,7 +7519,8 @@
    "date": "Apr 12",
    "culture": "Japan"
   },
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Hojo kudaiki"
  },
  {
   "year": 1273,
@@ -7365,7 +7556,8 @@
    "date": "Oct 17",
    "culture": "Japan"
   },
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Moromoriki, 1345"
  },
  {
   "year": 1277,
@@ -7407,7 +7599,8 @@
    "date": "Mar 8",
    "culture": "Japan"
   },
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Moromoriki, 1345"
  },
  {
   "year": 1297,
@@ -7521,7 +7714,8 @@
    "date": "Oct 23",
    "culture": "Japan"
   },
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Hojo kudaiki"
  },
  {
   "year": 1301,
@@ -7569,7 +7763,8 @@
    "date": "Sep 16",
    "culture": "Japan"
   },
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Moromoriki, 1345"
  },
  {
   "year": 1330,
@@ -7610,7 +7805,8 @@
    "date": "Apr 7",
    "culture": "Japan"
   },
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Moromoriki, 1345"
  },
  {
   "year": 1378,
@@ -7652,7 +7848,8 @@
    "date": "Sep 30",
    "culture": "Japan"
   },
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Gukanki, Eiwa 4"
  },
  {
   "year": 1379,
@@ -7900,7 +8097,8 @@
    "date": "May 8",
    "culture": "Japan"
   },
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Takasuke sukune hinamiki, 1620"
  },
  {
   "year": 1664,
@@ -8007,7 +8205,8 @@
   "note": "The name Dou can mean the Northern Dipper or the Southern Dipper, which is in Sagittarius. The entry does not say which.",
   "gap": 79,
   "at": "Ryukyu",
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Kyuyo 6"
  },
  {
   "year": 1682,
@@ -8042,7 +8241,8 @@
   "note": "Tokumatsu was the young son of the shogun Tokugawa Tsunayoshi.",
   "gap": 118,
   "at": "Japan",
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Ichiwa ichigen 13"
  },
  {
   "year": 1682,
@@ -8078,7 +8278,8 @@
   "held": "A manuscript of the Kyuyo can be viewed on the website of the National Archives of Japan. We have not found the page of this entry in it.",
   "gap": 48,
   "at": "Ryukyu",
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Kyuyo 8"
  },
  {
   "year": 1702,
@@ -8155,7 +8356,8 @@
   "note": "The fifth watch is the last part of the night, before dawn.",
   "gap": 3,
   "at": "Ryukyu",
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Kyuyo 13"
  },
  {
   "year": 1744,
@@ -8174,7 +8376,8 @@
   "note": "The first watch is the early evening, and the fifth watch is the last part of the night.",
   "gap": 0,
   "at": "Ryukyu",
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Kyuyo 13"
  },
  {
   "year": 1759,
@@ -8192,7 +8395,8 @@
   "held": "A manuscript of the Kyuyo can be viewed on the website of the National Archives of Japan. We have not found the page of this entry in it.",
   "gap": 0,
   "at": "Ryukyu",
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Kyuyo 15"
  },
  {
   "year": 1769,
@@ -8211,7 +8415,8 @@
   "note": "The hour of the rat is about 11 at night to 1 in the morning.",
   "gap": 0,
   "at": "Ryukyu",
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Kyuyo 15"
  },
  {
   "year": 1771,
@@ -8230,8 +8435,8 @@
    ]
   ],
   "who": "Yanagiwara Norimitsu, court noble",
-  "work": "Zoku shigusho, chapter 79",
-  "short": "Zoku shigusho, 1798",
+  "work": "Zokushi gusho, chapter 79",
+  "short": "Zokushi gusho, 1798",
   "how": "A history of the court in Kyoto from the diaries of the nobles. The author was at court when the comet was seen, and he cites his own diary.",
   "print": "Printed in Tokyo in 1902. National Diet Library.",
   "url": "https://dl.ndl.go.jp/pid/991110/1/374",
@@ -8264,7 +8469,8 @@
   "held": "A manuscript of the Kyuyo can be viewed on the website of the National Archives of Japan. We have not found the page of this entry in it.",
   "gap": 0,
   "at": "Ryukyu",
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Kyuyo 20"
  },
  {
   "year": 1825,
@@ -8282,7 +8488,8 @@
   "held": "A manuscript of the Kyuyo can be viewed on the website of the National Archives of Japan. We have not found the page of this entry in it.",
   "gap": 0,
   "at": "Ryukyu",
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Kyuyo 20"
  },
  {
   "year": 1831,
@@ -8300,7 +8507,8 @@
   "held": "A manuscript of the Kyuyo can be viewed on the website of the National Archives of Japan. We have not found the page of this entry in it.",
   "gap": 0,
   "at": "Ryukyu",
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Kyuyo 20"
  },
  {
   "year": 1835,
@@ -8319,7 +8527,8 @@
   "note": "This is about 7 to 8 in the evening.",
   "gap": 0,
   "at": "Ryukyu",
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Kyuyo 21"
  },
  {
   "year": 1843,
@@ -8433,7 +8642,8 @@
   "note": "The hours of the dog and the pig are about 7 to 11 in the evening.",
   "gap": 0,
   "at": "Ryukyu",
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Kyuyo 23"
  },
  {
   "year": 1858,
@@ -8470,7 +8680,8 @@
   "held": "A manuscript of the Kyuyo can be viewed on the website of the National Archives of Japan. We have not found the page of this entry in it.",
   "gap": 0,
   "at": "Ryukyu",
-  "lang": "zh"
+  "lang": "zh",
+  "cite": "Kyuyo 24"
  },
  {
   "year": 1862,

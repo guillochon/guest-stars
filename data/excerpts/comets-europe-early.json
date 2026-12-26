@@ -665,7 +665,8 @@
   "note": "The eleventh hour is about an hour before sunset.",
   "by": "J. C. Rolfe, Suetonius (Loeb Classical Library)",
   "by_url": "https://archive.org/details/suetonius01suet/page/n154",
-  "at": "Rome"
+  "at": "Rome",
+  "cite": "Suetonius, Life of Julius Caesar 88"
  },
  {
   "year": -44,
@@ -759,7 +760,8 @@
   "print": "Printed in Paris in 1827 (Bibliotheca classica Latina).",
   "by": "John Bostock and H. T. Riley, The Natural History of Pliny (London, 1855)",
   "by_url": "https://archive.org/details/naturalhistoryof01plinuoft/page/n89",
-  "at": "Rome"
+  "at": "Rome",
+  "cite": "Pliny, Natural History 2.23"
  },
  {
   "year": -32,
@@ -1382,7 +1384,8 @@
   "print": "Latin text printed in London in 1921 (Loeb Classical Library).",
   "by": "David Magie, The Scriptores Historiae Augustae (Loeb Classical Library)",
   "by_url": "https://archive.org/details/scriptoreshistor01camb/page/n342",
-  "at": "Rome"
+  "at": "Rome",
+  "cite": "Historia Augusta, Life of Commodus 16"
  },
  {
   "year": 193,
@@ -2986,7 +2989,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Paul the Deacon, History of the Lombards 5.31"
  },
  {
   "year": 678,
@@ -3420,7 +3424,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Byzantium"
-  }
+  },
+  "cite": "Leo Grammaticus, Chronographia"
  },
  {
   "year": 817,
@@ -3502,7 +3507,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Francia"
-  }
+  },
+  "cite": "The Astronomer, Life of Emperor Louis"
  },
  {
   "year": 837,
@@ -3562,7 +3568,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Francia"
-  }
+  },
+  "cite": "The Astronomer, Life of Emperor Louis"
  },
  {
   "year": 837,
@@ -3597,7 +3604,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Francia"
-  }
+  },
+  "cite": "Annales Fuldenses 837"
  },
  {
   "year": 839,
@@ -3721,7 +3729,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Francia"
-  }
+  },
+  "cite": "Annales Fuldenses 841"
  },
  {
   "year": 864,
@@ -3756,7 +3765,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Fleury 864"
  },
  {
   "year": 867,
@@ -3791,7 +3801,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Admont 867"
  },
  {
   "year": 868,
@@ -3879,7 +3890,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annales Fuldenses 875"
  },
  {
   "year": 882,
@@ -3920,7 +3932,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annales Fuldenses 882"
  },
  {
   "year": 891,
@@ -4008,7 +4021,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Corvey 891"
  },
  {
   "year": 892,
@@ -4049,7 +4063,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Saint-Aubin 892"
  },
  {
   "year": 904,
@@ -4246,7 +4261,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": ""
-  }
+  },
+  "cite": "Annals of Corvey 912"
  },
  {
   "year": 912,
@@ -4282,7 +4298,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": ""
-  }
+  },
+  "cite": "Annals of St. Gallen 912"
  },
  {
   "year": 912,
@@ -4490,7 +4507,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Regino of Prüm (continuation), Chronicle 942"
  },
  {
   "year": 942,
@@ -4573,7 +4591,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Saint Boniface 943"
  },
  {
   "year": 959,
@@ -4738,7 +4757,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Corvey 975"
  },
  {
   "year": 975,
@@ -4832,7 +4852,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Saint-Bénigne 989"
  },
  {
   "year": 989,
@@ -4873,7 +4894,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annales Quedlinburgenses 989"
  },
  {
   "year": 989,
@@ -5137,7 +5159,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Sigebert of Gembloux, Chronicle 1005"
  },
  {
   "year": 1010,
@@ -5208,7 +5231,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Bari 1015"
  },
  {
   "year": 1017,
@@ -5278,7 +5302,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annales Quedlinburgenses 1018"
  },
  {
   "year": 1018,
@@ -5325,7 +5350,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Deeds of the Bishops of Cambrai 3"
  },
  {
   "year": 1023,
@@ -5461,7 +5487,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Saint-Pierre at Châlons 1064"
  },
  {
   "year": 1066,
@@ -5684,7 +5711,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Chronicle of Saint Andrew 2.32"
  },
  {
   "year": 1067,
@@ -5720,7 +5748,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Bari 1067"
  },
  {
   "year": 1067,
@@ -5755,7 +5784,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Cava 1067"
  },
  {
   "year": 1078,
@@ -5878,7 +5908,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "England"
-  }
+  },
+  "cite": "Annals of Margam 1097"
  },
  {
   "year": 1097,
@@ -5913,7 +5944,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": ""
-  }
+  },
+  "cite": "Sigebert of Gembloux, Chronicle 1097"
  },
  {
   "year": 1098,
@@ -6032,7 +6064,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Fulcher of Chartres, History of the expedition to Jerusalem 2.35"
  },
  {
   "year": 1106,
@@ -6091,7 +6124,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Blandain Abbey 1106"
  },
  {
   "year": 1106,
@@ -6138,7 +6172,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Angers and Vendôme 1106"
  },
  {
   "year": 1109,
@@ -6214,7 +6249,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Corvey 1110"
  },
  {
   "year": 1110,
@@ -6262,7 +6298,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "England"
-  }
+  },
+  "cite": "John of Worcester, Chronicle 1110"
  },
  {
   "year": 1110,
@@ -6297,7 +6334,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Sigebert of Gembloux (continuation), Chronicle 1110"
  },
  {
   "year": 1114,
@@ -6338,7 +6376,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "England"
-  }
+  },
+  "cite": "Annals of Waverley 1114"
  },
  {
   "year": 1115,
@@ -6421,7 +6460,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Fulcher of Chartres, History of the expedition to Jerusalem 3"
  },
  {
   "year": 1132,
@@ -6463,7 +6503,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "John of Worcester, Chronicle 1132"
  },
  {
   "year": 1132,
@@ -6498,7 +6539,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Saxon Annalist, Chronicle 1132"
  },
  {
   "year": 1135,
@@ -6533,7 +6575,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Continuation of Sigebert of Gembloux 1135"
  },
  {
   "year": 1145,
@@ -6568,7 +6611,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Zwiefalten 1145"
  },
  {
   "year": 1145,
@@ -6609,7 +6653,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Saint-Aubin 1145"
  },
  {
   "year": 1147,
@@ -6651,7 +6696,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Brauweiler 1147"
  },
  {
   "year": 1155,
@@ -6692,7 +6738,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of an Austrian monastery 1155"
  },
  {
   "year": 1165,
@@ -6944,7 +6991,8 @@
   "text": "Anno 1222. ==de mense Augusti circa Kalendas Septembris apparuit in occidente stella cometa, fuit crinita==; et in altero mense circa 10. horam noctis luna tota obscurata est.",
   "en": "In the year 1222, ==in the month of August, about 1 September, a comet appeared in the west; it had hair==; and in the next month, about the 10th hour of the night, the whole moon was darkened.",
   "print": "Printed in Hanover in 1863 (Monumenta Germaniae Historica, Scriptores 18, p. 809).",
-  "at": "Europe"
+  "at": "Europe",
+  "cite": "Annals of Bergamo 1222"
  },
  {
   "year": 1222,
@@ -6991,7 +7039,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Verona 1222"
  },
  {
   "year": 1223,
@@ -7079,7 +7128,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Matthew Paris, Greater Chronicle, 1223"
  },
  {
   "year": 1239,
@@ -7127,7 +7177,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Thomas of Spalato, History of the Bishops of Salona and Spalato 36"
  },
  {
   "year": 1240,
@@ -7168,7 +7219,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Rolandino of Padua, Chronicle of the March of Treviso"
  },
  {
   "year": 1240,
@@ -7203,7 +7255,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Worcester 1240"
  },
  {
   "year": 1250,
@@ -7327,7 +7380,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Universal Chronicle of Metz 1254"
  },
  {
   "year": 1260,
@@ -7474,7 +7528,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Martin of Opava, Chronicle of the Popes and Emperors 1264"
  },
  {
   "year": 1264,
@@ -7540,7 +7595,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Guglielmo Ventura, Memorial 5"
  },
  {
   "year": 1264,
@@ -7581,7 +7637,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Shorter Annals of Colmar 1264"
  },
  {
   "year": 1265,
@@ -7682,7 +7739,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Compiled Annals of Kraków 1265"
  },
  {
   "year": 1266,
@@ -7877,7 +7935,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Guillaume de Nangis, Chronicle"
  },
  {
   "year": 1301,
@@ -7965,7 +8024,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Guillaume de Nangis (continuation), Chronicle 1301"
  },
  {
   "year": 1301,
@@ -8012,7 +8072,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Worcester 1301"
  },
  {
   "year": 1301,
@@ -8071,7 +8132,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Ptolemy of Lucca, Annals"
  },
  {
   "year": 1302,
@@ -8171,7 +8233,8 @@
    "certainty": "named",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Lübeck"
  },
  {
   "year": 1315,
@@ -8254,7 +8317,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Giovanni de Mussi, Chronicle of Piacenza 1315"
  },
  {
   "year": 1316,
@@ -8302,7 +8366,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Giovanni de Mussi, Chronicle of Piacenza 1315"
  },
  {
   "year": 1316,
@@ -8350,7 +8415,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Dlugosz, History of Poland 9"
  },
  {
   "year": 1337,
@@ -8497,7 +8563,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Walsingham, English History, 1337"
  },
  {
   "year": 1337,
@@ -8538,7 +8605,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Guillaume de Nangis (continuation), Chronicle 1337"
  },
  {
   "year": 1338,
@@ -8645,7 +8713,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Jean de Venette, Chronicle 1340"
  },
  {
   "year": 1345,
@@ -8752,7 +8821,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Matteo Villani, Chronicle 2.44"
  },
  {
   "year": 1368,
@@ -8787,7 +8857,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Novgorod Fourth Chronicle 6876"
  },
  {
   "year": 1368,
@@ -8834,7 +8905,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Walsingham, English History, 1368"
  },
  {
   "year": 1368,
@@ -8893,7 +8965,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Giovanni de Mussi, Chronicle of Piacenza 1368"
  },
  {
   "year": 1368,
@@ -8934,7 +9007,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Jean de Venette, Chronicle 1368"
  },
  {
   "year": 1371,
@@ -9022,7 +9096,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": ""
-  }
+  },
+  "cite": "Notes of Niederaltaich 1378"
  },
  {
   "year": 1378,
@@ -9075,7 +9150,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": ""
-  }
+  },
+  "cite": "Annales Mediolanenses 1378"
  },
  {
   "year": 1382,
@@ -9117,7 +9193,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annales Mediolanenses 1382"
  },
  {
   "year": 1382,
@@ -9246,7 +9323,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Monk of Saint-Denis, Chronicle of Charles VI 20"
  },
  {
   "year": 1402,
@@ -9346,7 +9424,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annales Mediolanenses 1402"
  },
  {
   "year": 1402,
@@ -9422,7 +9501,8 @@
   "text": "==Die XXIII. Februarii. Circa primam horam noctis apparuit Cometa stella versus Meridiem, habens radios in modum caudae tendentes desuper, & deinde apparuit versus Occidentem, duravitque usque ad horam tertiam.== Visa fuit insuper Stella ipsa pari forma per plures noctes subsequentes. Item die XXIIII. Martii, & die XXV. ==apparuit ipsa Cometa diurno tempore versus Orientem cum cauda radiorum, quae praecedebat Solem==, & Sol illam sequi videbatur in cursu suo.",
   "en": "==On 23 February, at about the first hour of the night, a comet appeared toward the south, with rays that stretched upward like a tail; then it appeared toward the west and lasted until the third hour.== The same star was seen in the same shape on several nights that followed. Also on 24 March and on the 25th ==the same comet appeared in the daytime toward the east with a tail of rays, going before the sun==, and the sun seemed to follow it in its course.",
   "print": "Printed in Milan in 1731 (Rerum Italicarum scriptores 18).",
-  "at": "Europe"
+  "at": "Europe",
+  "cite": "Jacopo de Delayto, Este Annals, 1402"
  },
  {
   "year": 1402,
@@ -9475,7 +9555,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Walsingham, English History, 1402"
  },
  {
   "year": 1403,
@@ -9528,7 +9609,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Calendar of Zwettl"
  },
  {
   "year": 1403,
@@ -9564,7 +9646,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Melk 1403"
  },
  {
   "year": -303,
@@ -9755,7 +9838,8 @@
    "date": "Jul 19",
    "culture": "Rome"
   },
-  "note": "On the page before, Philostorgius says that the light was noticed during an eclipse of the Sun, that of 19 July 418, and that some people wrongly took it for a comet."
+  "note": "On the page before, Philostorgius says that the light was noticed during an eclipse of the Sun, that of 19 July 418, and that some people wrongly took it for a comet.",
+  "cite": "Philostorgius, Church History 12.8"
  },
  {
   "year": 452,
@@ -10093,7 +10177,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Hermann of Reichenau, Chronicle 596"
  },
  {
   "year": 664,
@@ -10141,7 +10226,8 @@
    "date": "",
    "culture": "Europe"
   },
-  "note": "The star stands between the murder of King Childeric II, in 675, and the return of the exiles, so it was not seen in 664. The life gives it no length of time."
+  "note": "The star stands between the murder of King Childeric II, in 675, and the return of the exiles, so it was not seen in 664. The life gives it no length of time.",
+  "cite": "Life of Saint Leger"
  },
  {
   "year": 676,
@@ -10223,7 +10309,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Annals of Weissenburg 729"
  },
  {
   "year": 817,
@@ -10265,7 +10352,8 @@
    "date": "Feb 5",
    "culture": "Europe"
   },
-  "note": "The eclipse of that night was one of the Moon, as the royal annals say; the writer at Fulda made a slip."
+  "note": "The eclipse of that night was one of the Moon, as the royal annals say; the writer at Fulda made a slip.",
+  "cite": "Annals of Fulda 817"
  },
  {
   "year": 822,
@@ -10395,7 +10483,8 @@
    "date": "Jan 1",
    "culture": "Francia"
   },
-  "note": "Scorpius cannot be seen soon after sunset on 1 January, so either the date or the hour is wrong."
+  "note": "Scorpius cannot be seen soon after sunset on 1 January, so either the date or the hour is wrong.",
+  "cite": "The Astronomer, Life of Emperor Louis 59"
  },
  {
   "year": 841,
@@ -10538,7 +10627,8 @@
    "date": "",
    "culture": "Europe"
   },
-  "note": "Ptolemy’s years for the popes of this century are some 25 too high: Benedict III died in April 858."
+  "note": "Ptolemy’s years for the popes of this century are some 25 too high: Benedict III died in April 858.",
+  "cite": "Ptolemy of Lucca, Church History"
  },
  {
   "year": 866,
@@ -10785,7 +10875,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Chronicle of Melrose 906"
  },
  {
   "year": 912,
@@ -10952,7 +11043,8 @@
    "date": "Aug",
    "culture": "Europe"
   },
-  "note": "The annals of Dijon have the same words under 989, the year of Halley’s comet. The monks of Bèze therefore seem to have put it six years late."
+  "note": "The annals of Dijon have the same words under 989, the year of Halley’s comet. The monks of Bèze therefore seem to have put it six years late.",
+  "cite": "Annals of Bèze 995"
  },
  {
   "year": 998,
@@ -11048,7 +11140,8 @@
    "date": "",
    "culture": "Europe"
   },
-  "note": "An older edition put the verses in 1019, and compilers made a comet of 1019 out of them. The coronation of Henry II shows that they belong to 1014."
+  "note": "An older edition put the verses in 1019, and compilers made a comet of 1019 out of them. The coronation of Henry II shows that they belong to 1014.",
+  "cite": "Greater Annals of St. Gallen 1013"
  },
  {
   "year": 1018,
@@ -11305,7 +11398,8 @@
    "date": "",
    "culture": "Byzantium"
   },
-  "note": "The passage stands near the end of the reign of Michael IV, who died in December 1041, and gives no date."
+  "note": "The passage stands near the end of the reign of Michael IV, who died in December 1041, and gives no date.",
+  "cite": "George Cedrenus, Historical Compendium"
  },
  {
   "year": 1046,
@@ -11811,7 +11905,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Lambert of Saint-Omer, Liber floridus 1099"
  },
  {
   "year": 1103,
@@ -11847,7 +11942,8 @@
    "date": "",
    "culture": "Europe"
   },
-  "note": "The great comet of 1106 was also seen for about 40 days and is not in these annals under its own year, so it may be the same comet, entered three years early."
+  "note": "The great comet of 1106 was also seen for about 40 days and is not in these annals under its own year, so it may be the same comet, entered three years early.",
+  "cite": "Annals of Brauweiler 1103"
  },
  {
   "year": 1106,
@@ -12088,7 +12184,8 @@
    "date": "",
    "culture": "Europe"
   },
-  "note": "The comet shone at Acre in the Holy Land. The text puts it in the year in which Constantinople fell, but does not say that it was seen in that city."
+  "note": "The comet shone at Acre in the Holy Land. The text puts it in the year in which Constantinople fell, but does not say that it was seen in that city.",
+  "cite": "Alberto Milioli, Chronicle of the Emperors"
  },
  {
   "year": 1208,
@@ -12129,7 +12226,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Alberic of Trois-Fontaines, Chronicle 1208"
  },
  {
   "year": 1215,
@@ -12663,7 +12761,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Chronicle of Reinhardsbrunn 1294"
  },
  {
   "year": 1296,
@@ -12705,7 +12804,8 @@
    "date": "",
    "culture": "Europe"
   },
-  "note": "The chronicle gives no year for the comet, only that it came before the king’s death in 1298."
+  "note": "The chronicle gives no year for the comet, only that it came before the king’s death in 1298.",
+  "cite": "Continuation of the chronicle of Martin of Opava"
  },
  {
   "year": 1299,

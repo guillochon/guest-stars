@@ -240,6 +240,10 @@ Vanden Broecke 2006) not read.*
   The row still stands under 10 May, with a note.
 - **1377.** Al-Trabulsy takes the month Tammuz for June. It is July, and his stars of 27 Tammuz over Egypt are Basurah's of 27 July.
 - **773.** Ho dates the long star at Shen by the day jiazi, which is that of a Venus entry. Both Tang histories have bingyin, 17 January.
+- **458, 464.** Imoto and Hasegawa (1958) date three meteor showers of the Weishu (ch. 105) too early. The countless meteors of the 3rd
+  month (their no. 15) and the many meteors of day jimao of the 6th month (no. 46) belong to the 6th year of Heping, so to April-May and
+  26 July 465, not 464, as Ahn (2005) also dates them. The tens of thousands of meteors "in the 3rd month of that year" (no. 13) follow a
+  campaign in the 6th month of Heping 1, so by our reading they belong to about April 460, not 458, the date that Ahn gives too.
 - **1261, 1518, 1568.** Yau (1988, App. V) converts three days wrongly. No. 287, the red vapor of day xinwei of the 1st month of Zhongtong 2
   (Yuanshi 4), belongs to 9 February 1261, not 1262. No. 398, day guiyou of the 4th month (Jungjong sillok, year 13), is
   13 May 1518, not 18 May. No. 664, day jiachen of the 8th month (Mingshi 27), is 18 September 1568, not 25 August.

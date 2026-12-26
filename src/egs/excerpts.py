@@ -16,7 +16,7 @@ from . import DATA, OUT
 from .places import CERTAINTY, observers, packed, places, usual_place
 
 NEED = {"year", "when", "title", "rank", "who", "work", "short", "how", "print", "url", "lang", "text"}
-MAY = {"at", "gap", "image", "w", "h", "box", "en", "by", "by_url", "map", "note", "held", "whole"}
+MAY = {"at", "gap", "image", "w", "h", "box", "en", "by", "by_url", "map", "note", "held", "whole", "cite"}
 # The marker on the world map that an excerpt without `at` belongs to, by the name of its file.
 HOME = {"comets-china": "China", "comets-korea": "Korea", "comets-japan": "Japan"}
 BOTH = ("text", "en")  # fields in which ==two pairs of equals signs== mark the key words
@@ -110,7 +110,7 @@ def build(events: list[dict], dest: Path) -> int:
             continue
         name = known[key]["x"] = century(r["year"])
         files.setdefault(name, {}).setdefault("|".join(map(str, key)), []).append(
-            {k: v for k, v in r.items() if k not in ("file", "year", "when", "title", "rank", "gap", "at")} | {"at": spot})
+            {k: v for k, v in r.items() if k not in ("file", "year", "when", "title", "rank", "gap", "at", "cite")} | {"at": spot})
     if bad:  # left out of the page; tests/test_site.py refuses them
         print(f"{len(bad)} excerpts to mend, such as", bad[0])
     stray = sorted(p.name for p in images.glob("*.webp") if p.stem not in used)

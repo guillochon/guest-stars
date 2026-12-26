@@ -3150,7 +3150,7 @@ CITATIONS: list[tuple[str, str]] = [
     ('Richer, Historiae', 'https://www.dmgh.de/mgh_ss_38/index.htm'),  # 1: MGH SS 38 (Hoffmann 2000) (dMGH)
     ('Rolandinus Patavinus, Chronicon', 'https://www.dmgh.de/mgh_ss_19/index.htm'),  # 1: MGH SS 19 (dMGH)
     ('Thomas Agnellus, Sermo de morte et sepultura Henrici regis junioris', 'https://archive.org/details/ChroniconAnglicanum'),  # 1: In Stevenson ed., Ralph of Coggeshall, Chronicon Anglicanum, Rolls Series 66 (18
-    ('Zoku shigusho', 'https://dl.ndl.go.jp/pid/991110'),  # 1: Kokushi taikei (1902) vol. 3, Zoku shigusho maki 55-81 (NDL Digital)
+    ('Zokushi gusho', 'https://dl.ndl.go.jp/pid/991110'),  # 1: Kokushi taikei (1902) vol. 3, Zokushi gusho maki 55-81 (NDL Digital)
     ("Abu Shama, al-Dhayl 'ala al-Rawdatayn", 'https://archive.org/details/20251207_20251207_1900'),  # 1: Abu Shama, al-Dhayl 'ala al-Rawdatayn, Arabic printed ed. scan (archive.org)
     ('Abu al-Qasim Balkhi, Kitab al-tasyirat', 'https://doi.org/10.1111/j.1600-0498.1980.tb00373.x'),  # 2: Lost work, known via Junabadi; Kennedy 1980 (Centaurus) DOI
     ('Basurah 2010', 'https://doi.org/10.4197/Sci.22-2.15'),  # 2: Basurah 2010, Auroras in Arabian Peninsula, JKAU Sci. 22(2) 195
@@ -4402,7 +4402,7 @@ CITATIONS[:0] = [  # sources beyond the standard catalogs, 2026-12-24
     (r"Nochikagami", "https://dl.ndl.go.jp/pid/991113/1/428"),
     (r"Hosokawa ryoke ki", "https://dl.ndl.go.jp/pid/1879780/1/318"),
     (r"Nihon saiishi 1893", "https://dl.ndl.go.jp/pid/770752/1/437"),
-    (r"Zoku shigusho, 1771", "https://dl.ndl.go.jp/pid/991110/1/374"),
+    (r"Zokushi gusho, 1771", "https://dl.ndl.go.jp/pid/991110/1/374"),
     (r"Kyuyo 20", "https://zh.wikisource.org/wiki/%E7%90%83%E9%99%BD%E8%A8%98%E4%BA%8B/%E5%8D%B7%E4%B9%8B%E4%BA%8C%E5%8D%81"),
     (r"Kyuyo 21", "https://zh.wikisource.org/wiki/%E7%90%83%E9%99%BD%E8%A8%98%E4%BA%8B/%E5%8D%B7%E4%B9%8B%E4%BA%8C%E5%8D%81%E4%B8%80"),
     (r"Kyuyo 24", "https://zh.wikisource.org/wiki/%E7%90%83%E9%99%BD%E8%A8%98%E4%BA%8B/%E5%8D%B7%E4%B9%8B%E4%BA%8C%E5%8D%81%E5%9B%9B"),
@@ -4620,9 +4620,19 @@ def citation_url(part: str) -> str:
     return ""
 
 
-def cite(source: str) -> list[dict]:
-    """Split a source field on ';' and attach a link to each citation."""
-    return [{"text": part, "url": citation_url(part)} for x in source.split(";") if (part := x.strip())]
+def cite(source: str, own: dict[str, str] = {}) -> list[dict]:
+    """Split a source field on ';' and attach a link to each citation: that of `own`, else of CITATIONS."""
+    return [{"text": part, "url": own.get(part) or citation_url(part)} for x in source.split(";") if (part := x.strip())]
+
+
+def excerpt_links() -> dict[tuple, dict[str, str]]:
+    """The citations of the originals that the excerpts quote, by entry, with the page that each excerpt links to."""
+    links = {}
+    for path in sorted((DATA / "excerpts").glob("*.json")):
+        for e in json.loads(path.read_text(encoding="utf-8")):
+            if "cite" in e:
+                links.setdefault((e["year"], e["when"], e["title"]), {}).setdefault(e["cite"], e["url"])
+    return links
 
 
 SITE = "https://guillochon.github.io/guest-stars/"
@@ -4783,12 +4793,13 @@ def to_tracks(events: list[dict], arcs: list[dict], first: int) -> None:
 
 def build() -> Path:
     events = []
-    over, checks = overrides(DATA / "grades.csv"), citations.load()
+    over, checks, own = overrides(DATA / "grades.csv"), citations.load(), excerpt_links()
     with (DATA / "timeline.csv").open(encoding="utf-8") as f:
         for r in csv.DictReader(f):
             r["year"] = int(r["year"])
             r["cultures"] = r["cultures"].split("|")
-            r["cites"] = [c | citations.check(r, c["text"], checks) for c in cite(r["source"])]
+            r["cites"] = [c | citations.check(r, c["text"], checks)
+                          for c in cite(r["source"], own.get((r["year"], r["when"], r["title"]), {}))]
             r["sky"] = sky(r)
             r["grade"], r["why"] = grade(r, over)
             events.append(r)

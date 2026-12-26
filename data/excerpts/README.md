@@ -35,6 +35,7 @@ Each `*.json` file here is a list of excerpts, which the page shows below the ma
 | `how` | how close the writer was to the event, as a sentence |
 | `print` | which copy or edition the picture shows, as a sentence |
 | `url`, `whole` | link to the whole page; `whole` replaces the words "See the whole page" |
+| `cite` | the citation of the work in the source list of the entry; its link there is `url`. Only where no other citation names the work |
 | `lang` | language of the text: `zh`, `ja`, `ko`, `la`, `fa`, `ar`, `fr`, `de`, `en`... |
 | `text` | the words in the picture, transcribed; `==` around the key words |
 | `en` | the translation, `==` around the same words; explain names in square brackets. Empty for English |

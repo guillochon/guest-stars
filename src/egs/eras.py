@@ -10,6 +10,7 @@ import urllib.parse
 import urllib.request
 
 from . import DATA
+from .parse import VARIANTS
 
 WIKI_PAGE = "中国年号列表"
 
@@ -62,13 +63,27 @@ def add_years(start, n):
     return y + 1 if start < 0 <= y else y
 
 
+# The simplified names of the source, converted to traditional characters, come out with the wrong one of two.
+RESPELL = {"鹹": "咸", "歷": "曆", "啓": "啟", "昇平": "升平", "徵和": "征和"}
+# Second spellings that the texts use for the same era.
+ALIASES = {"升平": "昇平", "太興": "大興"}
+
+
+def respell(name, start):
+    """The standard spelling of an era name."""
+    for a, b in RESPELL.items():
+        name = name.replace(a, b)
+    return "太興" if (name, start) == ("大興", 318) else name
+
+
 def load_eras():
-    """name -> list of (start, end, dynasty)."""
+    """name -> list of (start, end, dynasty). Names are written as parse.py writes the texts, with their variants."""
     eras = {}
     with open(DATA / "eras.csv", encoding="utf-8") as f:
         for r in csv.DictReader(f):
-            eras.setdefault(r["name"], []).append(
-                (int(r["start"]), int(r["end"]), r["dynasty"]))
+            era = (int(r["start"]), int(r["end"]), r["dynasty"])
+            for name in {r["name"], ALIASES.get(r["name"], r["name"])}:
+                eras.setdefault(name.translate(VARIANTS), []).append(era)
     return eras
 
 
@@ -106,7 +121,7 @@ def build():
         if start is None:
             continue
         end = _year(span[1]) if len(span) > 1 else None
-        name = cc.convert(m.group(1)).replace("曆", "歷")
+        name = respell(cc.convert(re.sub(r"-\{(.+?)\}-", r"\1", m.group(1))), start)
         rows.append((name, start, end if end is not None else start, dynasty))
     with open(DATA / "eras.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)

@@ -112,7 +112,8 @@
   "by": "Hermann Hunger, Astronomical Diaries, vol. 3 (Oracc, CC BY-SA 3.0)",
   "by_url": "https://oracc.museum.upenn.edu/adsd/adart3/X301562/html",
   "held": "Photographs of the clay tablet are not free to show. The link below opens the text and the translation of the whole tablet.",
-  "note": "The square brackets mark broken places on the tablet."
+  "note": "The square brackets mark broken places on the tablet.",
+  "cite": "Astronomical Diaries, 157 BCE"
  },
  {
   "year": -138,
@@ -133,7 +134,8 @@
   "by": "Hermann Hunger, Astronomical Diaries, vol. 3 (Oracc, CC BY-SA 3.0)",
   "by_url": "https://oracc.museum.upenn.edu/adsd/adart3/X301371/html",
   "held": "Photographs of the clay tablet are not free to show. The link below opens the text and the translation of the whole tablet.",
-  "note": "The square brackets mark broken places on the tablet, and the question mark is the translator’s."
+  "note": "The square brackets mark broken places on the tablet, and the question mark is the translator’s.",
+  "cite": "Astronomical Diaries, 138 BCE"
  },
  {
   "year": -120,
@@ -154,7 +156,8 @@
   "by": "Hermann Hunger, Astronomical Diaries, vol. 3 (Oracc, CC BY-SA 3.0)",
   "by_url": "https://oracc.museum.upenn.edu/adsd/adart3/X301191/html",
   "held": "Photographs of the clay tablet are not free to show. The link below opens the text and the translation of the whole tablet.",
-  "note": "The square brackets mark broken places on the tablet, and the question marks are the translator’s. The path of Anu is the belt of sky along the equator."
+  "note": "The square brackets mark broken places on the tablet, and the question marks are the translator’s. The path of Anu is the belt of sky along the equator.",
+  "cite": "Astronomical Diaries, 120 BCE"
  },
  {
   "year": -110,
@@ -196,7 +199,8 @@
   "by": "Hermann Hunger, Astronomical Diaries, vol. 3 (Oracc, CC BY-SA 3.0)",
   "by_url": "https://oracc.museum.upenn.edu/adsd/adart3/X300861/html",
   "held": "Photographs of the clay tablet are not free to show. The link below opens the text and the translation of the whole tablet.",
-  "note": "The square brackets mark broken places on the tablet. The last words say that in the fourth month the comet moved about one cubit, or two degrees, a day."
+  "note": "The square brackets mark broken places on the tablet. The last words say that in the fourth month the comet moved about one cubit, or two degrees, a day.",
+  "cite": "Astronomical Diaries, 87 BCE"
  },
  {
   "year": 66,
@@ -883,7 +887,8 @@
   "url": "https://shamela.ws/book/12406/4099",
   "gap": 300,
   "note": "The year is AH 278. The night is about 12 May 891.",
-  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "cite": "Ibn al-Jawzi, al-Muntazam"
  },
  {
   "year": 905,
@@ -1363,7 +1368,8 @@
   "at": "Armenia",
   "print": "The picture shows the French translation by Édouard Dulaurier, printed in Paris in 1858 (p. 156).",
   "url": "https://archive.org/details/india.history.resource.87168/page/n193",
-  "gap": 65
+  "gap": 65,
+  "cite": "Matthew of Edessa, Chronicle"
  },
  {
   "year": 1075,
@@ -1391,7 +1397,8 @@
   "print": "From the edition by Carl Johan Tornberg, printed in Uppsala in 1843 (p. 109 of the Arabic text).",
   "url": "https://archive.org/details/annalesregummaur01alibuoft/page/n183",
   "gap": 250,
-  "note": "The word al-muka'ak is unclear. Tornberg translated it into Latin as “comet”. The word for the Maghreb can also mean “in the west”."
+  "note": "The word al-muka'ak is unclear. Tornberg translated it into Latin as “comet”. The word for the Maghreb can also mean “in the west”.",
+  "cite": "Ibn Abi Zar, Rawd al-qirtas"
  },
  {
   "year": 1096,
@@ -1478,7 +1485,8 @@
   "at": "Armenia",
   "print": "The picture shows the French translation by Édouard Dulaurier, printed in Paris in 1858 (p. 218).",
   "url": "https://archive.org/details/india.history.resource.87168/page/n255",
-  "gap": 33
+  "gap": 33,
+  "cite": "Matthew of Edessa, Chronicle"
  },
  {
   "year": 1104,
@@ -1618,7 +1626,8 @@
   "at": "Syria",
   "print": "The picture shows the French translation by Jean-Baptiste Chabot (vol. 3, p. 193), printed in Paris in 1905.",
   "url": "https://archive.org/details/MichelLeSyrien3/michael_the_syrian3/page/n201",
-  "gap": 90
+  "gap": 90,
+  "cite": "Michael the Syrian, Chronicle"
  },
  {
   "year": 1106,
@@ -1671,7 +1680,8 @@
   },
   "print": "The picture shows the French translation by Édouard Dulaurier, printed in Paris in 1858 (p. 263).",
   "url": "https://archive.org/details/india.history.resource.87168/page/n300",
-  "gap": 24
+  "gap": 24,
+  "cite": "Matthew of Edessa, Chronicle"
  },
  {
   "year": 1108,
@@ -1698,7 +1708,8 @@
   "en": "In this year [AH 501: August 1107 to August 1108] ==a great star with locks of hair appeared==. It stayed for many nights and then was gone.",
   "print": "From the edition by Carl Johan Tornberg, printed in Leiden between 1851 and 1876 (vol. 10, p. 319).",
   "url": "https://archive.org/details/kamil-Tornberg/kamil-Tornberg-vol-10/page/n331",
-  "gap": 120
+  "gap": 120,
+  "cite": "Ibn al-Athir, al-Kamil"
  },
  {
   "year": 1108,
@@ -1738,7 +1749,8 @@
   "print": "The picture shows the French translation by Jean-Baptiste Chabot (vol. 3, p. 197), printed in Paris in 1905.",
   "url": "https://archive.org/details/MichelLeSyrien3/michael_the_syrian3/page/n205",
   "gap": 85,
-  "note": "The passage belongs to the year 1419 of the Greeks (October 1107 to September 1108)."
+  "note": "The passage belongs to the year 1419 of the Greeks (October 1107 to September 1108).",
+  "cite": "Michael the Syrian, Chronicle"
  },
  {
   "year": 1110,
@@ -1871,7 +1883,8 @@
   },
   "print": "The picture shows the French translation by Jean-Baptiste Chabot (vol. 3, p. 269), printed in Paris in 1905.",
   "url": "https://archive.org/details/MichelLeSyrien3/michael_the_syrian3/page/n277",
-  "gap": 50
+  "gap": 50,
+  "cite": "Michael the Syrian, Chronicle"
  },
  {
   "year": 1146,
@@ -2019,7 +2032,8 @@
   "url": "https://shamela.ws/book/6667/470",
   "gap": 170,
   "note": "The year is AH 662. Ramadan ended on 26 July 1264.",
-  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "cite": "al-Maqrizi, al-Suluk"
  },
  {
   "year": 1264,
@@ -2061,7 +2075,8 @@
   "print": "From the edition by Carl Johan Tornberg, printed in Uppsala in 1843 (p. 278 of the Arabic text).",
   "url": "https://archive.org/details/annalesregummaur01alibuoft/page/n14",
   "gap": 62,
-  "note": "The year is probably an error for AH 662. The 12th of Sha'ban fell on a Tuesday, to within a day, in 662 (June 1264) but not in 661."
+  "note": "The year is probably an error for AH 662. The 12th of Sha'ban fell on a Tuesday, to within a day, in 662 (June 1264) but not in 661.",
+  "cite": "Ibn Abi Zar, Rawd al-qirtas"
  },
  {
   "year": 1265,
@@ -2150,7 +2165,8 @@
   "url": "https://shamela.ws/book/6667/760",
   "gap": 140,
   "note": "Lajin was sultan of Egypt. He was murdered in Cairo in January 1299.",
-  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "cite": "al-Maqrizi, al-Suluk"
  },
  {
   "year": 1376,
@@ -2176,7 +2192,8 @@
   "url": "https://shamela.ws/book/26001/195",
   "gap": 70,
   "note": "The year is AH 778, which is May 1376 to May 1377.",
-  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "cite": "Ibn Hajar, Inba' al-ghumr"
  },
  {
   "year": 1378,
@@ -2195,7 +2212,8 @@
   "url": "https://shamela.ws/book/26001/269",
   "gap": 70,
   "note": "The month is Jumada I of AH 780, which began on 26 August 1378.",
-  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "cite": "Ibn Hajar, Inba' al-ghumr"
  },
  {
   "year": 1378,
@@ -2233,7 +2251,8 @@
   "url": "https://shamela.ws/book/6667/1921",
   "gap": 55,
   "note": "The month is Sha‘ban of AH 783, which began about 21 October 1381. The qibla is the direction of Mecca.",
-  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "cite": "al-Maqrizi, al-Suluk"
  },
  {
   "year": 1391,
@@ -2252,7 +2271,8 @@
   "url": "https://shamela.ws/book/26001/785",
   "gap": 50,
   "note": "Jumada II of AH 793 began about 6 May 1391.",
-  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "cite": "Ibn Hajar, Inba' al-ghumr"
  },
  {
   "year": 1402,
@@ -2271,7 +2291,8 @@
   "url": "https://shamela.ws/book/26001/1462",
   "gap": 45,
   "note": "The year is AH 804. Rajab began about 4 February and Sha‘ban about 6 March 1402.",
-  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
+  "cite": "Ibn Hajar, Inba' al-ghumr"
  },
  {
   "year": 1430,
@@ -2991,7 +3012,8 @@
   "gap": 0,
   "held": "Photographs of the clay tablet are not free to show. The link below opens the text and the translation of the whole tablet.",
   "note": "The path of Anu is the middle belt of the sky. The report quotes the omen that fits what was seen. It gives no year.",
-  "rank": 1
+  "rank": 1,
+  "cite": "Bel-le'i, Report to the Assyrian king"
  },
  {
   "year": 556,
@@ -3155,7 +3177,8 @@
   ],
   "text": "nannte dieselbe nach dessen Namen. Und ==in seinem ersten Jahre erschien ein haartragender Stern, der hinter sich säulenförmige Lichtstrahlen warf.== Und es war dies das (Vor)zeichen von Hungersnot, Hinschlachtung durchs Schwert und einem großen Erdbeben.",
   "url": "https://archive.org/details/desstephanosvont00step/page/n95",
-  "rank": 3
+  "rank": 3,
+  "cite": "Stephen of Taron, Universal History"
  },
  {
   "year": 744,
@@ -3184,7 +3207,8 @@
   ],
   "text": "==وفيها ظهرت آية أخرى فى كانون الاخر على شكل القمر== وكان الجو كدرا مظلما",
   "url": "https://archive.org/details/patrologia-orientalis-volume-8/page/n520",
-  "rank": 2
+  "rank": 2,
+  "cite": "Agapius of Manbij, Kitab al-'unwan"
  },
  {
   "year": 745,
@@ -3213,7 +3237,8 @@
   ],
   "text": "وفيها دخل قسطنطين ملك الروم قسطنطينية واخذ الخارجى الذى كان خرج عليه فقتله وجلس فى ملكه وكان ذلك فى سنة اربعين والف لذى القرنين وسبع وعشرين وماية للعرب فاجتمع الى سليمن قوم فى البرّيّة من العرب يقال لهم الكلبيّة وساروا الى تدمر التى فى برّيّتها من شرقى الرصافة ==وفى هذه السنة ظهر النجم المذنب==",
   "url": "https://archive.org/details/patrologia-orientalis-volume-8/page/n524",
-  "rank": 1
+  "rank": 1,
+  "cite": "Agapius of Manbij, Kitab al-'unwan"
  },
  {
   "year": 745,
@@ -3288,7 +3313,8 @@
   ],
   "text": "[وظهر] فى هذه السنة ==النجم المذنب وكان فى الحمل بين يدى الشمس وكانت الشمس فى الثور فسار حتّى صار تحت شعاع الشمس ثم صار من خلفها ولبث اربعين يوماً==",
   "url": "https://archive.org/details/patrologia-orientalis-volume-8/page/n551",
-  "rank": 3
+  "rank": 3,
+  "cite": "Agapius of Manbij, Kitab al-'unwan"
  },
  {
   "year": 760,
@@ -3444,7 +3470,8 @@
   "url": "https://doi.org/10.1111/j.1600-0498.1980.tb00373.x",
   "held": "We found no free picture of a manuscript, and the translation is in copyright. The link below opens the article.",
   "note": "The month is Ramadan AH 244 (11 December 858 to 9 January 859). The comet went on as far as the stars between Pisces and Andromeda.",
-  "rank": 1
+  "rank": 1,
+  "cite": "Junabadi, Tanbihat al-munajjimin"
  },
  {
   "year": 891,
@@ -3463,7 +3490,8 @@
   "gap": 610,
   "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
   "note": "The year is AH 278. The night is about 12 May 891. The star itself was reported from Iraq.",
-  "rank": 3
+  "rank": 3,
+  "cite": "al-Suyuti, Husn al-muhadara"
  },
  {
   "year": 905,
@@ -3554,7 +3582,8 @@
   ],
   "text": "==وظهر كوكب له دوابة فى المغرب ليلة الاحد العشرين من ربيع الاخر سنة تسع وسبعين وثلثماية واقام نيفا وعشرين يوما يظهر كل ليلة== ثم غاب بعد ذلك",
   "url": "https://archive.org/details/bub_gb_gXT4YnwbyZEC/page/n284",
-  "rank": 5
+  "rank": 5,
+  "cite": "George al-Makin, Chronicle"
  },
  {
   "year": 989,
@@ -3595,7 +3624,8 @@
   ],
   "text": "==Dans la nuit du dimanche dix-neuvième jour du mois de rabi‘ I de l’an 379, du côté de l’occident apparut une comète qui disparut après plus de vingt jours.==",
   "url": "https://archive.org/details/HistoireDeYahyaDAntioche1Et2/page/n222",
-  "rank": 6
+  "rank": 6,
+  "cite": "Yahya of Antioch, History"
  },
  {
   "year": 989,
@@ -3614,7 +3644,8 @@
   "gap": 240,
   "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
   "note": "The year is AH 379. The month ran from early August to early September 989.",
-  "rank": 7
+  "rank": 7,
+  "cite": "Sibt ibn al-Jawzi, Mir'at al-zaman"
  },
  {
   "year": 1003,
@@ -3814,7 +3845,8 @@
    ]
   ],
   "text": "Relativement à la comète de l’an 1066, il existe un curieux témoignage, une inscription géorgienne, peinte, que j’ai copiée sur une des arcades de la galerie, dans la jolie église byzantine de Soouk-Sou, résidence du prince actuel d’Aphkhazie; il y est parlé « ==d’un astre qui parut en l’an 6669 du monde (comput géorgien), 286 du cycle pascal, 38e indiction du règne de Bagrat, fils de Giorgi, au mois d’avril, et qui fut visible depuis le dimanche des Rameaux jusqu’à la pleine lune de Pâques.== »",
-  "rank": 9
+  "rank": 9,
+  "cite": "Church of Lykhny, painted inscription"
  },
  {
   "year": 1096,
@@ -3909,7 +3941,8 @@
   ],
   "text": "وفيها ==فى ثامن ذى القعدة ظهر فى السمآء كوكب من الشرق له ذوابة ممتدّة الى القبلة وبقى يطلع الى آخر ذى الحجّة ثم غاب==",
   "url": "https://archive.org/details/kamil-Tornberg/kamil-Tornberg-vol-10/page/n348",
-  "rank": 4
+  "rank": 4,
+  "cite": "Ibn al-Athir, al-Kamil"
  },
  {
   "year": 1110,
@@ -3928,7 +3961,8 @@
   "gap": 145,
   "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition.",
   "note": "The year is AH 503. The two months ran from late May to mid-July 1110.",
-  "rank": 5
+  "rank": 5,
+  "cite": "Sibt ibn al-Jawzi, Mir'at al-zaman"
  },
  {
   "year": 1123,
@@ -4061,7 +4095,8 @@
   ],
   "text": "un ruisseau qui la traverse et le changea en un lac, subsistant jusqu’à présent. ==Huit ans après, il parut un astre chevelu, fort brillant==, présageant la faim, le massacre et la captivité qui affligèrent le pays.",
   "url": "https://archive.org/details/DeuxHistoriensArmeniens/page/n173",
-  "rank": 5
+  "rank": 5,
+  "cite": "Kirakos of Gandzak, History of the Armenians"
  },
  {
   "year": 1151,
@@ -4281,7 +4316,8 @@
   "url": "https://search.worldcat.org/search?q=%D5%80%D5%AB%D5%B7%D5%A1%D5%BF%D5%A1%D5%AF%D5%A1%D6%80%D5%A1%D5%B6%D5%B6%D5%A5%D6%80%20%D5%B0%D5%A1%D5%B5%D5%A5%D6%80%D5%A5%D5%B6%20%D5%B1%D5%A5%D5%BC%D5%A1%D5%A3%D6%80%D5%A5%D6%80%D5%AB",
   "held": "We found no picture of the manuscript or of the Armenian edition. The link below opens a library search for the edition.",
   "note": "The note is dated 932 in the Armenian calendar, which is November 1482 to November 1483.",
-  "rank": 1
+  "rank": 1,
+  "cite": "Armenian scribe, Note in a manuscript"
  },
  {
   "year": 1529,
@@ -4339,7 +4375,8 @@
   "print": "We read it on the page of the edition by V. A. Hakobyan, Minor Chronicles (vol. 1, 1951, p. 170).",
   "url": "https://archive.org/details/HakobyanManrZham01a",
   "held": "We found no free picture of the manuscript, and the edition is too recent to show. The link below opens the whole book.",
-  "rank": 6
+  "rank": 6,
+  "cite": "Chronicle of Sebastia"
  },
  {
   "year": 1532,
@@ -4885,7 +4922,8 @@
   "url": "https://archive.org/details/HakobyanManrZham01a",
   "held": "We found no free picture of the manuscript, and the edition is too recent to show. The link below opens the whole book.",
   "note": "The old December began on 11 December by our calendar.",
-  "rank": 13
+  "rank": 13,
+  "cite": "Khachatur of Kaffa, Chronicle"
  },
  {
   "year": 1618,
@@ -4906,7 +4944,8 @@
   "by_url": "https://doi.org/10.1080/25729861.2026.2651573",
   "held": "We found no free picture of the manuscript. The link below opens the article.",
   "note": "The annals report two comets in the sky of November.",
-  "rank": 14
+  "rank": 14,
+  "cite": "Anales mexicanos"
  },
  {
   "year": 1618,
@@ -5036,7 +5075,8 @@
   ],
   "text": "his nearer approach. . . . ==The blazing starre that hath appeared here these 17 dayes doth as much trouble the minds of some, to know what it should portend, as Sevagy doth them of others, to know what shall be their end==; but all must await Gods time for satisfaction.",
   "url": "https://archive.org/details/dli.csl.6587/page/n357",
-  "rank": 8
+  "rank": 8,
+  "cite": "English merchant at Goa, Letter, December 1664"
  },
  {
   "year": 1664,
@@ -5081,7 +5121,8 @@
   ],
   "text": "for a heathenish sandhill. . . . ==On the 4 day of December here appeared a blazeing starr. The streame which came from it appeared to bee above two yards in length; and [it] hath continued these 37 nights.== God alone knowes the event thereof.",
   "url": "https://archive.org/details/dli.csl.6587/page/n393",
-  "rank": 9
+  "rank": 9,
+  "cite": "Edward Winter, Letter, January 1665"
  },
  {
   "year": 1664,
@@ -5399,7 +5440,8 @@
   ],
   "text": "On the day of the Rāje’s death there was an earthquake. ==A comet appeared in the sky== and meteors were showered from heaven. At night double rainbows became visible. All the eight directions assumed a fiery appearance.",
   "url": "https://archive.org/details/sivachhatrapatib00sensuoft/page/n167",
-  "rank": 12
+  "rank": 12,
+  "cite": "Sabhasad, Life of Shivaji"
  },
  {
   "year": 1680,
@@ -5484,7 +5526,8 @@
   ],
   "text": "Ensuite ==il se montra, du côté de la terre, un astre d’une grandeur effrayante, plus considérable que les autres, de couleur jaune, avec une longue chevelure blanche comme la neige, précisément dans la direction de l’O.== Cette chevelure brillante semblait un foudre, prêt à tomber sur la terre et terrible à voir. Cela dura un mois.",
   "url": "https://archive.org/details/collectiondhist00arhagoog/page/n139",
-  "rank": 14
+  "rank": 14,
+  "cite": "Zakaria of Kanaker, Memoirs"
  },
  {
   "year": 1680,
@@ -5577,7 +5620,8 @@
   "by_url": "https://doi.org/10.1080/25729861.2026.2651573",
   "held": "We found no free picture of the manuscript. The link below opens the article.",
   "note": "This is the comet of late December 1680. The translation is by Camilla Townsend (2010).",
-  "rank": 18
+  "rank": 18,
+  "cite": "Annals of Puebla-Tlaxcala, 1680"
  },
  {
   "year": 1695,
@@ -6031,7 +6075,8 @@
    ]
   ],
   "text": "En cette année 432—1744, ==le 1er décembre, il parut une étoile merveilleuse, comme jamais on n’en a vu. Brillante comme l’astre du matin, elle avait des rayons lumineux comme ceux que laisse après elle une torche.== Ce météore, qui causait une admiration générale, se levait dès l’entrée de la nuit et s’avançait rapidement vers l’occident, de telle manière que tous les spectateurs disaient qu’il marchait. Il ==se montra en décembre et continua d’être visible dans le Karthli jusqu’à la mi-février==, après quoi on ne le vit plus.",
-  "rank": 10
+  "rank": 10,
+  "cite": "Papuna Orbeliani, Chronicle"
  },
  {
   "year": 1759,
@@ -6439,7 +6484,8 @@
   ],
   "text": "The great comet of 1843, ==when first seen here, was visible in the midst of bright twilight, half an hour after sunset. It shone with the dull, red light of an ignited coal, and the immense tail seemed like a dense, white cloud, springing up from the horizon==, sharply defined for about 20°, and in a few days it extended to 43°.",
   "url": "https://archive.org/details/monthly-notices-of-the-royal-astronomical-society_1845-03-14_6_14/page/n6",
-  "rank": 10
+  "rank": 10,
+  "cite": "Waterston, Remarks on the comet, 1845"
  },
  {
   "year": 1843,
@@ -6502,7 +6548,8 @@
   ],
   "text": "“On the 26th December, 1844, about seven o’clock P.M., ==discovered a comet about 5° above the south-west horizon.== Not having any instruments at hand except a compass, took its bearings, and found it to be about 40° south declination. “From this date to the 8th January, 1845, could not obtain an observation, from the density of the atmosphere. “On the 8th January, found, by observation, its position to be in the east wing of Grus or Crane. About 12° in an easterly direction from δ Gruis, and 4° distance from γ Gruis. “==On the 12th January, the tail of the comet== extended a little to the west of the star γ Phenicis, and ==was about 7° in length==;",
   "url": "https://archive.org/details/monthly-notices-of-the-royal-astronomical-society_1845-03-14_6_14/page/n7",
-  "rank": 3
+  "rank": 3,
+  "cite": "Georgetown observatory, MNRAS 6"
  },
  {
   "year": 1844,
@@ -6541,7 +6588,8 @@
   ],
   "text": "comet of March 1843. There is the same disproportion between the tail and nucleus, but it is altogether on a reduced scale, ==the tail being only 10° long when first seen, and the nucleus shining with the brightness of a star of the fifth magnitude.==",
   "url": "https://archive.org/details/monthly-notices-of-the-royal-astronomical-society_1845-03-14_6_14/page/n6",
-  "rank": 4
+  "rank": 4,
+  "cite": "Waterston, Remarks on the comet, January 1845"
  },
  {
   "year": 1845,

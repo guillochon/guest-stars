@@ -45,3 +45,14 @@ def test_commentary_is_masked():
     doc = parse("# meta\n<pb:x>¶\n彗孛飛流(張晏曰/彗所以)日月薄食¶\n")
     assert doc.text == "彗孛飛流張晏曰彗所以日月薄食"
     assert bytes(doc.comm) == bytes([0] * 4 + [1] * 6 + [0] * 4)
+
+
+def test_era_spelling():
+    """The table and the text use the same characters, so that an era is found and gets its own year."""
+    from egs.eras import load_eras
+    from egs.parse import VARIANTS
+
+    eras = load_eras()
+    assert [name for name in eras if name != name.translate(VARIANTS)] == []
+    for name, first in {"咸康": 335, "咸通": 860, "咸平": 998, "大曆": 766, "慶曆": 1041, "升平": 357}.items():
+        assert first in [start for start, _, _ in eras[name.translate(VARIANTS)]], name

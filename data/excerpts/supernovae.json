@@ -25,7 +25,8 @@
   "note": "Some scholars read “the following year” as the year after next.",
   "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
   "url": "https://archive.org/details/06079830.cn/page/n15",
-  "gap": 100
+  "gap": 100,
+  "cite": "Hou Hanshu 22"
  },
  {
   "year": 386,
@@ -107,7 +108,8 @@
   "print": "Printed in Hanover in 1826 (Monumenta Germaniae Historica, Scriptores 1, p. 81).",
   "url": "https://archive.org/details/gri_33125006186502/page/n118",
   "gap": 5,
-  "at": "St. Gallen"
+  "at": "St. Gallen",
+  "cite": "Annales Sangallenses maiores"
  },
  {
   "year": 1006,
@@ -154,7 +156,8 @@
   "url": "https://archive.org/details/liberquadriparti00ptol/page/n100",
   "note": "The Arabic original has “two and a half or three times” the size of Venus, and says that the star was seen until the Sun reached Virgo. The lines that follow give the places of the planets when the star appeared, and they fit 30 April 1006.",
   "gap": 0,
-  "at": "Cairo"
+  "at": "Cairo",
+  "cite": "Ali ibn Ridwan, Commentary on Ptolemy's Quadripartitum 2.9"
  },
  {
   "year": 1006,
@@ -255,7 +258,8 @@
   "text": "一條院寛弘三年四月二日癸酉，夜以降，==騎官中有大客星==，如熒惑，光明動耀，連夜正見南方。或云，騎陣將軍星變本體增光歟。",
   "en": "In the reign of Ichijo, 3rd year of Kanko, 4th month, 2nd day, guiyou [1 May 1006], from nightfall on, ==there was a large guest star within Qiguan== [in Lupus]. It was like Mars; its bright light moved and flashed. Night after night it was seen due south. Some said: has the star Qizhen Jiangjun changed its form and grown brighter?",
   "gap": 224,
-  "at": "Kyoto"
+  "at": "Kyoto",
+  "cite": "Meigetsuki"
  },
  {
   "year": 1006,
@@ -385,7 +389,8 @@
   "whole": "See the volume (page 5 of the file)",
   "note": "Most scholars take the 23 days as the days on which the star was seen by daylight. The first six characters in the picture end the entry before this one.",
   "gap": 27,
-  "at": "China"
+  "at": "China",
+  "cite": "Song huiyao, Ruiyi 1"
  },
  {
   "year": 1054,
@@ -420,7 +425,8 @@
   "en": "In the reign of Go-Reizei, 2nd year of Tengi, after the middle ten days of the 4th month, at the hour of the ox [about 1-3 a.m.], ==a guest star== came out in the degrees of Zi and Shen [in Orion]. It was seen in the east and shone at ==Tianguan [zeta Tauri], as large as Jupiter==.",
   "note": "The crop begins inside the name of the reign, which starts at the foot of the line before.",
   "gap": 176,
-  "at": "Kyoto"
+  "at": "Kyoto",
+  "cite": "Meigetsuki"
  },
  {
   "year": 1181,
@@ -448,7 +454,8 @@
   "text": "高倉院治承五年六月廿五日庚午，戌時，==客星見北方==，近王良星，守傳舍星。",
   "en": "In the reign of Takakura, 5th year of Jisho, 6th month, 25th day, gengwu [7 August 1181], at the hour of the dog [about 7-9 p.m.], ==a guest star was seen in the north==, near Wangliang, keeping to Chuanshe [in Cassiopeia].",
   "gap": 49,
-  "at": "Kyoto"
+  "at": "Kyoto",
+  "cite": "Meigetsuki"
  },
  {
   "year": 1181,
@@ -515,7 +522,8 @@
   "whole": "See the paper, whose Figure 1 shows the whole page",
   "note": "The translation follows a comparison of all the manuscripts, so a few words differ from this copy.",
   "gap": 0,
-  "at": "Cairo"
+  "at": "Cairo",
+  "cite": "Ibn Sana' al-Mulk, Poem in praise of Saladin"
  },
  {
   "year": 1181,
@@ -838,7 +846,8 @@
   "print": "Verhandlungen des naturforschenden Vereines in Brünn, volume 6, 1868. Scan by the Biodiversity Heritage Library.",
   "url": "https://www.zobodat.at/pdf/Verh-naturf-Ver-Bruenn_06_0087-0135.pdf#page=2",
   "gap": 0,
-  "at": "Winterthur"
+  "at": "Winterthur",
+  "cite": "Lindauer, Annals of the town of Winterthur"
  },
  {
   "year": 1572,
@@ -1052,7 +1061,8 @@
   "lang": "la",
   "text": "Color lucidus, scintillatione prioribus diebus fixas stellas aemulabatur. ==Ipso Iove maius & lucidius, sed Veneri magnitudine facile cessit==. Et cum duos menses vel circiter apparuisset, rubicundius fieri coepit, ut etiam Martis ardorem vinceret. Sed postea pallidius iterum",
   "en": "Its color was bright, and in its twinkling it rivaled the fixed stars in the first days. ==It was larger and brighter than Jupiter itself, but easily yielded to Venus in size==. And when it had been visible for two months or so, it began to grow redder, so that it even beat the fire of Mars. But afterwards it [became] paler again.",
-  "note": "Lower on the same page Praetorius says that some saw it sooner, but he saw it at Wittenberg on 16 November (old calendar), and that it lasted 14 months."
+  "note": "Lower on the same page Praetorius says that some saw it sooner, but he saw it at Wittenberg on 16 November (old calendar), and that it lasted 14 months.",
+  "cite": "Praetorius, De cometis qui antea visi sunt, 1578"
  },
  {
   "year": 1572,
@@ -1175,7 +1185,8 @@
   "lang": "la",
   "text": "Novus hic ==phosphorus== (liceat verò sic propter apparentem similitudinem appellare) coepit fulgere primùm anno hoc à Christo nato ==1572. nona Novembris, die Dominico vesperi==, cùm tamen observantibus proximum coeli locum die octavo, etiam sereno aethere non apparuerit.",
   "en": "This new ==Phosphorus== [the morning star, Venus], if I may call it so because of its apparent likeness, first began to shine in this year ==1572 after the birth of Christ, on the ninth of November, a Sunday, in the evening==, although it had not appeared on the eighth to those who observed the nearest place in the sky, even though the air was clear.",
-  "note": "In 1575 Gemma wrote that the ninth was the date given by those who claimed to have been the first to observe the star. Dates are in the old calendar; 9 November is 19 November in ours."
+  "note": "In 1575 Gemma wrote that the ninth was the date given by those who claimed to have been the first to observe the star. Dates are in the old calendar; 9 November is 19 November in ours.",
+  "cite": "Gemma, in Hagecius, Dialexis, p. 137"
  },
  {
   "year": 1572,
@@ -1271,7 +1282,8 @@
   "whole": "See the quotation in Sparavigna (2017)",
   "held": "We could not get a picture of this page. The book of 1577 is on Google Books (https://books.google.com/books?id=eWlnAAAAcAAJ), and the French national library holds a copy; a picture of the page about the new star would be free to show here.",
   "gap": 5,
-  "at": "Paris"
+  "at": "Paris",
+  "cite": "Gosselin, Historia imaginum caelestium"
  },
  {
   "year": 1572,
@@ -1984,7 +1996,8 @@
   "print": "A manuscript copy of the Qing period.",
   "url": "https://archive.org/details/nlc-892-cbm0194-367262/page/n58",
   "gap": 135,
-  "at": "China"
+  "at": "China",
+  "cite": "Mingshi 27"
  },
  {
   "year": 1885,
@@ -2209,7 +2222,8 @@
   "url": "https://adsabs.harvard.edu/full/1885AReg...23..242W",
   "gap": 0,
   "at": "Belfast",
-  "note": "A larger number means a fainter star. Later astronomers doubt this estimate, because Hartwig put the star in the 7th magnitude class one night later."
+  "note": "A larger number means a fainter star. Later astronomers doubt this estimate, because Hartwig put the star in the 7th magnitude class one night later.",
+  "cite": "Ward, Astronomical Register 23, 242"
  },
  {
   "year": 1885,
@@ -2519,7 +2533,8 @@
   "print": "Printed in Cambridge, Massachusetts, in 1895. Scan from the NASA Astrophysics Data System.",
   "url": "https://adsabs.harvard.edu/full/1895HarCi...4....1P",
   "gap": 0,
-  "at": "Cambridge, Massachusetts"
+  "at": "Cambridge, Massachusetts",
+  "cite": "Pickering, Harvard College Observatory Circular 4"
  },
  {
   "year": 1895,
@@ -2891,7 +2906,8 @@
   "print": "Transcribed by Ad Meskens in the Journal for the History of Astronomy 51 (2020), p. 366.",
   "held": "A photograph of the letter is printed in the article at the link below, but it belongs to the State Archives of Belgium, so we do not show it. The letter lies in Brussels (Duitse Staatssecretarie 323). A reader's own photograph of it would probably be free to show.",
   "url": "https://doi.org/10.1177/0021828620943990",
-  "whole": "See the article"
+  "whole": "See the article",
+  "cite": "Kepler, Letter to the Emperor Rudolf II, 1604"
  },
  {
   "year": 1604,
@@ -2910,7 +2926,8 @@
   "print": "Transcribed by Ad Meskens in the Journal for the History of Astronomy 51 (2020), p. 364.",
   "held": "A photograph of the letter is printed in the article at the link below, but it belongs to the State Archives of Belgium, so we do not show it. The letter lies in Brussels (Duitse Staatssecretarie 323). A reader's own photograph of it would probably be free to show.",
   "url": "https://doi.org/10.1177/0021828620943990",
-  "whole": "See the article"
+  "whole": "See the article",
+  "cite": "Coignet, Letter to Blasius Hutterus, 20 December 1604"
  },
  {
   "year": 1604,
@@ -2930,6 +2947,7 @@
   "held": "A photograph of the letter is printed in the article at the link below, but it belongs to the State Archives of Belgium, so we do not show it. The letter lies in Brussels (Duitse Staatssecretarie 323). A reader's own photograph of it would probably be free to show.",
   "note": "Meskens dates the letter to April 1605 or later, and not before February. The article leaves a gap for the sign of Scorpius, which we have filled in.",
   "url": "https://doi.org/10.1177/0021828620943990",
-  "whole": "See the article"
+  "whole": "See the article",
+  "cite": "Brengger, Letter to a friend at Augsburg, 1605"
  }
 ]
