@@ -158,17 +158,32 @@ def cut(r):
         s["all"] += [y0, y1]
         if m:
             s["y"] += [y0, y1]
-    pics, first = [], None
-    for (n, col), s in strips.items():
+    pics, first, runs = [], None, []
+    for (n, _), s in strips.items():  # neighboring columns are cut as one piece of the page, in order from the right
         first = first or n
+        x0, x1 = min(s["x"]), max(s["x"])
+        last = runs[-1] if runs else None
+        if last and last["n"] == n and last["span"] == s["span"] and x1 > last["x0"] - (x1 - x0) and x0 < last["x1"]:
+            last["x0"], last["x1"] = min(x0, last["x0"]), max(x1, last["x1"])
+        else:
+            last = {"n": n, "span": s["span"], "x0": x0, "x1": x1, "all": [], "marks": []}
+            runs.append(last)
+        last["all"] += s["all"]
+        if s["y"]:
+            m = last["marks"][-1] if last["marks"] else None
+            if m and min(m[1], x1) - max(m[0], x0) > .7 * min(m[1] - m[0], x1 - x0):  # two pieces of one column
+                m[:] = min(m[0], x0), max(m[1], x1), min(m[2], *s["y"]), max(m[3], *s["y"])
+            else:
+                last["marks"].append([x0, x1, min(s["y"]), max(s["y"])])
+    for s in runs:
+        n = s["n"]
         info = json.loads(get(f"https://dl.ndl.go.jp/api/iiif/{r['pid']}/R{n:07d}/info.json", CACHE / f"ndl{r['pid']}" / f"{n}.info").read_text())
         im = Image.open(get(f"https://dl.ndl.go.jp/api/iiif/{r['pid']}/R{n:07d}/full/full/0/default.jpg", CACHE / f"ndl{r['pid']}" / f"{n}.jpg")).convert("L")
         k = im.width / info["width"]
-        x0, x1 = min(s["x"]) - 5, max(s["x"]) + 5
+        x0, x1 = s["x0"] - 5, s["x1"] + 5
         y0, y1 = min(s["span"][0], *s["all"]) - 8, max(s["span"][1], *s["all"]) + 8
         pics.append(im.crop((round(x0 * k), round(y0 * k), round(x1 * k), round(y1 * k))))
-        if s["y"]:
-            boxes.append((len(pics) - 1, (min(s["y"]) - y0) * k, (max(s["y"]) - y0) * k))
+        boxes += [(len(pics) - 1, (a - x0) * k, (b - x0) * k, (c - y0) * k, (d - y0) * k) for a, b, c, d in s["marks"]]
     H, W = max(p.height for p in pics), sum(p.width for p in pics)
     sheet, x, xs = Image.new("L", (W, H), 255), W, []
     for p in pics:
@@ -180,9 +195,9 @@ def cut(r):
     OUT.mkdir(parents=True, exist_ok=True)
     small.save(OUT / f"{r['name']}.webp", quality=70, method=6)
     box = []
-    for i, a, b in boxes:
-        a, b = max(0, a / H), min(.999, b / H)
-        box.append([round(max(0, (xs[i] + 2) / W), 3), round(a, 3), round((pics[i].width - 4) / W, 3), round(b - a, 3)])
+    for i, a, b, c, d in boxes:
+        c, d = max(0, c / H), min(.999, d / H)
+        box.append([round((xs[i] + a) / W, 3), round(c, 3), round((b - a) / W, 3), round(d - c, 3)])
     done = {k: v for k, v in r.items() if k not in ("name", "pid", "frames", "before", "after")}
     done |= {"image": r["name"], "w": small.width, "h": small.height, "box": box, "url": f"https://dl.ndl.go.jp/pid/{r['pid']}/1/{first}"}
     return done, f"{r['name']}: frames {sorted({n for n, _ in strips})}, {share:.2f}"

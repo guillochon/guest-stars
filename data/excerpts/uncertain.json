@@ -204,9 +204,9 @@
   "h": 900,
   "box": [
    [
-    0.017,
+    0.041,
     0.508,
-    0.967,
+    0.917,
     0.149
    ]
   ],
@@ -372,9 +372,9 @@
   "h": 900,
   "box": [
    [
-    0.019,
+    0.046,
     0.347,
-    0.963,
+    0.907,
     0.137
    ]
   ],
@@ -568,9 +568,9 @@
   "h": 900,
   "box": [
    [
-    0.022,
+    0.054,
     0.243,
-    0.957,
+    0.891,
     0.17
    ]
   ],
@@ -785,9 +785,9 @@
   "h": 900,
   "box": [
    [
-    0.019,
+    0.048,
     0.327,
-    0.962,
+    0.905,
     0.582
    ]
   ],
@@ -835,13 +835,13 @@
   "en": "In the 9th month [of the 26th year of King Munjong], day bingwu [14 October 1072], ==there was a star like fire, which trespassed on Yingshi== [in Pegasus].",
   "gap": 379,
   "image": "uncertain-1072-oct14-gs",
-  "w": 153,
+  "w": 139,
   "h": 900,
   "box": [
    [
-    0.012,
+    0.032,
     0.01,
-    0.439,
+    0.442,
     0.297
    ]
   ],
@@ -862,13 +862,13 @@
   "en": "In the 7th month [of the 36th year of King Munjong], day dinghai [4 August 1082], ==a star came out of Ziwei [the region around the pole] and trespassed on the pole star==.",
   "gap": 369,
   "image": "uncertain-1082-aug4-gs",
-  "w": 154,
+  "w": 149,
   "h": 900,
   "box": [
    [
-    0.012,
+    0.03,
     0.019,
-    0.453,
+    0.431,
     0.336
    ]
   ],
@@ -894,9 +894,9 @@
   "h": 900,
   "box": [
    [
-    0.026,
+    0.064,
     0.512,
-    0.949,
+    0.872,
     0.251
    ]
   ],
@@ -921,9 +921,9 @@
   "h": 900,
   "box": [
    [
-    0.029,
+    0.072,
     0.569,
-    0.942,
+    0.855,
     0.253
    ]
   ],
@@ -944,13 +944,13 @@
   "en": "In the 7th month [of the 8th year of Sin U], day jiaxu [5 September 1382], a star was seen in daylight. At night ==an auspicious star was seen in the west==.",
   "gap": 69,
   "image": "uncertain-1382-sep5-gs",
-  "w": 153,
+  "w": 139,
   "h": 900,
   "box": [
    [
-    0.012,
+    0.033,
     0.187,
-    0.494,
+    0.503,
     0.253
    ]
   ],

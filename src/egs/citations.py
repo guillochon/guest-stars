@@ -5,6 +5,8 @@ bibctl key of the paper, a bibcode, the link of an excerpt, or the name of a rep
 - matched: a script found the record that the citation names, and its date agrees with ours;
 - used: the text of the source was read for the entry, when it was written or later;
 - checked: the finished entry was read against the text of the source.
+A citation of a modern catalog of old records (CATALOGS) needs no row: the entry was taken over from the catalog, which vouches
+for its own sources, so it counts as checked. Its level is "trusted", to keep it apart from a text that we read again.
 A page of the source as printed is "p. N"; "PDF p. N" counts the pages of the file. `print` is a fingerprint of the
 entry's text at the time. After an edit, "matched" no longer counts and "checked" counts as "used", until the entry is
 checked again.
@@ -12,12 +14,29 @@ checked again.
 import csv
 import datetime
 import hashlib
+import re
 
 from . import DATA
 
 PATH = DATA / "citations.csv"
 FIELDS = ["year", "when", "title", "citation", "key", "where", "level", "checked", "print"]
 LEVELS = ["matched", "used", "checked"]
+
+# Modern catalogs, lists and surveys of old records, from 1800 on. Older compilers (Pingré, Lubienietzki, Riccioli), papers that
+# study a few events, translations and our own calculations are not among them.
+CATALOGS = re.compile(r"""(?:
+    Ahn\ 2005 | Al-Trabulsy\ 1993 | Angot\ 1897 | Barrett\ 1978 | Basurah\ (?:2006|2010|2012) | Bekli\ &\ Chadou\ 2020 |
+    Bielz\ 1862 | Bielz,\ Naturbegebenheiten | Bigot\ de\ Morogues\ 1812 | Botley\ 1964 | Britton\ 1937 | CBAT\ nova\ list |
+    Chambers\ (?:1867|1902) | Chladni\ 1819 | Cook\ 1999 | Dall'Olmo\ (?:1978|1979|1980) | Downes\ &\ Szkody\ 1989 | Duerbeck\ 1987 |
+    Farrington\ (?:1900|1915) | Flight\ 1887 | Fritz\ 1873 | Greg\ 1860 | Hasegawa\ (?:1980|2002) | Hasegawa\ &\ Nakano\ 2001 |
+    Hayakawa\ et\ al\.\ (?:2015|2016|2017) | Hellmann\ 1921 | Ho\ (?:1962|1964) | Imoto\ &\ Hasegawa\ 1958 | Jenniskens\ 1995 |
+    Kataoka\ et\ al\.\ 2017 | Kirkwood\ 1867 | Kronk\ 1999 | Link\ 1962 | Lowe\ 1870 | Lundmark\ 1921 |
+    Martínez\ Usó\ &\ Marco\ Castillo\ 2017 | Newton\ 1972 | Nihon\ saiishi\ 1893 | Nihon\ temmon\ shiryo | Okazaki\ 2023 |
+    Phipson\ 1867 | Rada\ &\ Stephenson\ 1992 | Ramsey\ 2007 | Rico\ Sinobas\ 1855 | Rius\ 1998 | Roupas\ 2010 | Schove\ (?:1955|1984) |
+    Seydl\ 1955 | Shiryo\ soh?ran | Sicoli\ et\ al\.\ 2023 | Silverman\ 1998 | Simpson\ 2020 | Stephenson\ &\ Green\ 2009 | Stephenson\ (?:2013|2014) |
+    Stothers\ 1979 | Tamazawa\ et\ al\.\ 2017 | Vaquero\ et\ al\.\ 2010 | Vyssotsky\ 1949 | Yau\ 1988 | Yau\ &\ Stephenson\ 1988 |
+    Yau\ et\ al\.\ 1994
+    )\b""", re.X)
 
 
 def fingerprint(row: dict) -> str:
@@ -38,11 +57,12 @@ def load() -> dict[tuple, dict]:
 
 
 def check(row: dict, citation: str, table: dict[tuple, dict]) -> dict:
-    """The page and level of one citation of an entry: empty if we have no record of a check."""
+    """The page and level of one citation of an entry: empty if we have no record of a check and the source is no modern catalog."""
+    trusted = "trusted" if CATALOGS.match(citation) else ""
     r = table.get((int(row["year"]), row["when"], row["title"], citation))
     if not r:
-        return {}
-    level = r["level"] if r["print"] == fingerprint(row) else {"checked": "used", "used": "used"}.get(r["level"], "")
+        return {"where": "", "level": trusted} if trusted else {}
+    level = r["level"] if r["print"] == fingerprint(row) else {"checked": "used", "used": "used"}.get(r["level"], trusted)
     return {"where": r["where"], "level": level}
 
 
@@ -59,7 +79,7 @@ def record(found: list[tuple[dict, str, str, str, str]]) -> None:
             elif where.startswith("p") and not old["where"].startswith("p"):
                 old |= {"key": key, "where": where}
             held = check(row, citation, table)["level"]
-            if held and LEVELS.index(held) >= LEVELS.index(level):
+            if held in LEVELS and LEVELS.index(held) >= LEVELS.index(level):
                 continue
         table[_key(new)] = new
     with PATH.open("w", encoding="utf-8", newline="") as f:

@@ -91,7 +91,7 @@ prints any citation that matches none of them.
 
 `data/citations.csv` records how the citations have been checked: the text that was used, the page, and the level
 (`matched`: a script matched the date; `used`: the source was read for the entry; `checked`: the finished entry was read
-against the source). An AI model did the reading. After an edit to an entry's date, title or description, `matched` no longer
+against the source). A modern catalog of old records needs no row: its level is `trusted`, and it counts as checked. An AI model did the reading. After an edit to an entry's date, title or description, `matched` no longer
 counts and `checked` counts as `used`. `research/ho1962_check.py` and `research/match_citations.py` match the numbered
 catalogs (both need `bibctl`), and `research/match_histories.py` matches the Chinese dynastic histories by the day.
 `research/recheck_list.py` ranks the entries by how much a new reading of their sources would add. When you write or change an entry, record its sources with `egs.citations.record`.

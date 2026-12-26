@@ -495,9 +495,9 @@
   "h": 900,
   "box": [
    [
-    0.015,
+    0.037,
     0.188,
-    0.971,
+    0.926,
     0.137
    ]
   ],
@@ -547,19 +547,19 @@
   "en": "[In the 11th year of King Gusu of Baekje] in winter, the 10th month, ==Venus was seen in daylight==.",
   "gap": 921,
   "image": "planet-224-nov4-sg",
-  "w": 73,
+  "w": 63,
   "h": 900,
   "box": [
    [
-    0.461,
+    0.395,
     0.96,
-    0.529,
+    0.576,
     0.035
    ],
    [
-    0.01,
+    0.028,
     0.003,
-    0.431,
+    0.463,
     0.102
    ]
   ],
@@ -584,9 +584,9 @@
   "h": 900,
   "box": [
    [
-    0.018,
+    0.045,
     0.689,
-    0.964,
+    0.909,
     0.137
    ]
   ],
@@ -607,13 +607,13 @@
   "en": "[In the 3rd year of King Asin of Baekje] in autumn, the 7th month, [the king] fought Goguryeo below the fortress of Sugok and was defeated. ==Venus was seen in daylight.==",
   "gap": 751,
   "image": "planet-394-augsep-sg",
-  "w": 72,
+  "w": 65,
   "h": 900,
   "box": [
    [
-    0.01,
+    0.027,
     0.347,
-    0.485,
+    0.505,
     0.137
    ]
   ],
@@ -638,9 +638,9 @@
   "h": 900,
   "box": [
    [
-    0.021,
+    0.052,
     0.523,
-    0.958,
+    0.896,
     0.138
    ]
   ],
@@ -665,9 +665,9 @@
   "h": 900,
   "box": [
    [
-    0.023,
+    0.057,
     0.517,
-    0.955,
+    0.886,
     0.102
    ]
   ],
@@ -692,9 +692,9 @@
   "h": 900,
   "box": [
    [
-    0.025,
+    0.063,
     0.647,
-    0.949,
+    0.873,
     0.116
    ]
   ],
@@ -719,9 +719,9 @@
   "h": 900,
   "box": [
    [
-    0.025,
+    0.062,
     0.378,
-    0.95,
+    0.875,
     0.142
    ]
   ],
@@ -806,9 +806,9 @@
   "h": 900,
   "box": [
    [
-    0.027,
+    0.068,
     0.422,
-    0.946,
+    0.865,
     0.106
    ]
   ],
@@ -833,9 +833,9 @@
   "h": 900,
   "box": [
    [
-    0.023,
+    0.057,
     0.329,
-    0.954,
+    0.885,
     0.103
    ]
   ],
@@ -860,9 +860,9 @@
   "h": 900,
   "box": [
    [
-    0.028,
+    0.069,
     0.384,
-    0.944,
+    0.861,
     0.116
    ]
   ],
@@ -887,9 +887,9 @@
   "h": 900,
   "box": [
    [
-    0.016,
+    0.04,
     0.614,
-    0.968,
+    0.919,
     0.135
    ]
   ],
@@ -914,9 +914,9 @@
   "h": 900,
   "box": [
    [
-    0.026,
+    0.065,
     0.495,
-    0.948,
+    0.87,
     0.129
    ]
   ],
@@ -937,19 +937,19 @@
   "en": "[In the 2nd year of King Heungdeok of Silla] in autumn, the 8th month, ==Venus was seen in daylight==. There was a great drought in the capital.",
   "gap": 318,
   "image": "planet-827-augsep-sg",
-  "w": 66,
+  "w": 63,
   "h": 900,
   "box": [
    [
-    0.522,
+    0.517,
     0.926,
-    0.467,
+    0.455,
     0.068
    ],
    [
-    0.011,
+    0.028,
     0.006,
-    0.489,
+    0.477,
     0.068
    ]
   ],
@@ -974,9 +974,9 @@
   "h": 900,
   "box": [
    [
-    0.025,
+    0.062,
     0.697,
-    0.95,
+    0.875,
     0.084
    ]
   ],
@@ -1001,9 +1001,9 @@
   "h": 900,
   "box": [
    [
-    0.024,
+    0.06,
     0.515,
-    0.952,
+    0.88,
     0.416
    ]
   ],
@@ -1028,9 +1028,9 @@
   "h": 900,
   "box": [
    [
-    0.02,
+    0.051,
     0.718,
-    0.96,
+    0.899,
     0.135
    ]
   ],
@@ -1078,19 +1078,19 @@
   "en": "In the 5th month [of the 5th year of King Hyeonjong], day xinmao [6 June 1014], ==Venus was seen in daylight==, and Saturn trespassed on Jianbi [in Scorpius].",
   "gap": 437,
   "image": "planet-1014-jun6-goryeosa",
-  "w": 152,
+  "w": 145,
   "h": 900,
   "box": [
    [
-    0.476,
+    0.469,
     0.9,
-    0.512,
+    0.5,
     0.084
    ],
    [
-    0.012,
+    0.031,
     0.025,
-    0.441,
+    0.426,
     0.083
    ]
   ],
@@ -1111,19 +1111,19 @@
   "en": "[In the 7th year of King Hyeonjong, 2nd month], day xinchou [6 April 1016], ==Venus crossed the sky== [in daylight].",
   "gap": 435,
   "image": "planet-1016-apr6-goryeosa",
-  "w": 148,
+  "w": 136,
   "h": 900,
   "box": [
    [
-    0.512,
+    0.487,
     0.931,
-    0.476,
+    0.48,
     0.042
    ],
    [
-    0.012,
+    0.033,
     0.01,
-    0.476,
+    0.48,
     0.125
    ]
   ],
@@ -1148,9 +1148,9 @@
   "h": 900,
   "box": [
    [
-    0.025,
+    0.062,
     0.351,
-    0.951,
+    0.877,
     0.169
    ]
   ],
@@ -1171,13 +1171,13 @@
   "en": "In the 15th year [of King Hyeonjong], 1st month, day wuxu [21 February 1024], ==Venus was seen in daylight==.",
   "gap": 427,
   "image": "planet-1024-feb21-goryeosa",
-  "w": 135,
+  "w": 142,
   "h": 900,
   "box": [
    [
-    0.013,
+    0.032,
     0.223,
-    0.517,
+    0.456,
     0.168
    ]
   ],
@@ -1202,9 +1202,9 @@
   "h": 900,
   "box": [
    [
-    0.026,
+    0.065,
     0.687,
-    0.948,
+    0.87,
     0.21
    ]
   ],
@@ -1225,19 +1225,19 @@
   "en": "In the 2nd month [of the 1st year of King Deokjong], day dingwei [19 March 1032], ==Venus was seen in daylight, and at night it trespassed on Mao== [the Pleiades].",
   "gap": 419,
   "image": "planet-1032-mar19-goryeosa",
-  "w": 140,
+  "w": 134,
   "h": 900,
   "box": [
    [
     0.51,
     0.768,
-    0.477,
+    0.456,
     0.21
    ],
    [
-    0.013,
+    0.034,
     0.012,
-    0.471,
+    0.45,
     0.126
    ]
   ],
@@ -1262,9 +1262,9 @@
   "h": 900,
   "box": [
    [
-    0.024,
+    0.06,
     0.694,
-    0.952,
+    0.88,
     0.168
    ]
   ],
@@ -1289,15 +1289,15 @@
   "h": 900,
   "box": [
    [
-    0.615,
+    0.633,
     0.883,
-    0.373,
+    0.337,
     0.083
    ],
    [
-    0.012,
+    0.03,
     0.008,
-    0.58,
+    0.544,
     0.083
    ]
   ],
@@ -1318,19 +1318,19 @@
   "en": "[In the 7th year of King Munjong, 1st month], day bingchen [6 February 1053], ==Venus was seen in daylight==.",
   "gap": 398,
   "image": "planet-1053-feb6-goryeosa",
-  "w": 171,
+  "w": 151,
   "h": 900,
   "box": [
    [
-    0.526,
+    0.479,
     0.93,
-    0.464,
+    0.491,
     0.042
    ],
    [
-    0.01,
+    0.03,
     0.015,
-    0.495,
+    0.527,
     0.125
    ]
   ],
@@ -1355,9 +1355,9 @@
   "h": 900,
   "box": [
    [
-    0.022,
+    0.056,
     0.611,
-    0.956,
+    0.889,
     0.167
    ]
   ],
@@ -1382,9 +1382,9 @@
   "h": 900,
   "box": [
    [
-    0.022,
+    0.056,
     0.772,
-    0.955,
+    0.888,
     0.167
    ]
   ],
@@ -1405,13 +1405,13 @@
   "en": "In the 8th month [of the 27th year of King Munjong], day dingchou [10 September 1073], ==Venus was seen in daylight==. A guest star was seen south of Dongbi [in Pegasus and Andromeda].",
   "gap": 378,
   "image": "planet-1073-sep10-goryeosa",
-  "w": 161,
+  "w": 149,
   "h": 900,
   "box": [
    [
-    0.506,
+    0.482,
     0.701,
-    0.483,
+    0.488,
     0.166
    ]
   ],
@@ -1432,19 +1432,19 @@
   "en": "In the 2nd month [of the 34th year of King Munjong], day renyin [2 March 1080], ==Venus was seen in daylight==.",
   "gap": 371,
   "image": "planet-1080-mar2-goryeosa",
-  "w": 149,
+  "w": 139,
   "h": 900,
   "box": [
    [
-    0.527,
+    0.513,
     0.845,
-    0.461,
+    0.455,
     0.125
    ],
    [
+    0.032,
     0.012,
-    0.012,
-    0.491,
+    0.487,
     0.042
    ]
   ],
@@ -1469,9 +1469,9 @@
   "h": 900,
   "box": [
    [
-    0.023,
+    0.057,
     0.358,
-    0.955,
+    0.886,
     0.17
    ]
   ],
@@ -1492,19 +1492,19 @@
   "en": "In the 3rd year [of King Seonjong], 5th month, day bingzi [3 July 1086], ==Venus was seen in daylight==.",
   "gap": 365,
   "image": "planet-1086-jul3-goryeosa",
-  "w": 156,
+  "w": 147,
   "h": 900,
   "box": [
    [
-    0.549,
+    0.537,
     0.896,
-    0.44,
+    0.433,
     0.086
    ],
    [
-    0.011,
+    0.03,
     0.023,
-    0.514,
+    0.512,
     0.084
    ]
   ],
@@ -1529,9 +1529,9 @@
   "h": 900,
   "box": [
    [
-    0.024,
+    0.06,
     0.4,
-    0.952,
+    0.88,
     0.167
    ]
   ],
@@ -1552,19 +1552,19 @@
   "en": "In the 5th month [of the 8th year of King Seonjong], day jiwei, the first of the month [21 May 1091], ==Venus, red in color and with flickering light, was seen in daylight, crossing the sky. It went out only on the 17th day.==",
   "gap": 360,
   "image": "planet-1091-may21-goryeosa",
-  "w": 140,
+  "w": 145,
   "h": 900,
   "box": [
    [
-    0.442,
+    0.481,
     0.344,
-    0.545,
+    0.488,
     0.629
    ],
    [
-    0.013,
+    0.031,
     0.011,
-    0.404,
+    0.352,
     0.058
    ]
   ],
@@ -1585,13 +1585,13 @@
   "en": "In the 11th month [of the 9th year of King Seonjong], day gengzi [22 December 1092], ==Venus was seen in daylight, crossing the sky, and trespassed on Leibizhen== [in Capricornus and Aquarius]. The court astronomer reported: \"When Venus is seen in daylight, there will surely be a great mourning within three years.\"",
   "gap": 359,
   "image": "planet-1092-dec22-goryeosa",
-  "w": 237,
+  "w": 211,
   "h": 900,
   "box": [
    [
-    0.337,
+    0.336,
     0.096,
-    0.322,
+    0.336,
     0.42
    ]
   ],
@@ -1616,9 +1616,9 @@
   "h": 900,
   "box": [
    [
-    0.021,
+    0.052,
     0.572,
-    0.959,
+    0.897,
     0.168
    ]
   ],
@@ -1643,9 +1643,9 @@
   "h": 900,
   "box": [
    [
-    0.023,
+    0.057,
     0.397,
-    0.955,
+    0.886,
     0.251
    ]
   ],
@@ -1670,9 +1670,9 @@
   "h": 900,
   "box": [
    [
-    0.023,
+    0.057,
     0.218,
-    0.955,
+    0.886,
     0.252
    ]
   ],
@@ -1697,9 +1697,9 @@
   "h": 900,
   "box": [
    [
-    0.026,
+    0.064,
     0.695,
-    0.949,
+    0.872,
     0.253
    ]
   ],
@@ -1720,19 +1720,19 @@
   "en": "In the 8th month [of the 10th year of King Yejong], day guichou [6 September 1115], ==Venus was seen in daylight==.",
   "gap": 336,
   "image": "planet-1115-sep6-goryeosa",
-  "w": 132,
+  "w": 138,
   "h": 900,
   "box": [
    [
-    0.479,
+    0.52,
     0.945,
-    0.507,
+    0.447,
     0.042
    ],
    [
+    0.033,
     0.014,
-    0.014,
-    0.438,
+    0.382,
     0.138
    ]
   ],
@@ -1753,19 +1753,19 @@
   "en": "In the 10th month [of the 16th year of King Yejong], ==Venus was seen in daylight, crossing the sky, for more than thirty days==.",
   "gap": 330,
   "image": "planet-1121-novdec-goryeosa",
-  "w": 134,
+  "w": 135,
   "h": 900,
   "box": [
    [
-    0.493,
+    0.517,
     0.823,
-    0.493,
+    0.45,
     0.169
    ],
    [
-    0.014,
+    0.034,
     0.016,
-    0.453,
+    0.409,
     0.255
    ]
   ],
@@ -1786,19 +1786,19 @@
   "en": "In the 6th month [of the 1st year of King Injong], day wushen [21 July 1123], ==Venus was seen in daylight==.",
   "gap": 328,
   "image": "planet-1123-jul21-goryeosa",
-  "w": 136,
+  "w": 132,
   "h": 900,
   "box": [
    [
-    0.513,
+    0.517,
     0.902,
-    0.473,
+    0.448,
     0.085
    ],
    [
-    0.013,
+    0.034,
     0.012,
-    0.473,
+    0.448,
     0.085
    ]
   ],
@@ -1823,15 +1823,15 @@
   "h": 900,
   "box": [
    [
-    0.546,
+    0.567,
     0.822,
-    0.44,
+    0.397,
     0.17
    ],
    [
-    0.014,
+    0.035,
     0.016,
-    0.504,
+    0.461,
     0.17
    ]
   ],
@@ -1852,13 +1852,13 @@
   "en": "[In the 4th year of King Injong, 9th month], day gengyin [15 October 1126], the Moon entered Taiwei [in Leo and Virgo] and trespassed on the star Ping. Venus, Jupiter and Saturn moved together in the degrees of Yi [in Crater]. Jupiter entered Taiwei and trespassed on Yezhe. ==Venus was seen in daylight, crossing the sky.==",
   "gap": 325,
   "image": "planet-1126-oct15-goryeosa",
-  "w": 200,
+  "w": 198,
   "h": 900,
   "box": [
    [
-    0.009,
+    0.023,
     0.093,
-    0.318,
+    0.294,
     0.254
    ]
   ],
@@ -1879,19 +1879,19 @@
   "en": "In the 6th year [of King Injong], 1st month, day dinghai [4 February 1128], Mars trespassed on Xuanyuan [in Leo]. ==From the 12th month of the year dingwei [January 1128] Venus was seen in daylight, crossing the sky, and its rays grew day by day.==",
   "gap": 323,
   "image": "planet-1128-jansep-goryeosa",
-  "w": 142,
+  "w": 141,
   "h": 900,
   "box": [
    [
-    0.526,
+    0.542,
     0.773,
-    0.462,
+    0.426,
     0.213
    ],
    [
-    0.013,
+    0.032,
     0.012,
-    0.487,
+    0.452,
     0.509
    ]
   ],
@@ -1916,9 +1916,9 @@
   "h": 900,
   "box": [
    [
-    0.027,
+    0.067,
     0.356,
-    0.947,
+    0.867,
     0.505
    ]
   ],
@@ -1939,19 +1939,19 @@
   "en": "In the 5th month [of the 9th year of King Injong], day yichou [26 June 1131], ==Venus was seen in daylight, crossing the sky, for more than a hundred days==.",
   "gap": 320,
   "image": "planet-1131-jun26-goryeosa",
-  "w": 132,
+  "w": 129,
   "h": 900,
   "box": [
    [
-    0.517,
+    0.528,
     0.89,
-    0.469,
+    0.438,
     0.084
    ],
    [
-    0.014,
+    0.035,
     0.011,
-    0.476,
+    0.444,
     0.292
    ]
   ],
@@ -1976,9 +1976,9 @@
   "h": 900,
   "box": [
    [
-    0.026,
+    0.064,
     0.523,
-    0.949,
+    0.872,
     0.256
    ]
   ],
@@ -1999,13 +1999,13 @@
   "en": "[In the 13th year of King Injong, 12th month], day bingchen [22 January 1136], Mars trespassed on the star Fang [in Scorpius], and ==Venus was seen in daylight, crossing the sky==.",
   "gap": 315,
   "image": "planet-1136-jan22-goryeosa",
-  "w": 123,
+  "w": 125,
   "h": 900,
   "box": [
    [
-    0.015,
+    0.036,
     0.097,
-    0.47,
+    0.416,
     0.26
    ]
   ],
@@ -2030,9 +2030,9 @@
   "h": 900,
   "box": [
    [
-    0.024,
+    0.06,
     0.73,
-    0.952,
+    0.881,
     0.255
    ]
   ],
@@ -2053,19 +2053,19 @@
   "en": "In the 7th month [of the 1st year of King Uijong], the court astronomer reported: ==\"Since the full moon of the 6th month Venus has been seen at dawn, crossing the sky, and now it is seen in daylight day after day.\"==",
   "gap": 304,
   "image": "planet-1147-juloct-goryeosa",
-  "w": 168,
+  "w": 148,
   "h": 900,
   "box": [
    [
-    0.522,
+    0.476,
     0.907,
-    0.468,
+    0.494,
     0.085
    ],
    [
-    0.011,
+    0.03,
     0.019,
-    0.489,
+    0.518,
     0.632
    ]
   ],
@@ -2086,19 +2086,19 @@
   "en": "In the 9th month [of the 4th year of King Uijong], day dingchou [26 September 1150], ==Venus was seen in daylight, crossing the sky, for two days==.",
   "gap": 301,
   "image": "planet-1150-sep26-goryeosa",
-  "w": 170,
+  "w": 152,
   "h": 900,
   "box": [
    [
-    0.492,
+    0.45,
     0.817,
-    0.497,
+    0.521,
     0.169
    ],
    [
-    0.011,
+    0.03,
     0.013,
-    0.46,
+    0.479,
     0.169
    ]
   ],
@@ -2123,9 +2123,9 @@
   "h": 900,
   "box": [
    [
-    0.026,
+    0.065,
     0.694,
-    0.948,
+    0.87,
     0.17
    ]
   ],
@@ -2150,9 +2150,9 @@
   "h": 900,
   "box": [
    [
-    0.025,
+    0.062,
     0.733,
-    0.95,
+    0.875,
     0.17
    ]
   ],
@@ -2177,9 +2177,9 @@
   "h": 900,
   "box": [
    [
-    0.024,
+    0.059,
     0.65,
-    0.953,
+    0.882,
     0.17
    ]
   ],
@@ -2204,9 +2204,9 @@
   "h": 900,
   "box": [
    [
-    0.023,
+    0.058,
     0.651,
-    0.953,
+    0.884,
     0.256
    ]
   ],
@@ -2231,9 +2231,9 @@
   "h": 900,
   "box": [
    [
-    0.028,
+    0.069,
     0.182,
-    0.944,
+    0.861,
     0.17
    ]
   ],
@@ -2258,9 +2258,9 @@
   "h": 900,
   "box": [
    [
-    0.014,
+    0.035,
     0.138,
-    0.503,
+    0.462,
     0.174
    ]
   ],
@@ -2281,13 +2281,13 @@
   "en": "In the 12th month [of the 5th year of King Myeongjong], day guiwei [19 January 1176], ==Venus was seen in daylight, crossing the sky==.",
   "gap": 275,
   "image": "planet-1176-jan19-goryeosa",
-  "w": 130,
+  "w": 128,
   "h": 900,
   "box": [
    [
-    0.014,
+    0.036,
     0.01,
-    0.476,
+    0.443,
     0.257
    ]
   ],
@@ -2312,9 +2312,9 @@
   "h": 900,
   "box": [
    [
-    0.023,
+    0.057,
     0.14,
-    0.955,
+    0.886,
     0.254
    ]
   ],
@@ -2339,9 +2339,9 @@
   "h": 900,
   "box": [
    [
-    0.03,
+    0.076,
     0.35,
-    0.939,
+    0.848,
     0.171
    ]
   ],
@@ -2366,9 +2366,9 @@
   "h": 900,
   "box": [
    [
-    0.021,
+    0.052,
     0.654,
-    0.959,
+    0.897,
     0.169
    ]
   ],
@@ -2389,13 +2389,13 @@
   "en": "In the 14th year [of King Myeongjong], 1st month, day jiawu [17 February 1184], ==Venus crossed the sky== [in daylight].",
   "gap": 268,
   "image": "planet-1183-octmar-goryeosa",
-  "w": 131,
+  "w": 125,
   "h": 900,
   "box": [
    [
-    0.014,
+    0.036,
     0.235,
-    0.524,
+    0.504,
     0.169
    ]
   ],
@@ -2420,9 +2420,9 @@
   "h": 900,
   "box": [
    [
-    0.024,
+    0.059,
     0.318,
-    0.953,
+    0.882,
     0.168
    ]
   ],
@@ -2474,9 +2474,9 @@
   "h": 900,
   "box": [
    [
-    0.022,
+    0.055,
     0.722,
-    0.956,
+    0.89,
     0.25
    ]
   ],
@@ -2501,9 +2501,9 @@
   "h": 900,
   "box": [
    [
-    0.023,
+    0.058,
     0.712,
-    0.953,
+    0.884,
     0.166
    ]
   ],
@@ -2528,9 +2528,9 @@
   "h": 900,
   "box": [
    [
-    0.021,
+    0.052,
     0.395,
-    0.959,
+    0.897,
     0.249
    ]
   ],
@@ -2551,13 +2551,13 @@
   "en": "[In the 22nd year of King Myeongjong, 8th month], day renxu [30 September 1192], ==Venus crossed the sky== [in daylight].",
   "gap": 259,
   "image": "planet-1192-sep30-goryeosa",
-  "w": 144,
+  "w": 138,
   "h": 900,
   "box": [
    [
-    0.013,
+    0.033,
     0.054,
-    0.494,
+    0.477,
     0.17
    ]
   ],
@@ -2578,19 +2578,19 @@
   "en": "[In the 23rd year of King Myeongjong, 7th month] In this month ==Venus was seen in daylight, crossing the sky==.",
   "gap": 258,
   "image": "planet-1193-julaug-goryeosa",
-  "w": 139,
+  "w": 133,
   "h": 900,
   "box": [
    [
     0.507,
     0.857,
-    0.48,
+    0.459,
     0.127
    ],
    [
-    0.013,
+    0.034,
     0.011,
-    0.467,
+    0.445,
     0.127
    ]
   ],
@@ -2615,9 +2615,9 @@
   "h": 900,
   "box": [
    [
-    0.025,
+    0.062,
     0.31,
-    0.95,
+    0.875,
     0.255
    ]
   ],
@@ -2642,9 +2642,9 @@
   "h": 900,
   "box": [
    [
-    0.023,
+    0.057,
     0.517,
-    0.955,
+    0.886,
     0.168
    ]
   ],
@@ -2669,9 +2669,9 @@
   "h": 900,
   "box": [
    [
-    0.026,
+    0.064,
     0.238,
-    0.949,
+    0.872,
     0.167
    ]
   ],
@@ -2696,9 +2696,9 @@
   "h": 900,
   "box": [
    [
-    0.023,
+    0.057,
     0.228,
-    0.954,
+    0.885,
     0.169
    ]
   ],
@@ -2719,13 +2719,13 @@
   "en": "[In the 4th year of King Sinjong, 2nd month], day jiachen [29 March 1201], ==Venus was seen in daylight==.",
   "gap": 250,
   "image": "planet-1201-mar29-goryeosa",
-  "w": 135,
+  "w": 131,
   "h": 900,
   "box": [
    [
-    0.013,
+    0.034,
     0.053,
-    0.477,
+    0.448,
     0.169
    ]
   ],
@@ -2750,9 +2750,9 @@
   "h": 900,
   "box": [
    [
-    0.026,
+    0.064,
     0.695,
-    0.949,
+    0.872,
     0.169
    ]
   ],
@@ -2773,19 +2773,19 @@
   "en": "In the 4th year [of King Huijong], 2nd month, day yimao [3 March 1208], ==Venus was seen in daylight, crossing the sky==.",
   "gap": 243,
   "image": "planet-1208-mar3-goryeosa",
-  "w": 137,
+  "w": 135,
   "h": 900,
   "box": [
    [
-    0.52,
+    0.53,
     0.864,
-    0.467,
+    0.436,
     0.127
    ],
    [
-    0.013,
+    0.034,
     0.024,
-    0.48,
+    0.45,
     0.126
    ]
   ],
@@ -2810,9 +2810,9 @@
   "h": 900,
   "box": [
    [
-    0.027,
+    0.068,
     0.222,
-    0.945,
+    0.863,
     0.469
    ]
   ],
@@ -2837,9 +2837,9 @@
   "h": 900,
   "box": [
    [
-    0.03,
+    0.075,
     0.224,
-    0.94,
+    0.851,
     0.254
    ]
   ],
@@ -2860,13 +2860,13 @@
   "en": "In the 8th year [of King Gojong], 6th month, day yimao [23 June 1221], ==Venus was seen in daylight, crossing the sky==.",
   "gap": 230,
   "image": "planet-1221-jun23-goryeosa",
-  "w": 130,
+  "w": 131,
   "h": 900,
   "box": [
    [
-    0.014,
+    0.035,
     0.14,
-    0.514,
+    0.469,
     0.255
    ]
   ],
@@ -2891,9 +2891,9 @@
   "h": 900,
   "box": [
    [
-    0.022,
+    0.056,
     0.435,
-    0.956,
+    0.889,
     0.297
    ]
   ],
@@ -2918,9 +2918,9 @@
   "h": 900,
   "box": [
    [
-    0.025,
+    0.062,
     0.772,
-    0.951,
+    0.877,
     0.17
    ]
   ],
@@ -2945,9 +2945,9 @@
   "h": 900,
   "box": [
    [
-    0.03,
+    0.075,
     0.694,
-    0.94,
+    0.851,
     0.17
    ]
   ],
@@ -2972,9 +2972,9 @@
   "h": 900,
   "box": [
    [
-    0.029,
+    0.071,
     0.561,
-    0.943,
+    0.857,
     0.169
    ]
   ],
@@ -2999,9 +2999,9 @@
   "h": 900,
   "box": [
    [
-    0.022,
+    0.056,
     0.183,
-    0.956,
+    0.889,
     0.254
    ]
   ],
@@ -3022,13 +3022,13 @@
   "en": "In the 30th year [of King Gojong], 2nd month, day xinhai [24 February 1243], ==Venus was seen in daylight==.",
   "gap": 208,
   "image": "planet-1243-feb24-goryeosa",
-  "w": 146,
+  "w": 144,
   "h": 900,
   "box": [
    [
-    0.013,
+    0.032,
     0.226,
-    0.537,
+    0.506,
     0.17
    ]
   ],
@@ -3053,9 +3053,9 @@
   "h": 900,
   "box": [
    [
-    0.026,
+    0.066,
     0.523,
-    0.947,
+    0.868,
     0.253
    ]
   ],
@@ -3080,9 +3080,9 @@
   "h": 900,
   "box": [
    [
-    0.029,
+    0.072,
     0.136,
-    0.942,
+    0.855,
     0.255
    ]
   ],
@@ -3107,9 +3107,9 @@
   "h": 900,
   "box": [
    [
-    0.028,
+    0.07,
     0.308,
-    0.944,
+    0.859,
     0.257
    ]
   ],
@@ -3134,9 +3134,9 @@
   "h": 900,
   "box": [
    [
-    0.023,
+    0.057,
     0.481,
-    0.955,
+    0.886,
     0.168
    ]
   ],
@@ -3161,9 +3161,9 @@
   "h": 900,
   "box": [
    [
-    0.026,
+    0.065,
     0.561,
-    0.948,
+    0.87,
     0.17
    ]
   ],
@@ -3188,9 +3188,9 @@
   "h": 900,
   "box": [
    [
-    0.024,
+    0.061,
     0.516,
-    0.951,
+    0.878,
     0.254
    ]
   ],
@@ -3215,9 +3215,9 @@
   "h": 900,
   "box": [
    [
-    0.021,
+    0.052,
     0.555,
-    0.958,
+    0.896,
     0.252
    ]
   ],
@@ -3242,9 +3242,9 @@
   "h": 900,
   "box": [
    [
-    0.022,
+    0.054,
     0.349,
-    0.957,
+    0.891,
     0.251
    ]
   ],
@@ -3269,9 +3269,9 @@
   "h": 900,
   "box": [
    [
-    0.021,
+    0.052,
     0.186,
-    0.958,
+    0.896,
     0.253
    ]
   ],
@@ -3296,9 +3296,9 @@
   "h": 900,
   "box": [
    [
-    0.023,
+    0.058,
     0.518,
-    0.953,
+    0.884,
     0.168
    ]
   ],
@@ -3323,9 +3323,9 @@
   "h": 900,
   "box": [
    [
-    0.022,
+    0.054,
     0.569,
-    0.957,
+    0.892,
     0.168
    ]
   ],
@@ -3346,13 +3346,13 @@
   "en": "[In the 2nd year of King Chungnyeol, 10th month], day yichou [11 November 1276], ==Venus was seen in daylight==, and at night it was also in the same lodge as the Moon.",
   "gap": 175,
   "image": "planet-1276-nov11-goryeosa",
-  "w": 171,
+  "w": 150,
   "h": 900,
   "box": [
    [
-    0.532,
+    0.485,
     0.733,
-    0.457,
+    0.485,
     0.167
    ]
   ],
@@ -3377,9 +3377,9 @@
   "h": 900,
   "box": [
    [
-    0.022,
+    0.054,
     0.515,
-    0.957,
+    0.892,
     0.168
    ]
   ],
@@ -3404,9 +3404,9 @@
   "h": 900,
   "box": [
    [
-    0.024,
+    0.06,
     0.406,
-    0.952,
+    0.881,
     0.167
    ]
   ],
@@ -3431,9 +3431,9 @@
   "h": 900,
   "box": [
    [
-    0.027,
+    0.068,
     0.235,
-    0.945,
+    0.863,
     0.176
    ]
   ],
@@ -3454,13 +3454,13 @@
   "en": "In the 7th month [of the 15th year of King Chungnyeol], day renwu [23 July 1289], ==Venus was seen in daylight==.",
   "gap": 162,
   "image": "planet-1289-jul23-goryeosa",
-  "w": 151,
+  "w": 138,
   "h": 900,
   "box": [
    [
-    0.012,
+    0.033,
     0.05,
-    0.5,
+    0.507,
     0.17
    ]
   ],
@@ -3481,19 +3481,19 @@
   "en": "In the 5th month [of the 20th year of King Chungnyeol], day jiayin [30 May 1294], ==Venus was seen in daylight. The next day it was the same.==",
   "gap": 157,
   "image": "planet-1294-may30-goryeosa",
-  "w": 152,
+  "w": 145,
   "h": 900,
   "box": [
    [
-    0.506,
+    0.5,
     0.905,
-    0.482,
+    0.469,
     0.085
    ],
    [
-    0.012,
+    0.031,
     0.02,
-    0.47,
+    0.456,
     0.295
    ]
   ],
@@ -3518,9 +3518,9 @@
   "h": 900,
   "box": [
    [
-    0.026,
+    0.066,
     0.2,
-    0.947,
+    0.868,
     0.249
    ]
   ],
@@ -3545,9 +3545,9 @@
   "h": 900,
   "box": [
    [
-    0.022,
+    0.056,
     0.765,
-    0.955,
+    0.888,
     0.167
    ]
   ],
@@ -3572,9 +3572,9 @@
   "h": 900,
   "box": [
    [
-    0.029,
+    0.072,
     0.689,
-    0.942,
+    0.855,
     0.17
    ]
   ],
@@ -3599,9 +3599,9 @@
   "h": 900,
   "box": [
    [
-    0.027,
+    0.067,
     0.558,
-    0.947,
+    0.867,
     0.17
    ]
   ],
@@ -3626,9 +3626,9 @@
   "h": 900,
   "box": [
    [
-    0.027,
+    0.068,
     0.273,
-    0.946,
+    0.865,
     0.173
    ]
   ],
@@ -3653,9 +3653,9 @@
   "h": 900,
   "box": [
    [
-    0.027,
+    0.068,
     0.518,
-    0.945,
+    0.863,
     0.168
    ]
   ],
@@ -3680,9 +3680,9 @@
   "h": 900,
   "box": [
    [
-    0.02,
+    0.05,
     0.438,
-    0.96,
+    0.9,
     0.166
    ]
   ],
@@ -3707,9 +3707,9 @@
   "h": 900,
   "box": [
    [
-    0.025,
+    0.063,
     0.116,
-    0.949,
+    0.873,
     0.253
    ]
   ],
@@ -3734,9 +3734,9 @@
   "h": 900,
   "box": [
    [
-    0.027,
+    0.067,
     0.649,
-    0.947,
+    0.867,
     0.17
    ]
   ],
@@ -3757,13 +3757,13 @@
   "en": "In the 8th month [of the 8th year of King Chungsuk], day dingwei [29 August 1321], ==Venus was seen in daylight, for five days==.",
   "gap": 130,
   "image": "planet-1321-aug29-goryeosa",
-  "w": 132,
+  "w": 130,
   "h": 900,
   "box": [
    [
-    0.014,
+    0.035,
     0.097,
-    0.479,
+    0.444,
     0.253
    ]
   ],
@@ -3788,15 +3788,15 @@
   "h": 900,
   "box": [
    [
-    0.536,
+    0.557,
     0.946,
-    0.45,
+    0.407,
     0.042
    ],
    [
-    0.014,
+    0.036,
     0.011,
-    0.493,
+    0.45,
     0.213
    ]
   ],
@@ -3817,19 +3817,19 @@
   "en": "[In the 11th year of King Chungsuk, 12th month], day renshen [5 January 1325], ==Venus was seen in daylight==.",
   "gap": 126,
   "image": "planet-1325-jan5-goryeosa",
-  "w": 137,
+  "w": 136,
   "h": 900,
   "box": [
    [
-    0.461,
+    0.477,
     0.887,
-    0.526,
+    0.49,
     0.083
    ],
    [
-    0.013,
+    0.033,
     0.014,
-    0.421,
+    0.384,
     0.084
    ]
   ],
@@ -3850,13 +3850,13 @@
   "en": "In the 6th month [of the 16th year of King Chungsuk], day dinghai [28 June 1329], ==Venus was seen in daylight==.",
   "gap": 122,
   "image": "planet-1329-jun28-goryeosa",
-  "w": 134,
+  "w": 131,
   "h": 900,
   "box": [
    [
-    0.014,
+    0.035,
     0.095,
-    0.486,
+    0.455,
     0.17
    ]
   ],
@@ -3881,9 +3881,9 @@
   "h": 900,
   "box": [
    [
-    0.029,
+    0.072,
     0.227,
-    0.942,
+    0.855,
     0.17
    ]
   ],
@@ -3904,13 +3904,13 @@
   "en": "In the 3rd year [of King Chungmok], 1st month, day gengshen [27 February 1347], ==Venus was seen in daylight==.",
   "gap": 104,
   "image": "planet-1347-feb27-goryeosa",
-  "w": 139,
+  "w": 141,
   "h": 900,
   "box": [
    [
-    0.013,
+    0.032,
     0.141,
-    0.552,
+    0.503,
     0.167
    ]
   ],
@@ -3935,9 +3935,9 @@
   "h": 900,
   "box": [
    [
-    0.021,
+    0.052,
     0.806,
-    0.958,
+    0.896,
     0.168
    ]
   ],
@@ -3962,9 +3962,9 @@
   "h": 900,
   "box": [
    [
-    0.027,
+    0.068,
     0.69,
-    0.945,
+    0.863,
     0.169
    ]
   ],
@@ -3989,9 +3989,9 @@
   "h": 900,
   "box": [
    [
-    0.025,
+    0.062,
     0.271,
-    0.951,
+    0.877,
     0.169
    ]
   ],
@@ -4012,13 +4012,13 @@
   "en": "In the 7th month [of the 7th year of King Gongmin], day jihai [7 August 1358], ==Venus was seen in daylight, for three days in all==.",
   "gap": 93,
   "image": "planet-1358-aug7-goryeosa",
-  "w": 145,
+  "w": 139,
   "h": 900,
   "box": [
    [
-    0.013,
+    0.033,
     0.012,
-    0.475,
+    0.458,
     0.295
    ]
   ],
@@ -4039,19 +4039,19 @@
   "en": "In the 6th month [of the 10th year of King Gongmin], day jiashen [7 July 1361], ==Venus was seen in daylight, for two days==.",
   "gap": 90,
   "image": "planet-1361-jul7-goryeosa",
-  "w": 121,
+  "w": 131,
   "h": 900,
   "box": [
    [
-    0.489,
+    0.549,
     0.858,
-    0.496,
+    0.417,
     0.126
    ],
    [
-    0.015,
+    0.035,
     0.019,
-    0.444,
+    0.368,
     0.13
    ]
   ],
@@ -4076,9 +4076,9 @@
   "h": 900,
   "box": [
    [
-    0.021,
+    0.052,
     0.137,
-    0.958,
+    0.896,
     0.338
    ]
   ],
@@ -4099,19 +4099,19 @@
   "en": "[In the 15th year of King Gongmin, 8th month], day bingchen [11 September 1366], ==Venus was seen in daylight, crossing the sky, until the 9th month==.",
   "gap": 85,
   "image": "planet-1366-sep11-goryeosa",
-  "w": 144,
+  "w": 132,
   "h": 900,
   "box": [
    [
-    0.516,
+    0.493,
     0.818,
-    0.471,
+    0.472,
     0.17
    ],
    [
-    0.013,
+    0.035,
     0.01,
-    0.478,
+    0.479,
     0.255
    ]
   ],
@@ -4132,19 +4132,19 @@
   "en": "In the 12th month [of the 19th year of King Gongmin], day gengwu [2 January 1371], ==Venus was seen in daylight==.",
   "gap": 80,
   "image": "planet-1371-jan2-goryeosa",
-  "w": 126,
+  "w": 123,
   "h": 900,
   "box": [
    [
-    0.486,
+    0.496,
     0.858,
-    0.5,
+    0.467,
     0.126
    ],
    [
-    0.014,
+    0.037,
     0.011,
-    0.442,
+    0.407,
     0.079
    ]
   ],
@@ -4169,9 +4169,9 @@
   "h": 900,
   "box": [
    [
-    0.032,
+    0.079,
     0.803,
-    0.937,
+    0.841,
     0.179
    ]
   ],
@@ -4192,19 +4192,19 @@
   "en": "[In the 23rd year of King Gongmin, 4th month], day guichou [29 May 1374], the Moon had a halo. ==Venus crossed the sky for three days.==",
   "gap": 77,
   "image": "planet-1374-may29-goryeosa",
-  "w": 123,
+  "w": 128,
   "h": 900,
   "box": [
    [
-    0.5,
+    0.543,
     0.944,
-    0.485,
+    0.421,
     0.042
    ],
    [
-    0.015,
+    0.036,
     0.01,
-    0.455,
+    0.393,
     0.213
    ]
   ],
@@ -4229,9 +4229,9 @@
   "h": 900,
   "box": [
    [
-    0.024,
+    0.061,
     0.275,
-    0.951,
+    0.878,
     0.38
    ]
   ],
@@ -4252,19 +4252,19 @@
   "en": "In the 7th month [of the 6th year of Sin U], day xinmao [3 August 1380], ==Venus was seen in daylight, crossing the sky==.",
   "gap": 71,
   "image": "planet-1380-aug3-goryeosa",
-  "w": 156,
+  "w": 145,
   "h": 900,
   "box": [
    [
-    0.514,
+    0.497,
     0.854,
-    0.474,
+    0.472,
     0.127
    ],
    [
-    0.012,
+    0.031,
     0.01,
-    0.48,
+    0.478,
     0.127
    ]
   ],
@@ -4289,9 +4289,9 @@
   "h": 900,
   "box": [
    [
-    0.023,
+    0.058,
     0.399,
-    0.953,
+    0.884,
     0.169
    ]
   ],
@@ -4312,13 +4312,13 @@
   "en": "In the 12th month [of the 9th year of Sin U], day guiyou [28 December 1383], ==Venus was seen in daylight==.",
   "gap": 68,
   "image": "planet-1383-dec28-goryeosa",
-  "w": 136,
+  "w": 137,
   "h": 900,
   "box": [
    [
-    0.013,
+    0.033,
     0.052,
-    0.416,
+    0.373,
     0.17
    ]
   ],
@@ -4343,9 +4343,9 @@
   "h": 900,
   "box": [
    [
-    0.023,
+    0.057,
     0.271,
-    0.955,
+    0.886,
     0.168
    ]
   ],
@@ -4370,9 +4370,9 @@
   "h": 900,
   "box": [
    [
-    0.026,
+    0.064,
     0.825,
-    0.949,
+    0.872,
     0.167
    ]
   ],
@@ -4393,19 +4393,19 @@
   "en": "[In the 14th year of Sin U, 4th month], day wuchen [30 May 1388], ==Venus was seen in daylight==.",
   "gap": 63,
   "image": "planet-1388-may30-goryeosa",
-  "w": 131,
+  "w": 129,
   "h": 900,
   "box": [
    [
-    0.5,
+    0.511,
     0.864,
-    0.486,
+    0.454,
     0.127
    ],
    [
-    0.014,
+    0.035,
     0.015,
-    0.458,
+    0.426,
     0.042
    ]
   ],
@@ -4430,9 +4430,9 @@
   "h": 900,
   "box": [
    [
-    0.026,
+    0.066,
     0.773,
-    0.947,
+    0.868,
     0.169
    ]
   ],

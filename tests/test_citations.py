@@ -25,3 +25,4 @@ def test_an_edit_lowers_the_check():
         assert check(row, "X", table) == {"where": "p. 1", "level": level}
         assert check(edited, "X", table) == {"where": "p. 1", "level": after}
     assert check(row, "Y", table) == {}
+    assert check(row, "Hasegawa 1980 no. 9", table)["level"] == "trusted" and check(row, "Pingré 1783, p. 9", table) == {}

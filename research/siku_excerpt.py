@@ -27,8 +27,8 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 OUT = Path(os.environ.get("EXCERPT_DIR") or ROOT / "out" / "timeline" / "excerpts")
 CACHE = Path(os.environ.get("SCAN_CACHE") or ROOT / "papers" / "scans")
-SAME = str.maketrans("爲徳眞巻黒歴曆夘寕寜厯閠凖衆産説鷄鶏亀黃㣲宫旣即歳嵗縂靣緑鈎内羣竒佀淸靑隠掲絶頴尢戸稅郞兾𤓰横鬬徃巳已戍柸㑹来㨱厠壊没",
-                     "為德真卷黑歷歷卯寧寧歷閏準眾產說雞雞龜黄微宮既卽歲歲總面綠鉤內群奇似清青隱揭絕穎尤戶税郎冀瓜橫鬭往己己戌杯會來搖廁壞沒")
+SAME = str.maketrans("爲徳眞巻黒歴曆夘寕寜厯閠凖衆産説鷄鶏亀黃㣲宫旣即歳嵗縂靣緑鈎内羣竒佀淸靑隠掲絶頴尢戸稅郞兾𤓰横鬬徃巳已戍柸㑹来㨱厠壊没乆栁岀㬰熈湏",
+                     "為德真卷黑歷歷卯寧寧歷閏準眾產說雞雞龜黄微宮既卽歲歲總面綠鉤內群奇似清青隱揭絕穎尤戶税郎冀瓜橫鬭往己己戌杯會來搖廁壞沒久柳出臾熙須")
 ROWS, COLS = 21, 8
 
 
@@ -46,6 +46,8 @@ def pages(kr: str, juan: int):
     cols, chars = [], []
     for leaf in range(1, max(leaves) + 1):
         lines = leaves.get(leaf, [])
+        while len(lines) > 2 * COLS and "¶" in lines:  # some texts have empty lines between the titles which the page has not
+            lines.remove("¶")
         for side in (lines[:COLS], lines[COLS:]):
             cols.append([])
             for line in side:

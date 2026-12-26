@@ -8,10 +8,12 @@ year,when,title,citation,key,where,level,checked,print
 -1046,,Broom star at King Wu's conquest of Shang,Pankenier 1992,Pankenier:1992a,PDF p. 4,used,2026-12-25,4a70e352c3
 -977,,Five-colored light through Ziwei,Ho 1962 no. 3,Ho:1962a,p. 141,checked,2026-12-25,c6005e06fe
 -977,,Five-colored light through Ziwei,van der Sluijs & Hayakawa 2023,van-der-Sluijs:2023a,PDF p. 5,used,2026-12-25,c6005e06fe
+-687,Mar 23,Stars fell like rain,Hanshu 27,excerpt: https://archive.org/details/06079782.cn/page/n118,,used,2026-12-25,9d107e23c9
 -687,Mar 23,Stars fell like rain,Hasegawa 1980 no. 23,factcheck_2026-12-20c,,used,2026-12-25,9d107e23c9
 -687,Mar 23,Stars fell like rain,Imoto & Hasegawa 1958 no. 4,factcheck_2026-12-20c,,used,2026-12-25,9d107e23c9
 -675,October,Comet in the path of Anu,"Bel-le'i, Report to the Assyrian king",excerpt: https://oracc.museum.upenn.edu/saao/saa08/P237796/html,,used,2026-12-25,61f78d60f2
 -661,Jan 10,Five planets gathered as Duke Huan rose,Songshu 25,excerpt: https://archive.org/details/06058839.cn/page/n161,,checked,2026-12-25,6001716a26
+-645,Dec 24,Five stones fell in Song,Hanshu 27,excerpt: https://archive.org/details/06079782.cn/page/n137,,checked,2026-12-25,af09934d46
 -632,,Broom star before the battle of Chengpu,Ho 1962 no. 4,Ho:1962a,p. 141,checked,2026-12-25,9fa6a368b0
 -632,,Broom star before the battle of Chengpu,"Wang Chong, Lunheng 5",excerpt: https://archive.org/details/06073462.cn/page/n124,,used,2026-12-25,9fa6a368b0
 -613,autumn,Broom star entered the Northern Dipper,Chunqiu 19,excerpt: https://archive.org/details/06050397.cn/page/n38,,used,2026-12-25,547c8fd086
@@ -90,6 +92,7 @@ year,when,title,citation,key,where,level,checked,print
 -214,,Bright star in the west,Shiji 6,excerpt: https://archive.org/details/06054498.cn/page/n52,,used,2026-12-25,dd90614610
 -210,Jun-Jul,Comet in Scorpius; broom star at Dajiao,ADART -209D (Oracc),excerpt: https://oracc.museum.upenn.edu/adsd/adart2/X202094/html,,used,2026-12-25,11badbd920
 -210,Jun-Jul,Comet in Scorpius; broom star at Dajiao,Kaiyuan zhanjing 90,excerpt: https://archive.org/details/06060553.cn/page/n49,,used,2026-12-25,11badbd920
+-207,,Crooked-arrow star flowed west at Julu,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n66,,checked,2026-12-25,4ae04e246b
 -205,May,Five planets gathered as the Han began,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n67,,checked,2026-12-25,900c033085
 -204,,Torch from east to west at Setia,Barrett 1978 no. 10,factcheck_2026-12-20c,,used,2026-12-25,6407a922f1
 -204,,Torch from east to west at Setia,Livy 29.14,excerpt: https://archive.org/details/tliviaburbecond00livigoog/page/n427,,used,2026-12-25,6407a922f1
@@ -100,6 +103,7 @@ year,when,title,citation,key,where,level,checked,print
 -203,,Scattered fires then a great torch at Anagnia,Barrett 1978 no. 11,factcheck_2026-12-20c,,checked,2026-12-25,33bf8b68ce
 -203,,Scattered fires then a great torch at Anagnia,Ramsey 2007 no. 11,Ramsey:2007a,p. 179,checked,2026-12-25,33bf8b68ce
 -193,,The sky opened in the north-east,"Yau 1988, App. V no. 1",1988PhDT........52Y,p. 245,matched,2026-12-25,c5a81418ff
+-192,,A stone fell at Mianzhu,Hanshu 27,excerpt: https://archive.org/details/06079782.cn/page/n141,,checked,2026-12-25,d599448e01
 -185,autumn,A star seen by day,Hanshu 3,corpus KR2a0007,,checked,2026-12-25,4dfaf99e35
 -182,spring,A star seen by day,Hanshu 3,corpus KR2a0007,,checked,2026-12-25,38e741505e
 -176,,Torch in the sky at Tusculum,Barrett 1978 no. 12,factcheck_2026-12-20c,,used,2026-12-25,6fbce9367f
@@ -133,7 +137,7 @@ year,when,title,citation,key,where,level,checked,print
 -154,,Long star in the west,Shiji 11,excerpt: https://archive.org/details/06054501.cn/page/n4,,used,2026-12-25,46e645de6a
 -154,Aug-Sep,Red object like a mat in the north,Hanshu 26,corpus,,matched,2026-12-25,6d5e14360c
 -154,Aug-Sep,Red object like a mat in the north,"Yau 1988, App. V no. 2",1988PhDT........52Y,p. 245,matched,2026-12-25,6d5e14360c
--154,Aug-Sep,Tiangou fell after the revolt of the seven states,Hanshu 26,corpus,,matched,2026-12-25,b72df0183d
+-154,Aug-Sep,Tiangou fell after the revolt of the seven states,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n72,,checked,2026-12-25,b72df0183d
 -148,Apr-May,Comet in the north-west,Hanshu 5,excerpt: https://archive.org/details/06058711.cn/page/n110,,used,2026-12-25,cac83b5c6c
 -148,Apr-May,Comet in the north-west,Ho 1962 no. 30,Ho:1962a,p. 144,checked,2026-12-25,cac83b5c6c
 -147,,Broom star in the north-west; a star burned 32 days,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n74,,used,2026-12-25,08d6ea0ae4
@@ -222,9 +226,9 @@ year,when,title,citation,key,where,level,checked,print
 -76,,Spark fell from a star and grew to the moon's size,Ramsey 2007 app. 11a,Ramsey:2007a,p. 180,used,2026-12-25,ea6725a6d9
 -76,May-Jun,Candle star between Kui and Lou,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n81,,checked,2026-12-25,ef6ef7ad2f
 -76,May-Jun,Candle star between Kui and Lou,Ho 1962 no. 51,Ho:1962a,p. 146,checked,2026-12-25,ef6ef7ad2f
--74,Apr 7,A star like the moon with many stars behind it,Hanshu 26,corpus,,matched,2026-12-25,4dcbb7b1f9
+-74,Apr 7,A star like the moon with many stars behind it,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n81,,checked,2026-12-25,4dcbb7b1f9
 -74,Apr 7,A star like the moon with many stars behind it,Ho 1962 no. 51*,Ho:1962a,p. 146,checked,2026-12-25,4dcbb7b1f9
--74,Apr-May,Meteor into Ziwei with three thunderclaps,Hanshu 26,corpus,,matched,2026-12-25,a49fa0904a
+-74,Apr-May,Meteor into Ziwei with three thunderclaps,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n82,,checked,2026-12-25,a49fa0904a
 -69,Jan-Feb,Bushy star in the west near Venus,Hanshu 27,excerpt: https://archive.org/details/06079782.cn/page/n135,,used,2026-12-25,d9a0b4f60c
 -69,Jan-Feb,Bushy star in the west near Venus,Ho 1962 no. 52,Ho:1962a,p. 146,checked,2026-12-25,d9a0b4f60c
 -69,Jul-Aug,Guest stars at Jiao and Guansuo,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n84,,used,2026-12-25,9b419ee552
@@ -268,7 +272,7 @@ year,when,title,citation,key,where,level,checked,print
 -43,May-Oct,The Sun gave no shadow until autumn,Yau & Stephenson 1988 no. 2,Yau:1988a,p. 178,matched,2026-12-25,8240941fa3
 -42,,Sun trebled and shone at night; meteors,Barrett 1978 no. 36,factcheck_2026-12-20c,,used,2026-12-25,e109a605b5
 -42,,Sun trebled and shone at night; meteors,Ramsey 2007 app. 17a,Ramsey:2007a,p. 180,used,2026-12-25,e109a605b5
--38,Feb-Mar,Six stones fell in Liang,Hanshu 27,corpus,,matched,2026-12-25,ad2e49b1a3
+-38,Feb-Mar,Six stones fell in Liang,Hanshu 27,excerpt: https://archive.org/details/06079782.cn/page/n141,,checked,2026-12-25,ad2e49b1a3
 -32,,Comet,Hanshu,excerpt: https://archive.org/details/06079782.cn/page/n135,,used,2026-12-25,6ba2f7180e
 -32,,Comet,Ho 1962 no. 60,Ho:1962a,p. 147,checked,2026-12-25,6ba2f7180e
 -32,,Comet,Ramsey 2007 no. 27,Ramsey:2007a,p. 180,matched,2026-12-25,6ba2f7180e
@@ -278,21 +282,22 @@ year,when,title,citation,key,where,level,checked,print
 -32,Mar-Apr,Black vapor in the Sun under an orange sky,Hanshu 77,excerpt: https://archive.org/details/06058739.cn/page/n110,,checked,2026-12-25,eb0e5bf5c4
 -32,Mar-Apr,Black vapor in the Sun under an orange sky,Yau & Stephenson 1988 no. 3,Yau:1988a,p. 179,matched,2026-12-25,eb0e5bf5c4
 -32,May 13,Flames in the north-west at night,"Yau 1988, App. V no. 6",1988PhDT........52Y,p. 245,checked,2026-12-25,1671ff07bc
--32,Oct-Nov,White meteor from Wenchang writhed like a snake,Hanshu 26,corpus,,matched,2026-12-25,b49aaa4516
+-32,Oct-Nov,White meteor from Wenchang writhed like a snake,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n86,,checked,2026-12-25,b49aaa4516
 -30,,Comets after Cleopatra's death,Barrett 1978 no. 38,factcheck_2026-12-20c,,used,2026-12-25,3ddfe593b2
 -30,,Comets after Cleopatra's death,Cassius Dio 51.17.5,excerpt: https://archive.org/details/diosromanhistor06cass/page/n59,,used,2026-12-25,3ddfe593b2
 -30,,Comets after Cleopatra's death,Ramsey 2007 no. 28,Ramsey:2007a,p. 180,used,2026-12-25,3ddfe593b2
 -30,Aug-Sep,A blue and yellow-white vapor lit the ground,"Yau 1988, App. V no. 7",1988PhDT........52Y,p. 245,checked,2026-12-25,2dad038af6
--29,Feb-Mar,Stones fell at Gao and Feilei,Hanshu 27,corpus,,matched,2026-12-25,28ef52c9c0
+-29,Feb-Mar,Stones fell at Gao and Feilei,Hanshu 27,excerpt: https://archive.org/details/06079782.cn/page/n141,,checked,2026-12-25,28ef52c9c0
 -28,Apr 4-May 10,"A blood-red Sun, then a spot like a coin",Hanshu 27,excerpt: https://archive.org/details/06079782.cn/page/n116,,checked,2026-12-25,daf38d2a22
 -28,Apr 4-May 10,"A blood-red Sun, then a spot like a coin",Yau & Stephenson 1988 no. 4,Yau:1988a,p. 179,matched,2026-12-25,daf38d2a22
--22,Mar-Apr,Eight stones fell at Baima,Hanshu 27,corpus,,matched,2026-12-25,6999a9ab0d
--19,Jun-Jul,Three stones fell at Duyan,Hanshu 27,corpus,,matched,2026-12-25,c5c6a5eed1
+-22,Mar-Apr,Eight stones fell at Baima,Hanshu 27,excerpt: https://archive.org/details/06079782.cn/page/n141,,checked,2026-12-25,6999a9ab0d
+-21,,Flying star as large as a jar,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n89,,checked,2026-12-25,0b1529852a
+-19,Jun-Jul,Three stones fell at Duyan,Hanshu 27,excerpt: https://archive.org/details/06079782.cn/page/n142,,checked,2026-12-25,c5c6a5eed1
 -17,,Torch from south to north turned night to day,Ramsey 2007 no. 29,Ramsey:2007a,p. 180,used,2026-12-25,a39ec997cc
--15,Mar 27,Stars fell like rain until cockcrow,Hanshu 27,corpus,,matched,2026-12-25,efb6dac9a0
+-15,Mar 27,Stars fell like rain until cockcrow,Hanshu 27,excerpt: https://archive.org/details/06079782.cn/page/n122,,checked,2026-12-25,efb6dac9a0
 -15,Mar 27,Stars fell like rain until cockcrow,Imoto & Hasegawa 1958 no. 5,factcheck_2026-12-20c,,checked,2026-12-25,efb6dac9a0
 -15,Mar 27,Stars fell like rain until cockcrow,"Yau 1988, App. V no. 8",1988PhDT........52Y,p. 245,checked,2026-12-25,efb6dac9a0
--12,May 24,"Red-white fireball, then meteors fell like rain",Hanshu 26,corpus,,matched,2026-12-25,e866114732
+-12,May 24,"Red-white fireball, then meteors fell like rain",Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n91,,checked,2026-12-25,e866114732
 -12,autumn,Halley's comet,Cassius Dio 54.29.8,excerpt: https://archive.org/details/diosromanhistor06cass/page/n371,,used,2026-12-25,d1c2a20648
 -12,autumn,Halley's comet,Hanshu 27,excerpt: https://archive.org/details/06079782.cn/page/n136,,used,2026-12-25,d1c2a20648
 -12,autumn,Halley's comet,Ho 1962 no. 61,Ho:1962a,p. 147,checked,2026-12-25,d1c2a20648
@@ -300,11 +305,11 @@ year,when,title,citation,key,where,level,checked,print
 -12,autumn,Halley's comet,Yau 1988,factcheck_2026-12-20c,,used,2026-12-25,d1c2a20648
 -10,,Bushy star at Sheti and Dajiao,Hanshu 27,excerpt: https://archive.org/details/06079782.cn/page/n31,,used,2026-12-25,44382f702e
 -10,,Bushy star at Sheti and Dajiao,Ho 1962 no. 62,Ho:1962a,p. 148,checked,2026-12-25,44382f702e
--9,Apr-May,Two stones fell at Duguan,Hanshu 27,corpus,,matched,2026-12-25,f3164c4cdf
--8,Feb-Mar,Meteor into the Northern Dipper,Hanshu 26,corpus,,matched,2026-12-25,cdd3b50124
--6,Feb-Mar,Tiangou at sunrise with a noise like thunder,Hanshu 26,corpus,,matched,2026-12-25,8774544c16
+-9,Apr-May,Two stones fell at Duguan,Hanshu 27,excerpt: https://archive.org/details/06079782.cn/page/n142,,checked,2026-12-25,f3164c4cdf
+-8,Feb-Mar,Meteor into the Northern Dipper,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n92,,checked,2026-12-25,cdd3b50124
+-6,Feb-Mar,Tiangou at sunrise with a noise like thunder,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n92,,checked,2026-12-25,8774544c16
 -6,Feb-Mar,Tiangou at sunrise with a noise like thunder,Hanshu 27,corpus,,matched,2026-12-25,8774544c16
--6,Oct-Nov,Two stones fell at Yu,Hanshu 27,corpus,,matched,2026-12-25,f5f00e4637
+-6,Oct-Nov,Two stones fell at Yu,Hanshu 27,excerpt: https://archive.org/details/06079782.cn/page/n142,,checked,2026-12-25,f5f00e4637
 -5,Jan-Feb,White vapor rose below Shen through Tiance,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n93,,checked,2026-12-25,f40f07bce3
 -5,spring,Broom star at Qianniu,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n94,,used,2026-12-25,5b13e66ed5
 -5,spring,Broom star at Qianniu,Ho 1962 no. 63,Ho:1962a,p. 148,checked,2026-12-25,5b13e66ed5
@@ -313,7 +318,7 @@ year,when,title,citation,key,where,level,checked,print
 -4,Apr-May,Bushy star at Hegu,Samguk sagi 1,excerpt: https://dl.ndl.go.jp/pid/1920811/1/10,,used,2026-12-25,2d9926eb72
 -4,Apr-May,Bushy star at Hegu,"Stephenson 2013, p. 210",Stephenson:2013a,PDF p. 41,used,2026-12-25,2d9926eb72
 -4,Apr-May,Bushy star at Hegu,"Yau 1988, App. III no. 7",factcheck_2026-12-20c,,used,2026-12-25,2d9926eb72
-2,Jul-Aug,Two stones fell at Julu,Hanshu 27,corpus,,matched,2026-12-25,32f0b55305
+2,Jul-Aug,Two stones fell at Julu,Hanshu 27,excerpt: https://archive.org/details/06079782.cn/page/n142,,checked,2026-12-25,32f0b55305
 9,,Many comets after the Varus disaster,Barrett 1978 no. 41,factcheck_2026-12-20c,,used,2026-12-25,c87a407cb5
 9,,Many comets after the Varus disaster,Cassius Dio 56.24.4,excerpt: https://archive.org/details/diosromanhistory0007earn_e1y4/page/n61,,used,2026-12-25,c87a407cb5
 9,,Many comets after the Varus disaster,Ramsey 2007 no. 31,factcheck_2026-12-20c,,used,2026-12-25,c87a407cb5
@@ -336,11 +341,11 @@ year,when,title,citation,key,where,level,checked,print
 29,,Guest star invaded Dizuo,Ho 1962 no. 67,Ho:1962a,p. 148,checked,2026-12-25,d979748041
 29,,Guest star invaded Dizuo,Hou Hanshu 113,excerpt: https://archive.org/details/06064191.cn/page/n68,,used,2026-12-25,d979748041
 29,,Guest star invaded Dizuo,"Yau 1988, App. III no. 8",1988PhDT........52Y,p. 208,matched,2026-12-25,d979748041
-34,Apr-May,Meteor like the moon into the Dipper,Hou Hanshu 20,corpus,,matched,2026-12-25,d319649492
+34,Apr-May,Meteor like the moon into the Dipper,Hou Hanshu 20,excerpt: https://archive.org/details/06079829.cn/page/n77,,checked,2026-12-25,d319649492
 34,May-Jun,Red vapor in the east,Samguk sagi 23,factcheck_2026-12-20c,,used,2026-12-25,0001f90ba4
 35,Jan-Feb,Great meteor from Liu broke into pieces,Hou Hanshu 20,corpus KR2a0009,,checked,2026-12-25,1fb45cfb83
-36,Jul 17,Over a hundred small meteors at dawn,Hou Hanshu 20,corpus,,matched,2026-12-25,45711d461b
-36,Mar,Over a hundred small meteors for two nights,Hou Hanshu 20,corpus,,matched,2026-12-25,7dc42eca48
+36,Jul 17,Over a hundred small meteors at dawn,Hou Hanshu 20,excerpt: https://archive.org/details/06079829.cn/page/n80,,checked,2026-12-25,45711d461b
+36,Mar,Over a hundred small meteors for two nights,Hou Hanshu 20,excerpt: https://archive.org/details/06079829.cn/page/n79,,checked,2026-12-25,7dc42eca48
 39,Feb-Mar,Broom star from Mao to Dongbi for 49 days,Ho 1962 no. 68,Ho:1962a,p. 148,checked,2026-12-25,baf13888f8
 39,Feb-Mar,Broom star from Mao to Dongbi for 49 days,Hou Hanshu 20,excerpt: https://archive.org/details/06079829.cn/page/n81,,used,2026-12-25,baf13888f8
 46,winter,Bushy star in the south for twenty days,Ho 1962 no. 69,Ho:1962a,p. 149,checked,2026-12-25,3ad8ae4377
@@ -360,7 +365,7 @@ year,when,title,citation,key,where,level,checked,print
 55,Nov-Dec,Guest star near Yugui for 113 days,Ho 1962 no. 71,Ho:1962a,p. 149,checked,2026-12-25,040731dabe
 55,Nov-Dec,Guest star near Yugui for 113 days,Hou Hanshu 20,excerpt: https://archive.org/details/06079829.cn/page/n84,,used,2026-12-25,040731dabe
 57,Nov-Dec,Great meteor with a sound like thunder,Hou Hanshu 20,corpus KR2a0009,,checked,2026-12-25,cf682ea699
-58,May-Jun,Meteor from Tianshi lit the ground,Hou Hanshu 21,corpus,,matched,2026-12-25,444a2b282f
+58,May-Jun,Meteor from Tianshi lit the ground,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n91,,checked,2026-12-25,444a2b282f
 59,summer,Bushy star at Tianchuan,Ho 1962 no. 72,Ho:1962a,p. 149,checked,2026-12-25,0f19baf632
 59,summer,Bushy star at Tianchuan,Samguk sagi 1,factcheck_2026-12-20c,,used,2026-12-25,0f19baf632
 59,summer,Bushy star at Tianchuan,"Stephenson 2013, p. 210",Stephenson:2013a,PDF p. 41,checked,2026-12-25,0f19baf632
@@ -370,7 +375,7 @@ year,when,title,citation,key,where,level,checked,print
 60,Jul-Aug,Broom star north of Tianchuan for 135 days,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n92,,used,2026-12-25,97923eb57a
 61,Sep-Oct,Guest star at Genghe for 70 days,Ho 1962 no. 74,Ho:1962a,p. 149,checked,2026-12-25,347e478c2b
 61,Sep-Oct,Guest star at Genghe for 70 days,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n92,,used,2026-12-25,347e478c2b
-64,Feb-Mar,Meteor from Zhinü lit the ground,Hou Hanshu 21,corpus,,matched,2026-12-25,d9d33b49dc
+64,Feb-Mar,Meteor from Zhinü lit the ground,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n93,,checked,2026-12-25,d9d33b49dc
 64,May,Guest star with a bright vapor near Zuozhifa,Ho 1962 no. 75,Ho:1962a,p. 149,checked,2026-12-25,03a5616d18
 64,May,Guest star with a bright vapor near Zuozhifa,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n93,,used,2026-12-25,03a5616d18
 64,late,Comet at the end of the year,Ramsey 2007 no. 35,Ramsey:2007a,p. 181,checked,2026-12-25,a423e14194
@@ -399,7 +404,7 @@ year,when,title,citation,key,where,level,checked,print
 76,,Javelin-shaped comet of Titus's fifth consulship,Ramsey 2007 no. 38,factcheck_2026-12-20c,,checked,2026-12-25,4302e7970f
 76,Sep-Oct,Broom star from Tianshi to Qianniu,Ho 1962 no. 82,Ho:1962a,p. 150,checked,2026-12-25,e51d05f227
 76,Sep-Oct,Broom star from Tianshi to Qianniu,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n97,,used,2026-12-25,e51d05f227
-77,Oct-Nov,Meteor through Ziwei split in three,Hou Hanshu 21,corpus,,matched,2026-12-25,cfdc98628b
+77,Oct-Nov,Meteor through Ziwei split in three,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n98,,checked,2026-12-25,cfdc98628b
 78,Jan 18,Broom star from Lou into Ziwei for 106 days,Ho 1962 no. 83,Ho:1962a,p. 150,checked,2026-12-25,7dc1b868b2
 78,Jan 18,Broom star from Lou into Ziwei for 106 days,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n98,,used,2026-12-25,7dc1b868b2
 79,,Comet before Vespasian died,Cassius Dio 66.17.2,excerpt: https://archive.org/details/diosromanhistory08cassuoft_201706/page/n303,,used,2026-12-25,9e9093bcfc
@@ -415,12 +420,12 @@ year,when,title,citation,key,where,level,checked,print
 85,May-Jun,Guest star entered Zigong,Samguk sagi,factcheck_2026-12-20c,,used,2026-12-25,9daef1462f
 85,May-Jun,Guest star entered Zigong,Stephenson & Green 2009 no. 8,Stephenson:2009a,PDF p. 8,used,2026-12-25,9daef1462f
 85,May-Jun,Guest star entered Zigong,"Stephenson 2013, pp. 184, 211",Stephenson:2013a,PDF p. 42,used,2026-12-25,9daef1462f
-89,Feb-May,Five meteors in early Yongyuan 1,Hou Hanshu 21,corpus,,matched,2026-12-25,c35a62259e
-90,Mar-Dec,Five meteors in Yongyuan 2,Hou Hanshu 21,corpus,,matched,2026-12-25,0af766522d
-91,Oct 26,Meteor from Ziwei to the Dipper handle,Hou Hanshu 21,corpus,,matched,2026-12-25,de041e9cc1
-95,Feb-Mar,Meteor from Tianjin into Ziwei,Hou Hanshu 21,corpus,,matched,2026-12-25,132ac9034a
+89,Feb-May,Five meteors in early Yongyuan 1,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n99,,checked,2026-12-25,c35a62259e
+90,Mar-Dec,Five meteors in Yongyuan 2,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n101,,checked,2026-12-25,0af766522d
+91,Oct 26,Meteor from Ziwei to the Dipper handle,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n102,,checked,2026-12-25,de041e9cc1
+95,Feb-Mar,Meteor from Tianjin into Ziwei,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n105,,checked,2026-12-25,132ac9034a
 96,Jan-Feb,Meteor from Wenchang into Ziwei,Hou Hanshu 21,corpus KR2a0009,,checked,2026-12-25,0ee745a4ab
-99,Jun-Jul,White meteor like a melon from Di,Hou Hanshu 21,corpus,,matched,2026-12-25,2c0ba01e3f
+99,Jun-Jul,White meteor like a melon from Di,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n107,,checked,2026-12-25,2c0ba01e3f
 101,Dec,Small guest star in Xuanyuan,Hertzog 1986,Hertzog:1986a,PDF p. 2,checked,2026-12-25,90f1f05cc9
 101,Dec,Small guest star in Xuanyuan,Ho 1962 no. 88,Ho:1962a,p. 151,checked,2026-12-25,90f1f05cc9
 101,Dec,Small guest star in Xuanyuan,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n108,,used,2026-12-25,90f1f05cc9
@@ -433,9 +438,9 @@ year,when,title,citation,key,where,level,checked,print
 104,Jun,Guest star from Ziwei west to Mao,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n109,,used,2026-12-25,6e4632d40f
 104,May 30,White vapor like silk floss in Ziwei,Hou Hanshu 21,corpus,,matched,2026-12-25,51be5ea23d
 104,May 30,White vapor like silk floss in Ziwei,"Yau 1988, App. V no. 11",1988PhDT........52Y,p. 246,matched,2026-12-25,51be5ea23d
-104,Nov-Dec,Meteor from Gouchen,Hou Hanshu 21,corpus,,matched,2026-12-25,e05e96f406
-105,Mar-Aug,Three meteors in Yuanxing 1,Hou Hanshu 21,corpus,,matched,2026-12-25,386e851c30
-106,Oct-Nov,Four stones fell at Chenliu,Hou Hanshu 22,corpus,,matched,2026-12-25,9feaadfc20
+104,Nov-Dec,Meteor from Gouchen,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n109,,checked,2026-12-25,e05e96f406
+105,Mar-Aug,Three meteors in Yuanxing 1,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n110,,checked,2026-12-25,386e851c30
+106,Oct-Nov,Four stones fell at Chenliu,Hou Hanshu 22,excerpt: https://archive.org/details/06079830.cn/page/n20,,checked,2026-12-25,9feaadfc20
 107,Sep,Guest star south-west of Hu,Ho 1962 no. 90,Ho:1962a,p. 151,checked,2026-12-25,afbf29111c
 107,Sep,Guest star south-west of Hu,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n111,,used,2026-12-25,afbf29111c
 107,Sep,Guest star south-west of Hu,Stephenson & Green 2009 no. 10,Stephenson:2009a,PDF p. 8,used,2026-12-25,afbf29111c
@@ -471,7 +476,7 @@ year,when,title,citation,key,where,level,checked,print
 133,Feb 8,White guest star five zhang long at Tianyuan,Ho 1962 no. 99,Ho:1962a,p. 152,checked,2026-12-25,90a72e8f38
 133,Feb 8,White guest star five zhang long at Tianyuan,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n123,,used,2026-12-25,90a72e8f38
 137,Jun-Jul,Venus seen by day,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n124,,checked,2026-12-25,d56380a788
-138,Mar 27,Red-yellow meteor with a rumble like thunder,Hou Hanshu 21,corpus,,matched,2026-12-25,0219de82db
+138,Mar 27,Red-yellow meteor with a rumble like thunder,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n125,,checked,2026-12-25,0219de82db
 138,Mar-Oct,Venus seen by day five times,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n125,,checked,2026-12-25,8da7ff1fc8
 140,Jun 1,Venus seen by day,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n127,,checked,2026-12-25,8359eea4e5
 141,Mar-Apr,Halley's comet,"Hist. Aug., Ant. Pius 9.3",excerpt: https://archive.org/details/scriptoreshistor01camb/page/n163,,used,2026-12-25,f6e9ddac1e
@@ -502,14 +507,14 @@ year,when,title,citation,key,where,level,checked,print
 162,,Fire crossed the sky as Lucius Verus sacrificed,Barrett 1978 no. 51,factcheck_2026-12-20c,,checked,2026-12-25,69db222ca4
 162,,Fire crossed the sky as Lucius Verus sacrificed,Ramsey 2007 app. 18a,Ramsey:2007a,p. 181,checked,2026-12-25,69db222ca4
 163,Dec 27,Venus seen by day,Hou Hanshu 22,excerpt: https://archive.org/details/06079830.cn/page/n6,,checked,2026-12-25,abdc2c3608
-164,Apr-May,Stones fell at Youfufeng and Hu,Hou Hanshu 22,corpus,,matched,2026-12-25,1a52ea8ae3
+164,Apr-May,Stones fell at Youfufeng and Hu,Hou Hanshu 22,excerpt: https://archive.org/details/06079830.cn/page/n21,,checked,2026-12-25,1a52ea8ae3
 166,Apr 21,A rolling flame at night in the capital,"Yau 1988, App. V no. 13",1988PhDT........52Y,p. 246,matched,2026-12-25,b73e29b0fb
 167,Aug-Sep,Venus seen by day across the sky,Hou Hanshu 22,excerpt: https://archive.org/details/06079830.cn/page/n9,,checked,2026-12-25,896770c499
 173,Apr-May,Red star moved like a snake into Ziwei,Hou Hanshu 22,corpus KR2a0009,,checked,2026-12-25,e8109cc24e
 173,Aug-Sep,White vapor struck the Northern Dipper,Hou Hanshu 22,corpus,,matched,2026-12-25,af83612d68
 178,Aug-Sep,Broom star from Kang into Tianshi for more than 80 days,Ho 1962 no. 106,Ho:1962a,p. 153,checked,2026-12-25,f092585a7b
 178,Aug-Sep,Broom star from Kang into Tianshi for more than 80 days,Hou Hanshu 22,excerpt: https://archive.org/details/06079830.cn/page/n12,,used,2026-12-25,f092585a7b
-178,May-Jun,Meteor from Xuanyuan into the Dipper bowl,Hou Hanshu 22,corpus,,matched,2026-12-25,5ed7785611
+178,May-Jun,Meteor from Xuanyuan into the Dipper bowl,Hou Hanshu 22,excerpt: https://archive.org/details/06079830.cn/page/n12,,checked,2026-12-25,5ed7785611
 180,winter,Broom star from Langhu to Zhang,Ho 1962 no. 107,Ho:1962a,p. 153,checked,2026-12-25,053fd4e7d1
 180,winter,Broom star from Langhu to Zhang,Hou Hanshu 22,excerpt: https://archive.org/details/06079830.cn/page/n13,,used,2026-12-25,053fd4e7d1
 181,,Guohuang star like a torch,Hou Hanshu 22,excerpt: https://archive.org/details/06079830.cn/page/n14,,checked,2026-12-25,344c7ec720
@@ -608,12 +613,15 @@ year,when,title,citation,key,where,level,checked,print
 232,Dec 3,Bushy star at Yi near Shangjiang,Hasegawa 1980 no. 207,Hasegawa:1980a,p. 67,matched,2026-12-25,e0cef05890
 232,Dec 3,Bushy star at Yi near Shangjiang,Ho 1962 no. 125,Ho:1962a,p. 155,checked,2026-12-25,e0cef05890
 232,Dec 3,Bushy star at Yi near Shangjiang,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n80,,used,2026-12-25,e0cef05890
+234,,Red star fell into Zhuge Liang's camp,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n103,,checked,2026-12-25,52d819a381
+235,Apr 1,A stone fell at Shouguang,Sanguozhi 3,excerpt: https://archive.org/details/06079869.cn/page/n110,,checked,2026-12-25,321373552d
 236,Dec 1,Broom star at Huanzhe and Tianji,Hasegawa 1980 no. 209,Hasegawa:1980a,p. 67,matched,2026-12-25,bff4ff7f56
 236,Dec 1,Broom star at Huanzhe and Tianji,Ho 1962 no. 126,Ho:1962a,p. 155,checked,2026-12-25,bff4ff7f56
 236,Dec 1,Broom star at Huanzhe and Tianji,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n81,,used,2026-12-25,bff4ff7f56
 236,Nov 30,Bushy star at Dachen,Hasegawa 1980 no. 208,Hasegawa:1980a,p. 67,matched,2026-12-25,31e52ed5f4
 236,Nov 30,Bushy star at Dachen,Ho 1962 no. 126,Ho:1962a,p. 155,checked,2026-12-25,31e52ed5f4
 236,Nov 30,Bushy star at Dachen,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n81,,used,2026-12-25,31e52ed5f4
+238,,Great meteor fell at Xiangping,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n104,,checked,2026-12-25,77a8811062
 238,Aug 21,Broom star at Zhang,Hasegawa 1980 no. 210,Hasegawa:1980a,p. 67,matched,2026-12-25,dc3841dcb2
 238,Aug 21,Broom star at Zhang,Ho 1962 no. 127,Ho:1962a,p. 155,checked,2026-12-25,dc3841dcb2
 238,Aug 21,Broom star at Zhang,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n82,,used,2026-12-25,dc3841dcb2
@@ -666,7 +674,7 @@ year,when,title,citation,key,where,level,checked,print
 262,Dec 2,White broom star at Kang,Hasegawa 1980 no. 225,Hasegawa:1980a,p. 68,matched,2026-12-25,7fb5a02215
 262,Dec 2,White broom star at Kang,Ho 1962 no. 142,Ho:1962a,p. 157,checked,2026-12-25,7fb5a02215
 262,Dec 2,White broom star at Kang,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n87,,used,2026-12-25,7fb5a02215
-263,Jul-Aug,Two great meteors with a rumbling,Jinshu 13,corpus,,matched,2026-12-25,bcfb075810
+263,Jul-Aug,Two great meteors with a rumbling,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n105,,checked,2026-12-25,bcfb075810
 263,Jul-Aug,Two great meteors with a rumbling,Songshu 23,corpus,,matched,2026-12-25,bcfb075810
 265,Jun,White broom star at Wangliang,Hasegawa 1980 no. 226,Hasegawa:1980a,p. 68,matched,2026-12-25,2a73d57318
 265,Jun,White broom star at Wangliang,Ho 1962 no. 143,Ho:1962a,p. 157,checked,2026-12-25,2a73d57318
@@ -674,7 +682,7 @@ year,when,title,citation,key,where,level,checked,print
 268,Feb 18,Bluish-white broom star at Zhen,Hasegawa 1980 no. 227,Hasegawa:1980a,p. 68,matched,2026-12-25,175b984e5b
 268,Feb 18,Bluish-white broom star at Zhen,Ho 1962 no. 144,Ho:1962a,p. 157,checked,2026-12-25,175b984e5b
 268,Feb 18,Bluish-white broom star at Zhen,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n88,,used,2026-12-25,175b984e5b
-268,Jul-Aug,"Stars fell like rain, flowing west",Jinshu 13,corpus,,matched,2026-12-25,82f4c7b08f
+268,Jul-Aug,"Stars fell like rain, flowing west",Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n105,,checked,2026-12-25,82f4c7b08f
 269,Oct-Nov,Bushy star in Ziwei,Hasegawa 1980 no. 228,Hasegawa:1980a,p. 68,used,2026-12-25,84715fed01
 269,Oct-Nov,Bushy star in Ziwei,Ho 1962 no. 145,Ho:1962a,p. 157,checked,2026-12-25,84715fed01
 269,Oct-Nov,Bushy star in Ziwei,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n89,,used,2026-12-25,84715fed01
@@ -708,13 +716,14 @@ year,when,title,citation,key,where,level,checked,print
 283,Apr 22,Bushy star in the southwest,Hasegawa 1980 no. 237,Hasegawa:1980a,p. 68,matched,2026-12-25,2afea42b0d
 283,Apr 22,Bushy star in the southwest,Ho 1962 no. 153,Ho:1962a,p. 158,checked,2026-12-25,2afea42b0d
 283,Apr 22,Bushy star in the southwest,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n91,,used,2026-12-25,2afea42b0d
-284,Jun 24,Stones fell at Wen and Heyang,Jinshu 28,corpus,,matched,2026-12-25,aaaca56ec9
+284,Jun 24,Stones fell at Wen and Heyang,Jinshu 28,excerpt: https://archive.org/details/06079093.cn/page/n145,,checked,2026-12-25,aaaca56ec9
+285,Feb-Mar,Three stones fell at Wen,Jinshu 28,excerpt: https://archive.org/details/06079093.cn/page/n145,,checked,2026-12-25,8b220c291e
 285,Feb-Mar,Three stones fell at Wen,Songshu 31,corpus,,matched,2026-12-25,8b220c291e
 286,,Violet vapor between Nandou and Niu,"Yau 1988, App. V no. 21",1988PhDT........52Y,p. 246,matched,2026-12-25,ebc66eb8cd
 287,Oct-Nov,Bushy star hundreds of chi long at Nandou,Hasegawa 1980 no. 238,Hasegawa:1980a,p. 68,matched,2026-12-25,6ba5061ebc
 287,Oct-Nov,Bushy star hundreds of chi long at Nandou,Ho 1962 no. 154,Ho:1962a,p. 158,checked,2026-12-25,6ba5061ebc
 287,Oct-Nov,Bushy star hundreds of chi long at Nandou,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n91,,used,2026-12-25,6ba5061ebc
-288,Sep-Oct,Stars fell like rain,Jinshu 13,factcheck_2026-12-20c,,used,2026-12-25,ba7c0b9360
+288,Sep-Oct,Stars fell like rain,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n106,,checked,2026-12-25,ba7c0b9360
 290,May,Guest star in Ziwei,Hasegawa 1980 no. 239,Hasegawa:1980a,p. 68,matched,2026-12-25,f30244b242
 290,May,Guest star in Ziwei,Ho 1962 no. 155,Ho:1962a,p. 158,checked,2026-12-25,f30244b242
 290,May,Guest star in Ziwei,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n92,,checked,2026-12-25,f30244b242
@@ -757,7 +766,7 @@ year,when,title,citation,key,where,level,checked,print
 303,Apr,Broom star in the east pointing at Santai,Hasegawa 1980 no. 246,Hasegawa:1980a,p. 68,matched,2026-12-25,bb0adbc38c
 303,Apr,Broom star in the east pointing at Santai,Ho 1962 no. 162,Ho:1962a,p. 158,checked,2026-12-25,bb0adbc38c
 303,Apr,Broom star in the east pointing at Santai,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n94,,used,2026-12-25,bb0adbc38c
-303,Dec 6,A star fell by day with thunder,Songshu 24,corpus,,matched,2026-12-25,fca8ac6ffa
+303,Dec 6,A star fell by day with thunder,Songshu 24,excerpt: https://archive.org/details/06058839.cn/page/n72,,checked,2026-12-25,fca8ac6ffa
 303,Jan 1,Red vapor across the sky with a sound,"Yau 1988, App. V no. 23",1988PhDT........52Y,p. 247,matched,2026-12-25,3289788f4c
 304,Dec,Black vapor divided the Sun,Jinshu 12,excerpt: https://archive.org/details/06079085.cn/page/n69,,checked,2026-12-25,b5111f26c8
 304,Dec,Black vapor divided the Sun,Songshu 34,corpus,,matched,2026-12-25,b5111f26c8
@@ -768,7 +777,7 @@ year,when,title,citation,key,where,level,checked,print
 304,Jun-Jul,Guest star guarding Bi,Songshu 24,corpus,,matched,2026-12-25,6d89ba2ef4
 304,Jun-Jul,Guest star guarding Bi,Stephenson & Green 2009 no. 16,Stephenson:2009a,PDF p. 9,checked,2026-12-25,6d89ba2ef4
 304,Sep 15,A star fell with a sound,Jinshu 13,corpus,,matched,2026-12-25,d96e003d00
-304,Sep 15,A star fell with a sound,Songshu 24,corpus,,matched,2026-12-25,d96e003d00
+304,Sep 15,A star fell with a sound,Songshu 24,excerpt: https://archive.org/details/06058839.cn/page/n75,,checked,2026-12-25,d96e003d00
 305,Jan 20,Red vapor across the sky with a crash,Jinshu 13,corpus,,checked,2026-12-25,0dccb4978a
 305,Jan 20,Red vapor across the sky with a crash,Songshu 24,corpus,,checked,2026-12-25,0dccb4978a
 305,Jan 20,Red vapor across the sky with a crash,"Yau 1988, App. V no. 24",1988PhDT........52Y,p. 247,checked,2026-12-25,0dccb4978a
@@ -786,17 +795,18 @@ year,when,title,citation,key,where,level,checked,print
 307,Jan 22-26,White rainbow-like vapor for five nights,Jinshu 13,corpus,,matched,2026-12-25,c8fdeb2042
 307,Jan 22-26,White rainbow-like vapor for five nights,Songshu 24,corpus,,matched,2026-12-25,c8fdeb2042
 307,Jan 22-26,White rainbow-like vapor for five nights,"Yau 1988, App. V no. 26",1988PhDT........52Y,p. 247,matched,2026-12-25,c8fdeb2042
+307,autumn,"A star as large as the Sun, with thunder",Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n108,,checked,2026-12-25,5768851017
 309,Dec 28,White ribbons rising to Shen,"Jinshu 5, 13",corpus,,matched,2026-12-25,0e231e8ef7
 309,Dec 28,White ribbons rising to Shen,"Yau 1988, App. V no. 27",1988PhDT........52Y,p. 247,matched,2026-12-25,0e231e8ef7
-310,Nov 18,Great star fell in the northwest with a sound,Jinshu 13,corpus,,matched,2026-12-25,6468157172
+310,Nov 18,Great star fell in the northwest with a sound,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n109,,checked,2026-12-25,6468157172
 311,Apr 7,Sunlight like blood flowing down,Jinshu 12,corpus,,matched,2026-12-25,da881f381e
 311,Apr 7,Sunlight like blood flowing down,Songshu 34,corpus,,matched,2026-12-25,da881f381e
 311,Apr 7,Sunlight like blood flowing down,Yau & Stephenson 1988 no. 15,Yau:1988a,p. 180,matched,2026-12-25,da881f381e
 313,Dec 1,Bright red vapor in the north-west,Jinshu 13,corpus,,matched,2026-12-25,f0c0c8250b
 313,Dec 1,Bright red vapor in the north-west,"Yau 1988, App. V no. 28",1988PhDT........52Y,p. 247,matched,2026-12-25,f0c0c8250b
-314,Feb 1,A sun fell to the ground in the morning,Jinshu 12,corpus,,matched,2026-12-25,c1d1abca90
+314,Feb 1,A sun fell to the ground in the morning,Jinshu 12,excerpt: https://archive.org/details/06079085.cn/page/n70,,checked,2026-12-25,c1d1abca90
 314,Feb 1,A sun fell to the ground in the morning,Jinshu 5,corpus,,matched,2026-12-25,c1d1abca90
-315,Feb-Mar,A dragon-like meteor fell north of Pingyang,Jinshu 28,corpus,,matched,2026-12-25,1bf7254994
+315,Feb-Mar,A dragon-like meteor fell north of Pingyang,Jinshu 28,excerpt: https://archive.org/details/06079093.cn/page/n180,,checked,2026-12-25,1bf7254994
 315,Sep-Oct,Bushy star in the northeast,Hasegawa 1980 no. 250,Hasegawa:1980a,p. 68,matched,2026-12-25,cf429a9409
 315,Sep-Oct,Bushy star in the northeast,Ho 1962 no. 166,Ho:1962a,p. 159,checked,2026-12-25,cf429a9409
 315,Sep-Oct,Bushy star in the northeast,Samguk sagi 17,excerpt: https://dl.ndl.go.jp/pid/1920811/1/91,,used,2026-12-25,cf429a9409
@@ -810,15 +820,17 @@ year,when,title,citation,key,where,level,checked,print
 321,May 7,Black spot in the Sun,Jinshu 12,corpus,,checked,2026-12-25,6358ceff46
 321,May 7,Black spot in the Sun,Songshu 34,corpus,,checked,2026-12-25,6358ceff46
 321,May 7,Black spot in the Sun,Yau & Stephenson 1988 no. 16,Yau:1988a,p. 180,checked,2026-12-25,6358ceff46
-322,Aug,Jar-sized meteor with a hundred-branched tail,Jinshu 13,corpus,,matched,2026-12-25,3fae3d3d4a
+322,Aug,Jar-sized meteor with a hundred-branched tail,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n109,,checked,2026-12-25,3fae3d3d4a
 322,Nov 6,Black spot in the Sun,Jinshu 12,excerpt: https://archive.org/details/06079085.cn/page/n72,,checked,2026-12-25,44624f8885
 329,,Sky split in the north-west,Jinshu 7,factcheck_2026-12-20c,,checked,2026-12-25,8e3dc5ba18
 329,,Sky split in the north-west,"Yau 1988, App. V no. 30",1988PhDT........52Y,p. 247,matched,2026-12-25,8e3dc5ba18
 329,Aug-Sep,Bushy star in the northwest at the Northern Dipper,Hasegawa 1980 no. 252,Hasegawa:1980a,p. 68,matched,2026-12-25,4594c66a3b
 329,Aug-Sep,Bushy star in the northwest at the Northern Dipper,Ho 1962 no. 167,Ho:1962a,p. 159,checked,2026-12-25,4594c66a3b
 329,Aug-Sep,Bushy star in the northwest at the Northern Dipper,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n95,,used,2026-12-25,4594c66a3b
+333,May-Jun,A star fell at Feixiang,Jinshu 28,excerpt: https://archive.org/details/06079093.cn/page/n145,,checked,2026-12-25,4d15045b18
 333,May-Jun,A star fell before a palace fire,Samguk sagi 24,excerpt: https://dl.ndl.go.jp/pid/1920811/1/122,,checked,2026-12-25,1c841abebe
 333,May-Jun,A star fell before a palace fire,"Stephenson 2013, p. 219",Stephenson:2013a,PDF p. 50,checked,2026-12-25,1c841abebe
+334,Feb-Mar,Two stones fell in Liangzhou,Jinshu 28,excerpt: https://archive.org/details/06079093.cn/page/n146,,checked,2026-12-25,b19970c711
 334,Feb-Mar,Two stones fell in Liangzhou,Songshu 31,corpus,,matched,2026-12-25,b19970c711
 336,Feb 16,Broom star within Kui at dusk,Barrett 1978 no. 54,factcheck_2026-12-20c,,used,2026-12-25,3adbf5340d
 336,Feb 16,Broom star within Kui at dusk,Eutropius 10.8.2,excerpt: https://archive.org/details/cuaeutropibreviar00eutr/page/n249,,used,2026-12-25,3adbf5340d
@@ -829,9 +841,9 @@ year,when,title,citation,key,where,level,checked,print
 336,Feb 16,Broom star within Kui at dusk,Samguk sagi 24,excerpt: https://dl.ndl.go.jp/pid/1920811/1/122,,used,2026-12-25,3adbf5340d
 336,Feb 16,Broom star within Kui at dusk,"Stephenson 2013, p. 211",Stephenson:2013a,PDF p. 42,checked,2026-12-25,3adbf5340d
 336,Mar-Apr,Great star flowed to the northwest,Samguk sagi 18,wikisource,,checked,2026-12-25,442dc7866a
-337,Jul 30,Blue-red meteor lit the ground,Jinshu 13,corpus,,matched,2026-12-25,ea6560f96d
+337,Jul 30,Blue-red meteor lit the ground,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n109,,checked,2026-12-25,ea6560f96d
 337,Jul 30,Blue-red meteor lit the ground,Songshu 24,corpus,,matched,2026-12-25,ea6560f96d
-340,Mar 15,Peck-sized meteor lit the ground,Jinshu 13,corpus,,matched,2026-12-25,77db0be1b5
+340,Mar 15,Peck-sized meteor lit the ground,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n110,,checked,2026-12-25,77db0be1b5
 340,Mar 15,Peck-sized meteor lit the ground,Songshu 24,corpus,,matched,2026-12-25,77db0be1b5
 340,Mar 25,Bushy star at Taiwei,Hasegawa 1980 no. 254,Hasegawa:1980a,p. 68,matched,2026-12-25,c1a7b10a2b
 340,Mar 25,Bushy star at Taiwei,Ho 1962 no. 169,Ho:1962a,p. 159,checked,2026-12-25,c1a7b10a2b
@@ -849,8 +861,8 @@ year,when,title,citation,key,where,level,checked,print
 350,Mar 30,Broom star in the intercalary month,Jinshu 8,excerpt: https://archive.org/details/06079083.cn/page/n51,,used,2026-12-25,781ce5691a
 351,May 7,Cross of light over Jerusalem,Ramsey 2007 app. 19a,Ramsey:2007a,p. 182,used,2026-12-25,ce2d190df2
 352,,A crow in a Sun red as fire,Jinshu 12,excerpt: https://archive.org/details/06079085.cn/page/n73,,checked,2026-12-25,e22c23b442
-352,Jul 21,Great meteor before sunset,Jinshu 13,corpus,,matched,2026-12-25,1d1a7909a3
-354,May 14,Meteor with a sound like thunder,Jinshu 13,corpus,,matched,2026-12-25,b6d5d89cd0
+352,Jul 21,Great meteor before sunset,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n110,,checked,2026-12-25,1d1a7909a3
+354,May 14,Meteor with a sound like thunder,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n110,,checked,2026-12-25,b6d5d89cd0
 354,May 14,Meteor with a sound like thunder,Songshu 24,corpus,,matched,2026-12-25,b6d5d89cd0
 354,Nov 7,Black spot like a hen's egg in the Sun,Jinshu 12,excerpt: https://archive.org/details/06079085.cn/page/n74,,checked,2026-12-25,1643611df0
 355,Apr 4,Two black spots like peaches in the Sun,Jinshu 12,excerpt: https://archive.org/details/06079085.cn/page/n74,,checked,2026-12-25,a33908f95f
@@ -870,7 +882,7 @@ year,when,title,citation,key,where,level,checked,print
 363,Aug-Sep,Bushy star at Jiao and Kang,Sekanina 2022,Sekanina:2022a,PDF p. 26,checked,2026-12-25,20849309a0
 363,Jun,Torch seen by Julian before his death,Ramsey 2007 app. 20a,Ramsey:2007a,p. 182,used,2026-12-25,07fda1f58c
 365,,Roman comet listed by Pingré,Hasegawa 1980 no. 260,Hasegawa:1980a,p. 68,matched,2026-12-25,d561b60c8b
-369,Dec 10,Great meteor in the west with thunder,Jinshu 13,corpus,,matched,2026-12-25,d4527eaccc
+369,Dec 10,Great meteor in the west with thunder,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n111,,checked,2026-12-25,d4527eaccc
 369,Dec 10,Great meteor in the west with thunder,Songshu 24,corpus,,matched,2026-12-25,d4527eaccc
 369,Mar-Apr,Guest star at the western wall of Ziwei,Hasegawa 1980 no. 261,Hasegawa:1980a,p. 68,matched,2026-12-25,17636a0a88
 369,Mar-Apr,Guest star at the western wall of Ziwei,Ho 1962 no. 174,Ho:1962a,p. 160,checked,2026-12-25,17636a0a88
@@ -904,7 +916,7 @@ year,when,title,citation,key,where,level,checked,print
 380,,Roman comet listed by Pingré,"Pingré 1783, p. 303",Pingre:1783a,PDF p. 323,used,2026-12-25,bd5fbaf45d
 381,Nov 20,Running star with a sound like thunder,Hasegawa 1999,Hasegawa:1999a,PDF p. 4,used,2026-12-25,ce01cc12fa
 381,Nov 20,Running star with a sound like thunder,Jinshu 13,corpus,,matched,2026-12-25,ce01cc12fa
-381,Nov 20,Running star with a sound like thunder,Songshu 25,factcheck_2026-12-20c,,used,2026-12-25,ce01cc12fa
+381,Nov 20,Running star with a sound like thunder,Songshu 25,excerpt: https://archive.org/details/06058839.cn/page/n126,,checked,2026-12-25,ce01cc12fa
 383,Oct-Nov,Bushy star in the northwest,Hasegawa 1980 no. 266,Hasegawa:1980a,p. 69,matched,2026-12-25,11e0841092
 383,Oct-Nov,Bushy star in the northwest,Ho 1962 no. 176,Ho:1962a,p. 160,checked,2026-12-25,11e0841092
 383,Oct-Nov,Bushy star in the northwest,Samguk sagi 18,excerpt: https://dl.ndl.go.jp/pid/1920811/1/93,,used,2026-12-25,11e0841092
@@ -918,6 +930,7 @@ year,when,title,citation,key,where,level,checked,print
 386,Apr-May,Possible supernova of 386,Zhou et al. 2018,Zhou:2018a,PDF p. 3,checked,2026-12-25,ce3dce1dc1
 388,Apr 2,Two black spots like plums in the Sun,Jinshu 12,excerpt: https://archive.org/details/06079085.cn/page/n76,,checked,2026-12-25,29e8469704
 388,Apr 2,Two black spots like plums in the Sun,Yau & Stephenson 1988 no. 29,Yau:1988a,p. 181,matched,2026-12-25,29e8469704
+388,Mar 1,Celestial dog fell in the northeast,Songshu 25,excerpt: https://archive.org/details/06058839.cn/page/n130,,checked,2026-12-25,4938456acf
 389,Aug,Star near Venus at cockcrow,Hasegawa 1980 no. 269,Hasegawa:1980a,p. 69,matched,2026-12-25,cd06a54581
 389,Aug,Star near Venus at cockcrow,Lynn 1884,Lynn:1884b,PDF p. 2,checked,2026-12-25,cd06a54581
 389,Aug,Star near Venus at cockcrow,"Marcellinus Comes, Chronicle",excerpt: https://archive.org/details/chronicaminorasa11momm/page/n73,,used,2026-12-25,cd06a54581
@@ -970,7 +983,7 @@ year,when,title,citation,key,where,level,checked,print
 400,Sep,Bushy star in the east,Ho 1962 no. 184,Ho:1962a,p. 161,checked,2026-12-25,642c3f31ca
 400,Sep,Bushy star in the east,Samguk sagi 3,excerpt: https://dl.ndl.go.jp/pid/1920811/1/21,,used,2026-12-25,642c3f31ca
 400,Sep,Bushy star in the east,"Stephenson 2013, p. 215",Stephenson:2013a,PDF p. 21,used,2026-12-25,642c3f31ca
-401,Apr 8,Many stars flew west,Jinshu,factcheck_2026-12-20c,,used,2026-12-25,f9ac6f2052
+401,Apr 8,Many stars flew west,Jinshu,excerpt: https://archive.org/details/06079086.cn/page/n113,,checked,2026-12-25,f9ac6f2052
 401,Apr 8,Many stars flew west,Kinsman & Asher 2017,Kinsman:2017a,PDF p. 9,used,2026-12-25,f9ac6f2052
 401,Jan 2,Bushy star in Guansuo and Tianshi,Hasegawa 1980 no. 277,Hasegawa:1980a,p. 69,matched,2026-12-25,d119641e49
 401,Jan 2,Bushy star in Guansuo and Tianshi,Ho 1962 no. 185,Ho:1962a,p. 161,checked,2026-12-25,d119641e49
@@ -1076,8 +1089,8 @@ year,when,title,citation,key,where,level,checked,print
 442,Nov 10,Bushy star at Tianlao,Songshu 26,excerpt: https://archive.org/details/06079142.cn/page/n13,,used,2026-12-25,071f1e820a
 442,Nov 10,Bushy star at Tianlao,Weishu 105,excerpt: https://archive.org/details/06079233.cn/page/n45,,used,2026-12-25,071f1e820a
 443,Apr 9,Meteors past counting until dawn,Kinsman & Asher 2017,Kinsman:2017a,PDF p. 9,checked,2026-12-25,80ee799256
-443,Apr 9,Meteors past counting until dawn,Songshu 26,corpus,,matched,2026-12-25,80ee799256
-447,Feb,The stars all flowed west until daylight,Songshu 26,corpus,,matched,2026-12-25,09fbfb5b07
+443,Apr 9,Meteors past counting until dawn,Songshu 26,excerpt: https://archive.org/details/06079142.cn/page/n13,,checked,2026-12-25,80ee799256
+447,Feb,The stars all flowed west until daylight,Songshu 26,excerpt: https://archive.org/details/06079142.cn/page/n14,,checked,2026-12-25,09fbfb5b07
 448,,Roman comet listed by Pingré,Hasegawa 1980 no. 302,Hasegawa:1980a,p. 69,matched,2026-12-25,d4c993fcbf
 449,Dec,White vapor through the Northern Dipper,"Yau 1988, App. V no. 36",1988PhDT........52Y,p. 248,checked,2026-12-25,ea4872b1d7
 449,Jun-Jul,Broom star north of Mao,Hasegawa 1980 no. 303,Hasegawa:1980a,p. 69,matched,2026-12-25,57187ddb45
@@ -1124,6 +1137,7 @@ year,when,title,citation,key,where,level,checked,print
 461,Apr 20,Red long star at Tianjin,Weishu 105,excerpt: https://archive.org/details/06079233.cn/page/n56,,used,2026-12-25,db1b0444eb
 461,Jun-Jul,White meteor with a lasting glow,Songshu 26,corpus KR2a0016,,checked,2026-12-25,aa733148e3
 461,Mar-Apr,A great many meteors,Kinsman & Asher 2017,Kinsman:2017a,PDF p. 9,checked,2026-12-25,660fd2faab
+461,Mar-Apr,A great many meteors,Songshu 26,excerpt: https://archive.org/details/06079142.cn/page/n23,,checked,2026-12-25,660fd2faab
 461,Nov-Dec,"Great star into Ziwei, its tail lingering",Songshu 26,corpus KR2a0016,,checked,2026-12-25,934c558b33
 462,Jun-Jul,Bowl-sized star with a chirping sound,Songshu 26,corpus KR2a0016,,checked,2026-12-25,044690d5df
 463,Feb,Eight pale white vapors on all sides,"Yau 1988, App. V no. 40",1988PhDT........52Y,p. 248,matched,2026-12-25,7066d43b34
@@ -1157,9 +1171,9 @@ year,when,title,citation,key,where,level,checked,print
 478,Dec 13,Three white vapors turning red,"Yau 1988, App. V no. 47",1988PhDT........52Y,p. 249,matched,2026-12-25,9e9fb76a56
 478,Mar,Red light like silk from earth to sky,"Stephenson 2013, p. 222",Stephenson:2013a,PDF p. 14,used,2026-12-25,de35083e37
 478,Mar,Red light like silk from earth to sky,"Yau 1988, App. V no. 46",1988PhDT........52Y,p. 249,matched,2026-12-25,de35083e37
-479,Nov 4,Meteor left a wheel-shaped trail,Nan Qishu 13,corpus,,matched,2026-12-25,cc73f2b485
+479,Nov 4,Meteor left a wheel-shaped trail,Nan Qishu 13,excerpt: https://archive.org/details/06054567.cn/page/n29,,checked,2026-12-25,cc73f2b485
 480,,European comets listed by Pingré,Hasegawa 1980 no. 316,Hasegawa:1980a,p. 70,matched,2026-12-25,942e59e3b1
-481,Nov 26,Meteor as large as the Moon,Nan Qishu 13,corpus,,matched,2026-12-25,2aa3a36b74
+481,Nov 26,Meteor as large as the Moon,Nan Qishu 13,excerpt: https://archive.org/details/06054567.cn/page/n29,,checked,2026-12-25,2aa3a36b74
 482,Aug,Meteor from Dongbi lit the ground,Weishu 105,excerpt: https://archive.org/details/06079233.cn/page/n73,,checked,2026-12-25,b93e4099b9
 483,Aug 12,Morning meteor broke into three,Weishu 105,excerpt: https://archive.org/details/06079233.cn/page/n74,,checked,2026-12-25,b367411eba
 483,Nov-Dec,Guest star like a bushy star at Shen,Hasegawa 1980 no. 317,Hasegawa:1980a,p. 70,matched,2026-12-25,982a8010f2
@@ -1172,9 +1186,9 @@ year,when,title,citation,key,where,level,checked,print
 486,Jan 29,Yellow-white vapor into Taiwei,Nan Qishu 13,corpus,,matched,2026-12-25,7b1fc990bf
 486,Jan 29,Yellow-white vapor into Taiwei,"Yau 1988, App. V no. 48",1988PhDT........52Y,p. 249,matched,2026-12-25,7b1fc990bf
 486,Oct 3,Daytime meteors near the Sun,Weishu 105,excerpt: https://archive.org/details/06079233.cn/page/n74,,checked,2026-12-25,dda5f1e926
-487,Oct 16,White meteor lit the ground,Nan Qishu 13,corpus,,matched,2026-12-25,35c2904379
+487,Oct 16,White meteor lit the ground,Nan Qishu 13,excerpt: https://archive.org/details/06054567.cn/page/n32,,checked,2026-12-25,35c2904379
 488,,European comet listed by Pingré,Hasegawa 1980 no. 318,Hasegawa:1980a,p. 70,matched,2026-12-25,d0238e3497
-489,Nov 30,Celestial dog with a sound like thunder,Nan Qishu 13,corpus,,matched,2026-12-25,d4e2cb94d7
+489,Nov 30,Celestial dog with a sound like thunder,Nan Qishu 13,excerpt: https://archive.org/details/06054567.cn/page/n34,,checked,2026-12-25,d4e2cb94d7
 489,Nov 9,Green-black cloud through Zigong,Nan Qishu 13,corpus,,matched,2026-12-25,21d0ad78ca
 489,Nov 9,Green-black cloud through Zigong,"Yau 1988, App. V no. 49",1988PhDT........52Y,p. 249,matched,2026-12-25,21d0ad78ca
 489,Oct 15,Great meteor into Ziwei with thunder,Weishu 105,corpus KR2a0020,,checked,2026-12-25,df4d3ad72f
@@ -1193,6 +1207,7 @@ year,when,title,citation,key,where,level,checked,print
 500,Jan 29-30,Spots seen from two rival courts,Nan Qishu 12,excerpt: https://archive.org/details/06054566.cn/page/n127,,checked,2026-12-25,2441fa9e5e
 500,Jan 29-30,Spots seen from two rival courts,Weishu 105,excerpt: https://archive.org/details/06079232.cn/page/n15,,checked,2026-12-25,2441fa9e5e
 500,Jan 29-30,Spots seen from two rival courts,Yau & Stephenson 1988 no. 34,Yau:1988a,p. 181,matched,2026-12-25,2441fa9e5e
+501,,Fire from the sky fell into Lake Tai,Nan Qishu 13,excerpt: https://archive.org/details/06054567.cn/page/n40,,checked,2026-12-25,778ae1b920
 501,Apr 26,Meteor broke in three and lit the ground,Weishu 105,excerpt: https://archive.org/details/06079233.cn/page/n103,,checked,2026-12-25,ba0e434423
 501,Feb 13,Long star across the sky,Hasegawa 1980 no. 320,Hasegawa:1980a,p. 70,matched,2026-12-25,09c688d987
 501,Feb 13,Long star across the sky,"Ho 1962 nos. 213, 214",Ho:1962a,p. 164,checked,2026-12-25,09c688d987
@@ -1341,7 +1356,7 @@ year,when,title,citation,key,where,level,checked,print
 568,Jul 28,Guest star east of Di,Sicoli et al. 2024,Sicoli:2024a,PDF p. 9,checked,2026-12-25,27ba2a4446
 568,Jul 28,Guest star east of Di,Stephenson & Green 2009 no. 22,Stephenson:2009a,PDF p. 11,checked,2026-12-25,27ba2a4446
 568,Jul 28,Guest star east of Di,Suishu 21,excerpt: https://archive.org/details/06079176.cn/page/n169,,used,2026-12-25,27ba2a4446
-569,Mar 13,Meteor from Sheti with thunder,Suishu 21,corpus,,matched,2026-12-25,c364612c9d
+569,Mar 13,Meteor from Sheti with thunder,Suishu 21,excerpt: https://archive.org/details/06079176.cn/page/n170,,checked,2026-12-25,c364612c9d
 570,,European comet listed by Pingré,Hasegawa 1980 no. 348,Hasegawa:1980a,p. 70,matched,2026-12-25,0b9c2fdea6
 571,Dec,Celestial dog fell in the northwest,Suishu 21,corpus KR2a0023,,checked,2026-12-25,1b6ac77667
 571,Mar 22,Broad green cloud across the sky,Suishu 21,corpus,,matched,2026-12-25,43ab5ef3a3
@@ -1368,7 +1383,7 @@ year,when,title,citation,key,where,level,checked,print
 579,Nov,Long star across the sky,"Stephenson 2013, p. 215",Stephenson:2013a,PDF p. 45,checked,2026-12-25,d72feef30c
 580,,The sky seen burning at Poitiers,"Dall'Olmo 1979, p. 1527",Dallolmo:1979a,PDF p. 3,used,2026-12-25,056f62ca40
 580,Jul 17,Red vapor spreading over the sky,"Yau 1988, App. V no. 63",1988PhDT........52Y,p. 250,matched,2026-12-25,dddc68905e
-580,Jun 17,Meteor that sounded like flapping banners,Suishu 21,corpus,,matched,2026-12-25,28d933f241
+580,Jun 17,Meteor that sounded like flapping banners,Suishu 21,excerpt: https://archive.org/details/06079176.cn/page/n185,,checked,2026-12-25,28d933f241
 580,spring,Comet in France listed by Pingré,"Gregory of Tours, Historiae 5",excerpt: https://archive.org/details/bub_gb_8pTMM6BnD94C/page/n376,,used,2026-12-25,e049e8ff52
 580,spring,Comet in France listed by Pingré,Hasegawa 1980 no. 353,Hasegawa:1980a,p. 71,matched,2026-12-25,e049e8ff52
 580,spring,Comet in France listed by Pingré,Sicoli et al. 2023,Osservatorio-Astronomico-Sormano-Italy:2023a,PDF p. 107,checked,2026-12-25,e049e8ff52
@@ -1381,7 +1396,7 @@ year,when,title,citation,key,where,level,checked,print
 582,Jan 15,Broom star in the southwest,Sicoli et al. 2023,Osservatorio-Astronomico-Sormano-Italy:2023a,PDF p. 106,checked,2026-12-25,daebe200ff
 582,Jan 15,Broom star in the southwest,Sicoli et al. 2024,Sicoli:2024a,PDF p. 9,used,2026-12-25,daebe200ff
 582,Jan 15,Broom star in the southwest,Suishu 21,excerpt: https://archive.org/details/06079176.cn/page/n154,,used,2026-12-25,daebe200ff
-582,Jan 3,Meteor with a sound like a falling wall,Suishu 21,corpus,,matched,2026-12-25,5e5d46cc0f
+582,Jan 3,Meteor with a sound like a falling wall,Suishu 21,excerpt: https://archive.org/details/06079176.cn/page/n187,,checked,2026-12-25,5e5d46cc0f
 583,Feb 20,Tumbleweed star,Hasegawa 1980 no. 355,Hasegawa:1980a,p. 71,matched,2026-12-25,5e71dce8f4
 583,Feb 20,Tumbleweed star,Ho 1962 no. 234,Ho:1962a,p. 167,checked,2026-12-25,5e71dce8f4
 583,Feb 20,Tumbleweed star,Suishu 21,excerpt: https://archive.org/details/06079176.cn/page/n154,,used,2026-12-25,5e71dce8f4
@@ -1392,6 +1407,7 @@ year,when,title,citation,key,where,level,checked,print
 584,Feb 11,Sky opened with a sound like thunder,Chenshu 6,corpus,,matched,2026-12-25,a1cdd34d39
 584,Feb 11,Sky opened with a sound like thunder,"Yau 1988, App. V no. 65",1988PhDT........52Y,p. 251,checked,2026-12-25,a1cdd34d39
 585,Sep 23,Hundreds of meteors scattered,Kinsman & Asher 2020,Kinsman:2020a,PDF p. 7,checked,2026-12-25,698a7423ab
+585,Sep 23,Hundreds of meteors scattered,Suishu,excerpt: https://archive.org/details/06079176.cn/page/n187,,checked,2026-12-25,698a7423ab
 586,,Comet at Constantinople,Hasegawa 1980 no. 357,Hasegawa:1980a,p. 71,matched,2026-12-25,e82b4a9fb1
 586,May-Jun,Stars fell like rain,Samguk sagi 4,excerpt: https://dl.ndl.go.jp/pid/1920811/1/29,,checked,2026-12-25,e579257195
 588,Jun 25,A red object fell into a molten iron pot,Chenshu 6,factcheck_2026-12-20c,,checked,2026-12-25,f3da62c82d
@@ -1411,6 +1427,7 @@ year,when,title,citation,key,where,level,checked,print
 595,Jan 9,Broom star at Xu and Wei,Suishu 21,excerpt: https://archive.org/details/06079176.cn/page/n188,,used,2026-12-25,35871e3d8f
 595,Jan 9,Broom star at Xu and Wei,"Theophylact Simocatta, Histories",excerpt: https://archive.org/details/theophylactisimo00simo/page/n272,,used,2026-12-25,35871e3d8f
 597,,Comet in Arabia listed by Pingré,Hasegawa 1980 no. 362,Hasegawa:1980a,p. 71,matched,2026-12-25,fac79e1b87
+597,,More than ten stones fell near Wu'an,Suishu 22,excerpt: https://archive.org/details/06079177.cn/page/n69,,checked,2026-12-25,e0ed975930
 599,,Red rainbow at night,"Yau 1988, App. V no. 66",1988PhDT........52Y,p. 251,matched,2026-12-25,d844f38eb3
 599,Oct,Comet seen in Syria,Hasegawa 1980 no. 363,Hasegawa:1980a,p. 71,used,2026-12-25,5879ccadf2
 600,,Bloody spears and light all night,"Dall'Olmo 1979, p. 1527",Dallolmo:1979a,PDF p. 3,checked,2026-12-25,5054051f42
@@ -1446,13 +1463,13 @@ year,when,title,citation,key,where,level,checked,print
 615,Jul,Dark bushy star moving toward Ziwei,Hasegawa 1980 no. 372,Hasegawa:1980a,p. 71,matched,2026-12-25,989e30dbeb
 615,Jul,Dark bushy star moving toward Ziwei,Ho 1962 no. 240,Ho:1962a,p. 168,checked,2026-12-25,989e30dbeb
 615,Jul,Dark bushy star moving toward Ziwei,Suishu 21,excerpt: https://archive.org/details/06079176.cn/page/n192,,used,2026-12-25,989e30dbeb
-616,Jan 14,A great meteor fell on a rebel camp,"Suishu 4, 21",corpus,,matched,2026-12-25,217ed9d1ed
-616,May 28,A great meteor fell as a stone at Wu,Suishu 21,corpus,,matched,2026-12-25,92312ec249
-616,Oct 14,Meteor with a sound like a falling wall,Suishu 21,corpus,,matched,2026-12-25,4211db2a7d
+616,Jan 14,A great meteor fell on a rebel camp,"Suishu 4, 21",excerpt: https://archive.org/details/06079176.cn/page/n192,,checked,2026-12-25,217ed9d1ed
+616,May 28,A great meteor fell as a stone at Wu,Suishu 21,excerpt: https://archive.org/details/06079176.cn/page/n193,,checked,2026-12-25,92312ec249
+616,Oct 14,Meteor with a sound like a falling wall,Suishu 21,excerpt: https://archive.org/details/06079176.cn/page/n193,,checked,2026-12-25,4211db2a7d
 617,Jul,Reddish-yellow bushy star in Taiwei,Hasegawa 1980 no. 373,Hasegawa:1980a,p. 71,matched,2026-12-25,03ff9bdbd9
 617,Jul,Reddish-yellow bushy star in Taiwei,Ho 1962 no. 241,Ho:1962a,p. 168,checked,2026-12-25,03ff9bdbd9
 617,Jul,Reddish-yellow bushy star in Taiwei,Suishu 21,excerpt: https://archive.org/details/06079176.cn/page/n194,,used,2026-12-25,03ff9bdbd9
-617,Jun 10,Jar-sized meteor fell at Jiangdu,Suishu 21,corpus,,matched,2026-12-25,8835b8a290
+617,Jun 10,Jar-sized meteor fell at Jiangdu,Suishu 21,excerpt: https://archive.org/details/06079176.cn/page/n194,,checked,2026-12-25,8835b8a290
 617,Oct,Broom star at Yingshi,Beishi 12,excerpt: https://archive.org/details/06079037.cn/page/n169,,used,2026-12-25,6df5700701
 617,Oct,Broom star at Yingshi,Hasegawa 1980 no. 374,Hasegawa:1980a,p. 71,matched,2026-12-25,6df5700701
 617,Oct,Broom star at Yingshi,Ho 1962 no. 242,Ho:1962a,p. 168,checked,2026-12-25,6df5700701
@@ -1480,6 +1497,7 @@ year,when,title,citation,key,where,level,checked,print
 635,Feb,Broom star turned round to the east,Hasegawa 1980 no. 380,Hasegawa:1980a,p. 71,matched,2026-12-25,995029fc1f
 635,Feb,Broom star turned round to the east,Ho 1962 no. 244,Ho:1962a,p. 168,checked,2026-12-25,995029fc1f
 635,Feb,Broom star turned round to the east,Nihon shoki,excerpt: https://dl.ndl.go.jp/pid/991091/1/210,,used,2026-12-25,995029fc1f
+637,Mar 24,Thundering great star called a tengu,Nihon shoki 23,excerpt: https://dl.ndl.go.jp/pid/991091/1/210,,checked,2026-12-25,b187b14fb3
 639,Apr 30,Bushy star at Bi and Mao,Hasegawa 1980 no. 382,Hasegawa:1980a,p. 71,matched,2026-12-25,9a5df228eb
 639,Apr 30,Bushy star at Bi and Mao,Ho 1962 no. 245,Ho:1962a,p. 168,checked,2026-12-25,9a5df228eb
 639,Apr 30,Bushy star at Bi and Mao,Jiu Tangshu 36,excerpt: https://archive.org/details/06058969.cn/page/n68,,used,2026-12-25,9a5df228eb
@@ -1511,7 +1529,7 @@ year,when,title,citation,key,where,level,checked,print
 647,Sep,Broom star in the south as many stars streamed north,"Stephenson 2013, p. 215",Stephenson:2013a,PDF p. 22,used,2026-12-25,2625237372
 647,Sep-Oct,Many stars flew north,Samguk sagi 5,excerpt: https://dl.ndl.go.jp/pid/1920811/1/33,,checked,2026-12-25,a1b0b2d9ae
 653,Oct-Nov,A star fell on a rebel camp,Xin Tangshu 32,excerpt: https://archive.org/details/06060821.cn/page/n149,,checked,2026-12-25,e10a78626f
-653,Sep 17,Eighteen stones fell at Fengyi,Jiu Tangshu 37,corpus,,matched,2026-12-25,d7005cd79b
+653,Sep 17,Eighteen stones fell at Fengyi,Jiu Tangshu 37,excerpt: https://archive.org/details/06058969.cn/page/n128,,checked,2026-12-25,d7005cd79b
 653,Sep 17,Eighteen stones fell at Fengyi,Xin Tangshu 36,corpus,,matched,2026-12-25,d7005cd79b
 660,,Comet in Scorpius reported in Europe,Hasegawa 1980 no. 386,Hasegawa:1980a,p. 72,matched,2026-12-25,db54940b52
 660,Dec 1,A light like a great beacon at the death of St Eligius,Martínez Usó & Marco Castillo 2017,Martinez-Uso:2017a,PDF p. 7,used,2026-12-25,7683c5e461
@@ -1523,6 +1541,7 @@ year,when,title,citation,key,where,level,checked,print
 663,Sep 29,Broom star at Zuosheti,Xin Tangshu 32,excerpt: https://archive.org/details/06060821.cn/page/n137,,used,2026-12-25,865da24c6a
 664,,Comet in the first year of Theuderic,Hasegawa 1980 no. 389,Hasegawa:1980a,p. 72,matched,2026-12-25,37c2c59262
 664,,Comet in the first year of Theuderic,Life of Saint Leger,excerpt: https://archive.org/details/RecueilDesHistoriensDesGaules21739/page/n763,,used,2026-12-25,37c2c59262
+664,Apr,A star fell north of the capital,Nihon shoki 27,excerpt: https://dl.ndl.go.jp/pid/991091/1/246,,checked,2026-12-25,e49d1101ad
 664,summer,The sky seemed on fire all summer,"McCarthy & Breen 1997, p. 122",McCarthy:1997a,PDF p. 6,checked,2026-12-25,ad98a03fb9
 664,summer,The sky seemed on fire all summer,"McCarthy & Breen 1997b, pp. 12, 28-29",McCarthy:1997a,PDF p. 6,checked,2026-12-25,ad98a03fb9
 666,Feb 15,Meteor from Taiwei with thunder,Hasegawa 1980 no. 390,Hasegawa:1980a,p. 72,matched,2026-12-25,ee449f201e
@@ -1571,6 +1590,7 @@ year,when,title,citation,key,where,level,checked,print
 681,Oct 17,Broom star in Tianshi moving east,Ho 1962 no. 256,Ho:1962a,p. 169,checked,2026-12-25,3a9eb3543f
 681,Oct 17,Broom star in Tianshi moving east,Jiu Tangshu 36,excerpt: https://archive.org/details/06058969.cn/page/n69,,used,2026-12-25,3a9eb3543f
 681,Oct 17,Broom star in Tianshi moving east,Nihon shoki,excerpt: https://dl.ndl.go.jp/pid/991091/1/270,,used,2026-12-25,3a9eb3543f
+682,Sep 10,Great star crossed from east to west,Nihon shoki 29,excerpt: https://dl.ndl.go.jp/pid/991091/1/272,,checked,2026-12-25,e1ea778540
 683,Apr 20,Broom star north of Wuche for 25 days,Hasegawa 1980 no. 399,Hasegawa:1980a,p. 72,matched,2026-12-25,6770743636
 683,Apr 20,Broom star north of Wuche for 25 days,Ho 1962 no. 257,Ho:1962a,p. 169,checked,2026-12-25,6770743636
 683,Apr 20,Broom star north of Wuche for 25 days,Jiu Tangshu 36,corpus,,matched,2026-12-25,6770743636
@@ -1596,6 +1616,7 @@ year,when,title,citation,key,where,level,checked,print
 684,Sep 6,Halley's comet,"Stephen of Taron, Universal History",excerpt: https://archive.org/details/desstephanosvont00step/page/n95,,used,2026-12-25,2de1d248c1
 684,Sep 6,Halley's comet,Xin Tangshu 32,excerpt: https://archive.org/details/06060821.cn/page/n138,,used,2026-12-25,2de1d248c1
 685,Jan 1-3,The sky stirred; stars fell like rain,Imoto & Hasegawa 1958 no. 104,factcheck_2026-12-20c,,checked,2026-12-25,54caa084ad
+685,Jan 1-3,The sky stirred; stars fell like rain,Nihon shoki,excerpt: https://dl.ndl.go.jp/pid/991091/1/275,,checked,2026-12-25,54caa084ad
 685,Nov 24,The sky stirred; stars fell like rain,Imoto & Hasegawa 1958 no. 93,factcheck_2026-12-20c,,checked,2026-12-25,a2ebfd6e63
 687,Feb,Comet seen from England,Hasegawa 1980 no. 403,Hasegawa:1980a,p. 72,matched,2026-12-25,7ae4e16ad5
 693,Jul 20,Comet in Korea,Hasegawa 1980 no. 404,Hasegawa:1980a,p. 72,matched,2026-12-25,ab2eb0284e
@@ -1654,6 +1675,7 @@ year,when,title,citation,key,where,level,checked,print
 725,Feb 11,Bushy star at Huagai,Shoku Nihongi 9,excerpt: https://dl.ndl.go.jp/pid/991092/1/82,,used,2026-12-25,186bc10776
 725,Feb 11,Bushy star at Huagai,"Yau 1988, App. III no. 43",1988PhDT........52Y,p. 211,matched,2026-12-25,186bc10776
 728,Jul 1,Venus seen by day,Shoku Nihongi 10,wikisource,,checked,2026-12-25,bfedc66a62
+728,Nov 5,Meteor broke in four over the palace,Shoku Nihongi 10,excerpt: https://dl.ndl.go.jp/pid/991092/1/89,,checked,2026-12-25,0f7a8d92b2
 729,Jan,Two comets for fourteen days in January,Anglo-Saxon Chronicle 729,excerpt: https://archive.org/details/anglosaxonchroni01thor/page/n120,,used,2026-12-25,145cd0b47c
 729,Jan,Two comets for fourteen days in January,Annals of Weissenburg 729,excerpt: https://archive.org/details/gri_33125006186577/page/n47,,used,2026-12-25,145cd0b47c
 729,Jan,Two comets for fourteen days in January,"Bede, HE 5.23",excerpt: https://archive.org/details/venerabilisbaed00mobegoog/page/n390,,used,2026-12-25,145cd0b47c
@@ -1752,6 +1774,7 @@ year,when,title,citation,key,where,level,checked,print
 764,Apr-May,Bushy star in the south-east,"Stephenson 2014, p. 25",Stephenson:2014a,PDF p. 25,used,2026-12-25,af491de309
 764,Jul 4,Ominous star fell at Fenzhou,Xin Tangshu 32,excerpt: https://archive.org/details/06060821.cn/page/n151,,checked,2026-12-25,15d8175713
 764,Nov 28,Night by day with streams of colored light,Fuller & Hamacher 2017,Fuller:2017a,PDF p. 8,checked,2026-12-25,982af60057
+764,Oct,A star fell on Nakamaro's house,Shoku Nihongi 25,excerpt: https://dl.ndl.go.jp/pid/991092/1/218,,checked,2026-12-25,7b7389326a
 765,,A dreadful sign among the stars,"McCarthy & Breen 1997, p. 123",McCarthy:1997b,PDF p. 14,used,2026-12-25,3f60719d72
 765,,A dreadful sign among the stars,"McCarthy & Breen 1997b, p. 14",McCarthy:1997b,PDF p. 14,used,2026-12-25,3f60719d72
 765,,A dreadful sign among the stars,Neuhäuser & Neuhäuser 2015,Neuhauser:2015a,PDF p. 8,checked,2026-12-25,3f60719d72
@@ -1797,6 +1820,7 @@ year,when,title,citation,key,where,level,checked,print
 772,summer,"Red, green and yellow rays in the north","Dall'Olmo 1979, p. 1527",Dallolmo:1979a,PDF p. 3,checked,2026-12-25,359d12d48a
 772,summer,"Red, green and yellow rays in the north",Neuhäuser & Neuhäuser 2015,Neuhauser:2015a,PDF p. 9,checked,2026-12-25,359d12d48a
 773,Jan 10,Stars fell like rain,Imoto & Hasegawa 1958 no. 106,factcheck_2026-12-20c,,checked,2026-12-25,211817d877
+773,Jan 10,Stars fell like rain,Shoku Nihongi,excerpt: https://dl.ndl.go.jp/pid/991092/1/288,,checked,2026-12-25,211817d877
 773,Jan 17,Long star at Shen,Ho 1962 no. 280,Ho:1962a,p. 172,checked,2026-12-25,2cc9447f02
 773,Jan 17,Long star at Shen,Jiu Tangshu 36,corpus,,matched,2026-12-25,2cc9447f02
 773,Jan 17,Long star at Shen,Shoku Nihongi 32,excerpt: https://dl.ndl.go.jp/pid/991092/1/289,,used,2026-12-25,2cc9447f02
@@ -1868,7 +1892,7 @@ year,when,title,citation,key,where,level,checked,print
 821,May-Jun,A great star fell at Wu,Xin Tangshu 32,excerpt: https://archive.org/details/06060821.cn/page/n155,,checked,2026-12-25,7ff9a20170
 822,,Comet like a headless man,"Genesius, Basileiai 2",excerpt: https://archive.org/details/bub_gb_Nnh9yGH8fEQC/page/n39,,used,2026-12-25,77bc09a1cf
 822,Apr-May,Meteor lit the ground with a rumble,Xin Tangshu 32,excerpt: https://archive.org/details/06060821.cn/page/n155,,checked,2026-12-25,d9d7b2bdc7
-822,Jul-Aug,Great star west to Mao with thunder,Jiu Tangshu 36,corpus,,matched,2026-12-25,de1a2afa48
+822,Jul-Aug,Great star west to Mao with thunder,Jiu Tangshu 36,excerpt: https://archive.org/details/06058969.cn/page/n95,,checked,2026-12-25,de1a2afa48
 823,Feb 19,Bushy star in the south-west for three days,Hasegawa 1980 no. 448,Hasegawa:1980a,p. 73,matched,2026-12-25,cffaf89189
 823,Feb 19,Bushy star in the south-west for three days,Ho 1962 no. 286,Ho:1962a,p. 172,checked,2026-12-25,cffaf89189
 823,Feb 19,Bushy star in the south-west for three days,Nihon kiryaku,excerpt: https://dl.ndl.go.jp/pid/991095/1/228,,used,2026-12-25,cffaf89189
@@ -2000,6 +2024,7 @@ year,when,title,citation,key,where,level,checked,print
 843,Jun 2,Red sun without light under a black vapor,Shoku Nihon koki 13,wikisource,,checked,2026-12-25,960ff1a66b
 844,,Comet said to be seen by Albumasar,Hasegawa 1980 no. 464,Hasegawa:1980a,p. 74,matched,2026-12-25,3c82ce79a8
 844,Oct 11,Torch-like star swept seven lodges,Xin Tangshu 32,excerpt: https://archive.org/details/06060821.cn/page/n159,,checked,2026-12-25,d0a85d30ef
+847,Dec 31,Fireball from west to east at bedtime,Shoku Nihon koki 17,excerpt: https://dl.ndl.go.jp/pid/991093/1/202,,checked,2026-12-25,a52322febe
 849,Apr 15,'It forms the earth': Maya monuments after a likely meteor storm,Kinsman & Asher 2017,Kinsman:2017a,PDF p. 18,checked,2026-12-25,c38361266d
 850,Aug 1,Meteor that turned head over tail,Montoku jitsuroku 1,wikisource,,checked,2026-12-25,169227b922
 850,Mar 17,Fireball as big as the moon,Shoku Nihon koki 20,wikisource,,checked,2026-12-25,6abb6503e0
@@ -2103,6 +2128,7 @@ year,when,title,citation,key,where,level,checked,print
 875,winter,Two peck-sized stars lit the ground,Xin Tangshu 32,wikisource,,checked,2026-12-25,6506e5dacc
 876,,Torch-like star by day,Xin Tangshu 32,excerpt: https://archive.org/details/06060821.cn/page/n160,,checked,2026-12-25,3a88d92636
 876,Oct 14,Great meteor from Taiwei to Gedao,Sandai jitsuroku 29,wikisource,,checked,2026-12-25,693c6280f1
+877,Feb 10,Great meteor from Tianjin into Ziwei,Sandai jitsuroku 30,excerpt: https://dl.ndl.go.jp/pid/991094/1/231,,checked,2026-12-25,8ce0a9f9d0
 877,Feb 11,"Guest star in Dongbi, seen in the west",Hasegawa & Nakano 2003,Hasegawa:2003a,PDF p. 5,used,2026-12-25,d86bf0fea1
 877,Feb 11,"Guest star in Dongbi, seen in the west",Hasegawa 1980 no. 478,Hasegawa:1980a,p. 74,matched,2026-12-25,d86bf0fea1
 877,Feb 11,"Guest star in Dongbi, seen in the west",Ho 1962 no. 307,Ho:1962a,p. 176,checked,2026-12-25,d86bf0fea1
@@ -2112,6 +2138,7 @@ year,when,title,citation,key,where,level,checked,print
 877,Jun,Comet in Libra,Hasegawa 1980 no. 479,Hasegawa:1980a,p. 74,matched,2026-12-25,e788e37ce0
 877,Jun,Comet in Libra,Xin Tangshu 32,excerpt: https://archive.org/details/06060821.cn/page/n144,,used,2026-12-25,e788e37ce0
 878,Jul 24-30,Meteors into Ji and Leidian,Sandai jitsuroku 33,wikisource,,checked,2026-12-25,b3667153ea
+878,Jun 13,Red fireball that rustled the leaves,Sandai jitsuroku 33,excerpt: https://dl.ndl.go.jp/pid/991094/1/252,,checked,2026-12-25,8f126776ee
 878,Sep 2,Night light at the palace and a dawn meteor,Sandai jitsuroku 34,wikisource,,checked,2026-12-25,c3c4a4a24d
 879,Oct 10,A great red glow all night,Basurah 2006 no. 2,Basurah:2006a,PDF p. 3,used,2026-12-25,42ad3a333c
 879,Oct 10,A great red glow all night,"Bekli & Chadou 2020, Table 2 no. 4",Bekli:2020a,PDF p. 7,used,2026-12-25,42ad3a333c
@@ -2123,7 +2150,9 @@ year,when,title,citation,key,where,level,checked,print
 882,Jan 18,Comet with a large coma,Hasegawa 1980 no. 480,Hasegawa:1980a,p. 74,matched,2026-12-25,603205aa4a
 882,Jul 24,Red silk-like vapor in the north-west,Xin Tangshu 34,corpus,,matched,2026-12-25,7807986efc
 882,Jul 24,Red silk-like vapor in the north-west,"Yau 1988, App. V no. 92",1988PhDT........52Y,p. 253,matched,2026-12-25,7807986efc
+884,Aug 28-29,Meteors in all directions at midnight,Sandai jitsuroku 46,excerpt: https://dl.ndl.go.jp/pid/991094/1/329,,checked,2026-12-25,ddcf687971
 884,Jun 25,White meteor from the pole star to Sangong,Sandai jitsuroku 45,wikisource,,checked,2026-12-25,c65cc04b3f
+884,Sep 25,Great meteor fell with a thunder sound,Sandai jitsuroku 46,excerpt: https://dl.ndl.go.jp/pid/991094/1/329,,checked,2026-12-25,cf37b9b884
 885,,Broom star between Jishui and Jixin,Hasegawa 1980 no. 481,Hasegawa:1980a,p. 74,matched,2026-12-25,caa5033a12
 885,,Broom star between Jishui and Jixin,Ho 1962 no. 309,Ho:1962a,p. 177,checked,2026-12-25,caa5033a12
 885,,Broom star between Jishui and Jixin,Xin Tangshu 32,excerpt: https://archive.org/details/06060821.cn/page/n144,,used,2026-12-25,caa5033a12
@@ -2176,6 +2205,7 @@ year,when,title,citation,key,where,level,checked,print
 896,Nov-Dec,Three guest stars that seemed to fight,Hasegawa 1980 no. 490,Hasegawa:1980a,p. 74,matched,2026-12-25,9028b61332
 896,Nov-Dec,Three guest stars that seemed to fight,Ho 1962 no. 318,Ho:1962a,p. 177,checked,2026-12-25,9028b61332
 896,Nov-Dec,Three guest stars that seemed to fight,Xin Tangshu 32,excerpt: https://archive.org/details/06060821.cn/page/n146,,used,2026-12-25,9028b61332
+897,,A stone fell before a general's tent,Xin Tangshu 36,excerpt: https://archive.org/details/06060823.cn/page/n32,,checked,2026-12-25,91035b60f2
 897,May 5,Darkness and a red sky over Egypt,Basurah 2006 no. 3,Basurah:2006a,PDF p. 3,checked,2026-12-25,f65f016ab3
 898,,Comet reported in France,Hasegawa 1980 no. 491,Hasegawa:1980a,p. 74,matched,2026-12-25,d1cd435657
 898,,Comet reported in France,"Pingré 1783, p. 352",factcheck_2026-12-20c,,used,2026-12-25,d1cd435657
@@ -2512,6 +2542,7 @@ year,when,title,citation,key,where,level,checked,print
 1000,Dec 14,A meteor like a burning torch,Dall'Olmo 1978,factcheck_2026-12-20c,,checked,2026-12-25,f171606a41
 1000,Dec 14,A meteor like a burning torch,Dall'Olmo 1980,factcheck_2026-12-20c,,checked,2026-12-25,f171606a41
 1002,Aug 5,A star with locks of hair rose,"Al-Trabulsy 1993, p. 71",Al-Trabulsy:1993a,PDF p. 79,used,2026-12-25,baa643a608
+1002,Oct 12-15,Leonid shower of 1002,Songshi 57,excerpt: https://archive.org/details/06060924.cn/page/n71,,used,2026-12-25,14a529d346
 1002,Sep 13,A fireball like the full Moon,"Al-Trabulsy 1993, p. 106",Al-Trabulsy:1993a,PDF p. 114,checked,2026-12-25,c48aa5eb99
 1003,Dec 21,Broom star at Dongjing and Yugui,Hasegawa 1980 no. 550,Hasegawa:1980a,p. 76,matched,2026-12-25,eac7d8f804
 1003,Dec 21,Broom star at Dongjing and Yugui,Ho 1962 no. 354,Ho:1962a,p. 182,checked,2026-12-25,eac7d8f804
@@ -2727,6 +2758,7 @@ year,when,title,citation,key,where,level,checked,print
 1036,May,A fireball brighter than the Sun,"Al-Trabulsy 1993, p. 110",Al-Trabulsy:1993a,PDF p. 118,checked,2026-12-25,5028abb8fe
 1036,May,A fireball brighter than the Sun,Cook 1999 no. 60,factcheck_2026-12-20c,,used,2026-12-25,5028abb8fe
 1037,Aug 21,Hundreds of meteors; one lit the ground,Imoto & Hasegawa 1958 no. 50,factcheck_2026-12-20c,,checked,2026-12-25,d80bf42bc9
+1037,Aug 21,Hundreds of meteors; one lit the ground,Songshi,excerpt: https://archive.org/details/06060924.cn/page/n88,,checked,2026-12-25,d80bf42bc9
 1037,Mar 19,Five broom stars in Korea,Goryeosa 47,excerpt: https://dl.ndl.go.jp/pid/991069/1/10,,used,2026-12-25,0348641eec
 1037,Mar 19,Five broom stars in Korea,Hasegawa 1980 no. 575,Hasegawa:1980a,p. 76,matched,2026-12-25,0348641eec
 1037,Mar 19,Five broom stars in Korea,Ho 1962 no. 370,Ho:1962a,p. 183,checked,2026-12-25,0348641eec
@@ -2823,6 +2855,7 @@ year,when,title,citation,key,where,level,checked,print
 1063,Apr 28,A fireball before a storm,"Al-Trabulsy 1993, pp. 111-112",Al-Trabulsy:1993a,PDF p. 119,used,2026-12-25,774bd0867b
 1063,Apr 28,A fireball before a storm,Cook 1999 no. 66,factcheck_2026-12-20c,,used,2026-12-25,774bd0867b
 1063,Aug 22,Hundreds of stars flew west,Imoto & Hasegawa 1958 no. 51,factcheck_2026-12-20c,,used,2026-12-25,abca493197
+1063,Aug 22,Hundreds of stars flew west,Songshi 57,excerpt: https://archive.org/details/06060924.cn/page/n117,,checked,2026-12-25,abca493197
 1063,Aug 22,Star with a tail that ended at Di,Goryeosa 47,excerpt: https://dl.ndl.go.jp/pid/991069/1/10,,checked,2026-12-25,49d426f939
 1063,Aug 22,Star with a tail that ended at Di,Hasegawa 1980 no. 591,Hasegawa:1980a,p. 77,used,2026-12-25,49d426f939
 1063,Jun 8,Comet at Dajiao,Hasegawa 1980 no. 590,Hasegawa:1980a,p. 77,used,2026-12-25,f59fe07bfe
@@ -3105,7 +3138,7 @@ year,when,title,citation,key,where,level,checked,print
 1110,Oct 21,Torch-sized meteor lit the ground,Goryeosa 47,excerpt: https://dl.ndl.go.jp/pid/991069/1/13,,checked,2026-12-25,a44fd860bf
 1111,Dec 17,Green-white vapor from Ziwei to Sifu,Songshi 60,wikisource,,matched,2026-12-25,66ca8c8d44
 1111,Dec 17,Green-white vapor from Ziwei to Sifu,"Yau 1988, App. V no. 157",1988PhDT........52Y,p. 260,matched,2026-12-25,66ca8c8d44
-1111,Jun 27,A star fell before noon,Songshi 60,wikisource,,matched,2026-12-25,7f5acf96e7
+1111,Jun 27,A star fell before noon,Songshi 60,excerpt: https://archive.org/details/06060925.cn/page/n120,,checked,2026-12-25,7f5acf96e7
 1111,Oct 2,Many small stars flowed every way,Goryeosa 47,excerpt: https://dl.ndl.go.jp/pid/991069/1/13,,checked,2026-12-25,840cadf1d5
 1112,May 2,Two or three black spots like chestnuts in the Sun,Songshi 52,excerpt: https://archive.org/details/06060922.cn/page/n48,,checked,2026-12-25,8ef6314476
 1112,May 2,Two or three black spots like chestnuts in the Sun,Yau & Stephenson 1988 no. 65,Yau:1988a,p. 184,matched,2026-12-25,8ef6314476
@@ -3194,7 +3227,7 @@ year,when,title,citation,key,where,level,checked,print
 1126,Dec 21,Red vapor across the sky,"Yau 1988, App. V no. 181",1988PhDT........52Y,p. 262,matched,2026-12-25,e82c1bd853
 1126,Feb 4,Red-white vapor in the west,Songshi 60,wikisource,,matched,2026-12-25,5b76e11e4a
 1126,Feb 4,Red-white vapor in the west,"Yau 1988, App. V no. 180",1988PhDT........52Y,p. 262,matched,2026-12-25,5b76e11e4a
-1126,Jul 10,Five-peck fireball with thunder over Kaifeng,Songshi 60,wikisource,,matched,2026-12-25,33e81c0084
+1126,Jul 10,Five-peck fireball with thunder over Kaifeng,Songshi 60,excerpt: https://archive.org/details/06060925.cn/page/n123,,checked,2026-12-25,33e81c0084
 1126,Jul 19,Broom star at Ziwei,"Fulcher of Chartres, History of the expedition to Jerusalem 3",excerpt: https://archive.org/details/RecueilDesHistoriensDesCroisadesOccidentaux3/page/n554,,used,2026-12-25,928f29d247
 1126,Jul 19,Broom star at Ziwei,Hasegawa 1980 no. 629,Hasegawa:1980a,p. 78,matched,2026-12-25,928f29d247
 1126,Jul 19,Broom star at Ziwei,Ho 1962 no. 396,Ho:1962a,p. 187,checked,2026-12-25,928f29d247
@@ -3437,7 +3470,7 @@ year,when,title,citation,key,where,level,checked,print
 1158,,Comet seen at Mosul,"Al-Trabulsy 1993, pp. 78, 80",Al-Trabulsy:1993a,PDF p. 88,used,2026-12-25,783de49b68
 1158,,Comet seen at Mosul,"Ibn al-Dawadari, Kanz al-durar",excerpt: https://shamela.ws/book/18147,,used,2026-12-25,783de49b68
 1158,Jul 28,Venus seen by day,Goryeosa 48,excerpt: https://dl.ndl.go.jp/pid/991069/1/17,,checked,2026-12-25,14287bb8ab
-1158,Jul 7,A star fell by day with a long tail,Songshi 60,wikisource,,matched,2026-12-25,7a5049cf47
+1158,Jul 7,A star fell by day with a long tail,Songshi 60,excerpt: https://archive.org/details/06060925.cn/page/n125,,checked,2026-12-25,7a5049cf47
 1159,Dec 26,Celestial dog star flew,Goryeosa 48,excerpt: https://dl.ndl.go.jp/pid/991069/1/17,,checked,2026-12-25,65b5b2d549
 1160,Apr 1,Red belt with fire-like patches in the north,"Yau 1988, App. V no. 220",1988PhDT........52Y,p. 266,matched,2026-12-25,64ca825b20
 1160,Feb 28-Mar 1,Strange vapor in the Sun for three days,Goryeosa 47,excerpt: https://dl.ndl.go.jp/pid/991069/1/6,,checked,2026-12-25,360fea06c0
@@ -3455,7 +3488,7 @@ year,when,title,citation,key,where,level,checked,print
 1163,Aug 10,Guest star that trespassed against the Moon,Stephenson & Green 2009 no. 41,Stephenson:2009a,PDF p. 17,checked,2026-12-25,3fc8cb86e0
 1163,Aug 10,Guest star that trespassed against the Moon,Stephenson 1971,Stephenson:1971b,PDF p. 2,checked,2026-12-25,3fc8cb86e0
 1163,Aug 10,Guest star that trespassed against the Moon,"Yau 1988, App. III no. 65",1988PhDT........52Y,p. 214,matched,2026-12-25,3fc8cb86e0
-1163,Aug 14,Meteor burst into twenty small stars,Songshi 60,wikisource,,matched,2026-12-25,33e755958f
+1163,Aug 14,Meteor burst into twenty small stars,Songshi 60,excerpt: https://archive.org/details/06060925.cn/page/n126,,checked,2026-12-25,33e755958f
 1163,Jan 7,Venus crossed the sky for four days,Goryeosa 48,excerpt: https://dl.ndl.go.jp/pid/991069/1/17,,checked,2026-12-25,23424a328e
 1164,Jan 12,A star fell with thunder,Goryeosa 48,excerpt: https://dl.ndl.go.jp/pid/991069/1/17,,checked,2026-12-25,5e002603cb
 1164,Oct 22,Venus seen by day,Goryeosa 48,excerpt: https://dl.ndl.go.jp/pid/991069/1/18,,checked,2026-12-25,38fe56f37f
@@ -3771,7 +3804,7 @@ year,when,title,citation,key,where,level,checked,print
 1222,Sep 10,Halley's comet,Songshi 56,excerpt: https://archive.org/details/06060924.cn/page/n56,,used,2026-12-25,35c5bd13e6
 1222,Sep 10,Halley's comet,"Viet su luoc, quyen ha",excerpt: https://zh.wikisource.org/wiki/%E8%B6%8A%E5%8F%B2%E7%95%A5/%E5%8D%B7%E4%B8%8B,,used,2026-12-25,35c5bd13e6
 1222,Sep 9,Venus crossed the sky by day,Goryeosa 48,excerpt: https://dl.ndl.go.jp/pid/991069/1/24,,checked,2026-12-25,8b6a818e8a
-1223,Dec 17,Rumbling meteor from Wuzhuhou,Songshi 60,wikisource,,matched,2026-12-25,073e705c97
+1223,Dec 17,Rumbling meteor from Wuzhuhou,Songshi 60,excerpt: https://archive.org/details/06060925.cn/page/n139,,checked,2026-12-25,073e705c97
 1223,Jul,Comet in the west reported in Europe,Guillaume de Nangis,excerpt: https://archive.org/details/chroniquelatined01guiluoft/page/n304,,used,2026-12-25,87ee5dc529
 1223,Jul,Comet in the west reported in Europe,Hasegawa 1980 no. 677,Hasegawa:1980a,p. 79,matched,2026-12-25,87ee5dc529
 1223,Jul,Comet in the west reported in Europe,"Matthew Paris, Greater Chronicle, 1223",excerpt: https://archive.org/details/matthiparisien03pari/page/n116,,used,2026-12-25,87ee5dc529
