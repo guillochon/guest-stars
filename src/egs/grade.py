@@ -70,7 +70,9 @@ def grade(e: dict, over: dict) -> tuple[str, str]:
         return "confirmed", "Observers in more than one region recorded it independently."
     if e["year"] >= 1600 and e["type"] in ("comet", "nova", "supernova") and re.search(r"\b(Comet \d{4}|Great comet|telescop|orbit)", text, re.I):
         return "confirmed", "Followed by astronomers whose positions fix an orbit or a light curve."
-    if STORY.search(text) or STORY_SRC.search(e["source"]):
+    # a comet that Hasegawa lists is not a tale because the omen book of Lycosthenes has it too
+    source = e["source"].replace("Lycosthenes", "") if "Hasegawa" in e["source"] else e["source"]
+    if STORY.search(text) or STORY_SRC.search(source):
         return "story", "A legend, portent story, later tradition or proposed reading of an image, not a dated observation."
     if e["source"].strip() in ("Greg 1860",):  # an old, uncritical compilation with no text of its own
         return "uncertain", "Listed only in Greg's 1860 catalog of fireballs and meteorites, an uncritical compilation."

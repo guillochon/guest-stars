@@ -2109,7 +2109,7 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Finlay 1887.*", "https://doi.org/10.1093/mnras/47.5.303"),
     (r"Todd 1887.*", "https://doi.org/10.1093/mnras/47.5.305"),
     (r"Sheehan et al\. 2025.*", "https://ui.adsabs.harvard.edu/abs/2025JAHH...28..612S/abstract"),
-    (r"Dutch newspaper of 30 December 1650.*", "https://resolver.kb.nl/resolve?urn=ddd:010633831:mpeg21:a0004"),
+    (r"Dutch newspaper of 30 November 1652.*", "https://resolver.kb.nl/resolve?urn=ddd:010633831:mpeg21:a0004"),
     (r"Dutch newspaper of 17 March 1654.*", "https://resolver.kb.nl/resolve?urn=ddd:010680532:mpeg21:a0006"),
     (r"Dutch newspaper of 16 March 1660.*", "https://resolver.kb.nl/resolve?urn=ddd:010680263:mpeg21:a0001"),
     (r"Dutch newspaper of 23 March 1660.*", "https://resolver.kb.nl/resolve?urn=ddd:010900217:mpeg21:a0001"),
@@ -2355,6 +2355,14 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Weiss 2003", "https://doi.org/10.1017/S1047759400013088"),
     (r"Marcellinus Comes.*", "https://archive.org/details/chronicaminorasa11momm"),
     (r"Hydatius.*", "https://archive.org/details/chronicaminorasa11momm"),
+    (r"Seonjo sillok 34/2/29", "https://sillok.history.go.kr/id/kna_13402029_001"),
+    (r"Seonjo sillok 34/11/21", "https://sillok.history.go.kr/id/kna_13411021_001"),
+    (r"Sibt ibn al-Jawzi, Mir'at al-zaman 17\.311", "https://raw.githubusercontent.com/OpenITI/0675AH/master/data/0654SibtIbnJawzi/0654SibtIbnJawzi.MiratZaman/0654SibtIbnJawzi.MiratZaman.Sham19Y0023644-ara1.completed"),
+    (r"Meigetsuki, Genkyu 1", "https://dl.ndl.go.jp/pid/991253/1/204"),
+    (r"Jean de Venette, Chronicle 1348", "https://archive.org/details/chroniquelatined02guiluoft/page/n281"),
+    (r"Jean de Venette, Chronicle 1363", "https://archive.org/details/chroniquelatined02guiluoft/page/n396"),
+    (r"Agnellus, Liber pontificalis.*", "https://archive.org/details/scriptoresreruml00paul"),
+    (r"Thomas Agnellus.*", "https://archive.org/details/ChroniconAnglicanum"),
     (r"(Consularia Constantinopolitana|Fasti Vindobonenses|Chronica Gallica|Gallic Chronicle|Excerpta Sangallensia|Agnellus|Anonymus Valesianus).*", "https://archive.org/details/chronicaminorasa09momm"),
     (r"Victor of Tunnuna.*", "https://archive.org/details/chronicaminorasa11momm"),
     (r"Historia Augusta.*", "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/home.html"),
@@ -2627,7 +2635,7 @@ CITATIONS: list[tuple[str, str]] = [
     ('(Giovanni )?Villani, Cronica', 'https://it.wikisource.org/wiki/Nuova_Cronica'),  # 1: Nuova Cronica, Italian Wikisource
     ('Glycas, Annales', 'https://archive.org/details/michaelisglycae01glycgoog'),  # 1: CSHB ed. (Bekker 1836)
     ('Gregg 1844', 'https://archive.org/details/commerceprairie03greggoog'),  # 1: Commerce of the Prairies, 1844
-    ('Gustyn chronicle( \\d+)?', 'https://psrl.csu.ru/toms/Tom_02.shtml'),  # 1: PSRL vol. 2
+    ('Gustyn chronicle( \\d+)?', 'https://archive.org/details/bub_gb_DAUJAAAAQAAJ/page/n360'),  # PSRL vol. 2, 1843
     ('Hayabiki nenreki taisei', 'https://ui.adsabs.harvard.edu/abs/1958SCoA....2..131I'),  # 4: work not found online; Imoto & Hasegawa 1958, which cites it
     ('Helinand of Froidmont, Chronicon', 'https://en.wikipedia.org/wiki/Helinand_of_Froidmont'),  # 4: Wikipedia on the author
     ('Herlicius', 'https://de.wikipedia.org/wiki/David_Herlitz'),  # 4: German Wikipedia on the author
@@ -2656,7 +2664,7 @@ CITATIONS: list[tuple[str, str]] = [
     ('Manilius 1\\.[\\d\\-]+', 'https://www.thelatinlibrary.com/manilius1.html'),  # 1: Latin Library, book 1
     ('Matthew of Westminster', 'https://archive.org/details/floreshistoriar00luargoog'),  # 1: Luard ed. of Flores historiarum
     ('Matthew Paris, Historia Anglorum', 'https://archive.org/details/matthaeiparisien0000sirf'),  # 1: Madden ed., Rolls Series
-    ('Meiji Kaei nenkan roku', 'https://ui.adsabs.harvard.edu/abs/1958SCoA....2..131I'),  # 4: work not found online; Imoto & Hasegawa 1958, which cites it
+    ('Meiji Kaei nenkan roku', 'https://dl.ndl.go.jp/pid/772613/1/19'),  # 1: NDL scan, the page of August 1862
     ('Meyer, Annales Flandriae( \\d+)?', 'https://archive.org/details/rerumflandricaru00meye'),  # 1: Meyer, Rerum Flandricarum
     ('Miller 1955', 'https://en.wikipedia.org/wiki/SN_1054'),  # 4: paper not online; Wikipedia on SN 1054
     ('Ming zhaodai dianze', 'https://ui.adsabs.harvard.edu/abs/1958SCoA....2..131I'),  # 4: work not found online; Imoto & Hasegawa 1958, which cites it
@@ -2693,7 +2701,7 @@ CITATIONS: list[tuple[str, str]] = [
     ('Smith 1960', 'https://en.wikipedia.org/wiki/Winter_count'),  # 4: work not identified; Wikipedia on winter counts
     ('Sophia Second Chronicle( \\d+)?', 'https://psrl.csu.ru/toms/Tom_06.shtml'),  # 1: PSRL vol. 6
     ('Stanbridge 1858(, p\\. \\d+)?', 'https://archive.org/details/bub_gb_Vl5OAAAAYAAJ'),  # 1: Trans. Philos. Inst. Victoria 2 (1858)
-    ('Stumpf', 'https://en.wikipedia.org/wiki/Johannes_Stumpf'),  # 4: Wikipedia on the author
+    ('Stumpf|Sturm', 'https://en.wikipedia.org/wiki/Johannes_Stumpf'),  # 4: Wikipedia on the author
     ('Sveyro', 'https://archive.org/details/bub_gb_3OTjAniAteQC'),  # 1: Sueyro, Anales de Flandes, 1624
     ('Taiping yulan (?P<n>\\d+)', 'https://github.com/kanripo/KR3k0012/blob/master/KR3k0012_{n:03d}.txt'),  # 1: Kanripo
     ('Tang huiyao (?P<n>\\d+)', 'https://github.com/kanripo/KR2m0002/blob/master/KR2m0002_{n:03d}.txt'),  # 1: Kanripo
@@ -2794,13 +2802,13 @@ CITATIONS: list[tuple[str, str]] = [
     ('Littara', 'https://it.wikipedia.org/wiki/Vincenzo_Littara'),  # 4: Italian Wikipedia
     ('Lycosthenes( 1557)?', 'https://archive.org/details/BIUSante_01429'),  # 1: Prodigiorum ac ostentorum chronicon, Basel 1557
     ('Malalas, Chronographia( \\d+)?', 'https://archive.org/details/ioannismalalaec00dindgoog'),  # 1: Dindorf 1831, CSHB
-    ('Matteo Palmieri, Liber de temporibus', 'https://en.wikipedia.org/wiki/Matteo_Palmieri'),  # 4: Wikipedia; Scaramella 1906 RIS ed. not found free
+    ('Matteo Palmieri, Liber de temporibus', 'https://archive.org/details/p1rerumitalicaru26card'),  # RIS, new edition 26.1
     ('Matthew Paris', 'https://archive.org/details/matthiparisien01pari'),  # 1: Luard, Chronica majora vol. 1 (Rolls Series 57)
     ('Maurolico', 'https://en.wikipedia.org/wiki/Francesco_Maurolico'),  # 4: Wikipedia
     ('Meteoritical Bulletin Database \\(Jalandhar\\)', 'https://www.lpi.usra.edu/meteor/metbull.php?code=12069'),  # 1: MetBull entry for Jalandhar
     ('MGH Poetae \\d+', 'https://www.dmgh.de/mgh_poetae_3/index.htm'),  # 1: MGH Poetae 3 (dMGH)
     ('Ming shi gao \\d+', 'https://zh.wikisource.org/wiki/%E6%98%8E%E5%8F%B2%E7%A8%BF'),  # 1: Wikisource
-    ('Mizaud', 'https://en.wikipedia.org/wiki/Antonio_Mizauld'),  # 4: Wikipedia
+    ('Mizaud', 'https://archive.org/details/bub_gb_Dxtkp31Rgs8C'),  # Cometographia, 1549
     ("Mu'tamad Khan, Iqbalnama-i Jahangiri", 'https://archive.org/details/india.history.resource.372'),  # 1: extracts in Elliot & Dowson vol. 6
     ('Nicephorus Gregoras, Byzantine History', 'https://archive.org/details/nicephorigregor00bekkgoog'),  # 1: Schopen 1829, CSHB vol. 1
     ('Nihon ryoiki', 'https://en.wikipedia.org/wiki/Nihon_Ry%C5%8Diki'),  # 4: Wikipedia
@@ -2821,7 +2829,7 @@ CITATIONS: list[tuple[str, str]] = [
     ('Romuald of Salerno, Chronicon', 'https://www.dmgh.de/mgh_ss_19/index.htm'),  # 1: MGH SS 19 (dMGH)
     ('SAA 8 \\d+ \\(Oracc\\)', 'http://oracc.org/saao/saa08'),  # 1: SAA 8 on Oracc
     ('Santucci', 'https://en.wikipedia.org/wiki/Antonio_Santucci'),  # 4: Wikipedia
-    ('(Shinzanshu|Taiseiki)', 'https://ui.adsabs.harvard.edu/abs/1958SCoA....2..131I'),  # 4: no edition identified; Imoto & Hasegawa 1958, which quotes it
+    ('Taiseiki', 'https://ui.adsabs.harvard.edu/abs/1958SCoA....2..131I'),  # 4: no edition identified; Imoto & Hasegawa 1958, which quotes it
     ('Sicard of Cremona, Chronicon', 'https://www.dmgh.de/mgh_ss_31/index.htm'),  # 1: MGH SS 31 (dMGH)
     ('Sigeberti auctarium Mortui Maris', 'https://www.dmgh.de/mgh_ss_6/index.htm'),  # 1: MGH SS 6 (dMGH)
     ('Simeon of Durham', 'https://archive.org/details/symeonismonachiopera2'),  # 1: Arnold 1885, vol. 2, Historia regum
@@ -3038,7 +3046,7 @@ CITATIONS: list[tuple[str, str]] = [
     ('Cosmae chronica, continuatio monachi Sazavensis', 'https://www.dmgh.de/mgh_ss_9/'),  # 1: MGH SS 9
     ('Cronica gestorum in partibus Lombardie', 'https://archive.org/details/cronicagestorum00bonagoog'),  # 1: RIS2 22.3, ed. Bonazzi (1904)
     ('Cyril of Jerusalem, Letter to Constantius \\d+', 'https://en.wikipedia.org/wiki/Cyril_of_Jerusalem'),  # 4: Wikipedia on Cyril (no free text of the letter found; ed. PG 33)
-    ('Dainihonshi 359', 'https://dl.ndl.go.jp/pid/925899'),  # 1: Dainihonshi treatises (NDL)
+    ('Dainihonshi 359', 'https://dl.ndl.go.jp/pid/770006/1/42'),  # 1: Dainihonshi treatises (NDL)
     ('Diarium Parmense', 'https://archive.org/details/RerumItalicarumScriptores22'),  # 1: Muratori, RIS 22 (1733)
     ('Dlugosz, Annales( \\d+)?', 'https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR011225'),  # 1: Dlugosz, Historiae Polonicae libri XII (Leipzig 1711)
     ('Dutt 1898, pp?\\. (?P<p>\\d+)(-\\d+)?', 'https://archive.org/details/kingsofkashmira03kalhuoft/page/{p}'),  # 1: Dutt, Kings of Kashmira vol. 3 (1898)
@@ -3071,6 +3079,7 @@ CITATIONS: list[tuple[str, str]] = [
     ('Jiangsu Pingwangzhi \\d+', 'https://search.worldcat.org/search?q=%E5%B9%B3%E6%9C%9B%E5%BF%97'),  # 3: WorldCat search for Pingwang zhi
     ('Jiaxing xianzhi( \\d+)?', 'https://search.worldcat.org/search?q=%E5%98%89%E8%88%88%E7%B8%A3%E5%BF%97'),  # 3: WorldCat search for Jiaxing xianzhi
     ('Jizhou zhi', 'https://search.worldcat.org/search?q=%E5%90%89%E5%B7%9E%E5%BF%97'),  # 3: WorldCat search for Jizhou zhi
+    ('Qizhou zhi', 'https://search.worldcat.org/search?q=%E8%98%84%E5%B7%9E%E5%BF%97'),  # WorldCat search for Qizhou zhi
     ('John Lydus, De ostentis \\d+', 'https://archive.org/details/ioannislaurentii00lydu'),  # 1: Wachsmuth, Lydus De ostentis (Teubner 1897)
     ('Jordanus, Chronicon', 'https://search.worldcat.org/search?q=Jordanus+Chronicon'),  # 3: WorldCat search; edition not identified
     ('Keating 1824', 'https://archive.org/details/narrativeofexped01keat'),  # 1: Keating, Narrative of an Expedition vol. 1 (1824)
@@ -3078,7 +3087,7 @@ CITATIONS: list[tuple[str, str]] = [
     ('Laurentian chronicle \\d+', 'https://archive.org/details/Complete_Collection_of_Russian_Chronicles_1926_Vol_1_Laurentian_Chronicle'),  # 1: PSRL vol. 1 (1926)
     ('Leovitius', 'https://archive.org/details/bim_early-english-books-1475-1640_de-coniunctionibus-magni_geowitz-cyp-von_1573'),  # 1: Leowitz, De coniunctionibus magnis (London 1573)
     ('Lone Dog, The Swan, Cloud Shield, Iron Shell and Ironhawk counts', 'https://www.gutenberg.org/ebooks/54643'),  # 1: Mallery 1886, Pictographs (Gutenberg)
-    ('Luojiao siyu', 'https://zh.wikisource.org/wiki/樂郊私語'),  # 1: Chinese Wikisource
+    ('L(?:uo|e)jiao siyu', 'https://zh.wikisource.org/wiki/樂郊私語'),  # 1: Chinese Wikisource
     ('Magdeburg Centuries', 'https://archive.org/details/bub_gb_lb4IceI1_gUC'),  # 1: Ecclesiastica historia (Basel 1574 vol.); centuria not checked
     ('Manilius 1\\.[\\d\\-]+', 'https://www.thelatinlibrary.com/manilius1.html'),  # 1: Latin Library, Astronomica 1
     ('Matthew of Edessa, Chronicle( [\\d.]+)?', 'https://archive.org/details/india.history.resource.87168'),  # 1: Dulaurier, Bibliothèque historique arménienne (1858), French tr.
@@ -3597,6 +3606,7 @@ CITATIONS += [
     (r"Yuhai (?P<n>\d+)", KANRIPO + "/KR3k0032/blob/master/KR3k0032_{n:03d}.txt"),
     (r"Zizhi tongjian (?P<n>\d+)", KANRIPO + "/KR2b0007/blob/master/KR2b0007_{n:03d}.txt"),
     (r"Shiliuguo chunqiu (?P<n>\d+)", KANRIPO + "/KR2i0005/blob/master/KR2i0005_{n:03d}.txt"),
+    (r"Tongzhi 192", KANRIPO + "/KR2d0006/blob/master/KR2d0006_218.txt"),
     (r"Tongzhi (?P<n>\d+)", KANRIPO + "/KR2d0006/blob/master/KR2d0006_{n:03d}.txt"),
     (r"Huayang guozhi (?P<n>\d+)", KANRIPO + "/KR2i0003/blob/master/KR2i0003_{n:03d}.txt"),
     (r"Hirayama 1911", "https://scixplorer.org/abs/1911Obs....34..193H/abstract"),
@@ -4281,6 +4291,9 @@ CITATIONS[:0] = [  # sources beyond the standard catalogs, 2026-12-24
     (r"Burnham 1892", "https://ui.adsabs.harvard.edu/abs/1892MNRAS..53...58B/abstract"),
     (r"Newall 1892", "https://ui.adsabs.harvard.edu/abs/1892MNRAS..52..509N/abstract"),
     (r"Schur 1895", "https://ui.adsabs.harvard.edu/abs/1895AN....138..109S/abstract"),
+    (r"Giblet, Historie de' re Lusignani", "https://archive.org/details/bub_gb_WPrrKB87b3sC"),
+    (r"Bizzarri, Persicarum rerum historia 11", "https://archive.org/details/hin-wel-all-00001894-001"),
+    (r"Kreutz 1881", "https://adsabs.harvard.edu/full/1881AN....100..305K"),
     (r"Astronomische Nachrichten 131 \(1892\), col\. 312", "https://ui.adsabs.harvard.edu/abs/1892AN....131S.311./abstract"),
     (r"MNRAS 55, 164 \(1895\)", "https://ui.adsabs.harvard.edu/abs/1895MNRAS..55..164./abstract"),
     (r"Barnard 1895b", "https://ui.adsabs.harvard.edu/abs/1895AN....137..233B/abstract"),
@@ -4623,6 +4636,8 @@ CITATIONS[:0] = [  # sources beyond the standard catalogs, 2026-12-24
     (r"Qianlong, Yuzhi shiji", "https://github.com/garychowcmu/daizhigev20"),
     (r"Odriozola, Documentos literarios 7", "https://archive.org/details/coleccindedocume07odri"),
     (r"Xu Zonggan, Siweixinzhai zalu", "https://github.com/garychowcmu/daizhigev20"),
+    (r"Jinzanshu", "https://dl.ndl.go.jp/pid/992627/1/69"),
+    (r"al-Suyuti, Tarikh al-khulafa", "https://shamela.ws/book/11997"),
 ]
 PATTERNS = [(re.compile(pat), tmpl) for pat, tmpl in CITATIONS]
 
@@ -4747,7 +4762,7 @@ def requests_html() -> str:
             if r["url"]:
                 title = f'<a href="{esc(r["url"])}">{title}</a>'
             where = f", {esc(r['where'])}" if r["where"] else ""
-            items.append(f"<li>{esc(r['author'])} {esc(r['year'])}, {title}{where}. "
+            items.append(f"<li>{', '.join(x for x in (esc(' '.join(filter(None, (r['author'], r['year'])))), title) if x)}{where}. "
                          f"<span>Needed: {esc(r['need'])}.</span></li>")
         out.append(f"    <details><summary>{label} ({len(items)})</summary><ul>\n" + "\n".join(items) + "\n</ul></details>")
     return "\n".join(out)

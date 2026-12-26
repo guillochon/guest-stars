@@ -1,4 +1,4 @@
-"""Bright planets on the dates of "new stars" reported in Dutch newspapers, 1650-1891.
+"""Bright planets on the dates of "new stars" reported in Dutch newspapers, 1652-1891.
 
 Prints, for each report, the magnitude, elongation, altitude and azimuth of every
 naked-eye planet above the horizon at the reported hour (local mean time).
@@ -12,7 +12,7 @@ PLANETS = {"Mercury": 2, "Venus": 3, "Mars": 4, "Jupiter": 5, "Saturn": 6}
 EPS = 23.47
 # label, Gregorian date, local hour, longitude, latitude
 REPORTS = [
-    ("Prague, afternoon star", (1650, 12, 14), 14, 14.4, 50.1),
+    ("Prague, afternoon star", (1652, 11, 14), 12, 14.4, 50.1),
     ("London, star at midday (new style)", (1654, 3, 4), 13, -0.1, 51.5),
     ("London, star at midday (old style)", (1654, 3, 14), 13, -0.1, 51.5),
     ("Rome, new star in the east", (1660, 3, 1), 20, 12.5, 41.9),

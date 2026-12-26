@@ -7,6 +7,17 @@
   "move": {}
  },
  {
+  "year": 418,
+  "when": "Sep 15",
+  "title": "Broom star west of Taiwei",
+  "summary": "This comet was seen in China from the middle of September 418. Its tail was more than 10 zhang long and swept the Northern Dipper. Writers in the Roman world also report a comet in that year.",
+  "move": {
+   "A Hebrew list": "meso",
+   "By our calculation the first": "meso",
+   "The pillar may": "meso"
+  }
+ },
+ {
   "year": 676,
   "when": "Sep 4",
   "title": "Broom star at Dongjing for 58 days",
@@ -20,6 +31,18 @@
   "summary": "Halley's comet was seen from China to Syria and Constantinople in the spring of 760, first before dawn and then after sunset.",
   "move": {
    "Hayakawa et al. (2021) read": "meso"
+  }
+ },
+ {
+  "year": 764,
+  "when": "Mar",
+  "title": "Stars falling as at the end of the world",
+  "summary": "A great many stars were reported falling in March 764 by Byzantine and Italian chronicles. Arabic histories report a like night in 762 or 763.",
+  "move": {
+   "Arabic chronicles report": "meso",
+   "A Greek short chronicle": "rome",
+   "An Italian chronicle": "rome",
+   "A Byzantine short": "rome"
   }
  },
  {
@@ -280,6 +303,13 @@
   }
  },
  {
+  "year": 1437,
+  "when": "Mar 11",
+  "title": "Guest star in Wei",
+  "summary": "Korean astronomers saw a guest star in the Tail of Scorpius for 14 days in March 1437. It was probably a nova, but its remains have not been found.",
+  "move": {}
+ },
+ {
   "year": 1454,
   "when": "summer",
   "title": "Comet in the west",
@@ -346,6 +376,12 @@
   }
  },
  {
+  "year": 1532,
+  "when": "Sep 2",
+  "title": "Broom star at Dongjing",
+  "summary": "A comet with a long tail was seen in the autumn of 1532 from China, Korea, Japan, Vietnam, Russia and Armenia. A Korean scholar still saw it on 29 December."
+ },
+ {
   "year": 1533,
   "when": "Jul 1",
   "title": "Broom star at Wuche",
@@ -409,6 +445,30 @@
   }
  },
  {
+  "year": 1582,
+  "when": "Mar 8",
+  "title": "Red vapor filling the northern sky",
+  "summary": "On the night of 8 March 1582 a great red aurora was seen in Japan, in Korea and across Europe."
+ },
+ {
+  "year": 1592,
+  "when": "Nov 23",
+  "title": "Guest star in Tiancang",
+  "summary": "Korean observers reported this star in Cetus from November 1592 until 1594. The royal observatory then told the king that it was an ordinary star, reported by mistake.",
+  "move": {
+   "A private diary": "korea"
+  }
+ },
+ {
+  "year": 1592,
+  "when": "Dec 4",
+  "title": "Guest star west of Wangliang",
+  "summary": "Korean observers reported this star in Cassiopeia, always in the same place, from December 1592 to March 1593. It may have been a nova or a faint ordinary star.",
+  "move": {
+   "They also suspect": "study"
+  }
+ },
+ {
   "year": 1593,
   "when": "Jul 30",
   "title": "Broom star at Dongjing",
@@ -427,6 +487,13 @@
    "By our calculation from its orbit": "meso",
    "He also reports": "meso"
   }
+ },
+ {
+  "year": 1600,
+  "when": "Aug 18",
+  "title": "P Cygni, Blaeu's new star",
+  "summary": "A new star of the third magnitude was found in Cygnus in August 1600. It faded slowly, was lost to the naked eye in the 1620s, and came back in 1655.",
+  "move": {}
  },
  {
   "year": 1604,
@@ -467,6 +534,21 @@
   }
  },
  {
+  "year": 1607,
+  "when": "Sep 21",
+  "title": "Halley's comet",
+  "summary": "Halley's comet was seen from September to November 1607 in China, Korea, Japan, Europe and Mexico.",
+  "move": {
+   "A chronicle of the Tsugaru": "japan",
+   "We know of no comet": "japan",
+   "The first two fit": "rome",
+   "The third appeared about": "rome",
+   "By our calculation it was probably Venus": "rome",
+   "The town chronicle of Iglau": "rome",
+   "A second Tsugaru book": "japan"
+  }
+ },
+ {
   "year": 1618,
   "when": "Nov 10",
   "title": "White vapor in the east",
@@ -498,6 +580,53 @@
   }
  },
  {
+  "year": 1652,
+  "when": "Dec 14",
+  "title": "Comet in Orion",
+  "summary": "This comet was seen from the middle of December 1652 into January 1653. It passed through Orion and on toward the Pleiades, and it was followed from Mexico and Brazil to Korea and the Cape of Good Hope.",
+  "move": {
+   "It was seen in Europe and China": "summary"
+  }
+ },
+ {
+  "year": 1655,
+  "when": "",
+  "title": "P Cygni's second outburst",
+  "summary": "The new star of 1600 in Cygnus came back in 1655, reached the third magnitude, and faded from sight again by about 1662.",
+  "move": {}
+ },
+ {
+  "year": 1663,
+  "when": "Oct 31",
+  "title": "A possible sungrazing comet seen for 89 days",
+  "summary": "A Chinese record reports a comet that was followed for 89 days from 31 October 1663. It may have passed very close to the Sun, or it may be the great comet of 1664 under a wrong year.",
+  "move": {
+   "Both begin on the first": "study",
+   "That history gives": "japan"
+  }
+ },
+ {
+  "year": 1664,
+  "when": "Nov 17",
+  "title": "Great comet of 1664",
+  "summary": "A bright comet was seen from November 1664 across Europe, East Asia, the Near East, India and the Americas.",
+  "move": {
+   "The Jesuits at Quebec": "americas",
+   "Seen across Europe": "summary",
+   "The court chronicle of Manipur": "meso",
+   "Late in 1665 Hayashi": "japan"
+  }
+ },
+ {
+  "year": 1668,
+  "when": "Mar 5",
+  "title": "Comet of 1668",
+  "summary": "In March 1668 a long tail stood in the western sky after sunset, and most people who saw it could find no head. It was reported from Europe, East Asia, Arabia, West Africa and the Americas.",
+  "move": {
+   "It was seen in Europe": "summary"
+  }
+ },
+ {
   "year": 1671,
   "when": "",
   "title": "Cassini's new stars in Cassiopeia",
@@ -522,6 +651,17 @@
   }
  },
  {
+  "year": 1689,
+  "when": "Dec",
+  "title": "Comet of 1689",
+  "summary": "This comet was seen before dawn in December 1689, low in the southern sky. Most reports are from Asia and Africa.",
+  "move": {
+   "It was seen in Europe and Japan": "summary",
+   "Dutch church visitors": "china",
+   "By our calculation the comet's head": "china"
+  }
+ },
+ {
   "year": 1690,
   "when": "Sep 28-Oct 4",
   "title": "New star in the neck of the Archer, 1690",
@@ -534,69 +674,21 @@
   }
  },
  {
-  "year": 1833,
-  "when": "Nov 13",
-  "title": "The great Leonid storm of 1833",
-  "summary": "A storm of Leonid meteors came before dawn on 13 November 1833. Many peoples of the Plains named the winter for it.",
+  "year": 1695,
+  "when": "Nov",
+  "title": "Comet of 1695",
+  "summary": "In late October and November 1695 a comet with a long tail was seen before dawn. It was reported from Europe, Asia, Africa and the Americas.",
   "move": {
-   "Over North America": "summary",
-   "Denison Olmsted": "study"
+   "It was seen in Europe": "summary"
   }
  },
  {
-  "year": 1843,
+  "year": 1702,
   "when": "Feb",
-  "title": "Great March comet of 1843",
-  "summary": "This great comet of February and March 1843 was bright enough for its tail to be seen in daylight.",
+  "title": "Comet 1702a",
+  "summary": "In late February and early March 1702 the long tail of a comet was seen from Europe, India, East Asia and the Americas.",
   "move": {
-   "It was brightest near magnitude 0": "summary",
-   "It was also recorded in Japan": "summary",
-   "Its tail could": "summary",
-   "At Rio de Janeiro many": "americas",
-   "In central Arabia": "meso"
-  }
- },
- {
-  "year": 1843,
-  "when": "Mar",
-  "title": "Great eruption of Eta Carinae",
-  "summary": "The star Eta Carinae flared in March 1843 until only Sirius was brighter, and faded from view by the late 1860s. It was noted by the Boorong people of Australia and at Calcutta.",
-  "move": {
-   "Eta Carinae, in": "summary",
-   "It had erupted": "study",
-   "From the motions": "study",
-   "Teames proposed": "study",
-   "That date came": "study",
-   "Eta Carinae, in the southern sky,": "summary",
-   "At Calcutta in": "meso"
-  }
- },
- {
-  "year": 1866,
-  "when": "May 12",
-  "title": "T Coronae Borealis, the Blaze Star",
-  "summary": "This star flares up about every 80 years. In May 1866 it reached the second magnitude and was seen from Ireland, Maryland and Canada.",
-  "move": {
-   "It is a recurrent nova, and": "summary",
-   "John Herschel believed": "rome",
-   "Schaefer found Herschel's own copy of": "rome",
-   "Monck passes": "meso",
-   "Shylaja (2026)": "study",
-   "These are hard to prove: many": "study",
-   "William Barker": "americas",
-   "In Chicago T": "americas"
-  }
- },
- {
-  "year": 1664,
-  "when": "Nov 17",
-  "title": "Great comet of 1664",
-  "summary": "A bright comet was seen from November 1664 across Europe, East Asia, the Near East, India and the Americas.",
-  "move": {
-   "The Jesuits at Quebec": "americas",
-   "Seen across Europe": "summary",
-   "The court chronicle of Manipur": "meso",
-   "Late in 1665 Hayashi": "japan"
+   "It was also recorded in Korea": "summary"
   }
  },
  {
@@ -640,97 +732,6 @@
   }
  },
  {
-  "year": 1652,
-  "when": "Dec 14",
-  "title": "Comet in Orion",
-  "summary": "This comet was seen from the middle of December 1652 into January 1653. It passed through Orion and on toward the Pleiades, and it was followed from Mexico and Brazil to Korea and the Cape of Good Hope.",
-  "move": {
-   "It was seen in Europe and China": "summary"
-  }
- },
- {
-  "year": 1689,
-  "when": "Dec",
-  "title": "Comet of 1689",
-  "summary": "This comet was seen before dawn in December 1689, low in the southern sky. Most reports are from Asia and Africa.",
-  "move": {
-   "It was seen in Europe and Japan": "summary",
-   "Dutch church visitors": "china",
-   "By our calculation the comet's head": "china"
-  }
- },
- {
-  "year": 418,
-  "when": "Sep 15",
-  "title": "Broom star west of Taiwei",
-  "summary": "This comet was seen in China from the middle of September 418. Its tail was more than 10 zhang long and swept the Northern Dipper. Writers in the Roman world also report a comet in that year.",
-  "move": {
-   "A Hebrew list": "meso",
-   "By our calculation the first": "meso",
-   "The pillar may": "meso"
-  }
- },
- {
-  "year": 1437,
-  "when": "Mar 11",
-  "title": "Guest star in Wei",
-  "summary": "Korean astronomers saw a guest star in the Tail of Scorpius for 14 days in March 1437. It was probably a nova, but its remains have not been found.",
-  "move": {}
- },
- {
-  "year": 1607,
-  "when": "Sep 21",
-  "title": "Halley's comet",
-  "summary": "Halley's comet was seen from September to November 1607 in China, Korea, Japan, Europe and Mexico.",
-  "move": {
-   "A chronicle of the Tsugaru": "japan",
-   "We know of no comet": "japan",
-   "The first two fit": "rome",
-   "The third appeared about": "rome",
-   "By our calculation it was probably Venus": "rome",
-   "The town chronicle of Iglau": "rome",
-   "A second Tsugaru book": "japan"
-  }
- },
- {
-  "year": 1885,
-  "when": "Aug 20",
-  "title": "S Andromedae, supernova in M31",
-  "summary": "In August 1885 a new star appeared near the core of the Andromeda nebula. Many people saw it before it was announced, and several of them blamed the Moon or their telescopes.",
-  "move": {
-   "Others had seen it before": "rome",
-   "A photograph that Andrew": "rome",
-   "From more than 500 estimates": "study"
-  }
- },
- {
-  "year": 1668,
-  "when": "Mar 5",
-  "title": "Comet of 1668",
-  "summary": "In March 1668 a long tail stood in the western sky after sunset, and most people who saw it could find no head. It was reported from Europe, East Asia, Arabia, West Africa and the Americas.",
-  "move": {
-   "It was seen in Europe": "summary"
-  }
- },
- {
-  "year": 1695,
-  "when": "Nov",
-  "title": "Comet of 1695",
-  "summary": "In late October and November 1695 a comet with a long tail was seen before dawn. It was reported from Europe, Asia, Africa and the Americas.",
-  "move": {
-   "It was seen in Europe": "summary"
-  }
- },
- {
-  "year": 1702,
-  "when": "Feb",
-  "title": "Comet 1702a",
-  "summary": "In late February and early March 1702 the long tail of a comet was seen from Europe, India, East Asia and the Americas.",
-  "move": {
-   "It was also recorded in Korea": "summary"
-  }
- },
- {
   "year": 1831,
   "when": "Aug 3-29",
   "title": "Blue, green and violet Suns around the world",
@@ -742,90 +743,41 @@
   }
  },
  {
-  "year": 1861,
-  "when": "Jul",
-  "title": "Great comet of 1861 (Tebbutt)",
-  "summary": "In the summer of 1861 a bright comet with a very long tail stood in the northern sky. It was seen from Europe, East Asia, Siam and Australia.",
+  "year": 1833,
+  "when": "Nov 13",
+  "title": "The great Leonid storm of 1833",
+  "summary": "A storm of Leonid meteors came before dawn on 13 November 1833. Many peoples of the Plains named the winter for it.",
   "move": {
-   "On 5 July it was": "china"
+   "Over North America": "summary",
+   "Denison Olmsted": "study"
   }
  },
  {
-  "year": 1895,
-  "when": "Jul 8",
-  "title": "Z Centauri, SN 1895B in the galaxy NGC 5253",
-  "summary": "A star of the seventh magnitude appeared beside a small galaxy in Centaurus in July 1895. Nobody noticed it until December, when it was found on photographs from Peru.",
+  "year": 1843,
+  "when": "Feb",
+  "title": "Great March comet of 1843",
+  "summary": "This great comet of February and March 1843 was bright enough for its tail to be seen in daylight.",
   "move": {
-   "Its spectrum was unlike": "study",
-   "At Lick": "americas",
-   "W. J. Hussey followed": "americas",
-   "Campbell thought": "americas",
-   "In 1923 Arville": "study",
-   "J. M. Thome": "study"
+   "It was brightest near magnitude 0": "summary",
+   "It was also recorded in Japan": "summary",
+   "Its tail could": "summary",
+   "At Rio de Janeiro many": "americas",
+   "In central Arabia": "meso"
   }
  },
  {
-  "year": 1882,
-  "when": "Sep",
-  "title": "Great September comet of 1882",
-  "summary": "A very bright comet with a long tail stood in the morning sky from September 1882 and was seen until the first weeks of 1883. It was seen in Europe, Ethiopia and East Asia.",
+  "year": 1843,
+  "when": "Mar",
+  "title": "Great eruption of Eta Carinae",
+  "summary": "The star Eta Carinae flared in March 1843 until only Sirius was brighter, and faded from view by the late 1860s. It was noted by the Boorong people of Australia and at Calcutta.",
   "move": {
-   "It was red below": "china",
-   "After more than a month": "china",
-   "It moved as far": "china",
-   "By our calculation it stood 8": "china"
-  }
- },
- {
-  "year": 1532,
-  "when": "Sep 2",
-  "title": "Broom star at Dongjing",
-  "summary": "A comet with a long tail was seen in the autumn of 1532 from China, Korea, Japan, Vietnam, Russia and Armenia. A Korean scholar still saw it on 29 December."
- },
- {
-  "year": 1582,
-  "when": "Mar 8",
-  "title": "Red vapor filling the northern sky",
-  "summary": "On the night of 8 March 1582 a great red aurora was seen in Japan, in Korea and across Europe."
- },
- {
-  "year": 1592,
-  "when": "Nov 23",
-  "title": "Guest star in Tiancang",
-  "summary": "Korean observers reported this star in Cetus from November 1592 until 1594. The royal observatory then told the king that it was an ordinary star, reported by mistake.",
-  "move": {
-   "A private diary": "korea"
-  }
- },
- {
-  "year": 1592,
-  "when": "Dec 4",
-  "title": "Guest star west of Wangliang",
-  "summary": "Korean observers reported this star in Cassiopeia, always in the same place, from December 1592 to March 1593. It may have been a nova or a faint ordinary star.",
-  "move": {
-   "They also suspect": "study"
-  }
- },
- {
-  "year": 1876,
-  "when": "Nov 24",
-  "title": "Nova Cygni 1876",
-  "summary": "A new star of the third magnitude appeared in Cygnus in November 1876. It faded within weeks, and was still followed with large telescopes ten years later.",
-  "move": {
-   "By our calculation, from the modern": "rome"
-  }
- },
- {
-  "year": 1892,
-  "when": "Feb 1",
-  "title": "Nova Aurigae 1892",
-  "summary": "A new star in Auriga, visible to the naked eye, was reported from Edinburgh in February 1892. It faded in March, almost vanished in April and was bright again in telescopes in August.",
-  "move": {
-   "In August the astronomers of Lick": "americas",
-   "In April S. W. Burnham": "americas",
-   "By our calculation, from the modern": "americas",
-   "In February 1892 it wavered": "rome",
-   "Even on 2 February": "rome"
+   "Eta Carinae, in": "summary",
+   "It had erupted": "study",
+   "From the motions": "study",
+   "Teames proposed": "study",
+   "That date came": "study",
+   "Eta Carinae, in the southern sky,": "summary",
+   "At Calcutta in": "meso"
   }
  },
  {
@@ -836,30 +788,6 @@
   "move": {
    "Francis Abbott at Hobart": "oceania",
    "By Frew's values": "study"
-  }
- },
- {
-  "year": 1600,
-  "when": "Aug 18",
-  "title": "P Cygni, Blaeu's new star",
-  "summary": "A new star of the third magnitude was found in Cygnus in August 1600. It faded slowly, was lost to the naked eye in the 1620s, and came back in 1655.",
-  "move": {}
- },
- {
-  "year": 1655,
-  "when": "",
-  "title": "P Cygni's second outburst",
-  "summary": "The new star of 1600 in Cygnus came back in 1655, reached the third magnitude, and faded from sight again by about 1662.",
-  "move": {}
- },
- {
-  "year": 1663,
-  "when": "Oct 31",
-  "title": "A possible sungrazing comet seen for 89 days",
-  "summary": "A Chinese record reports a comet that was followed for 89 days from 31 October 1663. It may have passed very close to the Sun, or it may be the great comet of 1664 under a wrong year.",
-  "move": {
-   "Both begin on the first": "study",
-   "That history gives": "japan"
   }
  },
  {
@@ -881,5 +809,89 @@
   "title": "Two giant stars flare in the Triangulum Galaxy",
   "summary": "On 23 December 1851 an observer at Birr Castle in Ireland measured two stars in a nearby galaxy that were flaring up at the time. They are the first stars of their kind known to have been seen beyond the Milky Way.",
   "move": {}
+ },
+ {
+  "year": 1861,
+  "when": "Jul",
+  "title": "Great comet of 1861 (Tebbutt)",
+  "summary": "In the summer of 1861 a bright comet with a very long tail stood in the northern sky. It was seen from Europe, East Asia, Siam and Australia.",
+  "move": {
+   "On 5 July it was": "china"
+  }
+ },
+ {
+  "year": 1866,
+  "when": "May 12",
+  "title": "T Coronae Borealis, the Blaze Star",
+  "summary": "This star flares up about every 80 years. In May 1866 it reached the second magnitude and was seen from Ireland, Maryland and Canada.",
+  "move": {
+   "It is a recurrent nova, and": "summary",
+   "John Herschel believed": "rome",
+   "Schaefer found Herschel's own copy of": "rome",
+   "Monck passes": "meso",
+   "Shylaja (2026)": "study",
+   "These are hard to prove: many": "study",
+   "William Barker": "americas",
+   "In Chicago T": "americas"
+  }
+ },
+ {
+  "year": 1876,
+  "when": "Nov 24",
+  "title": "Nova Cygni 1876",
+  "summary": "A new star of the third magnitude appeared in Cygnus in November 1876. It faded within weeks, and was still followed with large telescopes ten years later.",
+  "move": {
+   "By our calculation, from the modern": "rome"
+  }
+ },
+ {
+  "year": 1882,
+  "when": "Sep",
+  "title": "Great September comet of 1882",
+  "summary": "A very bright comet with a long tail stood in the morning sky from September 1882 and was seen until the first weeks of 1883. It was seen in Europe, Ethiopia and East Asia.",
+  "move": {
+   "It was red below": "china",
+   "After more than a month": "china",
+   "It moved as far": "china",
+   "By our calculation it stood 8": "china"
+  }
+ },
+ {
+  "year": 1885,
+  "when": "Aug 20",
+  "title": "S Andromedae, supernova in M31",
+  "summary": "In August 1885 a new star appeared near the core of the Andromeda nebula. Many people saw it before it was announced, and several of them blamed the Moon or their telescopes.",
+  "move": {
+   "Others had seen it before": "rome",
+   "A photograph that Andrew": "rome",
+   "From more than 500 estimates": "study"
+  }
+ },
+ {
+  "year": 1892,
+  "when": "Feb 1",
+  "title": "Nova Aurigae 1892",
+  "summary": "A new star in Auriga, visible to the naked eye, was reported from Edinburgh in February 1892. It faded in March, almost vanished in April and was bright again in telescopes in August.",
+  "move": {
+   "In August the astronomers of Lick": "americas",
+   "In April S. W. Burnham": "americas",
+   "By our calculation, from the modern": "americas",
+   "In February 1892 it wavered": "rome",
+   "Even on 2 February": "rome"
+  }
+ },
+ {
+  "year": 1895,
+  "when": "Jul 8",
+  "title": "Z Centauri, SN 1895B in the galaxy NGC 5253",
+  "summary": "A star of the seventh magnitude appeared beside a small galaxy in Centaurus in July 1895. Nobody noticed it until December, when it was found on photographs from Peru.",
+  "move": {
+   "Its spectrum was unlike": "study",
+   "At Lick": "americas",
+   "W. J. Hussey followed": "americas",
+   "Campbell thought": "americas",
+   "In 1923 Arville": "study",
+   "J. M. Thome": "study"
+  }
  }
 ]

@@ -51,11 +51,17 @@ If a site shows a login that you do not have, skip the item. A finished item com
   https://www.lpi.usra.edu/meteor/metbull.php
 - **Failler 1980**, "Chronologie et composition dans l'Histoire de Georges Pachymère", *Revue des études byzantines* 38, free on Persée, and
   the later parts on Books VII-XIII: for the star of 1283 and the comet of 1301. The part of 1981 stops in 1282.
+- **MGH Scriptores 13**, pp. 82-85: the annals of Saint-Nicaise (the fire like a dragon of 6 September 1202) and of Saint-Denis at Reims (the shower of April 1096). https://www.dmgh.de/mgh_ss_13/ is open to a reader, but bars our crawler.
+- **Eco del Comercio**, Santa Cruz de Tenerife, end of May 1854: the glow over Adeje of 26 May. The archive Jable (https://jable.ulpgc.es) refuses scripts. We have only the English translation of Vázquez & Vaquero 2010.
 
 ## No open copy found
 
 - **Noël 1710**, *Observationes mathematicae et physicae in India et China factae* (Prague): comets, the zodiacal light and perhaps new stars seen
   by a Jesuit in Asia.
+- Originals of meteor entries that still lack an excerpt: **Ahmad Shalabi**, *Awdah al-isharat* (Cairo, July 1734); **Ibn 'Isa** or **Ibn Bishr** on Najd (13 November 1832);
+  **al-Ghazi**, *Ifadat al-anam* (Mecca, 25 May 1869); **al-Wasi'i**, *Tarikh al-Yaman* (Khawlan, February 1892); **Hayabiki nenreki taisei** (885);
+  **Horyaku genraishu**, in *Kinsei fuzoku kenbunshu* 3 (20 December 1795); **Ming zhaodai dianze** (1506);
+  **Howard 1976** on the John K. Bear winter count (1741).
 
 ## Paywalled articles (institutional login)
 
@@ -161,7 +167,6 @@ Sources for regions with few or no records, from a search on 2026-12-21.
 - **Brethauer 1974** on Johannes Krabbe: whether the measurements of 1604 have been used.
 - **Zinner 1926**, the list of new stars that took up Richer's star of 1673 (finding 191).
 - **Lodovico delle Colombe 1606**, *Discorso* on the star of 1604: open at https://archive.org/details/bub_gb_J2NvkYpRHbAC, not read; it may hold a report from Florence.
-- **Xi Wei shu** (Xie Qikun, 18th century), chapter 5: whether its guest star of 541 is the record of 537 (finding 194).
 - **Warner & Warner 1984**, *Maclear & Herschel: Letters & Diaries at the Cape of Good Hope*: Maclear's letter of 28 January 1838 on Eta Carinae.
 - **Beijing Astronomical Observatory 1988**, *Zhongguo gudai tianxiang jilu zongji* (Nanjing): the sections on sunspots and on uncertain records, for the words of
   Strom's stars beside the Sun (finding 244), and the comets of 1539, 1564, 1625, 1644 and 1665.

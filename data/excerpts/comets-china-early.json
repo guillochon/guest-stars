@@ -463,6 +463,35 @@
   "cite": "Shiji 15"
  },
  {
+  "year": -433,
+  "when": "",
+  "title": "Broom star observed",
+  "rank": 1,
+  "image": "-433-china-tongkao",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.041,
+    0.017,
+    0.45,
+    0.342
+   ]
+  ],
+  "at": "China",
+  "who": "Ma Duanlin",
+  "work": "Wenxian tongkao, chapter 286",
+  "short": "Wenxian tongkao, about 1307",
+  "how": "This encyclopedia was put together about 1,700 years later from older books. No older source of this entry is known.",
+  "lang": "zh",
+  "text": "==考王八年，彗星見==。",
+  "en": "==In the 8th year of King Kao [of Zhou, 433 BCE] a broom star was seen==.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06046301.cn/page/n52",
+  "gap": 1740,
+  "cite": "Wenxian tongkao 286"
+ },
+ {
   "year": -361,
   "when": "",
   "title": "Broom star in the west",
@@ -744,6 +773,35 @@
   "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
   "url": "https://archive.org/details/06060553.cn/page/n49",
   "gap": 929
+ },
+ {
+  "year": -204,
+  "when": "autumn",
+  "title": "Fuzzy star at Dajiao for over ten days",
+  "rank": 1,
+  "image": "-204-china-hanshu",
+  "w": 288,
+  "h": 900,
+  "box": [
+   [
+    0.754,
+    0.154,
+    0.233,
+    0.743
+   ]
+  ],
+  "at": "China",
+  "who": "Ban Gu",
+  "work": "Treatise on the five phases, in the Hanshu, chapter 27",
+  "short": "Hanshu, about 90",
+  "how": "Written about 290 years later from the records of the Han court.",
+  "lang": "zh",
+  "text": "==高帝三年七月，有星孛于大角，旬餘乃入==。劉向以為是時項羽為楚王，伯諸侯，而漢已定三秦，與羽相距滎陽，天下歸心於漢，楚將滅，故彗除王位也。一曰，項羽阬秦卒，燒宮室，弒義帝，亂王位，故彗加之也。",
+  "en": "==In the 3rd year of Emperor Gao, 7th month [August-September 204 BCE], there was a bushy star at Dajiao [Arcturus]. It set only after more than ten days==. Liu Xiang held that at this time Xiang Yu was king of Chu and lord over the other princes, while Han had already won the three parts of Qin and faced Yu at Xingyang. The hearts of the world turned to Han, and Chu was about to perish; so the broom swept away the seat of the king. Another view: Xiang Yu had buried the soldiers of Qin, burned the palaces, killed the Righteous Emperor and brought disorder to the throne; so the broom was laid on him.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079782.cn/page/n133",
+  "gap": 293,
+  "note": "Dajiao stood for the seat of the king."
  },
  {
   "year": -172,
@@ -1504,6 +1562,41 @@
   "cite": "Hanshu 8"
  },
  {
+  "year": -49,
+  "when": "Apr-May",
+  "title": "Guest star at Wangliang",
+  "rank": 2,
+  "image": "-49-china-hanshu",
+  "w": 148,
+  "h": 900,
+  "box": [
+   [
+    0.523,
+    0.017,
+    0.449,
+    0.972
+   ],
+   [
+    0.028,
+    0.017,
+    0.458,
+    0.324
+   ]
+  ],
+  "at": "China",
+  "who": "Ban Gu and Ma Xu",
+  "work": "Treatise on astronomy, in the Hanshu, chapter 26",
+  "short": "Hanshu, about 110",
+  "how": "Written about 160 years later from the records of the Han court.",
+  "lang": "zh",
+  "text": "==黃龍元年三月，客星居王梁東北，可九尺，長丈餘，西指，出閣道間，至紫宮==。其十二月，宮車晏駕。",
+  "en": "==In the 1st year of Huanglong, 3rd month [April-May 49 BCE], a guest star stood northeast of Wangliang [in Cassiopeia], perhaps 9 chi from it. It was more than 1 zhang long and pointed west. It came out in Gedao [in Cassiopeia] and reached the Purple Palace [the region around the pole]==. In the 12th month of that year the carriage of the palace started late.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06060803.cn/page/n85",
+  "gap": 159,
+  "note": "The last words are a polite way to say that the emperor died."
+ },
+ {
   "year": -44,
   "when": "summer",
   "title": "Caesar's comet",
@@ -1654,6 +1747,41 @@
   "url": "https://archive.org/details/06060803.cn/page/n94",
   "gap": 114,
   "cite": "Hanshu 26"
+ },
+ {
+  "year": -4,
+  "when": "Apr-May",
+  "title": "Bushy star at Hegu",
+  "rank": 2,
+  "image": "-4-china-hanshu",
+  "w": 214,
+  "h": 900,
+  "box": [
+   [
+    0.351,
+    0.943,
+    0.302,
+    0.046
+   ],
+   [
+    0.019,
+    0.017,
+    0.305,
+    0.231
+   ]
+  ],
+  "at": "China",
+  "who": "Ban Gu",
+  "work": "Annals of Emperor Ai, in the Hanshu, chapter 11",
+  "short": "Hanshu, about 90",
+  "how": "Written about 90 years later from the records of the Han court.",
+  "lang": "zh",
+  "text": "……三月己酉，丞相當薨。==有星孛于河鼓==。夏六月，立魯頃王子郚鄉侯閔為王。",
+  "en": "[In the 3rd year of Jianping,] in the 3rd month, day jiyou [24 April 4 BCE], the chancellor Dang died. ==There was a bushy star at Hegu== [Altair and its neighbors, in Aquila]. In summer, the 6th month, Min, marquis of Wuxiang and son of King Qing of Lu, was made king.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06058714.cn/page/n17",
+  "gap": 94,
+  "note": "The small characters are later commentary."
  },
  {
   "year": 13,
@@ -2010,6 +2138,41 @@
   "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
   "url": "https://archive.org/details/06079829.cn/page/n94",
   "gap": 234
+ },
+ {
+  "year": 66,
+  "when": "Jan 31",
+  "title": "Guest star in the east",
+  "rank": 1,
+  "image": "66-china-houhanshu",
+  "w": 220,
+  "h": 900,
+  "box": [
+   [
+    0.185,
+    0.433,
+    0.143,
+    0.183
+   ],
+   [
+    0.022,
+    0.298,
+    0.14,
+    0.322
+   ]
+  ],
+  "at": "China",
+  "who": "Liu Zhao, who quotes the Gujin zhu",
+  "work": "Note to the treatise on astronomy, in the Hou Hanshu, chapter 21",
+  "short": "Gujin zhu, 2nd century, in a note of about 510",
+  "how": "The note was written about 450 years later. It quotes the Gujin zhu, a lost work of the 2nd century by Fu Wuji, an official of the Han court.",
+  "lang": "zh",
+  "text": "《古今注》曰：==十二月戊子，客星出東方==。",
+  "en": "The Gujin zhu says: ==In the 12th month, day wuzi [31 January 66], a guest star came out in the east==.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079829.cn/page/n93",
+  "gap": 444,
+  "note": "The passage is the note in small characters. The large ones report the long star of the year before."
  },
  {
   "year": 71,
@@ -5004,6 +5167,36 @@
   "gap": 229
  },
  {
+  "year": 420,
+  "when": "May",
+  "title": "Long star across the sky",
+  "rank": 1,
+  "image": "420-china-songshu",
+  "w": 144,
+  "h": 900,
+  "box": [
+   [
+    0.512,
+    0.434,
+    0.459,
+    0.324
+   ]
+  ],
+  "at": "China",
+  "who": "Shen Yue",
+  "work": "Biography of Fu Liang, in the Songshu, chapter 43",
+  "short": "Songshu, about 488",
+  "how": "Written about 70 years later from the records of the Song court.",
+  "lang": "zh",
+  "text": "於是即便奉辭。亮即出，==已夜，見長星竟天==。亮拊髀曰：我常不信天文，今始驗矣。至都，即徵高祖入輔。",
+  "en": "So he took his leave. When Liang came out, ==it was already night, and he saw a long star that stretched across the whole sky==. Liang slapped his thigh and said: “I never used to believe in the signs of the sky. Now for the first time they have come true!” When he reached the capital, Gaozu was at once summoned to help govern.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://archive.org/details/06058848.cn/page/n23",
+  "gap": 68,
+  "note": "Fu Liang had just understood that his master Liu Yu (Gaozu) wanted to be emperor. The text gives no date. A later chronicle, the Tongjian gangmu, puts the long star in the 4th month (April-May 420), and Liu Yu took the throne in July.",
+  "cite": "Songshu 43"
+ },
+ {
   "year": 422,
   "when": "Dec 18",
   "title": "Bushy star in Yingshi and Dongbi",
@@ -5553,6 +5746,41 @@
   "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
   "url": "https://archive.org/details/06054566.cn/page/n114",
   "gap": 63
+ },
+ {
+  "year": 483,
+  "when": "Nov-Dec",
+  "title": "Guest star like a bushy star at Shen",
+  "rank": 1,
+  "image": "483-china-weishu",
+  "w": 148,
+  "h": 900,
+  "box": [
+   [
+    0.517,
+    0.48,
+    0.458,
+    0.511
+   ],
+   [
+    0.025,
+    0.015,
+    0.458,
+    0.279
+   ]
+  ],
+  "at": "China",
+  "who": "Wei Shou",
+  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
+  "short": "Weishu, 554",
+  "how": "Written about 70 years later from the records of the Northern Wei court.",
+  "lang": "zh",
+  "text": "……==先是，七年十月，有客星大如斗，在參東，似孛==。占曰：大臣有執主之命者，且歲旱，糴貴。",
+  "en": "Before this, ==in the 7th year [of Taihe], 10th month [November-December 483], there was a guest star as large as a dou. It was east of Shen [in Orion] and looked like a bushy star==. The omen said: a great minister holds the orders of the ruler in his own hand; the year will be dry and grain dear.",
+  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
+  "url": "https://archive.org/details/06079233.cn/page/n75",
+  "gap": 71,
+  "note": "A dou was a measuring vessel of about two liters."
  },
  {
   "year": 498,
@@ -6441,231 +6669,30 @@
   "gap": 42
  },
  {
-  "year": -433,
-  "when": "",
-  "title": "Broom star observed",
+  "year": 837,
+  "when": "Sep 9",
+  "title": "Broom star between Xu and Wei",
   "rank": 1,
-  "image": "-433-china-tongkao",
-  "w": 153,
-  "h": 900,
-  "box": [
-   [
-    0.041,
-    0.017,
-    0.45,
-    0.342
-   ]
-  ],
-  "at": "China",
-  "who": "Ma Duanlin",
-  "work": "Wenxian tongkao, chapter 286",
-  "short": "Wenxian tongkao, about 1307",
-  "how": "This encyclopedia was put together about 1,700 years later from older books. No older source of this entry is known.",
-  "lang": "zh",
-  "text": "==考王八年，彗星見==。",
-  "en": "==In the 8th year of King Kao [of Zhou, 433 BCE] a broom star was seen==.",
+  "who": "Court history of the Tang dynasty (new version)",
+  "work": "Treatise on astronomy, in the Xin Tangshu, chapter 32",
+  "short": "Xin Tangshu, finished 1060",
+  "how": "Compiled in 1044-1060 from the records of the Tang court.",
   "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
-  "url": "https://archive.org/details/06046301.cn/page/n52",
-  "gap": 1740,
-  "cite": "Wenxian tongkao 286"
- },
- {
-  "year": -204,
-  "when": "autumn",
-  "title": "Fuzzy star at Dajiao for over ten days",
-  "rank": 1,
-  "image": "-204-china-hanshu",
-  "w": 288,
-  "h": 900,
-  "box": [
-   [
-    0.754,
-    0.154,
-    0.233,
-    0.743
-   ]
-  ],
-  "at": "China",
-  "who": "Ban Gu",
-  "work": "Treatise on the five phases, in the Hanshu, chapter 27",
-  "short": "Hanshu, about 90",
-  "how": "Written about 290 years later from the records of the Han court.",
   "lang": "zh",
-  "text": "==高帝三年七月，有星孛于大角，旬餘乃入==。劉向以為是時項羽為楚王，伯諸侯，而漢已定三秦，與羽相距滎陽，天下歸心於漢，楚將滅，故彗除王位也。一曰，項羽阬秦卒，燒宮室，弒義帝，亂王位，故彗加之也。",
-  "en": "==In the 3rd year of Emperor Gao, 7th month [August-September 204 BCE], there was a bushy star at Dajiao [Arcturus]. It set only after more than ten days==. Liu Xiang held that at this time Xiang Yu was king of Chu and lord over the other princes, while Han had already won the three parts of Qin and faced Yu at Xingyang. The hearts of the world turned to Han, and Chu was about to perish; so the broom swept away the seat of the king. Another view: Xiang Yu had buried the soldiers of Qin, burned the palaces, killed the Righteous Emperor and brought disorder to the throne; so the broom was laid on him.",
-  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
-  "url": "https://archive.org/details/06079782.cn/page/n133",
-  "gap": 293,
-  "note": "Dajiao stood for the seat of the king."
- },
- {
-  "year": -49,
-  "when": "Apr-May",
-  "title": "Guest star at Wangliang",
-  "rank": 2,
-  "image": "-49-china-hanshu",
-  "w": 148,
+  "text": "八月丁酉，==有彗星于虛危==，虛危爲玄枵。枵，耗名也。",
+  "en": "8th month, day dingyou [9 September 837]: ==there was a broom star at Xu and Wei== [in Aquarius]. Xu and Wei are [the station] Xuanxiao. The word xiao means waste.",
+  "gap": 223,
+  "image": "comet-837-sep9-xt",
+  "w": 152,
   "h": 900,
   "box": [
-   [
-    0.523,
-    0.017,
-    0.449,
-    0.972
-   ],
-   [
-    0.028,
-    0.017,
-    0.458,
-    0.324
-   ]
-  ],
-  "at": "China",
-  "who": "Ban Gu and Ma Xu",
-  "work": "Treatise on astronomy, in the Hanshu, chapter 26",
-  "short": "Hanshu, about 110",
-  "how": "Written about 160 years later from the records of the Han court.",
-  "lang": "zh",
-  "text": "==黃龍元年三月，客星居王梁東北，可九尺，長丈餘，西指，出閣道間，至紫宮==。其十二月，宮車晏駕。",
-  "en": "==In the 1st year of Huanglong, 3rd month [April-May 49 BCE], a guest star stood northeast of Wangliang [in Cassiopeia], perhaps 9 chi from it. It was more than 1 zhang long and pointed west. It came out in Gedao [in Cassiopeia] and reached the Purple Palace [the region around the pole]==. In the 12th month of that year the carriage of the palace started late.",
-  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
-  "url": "https://archive.org/details/06060803.cn/page/n85",
-  "gap": 159,
-  "note": "The last words are a polite way to say that the emperor died."
- },
- {
-  "year": -4,
-  "when": "Apr-May",
-  "title": "Bushy star at Hegu",
-  "rank": 2,
-  "image": "-4-china-hanshu",
-  "w": 214,
-  "h": 900,
-  "box": [
-   [
-    0.351,
-    0.943,
-    0.302,
-    0.046
-   ],
    [
     0.019,
-    0.017,
-    0.305,
-    0.231
+    0,
+    0.481,
+    0.29
    ]
   ],
-  "at": "China",
-  "who": "Ban Gu",
-  "work": "Annals of Emperor Ai, in the Hanshu, chapter 11",
-  "short": "Hanshu, about 90",
-  "how": "Written about 90 years later from the records of the Han court.",
-  "lang": "zh",
-  "text": "……三月己酉，丞相當薨。==有星孛于河鼓==。夏六月，立魯頃王子郚鄉侯閔為王。",
-  "en": "[In the 3rd year of Jianping,] in the 3rd month, day jiyou [24 April 4 BCE], the chancellor Dang died. ==There was a bushy star at Hegu== [Altair and its neighbors, in Aquila]. In summer, the 6th month, Min, marquis of Wuxiang and son of King Qing of Lu, was made king.",
-  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
-  "url": "https://archive.org/details/06058714.cn/page/n17",
-  "gap": 94,
-  "note": "The small characters are later commentary."
- },
- {
-  "year": 66,
-  "when": "Jan 31",
-  "title": "Guest star in the east",
-  "rank": 1,
-  "image": "66-china-houhanshu",
-  "w": 220,
-  "h": 900,
-  "box": [
-   [
-    0.185,
-    0.433,
-    0.143,
-    0.183
-   ],
-   [
-    0.022,
-    0.298,
-    0.14,
-    0.322
-   ]
-  ],
-  "at": "China",
-  "who": "Liu Zhao, who quotes the Gujin zhu",
-  "work": "Note to the treatise on astronomy, in the Hou Hanshu, chapter 21",
-  "short": "Gujin zhu, 2nd century, in a note of about 510",
-  "how": "The note was written about 450 years later. It quotes the Gujin zhu, a lost work of the 2nd century by Fu Wuji, an official of the Han court.",
-  "lang": "zh",
-  "text": "《古今注》曰：==十二月戊子，客星出東方==。",
-  "en": "The Gujin zhu says: ==In the 12th month, day wuzi [31 January 66], a guest star came out in the east==.",
-  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
-  "url": "https://archive.org/details/06079829.cn/page/n93",
-  "gap": 444,
-  "note": "The passage is the note in small characters. The large ones report the long star of the year before."
- },
- {
-  "year": 420,
-  "when": "May",
-  "title": "Long star across the sky",
-  "rank": 1,
-  "image": "420-china-songshu",
-  "w": 144,
-  "h": 900,
-  "box": [
-   [
-    0.512,
-    0.434,
-    0.459,
-    0.324
-   ]
-  ],
-  "at": "China",
-  "who": "Shen Yue",
-  "work": "Biography of Fu Liang, in the Songshu, chapter 43",
-  "short": "Songshu, about 488",
-  "how": "Written about 70 years later from the records of the Song court.",
-  "lang": "zh",
-  "text": "於是即便奉辭。亮即出，==已夜，見長星竟天==。亮拊髀曰：我常不信天文，今始驗矣。至都，即徵高祖入輔。",
-  "en": "So he took his leave. When Liang came out, ==it was already night, and he saw a long star that stretched across the whole sky==. Liang slapped his thigh and said: “I never used to believe in the signs of the sky. Now for the first time they have come true!” When he reached the capital, Gaozu was at once summoned to help govern.",
-  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
-  "url": "https://archive.org/details/06058848.cn/page/n23",
-  "gap": 68,
-  "note": "Fu Liang had just understood that his master Liu Yu (Gaozu) wanted to be emperor. The text gives no date. A later chronicle, the Tongjian gangmu, puts the long star in the 4th month (April-May 420), and Liu Yu took the throne in July.",
-  "cite": "Songshu 43"
- },
- {
-  "year": 483,
-  "when": "Nov-Dec",
-  "title": "Guest star like a bushy star at Shen",
-  "rank": 1,
-  "image": "483-china-weishu",
-  "w": 148,
-  "h": 900,
-  "box": [
-   [
-    0.517,
-    0.48,
-    0.458,
-    0.511
-   ],
-   [
-    0.025,
-    0.015,
-    0.458,
-    0.279
-   ]
-  ],
-  "at": "China",
-  "who": "Wei Shou",
-  "work": "Treatise on celestial signs, in the Weishu, chapter 105",
-  "short": "Weishu, 554",
-  "how": "Written about 70 years later from the records of the Northern Wei court.",
-  "lang": "zh",
-  "text": "……==先是，七年十月，有客星大如斗，在參東，似孛==。占曰：大臣有執主之命者，且歲旱，糴貴。",
-  "en": "Before this, ==in the 7th year [of Taihe], 10th month [November-December 483], there was a guest star as large as a dou. It was east of Shen [in Orion] and looked like a bushy star==. The omen said: a great minister holds the orders of the ruler in his own hand; the year will be dry and grain dear.",
-  "print": "This copy is from the Siku Quanshu Huiyao, a manuscript library made for the Qing court in the 1770s.",
-  "url": "https://archive.org/details/06079233.cn/page/n75",
-  "gap": 71,
-  "note": "A dou was a measuring vessel of about two liters."
+  "url": "https://archive.org/details/06060821.cn/page/n142"
  }
 ]

@@ -1,5 +1,67 @@
 [
  {
+  "year": -1953,
+  "when": "Feb 27",
+  "title": "Five planets like a string of pearls",
+  "rank": 1,
+  "who": "Xu Wenjing, who edited the Bamboo Annals with a commentary",
+  "work": "Zhushu tongjian (Bamboo Annals with commentary), chapter 2",
+  "short": "Bamboo Annals, edition of 1750",
+  "how": "The surviving version of the Bamboo Annals was put together long after the original was buried in 299 BCE.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "==日月如合璧，五星如聨珠==",
+  "en": "[When Emperor Yao had been on the throne for 70 years,] ==the Sun and the Moon were like joined disks of jade, and the five planets were like strung pearls==.",
+  "gap": 3703,
+  "note": "The small characters are the editor's commentary, which quotes older books of omens with nearly the same words. The passage lists the lucky signs of Yao's reign and gives no date for the planets.",
+  "image": "planet-bce1953-zs",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.572,
+    0.481,
+    0.427
+   ],
+   [
+    0.019,
+    0.047,
+    0.481,
+    0.052
+   ]
+  ],
+  "url": "https://archive.org/details/06054624.cn/page/n14"
+ },
+ {
+  "year": -1059,
+  "when": "May 29",
+  "title": "The five planets gathered before the Zhou conquest",
+  "rank": 1,
+  "who": "Xu Wenjing, who edited the Bamboo Annals with a commentary",
+  "work": "Zhushu tongjian (Bamboo Annals with commentary), chapter 6",
+  "short": "Bamboo Annals, edition of 1750",
+  "how": "The surviving version of the Bamboo Annals was put together long after the original was buried in 299 BCE.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "三十二年，==五星聚于房==。",
+  "en": "32nd year [of the last king of Shang]: ==the five planets gathered in Fang== [the Chamber, in Scorpius].",
+  "gap": 2809,
+  "note": "The small characters are the editor's commentary. It quotes a Han work, the Yuanmingbao: “In the time of Zhou of Yin the five planets gathered in Fang.”",
+  "image": "planet-bce1059-zs",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.19,
+    0.924,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06054625.cn/page/n81"
+ },
+ {
   "year": -661,
   "when": "Jan 10",
   "title": "Five planets gathered as Duke Huan rose",
@@ -593,6 +655,42 @@
   "url": "https://dl.ndl.go.jp/pid/1920811/1/122"
  },
  {
+  "year": 393,
+  "when": "Jan 23",
+  "title": "Star seen at midday under Honorius",
+  "rank": 1,
+  "image": "planet-393-jan23-claudian",
+  "w": 1000,
+  "h": 344,
+  "box": [
+   [
+    0.012,
+    0.172,
+    0.875,
+    0.154
+   ],
+   [
+    0.012,
+    0.341,
+    0.199,
+    0.137
+   ]
+  ],
+  "who": "Claudian",
+  "work": "Panegyric on the Fourth Consulship of the Emperor Honorius, verses 184 to 188",
+  "short": "Claudian, 398",
+  "lang": "la",
+  "how": "Claudian wrote this poem for the court of Honorius five years later.",
+  "gap": 5,
+  "text": "==visa etiam medio populis mirantibus audax / stella die==, dubitanda nihil [...] / emicuitque plagis alieni temporis hospes / ignis et agnosci potuit, cum luna lateret",
+  "en": "==Even at midday did a wondering people gaze upon a bold star== ('twas clear to behold) [...]. At a strange hour its brilliance lit up the sky and its fires could be clearly seen though the moon lay hid.",
+  "print": "Latin text printed in London in 1922 (Loeb Classical Library).",
+  "url": "https://archive.org/details/claudian01clau/page/n331",
+  "by": "Maurice Platnauer, Claudian (Loeb Classical Library)",
+  "by_url": "https://archive.org/details/claudian01clau/page/n332",
+  "at": "Rome"
+ },
+ {
   "year": 394,
   "when": "Aug-Sep",
   "title": "Venus seen by day",
@@ -618,6 +716,34 @@
    ]
   ],
   "url": "https://dl.ndl.go.jp/pid/1920811/1/125"
+ },
+ {
+  "year": 398,
+  "when": "Jan",
+  "title": "An auspicious star in the Tail and the Basket",
+  "rank": 1,
+  "who": "Zheng Qiao",
+  "work": "Tongzhi, chapter 192, records of the Southern Yan",
+  "short": "Tongzhi, 1161",
+  "how": "Written about 760 years later from histories of the northern states.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "及至滑臺，==景星見扵尾箕==，",
+  "en": "When [Murong De] came to Huatai, ==an auspicious star was seen at Wei and Ji== [the Tail and the Basket, in Scorpius and Sagittarius].",
+  "gap": 763,
+  "image": "planet-398-tz192",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.667,
+    0.925,
+    0.291
+   ]
+  ],
+  "url": "https://archive.org/details/06059275.cn/page/n50",
+  "note": "Jingxing, “auspicious star”, is a name in the omen books for a star that shows itself under a good ruler."
  },
  {
   "year": 555,
@@ -761,6 +887,47 @@
   "url": "https://archive.org/details/06060822.cn/page/n36"
  },
  {
+  "year": 755,
+  "when": "Nov 23",
+  "title": "A bright star passed behind the eclipsed Moon",
+  "rank": 1,
+  "image": "planet-755-nov23-symeon",
+  "w": 1000,
+  "h": 319,
+  "box": [
+   [
+    0.459,
+    0.458,
+    0.538,
+    0.129
+   ],
+   [
+    0.0,
+    0.584,
+    0.426,
+    0.163
+   ]
+  ],
+  "url": "https://archive.org/details/symeonismonachiopera2/page/n98",
+  "who": "Symeon of Durham",
+  "work": "History of the Kings, under 756",
+  "short": "Symeon of Durham, about 1129",
+  "lang": "la",
+  "how": "The history was written at Durham in the 12th century. This part is copied from much older yearly records of Northumbria.",
+  "text": "Luna autem xv. sanguineo rubore superducta viii. kal. Decembris xv. ætate, id est, plena luna; sicque paulatim decrescentibus tenebris ad lucem pristinam pervenit. Nam mirabiliter, ==ipsam lunam sequente lucida stella et pertranseunte==, tanto spatio eam antecedebat illuminatam, quanto sequebatur antequam esset obscurata.",
+  "en": "The Moon was covered with a blood-red color on 24 November, when it was 15 days old, that is, full; and so, as the darkness little by little grew less, it came back to its former light. For, wonderfully, ==a bright star followed the Moon and passed across it==, and went as far ahead of it when it was lit again as it had followed behind before it was darkened.",
+  "at": {
+   "place": "York",
+   "lat": 53.96,
+   "lon": -1.08,
+   "certainty": "region",
+   "date": "",
+   "culture": "England"
+  },
+  "gap": 374,
+  "print": "Printed in London in 1885 (Rolls Series)."
+ },
+ {
   "year": 768,
   "when": "Aug 17",
   "title": "Five planets in a row in the east before dawn",
@@ -894,6 +1061,81 @@
    ]
   ],
   "url": "https://dl.ndl.go.jp/pid/1920811/1/59"
+ },
+ {
+  "year": 787,
+  "when": "Aug 25",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court chronicle of Japan",
+  "lang": "zh",
+  "work": "Shoku Nihongi, chapter 39",
+  "short": "Shoku Nihongi, 797",
+  "how": "Compiled at the Japanese court from its records and finished in 797.",
+  "print": "Printed in Tokyo between 1897 and 1901. National Diet Library.",
+  "gap": 10,
+  "at": "Japan",
+  "text": "秋七月己未。==太白晝見==。",
+  "en": "[6th year of Enryaku,] autumn, 7th month, day jiwei [25 August 787]: ==the Great White [Venus] was seen by day==.",
+  "image": "planet-787-aug25-shoku",
+  "w": 195,
+  "h": 900,
+  "box": [
+   [
+    0.585,
+    0.903,
+    0.195,
+    0.07
+   ],
+   [
+    0.229,
+    0.126,
+    0.178,
+    0.089
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991092/1/372"
+ },
+ {
+  "year": 807,
+  "when": "Jan 31",
+  "title": "Jupiter seemed to pass through the Moon",
+  "rank": 1,
+  "image": "planet-807-jan31-frankish",
+  "w": 1000,
+  "h": 153,
+  "box": [
+   [
+    0.018,
+    0.395,
+    0.967,
+    0.179
+   ],
+   [
+    0.017,
+    0.611,
+    0.098,
+    0.136
+   ]
+  ],
+  "url": "https://archive.org/details/gri_33125006186502/page/n237",
+  "who": "The Royal Frankish Annals",
+  "work": "Yearly records of the Frankish court, under 807",
+  "short": "Royal Frankish Annals, 807",
+  "lang": "la",
+  "how": "A yearly record kept at the court of Charlemagne.",
+  "print": "Printed in Hanover in 1826 (Monumenta Germaniae Historica, Scriptores 1, p. 194).",
+  "at": {
+   "place": "Aachen",
+   "lat": 50.78,
+   "lon": 6.08,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Francia"
+  },
+  "gap": 1,
+  "text": "hoc autem anno ==pridie Kal. Febr. fuit luna decima septima, quando stella Iovis quasi per eam transire visa est==",
+  "en": "and in this year, ==on 31 January, the Moon was 17 days old when the star Jupiter was seen to pass, as it were, through it=="
  },
  {
   "year": 808,
@@ -1062,6 +1304,53 @@
    ]
   ],
   "url": "https://archive.org/details/06060924.cn/page/n42"
+ },
+ {
+  "year": 984,
+  "when": "Jun 29",
+  "title": "A star at midday when the princes met at Rohr",
+  "rank": 1,
+  "image": "planet-984-jun29-quedlinburg",
+  "w": 970,
+  "h": 171,
+  "box": [
+   [
+    0.788,
+    0.199,
+    0.18,
+    0.123
+   ],
+   [
+    0.018,
+    0.363,
+    0.95,
+    0.263
+   ],
+   [
+    0.02,
+    0.713,
+    0.283,
+    0.216
+   ]
+  ],
+  "url": "https://archive.org/details/gri_33125006186577/page/n79",
+  "who": "The Annals of Quedlinburg",
+  "short": "Annals of Quedlinburg, 11th century",
+  "lang": "la",
+  "at": {
+   "place": "Quedlinburg",
+   "lat": 51.79,
+   "lon": 11.15,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Europe"
+  },
+  "work": "Yearly records, under 984",
+  "how": "A yearly record kept in the abbey of Quedlinburg in Saxony. This part was written about 25 years later.",
+  "gap": 25,
+  "text": "mirandum memorandumque posteris signum, ==stella videlicet perlucida in ipso partium conflictu, medio coeli axe, media ultra morem die,== quasi divinum regi capto praebitura iuvamen, cunctis qui aderant cernentibus ==stupentibusque radiavit.==",
+  "en": "a sign that those who come after should wonder at and remember: ==a very bright star, in the very conflict of the parties, in the middle of the sky, at midday, against all custom,== as if to bring divine help to the captive king, ==shone== while all who were there ==looked on amazed.==",
+  "print": "Printed in Hanover in 1839 (Monumenta Germaniae Historica, Scriptores 3, p. 66)."
  },
  {
   "year": 1014,
@@ -1418,6 +1707,47 @@
   "url": "https://dl.ndl.go.jp/pid/991069/1/11"
  },
  {
+  "year": 1075,
+  "when": "Feb 20",
+  "title": "A star of immense brightness inside the circle of the Moon at Brescia",
+  "rank": 1,
+  "image": "planet-1075-feb20-malvezzi",
+  "w": 1000,
+  "h": 271,
+  "box": [
+   [
+    0.392,
+    0.441,
+    0.555,
+    0.196
+   ],
+   [
+    0.138,
+    0.613,
+    0.466,
+    0.169
+   ]
+  ],
+  "url": "https://archive.org/details/RerumItalicarumScriptores14/page/n466",
+  "who": "Jacopo Malvezzi",
+  "work": "Chronicle of Brescia, on the star seen in the Moon",
+  "short": "Jacopo Malvezzi, about 1412",
+  "lang": "la",
+  "how": "Malvezzi, a physician of Brescia, wrote more than three centuries later from older records of the city.",
+  "text": "ET diebus illis ==Stella fulgoris immensi intra circulum Lunæ apparuit== circa dies primos post ipsius separationem à Sole.",
+  "en": "And in those days ==a star of immense brightness appeared inside the circle of the Moon==, about the first days after the Moon had parted from the Sun.",
+  "at": {
+   "place": "Brescia",
+   "lat": 45.54,
+   "lon": 10.22,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Europe"
+  },
+  "gap": 337,
+  "print": "Printed in Milan in 1729 (Rerum Italicarum Scriptores 14)."
+ },
+ {
   "year": 1080,
   "when": "Mar 2",
   "title": "Venus seen by day",
@@ -1509,6 +1839,47 @@
    ]
   ],
   "url": "https://dl.ndl.go.jp/pid/991069/1/11"
+ },
+ {
+  "year": 1086,
+  "when": "Feb 17",
+  "title": "The Moon covered a very bright star at Monte Cassino",
+  "rank": 1,
+  "image": "planet-1086-feb17-casinenses",
+  "w": 552,
+  "h": 90,
+  "box": [
+   [
+    0.285,
+    0.411,
+    0.658,
+    0.233
+   ],
+   [
+    0.048,
+    0.7,
+    0.516,
+    0.222
+   ]
+  ],
+  "url": "https://archive.org/details/gri_33125006186742/page/n346",
+  "who": "The monks of Monte Cassino",
+  "work": "Annals of Monte Cassino, under 1086",
+  "short": "Annals of Monte Cassino, 1086",
+  "lang": "la",
+  "how": "Yearly records of the monastery of Monte Cassino in southern Italy.",
+  "text": "1086. ==13. Kal. Martii noctis initio stella clarissima in circulum primae lunae ingressa est.==",
+  "en": "1086. ==On 17 February, at the beginning of the night, a very bright star went into the circle of the new Moon.==",
+  "at": {
+   "place": "Monte Cassino",
+   "lat": 41.49,
+   "lon": 13.81,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Europe"
+  },
+  "gap": 5,
+  "print": "Printed in Hanover in 1866 (Monumenta Germaniae Historica, Scriptores 19, p. 307)."
  },
  {
   "year": 1087,
@@ -1625,6 +1996,34 @@
   "url": "https://dl.ndl.go.jp/pid/991069/1/11"
  },
  {
+  "year": 1097,
+  "when": "Sep-Oct",
+  "title": "Star seen by day",
+  "rank": 1,
+  "who": "An unnamed writer of Vietnam, about 1380",
+  "work": "Viet su luoc (Short history of Viet), chapter 2",
+  "short": "Viet su luoc, about 1380",
+  "how": "A short chronicle from the end of the 14th century, drawn from older annals.",
+  "lang": "zh",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "url": "https://zh.wikisource.org/wiki/Page%3A%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0466%E5%86%8A.djvu/596",
+  "gap": 283,
+  "text": "丁丑，會豐六年，秋八月，==白日星見==。赦都護府囚人。",
+  "en": "Dingchou, the 6th year of Hoi Phong [1097], autumn, 8th month: ==a star was seen in broad daylight.== The prisoners of the Protectorate were pardoned.",
+  "image": "planet-1097-sep-oct-vietsuluoc",
+  "w": 240,
+  "h": 900,
+  "box": [
+   [
+    0.62,
+    0.387,
+    0.217,
+    0.172
+   ]
+  ],
+  "note": "Another Vietnamese chronicle, the Toan thu, reports the star in the same month."
+ },
+ {
   "year": 1099,
   "when": "Sep 9",
   "title": "Venus and Jupiter seen by day",
@@ -1677,6 +2076,33 @@
    ]
   ],
   "url": "https://dl.ndl.go.jp/pid/991069/1/12"
+ },
+ {
+  "year": 1106,
+  "when": "Feb-Mar",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Ngo Si Lien",
+  "how": "Compiled by Ngo Si Lien in 1479 from older Vietnamese chronicles.",
+  "gap": 373,
+  "work": "Dai Viet su ky toan thu, main annals 3",
+  "short": "Toan thu, printed 1884",
+  "print": "The edition of Hikida Toshiaki, printed in Japan in 1884.",
+  "lang": "zh",
+  "url": "https://archive.org/details/dai-viet-su-ky-toan-thu_202604/%C4%90%E1%BA%A1i%20Vi%E1%BB%87t%20s%E1%BB%AD%20k%C3%BD%20to%C3%A0n%20th%C6%B0%20vol%203/page/n52/mode/1up",
+  "text": "丙戌六年（宋崇寧五年）春正月，彗星見西方，長竟天。○==太白晝見==。赦除逆黨人。",
+  "en": "In the year bingxu, the 6th year (the 5th year of Chongning of the Song) [1106], spring, 1st month, a broom star was seen in the west, so long that it crossed the whole sky. ==Venus was seen by day.== The members of the rebel party were pardoned.",
+  "image": "planet-1106-feb-mar-toanthu",
+  "w": 54,
+  "h": 900,
+  "box": [
+   [
+    0.045,
+    0.692,
+    0.604,
+    0.139
+   ]
+  ]
  },
  {
   "year": 1110,
@@ -1958,6 +2384,59 @@
   "url": "https://dl.ndl.go.jp/pid/991069/1/15"
  },
  {
+  "year": 1131,
+  "when": "Feb 22",
+  "title": "Two stars the Bohemians called Lucifer",
+  "rank": 1,
+  "image": "planet-1131-feb22-cosmas",
+  "w": 1000,
+  "h": 182,
+  "box": [
+   [
+    0.193,
+    0.219,
+    0.632,
+    0.13
+   ],
+   [
+    0.117,
+    0.38,
+    0.135,
+    0.099
+   ],
+   [
+    0.257,
+    0.38,
+    0.128,
+    0.12
+   ],
+   [
+    0.287,
+    0.703,
+    0.633,
+    0.135
+   ]
+  ],
+  "url": "https://archive.org/details/gri_33125006186635/page/n150",
+  "who": "A canon of Vysehrad at Prague",
+  "short": "Canon of Vysehrad, about 1140",
+  "lang": "la",
+  "how": "A canon of the church of Vysehrad continued the chronicle of Cosmas of Prague and wrote within a few years of the events.",
+  "at": {
+   "place": "Prague",
+   "lat": 50.06,
+   "lon": 14.42,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Europe"
+  },
+  "gap": 5,
+  "work": "Continuation of the chronicle of Cosmas, under 1131",
+  "text": "==Stella, quae surgente aurora 8. Kal. Martii instante vere orta== est, quam vos, Bohemi, ==Luciferum esse dicebatis==, quae 7. Kal. Ianuarii in hyemali occasu solis adveniente die occubuit. Eodem autem anno ==altera stella lucidior 8. Kal. Augusti in ortu solis apparuit==, quae paulatim inferius descendendo 2. Idus Ianuarii non apparuit.",
+  "en": "==The star that rose at dawn on 22 February, as spring drew near,== which you, Bohemians, ==said was Lucifer== [the morning star], set on 26 December in the winter sunset as day came. But in the same year ==another, brighter star appeared on 25 July at sunrise==; it sank lower little by little and on 12 January did not appear.",
+  "print": "Printed in Hanover in 1851 (Monumenta Germaniae Historica, Scriptores 9, p. 137)."
+ },
+ {
   "year": 1134,
   "when": "Jun 26",
   "title": "Venus crossed the sky by day",
@@ -2010,6 +2489,53 @@
    ]
   ],
   "url": "https://dl.ndl.go.jp/pid/991069/1/16"
+ },
+ {
+  "year": 1136,
+  "when": "Jul-Aug",
+  "title": "A new star over Prague that was Jupiter",
+  "rank": 1,
+  "image": "planet-1136-jul-aug-cosmas",
+  "w": 1000,
+  "h": 220,
+  "box": [
+   [
+    0.466,
+    0.291,
+    0.514,
+    0.115
+   ],
+   [
+    0.021,
+    0.432,
+    0.621,
+    0.115
+   ],
+   [
+    0.022,
+    0.577,
+    0.169,
+    0.107
+   ]
+  ],
+  "url": "https://archive.org/details/gri_33125006186635/page/n155",
+  "who": "A canon of Vysehrad at Prague",
+  "short": "Canon of Vysehrad, about 1140",
+  "lang": "la",
+  "how": "A canon of the church of Vysehrad continued the chronicle of Cosmas of Prague and wrote within a few years of the events.",
+  "at": {
+   "place": "Prague",
+   "lat": 50.06,
+   "lon": 14.42,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Europe"
+  },
+  "gap": 5,
+  "work": "Continuation of the chronicle of Cosmas, under 1136",
+  "text": "Cum autem per aliquantum temporis in eo loco moraretur, ==quaedam nova stella post eam apparuit, quae nec nobis nec patribus nostris immo nec attavis nostris visa est,== et in brevi spatio temporis ==priorem praecessit==, et non multo post prior eodem itinere ad locum suum regressa est ibique occidit, haec vero recto tramite ad partes occidentis perrexit.",
+  "en": "But when it [Lucifer, the morning star] had stayed for some time in that place, ==a new star appeared behind it, which neither we nor our fathers nor even our forefathers had seen,== and in a short time it ==went past the first one==. Not long after, the first went back by the same way to its place and set there, but this one went on by a straight path to the west.",
+  "print": "Printed in Hanover in 1851 (Monumenta Germaniae Historica, Scriptores 9, p. 142)."
  },
  {
   "year": 1138,
@@ -2240,6 +2766,59 @@
   "url": "https://dl.ndl.go.jp/pid/991069/1/18"
  },
  {
+  "year": 1167,
+  "when": "Dec 24",
+  "title": "Two fiery stars almost joined on Christmas Eve",
+  "rank": 1,
+  "image": "planet-1167-dec24-torigni",
+  "w": 1000,
+  "h": 112,
+  "box": [
+   [
+    0.751,
+    0.077,
+    0.219,
+    0.202
+   ],
+   [
+    0.022,
+    0.422,
+    0.478,
+    0.192
+   ],
+   [
+    0.022,
+    0.653,
+    0.232,
+    0.202
+   ],
+   [
+    0.5,
+    0.317,
+    0.47,
+    0.202
+   ]
+  ],
+  "url": "https://archive.org/details/gri_33125006186601/page/n533",
+  "who": "Robert of Torigni",
+  "short": "Robert of Torigni, about 1170",
+  "lang": "la",
+  "work": "Chronicle, under 1167",
+  "how": "Robert was abbot of Mont Saint-Michel at the time.",
+  "text": "In vigilia natalis Domini ==due stelle ignei coloris, quarum una erat magna, altera parva, apparuerunt in occidente, et erant quasi coniuncte; postea disiuncte sunt longo spatio==, et apparere desiverunt.",
+  "en": "On Christmas Eve ==two stars of a fiery color, of which one was large and the other small, appeared in the west, and they were almost joined; afterwards they were far apart==, and they ceased to appear.",
+  "at": {
+   "place": "Mont Saint-Michel",
+   "lat": 48.64,
+   "lon": -1.51,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Europe"
+  },
+  "gap": 3,
+  "print": "Printed in Hanover in 1844 (Monumenta Germaniae Historica, Scriptores 6, p. 516)."
+ },
+ {
   "year": 1172,
   "when": "Nov 9",
   "title": "Venus crossed the sky by day",
@@ -2346,6 +2925,48 @@
    ]
   ],
   "url": "https://dl.ndl.go.jp/pid/991069/1/19"
+ },
+ {
+  "year": 1180,
+  "when": "Dec 21",
+  "title": "A clear star beside the young Moon",
+  "rank": 1,
+  "image": "planet-1180-dec21-auxerre",
+  "w": 1000,
+  "h": 109,
+  "box": [
+   [
+    0.503,
+    0.368,
+    0.482,
+    0.219
+   ],
+   [
+    0.01,
+    0.64,
+    0.338,
+    0.167
+   ]
+  ],
+  "url": "https://archive.org/details/gri_33125006186817/page/n256",
+  "who": "Robert of Auxerre",
+  "work": "Chronicle, under 1180",
+  "short": "Robert of Auxerre, about 1205",
+  "lang": "la",
+  "how": "Robert was a canon at Auxerre in Burgundy and wrote about 25 years later.",
+  "text": "In festo sancti Thomae circa sextam horam visa est luna cum adhuc esset prima, ==sidere perlucido eam pariter comitante nec multo ab ea intervallo distante.==",
+  "en": "On the feast of Saint Thomas [21 December], about the sixth hour, the Moon was seen while it was still in its first day, ==with a very clear star that went along with it, and not far away from it.==",
+  "at": {
+   "place": "Auxerre",
+   "lat": 47.8,
+   "lon": 3.57,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Europe"
+  },
+  "gap": 25,
+  "print": "Printed in Hanover in 1882 (Monumenta Germaniae Historica, Scriptores 26, p. 243).",
+  "note": "The sixth hour of the day is about noon."
  },
  {
   "year": 1182,
@@ -3035,6 +3656,53 @@
   "url": "https://dl.ndl.go.jp/pid/991069/1/25"
  },
  {
+  "year": 1245,
+  "when": "May-Aug",
+  "title": "Mars mistaken for a new star in Capricorn",
+  "rank": 1,
+  "image": "planet-1245-may-aug-stade",
+  "w": 1000,
+  "h": 207,
+  "box": [
+   [
+    0.418,
+    0.162,
+    0.566,
+    0.12
+   ],
+   [
+    0.015,
+    0.296,
+    0.456,
+    0.125
+   ],
+   [
+    0.382,
+    0.449,
+    0.513,
+    0.111
+   ]
+  ],
+  "url": "https://archive.org/details/gri_33125006186718/page/n382",
+  "who": "Albert of Stade",
+  "work": "Annals of Stade, under 1245",
+  "short": "Albert of Stade, about 1256",
+  "lang": "la",
+  "how": "Albert was abbot at Stade near Hamburg and wrote the annals of his own time.",
+  "text": "Circa ascensionem Domini orta est ==versus meridiem quasi in capricorno stella quaedam ad instar Luciferi, magna, clara, sed rubea==; et sicut unus planetarum certum singulis diebus ortum tenuit et occasum; et quia ==rubea fuit, Martem esse plurimi auctumabant.== Iupiter non fuit, quia circiter quinque annos manifeste visus, iam circa Virginem vagabatur. Multi dixerunt, quia ab ipsis, licet assiduam circa astra considerationem habuerint, nunquam ita, quod meminerint, antea visa fuit.",
+  "en": "About the Ascension of the Lord [25 May] there rose ==toward the south, as if in Capricorn, a star like Lucifer [the morning star], large, bright, but red==; and like one of the planets it kept a fixed rising and setting each day; and because it ==was red, very many thought that it was Mars.== It was not Jupiter, which had been plainly seen for about five years and was by then wandering near Virgo. Many said that, although they had watched the stars steadily, they had never seen it like this before, as far as they remembered.",
+  "at": {
+   "place": "Stade",
+   "lat": 53.6,
+   "lon": 9.48,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Europe"
+  },
+  "gap": 5,
+  "print": "Printed in Hanover in 1859 (Monumenta Germaniae Historica, Scriptores 16, p. 369)."
+ },
+ {
   "year": 1251,
   "when": "Jul 4",
   "title": "Venus crossed the sky by day",
@@ -3332,6 +4000,46 @@
   "url": "https://dl.ndl.go.jp/pid/991069/1/28"
  },
  {
+  "year": 1275,
+  "when": "Jul 21",
+  "title": "Venus and the Moon shone from morning to evening",
+  "rank": 1,
+  "image": "planet-1275-jul21-weihenstephan",
+  "w": 1000,
+  "h": 79,
+  "box": [
+   [
+    0.474,
+    0.19,
+    0.497,
+    0.321
+   ],
+   [
+    0.019,
+    0.531,
+    0.115,
+    0.286
+   ]
+  ],
+  "url": "https://archive.org/details/gri_33125006186635/page/n745",
+  "who": "A copyist at Weihenstephan",
+  "work": "Additions to the annals of Vienna, under 1275",
+  "short": "Annals of Weihenstephan, 1275",
+  "lang": "la",
+  "how": "The note is an addition in a copy of the annals of Vienna from the monastery of Weihenstephan in Bavaria.",
+  "text": "1275. Item 12. Kal. Augusti, luna 23a, ==stella Venus et luna a mane usque ad vesperam claruerunt.==",
+  "en": "1275. Also on 21 July, when the Moon was 23 days old, ==the star Venus and the Moon shone from morning to evening.==",
+  "at": {
+   "place": "Weihenstephan",
+   "lat": 48.4,
+   "lon": 11.73,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Europe"
+  },
+  "print": "Printed in Hanover in 1851 (Monumenta Germaniae Historica, Scriptores 9, p. 724)."
+ },
+ {
   "year": 1276,
   "when": "Nov 11",
   "title": "Venus seen by day",
@@ -3411,6 +4119,212 @@
    ]
   ],
   "url": "https://dl.ndl.go.jp/pid/991069/1/28"
+ },
+ {
+  "year": 1280,
+  "when": "Jan 14",
+  "title": "A star by day over Faenza",
+  "rank": 1,
+  "image": "planet-1280-jan14-cantinelli",
+  "w": 1000,
+  "h": 90,
+  "box": [
+   [
+    0.559,
+    0.123,
+    0.425,
+    0.247
+   ],
+   [
+    0.029,
+    0.428,
+    0.547,
+    0.244
+   ]
+  ],
+  "url": "https://archive.org/details/petricantinelli00cantgoog/page/n122",
+  "who": "Pietro Cantinelli",
+  "work": "Chronicle, under 1280",
+  "short": "Pietro Cantinelli, about 1306",
+  "lang": "la",
+  "how": "Cantinelli wrote the chronicle of Faenza and its neighbors in his own time.",
+  "text": "Item, die dominica XIV dicti mensis ianuarii, ==apparuit quedam stella clara et lucida versus orientem, post nonam, ante horam vesperarum==; quam homines et mulieres plurime viderunt, et, in nocte sequenti, fuit maximus terremotus in civitate Faventie.",
+  "en": "Also, on Sunday the 14th of the said month of January, ==there appeared a clear and bright star toward the east, after the ninth hour and before the hour of vespers==; very many men and women saw it, and in the following night there was a very great earthquake in the city of Faenza.",
+  "at": {
+   "place": "Faenza",
+   "lat": 44.29,
+   "lon": 11.88,
+   "certainty": "named",
+   "date": "",
+   "culture": "Europe"
+  },
+  "gap": 20,
+  "print": "Printed in Città di Castello in 1902, in the edition of Francesco Torraca (Rerum Italicarum Scriptores, new series, 28.2, p. 41).",
+  "note": "The time between the ninth hour and vespers is the middle of the afternoon."
+ },
+ {
+  "year": 1283,
+  "when": "Apr",
+  "title": "\"Saturn\" seen at midday in Constantinople",
+  "rank": 1,
+  "image": "planet-1283-apr-pachymeres",
+  "w": 1000,
+  "h": 225,
+  "box": [
+   [
+    0.625,
+    0.018,
+    0.323,
+    0.179
+   ],
+   [
+    0.021,
+    0.211,
+    0.31,
+    0.166
+   ],
+   [
+    0.65,
+    0.602,
+    0.3,
+    0.168
+   ],
+   [
+    0.023,
+    0.792,
+    0.268,
+    0.17
+   ]
+  ],
+  "url": "https://archive.org/details/georgiipachymer00pousgoog/page/n63",
+  "who": "George Pachymeres",
+  "work": "Histories, On Andronikos Palaiologos, book 1, chapter 16",
+  "short": "Pachymeres, about 1307",
+  "lang": "grc",
+  "how": "Pachymeres, a churchman at Constantinople, wrote the history of his own time.",
+  "text": "ἀλλ᾽ οἷον τὸ τοῦ ἀστέρος. ==μεσούσης γὰρ ἡμέρας, τοῦ ἡλίου λάμποντος,== μηνὸς Βοηδρομιῶνος ἱσταμένου, ὅτε τὴν ἐαρινὴν τροπὴν παρελαύνων ἥλιος καθαρώτερος ἢ πρότερον δείκνυται τῶν χειμερινῶν νεφῶν διαλυομένων, ==κατ᾽ οὐρανὸν μέσον ἐπέφωσκε στίλβων==",
+  "en": "But what a thing was that of the star! ==For at midday, while the Sun was shining,== at the beginning of the month Boedromion [April], when the Sun passes the spring turning point and shows itself clearer than before as the winter clouds break up, ==it shone out sparkling in the middle of the sky==",
+  "at": {
+   "place": "Constantinople",
+   "lat": 41.01,
+   "lon": 28.97,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Byzantium"
+  },
+  "gap": 24,
+  "print": "Volume 2 of the edition of Immanuel Bekker, printed at Bonn in 1835 with a Latin translation (p. 49).",
+  "note": "A few lines before, Pachymeres writes that those who know such things call the star Kronos, that is, Saturn."
+ },
+ {
+  "year": 1283,
+  "when": "Apr 2",
+  "title": "A very bright star over the horn of the Moon at Prague",
+  "rank": 1,
+  "image": "planet-1283-apr2-prague",
+  "w": 1000,
+  "h": 117,
+  "box": [
+   [
+    0.103,
+    0.488,
+    0.879,
+    0.244
+   ]
+  ],
+  "url": "https://archive.org/details/gri_33125006186635/page/n220",
+  "who": "The canons of Prague",
+  "work": "Continuation of the chronicle of Cosmas, under 1283",
+  "short": "Canons of Prague, 1283",
+  "lang": "la",
+  "how": "Canons of the cathedral of Prague continued the chronicle of Cosmas and wrote about their own time.",
+  "text": "Sicut et in alio signo, videlicet in ==stella quae visa est Nonas Aprilis super cornu lunae lucidissimo splendens fulgore,==",
+  "en": "And so also in another sign, that is, in ==the star that was seen on 5 April above the horn of the Moon, shining with the brightest gleam,==",
+  "at": {
+   "place": "Prague",
+   "lat": 50.09,
+   "lon": 14.4,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Europe"
+  },
+  "gap": 3,
+  "print": "Printed in Hanover in 1851 (Monumenta Germaniae Historica, Scriptores 9, p. 207).",
+  "note": "The sentence goes on that wise and learned men foretold from it the coming of the young king Wenceslas."
+ },
+ {
+  "year": 1284,
+  "when": "Oct 14",
+  "title": "Moon and Venus seen by day",
+  "rank": 1,
+  "who": "Ngo Si Lien",
+  "how": "Compiled by Ngo Si Lien in 1479 from older Vietnamese chronicles.",
+  "gap": 195,
+  "work": "Dai Viet su ky toan thu, main annals 5",
+  "short": "Toan thu, printed 1884",
+  "print": "The edition of Hikida Toshiaki, printed in Japan in 1884.",
+  "lang": "zh",
+  "url": "https://archive.org/details/dai-viet-su-ky-toan-thu_202604/%C4%90%E1%BA%A1i%20Vi%E1%BB%87t%20s%E1%BB%AD%20k%C3%BD%20to%C3%A0n%20th%C6%B0%20vol%204/page/n26/mode/1up",
+  "text": "○九月四日，==月與金星晝見西南方，相離尺許==。",
+  "en": "[In 1284], on the 4th day of the 9th month, ==the Moon and the metal star [Venus] were seen by day in the southwest, about one chi apart.==",
+  "image": "planet-1284-oct14-toanthu",
+  "w": 122,
+  "h": 900,
+  "box": [
+   [
+    0.191,
+    0.459,
+    0.359,
+    0.461
+   ]
+  ]
+ },
+ {
+  "year": 1285,
+  "when": "Oct",
+  "title": "Two stars joined before dawn in Italy",
+  "rank": 1,
+  "image": "planet-1285-oct-salimbene",
+  "w": 1000,
+  "h": 133,
+  "box": [
+   [
+    0.108,
+    0.283,
+    0.867,
+    0.175
+   ],
+   [
+    0.021,
+    0.512,
+    0.547,
+    0.179
+   ],
+   [
+    0.021,
+    0.741,
+    0.496,
+    0.179
+   ]
+  ],
+  "url": "https://archive.org/details/monumentagermani32pert/page/n645",
+  "who": "Salimbene of Parma",
+  "work": "Chronicle, under 1285",
+  "short": "Salimbene of Parma, 1285",
+  "lang": "la",
+  "how": "Salimbene, a Franciscan friar in northern Italy, wrote at the time.",
+  "text": "Item millesimo supraposito et in mense Novembris, in festo sancti Calixti ==versus orientalem partem matutinali hora due stelle videbantur coniuncte, et sic apparebant qualibet nocte multis diebus==, sed circa festum omnium sanctorum ==ceperunt disiungi et ab invicem separari.==",
+  "en": "Also in the year written above, in the month of November [an error for October], on the feast of Saint Calixtus [14 October], ==toward the east, in the hour before dawn, two stars were seen joined, and so they appeared every night for many days==, but about the feast of All Saints [1 November] ==they began to part and to move away from each other.==",
+  "at": {
+   "place": "Reggio Emilia",
+   "lat": 44.7,
+   "lon": 10.63,
+   "certainty": "region",
+   "date": "",
+   "culture": "Europe"
+  },
+  "gap": 1,
+  "print": "Printed in Hanover between 1905 and 1913 (Monumenta Germaniae Historica, Scriptores 32, p. 608)."
  },
  {
   "year": 1288,
@@ -3863,6 +4777,66 @@
   "url": "https://dl.ndl.go.jp/pid/991069/1/32"
  },
  {
+  "year": 1331,
+  "when": "Aug 25",
+  "title": "A bright star over the church all day",
+  "rank": 1,
+  "image": "planet-1331-aug25-sofia",
+  "w": 1000,
+  "h": 90,
+  "box": [
+   [
+    0.843,
+    0.325,
+    0.141,
+    0.198
+   ],
+   [
+    0.016,
+    0.622,
+    0.495,
+    0.267
+   ]
+  ],
+  "url": "https://archive.org/details/polnoesobranierusskihletopisejizdannoep81/page/n230",
+  "who": "The Sofia First Chronicle",
+  "work": "Under 6839 (1331)",
+  "short": "Sofia First Chronicle, 15th century",
+  "lang": "orv",
+  "how": "A chronicle put together in the 15th century from older yearly records of Novgorod and other cities.",
+  "text": "Въ то же время ==явися звѣзда свѣтла надъ церковію, стояше весь день свѣтяся.==",
+  "en": "At the same time ==a bright star appeared over the church and stood shining all day.==",
+  "at": {
+   "place": "Volodymyr",
+   "lat": 50.85,
+   "lon": 24.32,
+   "certainty": "named",
+   "date": "",
+   "culture": "Rus"
+  },
+  "gap": 110,
+  "print": "Printed in St. Petersburg in 1851 (Complete Collection of Russian Chronicles 5, p. 219)."
+ },
+ {
+  "year": 1340,
+  "when": "Jul 24",
+  "title": "A \"lucky star\" that an astronomer would not report",
+  "rank": 1,
+  "lang": "zh",
+  "who": "Yang Yu, an official of the Yuan bureau of astronomy",
+  "work": "Shanju xinhua (New Talk from a Mountain Dwelling), chapter 1",
+  "short": "Yang Yu, 1360",
+  "how": "Yang Yu wrote down his own memory about 20 years later.",
+  "print": "The text of the copy in the Siku Quanshu, as given by the Kanripo collection.",
+  "gap": 20,
+  "text": "後至元六年七月朔，靈臺即張某來請，甚急。及同到院，則李院使者肅衿以待，曰：「==夜來景星見==，此祥兆也。可即往奏聞，我輩當有厚賜。」余乃以奏目畫圖考之志書，殊異。……余曰：「==今見者惟靈臺監候六人也==，萬一或有天下共見之凶兆，當何如耶？」遂答曰：「伺再見即聞。」乃止。",
+  "en": "On the first day of the 7th month of the later 6th year of Zhiyuan [25 July 1340] a man named Zhang, an officer of the observatory, came to call me in great haste. When we reached the bureau, the director Li was waiting with a solemn face and said: “==In the night an auspicious star was seen==. This is a lucky omen. Go at once to report it to the throne, and we shall be richly rewarded.” I compared the drawing for the report with the books, and it was quite different. ... I said: “==Those who have seen it so far are only the six observers of the observatory==. What if there should be a bad omen that everyone under heaven sees?” So he answered: “We shall wait until it is seen again and then report it.” And the matter was dropped.",
+  "held": "No free scan was found. The link below opens the text in the Kanripo collection.",
+  "url": "https://github.com/kanripo/KR3l0081/blob/master/KR3l0081_001.txt",
+  "note": "The text goes on: “Nine days later Venus crossed the sky” in daylight.",
+  "at": "Dadu (Beijing)"
+ },
+ {
   "year": 1345,
   "when": "Aug 3",
   "title": "Venus seen by day",
@@ -4085,6 +5059,53 @@
   "url": "https://dl.ndl.go.jp/pid/991069/1/34"
  },
  {
+  "year": 1363,
+  "when": "May 27",
+  "title": "A tiny star by day over Paris",
+  "rank": 1,
+  "image": "planet-1363-may27-venette",
+  "w": 1000,
+  "h": 215,
+  "box": [
+   [
+    0.259,
+    0.28,
+    0.71,
+    0.179
+   ],
+   [
+    0.015,
+    0.524,
+    0.547,
+    0.201
+   ],
+   [
+    0.582,
+    0.763,
+    0.32,
+    0.204
+   ]
+  ],
+  "url": "https://archive.org/details/chroniquelatined02guiluoft/page/n396",
+  "who": "Jean de Venette, continuator of Guillaume de Nangis",
+  "lang": "la",
+  "at": {
+   "place": "Paris",
+   "lat": 48.86,
+   "lon": 2.35,
+   "certainty": "named",
+   "date": "",
+   "culture": "Francia"
+  },
+  "short": "Jean de Venette, about 1360",
+  "work": "Chronicle, under 1363",
+  "how": "A friar in Paris, who writes that he tells what he saw and heard.",
+  "text": "Eodem anno in vigilia sanctæ Trinitatis, visa fuit Parisius, ==ante meridiem vel circa horam tertiam, una stella valde parva in cœlo==, in parte ubi sol in meridie communiter solet esse, ==per aliquot dies.==",
+  "en": "In the same year, on the eve of the Holy Trinity, there was seen at Paris, ==before midday or about the third hour, a very small star in the sky==, in the part where the Sun is usually at midday, ==for some days.==",
+  "gap": 2,
+  "print": "Printed in Paris in 1843 in the edition of Hercule Géraud (volume 2, p. 325)."
+ },
+ {
   "year": 1366,
   "when": "Sep 11",
   "title": "Venus crossed the sky by day",
@@ -4209,6 +5230,33 @@
    ]
   ],
   "url": "https://dl.ndl.go.jp/pid/991069/1/35"
+ },
+ {
+  "year": 1375,
+  "when": "Jun-Jul",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Ngo Si Lien",
+  "how": "Compiled by Ngo Si Lien in 1479 from older Vietnamese chronicles.",
+  "gap": 104,
+  "work": "Dai Viet su ky toan thu, main annals 7",
+  "short": "Toan thu, printed 1884",
+  "print": "The edition of Hikida Toshiaki, printed in Japan in 1884.",
+  "lang": "zh",
+  "url": "https://archive.org/details/dai-viet-su-ky-toan-thu_202604/%C4%90%E1%BA%A1i%20Vi%E1%BB%87t%20s%E1%BB%AD%20k%C3%BD%20to%C3%A0n%20th%C6%B0%20vol%205/page/n24/mode/1up",
+  "text": "○夏六月，==金星晝見==。",
+  "en": "[In 1375], summer, 6th month, ==the metal star [Venus] was seen by day.==",
+  "image": "planet-1375-jun-jul-toanthu",
+  "w": 119,
+  "h": 900,
+  "box": [
+   [
+    0.143,
+    0.805,
+    0.29,
+    0.137
+   ]
+  ]
  },
  {
   "year": 1379,
@@ -4437,5 +5485,3312 @@
    ]
   ],
   "url": "https://dl.ndl.go.jp/pid/991069/1/36"
+ },
+ {
+  "year": 1426,
+  "when": "Oct 3",
+  "title": "A star that dimmed the Moon, then entered it",
+  "rank": 1,
+  "who": "Nakayama Sadachika, court noble",
+  "lang": "zh",
+  "work": "Satsukaiki, quoted in the Nochikagami, chapter 140",
+  "short": "Diary of Nakayama Sadachika",
+  "how": "From the author's own diary, as a history of the shoguns quotes it that was finished in 1853.",
+  "print": "Printed in Tokyo between 1902 and 1905. National Diet Library.",
+  "gap": 0,
+  "at": {
+   "place": "Kyoto",
+   "lat": 35.01,
+   "lon": 135.77,
+   "certainty": "region",
+   "date": "",
+   "culture": "Japan"
+  },
+  "text": "今夕。==月下方星出現。其光甚大。月被奪光==。其間一分許也。後聞。==星入月中==云々。希有事也。于時月光如皆虧蝕。件星若客星歟。",
+  "en": "This evening ==a star appeared below the Moon. Its light was very great, and the Moon was robbed of its light==. The distance between them was about one part. Later I heard that ==the star went into the Moon==. It is a rare thing. At that time the light of the Moon was as if it were wholly eclipsed. Was this star perhaps a guest star?",
+  "image": "planet-1426-oct3-satsukai",
+  "w": 188,
+  "h": 900,
+  "box": [
+   [
+    0.642,
+    0.304,
+    0.256,
+    0.601
+   ],
+   [
+    0.346,
+    0.31,
+    0.286,
+    0.17
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991114/1/195"
+ },
+ {
+  "year": 1437,
+  "when": "May 18",
+  "title": "A star that went through the Moon",
+  "rank": 1,
+  "who": "Prince Sadafusa, father of the emperor Go-Hanazono",
+  "how": "From the author's own diary, which he kept at Fushimi near Kyoto.",
+  "print": "Printed by the library of the imperial household between 1931 and 1935. National Diet Library, which marks the scan as public domain.",
+  "gap": 0,
+  "lang": "ja",
+  "work": "Kanmon nikki, 4th month of 1437",
+  "short": "Diary of Prince Sadafusa, 1437",
+  "at": {
+   "place": "Fushimi, near Kyoto",
+   "lat": 34.93,
+   "lon": 135.77,
+   "certainty": "named",
+   "date": "May 18",
+   "culture": "Japan"
+  },
+  "text": "抑戌時==星月中ニ入==、暫見之、==星月中を通て出了==、定恠異歟、",
+  "en": "Now, at the hour of the dog [7 to 9 p.m.] ==a star went into the Moon==. We watched it for a while. ==The star passed through the Moon and came out.== It must be an omen.",
+  "image": "planet-1437-may18-kanmon",
+  "w": 199,
+  "h": 900,
+  "box": [
+   [
+    0.527,
+    0.441,
+    0.148,
+    0.444
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/2591341/1/25"
+ },
+ {
+  "year": 1491,
+  "when": "Jun 3",
+  "title": "Stars at noon near the Moon in Rome",
+  "rank": 1,
+  "gap": 0,
+  "who": "Stefano Infessura",
+  "work": "Diario della città di Roma (Diary of the City of Rome)",
+  "short": "Infessura, diary of Rome, 1491",
+  "how": "Infessura, a clerk of the Senate of Rome, kept this diary of the city in his own time.",
+  "print": "Edited by Oreste Tommasini, printed in Rome in 1890.",
+  "lang": "la",
+  "text": "Post quae ==visae sunt stellae in coelo in meridie prope lunam, quae pariter ibat ante solem, et erat 25 aut 26 dies lunae;== propter quae omnes mirati sunt.",
+  "en": "After these things ==stars were seen in the sky at midday near the Moon, which likewise went before the Sun, and it was the 25th or 26th day of the Moon;== at which all marveled.",
+  "image": "planet-1491-jun3-infessura",
+  "w": 1000,
+  "h": 200,
+  "box": [
+   [
+    0.225,
+    0.293,
+    0.766,
+    0.186
+   ],
+   [
+    0.009,
+    0.522,
+    0.983,
+    0.182
+   ]
+  ],
+  "url": "https://archive.org/details/diariodellacitt01infeuoft/page/n311",
+  "at": {
+   "place": "Rome",
+   "lat": 41.9,
+   "lon": 12.5,
+   "certainty": "named",
+   "date": "",
+   "culture": "Europe"
+  }
+ },
+ {
+  "year": 1505,
+  "when": "Sep 29",
+  "title": "A great star that lit the road before dawn",
+  "rank": 1,
+  "gap": 278,
+  "who": "A continuator of Rolewinck, translated by Alexandre-Guy Pingré",
+  "work": "Cométographie 1 (History of Comets), p. 480",
+  "short": "Pingré, 1783, on 1505",
+  "how": "The book is a later compiler, printed 278 years after the event. Pingré gives a French translation of the words of an unnamed writer who continued the chronicle of Werner Rolewinck. We have not found the Latin text.",
+  "print": "Printed in Paris in 1783. Scan from the Internet Archive.",
+  "lang": "fr",
+  "text": "Vers la fête de Saint-Michel (29 Septembre), & vers la nouvelle Lune de Novembre (vers le 2 Octobre), ==on vit une grande Étoile nouvelle, quatre heures environ avant le jour:== elle duroit jusqu’à la huitième heure du jour, selon une horloge moyenne, secundùm medium horologium.",
+  "en": "About the feast of Saint Michael (29 September), and toward the new Moon of November (about 2 October), ==a great new star was seen, about four hours before day:== it lasted until the eighth hour of the day, by a mean clock.",
+  "image": "planet-1505-sep29-pingre",
+  "w": 1000,
+  "h": 362,
+  "box": [
+   [
+    0.718,
+    0.502,
+    0.271,
+    0.11
+   ],
+   [
+    0.04,
+    0.618,
+    0.865,
+    0.112
+   ]
+  ],
+  "url": "https://archive.org/details/comtographieou01ping/page/n499"
+ },
+ {
+  "year": 1510,
+  "when": "Sep-Oct",
+  "title": "Venus crossed the sky",
+  "rank": 1,
+  "who": "Pham Cong Tru",
+  "how": "From the part of the chronicle that Pham Cong Tru and other court historians finished in 1665.",
+  "gap": 155,
+  "work": "Dai Viet su ky toan thu, main annals 15",
+  "short": "Toan thu, printed 1884",
+  "print": "The edition of Hikida Toshiaki, printed in Japan in 1884.",
+  "lang": "zh",
+  "url": "https://archive.org/details/dai-viet-su-ky-toan-thu_202604/%C4%90%E1%BA%A1i%20Vi%E1%BB%87t%20s%E1%BB%AD%20k%C3%BD%20to%C3%A0n%20th%C6%B0%20vol%208/page/n31/mode/1up",
+  "text": "○秋八月，==太白經天==。",
+  "en": "[In 1510], autumn, 8th month, ==Venus crossed the sky [by day].==",
+  "image": "planet-1510-sep-oct-toanthu",
+  "w": 92,
+  "h": 900,
+  "box": [
+   [
+    0.074,
+    0.495,
+    0.381,
+    0.138
+   ]
+  ]
+ },
+ {
+  "year": 1513,
+  "when": "",
+  "title": "A bright star at noon over Cremona",
+  "rank": 1,
+  "gap": 70,
+  "who": "Ludovico Cavitelli",
+  "work": "Annales (Annals of Cremona), under the year 1513",
+  "short": "Cavitelli, annals of Cremona, 1513",
+  "how": "Cavitelli, a nobleman of Cremona, wrote annals of the city in the 16th century, some 70 years after this event.",
+  "print": "The first edition, printed at Cremona in 1588.",
+  "lang": "la",
+  "text": "& illic tunc ==stella summi fulgoris hora decima octaua conspecta uersus ibi baptisterium cum turmis papilionum.==",
+  "en": "and there at that time ==a star of the greatest brightness was seen at the eighteenth hour [about noon] toward the baptistery there, with swarms of butterflies.==",
+  "image": "planet-1513--cavitelli",
+  "w": 1000,
+  "h": 261,
+  "box": [
+   [
+    0.899,
+    0.232,
+    0.092,
+    0.128
+   ],
+   [
+    0.012,
+    0.405,
+    0.98,
+    0.185
+   ],
+   [
+    0.014,
+    0.598,
+    0.653,
+    0.173
+   ]
+  ],
+  "url": "https://archive.org/details/bub_gb_LIXjsfMAGIsC/page/n524",
+  "at": {
+   "place": "Cremona",
+   "lat": 45.13,
+   "lon": 10.02,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Europe"
+  },
+  "cite": "Cavitelli, Annales, 1513"
+ },
+ {
+  "year": 1514,
+  "when": "",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Pham Cong Tru",
+  "how": "From the part of the chronicle that Pham Cong Tru and other court historians finished in 1665.",
+  "gap": 151,
+  "work": "Dai Viet su ky toan thu, main annals 15",
+  "short": "Toan thu, printed 1884",
+  "print": "The edition of Hikida Toshiaki, printed in Japan in 1884.",
+  "lang": "zh",
+  "url": "https://archive.org/details/dai-viet-su-ky-toan-thu_202604/%C4%90%E1%BA%A1i%20Vi%E1%BB%87t%20s%E1%BB%AD%20k%C3%BD%20to%C3%A0n%20th%C6%B0%20vol%208/page/n42/mode/1up",
+  "text": "○是歲有==金星晝見==。○大洪水，城中湖池有大蛇入。",
+  "en": "In this year [1514] ==the metal star [Venus] was seen by day.== There was a great flood, and large snakes came into the lakes and ponds of the city.",
+  "image": "planet-1514-toanthu",
+  "w": 90,
+  "h": 900,
+  "box": [
+   [
+    0.141,
+    0.292,
+    0.389,
+    0.139
+   ]
+  ]
+ },
+ {
+  "year": 1518,
+  "when": "Sep-Oct",
+  "title": "Venus crossed the sky",
+  "rank": 1,
+  "who": "Pham Cong Tru",
+  "how": "From the part of the chronicle that Pham Cong Tru and other court historians finished in 1665.",
+  "gap": 147,
+  "work": "Dai Viet su ky toan thu, main annals 15",
+  "short": "Toan thu, printed 1884",
+  "print": "The edition of Hikida Toshiaki, printed in Japan in 1884.",
+  "lang": "zh",
+  "url": "https://archive.org/details/dai-viet-su-ky-toan-thu_202604/%C4%90%E1%BA%A1i%20Vi%E1%BB%87t%20s%E1%BB%AD%20k%C3%BD%20to%C3%A0n%20th%C6%B0%20vol%208/page/n54/mode/1up",
+  "text": "八月，==太白經天==。",
+  "en": "[In 1518], 8th month, ==Venus crossed the sky [by day].==",
+  "image": "planet-1518-sep-oct-toanthu",
+  "w": 111,
+  "h": 900,
+  "box": [
+   [
+    0.351,
+    0.106,
+    0.316,
+    0.137
+   ]
+  ]
+ },
+ {
+  "year": 1529,
+  "when": "Mar 12",
+  "title": "The Moon covered a star over Gdansk",
+  "rank": 1,
+  "gap": 20,
+  "who": "An unknown writer at Oliva",
+  "work": "Chronicle of the abbey of Oliva, under the year 1529",
+  "short": "Chronicle of Oliva, 1529",
+  "how": "The abbey of Oliva stands close to Gdansk. The number of years between the event and the writing is our guess.",
+  "print": "Printed in Scriptores rerum Prussicarum 5, Leipzig.",
+  "lang": "la",
+  "text": "Anno 1529 die 12 Martij ==visa est Gedani pellucida stella in medio lunae vesperi circa horam sextam.==",
+  "en": "In the year 1529, on 12 March, ==a bright star was seen at Gdansk in the middle of the Moon, in the evening about the sixth hour.==",
+  "image": "planet-1529-mar12-oliva",
+  "w": 1000,
+  "h": 177,
+  "box": [
+   [
+    0.368,
+    0.427,
+    0.567,
+    0.152
+   ],
+   [
+    0.01,
+    0.621,
+    0.335,
+    0.158
+   ]
+  ],
+  "url": "https://archive.org/details/scriptoresrerum00stregoog/page/n656",
+  "at": {
+   "place": "Gdansk",
+   "lat": 54.35,
+   "lon": 18.65,
+   "certainty": "named",
+   "date": "",
+   "culture": "Europe"
+  }
+ },
+ {
+  "year": 1535,
+  "when": "Oct",
+  "title": "Star seen by day at Milan, probably Venus",
+  "rank": 1,
+  "gap": 22,
+  "who": "Girolamo Cardano",
+  "work": "De rerum varietate (On the Variety of Things)",
+  "short": "Cardano, 1557",
+  "how": "Cardano, a physician of Milan, saw the star himself and wrote of it about 20 years later. He was at Milan with the whole town.",
+  "print": "An edition of 1557.",
+  "lang": "la",
+  "text": "==Stellas quoque die sereno bis uidisse Mediolani me memini cum tota ciuitate: alteram splendidissimam anno MDXI, cùm pulsi sunt Galli: aliam anno MDXXXV subobscuram, cùm mortuus est Franciscus Sfortia secundus.==",
+  "en": "==I remember that I, with the whole city, twice saw stars at Milan on a clear day: one very bright in the year 1511, when the French were driven out; another in the year 1535, somewhat dim, when Francesco Sforza the second died.==",
+  "image": "planet-1535-oct-cardan",
+  "w": 1000,
+  "h": 230,
+  "box": [
+   [
+    0.054,
+    0.199,
+    0.808,
+    0.151
+   ],
+   [
+    0.023,
+    0.33,
+    0.837,
+    0.161
+   ],
+   [
+    0.022,
+    0.485,
+    0.84,
+    0.138
+   ],
+   [
+    0.023,
+    0.646,
+    0.127,
+    0.148
+   ]
+  ],
+  "url": "https://archive.org/details/bub_gb_nznSgGjLE6QC/page/n545",
+  "at": {
+   "place": "Milan",
+   "lat": 45.46,
+   "lon": 9.19,
+   "certainty": "named",
+   "date": "",
+   "culture": "Europe"
+  }
+ },
+ {
+  "year": 1561,
+  "when": "May 18",
+  "title": "A strange star pierces the Moon",
+  "rank": 1,
+  "who": "Narushima Ryojo, historian of the shogunate",
+  "lang": "zh",
+  "work": "Nochikagami, chapter 332, Eiroku 4, 4th month",
+  "short": "Nochikagami, 1853",
+  "how": "A history of the Ashikaga shoguns that was compiled for the Tokugawa shogunate and finished in 1853, from diaries and chronicles of the time.",
+  "print": "Printed in Tokyo in 1905. National Diet Library.",
+  "gap": 292,
+  "at": "Japan",
+  "text": "五日甲子。==此夜。異星貫月==。",
+  "en": "[4th year of Eiroku, 4th month,] 5th day, jiazi [18 May 1561]: ==this night a strange star pierced the Moon==",
+  "image": "planet-1561-may18-nochi",
+  "w": 164,
+  "h": 900,
+  "box": [
+   [
+    0.306,
+    0.177,
+    0.392,
+    0.368
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991115/1/570"
+ },
+ {
+  "year": 1563,
+  "when": "May 24",
+  "title": "A star enters the Moon in Kyoto",
+  "rank": 1,
+  "who": "Unknown writer on the wars around Kyoto",
+  "lang": "zh",
+  "work": "Chokyo nengo Kinai heiranki, quoted in the Nochikagami, chapter 334",
+  "short": "Chronicle of the wars around Kyoto",
+  "how": "From a chronicle of the wars around the capital, as a history of the shoguns quotes it that was finished in 1853.",
+  "print": "Printed in Tokyo in 1905. National Diet Library.",
+  "gap": 20,
+  "at": {
+   "place": "Kyoto",
+   "lat": 35.01,
+   "lon": 135.77,
+   "certainty": "region",
+   "date": "",
+   "culture": "Japan"
+  },
+  "text": "長享年後畿內兵亂記云。五月==三日夜。星入月==。時人謂爲凶。",
+  "en": "The chronicle of the wars in the home provinces since the Chokyo years says: 5th month, ==3rd day [24 May 1563], at night a star entered the Moon==. The people of the time called it an evil sign.",
+  "image": "planet-1563-may24-nochi",
+  "w": 195,
+  "h": 900,
+  "box": [
+   [
+    0.4,
+    0.5,
+    0.135,
+    0.255
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991115/1/582"
+ },
+ {
+  "year": 1566,
+  "when": "Sep",
+  "title": "Venus by day when Suleiman died at Szigetvar",
+  "rank": 1,
+  "gap": 160,
+  "who": "Giacomo Laderchi",
+  "work": "Annales ecclesiastici (Annals of the Church), volume 35, section 302",
+  "short": "Laderchi, annals of the church, on 1566",
+  "how": "Laderchi continued the annals of Baronio and Rinaldi in the 18th century, some 160 years after the event, and speaks of older writers without naming them here.",
+  "print": "An edition of the 19th century.",
+  "lang": "la",
+  "text": "Solymani mortem ostensa in aere signa prænotasse, scriptores tradunt; nam in Hungaria, præsertim Possidonii, circa meridiem, ==stellam lucidam per aliquot dies apparuisse solem insequentem, narrant, quæ ab oriente in occidentem progrediens, mox evanuit;== eamque Veneris stellam extitisse, et Solymani, tum in Hungariam adventum, deinde mortem portendisse, astrologorum nonnulli existimarunt;",
+  "en": "Writers report that signs shown in the air foretold the death of Suleiman; for they tell that in Hungary, above all at Possidonium [probably Pozsony, now Bratislava], about midday, ==a bright star appeared for several days following the Sun, which went from east to west and soon vanished;== and some of the astrologers thought that it was the star Venus, and that it had foretold first the coming of Suleiman into Hungary and then his death.",
+  "image": "planet-1566-sep-laderchi",
+  "w": 1000,
+  "h": 596,
+  "box": [
+   [
+    0.01,
+    0.372,
+    0.981,
+    0.074
+   ],
+   [
+    0.008,
+    0.461,
+    0.984,
+    0.074
+   ],
+   [
+    0.009,
+    0.546,
+    0.811,
+    0.076
+   ]
+  ],
+  "url": "https://archive.org/details/annalesecclesias35barouoft/page/n169",
+  "at": {
+   "place": "Bratislava",
+   "lat": 48.14,
+   "lon": 17.11,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Europe"
+  }
+ },
+ {
+  "year": 1569,
+  "when": "about June",
+  "title": "A star at midday over the king's procession in Paris",
+  "rank": 1,
+  "gap": 10,
+  "who": "Claude Haton",
+  "work": "Mémoires (Memoirs), volume 2, pp. 912-913",
+  "short": "Claude Haton, memoirs, about 1580",
+  "how": "Haton, a priest at Provins, wrote down what he remembered of these years, and was not sure of the year.",
+  "print": "Printed in Paris in 1857.",
+  "lang": "fr",
+  "text": "==Une estoille fut veue en plain jour, environ midi et une heure, sur la ville de Paris,== ung jour et an que je ne puis précisément cotter à la vérité; et fut, comme il me semble, en l’une des années 1569, 1570 ou 1571, en ung jour d’esté, que MM. de Paris faisoient une procession généralle pour la paix de l’église et du royaume de France,",
+  "en": "==A star was seen in full day, about midday and one o’clock, over the city of Paris,== on a day and in a year that I cannot truly give exactly; and it was, as it seems to me, in one of the years 1569, 1570 or 1571, on a summer’s day, when the gentlemen of Paris were making a general procession for the peace of the church and of the kingdom of France,",
+  "image": "planet-1569-aboutjune-haton",
+  "w": 1000,
+  "h": 663,
+  "box": [
+   [
+    0.048,
+    0.122,
+    0.942,
+    0.054
+   ],
+   [
+    0.009,
+    0.191,
+    0.258,
+    0.043
+   ]
+  ],
+  "url": "https://archive.org/details/mmoiresdeclaudeh02hato/page/n405",
+  "at": "Paris"
+ },
+ {
+  "year": 1569,
+  "when": "about June",
+  "title": "A star at midday over the king's procession in Paris",
+  "rank": 2,
+  "gap": 0,
+  "who": "Yu Hui-chun, official in Seoul",
+  "work": "Miam ilgi (Diary of Miam), 5th day of the 6th month of 1569",
+  "short": "Yu Hui-chun, diary, 18 June 1569",
+  "how": "Yu kept this diary day by day.",
+  "print": "Printed in Seoul between 1936 and 1938. National Diet Library.",
+  "lang": "zh",
+  "text": "送白米二斗、今又送靑苽十五介·蔓靑菜來、○==未時、太白與日月並行、人皆見之==、",
+  "en": "[A neighbor] sent two pecks of white rice, and now has again sent fifteen green cucumbers and turnip greens. ==At the hour of wei [1 to 3 in the afternoon] the Great White [Venus] moved along with the Sun and the Moon, and everyone saw it.==",
+  "image": "planet-1569-aboutjune-miam",
+  "w": 86,
+  "h": 900,
+  "box": [
+   [
+    0.591,
+    0.594,
+    0.375,
+    0.392
+   ],
+   [
+    0.04,
+    0.004,
+    0.34,
+    0.042
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/2240418/1/12",
+  "at": "Seoul"
+ },
+ {
+  "year": 1572,
+  "when": "Jun 14",
+  "title": "Two stars following the Moon by day",
+  "rank": 1,
+  "who": "Mai Zhu and others",
+  "work": "Huguang tongzhi (gazetteer of the province of Huguang), chapter 1",
+  "short": "Huguang tongzhi, finished 1733",
+  "how": "Compiled about 160 years later from older gazetteers.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "五月，通山==月光晝見，月下有二星隨之==。",
+  "en": "[Longqing 6th year] 5th month [June-July 1572]. At Tongshan ==moonlight was seen by day, and below the Moon two stars followed it==.",
+  "gap": 161,
+  "image": "planet-1572-jun14-hg",
+  "w": 159,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.047,
+    0.48,
+    0.529
+   ]
+  ],
+  "url": "https://archive.org/details/06044137.cn/page/n114"
+ },
+ {
+  "year": 1572,
+  "when": "Aug 15",
+  "title": "A wonder star by day at Großenhain",
+  "rank": 1,
+  "gap": 216,
+  "who": "The town chronicle of Großenhain",
+  "work": "Materialien zur Großenhayner Stadtchronik (Materials for the Town Chronicle of Großenhain), p. 81",
+  "short": "Town chronicle of Großenhain, 1788",
+  "how": "The chronicle was put together in the 18th century, 216 years after the event. It does not name its source here.",
+  "print": "Printed in 1788.",
+  "lang": "de",
+  "text": "==1572 den 15 August ward bey Tage ein Wunderstern, der einen hellern Glanz als alle Sterne gehabt, gesehen.==",
+  "en": "==1572, on 15 August, a wonder star was seen by day, which had a brighter shine than all the stars.==",
+  "image": "planet-1572-aug15-grossenhain",
+  "w": 1000,
+  "h": 294,
+  "box": [
+   [
+    0.04,
+    0.276,
+    0.95,
+    0.201
+   ],
+   [
+    0.115,
+    0.407,
+    0.647,
+    0.133
+   ]
+  ],
+  "url": "https://archive.org/details/00103097bsb/page/n126",
+  "at": {
+   "place": "Großenhain",
+   "lat": 51.29,
+   "lon": 13.53,
+   "certainty": "named",
+   "date": "",
+   "culture": "Europe"
+  }
+ },
+ {
+  "year": 1578,
+  "when": "Dec 26",
+  "title": "Venus in rays, taken for a comet beside it",
+  "rank": 1,
+  "gap": 205,
+  "who": "Alexandre-Guy Pingré",
+  "work": "Cométographie 1 (History of Comets), p. 520",
+  "short": "Pingré, 1783, on December 1578",
+  "how": "The book is a later compiler, printed 205 years after the event. Pingré had the account from Simon Grynaeus, who saw Venus and wrote of it.",
+  "print": "Printed in Paris in 1783. Scan from the Internet Archive.",
+  "lang": "fr",
+  "text": "1578. Vers la fin de cette année, ==Simon Gryneus vit la planète de Vénus environnée d’un éclat extraordinaire.== Elle avoit paru avant le coucher du Soleil; elle étinceloit comme les Étoiles: ces apparences ne surprirent point Grynée; il savoit qu’elles avoient été souvent observées. Mais il vit d’autres phénomènes, qui, selon lui, ne pouvoient être attribués qu’à une Comète qui accompagnoit Vénus.",
+  "en": "1578. Toward the end of this year ==Simon Grynaeus saw the planet Venus surrounded by an extraordinary brightness.== It had appeared before sunset; it twinkled like the stars. These appearances did not surprise Grynaeus, who knew that they had often been observed. But he saw other phenomena, which in his view could only be put down to a comet that went with Venus.",
+  "image": "planet-1578-dec26-pingre",
+  "w": 1000,
+  "h": 606,
+  "box": [
+   [
+    0.632,
+    0.119,
+    0.36,
+    0.069
+   ],
+   [
+    0.01,
+    0.191,
+    0.915,
+    0.072
+   ]
+  ],
+  "url": "https://archive.org/details/comtographieou01ping/page/n539"
+ },
+ {
+  "year": 1580,
+  "when": "Jul",
+  "title": "A very bright star at the start of July",
+  "rank": 1,
+  "gap": 3,
+  "who": "Ludovico Cavitelli",
+  "work": "Annales (Annals of Cremona), under the year 1580",
+  "short": "Cavitelli, annals of Cremona, 1580",
+  "how": "Cavitelli, a nobleman of Cremona, wrote annals of the city in the 16th century, and was living when this was seen.",
+  "print": "The first edition, printed at Cremona in 1588.",
+  "lang": "la",
+  "text": "Et ==ad principium mensis Iulij conspecta fuit in aere stella lucidissima.==",
+  "en": "And ==at the beginning of the month of July a very bright star was seen in the air.==",
+  "image": "planet-1580-jul-cavitelli",
+  "w": 1000,
+  "h": 267,
+  "box": [
+   [
+    0.008,
+    0.406,
+    0.982,
+    0.186
+   ],
+   [
+    0.008,
+    0.6,
+    0.163,
+    0.122
+   ]
+  ],
+  "url": "https://archive.org/details/bub_gb_LIXjsfMAGIsC/page/n835",
+  "at": {
+   "place": "Cremona",
+   "lat": 45.13,
+   "lon": 10.02,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Europe"
+  }
+ },
+ {
+  "year": 1580,
+  "when": "Jul 26",
+  "title": "A star pierced the Moon",
+  "rank": 1,
+  "who": "Unknown chronicler of the Tsugaru domain",
+  "work": "Eiroku nikki, 6th month of 1580",
+  "short": "Chronicle of Tsugaru",
+  "how": "A chronicle of the Tsugaru domain in the far north of the main island, compiled later from older notes.",
+  "print": "A manuscript copy made in 1844. National Diet Library.",
+  "lang": "ja",
+  "gap": 50,
+  "at": {
+   "place": "Tsugaru",
+   "lat": 40.6,
+   "lon": 140.46,
+   "certainty": "region",
+   "date": "",
+   "culture": "Japan"
+  },
+  "text": "天正八年庚辰　六月十五日==星月を貫==由、此地ニてハ不見",
+  "en": "8th year of Tensho, gengchen, 6th month, 15th day [26 July 1580]: it is said that ==a star pierced the Moon==. It was not seen here.",
+  "note": "Ota Nanpo's list of signs in the sky reports under the same day that a star pierced the Moon.",
+  "image": "planet-1580-jul26-eiroku",
+  "w": 138,
+  "h": 900,
+  "box": [
+   [
+    0.348,
+    0.473,
+    0.228,
+    0.174
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/2532530/1/8"
+ },
+ {
+  "year": 1586,
+  "when": "Sep 15",
+  "title": "A star went into the Moon over Guangdong",
+  "rank": 1,
+  "image": "planet-1586-sep15-tushu",
+  "w": 227,
+  "h": 900,
+  "box": [
+   [
+    0.323,
+    0.753,
+    0.355,
+    0.238
+   ]
+  ],
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 56",
+  "short": "Guangdong tongzhi, quoted in 1726",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an official gazetteer of the province of Guangdong.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/47",
+  "gap": 140,
+  "lang": "zh",
+  "text": "按《廣東通志》：萬曆十四年秋八月，==星入月中==。",
+  "en": "The Guangdong tongzhi says: Wanli 14th year, autumn, 8th month [September-October 1586]: ==a star went into the Moon==."
+ },
+ {
+  "year": 1588,
+  "when": "Oct 18",
+  "title": "Sun, Moon and a large star in a row",
+  "rank": 1,
+  "image": "planet-1588-oct18-tushu",
+  "w": 260,
+  "h": 900,
+  "box": [
+   [
+    0.492,
+    0.643,
+    0.262,
+    0.35
+   ],
+   [
+    0.246,
+    0.007,
+    0.254,
+    0.176
+   ]
+  ],
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on the administrative regions, chapter 272",
+  "short": "Qingzhou gazetteer, quoted in 1726",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an older gazetteer of the prefecture of Qingzhou.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_084_(1700-1725).djvu/58",
+  "gap": 138,
+  "lang": "zh",
+  "text": "十六年，諸城八月二十八日申時，==日月並一大星排列一處==。",
+  "en": "16th year [1588], at Zhucheng, 8th month, 28th day, at the hour shen [3 to 5 in the afternoon]: ==the Sun and the Moon together with a large star were lined up in one place==."
+ },
+ {
+  "year": 1588,
+  "when": "Jul 4",
+  "title": "Venus crossed the sky amid haloes",
+  "rank": 1,
+  "who": "Pham Cong Tru",
+  "how": "From the part of the chronicle that Pham Cong Tru and other court historians finished in 1665.",
+  "gap": 77,
+  "work": "Dai Viet su ky toan thu, main annals 17",
+  "short": "Toan thu, printed 1884",
+  "print": "The edition of Hikida Toshiaki, printed in Japan in 1884.",
+  "lang": "zh",
+  "url": "https://archive.org/details/dai-viet-su-ky-toan-thu_202604/%C4%90%E1%BA%A1i%20Vi%E1%BB%87t%20s%E1%BB%AD%20k%C3%BD%20to%C3%A0n%20th%C6%B0%20vol%209/page/n31/mode/1up",
+  "text": "==○秋八月十一日，太白經天==。日月重暈，連月不解。大降重霧。大旱，禾苗枯死，人民流亡。",
+  "en": "[In 1588], ==autumn, on the 11th day of the 8th month [1 October], Venus crossed the sky [by day].== The Sun and the Moon had double haloes, which did not go away for months. Heavy fog came down. There was a great drought, the rice seedlings withered and died, and the people fled.",
+  "image": "planet-1588-jul4-toanthu",
+  "w": 122,
+  "h": 900,
+  "box": [
+   [
+    0.522,
+    0.746,
+    0.275,
+    0.251
+   ],
+   [
+    0.032,
+    0.043,
+    0.271,
+    0.101
+   ]
+  ],
+  "note": "The text on Wikisource, from another edition, gives “the 11th day of this month”, that is, of the 6th month (4 July)."
+ },
+ {
+  "year": 1593,
+  "when": "winter",
+  "title": "A star seen by day in Shandong",
+  "rank": 1,
+  "image": "planet-1593-winter-tushu",
+  "w": 249,
+  "h": 900,
+  "box": [
+   [
+    0.519,
+    0.936,
+    0.235,
+    0.057
+   ],
+   [
+    0.247,
+    0.007,
+    0.226,
+    0.214
+   ]
+  ],
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on the administrative regions, chapter 208",
+  "short": "Jinan gazetteer, quoted in 1726",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an older gazetteer of the prefecture of Jinan.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_079_(1700-1725).djvu/62",
+  "gap": 133,
+  "lang": "zh",
+  "text": "二十一年，長清大水。章丘普濟鎮民家有馬生卵。==冬，有星晝見==。",
+  "en": "21st year [of Wanli, 1593]: a great flood at Changqing. At the town of Puji in Zhangqiu a horse in a farmer's house laid an egg. ==In winter a star was seen by day==."
+ },
+ {
+  "year": 1595,
+  "when": "Aug 24-25",
+  "title": "A large star in the east with small stars gathered round it",
+  "rank": 1,
+  "image": "planet-1595-aug24-25-tushu",
+  "w": 172,
+  "h": 900,
+  "box": [
+   [
+    0.372,
+    0.548,
+    0.31,
+    0.44
+   ]
+  ],
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 56",
+  "short": "Guangdong tongzhi, quoted in 1726",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an official gazetteer of the province of Guangdong.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/48",
+  "gap": 131,
+  "lang": "zh",
+  "text": "按《廣東通志》：萬曆二十三年，==東〔方〕有大星，小星羣繞==。",
+  "en": "The Guangdong tongzhi says: Wanli 23rd year [1595]: ==in the east there was a large star, and small stars crowded round it==.",
+  "note": "One character after “east” did not print in this copy. The sense and the space ask for 方, “side”, as in “the eastern side”."
+ },
+ {
+  "year": 1598,
+  "when": "Apr 3",
+  "title": "A guest star puts out the light of the Pleiades",
+  "rank": 1,
+  "who": "Kim Ji-nam",
+  "work": "Yonggye yugo, chapter 1, note to a poem",
+  "short": "Kim Ji-nam, Yonggye yugo",
+  "how": "From a note to a poem that Kim Ji-nam wrote during the war with Japan. The note gives the words of another man, named Jeong.",
+  "print": "The text is that of the printed collected works, as the Institute for the Translation of Korean Classics gives it.",
+  "url": "https://db.itkc.or.kr/dir/node?dataId=ITKC_MO_0741A_0030_010_0440",
+  "gap": 0,
+  "lang": "zh",
+  "text": "二月廿八夜。==客星入旄頭。旄頭無光。==倭退之兆。鄭䨜言。",
+  "en": "On the night of the 28th of the 2nd month, ==a guest star entered Maotou [the Pleiades], and Maotou had no light.== It is a sign that the Japanese will withdraw. So said Jeong.",
+  "held": "A picture of the printed page is at the link, but its copyright status is uncertain, so it is not shown here. The old printings of this work are free of copyright: a reader who has access to one could contribute a photograph.",
+  "note": "The note gives no year. The poem speaks of seven years of war, which fits 1598, the seventh year of the war."
+ },
+ {
+  "year": 1604,
+  "when": "Jun 20",
+  "title": "A \"comet\" at noon over Moscow",
+  "rank": 1,
+  "gap": 8,
+  "who": "Konrad Bussow",
+  "work": "Moscow chronicle, in the Russian translation of Nikolai Ustryalov, p. 38",
+  "short": "Bussow, Moscow chronicle, about 1612",
+  "how": "Bussow, a German soldier, lived in Russia in these years and wrote in German. The page shows the Russian translation.",
+  "print": "Printed in 1859 in Accounts of Contemporaries about Dimitri the Pretender.",
+  "lang": "ru",
+  "text": "==1604 года, во второе воскресенье послѣ Сошествія святаго Духа, въ самый полдень, явилась не небѣ комета;== Русскіе смотрѣли на нее съ удивленіемъ, даже и тѣ, которые не вѣрили предзнаменованіямъ.",
+  "en": "==In the year 1604, on the second Sunday after the Descent of the Holy Spirit [Pentecost], right at noon, a comet appeared in the sky;== the Russians looked at it with wonder, even those who did not believe in omens.",
+  "image": "planet-1604-jun20-bussow",
+  "w": 1000,
+  "h": 291,
+  "box": [
+   [
+    0.075,
+    0.172,
+    0.916,
+    0.132
+   ],
+   [
+    0.009,
+    0.335,
+    0.731,
+    0.136
+   ]
+  ],
+  "url": "https://archive.org/details/skazanijasovremennikovodimitriisamozvant62/page/n53",
+  "at": "Moscow"
+ },
+ {
+  "year": 1604,
+  "when": "Jul 2",
+  "title": "Venus like a half moon beside Regulus",
+  "rank": 1,
+  "who": "Court record of King Seonjo, revised version",
+  "work": "Seonjo sujeong sillok, book 38",
+  "short": "Seonjo sujeong sillok, 1657",
+  "how": "Compiled by 1657, when the annals of the king were revised from other papers of the time.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/knb_13706006_001",
+  "gap": 53,
+  "lang": "zh",
+  "text": "乙酉，==金星形如半月，赤芒四出，與軒轅星相連如貫珠，良久乃復本形==。日官未及看候，命拿推。",
+  "en": "Day yiyou [2 July 1604]. ==The metal star [Venus] was shaped like a half moon. Red rays came out on its four sides, and it was joined to the stars of Xuanyuan [in Leo and Lynx] like beads on a string. After a long while it returned to its own form.== The officials of the calendar had not watched it in time. It was ordered to arrest and question them.",
+  "image": "planet-1604-jul2-sujeong",
+  "w": 86,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.411,
+    0.48,
+    0.588
+   ],
+   [
+    0.02,
+    0.022,
+    0.48,
+    0.342
+   ]
+  ]
+ },
+ {
+  "year": 1606,
+  "when": "Jun-Jul",
+  "title": "A star seen by day in Shanxi",
+  "rank": 1,
+  "image": "planet-1606-jun-jul-tushu",
+  "w": 202,
+  "h": 900,
+  "box": [
+   [
+    0.364,
+    0.252,
+    0.273,
+    0.252
+   ]
+  ],
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on the administrative regions, chapter 330",
+  "short": "Pingyang gazetteer, quoted in 1726",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an older gazetteer of the prefecture of Pingyang.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_089_(1700-1725).djvu/15",
+  "gap": 120,
+  "lang": "zh",
+  "text": "三十四年……==五月，星晝見==。",
+  "en": "[Wanli] 34th year [1606] ... ==5th month: a star was seen by day==."
+ },
+ {
+  "year": 1606,
+  "when": "after Mar 26",
+  "title": "A new star frightens Paris after the Easter storm",
+  "rank": 1,
+  "gap": 0,
+  "who": "Pierre de L’Estoile",
+  "work": "Mémoires-journaux (Diaries), volume 8, p. 213",
+  "short": "L’Estoile, diary, Paris, 1606",
+  "how": "L’Estoile, an official in Paris, kept a diary of what was seen and said in the city.",
+  "print": "Printed in Paris in the 1880s.",
+  "lang": "fr",
+  "text": "==Une nouvelle estoile, venant là-dessus à paroistre, donna nouvelles terreurs au peuple,== et matières de nouveaux discours aux curieux sur l’estat des affaires qui se remuoient, où toutesfois ils n’entendoient rien du tout.",
+  "en": "==A new star, coming to appear after this, gave new terrors to the people,== and to the curious matter for new talk on the state of the affairs that were stirring, of which however they understood nothing at all.",
+  "image": "planet-1606-aftermar26-lestoile",
+  "w": 714,
+  "h": 304,
+  "box": [
+   [
+    0.382,
+    0.41,
+    0.607,
+    0.09
+   ],
+   [
+    0.049,
+    0.537,
+    0.892,
+    0.1
+   ]
+  ],
+  "url": "https://archive.org/details/lestoile-memoires-journaux-de-pierre-de-lestoile-v-8-1602-1607/page/n218",
+  "at": "Paris"
+ },
+ {
+  "year": 1607,
+  "when": "Sep 25",
+  "title": "Guest stars in east and west as bright as the Moon",
+  "rank": 1,
+  "who": "Mibu Takasuke, secretary of the court",
+  "short": "Diary of Mibu Takasuke",
+  "how": "Written by the court secretary himself, day by day.",
+  "print": "Printed in Tokyo before 1931. National Diet Library.",
+  "lang": "zh",
+  "gap": 0,
+  "at": {
+   "place": "Kyoto",
+   "lat": 35.01,
+   "lon": 135.77,
+   "certainty": "region",
+   "date": "",
+   "culture": "Japan"
+  },
+  "work": "Takasuke sukune hinamiki, the diary of Mibu Takasuke, 8th month of 1607",
+  "text": "八月五日乙丑、晴、==東西客星出、如月光==、希代之由人々稱之、",
+  "en": "8th month, 5th day, yichou [25 September 1607]: clear. ==In the east and the west guest stars came out, like moonlight.== People call it a rare thing.",
+  "image": "planet-1607-sep25-takasuke",
+  "w": 134,
+  "h": 900,
+  "box": [
+   [
+    0.502,
+    0.619,
+    0.24,
+    0.228
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/782853/1/520"
+ },
+ {
+  "year": 1608,
+  "when": "Jul 3",
+  "title": "Guest star like moonlight in the southeast",
+  "rank": 1,
+  "who": "Mibu Takasuke, secretary of the court",
+  "short": "Diary of Mibu Takasuke",
+  "how": "Written by the court secretary himself, day by day.",
+  "print": "Printed in Tokyo before 1931. National Diet Library.",
+  "lang": "zh",
+  "gap": 0,
+  "at": {
+   "place": "Kyoto",
+   "lat": 35.01,
+   "lon": 135.77,
+   "certainty": "region",
+   "date": "",
+   "culture": "Japan"
+  },
+  "work": "Takasuke sukune hinamiki, the diary of Mibu Takasuke, 5th month of 1608",
+  "text": "五月廿一日丁未、晴、==東方現客星==、廿二日戊申、晴、==辰巳方客星如月光==、各驚目者也、及深更廻西方、",
+  "en": "5th month, 21st day, dingwei [3 July 1608]: clear. ==In the east a guest star appeared.== 22nd day, wushen: clear. ==The guest star in the southeast was like moonlight==, and it startled everyone's eyes. Late in the night it had gone round to the west.",
+  "image": "planet-1608-jul3-takasuke",
+  "w": 119,
+  "h": 900,
+  "box": [
+   [
+    0.554,
+    0.369,
+    0.247,
+    0.139
+   ],
+   [
+    0.199,
+    0.313,
+    0.283,
+    0.222
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/782854/1/550"
+ },
+ {
+  "year": 1614,
+  "when": "Feb 26",
+  "title": "A new star by day over Grenoble",
+  "rank": 1,
+  "gap": 51,
+  "who": "Claude Comiers",
+  "work": "La nature et presage des cometes (The Nature and Omen of Comets), p. 346",
+  "short": "Comiers, 1665, on 1614",
+  "how": "Comiers wrote 51 years after the event, in a book on comets that was printed at Lyon.",
+  "print": "Printed in Lyon in 1665. Scan from the Internet Archive.",
+  "lang": "fr",
+  "text": "Le 26. Fevrier de l’année 1614. pendant qu’à Grenoble on celebroit le Iubilé en l’Eglise de S. André, ==tout le monde vît depuis vne heure apres midy jusques à la nuit, vne Comete ou Etoile nouvelle au dessus du Pinacle.==",
+  "en": "On 26 February of the year 1614, while the Jubilee was being kept at Grenoble in the church of Saint-André, ==everybody saw, from one hour after noon until night, a comet or new star above the pinnacle.==",
+  "image": "planet-1614-feb26-comiers",
+  "w": 1000,
+  "h": 494,
+  "box": [
+   [
+    0.605,
+    0.386,
+    0.383,
+    0.098
+   ],
+   [
+    0.14,
+    0.502,
+    0.848,
+    0.122
+   ],
+   [
+    0.14,
+    0.627,
+    0.849,
+    0.099
+   ],
+   [
+    0.141,
+    0.74,
+    0.379,
+    0.103
+   ]
+  ],
+  "url": "https://archive.org/details/bub_gb_14L10T4GVgoC/page/n373",
+  "at": {
+   "place": "Grenoble",
+   "lat": 45.19,
+   "lon": 5.72,
+   "certainty": "named",
+   "date": "",
+   "culture": "Europe"
+  },
+  "cite": "Comiers 1665, p. 346"
+ },
+ {
+  "year": 1614,
+  "when": "Feb 10",
+  "title": "Guest star for which the shogun ordered prayers",
+  "rank": 1,
+  "who": "Gien, abbot of the Daigoji temple",
+  "lang": "ja",
+  "work": "Gien jugo nikki, the diary of Gien, 1st month of 1614",
+  "short": "Diary of the abbot Gien",
+  "how": "Written by the abbot himself, day by day.",
+  "print": "Printed in Tokyo before 1931. National Diet Library.",
+  "gap": 0,
+  "at": {
+   "place": "Kyoto",
+   "lat": 35.01,
+   "lon": 135.77,
+   "certainty": "region",
+   "date": "",
+   "culture": "Japan"
+  },
+  "text": "正月廿六日、==正月二日夜、客星出現==ニ付、大御所幷將軍御祈念可申由申來、御布施銀子廿枚云々、",
+  "en": "1st month, 26th day [6 March 1614]: ==because a guest star appeared on the night of the 2nd day of the 1st month [10 February]==, word has come that I am to pray for the retired shogun and the shogun. The offering is 20 pieces of silver.",
+  "image": "planet-1614-feb10-gien",
+  "w": 136,
+  "h": 900,
+  "box": [
+   [
+    0.53,
+    0.484,
+    0.261,
+    0.304
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/782862/1/195"
+ },
+ {
+  "year": 1617,
+  "when": "Oct 2",
+  "title": "Guest star in the east",
+  "rank": 1,
+  "who": "Iida Tadahiko, historian",
+  "short": "Dai Nihon yashi, 1851",
+  "how": "A later history of Japan, finished in 1851. It was put together from diaries and older chronicles.",
+  "print": "Printed in Tokyo in 1930. National Diet Library.",
+  "lang": "zh",
+  "work": "Dai Nihon yashi, chapter 9, Genna 3",
+  "gap": 234,
+  "text": "九月三日乙丑、==客星見東方==、",
+  "en": "[3rd year of Genna,] 9th month, 3rd day, yichou [2 October 1617]: ==a guest star was seen in the east==.",
+  "note": "In small letters the book names its source, the diary of the court secretary Mibu Takasuke.",
+  "image": "planet-1617-oct2-yashi",
+  "w": 102,
+  "h": 900,
+  "box": [
+   [
+    0.507,
+    0.974,
+    0.242,
+    0.024
+   ],
+   [
+    0.25,
+    0.093,
+    0.242,
+    0.095
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/1173149/1/67"
+ },
+ {
+  "year": 1618,
+  "when": "Jul 14",
+  "title": "Guest stars logged night after night for a year",
+  "rank": 1,
+  "who": "Mibu Takasuke, secretary of the court",
+  "short": "Diary of Mibu Takasuke",
+  "how": "Written by the court secretary himself, day by day.",
+  "print": "Printed in Tokyo in 1929. National Diet Library.",
+  "lang": "zh",
+  "gap": 0,
+  "at": {
+   "place": "Kyoto",
+   "lat": 35.01,
+   "lon": 135.77,
+   "certainty": "region",
+   "date": "",
+   "culture": "Japan"
+  },
+  "work": "Takasuke sukune hinamiki, the diary of Mibu Takasuke, 5th month of 1618",
+  "text": "五月廿二日、庚戌、晴、==東方客星出現、其光驚目了==、予始見之、",
+  "en": "5th month, 22nd day, gengxu [14 July 1618]: clear. ==In the east a guest star appeared, and its light startled the eye.== I saw it for the first time.",
+  "image": "planet-1618-jul14-takasuke",
+  "w": 139,
+  "h": 900,
+  "box": [
+   [
+    0.369,
+    0.416,
+    0.261,
+    0.352
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/3450649/1/410"
+ },
+ {
+  "year": 1620,
+  "when": "Jan 1",
+  "title": "Guest star in the west, again in March",
+  "rank": 1,
+  "who": "Iida Tadahiko, historian",
+  "short": "Dai Nihon yashi, 1851",
+  "how": "A later history of Japan, finished in 1851. It was put together from diaries and older chronicles.",
+  "print": "Printed in Tokyo in 1930. National Diet Library.",
+  "lang": "zh",
+  "work": "Dai Nihon yashi, chapter 9, Genna 5",
+  "gap": 231,
+  "text": "冬十一月==二十七日丙午、客星見西方==。",
+  "en": "[5th year of Genna,] winter, 11th month, ==27th day, bingwu [1 January 1620]: a guest star was seen in the west==",
+  "image": "planet-1620-jan1-yashi",
+  "w": 115,
+  "h": 900,
+  "box": [
+   [
+    0.551,
+    0.77,
+    0.227,
+    0.228
+   ],
+   [
+    0.221,
+    0.086,
+    0.259,
+    0.048
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/1173149/1/68"
+ },
+ {
+  "year": 1620,
+  "when": "Jan 1",
+  "title": "Guest star in the west, again in March",
+  "rank": 2,
+  "who": "Mibu Takasuke, secretary of the court",
+  "work": "Takasuke sukune hinamiki, 2nd month of 1620",
+  "short": "Diary of Mibu Takasuke, 1620",
+  "how": "Written by the court secretary himself, day by day.",
+  "print": "Dai Nihon shiryo, part 12, volume 35, Tokyo 1953.",
+  "held": "The page can be seen at the link, in a printed edition of the 1950s whose copyright status we could not settle.",
+  "lang": "zh",
+  "gap": 0,
+  "at": {
+   "place": "Kyoto",
+   "lat": 35.01,
+   "lon": 135.77,
+   "certainty": "region",
+   "date": "",
+   "culture": "Japan"
+  },
+  "text": "二月十三日、辛酉、晴、今宵==西方客星出現==、西方、左右有之、",
+  "en": "2nd month, 13th day, xinyou [16 March 1620]: clear. This evening ==guest stars appeared in the west==. In the west they stand to the left and the right.",
+  "url": "https://dl.ndl.go.jp/pid/3450655/1/89"
+ },
+ {
+  "year": 1621,
+  "when": "May 22",
+  "title": "Red star in the east",
+  "rank": 1,
+  "image": "planet-1621-may22-shilu",
+  "w": 234,
+  "h": 900,
+  "box": [
+   [
+    0.528,
+    0.786,
+    0.218,
+    0.21
+   ],
+   [
+    0.254,
+    0.007,
+    0.233,
+    0.293
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Xizong shilu, chapter 9",
+  "short": "Ming court annals, May 1621",
+  "how": "The annals of the Tianqi reign, compiled from the papers of the court and finished in 1637.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0197-367419/page/n102",
+  "gap": 16,
+  "lang": "zh",
+  "text": "日中有黑氣摩盪，==傍晚赤星見於東方，連日久矣==，欽天監不以聞，御史徐揚先陳時事及之。",
+  "en": "[Tianqi 1st year, 4th month:] In the Sun there was a black vapor that rocked, and ==toward evening a red star was seen in the east. This had gone on for many days==. The Directorate of Astronomy had not reported it. The censor Xu Yangxian spoke of it in a memorial on the affairs of the time."
+ },
+ {
+  "year": 1622,
+  "when": "Mar 21",
+  "title": "Guest star at Venus's brightest",
+  "rank": 1,
+  "who": "Iida Tadahiko, historian",
+  "short": "Dai Nihon yashi, 1851",
+  "how": "A later history of Japan, finished in 1851. It was put together from diaries and older chronicles.",
+  "print": "Printed in Tokyo in 1930. National Diet Library.",
+  "lang": "zh",
+  "work": "Dai Nihon yashi, chapter 9, Genna 8",
+  "gap": 229,
+  "text": "二月==十日丙子、客星見==、",
+  "en": "[8th year of Genna,] 2nd month, ==10th day, bingzi [21 March 1622]: a guest star was seen==",
+  "image": "planet-1622-mar21-yashi",
+  "w": 114,
+  "h": 900,
+  "box": [
+   [
+    0.362,
+    0.588,
+    0.275,
+    0.167
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/1173149/1/69"
+ },
+ {
+  "year": 1625,
+  "when": "May-Jul",
+  "title": "A star seen by day at Hejin",
+  "rank": 1,
+  "image": "planet-1625-may-jul-tushu",
+  "w": 162,
+  "h": 900,
+  "box": [
+   [
+    0.38,
+    0.154,
+    0.241,
+    0.252
+   ]
+  ],
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on the administrative regions, chapter 330",
+  "short": "Pingyang gazetteer, quoted in 1726",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an older gazetteer of the prefecture of Pingyang.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_089_(1700-1725).djvu/16",
+  "gap": 101,
+  "lang": "zh",
+  "text": "五年夏，==河津星晝見==。",
+  "en": "[Tianqi] 5th year, summer [1625]: ==at Hejin a star was seen by day==."
+ },
+ {
+  "year": 1625,
+  "when": "Aug 29",
+  "title": "A star went behind the crescent Moon before dawn",
+  "rank": 1,
+  "lang": "zh",
+  "who": "Zheng Zhongkui",
+  "work": "Er xin (New Things Heard)",
+  "short": "Zheng Zhongkui, 1630s",
+  "how": "Zheng Zhongkui collected notes on events of the time.",
+  "print": "The text as given in the open collection Daizhige, in simplified characters.",
+  "held": "No free scan was found. The text was read in the open collection Daizhige.",
+  "gap": 9,
+  "url": "https://zh.wikisource.org/wiki/%E8%80%B3%E6%96%B0",
+  "text": "七月二十七日，==昧旦有星入钩月中，为月所掩。须臾，出月上==。晦日复有一星昼见，与日并朗，时人咸耳目焉。",
+  "en": "[In the year yichou, 1625] 7th month, 27th day [29 August]: ==before dawn a star went into the hooked Moon and was covered by the Moon. After a short while it came out above the Moon==. On the last day of the month a star was again seen by day, as bright as the Sun. Everyone at the time heard of it and saw it.",
+  "at": "Jiangxi"
+ },
+ {
+  "year": 1630,
+  "when": "Aug 5",
+  "title": "A star appears at midday in Jinan",
+  "rank": 1,
+  "image": "planet-1630-aug5-tushu",
+  "w": 181,
+  "h": 900,
+  "box": [
+   [
+    0.335,
+    0.254,
+    0.33,
+    0.204
+   ]
+  ],
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on the administrative regions, chapter 208",
+  "short": "Jinan gazetteer, quoted in 1726",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an older gazetteer of the prefecture of Jinan.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_079_(1700-1725).djvu/63",
+  "gap": 96,
+  "lang": "zh",
+  "text": "六月二十七日，==日中星現==。",
+  "en": "[Chongzhen 3rd year] 6th month, 27th day [5 August 1630]: ==at midday a star appeared==.",
+  "note": "The words can also mean “in the Sun a star appeared”."
+ },
+ {
+  "year": 1630,
+  "when": "Jun 8",
+  "title": "A star at noon on the birthday of Charles II",
+  "rank": 1,
+  "gap": 0,
+  "who": "D. Seys, of All Souls College, Oxford",
+  "work": "Poem in Britanniae natalis (Birthday of Britain), Oxford 1630",
+  "short": "Seys, Oxford poem, 1630",
+  "how": "Members of the University of Oxford wrote the poems of this book for the birth of the prince.",
+  "print": "Printed at Oxford in 1630.",
+  "lang": "la",
+  "text": "==Sol licèt extinguat majori lumine stellas, Emicuit medio Lucifer ille die.== Protinus in te omnes veneres Venus alma locavit, Et vultu cæpit clarior esse tuo.",
+  "en": "==Though the Sun puts out the stars with its greater light, that Lucifer [the morning star] flashed out in the middle of the day.== At once kindly Venus set all her graces in you, and began to be brighter in your face.",
+  "image": "planet-1630-jun8-seys",
+  "w": 860,
+  "h": 364,
+  "box": [
+   [
+    0.012,
+    0.331,
+    0.628,
+    0.113
+   ],
+   [
+    0.058,
+    0.441,
+    0.505,
+    0.085
+   ]
+  ],
+  "url": "https://archive.org/details/bim_early-english-books-1475-1640_britanni-natalis_oxford-university_1630/page/n29",
+  "at": "London",
+  "note": "The name of the poet stands at the end of the poem, on the next page."
+ },
+ {
+  "year": 1630,
+  "when": "Aug 16",
+  "title": "Guest star in the east",
+  "rank": 1,
+  "who": "Iida Tadahiko, historian",
+  "short": "Dai Nihon yashi, 1851",
+  "how": "A later history of Japan, finished in 1851. It was put together from diaries and older chronicles.",
+  "print": "Printed in Tokyo in 1930. National Diet Library.",
+  "lang": "zh",
+  "work": "Dai Nihon yashi, chapter 10, Kan'ei 7",
+  "gap": 221,
+  "text": "==八日丙戌、客星見東方==、",
+  "en": "[7th year of Kan'ei, 7th month,] ==8th day, bingxu [16 August 1630]: a guest star was seen in the east==.",
+  "note": "In small letters the book names its source, the diary of the court secretary Mibu Takasuke.",
+  "image": "planet-1630-aug15-yashi",
+  "w": 124,
+  "h": 900,
+  "box": [
+   [
+    0.399,
+    0.372,
+    0.204,
+    0.217
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/1173149/1/72"
+ },
+ {
+  "year": 1632,
+  "when": "Jun 1",
+  "title": "Two morning stars rise together at Zhangzhou",
+  "rank": 1,
+  "image": "planet-1632-jun1-fujian",
+  "w": 222,
+  "h": 900,
+  "box": [
+   [
+    0.503,
+    0.546,
+    0.31,
+    0.454
+   ],
+   [
+    0.186,
+    0.065,
+    0.299,
+    0.636
+   ]
+  ],
+  "url": "https://archive.org/details/06041773.cn/page/n147",
+  "lang": "zh",
+  "who": "Hao Yulin and others",
+  "work": "Fujian tongzhi (gazetteer of the province of Fujian), chapter 65",
+  "short": "Fujian tongzhi, finished 1737",
+  "how": "Compiled about 105 years later from older gazetteers of the prefecture of Zhangzhou.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "gap": 105,
+  "text": "崇禎四年四月，海澄降赤雨。==五年三月十四日晨，有二啓明並起相映，至十七日乃止==。",
+  "en": "Chongzhen 4th year, 4th month: red rain fell at Haicheng. ==5th year, 3rd month, 14th day [2 May 1632], at dawn, two morning stars rose together and shone on each other. This went on until the 17th day==",
+  "at": "Zhangzhou"
+ },
+ {
+  "year": 1637,
+  "when": "Aug 27",
+  "title": "A star that went through the Moon",
+  "rank": 1,
+  "who": "Ota Nanpo, writer in Edo",
+  "work": "Ichiwa ichigen, chapter 13",
+  "short": "Ota Nanpo's notebook",
+  "how": "From a list of signs in the sky in the large notebook of a writer and official in Edo.",
+  "print": "Collected works, volume 4, Tokyo 1908. National Diet Library.",
+  "lang": "zh",
+  "at": {
+   "place": "Edo (Tokyo)",
+   "lat": 35.68,
+   "lon": 139.75,
+   "certainty": "region",
+   "date": "",
+   "culture": "Japan"
+  },
+  "gap": 160,
+  "text": "寛永十四年七月八日　==星貫月==",
+  "en": "14th year of Kan'ei, 7th month, 8th day [27 August 1637]: ==a star pierced the Moon==.",
+  "note": "The small letters give the war at Shimabara in the 11th month as the misfortune that followed.",
+  "image": "planet-1637-aug27-nanpo",
+  "w": 179,
+  "h": 900,
+  "box": [
+   [
+    0.401,
+    0.535,
+    0.214,
+    0.12
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/993339/1/178"
+ },
+ {
+  "year": 1644,
+  "when": "Feb 11",
+  "title": "Saturn goes behind the Moon as the Ming falls",
+  "rank": 1,
+  "image": "planet-1644-feb11-tushu",
+  "w": 188,
+  "h": 900,
+  "box": [
+   [
+    0.33,
+    0.447,
+    0.341,
+    0.301
+   ]
+  ],
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on the administrative regions, chapter 108",
+  "short": "Zhending gazetteer, quoted in 1726",
+  "how": "The encyclopedia, printed in 1726, copies this entry from an older gazetteer of the prefecture of Zhending.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_071_(1700-1725).djvu/121",
+  "gap": 82,
+  "lang": "zh",
+  "text": "十七年甲申，春正四日==酉時，有星入月==。",
+  "en": "[At Gaoyi,] 17th year, jiashen, spring, 1st month, 4th day [11 February 1644], ==at the hour you [5 to 7 in the evening], a star entered the Moon==."
+ },
+ {
+  "year": 1644,
+  "when": "May-Jun",
+  "title": "Venus crossed the sky",
+  "rank": 1,
+  "who": "Pham Cong Tru",
+  "how": "From the part of the chronicle that Pham Cong Tru and other court historians finished in 1665.",
+  "gap": 21,
+  "work": "Dai Viet su ky toan thu, main annals 18",
+  "short": "Toan thu, printed 1884",
+  "print": "The edition of Hikida Toshiaki, printed in Japan in 1884.",
+  "lang": "zh",
+  "url": "https://archive.org/details/dai-viet-su-ky-toan-thu_202604/%C4%90%E1%BA%A1i%20Vi%E1%BB%87t%20s%E1%BB%AD%20k%C3%BD%20to%C3%A0n%20th%C6%B0%20vol%209/page/n81/mode/1up",
+  "text": "甲申福泰二年（明崇禎十七年）夏四月，==太白經天==。",
+  "en": "In the year jiashen, the 2nd year of Phuc Thai (the 17th year of Chongzhen of the Ming) [1644], summer, 4th month, ==Venus crossed the sky [by day].==",
+  "image": "planet-1644-may-jun-toanthu",
+  "w": 111,
+  "h": 900,
+  "box": [
+   [
+    0.386,
+    0.465,
+    0.324,
+    0.142
+   ]
+  ],
+  "at": "Vietnam"
+ },
+ {
+  "year": 1652,
+  "when": "Nov 14",
+  "title": "A bright star over Prague in the afternoon",
+  "rank": 1,
+  "gap": 0,
+  "who": "A Dutch newspaper",
+  "work": "Tijdinghe uyt verscheyden Quartieren (News from Various Quarters), 1652, no. 48, letter from Prague of the 16th",
+  "short": "Dutch newspaper, Prague, November 1652",
+  "how": "The letter was written at Prague in the same week.",
+  "print": "The original newspaper, from the Dutch newspaper archive Delpher.",
+  "lang": "nl",
+  "text": "Den 14 deses heeft Keyserlijcke Majesteyt de Cheur-Vorst van Saxen de visite gegeven, en inde twee uren by gemelte Cheur-Vorst gebleven, soude in ’t lest van dese maent naer Regensburgh verreysen. ==Dese weecke is vanden middagh aen tot den avondt toe, (terwijle Keyserlijcke Majesteyt by Cheur-Saxen is gheweest) een schoone lichte Sterre aenden Hemel gesien.==",
+  "en": "On the 14th of this month His Imperial Majesty paid a visit to the Elector of Saxony, and stayed two hours with the said Elector; he was to leave for Regensburg at the end of this month. ==This week, from midday until evening (while His Imperial Majesty was with the Elector of Saxony), a fine bright star was seen in the sky.==",
+  "image": "planet-1650-dec14-tijdinghe",
+  "w": 1000,
+  "h": 519,
+  "box": [
+   [
+    0.49,
+    0.505,
+    0.505,
+    0.095
+   ],
+   [
+    0.009,
+    0.6,
+    0.976,
+    0.102
+   ],
+   [
+    0.008,
+    0.693,
+    0.982,
+    0.1
+   ],
+   [
+    0.011,
+    0.786,
+    0.981,
+    0.098
+   ],
+   [
+    0.011,
+    0.879,
+    0.144,
+    0.091
+   ]
+  ],
+  "url": "https://resolver.kb.nl/resolve?urn=ddd:010633831:mpeg21:a0004",
+  "at": {
+   "place": "Prague",
+   "lat": 50.08,
+   "lon": 14.43,
+   "certainty": "named",
+   "date": "",
+   "culture": "Europe"
+  }
+ },
+ {
+  "year": 1654,
+  "when": "autumn",
+  "title": "Star seen by day at Taiping",
+  "rank": 1,
+  "who": "Jueluo Shilin and others",
+  "work": "Shanxi tongzhi (gazetteer of the province of Shanxi), chapter 163",
+  "short": "Shanxi tongzhi, finished 1734",
+  "how": "Compiled 80 years later from older gazetteers of the towns of Shanxi.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "秋，平順産嘉禾，太平瑞穀一莖二三穗，==有星晝見，蝗多不食稼==。",
+  "en": "[Shunzhi 11th year] autumn [1654]. At Pingshun lucky grain grew. At Taiping there was lucky millet with two or three ears on one stalk; ==a star was seen by day, and most of the locusts did not eat the crops==.",
+  "gap": 80,
+  "image": "planet-1654-autumn-sx",
+  "w": 155,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.285,
+    0.481,
+    0.434
+   ]
+  ],
+  "url": "https://archive.org/details/06046201.cn/page/n84"
+ },
+ {
+  "year": 1654,
+  "when": "Mar 4",
+  "title": "A star in the south at midday, and London ran to see it",
+  "rank": 1,
+  "gap": 0,
+  "who": "A Dutch newspaper",
+  "work": "Ordinaris dingsdaeghse courante (Tuesday newspaper), 17 March 1654, letter from London of 5 March",
+  "short": "Dutch newspaper, 17 March 1654",
+  "how": "The letter was written at London on the day after the star was seen.",
+  "print": "The original newspaper, from the Dutch newspaper archive Delpher.",
+  "lang": "nl",
+  "text": "==Op gisteren is alhier op den vollen middagh by seer klaer ende helder weer een sterre in ’t Zuyden gesien geweest, daer vele menschen nae liepen ende groot wonders van maeckten.==",
+  "en": "==Yesterday at full midday, in very clear and bright weather, a star was seen here in the south, after which many people ran, and which they thought a great wonder.==",
+  "image": "planet-1654-mar4-courante",
+  "w": 1000,
+  "h": 329,
+  "box": [
+   [
+    0.059,
+    0.198,
+    0.936,
+    0.149
+   ],
+   [
+    0.008,
+    0.344,
+    0.987,
+    0.279
+   ],
+   [
+    0.011,
+    0.466,
+    0.984,
+    0.183
+   ],
+   [
+    0.011,
+    0.656,
+    0.622,
+    0.145
+   ]
+  ],
+  "url": "https://resolver.kb.nl/resolve?urn=ddd:010680532:mpeg21:a0006",
+  "at": {
+   "place": "London",
+   "lat": 51.51,
+   "lon": -0.13,
+   "certainty": "named",
+   "date": "",
+   "culture": "Europe"
+  }
+ },
+ {
+  "year": 1654,
+  "when": "Jun 17",
+  "title": "A star at noon over Vienna before a king died",
+  "rank": 1,
+  "gap": 59,
+  "who": "Hiob Ludolff",
+  "work": "Allgemeine Schau-Bühne der Welt (General Theater of the World), part 3, columns 466-467",
+  "short": "Ludolff, 1713, on 1654",
+  "how": "Ludolff’s history of the 17th century was printed 59 years after the event. The note goes on to name the Theatrum Europaeum and other books.",
+  "print": "Printed in 1713. The picture joins the foot of one page and the top of the next.",
+  "lang": "de",
+  "text": "In eben diesem Monat, und zwar am 17. Tage Junii, ==zeigte sich zu Wien am hellen Mittage gegen Norden ein ungewöhnlicher Stern,== der schnell gegen Osten lieff. Seine Grösse war kaum als ein Groschen anzusehen, und der Schein sehr trübe oder dunckel.",
+  "en": "In this same month, on the 17th day of June, ==an unusual star showed itself at Vienna at bright midday toward the north,== which ran quickly toward the east. Its size was hardly to be taken for that of a groschen [a small coin], and its light was very dull or dark.",
+  "image": "planet-1654-jun17-ludolff",
+  "w": 1000,
+  "h": 264,
+  "box": [
+   [
+    0.736,
+    0.016,
+    0.264,
+    0.12
+   ],
+   [
+    0.089,
+    0.144,
+    0.7,
+    0.12
+   ]
+  ],
+  "url": "https://archive.org/details/10940641bsb/page/n260",
+  "at": {
+   "place": "Vienna",
+   "lat": 48.21,
+   "lon": 16.37,
+   "certainty": "named",
+   "date": "",
+   "culture": "Europe"
+  }
+ },
+ {
+  "year": 1660,
+  "when": "Feb-Mar",
+  "title": "Rome speculates about a new star in the east",
+  "rank": 1,
+  "gap": 0,
+  "who": "Haerlemse Courant",
+  "work": "Haerlemse Dingsdaeghse Courant (Tuesday newspaper of Haarlem), no. 12, 23 March 1660, letter from Rome of 28 February",
+  "short": "Haarlem newspaper, 23 March 1660",
+  "how": "The letter was written at Rome while the star was in the sky.",
+  "print": "The original newspaper, from the Dutch newspaper archive Delpher.",
+  "lang": "nl",
+  "text": "==De nieuwe Sterre nae het Oosten neemt noch daeghelijcks toe, daer uyt noch al nieuwe speculatien ghevonden werden==",
+  "en": "==The new star toward the east still grows daily, from which ever new speculations are drawn.==",
+  "image": "planet-1660-feb-mar-haarlem2",
+  "w": 1000,
+  "h": 284,
+  "box": [
+   [
+    0.695,
+    0.209,
+    0.295,
+    0.131
+   ],
+   [
+    0.035,
+    0.332,
+    0.955,
+    0.172
+   ],
+   [
+    0.038,
+    0.507,
+    0.583,
+    0.146
+   ]
+  ],
+  "url": "https://resolver.kb.nl/resolve?urn=ddd:010900217:mpeg21:a0001",
+  "at": {
+   "place": "Rome",
+   "lat": 41.9,
+   "lon": 12.5,
+   "certainty": "named",
+   "date": "",
+   "culture": "Europe"
+  }
+ },
+ {
+  "year": 1665,
+  "when": "Apr-Jun",
+  "title": "A star seen from noon to evening at Stockholm",
+  "rank": 1,
+  "gap": 0,
+  "who": "Nicolaas Heinsius",
+  "work": "Letter from Stockholm, June 1665, in Lubienietzki, Theatrum cometicum, p. 289",
+  "short": "Heinsius, Stockholm, June 1665",
+  "how": "Heinsius, a Dutch envoy in Sweden, wrote this in a letter to Stanisław Lubieniecki at Hamburg, who printed it.",
+  "print": "The Theatrum cometicum of Lubieniecki, in the printing of 1681.",
+  "lang": "la",
+  "text": "==Stellam ipso meridie ad vesperam usquè diurno cælo antè duos propemodum menses in hac conspectam civitate à plurimis scio: quo apparuerit die non satis memini.==",
+  "en": "==I know that a star was seen in this city by very many people, from midday itself until evening, in the daytime sky, nearly two months ago: on what day it appeared I do not well remember.==",
+  "image": "planet-1665-apr-jun-heinsius",
+  "w": 1000,
+  "h": 198,
+  "box": [
+   [
+    0.247,
+    0.348,
+    0.643,
+    0.15
+   ],
+   [
+    0.009,
+    0.494,
+    0.88,
+    0.17
+   ],
+   [
+    0.008,
+    0.648,
+    0.373,
+    0.162
+   ]
+  ],
+  "url": "https://archive.org/details/bub_gb_ed6PpMG3aVsC/page/n352",
+  "at": {
+   "place": "Stockholm",
+   "lat": 59.33,
+   "lon": 18.07,
+   "certainty": "named",
+   "date": "",
+   "culture": "Europe"
+  }
+ },
+ {
+  "year": 1665,
+  "when": "Jan 10-12",
+  "title": "The demon star of Kochi was Venus",
+  "rank": 1,
+  "who": "Katsurai Soan, a boy of 13",
+  "work": "Diary, 11th month of 1664, copied in the Nanroshi, volume 110",
+  "short": "Diary of Katsurai Soan, 1665",
+  "how": "The boy's own diary with his drawing, in a later copy.",
+  "print": "Nanroshi, a manuscript on the province of Tosa. National Diet Library.",
+  "lang": "ja",
+  "gap": 0,
+  "at": "Kochi",
+  "text": "又今夜坤ノ方ニ五寸六寸廻り程成星御座候也、==又光りあんどうの光の如し==、[...]それを時の人角と云、又角あるに付==星の名を鬼星と云也==",
+  "en": "Also tonight [25th day, 10 January 1665] there is a star in the southwest, about five or six sun around. ==Its light is like the light of a paper lantern.== [...] People now call this [the rays] horns, and because it has horns ==they call the star the demon star==.",
+  "note": "In the drawing the black disk is this star and the shape with the tail is the comet. A line joins each to the words about it.",
+  "image": "planet-1665-jan10-12-soan",
+  "w": 432,
+  "h": 900,
+  "box": [
+   [
+    0.418,
+    0.712,
+    0.068,
+    0.26
+   ],
+   [
+    0.28,
+    0.033,
+    0.071,
+    0.162
+   ],
+   [
+    0.017,
+    0.029,
+    0.069,
+    0.348
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/2553566/1/43"
+ },
+ {
+  "year": 1668,
+  "when": "Jun 14",
+  "title": "Venus by day, and an answer that did not satisfy",
+  "rank": 1,
+  "lang": "zh",
+  "who": "Dong Han of Songjiang",
+  "work": "Sangang shilüe (Notes from Sangang), chapter 5",
+  "short": "Dong Han, 1690s",
+  "how": "Dong Han noted events of the time year by year.",
+  "print": "The text as given on Wikisource.",
+  "held": "No free scan was found. The text was read on Wikisource.",
+  "gap": 29,
+  "url": "https://zh.wikisource.org/wiki/三岡識略/卷05",
+  "text": "==五月初六日，太白晝見。六月初九日，太白經天，經二十餘日而滅==。欽天監上言：金星四月二十五日起，至五月十三日滅，星體微暗，不足為異。然六月所見者，又屬何星？",
+  "en": "==5th month, 6th day [14 June 1668]: Venus was seen by day. 6th month, 9th day [17 July]: Venus crossed the sky. It went out after more than twenty days==. The Directorate of Astronomy reported to the throne: “Venus [was seen by day] from the 25th day of the 4th month and went out on the 13th day of the 5th month. The body of the star was faint. It is not to be thought strange.” But what star, then, was the one seen in the 6th month?"
+ },
+ {
+  "year": 1670,
+  "when": "Jan-Apr",
+  "title": "The star that chose a pope",
+  "rank": 1,
+  "gap": 1,
+  "who": "Agraz",
+  "work": "Oratio (Speech before Pope Clement X, for the king and the queen mother of Spain), p. 6",
+  "short": "Agraz, speech before Clement X, 1671",
+  "how": "The speech was given in Rome less than a year after the election, before the pope whom it praises.",
+  "print": "Printed in 1671.",
+  "lang": "la",
+  "text": "quinimo, hoc cœli prægestientis symbolo, ==visoque pluries inter diem sidere, tuos primùm super lares emicante, mox inde ad Vaticanum, veluti futuri nuncio, progrediente,== ita cunctorum præsagia firmata sunt, vt comitiorum moras propemodum increparent;",
+  "en": "indeed, by this token of a sky that rejoiced beforehand, ==and by a star seen several times during the day, which flashed out first over your house, and then went on from there to the Vatican, like a messenger of what was to come,== the forebodings of all were made so firm that they all but scolded the delays of the assembly [the conclave];",
+  "image": "planet-1670-jan-apr-agraz",
+  "w": 1000,
+  "h": 381,
+  "box": [
+   [
+    0.723,
+    0.16,
+    0.263,
+    0.105
+   ],
+   [
+    0.011,
+    0.293,
+    0.976,
+    0.105
+   ],
+   [
+    0.011,
+    0.438,
+    0.976,
+    0.105
+   ],
+   [
+    0.011,
+    0.578,
+    0.409,
+    0.105
+   ]
+  ],
+  "url": "https://archive.org/details/bub_gb_g-wKeDmzh6MC/page/n5",
+  "at": {
+   "place": "Rome",
+   "lat": 41.9,
+   "lon": 12.5,
+   "certainty": "named",
+   "date": "",
+   "culture": "Europe"
+  }
+ },
+ {
+  "year": 1670,
+  "when": "Feb 11",
+  "title": "A new star with rays, from 6 to 9 in the evening",
+  "rank": 1,
+  "gap": 0,
+  "who": "Oprechte Haerlemse Courant",
+  "work": "Oprechte Haerlemse Courant (newspaper of Haarlem), 27 February 1670, letter from Regensburg of 11 February",
+  "short": "Haarlem newspaper, 27 February 1670",
+  "how": "The letter was written at Regensburg while the star was in the sky.",
+  "print": "The original newspaper, from the Dutch newspaper archive Delpher.",
+  "lang": "nl",
+  "text": "==Men siet hier van 6 tot 9 uren ’s Avondts een nieuwe Sterre, van extraordinaris groote, uytschietende verscheyde Straelen.==",
+  "en": "==Here from 6 to 9 o’clock in the evening a new star is seen, of extraordinary size, shooting out several rays.==",
+  "image": "planet-1670-feb11-haarlem",
+  "w": 1000,
+  "h": 256,
+  "box": [
+   [
+    0.905,
+    0.249,
+    0.09,
+    0.137
+   ],
+   [
+    0.02,
+    0.386,
+    0.972,
+    0.21
+   ],
+   [
+    0.02,
+    0.573,
+    0.925,
+    0.21
+   ]
+  ],
+  "url": "https://resolver.kb.nl/resolve?urn=ddd:010926928:mpeg21:a0003",
+  "at": {
+   "place": "Regensburg",
+   "lat": 49.02,
+   "lon": 12.1,
+   "certainty": "named",
+   "date": "",
+   "culture": "Europe"
+  }
+ },
+ {
+  "year": 1673,
+  "when": "Aug 29",
+  "title": "A comet star in the east, brighter than the evening star",
+  "rank": 1,
+  "gap": 0,
+  "who": "Oprechte Haerlemse Courant",
+  "work": "Oprechte Haerlemse Dingsdaegse Courant (newspaper of Haarlem), no. 40, 3 October 1673, letter from Lisbon of 29 August",
+  "short": "Haarlem newspaper, 3 October 1673",
+  "how": "The letter was written at Lisbon while the star was in the sky.",
+  "print": "The original newspaper, from the Dutch newspaper archive Delpher.",
+  "lang": "nl",
+  "text": "==Hier wert alle Nachten een Comeet-Star, staende in ’t Oosten, gesien, is ongemeen groot, selver grooter als den Avont Star, ende flickert uytermaten klaer, wesende een nieuwe Star, die noyt voor desen is gesien geweest.==",
+  "en": "==Every night a comet star is seen here, standing in the east; it is uncommonly large, even larger than the evening star, and flickers exceedingly bright, being a new star that was never seen before this.==",
+  "image": "planet-1673-aug29-haarlem",
+  "w": 1000,
+  "h": 296,
+  "box": [
+   [
+    0.82,
+    0.205,
+    0.168,
+    0.17
+   ],
+   [
+    0.008,
+    0.352,
+    0.981,
+    0.154
+   ],
+   [
+    0.009,
+    0.506,
+    0.982,
+    0.173
+   ],
+   [
+    0.008,
+    0.66,
+    0.981,
+    0.17
+   ],
+   [
+    0.014,
+    0.826,
+    0.547,
+    0.123
+   ]
+  ],
+  "url": "https://resolver.kb.nl/resolve?urn=ddd:010680300:mpeg21:a0001",
+  "at": {
+   "place": "Lisbon",
+   "lat": 38.72,
+   "lon": -9.14,
+   "certainty": "named",
+   "date": "",
+   "culture": "Europe"
+  }
+ },
+ {
+  "year": 1674,
+  "when": "Jul 9",
+  "title": "Venus rivaled the sun by day",
+  "rank": 1,
+  "who": "Le Hy",
+  "how": "From the last part of the chronicle, which Le Hy added in 1697.",
+  "gap": 23,
+  "work": "Dai Viet su ky toan thu, main annals 19",
+  "short": "Toan thu, printed 1884",
+  "print": "The edition of Hikida Toshiaki, printed in Japan in 1884.",
+  "lang": "zh",
+  "url": "https://archive.org/details/dai-viet-su-ky-toan-thu_202604/%C4%90%E1%BA%A1i%20Vi%E1%BB%87t%20s%E1%BB%AD%20k%C3%BD%20to%C3%A0n%20th%C6%B0%20vol%2010/page/n22/mode/1up",
+  "text": "○六月六日，==太白晝見，與日爭光==。",
+  "en": "[In 1674], on the 6th day of the 6th month [9 July], ==Venus was seen by day and rivaled the Sun in brightness.==",
+  "image": "planet-1674-jul9-toanthu",
+  "w": 116,
+  "h": 900,
+  "box": [
+   [
+    0.361,
+    0.465,
+    0.319,
+    0.283
+   ]
+  ]
+ },
+ {
+  "year": 1678,
+  "when": "Jul 1",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court historians of Vietnam",
+  "work": "Dai Viet su ky toan thu, continuation 1",
+  "how": "From the later continuation of the court chronicle, which goes on to 1789.",
+  "short": "Toan thu",
+  "gap": 111,
+  "print": "The text as given on Wikisource.",
+  "held": "No free scan was found. The printing of 1884, which is on the Internet Archive, ends before this part of the chronicle. The text was read on Wikisource.",
+  "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E7%BA%8C%E7%B7%A8%E5%8D%B7%E4%B9%8B%E4%B8%80",
+  "lang": "zh",
+  "text": "五月，壬子，==太白畫見==。",
+  "en": "[In 1678], 5th month, on day renzi [1 July], ==Venus was seen by day.==",
+  "note": "The text gives 畫 (“painted”) for 晝 (“day”), an obvious slip."
+ },
+ {
+  "year": 1688,
+  "when": "Apr 30",
+  "title": "Star seen by day in an eclipse at Jiaocheng",
+  "rank": 1,
+  "who": "Jueluo Shilin and others",
+  "work": "Shanxi tongzhi (gazetteer of the province of Shanxi), chapter 163",
+  "short": "Shanxi tongzhi, finished 1734",
+  "how": "Compiled 46 years later from older gazetteers of the towns of Shanxi.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "二十七年四月癸卯朔，==交城星晝見==。",
+  "en": "[Kangxi] 27th year, 4th month, day guimao, the first of the month [30 April 1688]: ==at Jiaocheng a star was seen by day==.",
+  "gap": 46,
+  "image": "planet-1688-apr30-sx",
+  "w": 154,
+  "h": 900,
+  "box": [
+   [
+    0.019,
+    0.381,
+    0.48,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06046201.cn/page/n89"
+ },
+ {
+  "year": 1719,
+  "when": "Aug",
+  "title": "Mars taken for a new star or a comet",
+  "rank": 1,
+  "gap": 1,
+  "who": "Johann Leonhard Rost",
+  "work": "Sammlung von Natur- und Medicin-Geschichten (Collection of Histories of Nature and Medicine), July 1719, p. 85",
+  "short": "Rost, Nuremberg, 1719",
+  "how": "Rost, an astronomer at Nuremberg, was asked about the star himself and sent this account to the editors.",
+  "print": "Printed at Breslau. Scan from the Internet Archive.",
+  "lang": "de",
+  "text": "==Es kamen derohalben viele Personen zu mir in das Haus, oder setzten mich auf der Strasse zur Rede, und fragten, was ich von dem neuen Stern oder Cometen hielte, der sich nach der Sonnen Untergang sehen liesse?== Was sie mir vor lächerliche und seltsame Beschreibungen davon gemacht, das will ich hier mit Stillschweigen übergehen, und nur melden, daß es Mühe gebraucht, biß ich einigen beygebracht, daß es der Planet Mars wäre,",
+  "en": "==For this reason many persons came to me at my house, or stopped me in the street to talk, and asked what I thought of the new star or comet that could be seen after sunset.== What laughable and strange descriptions of it they gave me I will pass over here in silence, and only report that it took trouble until I had taught some that it was the planet Mars,",
+  "image": "planet-1719-aug-sammlung",
+  "w": 1000,
+  "h": 319,
+  "box": [
+   [
+    0.94,
+    0.0,
+    0.042,
+    0.111
+   ],
+   [
+    0.008,
+    0.111,
+    0.974,
+    0.111
+   ],
+   [
+    0.01,
+    0.221,
+    0.971,
+    0.111
+   ],
+   [
+    0.01,
+    0.332,
+    0.971,
+    0.111
+   ]
+  ],
+  "url": "https://archive.org/details/s1id13657520/page/n106",
+  "at": {
+   "place": "Nuremberg",
+   "lat": 49.45,
+   "lon": 11.08,
+   "certainty": "named",
+   "date": "",
+   "culture": "Europe"
+  }
+ },
+ {
+  "year": 1719,
+  "when": "Sep 25",
+  "title": "A new star by day at Lisbon",
+  "rank": 1,
+  "gap": 1,
+  "who": "A letter from Lisbon",
+  "work": "Sammlung von Natur- und Medicin-Geschichten (Collection of Histories of Nature and Medicine), September 1719, p. 337",
+  "short": "Letter from Lisbon, 3 October 1719",
+  "how": "The letter was written at Lisbon eight days after the star was seen.",
+  "print": "Printed at Breslau. Scan from the Internet Archive.",
+  "lang": "de",
+  "text": "Von einem neuen Stern schrieb man aus Lissabon den 3. Oct. Heute vor 8. Tagen, wie auch am folgenden Tage darauf, ==hat man hier Nachmittags gegen 3. Uhr im Süden einen Stern am Himmel West-werts gesehen;== seit dem aber ist derselbe verschwunden.",
+  "en": "Of a new star they wrote from Lisbon on 3 October: Eight days ago today, and also on the day after, ==a star was seen here in the afternoon about 3 o’clock in the south, westward in the sky;== but since then it has vanished.",
+  "image": "planet-1719-sep25-sammlung",
+  "w": 1000,
+  "h": 182,
+  "box": [
+   [
+    0.603,
+    0.393,
+    0.384,
+    0.193
+   ],
+   [
+    0.013,
+    0.593,
+    0.974,
+    0.193
+   ]
+  ],
+  "url": "https://archive.org/details/s1id13657520/page/n360",
+  "at": {
+   "place": "Lisbon",
+   "lat": 38.72,
+   "lon": -9.14,
+   "certainty": "named",
+   "date": "",
+   "culture": "Europe"
+  }
+ },
+ {
+  "year": 1720,
+  "when": "Dec 31",
+  "title": "The star at the birth of Bonnie Prince Charlie",
+  "rank": 1,
+  "gap": 1,
+  "who": "Christfried Kirch",
+  "work": "Sammlung von Natur- und Medicin-Geschichten (Collection of Histories of Nature and Medicine), December 1720, p. 631",
+  "short": "Kirch, Berlin, 1721",
+  "how": "Kirch, an astronomer in Berlin, explained the news from Rome and had looked at Venus and the Moon that evening.",
+  "print": "Printed at Breslau. Scan from the Internet Archive.",
+  "lang": "de",
+  "text": "In den Zeitungen ist viel gedacht worden, ==daß bey der Gebuhrt des jungen Prætendenten ein heller Stern zu Rom am Himmel observiret worden wäre,== welches doch die Verständigen für einen Aberglauben gehalten. Es ist aber derselbe den letzt verwichenen 31. Dec. Abends um 5. Uhr gebohren worden, ==da gleich die Venus von dem gar schmalen neuen Monde bedecket wurde;== und scheinet es, daß das gemeine Volck sich verwundert, einen so hellen Stern bey dem Mond zu sehen.",
+  "en": "In the newspapers much has been said ==that at the birth of the young Pretender a bright star was observed in the sky at Rome,== which people of understanding took for a superstition. But he was born on 31 December last, at 5 o’clock in the evening, ==just when Venus was covered by the very thin new Moon;== and it seems that the common people wondered to see so bright a star beside the Moon.",
+  "image": "planet-1720-dec31-sammlung",
+  "w": 1000,
+  "h": 252,
+  "box": [
+   [
+    0.568,
+    0.005,
+    0.422,
+    0.139
+   ],
+   [
+    0.01,
+    0.149,
+    0.98,
+    0.139
+   ],
+   [
+    0.01,
+    0.294,
+    0.053,
+    0.139
+   ],
+   [
+    0.109,
+    0.577,
+    0.881,
+    0.139
+   ],
+   [
+    0.008,
+    0.722,
+    0.101,
+    0.139
+   ]
+  ],
+  "url": "https://archive.org/details/s1id13657530/page/n1344",
+  "at": {
+   "place": "Rome",
+   "lat": 41.9,
+   "lon": 12.5,
+   "certainty": "named",
+   "date": "",
+   "culture": "Europe"
+  }
+ },
+ {
+  "year": 1721,
+  "when": "May 5",
+  "title": "A new star by day over the emperor's castle in Vienna",
+  "rank": 1,
+  "gap": 0,
+  "who": "A letter from Vienna",
+  "work": "Sammlung von Natur- und Medicin-Geschichten (Collection of Histories of Nature and Medicine), May 1721, p. 507",
+  "short": "Letter from Vienna, 7 May 1721",
+  "how": "The letter was written at Vienna two days after the star was seen.",
+  "print": "Printed at Breslau. Scan from the Internet Archive.",
+  "lang": "de",
+  "text": "Von jenem schrieb man aus Wien vom 7. Maj. ==Vorgestern erblickte man bey hellem Tage, nemlich um 3. Uhr Nachmittags, einen extra funckelnden Stern grade über der Käyserl. Burg;== worüber viel Raisonnirens ist, und auf einen nächstfolgenden Ertz-Hertzog will ausgedeutet werden:",
+  "en": "Of the former they wrote from Vienna on 7 May: ==The day before yesterday, in bright day, namely at 3 o’clock in the afternoon, an extra sparkling star was seen straight above the emperor’s castle;== about which there is much argument, and people want to take it as a sign of an archduke to come next:",
+  "image": "planet-1721-may5-sammlung",
+  "w": 1000,
+  "h": 186,
+  "box": [
+   [
+    0.776,
+    0.014,
+    0.216,
+    0.196
+   ],
+   [
+    0.105,
+    0.21,
+    0.887,
+    0.196
+   ],
+   [
+    0.105,
+    0.406,
+    0.81,
+    0.196
+   ]
+  ],
+  "url": "https://archive.org/details/s1id13657540/page/n510",
+  "at": {
+   "place": "Vienna",
+   "lat": 48.21,
+   "lon": 16.37,
+   "certainty": "named",
+   "date": "",
+   "culture": "Europe"
+  }
+ },
+ {
+  "year": 1729,
+  "when": "Dec 31",
+  "title": "The Zhou Bo star of Yunnan",
+  "rank": 1,
+  "who": "Ortai, governor-general of Yunnan, Guizhou and Guangxi",
+  "work": "Zhupi yuzhi (Memorials with the emperor's comments in red), chapter 125",
+  "short": "Report of Ortai, 1730",
+  "how": "Ortai wrote this to the Yongzheng Emperor some months after the event. He quotes a report from Zhang Yunsui, the governor of Yunnan.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "gap": 0,
+  "text": "雍正七年十一月十二日戌刻，==見一星從東方起，色正黄，其光熊熊煌煌，竝不芒射，較衆星獨明潤而大==，嗣後每夕見光色相同，兵民共覩，額手懽忭等因。",
+  "en": "In the 7th year of Yongzheng, 11th month, 12th day [31 December 1729], at the hour xu [7 to 9 in the evening], ==a star was seen to rise in the east. Its color was pure yellow. Its light was blazing and bright but did not shoot out rays. It alone was brighter, smoother and larger than all the other stars==. Every evening since then it was seen with the same light and color. Soldiers and people looked at it together and put their hands to their foreheads for joy.",
+  "note": "Further on Ortai writes that officials in Yunnan took the star for Jupiter, and that the governor of Guangxi found it to be the lucky star Zhou Bo.",
+  "image": "planet-1729-dec31-zpyz",
+  "w": 302,
+  "h": 900,
+  "box": [
+   [
+    0.745,
+    0.858,
+    0.245,
+    0.141
+   ],
+   [
+    0.5,
+    0.095,
+    0.245,
+    0.904
+   ],
+   [
+    0.255,
+    0.095,
+    0.245,
+    0.291
+   ]
+  ],
+  "url": "https://archive.org/details/06068415.cn/page/n94",
+  "at": "Kunming"
+ },
+ {
+  "year": 1732,
+  "when": "Sep-Oct",
+  "title": "Venus seen by day and crossing the sky",
+  "rank": 1,
+  "who": "Court historians of Vietnam",
+  "work": "Dai Viet su ky toan thu, continuation 2",
+  "how": "From the later continuation of the court chronicle, which goes on to 1789.",
+  "short": "Toan thu",
+  "gap": 57,
+  "print": "The text as given on Wikisource.",
+  "held": "No free scan was found. The printing of 1884, which is on the Internet Archive, ends before this part of the chronicle. The text was read on Wikisource.",
+  "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E7%BA%8C%E7%B7%A8%E5%8D%B7%E4%B9%8B%E4%BA%8C",
+  "lang": "zh",
+  "text": "秋，八月，望，月食。火犯星斗，==太白晝見經天==。",
+  "en": "[In 1732], autumn, 8th month, at the full moon, the Moon was eclipsed. Mars trespassed on the Dipper, and ==Venus was seen by day and crossed the sky.=="
+ },
+ {
+  "year": 1735,
+  "when": "winter",
+  "title": "A star by day in Siam",
+  "rank": 1,
+  "who": "The diary of the astrologers of the court of Siam, in the copy of Phra Thewalok (Yaem Watcharachot)",
+  "work": "Chotmaihet hon (Records of the astrologers), in Prachum phongsawadan, part 8, no. 1",
+  "short": "Diary of the astrologers of Siam, printed 1917",
+  "how": "The astrologers kept the diary year by year; it was printed in 1917 from a later copy.",
+  "lang": "th",
+  "print": "Prachum phongsawadan (Collected chronicles), part 8, Bangkok 1917; the scan is on Wikimedia Commons.",
+  "gap": 0,
+  "image": "planet-1735-winter-siam",
+  "w": 1000,
+  "h": 214,
+  "box": [
+   [
+    0.289,
+    0.33,
+    0.203,
+    0.313
+   ]
+  ],
+  "url": "https://th.wikisource.org/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%3APrachum_Phongsawadan_%2808%29_2460.djvu/21",
+  "text": "ปีเถาะ จ.ศ. ๑๐๙๗  ==มีดาวกลางวัน==  ตั้งต้นปักขคณนาณวัน ๗ ฯ๑ ๓ ค่ำ",
+  "en": "Year of the rabbit, 1097 of the Lesser Era [1735 to 1736]. ==There was a star in the daytime.== The reckoning by fortnights began on Saturday, the 1st day of the waning Moon of the 3rd month.",
+  "note": "In the original the days of the waxing Moon stand above the sign ฯ and those of the waning Moon below it; here they stand before and after it."
+ },
+ {
+  "year": 1736,
+  "when": "Sep",
+  "title": "A red star in the east at Edo",
+  "rank": 1,
+  "who": "Saito Gessen, headman of a quarter in Edo",
+  "work": "Buko nenpyo (Yearly chronicle of Edo), Genbun 1 (1736)",
+  "short": "Yearly chronicle of Edo, 1850",
+  "how": "Compiled from older books and diaries of the city and first printed in 1850.",
+  "print": "Printed in Tokyo in 1912. National Diet Library.",
+  "lang": "ja",
+  "gap": 114,
+  "at": "Edo (Tokyo)",
+  "text": "==七月下旬より、東の方に赤き星出る、夜五時頃なり==",
+  "en": "==From the last third of the 7th month [27 August to 4 September 1736] a red star comes out in the east, at about the fifth hour of the night [about 8 p.m.].==",
+  "image": "planet-1736-sep-buko",
+  "w": 256,
+  "h": 900,
+  "box": [
+   [
+    0.475,
+    0.787,
+    0.2,
+    0.181
+   ],
+   [
+    0.285,
+    0.043,
+    0.2,
+    0.581
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/949631/1/55"
+ },
+ {
+  "year": 1737,
+  "when": "Feb 3 and 9",
+  "title": "Venus and Aldebaran go behind the Moon",
+  "rank": 1,
+  "who": "Ota Nanpo, writer in Edo",
+  "work": "Ichiwa ichigen, chapter 13",
+  "short": "Ota Nanpo's notebook",
+  "how": "From a list of signs in the sky in the large notebook of a writer and official in Edo.",
+  "print": "Collected works, volume 4, Tokyo 1908. National Diet Library.",
+  "lang": "zh",
+  "at": {
+   "place": "Edo (Tokyo)",
+   "lat": 35.68,
+   "lon": 139.75,
+   "certainty": "region",
+   "date": "",
+   "culture": "Japan"
+  },
+  "gap": 60,
+  "text": "同二年正月四日　==太白犯月沒時入月中==、同年正月十日　==畢宿入月==",
+  "en": "2nd year of the same era [Genbun], 1st month, 4th day [3 February 1737]: ==the Great White [Venus] trespassed against the Moon and at the time of setting went into the Moon==. Same year, 1st month, 10th day [9 February]: ==the lodge Bi [the Hyades] entered the Moon==.",
+  "image": "planet-1737-feb3and9-nanpo",
+  "w": 170,
+  "h": 900,
+  "box": [
+   [
+    0.373,
+    0.535,
+    0.219,
+    0.362
+   ],
+   [
+    0.044,
+    0.535,
+    0.23,
+    0.155
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/993339/1/178"
+ },
+ {
+  "year": 1739,
+  "when": "Dec 17",
+  "title": "A planet behind the Moon near midnight",
+  "rank": 1,
+  "who": "Ota Nanpo, writer in Edo",
+  "work": "Ichiwa ichigen, chapter 13",
+  "short": "Ota Nanpo's notebook",
+  "how": "From a list of signs in the sky in the large notebook of a writer and official in Edo.",
+  "print": "Collected works, volume 4, Tokyo 1908. National Diet Library.",
+  "lang": "zh",
+  "at": {
+   "place": "Edo (Tokyo)",
+   "lat": 35.68,
+   "lon": 139.75,
+   "certainty": "region",
+   "date": "",
+   "culture": "Japan"
+  },
+  "gap": 60,
+  "text": "同四年十一月十七日　==歲星犯月==",
+  "en": "4th year of the same era [Genbun], 11th month, 17th day [17 December 1739]: ==the Year Star [Jupiter] trespassed against the Moon==.",
+  "image": "planet-1739-dec17-nanpo",
+  "w": 193,
+  "h": 900,
+  "box": [
+   [
+    0.368,
+    0.522,
+    0.248,
+    0.182
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/993339/1/179"
+ },
+ {
+  "year": 1740,
+  "when": "Jan 13",
+  "title": "A star went behind the Moon at Imphal",
+  "rank": 1,
+  "at": "Imphal, Manipur",
+  "who": "The court chronicle of Manipur, translated by Saroj Nalini Arambam Parratt",
+  "work": "Cheitharon Kumpapa, pp. 149-150",
+  "short": "Cheitharon Kumpapa, January 1740",
+  "how": "The scribes of the court of Manipur kept the chronicle in the Meitei language.",
+  "print": "",
+  "url": "https://archive.org/details/cheitharol-kumbaba",
+  "gap": 0,
+  "lang": "en",
+  "text": "==a star went behind the moon== ... it appeared on the northern side (of the moon).",
+  "en": "",
+  "held": "An image of the page is available at the link, but its copyright status is uncertain, so it is not shown. The translation was printed in 2005.",
+  "note": "The date is Wednesday, the 15th of the month of Wakching. The star came out after five pungs, a Meitei measure of time, and an eclipse of the Moon followed at once."
+ },
+ {
+  "year": 1740,
+  "when": "Jun",
+  "title": "Venus crossed the sky",
+  "rank": 1,
+  "who": "Court historians of Vietnam",
+  "work": "Dai Viet su ky toan thu, continuation 3",
+  "how": "From the later continuation of the court chronicle, which goes on to 1789.",
+  "short": "Toan thu",
+  "gap": 49,
+  "print": "The text as given on Wikisource.",
+  "held": "No free scan was found. The printing of 1884, which is on the Internet Archive, ends before this part of the chronicle. The text was read on Wikisource.",
+  "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E7%BA%8C%E7%B7%A8%E5%8D%B7%E4%B9%8B%E4%B8%89",
+  "lang": "zh",
+  "text": "==太白經天==。",
+  "en": "[In 1740, after the emperor gave up the throne in the 5th month], ==Venus crossed the sky [by day].==",
+  "note": "The words stand between the abdication of the emperor in the 5th month and an order on manners at court."
+ },
+ {
+  "year": 1744,
+  "when": "Apr 24",
+  "title": "Jupiter goes behind the Moon and comes out",
+  "rank": 1,
+  "who": "Court historians of the kingdom of Ryukyu",
+  "work": "Kyuyo, volume 14",
+  "short": "Kyuyo, chronicle of Ryukyu",
+  "how": "The chronicle of the kingdom was begun in 1743 and continued from the papers of the court. We read the transcription on Wikisource and have not compared it with the manuscript.",
+  "print": "",
+  "url": "https://zh.wikisource.org/wiki/%E7%90%83%E9%99%BD%E8%A8%98%E4%BA%8B/%E5%8D%B7%E4%B9%8B%E5%8D%81%E5%9B%9B",
+  "held": "A manuscript of the Kyuyo can be viewed on the website of the National Archives of Japan. We have not found the page of this entry in it.",
+  "lang": "zh",
+  "gap": 0,
+  "text": "==一星入月而出==。三月十二日夜二更，==一星自卯辰方位趕來，直入月中。未歴一時刻，亦出戌亥方位，向北而去==。",
+  "en": "==A star entered the Moon and came out.== On the 12th day of the 3rd month [24 April 1744], in the second watch of the night, ==a star came hurrying from the direction of mao and chen [east-southeast] and went straight into the Moon. Before one hour had passed, it came out in the direction of xu and hai [west-northwest] and went off to the north.==",
+  "at": "Ryukyu"
+ },
+ {
+  "year": 1744,
+  "when": "Apr 24",
+  "title": "Jupiter goes behind the Moon and comes out",
+  "rank": 2,
+  "who": "Ota Nanpo, writer in Edo",
+  "work": "Ichiwa ichigen, chapter 13",
+  "short": "Notebook of Ota Nanpo, about 1800",
+  "how": "From a list of signs in the sky in the large notebook of a writer and official in Edo.",
+  "print": "Collected works, volume 4, Tokyo 1908. National Diet Library.",
+  "url": "https://dl.ndl.go.jp/pid/993339/1/179",
+  "gap": 56,
+  "at": "Japan",
+  "lang": "zh",
+  "text": "==延享元年三月十二日子刻　歲星入月中==",
+  "en": "==Enkyo 1, 3rd month, 12th day [24 April 1744], hour of the rat [about midnight]: the year star [Jupiter] entered the Moon==",
+  "image": "planet-1744-apr24-ichiwaichigen",
+  "w": 282,
+  "h": 900,
+  "box": [
+   [
+    0.213,
+    0.041,
+    0.238,
+    0.469
+   ],
+   [
+    0.213,
+    0.53,
+    0.238,
+    0.215
+   ]
+  ]
+ },
+ {
+  "year": 1746,
+  "when": "Mar-Apr",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court historians of Vietnam",
+  "work": "Dai Viet su ky toan thu, continuation 4",
+  "how": "From the later continuation of the court chronicle, which goes on to 1789.",
+  "short": "Toan thu",
+  "gap": 43,
+  "print": "The text as given on Wikisource.",
+  "held": "No free scan was found. The printing of 1884, which is on the Internet Archive, ends before this part of the chronicle. The text was read on Wikisource.",
+  "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E7%BA%8C%E7%B7%A8%E5%8D%B7%E4%B9%8B%E5%9B%9B",
+  "lang": "zh",
+  "text": "三月，會試…… ==太白晝見==。",
+  "en": "[In 1746], 3rd month, the metropolitan examination was held. … ==Venus was seen by day.=="
+ },
+ {
+  "year": 1754,
+  "when": "Oct 19",
+  "title": "The Moon and a star by day at Bogotá",
+  "rank": 1,
+  "gap": 0,
+  "who": "José Antonio Vargas Jurado",
+  "work": "Tiempos coloniales (Colonial Times)",
+  "short": "Vargas Jurado, diary, Bogotá, 1754",
+  "how": "Vargas Jurado kept a diary of the events of Bogotá in the 18th century.",
+  "print": "Printed in La patria boba, Bogotá 1902.",
+  "lang": "es",
+  "text": "En 16 de Octubre de este año, ==estando la luna de cuatro días, apareció en el tul del cielo, á las tres de la tarde, con un lucero muy brillante.==",
+  "en": "On 16 October of this year, ==the Moon being four days old, it appeared in the veil of the sky at three in the afternoon, with a very bright star.==",
+  "image": "planet-1754-oct19-vargas",
+  "w": 1000,
+  "h": 227,
+  "box": [
+   [
+    0.569,
+    0.247,
+    0.423,
+    0.115
+   ],
+   [
+    0.008,
+    0.435,
+    0.983,
+    0.147
+   ],
+   [
+    0.009,
+    0.624,
+    0.344,
+    0.147
+   ]
+  ],
+  "url": "https://archive.org/details/lapatriaboba00pegoog/page/n67",
+  "at": "Bogotá"
+ },
+ {
+  "year": 1766,
+  "when": "Jun-Jul",
+  "title": "Venus crossed the sky",
+  "rank": 1,
+  "who": "Court historians of Vietnam",
+  "work": "Dai Viet su ky toan thu, continuation 5",
+  "how": "From the later continuation of the court chronicle, which goes on to 1789.",
+  "short": "Toan thu",
+  "gap": 23,
+  "print": "The text as given on Wikisource.",
+  "held": "No free scan was found. The printing of 1884, which is on the Internet Archive, ends before this part of the chronicle. The text was read on Wikisource.",
+  "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E7%BA%8C%E7%B7%A8%E5%8D%B7%E4%B9%8B%E4%BA%94",
+  "lang": "zh",
+  "text": "五月，==太白經天==。流星竟天。",
+  "en": "[In 1766], 5th month [June or early July], ==Venus crossed the sky by day.== A meteor spanned the whole sky."
+ },
+ {
+  "year": 1767,
+  "when": "Jun-Aug",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court historians of Vietnam",
+  "work": "Dai Viet su ky toan thu, continuation 5",
+  "how": "From the later continuation of the court chronicle, which goes on to 1789.",
+  "short": "Toan thu",
+  "gap": 22,
+  "print": "The text as given on Wikisource.",
+  "held": "No free scan was found. The printing of 1884, which is on the Internet Archive, ends before this part of the chronicle. The text was read on Wikisource.",
+  "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E7%BA%8C%E7%B7%A8%E5%8D%B7%E4%B9%8B%E4%BA%94",
+  "lang": "zh",
+  "text": "==癸未，太白晝見==。",
+  "en": "[In 1767], ==on day guiwei, Venus was seen by day.=="
+ },
+ {
+  "year": 1769,
+  "when": "May-Jun",
+  "title": "Venus rivaled the sun by day",
+  "rank": 1,
+  "who": "Court historians of Vietnam",
+  "work": "Dai Viet su ky toan thu, continuation 5",
+  "how": "From the later continuation of the court chronicle, which goes on to 1789.",
+  "short": "Toan thu",
+  "gap": 20,
+  "print": "The text as given on Wikisource.",
+  "held": "No free scan was found. The printing of 1884, which is on the Internet Archive, ends before this part of the chronicle. The text was read on Wikisource.",
+  "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E7%BA%8C%E7%B7%A8%E5%8D%B7%E4%B9%8B%E4%BA%94",
+  "lang": "zh",
+  "text": "夏，四月，==太白晝見，與日爭光==。",
+  "en": "[In 1769], summer, 4th month, ==Venus was seen by day and rivaled the Sun in brightness.=="
+ },
+ {
+  "year": 1770,
+  "when": "Jul 5",
+  "title": "Jupiter goes into the Moon",
+  "rank": 1,
+  "who": "Ota Nanpo, writer in Edo",
+  "work": "Ichiwa ichigen, chapter 13",
+  "short": "Ota Nanpo's notebook",
+  "how": "From a list of signs in the sky in the large notebook of a writer and official in Edo.",
+  "print": "Collected works, volume 4, Tokyo 1908. National Diet Library.",
+  "lang": "zh",
+  "at": {
+   "place": "Edo (Tokyo)",
+   "lat": 35.68,
+   "lon": 139.75,
+   "certainty": "region",
+   "date": "",
+   "culture": "Japan"
+  },
+  "gap": 20,
+  "text": "明和七年庚寅六月十三日　==木星入月==",
+  "en": "7th year of Meiwa, gengyin, 6th month, 13th day [5 July 1770]: ==Jupiter entered the Moon==.",
+  "image": "planet-1770-jul5-nanpo",
+  "w": 126,
+  "h": 900,
+  "box": [
+   [
+    0.178,
+    0.535,
+    0.304,
+    0.155
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/993339/1/178"
+ },
+ {
+  "year": 1772,
+  "when": "Oct 11",
+  "title": "Venus seen by day",
+  "rank": 1,
+  "who": "Court historians of Vietnam",
+  "work": "Dai Viet su ky toan thu, continuation 5",
+  "how": "From the later continuation of the court chronicle, which goes on to 1789.",
+  "short": "Toan thu",
+  "gap": 17,
+  "print": "The text as given on Wikisource.",
+  "held": "No free scan was found. The printing of 1884, which is on the Internet Archive, ends before this part of the chronicle. The text was read on Wikisource.",
+  "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E7%BA%8C%E7%B7%A8%E5%8D%B7%E4%B9%8B%E4%BA%94",
+  "lang": "zh",
+  "text": "九月，丁未，日食，==太白晝見==。",
+  "en": "[In 1772], 9th month, on day dingwei [11 October], the Sun was eclipsed, and ==Venus was seen by day.==",
+  "note": "The day was a full moon, when the Sun cannot be eclipsed. The Moon was eclipsed that night."
+ },
+ {
+  "year": 1774,
+  "when": "Nov 29",
+  "title": "Saturn went behind the Moon in Siam",
+  "rank": 1,
+  "who": "The diary of the astrologers of the court of Siam, in the copy of Phra Thewalok (Yaem Watcharachot)",
+  "work": "Chotmaihet hon (Records of the astrologers), in Prachum phongsawadan, part 8, no. 1",
+  "short": "Diary of the astrologers of Siam, printed 1917",
+  "how": "The astrologers kept the diary year by year; it was printed in 1917 from a later copy.",
+  "lang": "th",
+  "print": "Prachum phongsawadan (Collected chronicles), part 8, Bangkok 1917; the scan is on Wikimedia Commons.",
+  "gap": 0,
+  "image": "planet-1774-nov29-siam",
+  "w": 999,
+  "h": 299,
+  "box": [
+   [
+    0.5,
+    0.277,
+    0.489,
+    0.239
+   ],
+   [
+    0.289,
+    0.51,
+    0.239,
+    0.232
+   ]
+  ],
+  "url": "https://th.wikisource.org/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%3APrachum_Phongsawadan_%2808%29_2460.djvu/23",
+  "text": "ปีมเมีย จ.ศ. ๑๑๓๖ …… ณวัน ๒ ฯ๑๐ ๑๒ ค่ำ  เวลา ๑๑ ทุ่ม  ==ดาวพระเสาร์เข้าวงพระจันทร์  ดาวอื่นขึ้นริมแง่เหนือ==",
+  "en": "Year of the horse, 1136 of the Lesser Era [1774]. … On Monday, the 10th day of the waning Moon of the 12th month, at 11 thum [5 in the morning of 29 November], ==Saturn entered the disk of the Moon. Another star came up by its northern edge.==",
+  "note": "The hours of the night are counted from 6 in the evening. In the original the days of the waxing Moon stand above the sign ฯ and those of the waning Moon below it; here they stand before and after it."
+ },
+ {
+  "year": 1780,
+  "when": "Sep-Oct",
+  "title": "The gold-and-silver star before dawn",
+  "rank": 1,
+  "who": "A priest of the shrine of Ise",
+  "work": "Shinkyo hiji dan, volume 2",
+  "short": "A priest of Ise, about 1803",
+  "how": "A priest of Ise wrote it down about 20 years later.",
+  "print": "Printed in 1942. National Diet Library, which marks the scan as public domain.",
+  "lang": "ja",
+  "gap": 23,
+  "at": "Ise",
+  "text": "安永九年きく月の頃、==開運星金銀星といふ珍星あらは==るゝといふ、==東の方へ出る星を金銀星==、西のかたへいつるを開運星といふとかや人いへり、",
+  "en": "Around the chrysanthemum month [9th month, 28 September to 27 October] of the 9th year of An'ei [1780] it was said that ==rare stars called the lucky star and the gold-and-silver star had appeared==. People said that ==the star that comes out in the east is the gold-and-silver star==, and the one that comes out in the west is the lucky star.",
+  "note": "The priest adds that nobody saw the star in the west, and that the one in the east was probably one of the five planets.",
+  "image": "planet-1780-sep-oct-shinkyo",
+  "w": 235,
+  "h": 900,
+  "box": [
+   [
+    0.711,
+    0.433,
+    0.193,
+    0.544
+   ],
+   [
+    0.398,
+    0.284,
+    0.205,
+    0.462
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/1212322/1/377"
+ },
+ {
+  "year": 1795,
+  "when": "Aug 27",
+  "title": "The Moon covers Jupiter",
+  "rank": 1,
+  "who": "Ota Nanpo, writer in Edo",
+  "work": "Ichiwa ichigen, chapter 13",
+  "short": "Ota Nanpo's notebook",
+  "how": "From a list of signs in the sky in the large notebook of a writer and official in Edo, who lived there at the time.",
+  "print": "Collected works, volume 4, Tokyo 1908. National Diet Library.",
+  "lang": "zh",
+  "at": {
+   "place": "Edo (Tokyo)",
+   "lat": 35.68,
+   "lon": 139.75,
+   "certainty": "region",
+   "date": "",
+   "culture": "Japan"
+  },
+  "gap": 5,
+  "text": "寛政七年乙卯七月十三日　==月掩木星==",
+  "en": "7th year of Kansei, yimao, 7th month, 13th day [27 August 1795]: ==the Moon covered Jupiter==.",
+  "image": "planet-1795-aug27-nanpo",
+  "w": 149,
+  "h": 900,
+  "box": [
+   [
+    0.15,
+    0.535,
+    0.262,
+    0.155
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/993339/1/178"
+ },
+ {
+  "year": 1796,
+  "when": "Dec 14",
+  "title": "Saturn beside the eclipsed Moon in Siam",
+  "rank": 1,
+  "who": "The diary of the astrologers of the court of Siam, in the copy of Phra Thewalok (Yaem Watcharachot)",
+  "work": "Chotmaihet hon (Records of the astrologers), in Prachum phongsawadan, part 8, no. 1",
+  "short": "Diary of the astrologers of Siam, printed 1917",
+  "how": "The astrologers kept the diary year by year; it was printed in 1917 from a later copy.",
+  "lang": "th",
+  "print": "Prachum phongsawadan (Collected chronicles), part 8, Bangkok 1917; the scan is on Wikimedia Commons.",
+  "gap": 0,
+  "image": "planet-1796-dec14-siam",
+  "w": 999,
+  "h": 241,
+  "box": [
+   [
+    0.529,
+    0.104,
+    0.447,
+    0.288
+   ],
+   [
+    0.276,
+    0.392,
+    0.263,
+    0.288
+   ]
+  ],
+  "url": "https://th.wikisource.org/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%3APrachum_Phongsawadan_%2808%29_2460.djvu/27",
+  "text": "ปีมโรง จ.ศ. ๑๑๕๘  ณวัน ๔ ๑๕ฯ ๑ ค่ำ  ==มีจันทรุปราคาจับสัพคราธ  ดาวพระเสาร์เข้าแทรก==",
+  "en": "Year of the dragon, 1158 of the Lesser Era [1796]. On Wednesday, the 15th day of the waxing Moon of the 1st month [14 December], ==there was a total eclipse of the Moon, and Saturn came in between.==",
+  "note": "In the original the days of the waxing Moon stand above the sign ฯ and those of the waning Moon below it; here they stand before and after it."
+ },
+ {
+  "year": 1797,
+  "when": "May-Jun",
+  "title": "A deadly star over Osaka before dawn",
+  "rank": 1,
+  "who": "Hamamatsu Utakuni, writer in Osaka",
+  "work": "Setsuyo kikan, volume 42, 5th month of 1797",
+  "short": "Chronicle of Osaka, before 1827",
+  "how": "From a yearly chronicle of Osaka, which a writer of the city put together from papers of the time.",
+  "print": "Printed in Osaka in 1928 (Naniwa sosho, volume 5). National Diet Library.",
+  "lang": "ja",
+  "gap": 25,
+  "at": {
+   "place": "Osaka",
+   "lat": 34.69,
+   "lon": 135.5,
+   "certainty": "named",
+   "date": "",
+   "culture": "Japan"
+  },
+  "text": "同月　毎夜寅之刻頃==リナン星といふ妖星出て見る人一命を失ふ==といひふらせり",
+  "en": "Same month [5th month, 26 May to 24 June 1797]: every night at about the hour of the tiger [3 to 5 a.m.] ==an uncanny star called the Rinan star came out, and whoever saw it would lose their life==, so the rumor went.",
+  "image": "planet-1797-may-jun-setsuyo",
+  "w": 134,
+  "h": 900,
+  "box": [
+   [
+    0.304,
+    0.262,
+    0.304,
+    0.505
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/3436496/1/130"
+ },
+ {
+  "year": 1811,
+  "when": "Feb 20",
+  "title": "Venus went behind the Moon in Siam",
+  "rank": 1,
+  "who": "The diary of the astrologers of the court of Siam, in the copy of Phra Thewalok (Yaem Watcharachot)",
+  "work": "Chotmaihet hon (Records of the astrologers), in Prachum phongsawadan, part 8, no. 1",
+  "short": "Diary of the astrologers of Siam, printed 1917",
+  "how": "The astrologers kept the diary year by year; it was printed in 1917 from a later copy.",
+  "lang": "th",
+  "print": "Prachum phongsawadan (Collected chronicles), part 8, Bangkok 1917; the scan is on Wikimedia Commons.",
+  "gap": 0,
+  "image": "planet-1811-feb20-siam",
+  "w": 999,
+  "h": 242,
+  "box": [
+   [
+    0.539,
+    0.096,
+    0.437,
+    0.296
+   ],
+   [
+    0.27,
+    0.392,
+    0.164,
+    0.296
+   ]
+  ],
+  "url": "https://th.wikisource.org/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%3APrachum_Phongsawadan_%2808%29_2460.djvu/29",
+  "text": "ปีมเมีย จ.ศ. ๑๑๗๒  ณวัน ๓ ฯ๑๑ ๓ ค่ำ  ==ดาวพระศุกรเข้าในวงพระจันทร์ข้างทักษิณ==",
+  "en": "Year of the horse, 1172 of the Lesser Era. On Tuesday, the 11th day of the waning Moon of the 3rd month [the night of 19 to 20 February 1811], ==Venus entered the disk of the Moon on the south side.==",
+  "note": "In the original the days of the waxing Moon stand above the sign ฯ and those of the waning Moon below it; here they stand before and after it."
+ },
+ {
+  "year": 1813,
+  "when": "Jun-Jul",
+  "title": "A star red as blood for a week",
+  "rank": 1,
+  "work": "Histoire de la Géorgie, part 2, translated by Marie-Félicité Brosset",
+  "at": "Tbilisi",
+  "lang": "fr",
+  "who": "A Georgian chronicle",
+  "short": "Georgian chronicle, 1813",
+  "how": "A Georgian writer of the 19th century reported the star. We read it in Brosset’s French translation.",
+  "gap": 0,
+  "print": "The picture shows Brosset, Histoire de la Géorgie, part 2 (Saint Petersburg, 1857), p. 304.",
+  "url": "https://www.digitale-sammlungen.de/en/view/bsb10359542?page=314",
+  "text": "La même année 501—1813, le dimanche 7 juillet, à 11 heures de nuit, ==il parut à l’orient une étoile, de couleur rouge comme le sang, qui fut visible tout une semaine.==",
+  "en": "In the same year 501, that is 1813, on Sunday 7 July, at 11 at night, ==a star appeared in the east, red as blood, which was visible for a whole week.==",
+  "note": "The number 501 is the year in the Georgian count. The date is in the old calendar, and 7 July 1813 was then a Monday, so the day or the month is wrong.",
+  "image": "planet-1813-jun-jul-brosset",
+  "w": 1000,
+  "h": 142,
+  "box": [
+   [
+    0.846,
+    0.265,
+    0.142,
+    0.253
+   ],
+   [
+    0.013,
+    0.506,
+    0.863,
+    0.253
+   ]
+  ]
+ },
+ {
+  "year": 1822,
+  "when": "about Feb 15",
+  "title": "Crowds at Cádiz watched a star that followed the Sun",
+  "rank": 1,
+  "gap": 2,
+  "who": "Friedrich Schnurrer",
+  "work": "Chronik der Seuchen (Chronicle of Epidemics), part 2, pp. 596-597",
+  "short": "Schnurrer, on 1822",
+  "how": "Schnurrer, a German physician, put together a chronicle of diseases and of events in nature, and wrote this within a few years.",
+  "print": "Printed at Tübingen in the 1820s. The picture joins the foot of one page and the top of the next.",
+  "lang": "de",
+  "text": "Um die Mitte Februars sezte eine Erscheinung am Himmel ganz Cadiz in Bewegung, alle Strassen und Pläze waren mit Menschen angefüllt, ==welche einen glänzenden Stern betrachteten, der der Sonne zu folgen schien.==",
+  "en": "About the middle of February an appearance in the sky set all Cádiz in motion. All the streets and squares were filled with people ==who were looking at a shining star that seemed to follow the Sun.==",
+  "image": "planet-1822-aboutfeb15-schnurrer",
+  "w": 1000,
+  "h": 298,
+  "box": [
+   [
+    0.008,
+    0.635,
+    0.986,
+    0.161
+   ],
+   [
+    0.008,
+    0.821,
+    0.622,
+    0.161
+   ]
+  ],
+  "url": "https://archive.org/details/chronikderseuche02schn/page/n603",
+  "at": "Cádiz"
+ },
+ {
+  "year": 1822,
+  "when": "Apr 17",
+  "title": "A great star near the Moon by day at Tiflis",
+  "rank": 1,
+  "work": "Histoire de la Géorgie, part 2, translated by Marie-Félicité Brosset",
+  "at": "Tbilisi",
+  "lang": "fr",
+  "who": "A Georgian chronicle",
+  "short": "Georgian chronicle, 1822",
+  "how": "A Georgian writer of the 19th century reported the star. We read it in Brosset’s French translation.",
+  "gap": 0,
+  "print": "The picture shows Brosset, Histoire de la Géorgie, part 2 (Saint Petersburg, 1857), p. 320.",
+  "url": "https://www.digitale-sammlungen.de/en/view/bsb10359542?page=330",
+  "text": "La même année 510—1822, le 5 avril, mercredi de la semaine de Pâques, à huit heures du matin, ==il parut une grande étoile du côté du sud, tout près de la lune. Elle fut visible depuis huit heures jusqu’à dix, au moment de la messe, et aperçue par tout le peuple de Tiflis.==",
+  "en": "In the same year 510, that is 1822, on 5 April, Wednesday of Easter week, at eight in the morning, ==a great star appeared on the south side, very near the Moon. It was visible from eight until ten, at the time of the mass, and all the people of Tiflis [Tbilisi] saw it.==",
+  "note": "The number 510 is the year in the Georgian count. The date is in the old calendar: 5 April is 17 April in ours.",
+  "image": "planet-1822-apr17-brosset",
+  "w": 1000,
+  "h": 172,
+  "box": [
+   [
+    0.17,
+    0.39,
+    0.821,
+    0.214
+   ],
+   [
+    0.016,
+    0.59,
+    0.975,
+    0.21
+   ]
+  ]
+ },
+ {
+  "year": 1831,
+  "when": "Mar 17",
+  "title": "A star in the ring of the Sun",
+  "rank": 1,
+  "who": "The diary of the astrologers of the court of Siam, in the copy of Phra Thewalok (Yaem Watcharachot)",
+  "work": "Chotmaihet hon (Records of the astrologers), in Prachum phongsawadan, part 8, no. 1",
+  "short": "Diary of the astrologers of Siam, printed 1917",
+  "how": "The astrologers kept the diary year by year; it was printed in 1917 from a later copy.",
+  "lang": "th",
+  "print": "Prachum phongsawadan (Collected chronicles), part 8, Bangkok 1917; the scan is on Wikimedia Commons.",
+  "gap": 0,
+  "image": "planet-1831-mar17-siam",
+  "w": 999,
+  "h": 233,
+  "box": [
+   [
+    0.511,
+    0.405,
+    0.463,
+    0.306
+   ],
+   [
+    0.27,
+    0.711,
+    0.175,
+    0.289
+   ]
+  ],
+  "url": "https://th.wikisource.org/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%3APrachum_Phongsawadan_%2808%29_2460.djvu/34",
+  "text": "ปีเถาะ จ.ศ. ๑๑๙๓  ณวัน ๕ ๔ฯ ๕ ค่ำ  ==บ่าย ๓ โมงเศษ  ดาวเข้าในวงพระอาทิตย์==",
+  "en": "Year of the rabbit, 1193 of the Lesser Era. On Thursday, the 4th day of the waxing Moon of the 5th month [17 March 1831], ==a little after 3 in the afternoon, a star came into the ring of the Sun.==",
+  "note": "In the original the days of the waxing Moon stand above the sign ฯ and those of the waning Moon below it; here they stand before and after it."
+ },
+ {
+  "year": 1843,
+  "when": "Mar 30",
+  "title": "An extraordinary large star at dawn for three months",
+  "rank": 1,
+  "who": "Court historians of the kingdom of Ryukyu",
+  "work": "Kyuyo, volume 21",
+  "short": "Kyuyo, chronicle of Ryukyu",
+  "how": "The chronicle of the kingdom was begun in 1743 and continued from the papers of the court. We read the transcription on Wikisource and have not compared it with the manuscript.",
+  "print": "",
+  "url": "https://zh.wikisource.org/wiki/%E7%90%83%E9%99%BD%E8%A8%98%E4%BA%8B/%E5%8D%B7%E4%B9%8B%E4%BA%8C%E5%8D%81%E4%B8%80",
+  "held": "A manuscript of the Kyuyo can be viewed on the website of the National Archives of Japan. We have not found the page of this entry in it.",
+  "lang": "zh",
+  "gap": 0,
+  "text": "本年二三四五等月，==有大星==。此年自二月三十日以至五月三十日，==昧𡚅時刻，辰方有異常大星==等由，御番頭遞下庫理當轉奏。",
+  "en": "In the 2nd, 3rd, 4th and 5th months of this year [1843] ==there was a great star.== From the 30th day of the 2nd month [30 March] to the 30th day of the 5th month [27 June], ==at first light, there was an extraordinary large star in the direction of chen [east-southeast].== The head of the guard passed this report to the palace office, which told the king."
+ },
+ {
+  "year": 1868,
+  "when": "Nov 20",
+  "title": "Mercury announced as a new star in Libra",
+  "rank": 1,
+  "gap": 0,
+  "who": "Algemeen Handelsblad",
+  "work": "Algemeen Handelsblad (newspaper of Amsterdam), 7 December 1868",
+  "short": "Amsterdam newspaper, 7 December 1868",
+  "how": "The newspaper gives the correction by the observer himself, less than three weeks after the first report.",
+  "print": "The original newspaper, from the Dutch newspaper archive Delpher.",
+  "lang": "nl",
+  "text": "Nadat zijn berigt omtrent het waarnemen eener nieuwe ster in de Weegschaal in vele dagbladen was opgenomen, heeft de Heer Courbebaisse de zekerheid verkregen, ==dat hij den 20sten Nov. de planeet Mercurius voor eene nieuwe vaste ster heeft aangezien.== Hij dacht niet, zegt hij, dat die planeet zulk een glans kon vertoonen als het hemelligchaam bezat, hetwelk hij in het genoemde sterrebeeld waarnam.",
+  "en": "After his report on the observation of a new star in Libra had been printed in many newspapers, Mr. Courbebaisse has become certain ==that on 20 November he took the planet Mercury for a new fixed star.== He did not think, he says, that this planet could show such a brightness as the heavenly body had that he observed in the said constellation.",
+  "image": "planet-1868-nov20-handelsblad",
+  "w": 1000,
+  "h": 467,
+  "box": [
+   [
+    0.539,
+    0.569,
+    0.452,
+    0.08
+   ],
+   [
+    0.01,
+    0.642,
+    0.963,
+    0.098
+   ],
+   [
+    0.01,
+    0.738,
+    0.077,
+    0.061
+   ]
+  ],
+  "url": "https://resolver.kb.nl/resolve?urn=ddd:010141225:mpeg21:a0003",
+  "at": {
+   "place": "Rochefort",
+   "lat": 45.94,
+   "lon": -0.96,
+   "certainty": "named",
+   "date": "",
+   "culture": "Europe"
+  }
+ },
+ {
+  "year": 1891,
+  "when": "Jan",
+  "title": "Saturn announced as a new star in Leo",
+  "rank": 1,
+  "gap": 0,
+  "who": "Algemeen Handelsblad",
+  "work": "Algemeen Handelsblad (newspaper of Amsterdam), 13 February 1891",
+  "short": "Amsterdam newspaper, 13 February 1891",
+  "how": "The newspaper retells what Lescarbault had told the Paris Academy of Sciences in the month before.",
+  "print": "The original newspaper, from the Dutch newspaper archive Delpher.",
+  "lang": "nl",
+  "text": "De Fransche geneesheer Lescarbault, die indertijd tusschen de zon en Mercurius een onbekende planeet meende ontdekt te hebben, heeft de Fransche Academie van Wetenschappen de vorige maand verrast met de mededeeling, ==dat hij twee nachten achtereen in het sterrebeeld de Leeuw, dicht bij Regulus een tot dusver onbekende ster van de eerste grootte had waargenomen.== Bij nader onderzoek bleek, dat de nieuwe ster niet anders is dan de oude planeet Saturnus,",
+  "en": "The French physician Lescarbault, who once believed that he had discovered an unknown planet between the Sun and Mercury, surprised the French Academy of Sciences last month with the report ==that on two nights in a row he had observed in the constellation Leo, close to Regulus, a star of the first magnitude unknown until now.== On closer study it turned out that the new star is nothing other than the old planet Saturn,",
+  "image": "planet-1891-jan-handelsblad",
+  "w": 1000,
+  "h": 802,
+  "box": [
+   [
+    0.209,
+    0.412,
+    0.78,
+    0.052
+   ],
+   [
+    0.012,
+    0.472,
+    0.976,
+    0.06
+   ],
+   [
+    0.009,
+    0.533,
+    0.982,
+    0.046
+   ],
+   [
+    0.011,
+    0.594,
+    0.567,
+    0.057
+   ]
+  ],
+  "url": "https://resolver.kb.nl/resolve?urn=ddd:010145085:mpeg21:a0075",
+  "at": "Europe"
  }
 ]

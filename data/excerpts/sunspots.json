@@ -1290,6 +1290,86 @@
   "url": "https://archive.org/details/06079176.cn/page/n178"
  },
  {
+  "year": 579,
+  "when": "Apr 3-6",
+  "title": "Black mark like a hen's egg in the Sun",
+  "rank": 1,
+  "who": "Court history of the Northern Zhou",
+  "work": "Annals of Emperor Xuan, in the Zhoushu, chapter 7",
+  "short": "Zhoushu, finished 636",
+  "how": "Compiled by 636 at the Tang court from the records of the Northern Zhou.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "癸未，==日初出及將入時，其中竝有烏色，大如雞卵，經四日滅==。",
+  "en": "Day guiwei [3 April 579]: ==when the Sun had just risen and when it was about to set, there was a black color in it, as large as a hen's egg. It went out after four days==.",
+  "gap": 57,
+  "image": "sunspot-579-apr3-zs7",
+  "w": 147,
+  "h": 900,
+  "box": [
+   [
+    0.499,
+    0.476,
+    0.48,
+    0.523
+   ],
+   [
+    0.019,
+    0,
+    0.48,
+    0.481
+   ]
+  ],
+  "url": "https://archive.org/details/06058902.cn/page/n113"
+ },
+ {
+  "year": 807,
+  "when": "Mar 17",
+  "title": "A black spot on the sun for eight days",
+  "rank": 1,
+  "image": "sunspot-807-mar17-frankish",
+  "w": 1000,
+  "h": 131,
+  "box": [
+   [
+    0.499,
+    0.239,
+    0.485,
+    0.188
+   ],
+   [
+    0.016,
+    0.46,
+    0.347,
+    0.189
+   ],
+   [
+    0.012,
+    0.689,
+    0.345,
+    0.172
+   ]
+  ],
+  "url": "https://archive.org/details/gri_33125006186502/page/n237",
+  "who": "The Royal Frankish Annals",
+  "work": "Yearly records of the Frankish court, under 807",
+  "short": "Royal Frankish Annals, 807",
+  "lang": "la",
+  "how": "A yearly record kept at the court of Charlemagne.",
+  "print": "Printed in Hanover in 1826 (Monumenta Germaniae Historica, Scriptores 1, p. 194).",
+  "at": {
+   "place": "Aachen",
+   "lat": 50.78,
+   "lon": 6.08,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Francia"
+  },
+  "gap": 1,
+  "text": "Nam et ==stella Mercurii 16. Kal. Aprilis visa est in sole quasi parva macula nigra==, paululum superius media centro eiusdem sideris, quae ==a nobis octo dies conspicitur.== Sed quando primum intravit vel exivit, nubibus impedientibus minime notare potuimus.",
+  "en": "For ==the star Mercury was seen on 17 March on the Sun like a small black spot==, a little above the middle of its disk, and ==we saw it for eight days.== But when it first entered and when it left we could not note at all, because clouds were in the way."
+ },
+ {
   "year": 826,
   "when": "May 7",
   "title": "Black vapor like a cup in the Sun",
@@ -1437,6 +1517,39 @@
   "url": "https://archive.org/details/06060821.cn/page/n131"
  },
  {
+  "year": 851,
+  "when": "Dec 2",
+  "title": "Black dot like a plum in a dim Sun",
+  "rank": 1,
+  "who": "Court chronicle of Japan",
+  "lang": "zh",
+  "work": "Nihon Montoku tenno jitsuroku, chapter 3",
+  "short": "Montoku jitsuroku, 879",
+  "how": "Compiled at the Japanese court from its records and finished in 879.",
+  "print": "Printed in Tokyo between 1897 and 1901. National Diet Library.",
+  "gap": 28,
+  "text": "甲戌。==日無精光。中有黑點。大如李子==。",
+  "en": "[1st year of Ninju, 11th month,] day jiaxu [2 December 851]: ==the Sun had no brightness. There was a black dot in it, as big as a plum==.",
+  "image": "sunspot-851-dec2-montoku",
+  "w": 104,
+  "h": 900,
+  "box": [
+   [
+    0.509,
+    0.937,
+    0.302,
+    0.056
+   ],
+   [
+    0.186,
+    0.158,
+    0.43,
+    0.278
+   ]
+  ],
+  "url": "https://dl.ndl.go.jp/pid/991093/1/247"
+ },
+ {
   "year": 865,
   "when": "Feb",
   "title": "Black vapor like a hen's egg in the Sun",
@@ -1543,6 +1656,60 @@
    ]
   ],
   "url": "https://archive.org/details/06060821.cn/page/n133"
+ },
+ {
+  "year": 927,
+  "when": "Mar 9",
+  "title": "Black vapor like a hen's egg in the Sun",
+  "rank": 1,
+  "who": "Ma Duanlin",
+  "work": "Wenxian tongkao, chapter 284",
+  "short": "Wenxian tongkao, about 1307",
+  "how": "An encyclopedia, compiled about 380 years later from older histories.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "二年二月乙酉，==日中有黑氣，狀如雞卵==。",
+  "en": "[Mingzong of the Later Tang, Tiancheng] 2nd year, 2nd month, day yiyou [9 March 927]: ==in the Sun there was a black vapor in the shape of a hen's egg==.",
+  "gap": 380,
+  "image": "sunspot-927-mar9-wxtk",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.381,
+    0.925,
+    0.434
+   ]
+  ],
+  "url": "https://archive.org/details/06046300.cn/page/n151"
+ },
+ {
+  "year": 947,
+  "when": "Nov 26",
+  "title": "Black spot like a hen's egg on the Sun",
+  "rank": 1,
+  "who": "Court history of the Five Dynasties (old version)",
+  "work": "Annals of Emperor Gaozu of the Later Han, in the Jiu Wudaishi, chapter 100",
+  "short": "Jiu Wudaishi, finished 974",
+  "how": "Compiled in 973-974 from the records of the five short dynasties that followed the Tang.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "壬辰，==日有黑子如鷄卵==。",
+  "en": "Day renchen [26 November 947]: ==the Sun had a black spot like a hen's egg==.",
+  "gap": 27,
+  "image": "sunspot-947-nov26-jw",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.524,
+    0.924,
+    0.339
+   ]
+  ],
+  "url": "https://archive.org/details/06059063.cn/page/n158"
  },
  {
   "year": 974,
@@ -1845,6 +2012,54 @@
   "note": "The passage runs over two pages: the picture puts their columns side by side, and the link opens the first."
  },
  {
+  "year": 1128,
+  "when": "Dec 8",
+  "title": "The oldest drawing of sunspots",
+  "rank": 1,
+  "image": "sunspot-1128-dec8-worcester",
+  "w": 883,
+  "h": 606,
+  "box": [
+   [
+    0.074,
+    0.373,
+    0.233,
+    0.046
+   ],
+   [
+    0.712,
+    0.392,
+    0.209,
+    0.048
+   ],
+   [
+    0.079,
+    0.419,
+    0.067,
+    0.04
+   ]
+  ],
+  "map": true,
+  "who": "John of Worcester",
+  "work": "Chronicle, under 1128",
+  "short": "John of Worcester, 1128",
+  "lang": "la",
+  "how": "John was a monk at Worcester at the time. The drawing stands in the middle of his report.",
+  "text": "vi°. idus Decembris, Sabbato, a mane usque ad vesperam ==apparuerunt quasi duae nigrae pilae infra solis orbitam==, una in superiori parte et erat maior, altera in inferiori et fuit minor; eratque utraque directa contra alteram ad huiusmodi figuram.",
+  "en": "On Saturday, 8 December, from morning to evening, ==there appeared as it were two black balls within the disk of the Sun==, one in the upper part, and it was larger, the other in the lower part, and it was smaller; and each was straight opposite the other, as in this figure.",
+  "at": {
+   "place": "Worcester",
+   "lat": 52.19,
+   "lon": -2.22,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "England"
+  },
+  "gap": 2,
+  "url": "https://commons.wikimedia.org/wiki/File:John_of_Worcester_sunspot_drawing_1128.png",
+  "print": "The manuscript is in Corpus Christi College, Oxford (MS 157, p. 380). The photograph comes from Wikimedia Commons, which marks it as public domain. We follow the text of the edition of J. R. H. Weaver (Oxford, 1908), p. 28, which writes out the shortened words."
+ },
+ {
   "year": 1129,
   "when": "Mar 22-Apr 14",
   "title": "Black spot in the Sun for 24 days",
@@ -2110,6 +2325,95 @@
    ]
   ],
   "url": "https://archive.org/details/06060922.cn/page/n49"
+ },
+ {
+  "year": 1139,
+  "when": "Mar",
+  "title": "Black spot in the Sun for more than a month",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Annals of Emperor Gaozong, in the Songshi, chapter 29",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "是月，==日中有黑子，月餘乃沒==。",
+  "en": "[In the 9th year of Shaoxing, 2nd month:] In this month [March 1139] ==there was a black spot in the Sun. It went out only after more than a month==.",
+  "gap": 206,
+  "image": "sunspot-1139-mar-so29",
+  "w": 79,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.19,
+    0.924,
+    0.434
+   ]
+  ],
+  "url": "https://archive.org/details/06059076.cn/page/n58"
+ },
+ {
+  "year": 1139,
+  "when": "Nov 20",
+  "title": "Another black spot in the Sun",
+  "rank": 1,
+  "who": "Court history of the Song dynasty",
+  "work": "Annals of Emperor Gaozong, in the Songshi, chapter 29",
+  "short": "Songshi, finished 1345",
+  "how": "Compiled in 1343-1345 under the Yuan from the records of the Song court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "甲戌，==日中有黑子==。",
+  "en": "[10th month,] day jiaxu [20 November 1139]: ==there was a black spot in the Sun==.",
+  "gap": 206,
+  "image": "sunspot-1139-nov20-so29",
+  "w": 80,
+  "h": 900,
+  "box": [
+   [
+    0.037,
+    0.571,
+    0.926,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/06059076.cn/page/n65"
+ },
+ {
+  "year": 1139,
+  "when": "Jul",
+  "title": "A crack seen in the Sun",
+  "rank": 1,
+  "image": "sunspot-1139-jul-cosmas",
+  "w": 1000,
+  "h": 100,
+  "box": [
+   [
+    0.303,
+    0.705,
+    0.435,
+    0.238
+   ]
+  ],
+  "url": "https://archive.org/details/gri_33125006186635/page/n158",
+  "who": "A canon of Vysehrad at Prague",
+  "short": "Canon of Vysehrad, about 1140",
+  "lang": "la",
+  "how": "A canon of the church of Vysehrad continued the chronicle of Cosmas of Prague and wrote within a few years of the events.",
+  "at": {
+   "place": "Prague",
+   "lat": 50.06,
+   "lon": 14.42,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Europe"
+  },
+  "gap": 5,
+  "work": "Continuation of the chronicle of Cosmas, under 1139",
+  "text": "9. Kal. eiusdem mensis nigredo densior solito circa meridiem aerem obfuscavit putridissimo foetore, et velut ab inferis exeunte odoratus hominum persufflante. Fuerunt etiam nonnulli qui ==dicebant se quasi fissuram in sole vidisse.==",
+  "en": "On the ninth day before the first of the same month, a blackness thicker than usual darkened the air about midday with a most rotten stench, which blew on people’s noses as if it came out of hell. There were also some who ==said that they had seen a kind of crack in the Sun.==",
+  "print": "Printed in Hanover in 1851 (Monumenta Germaniae Historica, Scriptores 9, p. 145)."
  },
  {
   "year": 1145,
@@ -2883,6 +3187,33 @@
   "url": "https://archive.org/details/06060922.cn/page/n51"
  },
  {
+  "year": 1276,
+  "when": "Mar-Apr",
+  "title": "Black spot like a hen's egg in the Sun",
+  "rank": 1,
+  "who": "Ngo Si Lien",
+  "how": "Compiled by Ngo Si Lien in 1479 from older Vietnamese chronicles.",
+  "gap": 203,
+  "work": "Dai Viet su ky toan thu, main annals 5",
+  "short": "Toan thu, printed 1884",
+  "print": "The edition of Hikida Toshiaki, printed in Japan in 1884.",
+  "lang": "zh",
+  "url": "https://archive.org/details/dai-viet-su-ky-toan-thu_202604/%C4%90%E1%BA%A1i%20Vi%E1%BB%87t%20s%E1%BB%AD%20k%C3%BD%20to%C3%A0n%20th%C6%B0%20vol%204/page/n21/mode/1up",
+  "text": "○三月，==日中有黑子，如鷄卵大，相盪久之==。○有星鬪于中天，一星隕。",
+  "en": "[In 1276], 3rd month, ==there was a black spot in the Sun, as large as a hen’s egg, and it swayed for a long time.== There were stars that fought in the middle of the sky, and one star fell.",
+  "image": "sunspot-1276-mar-apr-toanthu",
+  "w": 126,
+  "h": 900,
+  "box": [
+   [
+    0.344,
+    0.366,
+    0.324,
+    0.473
+   ]
+  ]
+ },
+ {
   "year": 1278,
   "when": "Aug 31",
   "title": "Black spot like a hen's egg in the Sun",
@@ -2997,6 +3328,182 @@
   "url": "https://dl.ndl.go.jp/pid/991069/1/8"
  },
  {
+  "year": 1365,
+  "when": "Jan-Jul",
+  "title": "Liu Ji's black spot in the Sun",
+  "rank": 1,
+  "image": "sunspot-1365-jan-jul-shilu",
+  "w": 292,
+  "h": 900,
+  "box": [
+   [
+    0.412,
+    0.012,
+    0.176,
+    0.291
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Taizu shilu, chapter 99",
+  "short": "Ming court annals, Jan 1365",
+  "how": "The annals of the Hongwu reign, compiled from the papers of the court and finished in 1418.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0099-366331/page/n55",
+  "gap": 53,
+  "lang": "zh",
+  "text": "一日，==基見日中有黑子==，言於上曰：東南當失一大將。已而參軍胡深攻福建，果敗沒。",
+  "en": "One day [Liu] ==Ji saw that there was a black spot in the Sun==. He said to the emperor: “In the southeast we shall lose a great general.” Soon after, the staff officer Hu Shen attacked Fujian and was indeed defeated and killed."
+ },
+ {
+  "year": 1365,
+  "when": "summer",
+  "title": "Dark spots on a blood-red Sun",
+  "rank": 1,
+  "image": "sunspot-1365-summer-nikon",
+  "w": 1000,
+  "h": 119,
+  "box": [
+   [
+    0.677,
+    0.064,
+    0.309,
+    0.164
+   ],
+   [
+    0.011,
+    0.275,
+    0.194,
+    0.176
+   ]
+  ],
+  "url": "https://archive.org/details/polnoesobranierusskihletopisejizdannoep32/page/n15",
+  "who": "Nikon chronicle",
+  "short": "Nikon chronicle, 16th century",
+  "lang": "orv",
+  "how": "A long chronicle compiled at Moscow in the 16th century from many older ones.",
+  "print": "Volume 11 of the Complete Collection of Russian Chronicles, printed at St. Petersburg in 1897. The small letters and numbers are the editors'.",
+  "at": {
+   "place": "Moscow",
+   "lat": 55.75,
+   "lon": 37.62,
+   "certainty": "region",
+   "date": "",
+   "culture": "Rus"
+  },
+  "work": "Никоновская летопись (Nikon chronicle), under the year 6873",
+  "gap": 160,
+  "text": "Того же лѣта бысть знаменіе на небеси, ==солнце бысть аки кровь, и по немъ мѣста чръны==, и мъгла стояла съ поллѣта, и зной и жары бяху велицы, лѣсы и болота и земля горяше, и рѣки презхоша",
+  "en": "In the same year there was a sign in the sky: ==the Sun was like blood, and over it there were black places==, and a haze stood for about half the summer, and there was great heat and drought, forests and marshes and the earth burned, and the rivers dried up"
+ },
+ {
+  "year": 1370,
+  "when": "Jan 1",
+  "title": "Black spot in the Sun on 1 January 1370",
+  "rank": 1,
+  "image": "sunspot-1370-jan1-shilu",
+  "w": 183,
+  "h": 900,
+  "box": [
+   [
+    0.315,
+    0.045,
+    0.37,
+    0.212
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Taizu shilu, chapter 47",
+  "short": "Ming court annals, Jan 1370",
+  "how": "The annals of the Hongwu reign, compiled from the papers of the court and finished in 1418.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0099-366327/page/n30",
+  "gap": 48,
+  "lang": "zh",
+  "text": "甲子，==日中有黑子==。",
+  "en": "[Hongwu 2nd year, 12th month,] day jiazi [1 January 1370]: ==there was a black spot in the Sun==."
+ },
+ {
+  "year": 1370,
+  "when": "Jan 28-Feb 3",
+  "title": "Black spot in the Sun for seven days",
+  "rank": 1,
+  "image": "sunspot-1370-jan28-feb3-shilu",
+  "w": 186,
+  "h": 900,
+  "box": [
+   [
+    0.317,
+    0.415,
+    0.366,
+    0.376
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Taizu shilu, chapter 48",
+  "short": "Ming court annals, Jan 1370",
+  "how": "The annals of the Hongwu reign, compiled from the papers of the court and finished in 1418.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0099-366327/page/n39",
+  "gap": 48,
+  "lang": "zh",
+  "text": "丁酉，上諭中書省參政陳亮、侯至善曰：司天臺言==朔日以來，日中有黑子==，其占多端。",
+  "en": "[Hongwu 3rd year, 1st month,] day dingyou [3 February 1370]. The emperor said to Chen Liang and Hou Zhishan, vice-directors of the Secretariat: The Observatory reports that ==since the first day of the month [28 January] there has been a black spot in the Sun==. Its omens are many."
+ },
+ {
+  "year": 1370,
+  "when": "Oct 2",
+  "title": "Black spot in the Sun in early October 1370",
+  "rank": 1,
+  "image": "sunspot-1370-oct2-shilu",
+  "w": 183,
+  "h": 900,
+  "box": [
+   [
+    0.318,
+    0.54,
+    0.363,
+    0.204
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Taizu shilu, chapter 56",
+  "short": "Ming court annals, Oct 1370",
+  "how": "The annals of the Hongwu reign, compiled from the papers of the court and finished in 1418.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0099-366328/page/n3",
+  "gap": 48,
+  "lang": "zh",
+  "text": "戊戌，==日中有黑子==。",
+  "en": "[Hongwu 3rd year, 9th month,] day wuxu [2 October 1370]: ==there was a black spot in the Sun==."
+ },
+ {
+  "year": 1370,
+  "when": "Oct 21",
+  "title": "Black spot in the Sun in late October 1370",
+  "rank": 1,
+  "image": "sunspot-1370-oct21-shilu",
+  "w": 177,
+  "h": 900,
+  "box": [
+   [
+    0.329,
+    0.127,
+    0.341,
+    0.212
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Taizu shilu, chapter 57",
+  "short": "Ming court annals, Oct 1370",
+  "how": "The annals of the Hongwu reign, compiled from the papers of the court and finished in 1418.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0099-366328/page/n16",
+  "gap": 48,
+  "lang": "zh",
+  "text": "丁巳，==日中有黑子==。",
+  "en": "[Hongwu 3rd year, 10th month,] day dingsi [21 October 1370]: ==there was a black spot in the Sun==."
+ },
+ {
   "year": 1371,
   "when": "Jan 2",
   "title": "Black spot on the Sun",
@@ -3022,6 +3529,122 @@
    ]
   ],
   "url": "https://dl.ndl.go.jp/pid/991069/1/8"
+ },
+ {
+  "year": 1371,
+  "when": "Mar 31",
+  "title": "Black spot in the Sun in March 1371",
+  "rank": 1,
+  "image": "sunspot-1371-mar31-shilu",
+  "w": 173,
+  "h": 900,
+  "box": [
+   [
+    0.336,
+    0.004,
+    0.328,
+    0.212
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Taizu shilu, chapter 62",
+  "short": "Ming court annals, Mar 1371",
+  "how": "The annals of the Hongwu reign, compiled from the papers of the court and finished in 1418.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0099-366328/page/n63",
+  "gap": 47,
+  "lang": "zh",
+  "text": "戊戌，==日中有黑子==。",
+  "en": "[Hongwu 4th year, 3rd month,] day wuxu [31 March 1371]: ==there was a black spot in the Sun==."
+ },
+ {
+  "year": 1371,
+  "when": "Jun 13-Jul 12",
+  "title": "A black spot in the Sun for thirty days",
+  "rank": 1,
+  "image": "sunspot-1371-jun13-jul12-shilu",
+  "w": 187,
+  "h": 900,
+  "box": [
+   [
+    0.315,
+    0.292,
+    0.37,
+    0.458
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Taizu shilu, chapter 65",
+  "short": "Ming court annals, Jun 1371",
+  "how": "The annals of the Hongwu reign, compiled from the papers of the court and finished in 1418.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0099-366328/page/n83",
+  "gap": 47,
+  "lang": "zh",
+  "text": "辛巳，==日中有黑子，自壬子至是日==。",
+  "en": "[Hongwu 4th year, 5th month,] day xinsi [12 July 1371]: ==there was a black spot in the Sun, from day renzi [13 June] until this day==."
+ },
+ {
+  "year": 1371,
+  "when": "Nov 6",
+  "title": "Black spot in the Sun in November 1371",
+  "rank": 1,
+  "image": "sunspot-1371-nov6-shilu",
+  "w": 184,
+  "h": 900,
+  "box": [
+   [
+    0.328,
+    0.743,
+    0.344,
+    0.212
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Taizu shilu, chapter 68",
+  "short": "Ming court annals, Nov 1371",
+  "how": "The annals of the Hongwu reign, compiled from the papers of the court and finished in 1418.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0099-366329/page/n5",
+  "gap": 47,
+  "lang": "zh",
+  "text": "戊寅，==日中有黑子==。",
+  "en": "[Hongwu 4th year, 9th month,] day wuyin [6 November 1371]: ==there was a black spot in the Sun==."
+ },
+ {
+  "year": 1371,
+  "when": "summer",
+  "title": "Dark spots on the Sun like nails",
+  "rank": 1,
+  "image": "sunspot-1371-summer-nikon",
+  "w": 1000,
+  "h": 89,
+  "box": [
+   [
+    0.1,
+    0.364,
+    0.445,
+    0.243
+   ]
+  ],
+  "url": "https://archive.org/details/polnoesobranierusskihletopisejizdannoep32/page/n26",
+  "who": "Nikon chronicle",
+  "short": "Nikon chronicle, 16th century",
+  "lang": "orv",
+  "how": "A long chronicle compiled at Moscow in the 16th century from many older ones.",
+  "print": "Volume 11 of the Complete Collection of Russian Chronicles, printed at St. Petersburg in 1897. The small letters and numbers are the editors'.",
+  "at": {
+   "place": "Moscow",
+   "lat": 55.75,
+   "lon": 37.62,
+   "certainty": "region",
+   "date": "",
+   "culture": "Rus"
+  },
+  "work": "Никоновская летопись (Nikon chronicle), under the year 6879",
+  "gap": 155,
+  "text": "Того же лѣта бысть знаменіе въ ==солнцѣ, мѣста чръны по солнцу аки гвозди==, и мгла велика была, яко за едину сажень предъ собою не видѣти;",
+  "en": "In the same year there was a sign in the ==Sun, black places over the Sun like nails==, and there was a great haze, so that one could not see one fathom [about 2 meters] ahead;"
  },
  {
   "year": 1372,
@@ -3055,6 +3678,132 @@
    ]
   ],
   "url": "https://dl.ndl.go.jp/pid/991069/1/8"
+ },
+ {
+  "year": 1372,
+  "when": "Feb 6",
+  "title": "Black spot in the Sun in February",
+  "rank": 1,
+  "image": "sunspot-1372-feb6-shilu",
+  "w": 238,
+  "h": 900,
+  "box": [
+   [
+    0.504,
+    0.825,
+    0.248,
+    0.171
+   ],
+   [
+    0.248,
+    0.007,
+    0.239,
+    0.047
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Taizu shilu, chapter 71",
+  "short": "Ming court annals, Feb 1372",
+  "how": "The annals of the Hongwu reign, compiled from the papers of the court and finished in 1418.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0099-366329/page/n22",
+  "gap": 46,
+  "lang": "zh",
+  "text": "庚戌，……○==日中有黑子==。",
+  "en": "[Hongwu 5th year, 1st month,] day gengxu [6 February 1372]: ... ==there was a black spot in the Sun==."
+ },
+ {
+  "year": 1372,
+  "when": "Apr 3",
+  "title": "Black spot in the Sun in April",
+  "rank": 1,
+  "image": "sunspot-1372-apr3-shilu",
+  "w": 231,
+  "h": 900,
+  "box": [
+   [
+    0.504,
+    0.825,
+    0.243,
+    0.171
+   ],
+   [
+    0.252,
+    0.009,
+    0.226,
+    0.049
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Taizu shilu, chapter 72",
+  "short": "Ming court annals, Apr 1372",
+  "how": "The annals of the Hongwu reign, compiled from the papers of the court and finished in 1418.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0099-366329/page/n32",
+  "gap": 46,
+  "lang": "zh",
+  "text": "丁未，……○==日中有黑子==。",
+  "en": "[Hongwu 5th year, 2nd month,] day dingwei [3 April 1372]: ... ==there was a black spot in the Sun==."
+ },
+ {
+  "year": 1372,
+  "when": "Jun 19",
+  "title": "Black spot in the Sun in June",
+  "rank": 1,
+  "image": "sunspot-1372-jun19-shilu",
+  "w": 196,
+  "h": 900,
+  "box": [
+   [
+    0.304,
+    0.046,
+    0.393,
+    0.212
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Taizu shilu, chapter 73",
+  "short": "Ming court annals, Jun 1372",
+  "how": "The annals of the Hongwu reign, compiled from the papers of the court and finished in 1418.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0099-366329/page/n41",
+  "gap": 46,
+  "lang": "zh",
+  "text": "甲子，==日中有黑子==。",
+  "en": "[Hongwu 5th year, 5th month,] day jiazi [19 June 1372]: ==there was a black spot in the Sun==."
+ },
+ {
+  "year": 1372,
+  "when": "Aug 25",
+  "title": "Black spot in the Sun in August",
+  "rank": 1,
+  "image": "sunspot-1372-aug25-shilu",
+  "w": 230,
+  "h": 900,
+  "box": [
+   [
+    0.506,
+    0.907,
+    0.233,
+    0.089
+   ],
+   [
+    0.261,
+    0.01,
+    0.202,
+    0.129
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Taizu shilu, chapter 75",
+  "short": "Ming court annals, Aug 1372",
+  "how": "The annals of the Hongwu reign, compiled from the papers of the court and finished in 1418.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0099-366329/page/n60",
+  "gap": 46,
+  "lang": "zh",
+  "text": "辛未，……○==日中有黑子==。",
+  "en": "[Hongwu 5th year, 7th month,] day xinwei [25 August 1372]: ... ==there was a black spot in the Sun==."
  },
  {
   "year": 1373,
@@ -3111,6 +3860,72 @@
   "url": "https://dl.ndl.go.jp/pid/991069/1/8"
  },
  {
+  "year": 1373,
+  "when": "Nov 15",
+  "title": "Black spot in the Sun",
+  "rank": 1,
+  "image": "sunspot-1373-nov15-shilu",
+  "w": 257,
+  "h": 900,
+  "box": [
+   [
+    0.477,
+    0.948,
+    0.289,
+    0.048
+   ],
+   [
+    0.234,
+    0.005,
+    0.292,
+    0.171
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Taizu shilu, chapter 86",
+  "short": "Ming court annals, Nov 1373",
+  "how": "The annals of the Hongwu reign, compiled from the papers of the court and finished in 1418.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0099-366330/page/n58",
+  "gap": 45,
+  "lang": "zh",
+  "text": "十一月戊戌朔，……○==日中有黑子==。",
+  "en": "[Hongwu 6th year,] 11th month, day wuxu, the first of the month [15 November 1373]: ... ==there was a black spot in the Sun==."
+ },
+ {
+  "year": 1374,
+  "when": "Mar 27-31",
+  "title": "Black spot in the Sun for five days",
+  "rank": 1,
+  "image": "sunspot-1374-mar27-31-shilu",
+  "w": 233,
+  "h": 900,
+  "box": [
+   [
+    0.532,
+    0.784,
+    0.21,
+    0.212
+   ],
+   [
+    0.258,
+    0.007,
+    0.243,
+    0.292
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Taizu shilu, chapter 87",
+  "short": "Ming court annals, Mar 1374",
+  "how": "The annals of the Hongwu reign, compiled from the papers of the court and finished in 1418.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0099-366330/page/n73",
+  "gap": 44,
+  "lang": "zh",
+  "text": "甲寅，==日中有黑子，自庚戌至于是日==。",
+  "en": "[Hongwu 7th year, 2nd month,] day jiayin [31 March 1374]: ==there was a black spot in the Sun, from day gengxu [27 March] until this day==."
+ },
+ {
   "year": 1375,
   "when": "Mar 20-22",
   "title": "Black spot on the Sun",
@@ -3137,6 +3952,60 @@
    ]
   ],
   "url": "https://dl.ndl.go.jp/pid/991069/1/8"
+ },
+ {
+  "year": 1375,
+  "when": "Oct 21",
+  "title": "Black spot in the Sun",
+  "rank": 1,
+  "image": "sunspot-1375-oct21-shilu",
+  "w": 171,
+  "h": 900,
+  "box": [
+   [
+    0.354,
+    0.362,
+    0.292,
+    0.231
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Taizu shilu, chapter 101",
+  "short": "Ming court annals, Oct 1375",
+  "how": "The annals of the Hongwu reign, compiled from the papers of the court and finished in 1418.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0099-366331/page/n65",
+  "gap": 43,
+  "lang": "zh",
+  "text": "癸未，==日中有黑子==。",
+  "en": "[Hongwu 8th year, 9th month,] day guiwei [21 October 1375]: ==there was a black spot in the Sun==."
+ },
+ {
+  "year": 1376,
+  "when": "Jan 19",
+  "title": "Black spot in the Sun in January 1376",
+  "rank": 1,
+  "image": "sunspot-1376-jan19-shilu",
+  "w": 166,
+  "h": 900,
+  "box": [
+   [
+    0.36,
+    0.702,
+    0.28,
+    0.212
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Taizu shilu, chapter 102",
+  "short": "Ming court annals, Jan 1376",
+  "how": "The annals of the Hongwu reign, compiled from the papers of the court and finished in 1418.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0099-366331/page/n74",
+  "gap": 42,
+  "lang": "zh",
+  "text": "癸丑，==日中有黑子==。",
+  "en": "[Hongwu 8th year, 12th month,] day guichou [19 January 1376]: ==there was a black spot in the Sun==."
  },
  {
   "year": 1381,
@@ -3194,6 +4063,60 @@
   "url": "https://dl.ndl.go.jp/pid/991069/1/8"
  },
  {
+  "year": 1382,
+  "when": "Mar 21",
+  "title": "Black spot in the Sun",
+  "rank": 1,
+  "image": "sunspot-1382-mar21-shilu",
+  "w": 183,
+  "h": 900,
+  "box": [
+   [
+    0.329,
+    0.538,
+    0.341,
+    0.212
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Taizu shilu, chapter 143",
+  "short": "Ming court annals, Mar 1382",
+  "how": "The annals of the Hongwu reign, compiled from the papers of the court and finished in 1418.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0099-366334/page/n61",
+  "gap": 36,
+  "lang": "zh",
+  "text": "丙戌，==日中有黑子==。",
+  "en": "[Hongwu 15th year, intercalary 2nd month,] day bingxu [21 March 1382]: ==there was a black spot in the Sun==."
+ },
+ {
+  "year": 1383,
+  "when": "Jan 10",
+  "title": "Black spot in the Sun",
+  "rank": 1,
+  "image": "sunspot-1383-jan10-shilu",
+  "w": 154,
+  "h": 900,
+  "box": [
+   [
+    0.346,
+    0.203,
+    0.309,
+    0.18
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Taizu shilu, chapter 150",
+  "short": "Ming court annals, Jan 1383",
+  "how": "The annals of the Hongwu reign, compiled from the papers of the court and finished in 1418.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0099-366335/page/n44",
+  "gap": 35,
+  "lang": "zh",
+  "text": "辛巳，==日中有黑子==。",
+  "en": "[Hongwu 15th year, 12th month,] day xinsi [10 January 1383]: ==there was a black spot in the Sun==."
+ },
+ {
   "year": 1387,
   "when": "Apr 15",
   "title": "Black spot on the Sun",
@@ -3219,5 +4142,608 @@
    ]
   ],
   "url": "https://dl.ndl.go.jp/pid/991069/1/9"
+ },
+ {
+  "year": 1402,
+  "when": "Nov 15",
+  "title": "Black dot in the Sun",
+  "rank": 1,
+  "who": "Court record of King Taejong",
+  "work": "Taejong sillok, book 4",
+  "short": "Taejong sillok, 1431",
+  "how": "Compiled by 1431 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kca_10210020_001",
+  "lang": "zh",
+  "text": "==日中有黑點==，行太陽獨醮于昭格殿以禳之。",
+  "en": "==There was a black dot in the Sun==. A rite to the Sun was held at the Sogyeok Hall to ward it off.",
+  "image": "sky-1402-nov15-taejong",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.515,
+    0.391,
+    0.471,
+    0.2
+   ]
+  ]
+ },
+ {
+  "year": 1520,
+  "when": "Mar 9",
+  "title": "Black vapors jostling in the Sun",
+  "rank": 1,
+  "who": "Court record of King Jungjong",
+  "work": "Jungjong sillok, book 38",
+  "short": "Jungjong sillok, 1550",
+  "how": "Compiled by 1550 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kka_11502020_007",
+  "lang": "zh",
+  "text": "==日中，有黑氣相盪==，有虹繞日。",
+  "en": "==In the Sun there were black vapors that jostled one another==. A rainbow ringed the Sun.",
+  "image": "sky-1520-mar9-jungjong",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.021,
+    0.04,
+    0.469,
+    0.262
+   ]
+  ]
+ },
+ {
+  "year": 1556,
+  "when": "Apr 17",
+  "title": "Black spot like a hen's egg in the Sun",
+  "rank": 1,
+  "who": "Court record of King Myeongjong",
+  "work": "Myeongjong sillok, book 20",
+  "short": "Myeongjong sillok, 1571",
+  "how": "Compiled by 1571 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kma_11103008_002",
+  "lang": "zh",
+  "text": "==日中有黑子，大如雞子==。",
+  "en": "==There was a black spot in the Sun, as large as a hen's egg==.",
+  "image": "sky-1556-apr17-myeongjong",
+  "w": 84,
+  "h": 900,
+  "box": [
+   [
+    0.512,
+    0.639,
+    0.465,
+    0.337
+   ],
+   [
+    0.02,
+    0.01,
+    0.485,
+    0.085
+   ]
+  ]
+ },
+ {
+  "year": 1593,
+  "when": "Jan 3",
+  "title": "Two black spots like crows in the rising Sun",
+  "rank": 1,
+  "who": "Pham Cong Tru",
+  "how": "From the part of the chronicle that Pham Cong Tru and other court historians finished in 1665.",
+  "gap": 72,
+  "work": "Dai Viet su ky toan thu, main annals 17",
+  "short": "Toan thu, printed 1884",
+  "print": "The edition of Hikida Toshiaki, printed in Japan in 1884.",
+  "lang": "zh",
+  "url": "https://archive.org/details/dai-viet-su-ky-toan-thu_202604/%C4%90%E1%BA%A1i%20Vi%E1%BB%87t%20s%E1%BB%AD%20k%C3%BD%20to%C3%A0n%20th%C6%B0%20vol%209/page/n39/mode/1up",
+  "text": "○十二月朔，卯時，==日中有黑子二點，形如烏鳥者三日==。",
+  "en": "[On 3 January 1593], the first day of the 12th month, in the hour mao [5 to 7 in the morning], ==there were two black spots in the Sun, shaped like crows, for three days.==",
+  "image": "sunspot-1593-jan3-toanthu",
+  "w": 114,
+  "h": 900,
+  "box": [
+   [
+    0.312,
+    0.365,
+    0.329,
+    0.491
+   ]
+  ]
+ },
+ {
+  "year": 1603,
+  "when": "Apr 16",
+  "title": "Three black clouds like coins on a red Sun",
+  "rank": 1,
+  "who": "Court record of King Seonjo",
+  "work": "Seonjo sillok, book 160",
+  "short": "Seonjo sillok, 1616",
+  "how": "Compiled by 1616 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kna_13603006_004",
+  "lang": "zh",
+  "text": "卯時，==日赤無光，有黑雲三點，狀如大錢，自日北，似有離合，經日而南==。",
+  "en": "In the mao hour [5 to 7 a.m.] ==the Sun was red and had no light. There were three spots of black cloud, shaped like large coins. From north of the Sun they seemed to part and join, and they crossed the Sun and went south==.",
+  "image": "sky-1603-apr16-seonjo",
+  "w": 81,
+  "h": 900,
+  "box": [
+   [
+    0.501,
+    0.464,
+    0.48,
+    0.532
+   ],
+   [
+    0.021,
+    0,
+    0.48,
+    0.357
+   ]
+  ]
+ },
+ {
+  "year": 1604,
+  "when": "Oct 24-25",
+  "title": "Black spot like a hen's egg in the rising Sun",
+  "rank": 1,
+  "who": "Court record of King Seonjo",
+  "work": "Seonjo sillok, book 179",
+  "short": "Seonjo sillok, 1616",
+  "how": "Compiled by 1616 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kna_13709102_001",
+  "lang": "zh",
+  "text": "日出時，==日中有黑子，大如鳥卵==。",
+  "en": "At sunrise ==there was a black spot in the Sun, as large as a bird's egg==.",
+  "image": "sky-1604-oct24-25-seonjo",
+  "w": 83,
+  "h": 900,
+  "box": [
+   [
+    0.509,
+    0.537,
+    0.467,
+    0.325
+   ]
+  ]
+ },
+ {
+  "year": 1604,
+  "when": "Oct 24-25",
+  "title": "Black spot like a hen's egg in the rising Sun",
+  "rank": 2,
+  "who": "Court record of King Seonjo",
+  "work": "Seonjo sillok, book 179",
+  "short": "Seonjo sillok, 1616",
+  "how": "Compiled by 1616 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kna_13709103_001",
+  "lang": "zh",
+  "text": "日出時，==日中有黑子，大如鷄卵==。",
+  "en": "At sunrise ==there was a black spot in the Sun, as large as a hen's egg==.",
+  "image": "sky-1604-oct24-25-seonjo2",
+  "w": 82,
+  "h": 900,
+  "box": [
+   [
+    0.021,
+    0.494,
+    0.463,
+    0.303
+   ]
+  ]
+ },
+ {
+  "year": 1608,
+  "when": "May 10",
+  "title": "Dark dot like a pear in a hazy Sun",
+  "rank": 1,
+  "who": "Court record of Gwanghaegun",
+  "work": "Gwanghaegun ilgi, book 1",
+  "short": "Gwanghaegun ilgi, 1634",
+  "how": "Compiled by 1634 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/koa_10003026_006",
+  "lang": "zh",
+  "text": "卯時，==日中有黑氣一點，大如梨==。",
+  "en": "In the mao hour [5 to 7 a.m.] ==there was a dot of black vapor in the Sun, as large as a pear==.",
+  "image": "sky-1608-may10-gwanghaegun",
+  "w": 91,
+  "h": 900,
+  "box": [
+   [
+    0.501,
+    0.651,
+    0.481,
+    0.329
+   ],
+   [
+    0.02,
+    0.014,
+    0.481,
+    0.064
+   ]
+  ]
+ },
+ {
+  "year": 1616,
+  "when": "Oct 10",
+  "title": "Black light in the Sun",
+  "rank": 1,
+  "image": "sunspot-1616-oct10-shilu",
+  "w": 441,
+  "h": 900,
+  "box": [
+   [
+    0.357,
+    0.438,
+    0.286,
+    0.55
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Shenzong shilu, chapter 548",
+  "short": "Ming court annals, Oct 1616",
+  "how": "The annals of the Wanli reign, compiled from the papers of the court and finished in 1630.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0195-367413/page/n53",
+  "gap": 14,
+  "lang": "zh",
+  "text": "戊辰，延慶州地震，==日中有黑光==。",
+  "en": "[Wanli 44th year, 8th month,] day wuchen [10 October 1616]: in the prefecture of Yanqing the earth shook. ==There was a black light in the Sun==."
+ },
+ {
+  "year": 1618,
+  "when": "Jun 20-22",
+  "title": "Black vapor passing in and out of the Sun",
+  "rank": 1,
+  "image": "sunspot-1618-jun20-22-shilu",
+  "w": 237,
+  "h": 900,
+  "box": [
+   [
+    0.503,
+    0.698,
+    0.243,
+    0.292
+   ],
+   [
+    0.254,
+    0.011,
+    0.234,
+    0.495
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Shenzong shilu, chapter 569",
+  "short": "Ming court annals, Jun 1618",
+  "how": "The annals of the Wanli reign, compiled from the papers of the court and finished in 1630.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0195-367415/page/n46",
+  "gap": 12,
+  "lang": "zh",
+  "text": "又==自丙戌至戊子三日，日旁有黑氣出入，日中磨盪==者久之，南大理寺丞董應舉以聞，而北司臺不報。",
+  "en": "[Wanli 46th year, intercalary 4th month:] Also, ==from day bingxu to day wuzi, for three days [20 to 22 June 1618], a black vapor at the side of the Sun went out and in and rocked in the Sun== for a long time. Dong Yingju, of the Court of Judicial Review in Nanjing, reported it. The observatory in the north [at Beijing] did not report it."
+ },
+ {
+  "year": 1620,
+  "when": "Oct 15-24",
+  "title": "Black vapor fighting the Sun",
+  "rank": 1,
+  "image": "sunspot-1620-oct15-24-shilu",
+  "w": 163,
+  "h": 900,
+  "box": [
+   [
+    0.366,
+    0.455,
+    0.267,
+    0.412
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Xizong shilu, chapter 2",
+  "short": "Ming court annals, Oct 1620",
+  "how": "The annals of the Tianqi reign, compiled from the papers of the court and finished in 1637.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0197-367418/page/n59",
+  "gap": 17,
+  "lang": "zh",
+  "text": "且皇上登極==未旬日，有黑氣鬭日之異==，然未有言之者。",
+  "en": "[From a memorial of Hui Shiyang:] And ==not ten days after Your Majesty came to the throne there was the strange sight of a black vapor fighting the Sun==. But no one has spoken of it."
+ },
+ {
+  "year": 1621,
+  "when": "May 23",
+  "title": "Black vapor rocking in the Sun",
+  "rank": 1,
+  "image": "sunspot-1621-may23-shilu",
+  "w": 170,
+  "h": 900,
+  "box": [
+   [
+    0.35,
+    0.508,
+    0.3,
+    0.275
+   ]
+  ],
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Xizong shilu, chapter 9",
+  "short": "Ming court annals, May 1621",
+  "how": "The annals of the Tianqi reign, compiled from the papers of the court and finished in 1637.",
+  "print": "A manuscript copy in the National Library of China.",
+  "url": "https://archive.org/details/nlc-892-cbm0197-367419/page/n102",
+  "gap": 16,
+  "lang": "zh",
+  "text": "==日中有黑氣摩盪==，傍晚赤星見於東方，連日久矣，欽天監不以聞，御史徐揚先陳時事及之。",
+  "en": "[Tianqi 1st year, 4th month, day jiaxu, 23 May 1621:] ==In the Sun there was a black vapor that rocked==, and toward evening a red star was seen in the east. This had gone on for many days. The Directorate of Astronomy had not reported it. The censor Xu Yangxian spoke of it in a memorial on the affairs of the time."
+ },
+ {
+  "year": 1624,
+  "when": "Mar 17-20",
+  "title": "A swarm of black spots on a dim red Sun",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 27",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "天啟四年正月癸未，==日赤無光，有黑子二三蕩於旁，漸至百許，凡四日==。",
+  "en": "Tianqi 4th year, 1st month, day guiwei [17 March 1624]: ==the Sun was red and had no light. Two or three black spots swayed at its side. Little by little they grew to about a hundred. This lasted for four days==.",
+  "gap": 115,
+  "image": "sunspot-1624-mar17-ms",
+  "w": 159,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.381,
+    0.48,
+    0.618
+   ],
+   [
+    0.019,
+    0,
+    0.48,
+    0.29
+   ]
+  ],
+  "url": "https://archive.org/details/06056952.cn/page/n100"
+ },
+ {
+  "year": 1638,
+  "when": "Dec 9",
+  "title": "Black spot and black and blue vapors in the Sun",
+  "rank": 1,
+  "who": "Court history of the Ming dynasty",
+  "work": "Mingshi, chapter 27",
+  "short": "Mingshi, finished 1739",
+  "how": "Compiled between 1645 and 1739 from the records of the Ming court.",
+  "print": "This copy is from the Siku Quanshu, a manuscript library made for the Qing court in the 1770s and 1780s.",
+  "lang": "zh",
+  "text": "十一年十一月癸亥，==日中有黑子及黑青白氣==。",
+  "en": "[Chongzhen] 11th year, 11th month, day guihai [9 December 1638]: ==in the Sun there were black spots and black, blue and white vapors==.",
+  "gap": 101,
+  "image": "sunspot-1638-dec9-ms",
+  "w": 157,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.81,
+    0.481,
+    0.189
+   ],
+   [
+    0.019,
+    0,
+    0.481,
+    0.29
+   ]
+  ],
+  "url": "https://archive.org/details/06056952.cn/page/n101"
+ },
+ {
+  "year": 1648,
+  "when": "Jan 16",
+  "title": "Black spot in the Sun",
+  "rank": 1,
+  "who": "Court record of King Injo",
+  "work": "Injo sillok, book 48",
+  "short": "Injo sillok, 1653",
+  "how": "Compiled by 1653 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kpa_12512022_001",
+  "lang": "zh",
+  "text": "太白見，==日中有黑子==。",
+  "en": "Venus was seen by day. ==There was a black spot in the Sun==.",
+  "image": "sky-1648-jan16-injo",
+  "w": 73,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.17,
+    0.473,
+    0.167
+   ]
+  ]
+ },
+ {
+  "year": 1720,
+  "when": "Jun 1",
+  "title": "Black vapor in a dim red Sun",
+  "rank": 1,
+  "who": "Court record of King Sukjong",
+  "work": "Sukjong sillok, book 65",
+  "short": "Sukjong sillok, 1728",
+  "how": "Compiled by 1728 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/ksa_14604026_001",
+  "lang": "zh",
+  "text": "日出時，==色赤無光，日中有黑氣==。",
+  "en": "At sunrise ==its color was red and it had no light. In the Sun there was a black vapor==.",
+  "image": "sky-1720-jun1-sukjong",
+  "w": 64,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.486,
+    0.47,
+    0.296
+   ]
+  ]
+ },
+ {
+  "year": 1726,
+  "when": "Oct 20-21",
+  "title": "Black vapor on the Sun at dusk and in fog",
+  "rank": 1,
+  "who": "Court record of King Yeongjo",
+  "work": "Yeongjo sillok, book 10",
+  "short": "Yeongjo sillok, 1781",
+  "how": "Compiled by 1781 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kua_10209026_001",
+  "lang": "zh",
+  "text": "辰時，==日中有黑氣==。",
+  "en": "In the chen hour [7 to 9 a.m.] ==there was a black vapor in the Sun==.",
+  "image": "sky-1726-oct20-21-yeongjo",
+  "w": 71,
+  "h": 900,
+  "box": [
+   [
+    0.021,
+    0.636,
+    0.467,
+    0.164
+   ]
+  ]
+ },
+ {
+  "year": 1743,
+  "when": "Oct 19-21",
+  "title": "Black vapor in the Sun on three days",
+  "rank": 1,
+  "who": "Court record of King Yeongjo",
+  "work": "Yeongjo sillok, book 58",
+  "short": "Yeongjo sillok, 1781",
+  "how": "Compiled by 1781 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kua_11909003_001",
+  "lang": "zh",
+  "text": "==日中有黑氣==。",
+  "en": "==In the Sun there was a black vapor==.",
+  "image": "sky-1743-oct19-21-yeongjo",
+  "w": 71,
+  "h": 900,
+  "box": [
+   [
+    0.021,
+    0.826,
+    0.474,
+    0.167
+   ]
+  ]
+ },
+ {
+  "year": 1743,
+  "when": "Oct 19-21",
+  "title": "Black vapor in the Sun on three days",
+  "rank": 2,
+  "who": "Court record of King Yeongjo",
+  "work": "Yeongjo sillok, book 58",
+  "short": "Yeongjo sillok, 1781",
+  "how": "Compiled by 1781 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kua_11909004_001",
+  "lang": "zh",
+  "text": "==日中有黑氣==。",
+  "en": "==In the Sun there was a black vapor==.",
+  "image": "sky-1743-oct19-21-yeongjo2",
+  "w": 68,
+  "h": 900,
+  "box": [
+   [
+    0.021,
+    0.108,
+    0.47,
+    0.166
+   ]
+  ]
+ },
+ {
+  "year": 1743,
+  "when": "Oct 19-21",
+  "title": "Black vapor in the Sun on three days",
+  "rank": 3,
+  "who": "Court record of King Yeongjo",
+  "work": "Yeongjo sillok, book 58",
+  "short": "Yeongjo sillok, 1781",
+  "how": "Compiled by 1781 from the daily records of the Joseon court.",
+  "print": "Taebaeksan copy, National Institute of Korean History.",
+  "url": "https://sillok.history.go.kr/id/kua_11909005_001",
+  "lang": "zh",
+  "text": "==日中有黑氣==。",
+  "en": "==In the Sun there was a black vapor==.",
+  "image": "sky-1743-oct19-21-yeongjo3",
+  "w": 70,
+  "h": 900,
+  "box": [
+   [
+    0.021,
+    0.66,
+    0.47,
+    0.167
+   ]
+  ]
+ },
+ {
+  "year": 1770,
+  "when": "Apr 30",
+  "title": "Sunspots through a telescope at Seoul",
+  "rank": 1,
+  "who": "Secretaries of the Korean king",
+  "work": "Seungjeongwon ilgi (Diary of the Royal Secretariat)",
+  "short": "Seungjeongwon ilgi, 30 April 1770",
+  "how": "The secretaries kept the diary day by day.",
+  "print": "The manuscript of the diary. Kyujanggak Institute for Korean Studies, Seoul National University.",
+  "gap": 0,
+  "lang": "zh",
+  "url": "https://kyudb.snu.ac.kr/pf01/rendererImg.do?item_cd=SJW&book_cd=GK12788_00&vol_no=1303&page_no=035a",
+  "text": "上曰：==日中見黑子==，何如？對曰：==遠鏡見之，則初見太陽上面，有五黑子，終見太陽下面，有七黑子==，其本方如此矣。",
+  "en": "The king said: “==Black spots are seen in the Sun.== What about it?” [The officer of the observatory] answered: “==When one looks with the telescope, there are at first five black spots on the upper part of the Sun, and at the end seven black spots on the lower part.== Its original method is like this.”",
+  "image": "sunspot-1770-apr30-sjw",
+  "w": 251,
+  "h": 900,
+  "box": [
+   [
+    0.473,
+    0.51,
+    0.22,
+    0.138
+   ],
+   [
+    0.473,
+    0.752,
+    0.22,
+    0.227
+   ],
+   [
+    0.253,
+    0.037,
+    0.225,
+    0.46
+   ]
+  ],
+  "note": "The last words of the officer are not clear."
  }
 ]

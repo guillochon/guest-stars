@@ -23,7 +23,7 @@ from PIL import Image
 
 COLUMN = 142  # usual width of a column, in pixels of the page pictures
 SPAN = {3744: (320, 3450), 3808: (310, 3515), 4416: (329, 3971), 3712: (311, 3412),
-        4608: (634, 4210), 4912: (485, 4561)}  # the text area of a page, by the height of its picture
+        4608: (634, 4210), 4912: (485, 4561), 4928: (485, 4561), 3616: (370, 3350), 3584: (369, 3320)}  # the text area of a page, by the height of its picture
 
 
 def chars(s):
@@ -54,9 +54,11 @@ def cut(folder, r):
     whole, shown = chars(r["_all"]), chars(r["text"].replace("==", ""))
     pitch = sum(c[4] - c[3] for c in cols) / (len(whole) + 1)  # the circle before the article counts
     first = whole.index(shown)
-    before, key, _ = r["text"].split("==")
-    a = first + len(chars(before))
-    b = a + len(chars(key))
+    keys, n = [], first  # the marked passages, by the characters of the article
+    for i, part in enumerate(r["text"].split("==")):
+        if i % 2:
+            keys.append((n, n + len(chars(part))))
+        n += len(chars(part))
     place, at = [], 0.  # for each column, the characters that it holds
     for c in cols:
         n = (c[4] - c[3]) / pitch
@@ -67,7 +69,7 @@ def cut(folder, r):
     for k in use:
         image, x0, x1, y0, y1, tall = cols[k]
         p, q = place[k]
-        mark = (y0 + (max(a, p) - p) * pitch, y0 + (min(b, q) - p) * pitch) if min(b, q) - max(a, p) > .4 else None
+        mark = [(y0 + (max(a, p) - p) * pitch, y0 + (min(b, q) - p) * pitch) for a, b in keys if min(b, q) - max(a, p) > .4]
         if strips and strips[-1]["image"] == image:
             strips[-1]["cols"].append((x0, x1, mark))
         else:
@@ -75,7 +77,7 @@ def cut(folder, r):
     if len(use) == 1:  # a second column for context: the one before it, or the one after it at the edge of the page
         s = strips[0]
         x0, x1, _ = s["cols"][0]
-        s["cols"].append((x1, x1 + COLUMN, None) if x1 < 2200 else (x0 - COLUMN, x0, None))
+        s["cols"].append((x1, x1 + COLUMN, []) if x1 < 2200 else (x0 - COLUMN, x0, []))
     pics, boxes, seen = [], [], 0
     for s in strips:
         im = Image.open(folder / "simg" / f"{s['image']}.jpg").convert("RGB")
@@ -94,7 +96,7 @@ def cut(folder, r):
         boxes += [(len(pics) - 1, (c[0] - left) * z, m[1], (c[1] - left) * z, m[2]) for c, m in by_hand]
         if r.get("_mark"):
             continue
-        boxes += [(len(pics) - 1, (x0 - left) * z, (m[0] - top) * z, (x1 - left) * z, (m[1] - top) * z) for x0, x1, m in s["cols"] if m]
+        boxes += [(len(pics) - 1, (x0 - left) * z, (m[0] - top) * z, (x1 - left) * z, (m[1] - top) * z) for x0, x1, marks in s["cols"] for m in marks]
     gap = 14
     sheet = Image.new("RGB", (sum(p.width for p in pics) + gap * (len(pics) - 1), 900), (205, 205, 205))
     x, xs = sheet.width, []

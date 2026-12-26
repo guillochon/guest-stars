@@ -320,7 +320,7 @@ U Leonis 1855 (the observer doubted the first sighting, and no asteroid was ther
   with a large error. A longer Chandra baseline is under way.
 
 **To follow up.**
-- 1057 Oct 3 and 1430 Sep 9, both beside Nanhe: one recurrent nova (Strom et al. 2012)? Neither place is known well enough to pick a star.
+- 1057 Oct 14 and 1430 Sep 9, both beside Nanhe: one recurrent nova (Strom et al. 2012)? Neither place is known well enough to pick a star.
 - Other flashes of a star seen by one good observer (Hagen 1903): U Geminorum flickering on 26 March 1856 (Pogson). A dwarf nova, so left out.
 - Perun (G329.9-0.5) may be the youngest remnant in the Galaxy (Smeaton et al. 2024, MNRAS 534, 2918), but its age comes from a model.
   Add it to `data/remnants.json` if its expansion is measured.

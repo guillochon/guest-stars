@@ -1011,17 +1011,20 @@ and propose WX Arietis or another faint binary as its source. They do not mentio
 
 ### 131. The "new stars" of the Dutch newspapers are bright planets
 
-*Strong for 1650, 1654, 1670, 1868 and 1891; Likely for 1660 and 1673. Added 2026-12-23. Not searched.*
+*Strong for 1654, 1670, 1868 and 1891; Likely for 1652, 1660 and 1673. Added 2026-12-23. Not searched.*
 
 - **Claim.** We searched the Dutch newspapers in Delpher from 1618 to 1899 for the words for new star, strange star and
-  unknown star. They hold no unknown nova. Seven new or midday stars they report are Venus (1650, 1654, 1670, 1673),
+  unknown star. They hold no unknown nova. Seven new or midday stars they report are Venus (1652, 1654, 1670, 1673),
   Jupiter (1660), Mercury (1868) and Saturn (1891).
 - **Evidence.** In four of the seven, Venus stood 45 to 47 degrees from the Sun at magnitude -4.5 to -4.7, close to its
   greatest brightness, and at the hour and in the quarter of the sky given. In 1660 Jupiter was opposite the Sun within
   days of the letters. In 1868 the finder himself, and in 1891 the newspaper, named the planet.
+- **Correction, 2026-12-26.** We had dated the first report to December 1650. The head of the newspaper reads 1652, no. 48, and
+  the star belongs to about 14 November 1652. Venus was then a morning star that set before the Sun, so the words "until
+  evening" do not fit it.
 - **Could be wrong.** The scanned text of the 17th century is poor, so a search by word misses some reports. The letters of
   1660 and 1673 give no hour. Two reports stay open: Rome in April 1678 and Tinos in February 1684.
-- **Register and code.** 1650 Dec 14, 1654 Mar 4, 1660 Feb-Mar, 1670 Feb 11, 1673 Aug 29, 1678 Apr, 1684 Feb, 1868 Nov 20,
+- **Register and code.** 1652 Nov 14, 1654 Mar 4, 1660 Feb-Mar, 1670 Feb 11, 1673 Aug 29, 1678 Apr, 1684 Feb, 1868 Nov 20,
   1891 Jan. `research/newspaper_stars.py`.
 
 ### 132. The guest star of 1690 was fixed, faded in a week, and was measured correctly
@@ -1201,7 +1204,7 @@ and propose WX Arietis or another faint binary as its source. They do not mentio
   entries stop after the place, and a looser count gives 47. The ones of 1057 and 1059 stand among ordinary meteors of the same weeks.
 - **Could be wrong.** A bare note cannot prove that the star moved.
 - **Follows.** The guest star of 1430 beside Nanhe loses its only sign of an earlier outburst.
-- **Register.** 1057 Oct 3 and 1059 Dec 3, now typed meteor; 1430 Sep 9.
+- **Register.** 1057 Oct 14 (the Songshi gives day dinghai; a modern compilation prints Oct 3) and 1059 Dec 3, now typed meteor; 1430 Sep 9.
 
 ### 149. The nova candidate of 304 stood where Jupiter was
 
@@ -2015,7 +2018,7 @@ the first Persian identification is not ours. Iranian journals were not searched
 
 *Strong. The answer is old: the astrologer Lilly gave it, and Christie (1883) agreed. The poems of 1630 as evidence against the supernova are not in the papers we found in SciX. Added 2026-12-25.*
 
-- **Evidence.** *Britanniae natalis*, printed at Oxford in 1630, has several poems on the star, and two give its name: "Emicuit medio Lucifer ille die" (R. Robinson) and "En Venus ipsa tibi toto famulatur olympo ... ecce diei emicuit medio" (H. Pelham), read on the page images. Venus was at -4.71, 39 degrees west of the Sun, and 50 degrees high near its highest point at about ten.
+- **Evidence.** *Britanniae natalis*, printed at Oxford in 1630, has several poems on the star, and two give its name: "Emicuit medio Lucifer ille die" (D. Seys) and "En Venus ipsa tibi toto famulatur olympo ... ecce diei emicuit medio" (H. Pelham), read on the page images. Venus was at -4.71, 39 degrees west of the Sun, and 50 degrees high near its highest point at about ten.
 - **Why it matters.** Lunn and Rakoczy (2011, 2012) take the star for the supernova of Cassiopeia A. Soria et al. (2013) reject that from the motion of the remnant, but leave a comet open and do not mention Venus.
 - **Could be wrong.** Venus is also a goddess of births, and other poems speak of a "new star". Lunn and Rakoczy quote a poem that names Cassiopeia, which we have not found.
 - **Register and code.** 1630 Jun 8 (new); `research/strom_venus.py`.
@@ -2064,6 +2067,64 @@ the first Persian identification is not ours. Iranian journals were not searched
 - **The others.** Swift-Tuttle: under a year to 1366 BCE, then 2 years. Tempel-Tuttle and Pons-Brooks: days. Ikeya-Zhang: 2.5 years for 459, as Hasegawa & Nakano (2003) allow, but about 45 years for 77.
 - **Could be wrong.** The size of the change is our choice. The planets follow approximate positions, and the unchanged copy of Swift-Tuttle drifts from JPL's dates by up to ten years, so its range may be too narrow. A few of Halley's copies were lost at 1404 BCE.
 - **Code.** `research/return_spread.py`, `data/return_spread.json`.
+
+### 249. The long-tailed star of al-Andalus, listed under 1203, was the great comet of 1106
+
+*Strong. Not searched. Added 2026-12-26.*
+
+- **Evidence.** The star comes from Ibn 'Idhari's history of the Almoravids, which reports a star with a long lock of hair, seen for about three months. The printed text puts it under AH 499 (13 September 1105 to 1 September 1106).
+  Al-Trabulsy (1993) read the year as AH 599 and listed a comet of 1202 or 1203. The comet of February 1106 was seen across Asia and Europe.
+- **Register.** The entry of 1203 is merged into 1106 Feb 10.
+
+### 250. China and the Rhineland probably saw the same aurora on 23 September 1088
+
+*Likely. Not searched. Added 2026-12-26.*
+
+- **Evidence.** The Songshi reports a red vapor in the north with white bands on the night of 23 September 1088. The annals of Brauweiler, near Cologne, report a sky blazing with flames on the night of Sunday, 23 September, but under 1087.
+  That day was a Thursday in 1087. It was a Saturday in 1088, so its night led into Sunday. The annals put the death of King Hermann in the same week, and he died on 28 September 1088.
+- **Could be wrong.** Dall'Olmo (1979) keeps the year, trusts the weekday and dates the display to 26 September 1087.
+- **Register.** The entry of 1087 is merged into 1088 Sep 23.
+
+### 251. The red western horizon at Seoul on 3 March 1535 was a meteor
+
+*Strong. Not searched. Added 2026-12-26.*
+
+- **Evidence.** Yau (1988, App. V no. 481) lists a red glow on the western horizon. The annals of King Jungjong say that a meteor came out of the stars of Sidu and entered the western horizon, and that its color was red.
+- **Register.** 1535 Mar 3 is now a meteor.
+
+### 252. Two red displays over Korea in 1601 are missing from the aurora catalog of Yau
+
+*That the records exist: strong. That they are auroras: likely. Added 2026-12-26.*
+
+- **Evidence.** The annals of King Seonjo copy two reports from the provinces some weeks after the event. At Geumgu a red vapor spread from the east to all sides on 6 March. At Seongju red vapors with a white band above them stood on the horizon from dusk to midnight on 30 November.
+- **Could be wrong.** Light from distant fires can look the same, and we found the two while looking for others, not in a full search of the annals.
+- **Register.** 1601 Mar 6 and 1601 Nov 30 (both new).
+
+### 253. Some Korean auroras in Yau's catalog have another date or direction in the annals
+
+*Strong: read in the annals, day by day. Added 2026-12-26.*
+
+- **Dates.** The fire-like vapors listed under 12 April 1520, 10 August 1566, 3 November 1566, 12 July 1624 and 13 July 1624 stand in the annals under 13 April 1520, 11 July 1566, 9 December 1566, 11 July 1624 and 12 July 1624.
+- **Directions.** Page pictures confirm other directions than the catalog for 1517 Mar 19, 1523 Nov 9, 1525 Mar 18, 1529 Mar 8, 1526 Apr 8 and 1526 May 6, among others. The glow of 1523 stood in the west, not on all four sides: the characters for "west" and "four" look alike.
+- **Not found.** We did not find the entries of 1591 Aug-Sep, 1597 Feb 5, 1599 Mar 23, 1623 Mar 28, 1628 Apr 4, 1629 Sep 4, 1633 Feb 9 and 1635 Dec 15 in the annals.
+- **Register.** The rows named here.
+
+### 254. A display of bright pillars near al-Sinn on the Tigris on 15 September 958
+
+*That the record exists: strong. That it is an aurora: likely. Not searched. Added 2026-12-26.*
+
+- **Evidence.** Sibt ibn al-Jawzi copies a writer named Thabit, who saw great bright pillars with a strong redness between them in the east and north, when two nights were left of Jumada II, AH 347. None of the catalogs of Arabic auroras that we read lists it.
+- **Register.** 958 Sep 15 (new).
+
+### 255. The "sunspot" of 2 July 1643 in Korea was a black vapor in the Moon
+
+*Strong. Not searched. Added 2026-12-26.*
+
+- **Evidence.** Yau & Stephenson (1988, no. 181) cite the Injo sillok for "Within the Sun there was a black vapour shaped like a flying bird". The page of the Taebaeksan copy, which we read in its picture, has the character for the Moon,
+  and so does the transcription of the National Institute of Korean History. The Moon was just past full, and the entry of the same night goes on with a meteor.
+- **Why it matters.** Lists of sunspots count this record as one of the few before the Maunder Minimum. Strom (2002) discusses the Chinese star "inside the Sun" of the same month, which now stands alone.
+- **Could be wrong.** Another copy of the annals may read differently; we saw one.
+- **Register.** 1643 Jul 2 is now an uncertain object.
 
 ## Tests over many records
 
