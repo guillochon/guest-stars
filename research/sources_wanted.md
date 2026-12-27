@@ -84,7 +84,6 @@ If a site shows a login that you do not have, skip the item. A finished item com
 - **Stephenson et al. 2023**, "Investigation of Shang Dynasty Oracle Bones and Eclipses": read only in abstract.
   https://doi.org/10.1007/978-3-031-29493-8_22
 - **Winkler 2013**, Revue d'Égyptologie 64: the star of the Gebel Barkal stela. https://doi.org/10.2143/RE.64.0.3011336
-- **Hoffleit 1939**, *Proceedings of the American Philosophical Society* 81, from about p. 265 (pp. 272 and 275 for our star; on JSTOR): by the catalog of Flin et al. (1979) it has a light curve of SN 1895A. We have read only Hoffleit's Harvard Bulletin 910.
 
 ## Books (library, interlibrary loan or purchase)
 

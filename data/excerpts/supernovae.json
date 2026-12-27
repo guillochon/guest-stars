@@ -2412,6 +2412,25 @@
   "note": "A note below the text gives the time and place: Sunday, 30 August 1885, from 9 to 11 in the evening, at Hillsborough, Ohio."
  },
  {
+  "year": 1885,
+  "when": "Aug 20",
+  "title": "S Andromedae, supernova in M31",
+  "rank": 12,
+  "who": "Dorrit Hoffleit",
+  "work": "Proceedings of the American Philosophical Society 81, 267",
+  "short": "The Harvard photograph of 1885",
+  "lang": "en",
+  "how": "Hoffleit published the photograph in 1939 and compared it with later Harvard plates of the nebula.",
+  "text": "Fig. 1 is a copy of ==probably the first photograph ever obtained of a supernova. It was taken at the Harvard Observatory on November 3, 1885==, two months after the visual discovery of the star. The supernova cannot be distinguished from the nucleus of the nebula; but on the original plate the nucleus is apparently brighter than on any other Harvard plate of the nebula obtained with the same effective exposure.",
+  "en": "",
+  "held": "An image of the page is available at the link, but its copyright status is uncertain, so it is not shown here.",
+  "print": "Printed in Philadelphia in June 1939.",
+  "url": "https://archive.org/details/sim_proceedings-of-the-american-philosophical-society_1939_81",
+  "gap": 54,
+  "at": "Cambridge, Massachusetts",
+  "cite": "Hoffleit, Proc. Am. Phil. Soc. 81"
+ },
+ {
   "year": 1895,
   "when": "Mar 17",
   "title": "SN 1895A in the galaxy NGC 4424",

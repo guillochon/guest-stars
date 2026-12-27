@@ -2063,6 +2063,7 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Baade 1936", "https://ui.adsabs.harvard.edu/abs/1936PASP...48..226B/abstract"),
     (r"Schwassmann 1902", "https://ui.adsabs.harvard.edu/abs/1902PAIKH...1...17S/abstract"),
     (r"Hoffleit 1939", "https://ui.adsabs.harvard.edu/abs/1939BHarO.910....1H/abstract"),
+    (r"Hoffleit, Proc\. Am\. Phil\. Soc\. 81", "https://archive.org/details/sim_proceedings-of-the-american-philosophical-society_1939_81"),
     (r"Hatt et al\. 2018", "https://arxiv.org/abs/1806.02900"),
     (r"Marion et al\. 2016", "https://arxiv.org/abs/1507.07261"),
     (r"Chimalpahin, Relaciones \(Siméon 1889\)", "https://archive.org/details/annalesdedoming00simgoog"),
