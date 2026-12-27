@@ -58,10 +58,10 @@ If a site shows a login that you do not have, skip the item. A finished item com
 
 - **Noël 1710**, *Observationes mathematicae et physicae in India et China factae* (Prague): comets, the zodiacal light and perhaps new stars seen
   by a Jesuit in Asia.
-- Originals of meteor entries that still lack an excerpt: **Ahmad Shalabi**, *Awdah al-isharat* (Cairo, July 1734); **Ibn 'Isa** or **Ibn Bishr** on Najd (13 November 1832);
-  **al-Ghazi**, *Ifadat al-anam* (Mecca, 25 May 1869); **al-Wasi'i**, *Tarikh al-Yaman* (Khawlan, February 1892); **Hayabiki nenreki taisei** (885);
-  **Horyaku genraishu**, in *Kinsei fuzoku kenbunshu* 3 (20 December 1795); **Ming zhaodai dianze** (1506);
-  **Howard 1976** on the John K. Bear winter count (1741).
+- Originals of meteor entries that still lack an excerpt: **Hayabiki nenreki taisei** (885);
+  **Horyaku genraishu**, in *Kinsei fuzoku kenbunshu* 3 (20 December 1795; the National Diet Library also lists it in *Zoku Nihon zuihitsu taisei*, supplement 6, 1982,
+  which it shows only in its reading rooms); **Howard 1976** on the John K. Bear winter count (1741; Google Books finds the year on p. 33 but shows no text).
+- **Ming zhaodai dianze**, the page on the stars that fell like rain in the spring of 1506: read only as the Gujin tushu jicheng quotes it.
 
 ## Paywalled articles (institutional login)
 
@@ -88,8 +88,8 @@ If a site shows a login that you do not have, skip the item. A finished item com
 ## Books (library, interlibrary loan or purchase)
 
 - **Backhouse 1905**, *Observations of Variable Stars Made in the Years 1866-1904* (Sunderland): the observer's own series on T Coronae Borealis.
-- **Kronk 1999**, *Cometography* vol. 1, comets to 1799 (print only; Cambridge Core has only vols. 4 and 6 online)
-  (only a 24-page sample of front matter is in papers/processed/).
+- **Kronk 1999**, *Cometography* vol. 1, comets to 1799 (print only; Cambridge Core has only vols. 4 and 6 online).
+  We have read pp. 1-10, the comets to 157 BCE (Kronk:1999a in bibctl); the rest is still unread.
 - **Ho Peng Yoke 1966**, *The Astronomical Chapters of the Chin Shu* (Mouton): English check on the Jinshu readings.
 - **Burgess 1993**, *The Chronicle of Hydatius* (Oxford): standard numbering, needed to settle two rows that both
   cite "Hydatius 151".
@@ -156,7 +156,6 @@ Sources for regions with few or no records, from a search on 2026-12-21.
   Modern Astronomy* (Shamakhy, 2001), 57-65; the second in Istoriko-astronomicheskie issledovaniya 18, 61-64. They are the way into the *Kartlis Tskhovreba*.
 - **Mousavi 2000**, "Science and superstition under Akbar and Jahangir", in Habib (ed.), *Akbar and His India*
   (Oxford): the Mughal sky records together.
-- **Kirwitzer 1620**, the Latin treatise on the comets of 1618 observed from Goa.
 - **Pankhurst**, on a light in the sky at an Ethiopian church founding in 1456, perhaps Halley's comet. We found it
   only through a blog and have not traced the printed source.
 - Tibet and Mongolia: no source found.

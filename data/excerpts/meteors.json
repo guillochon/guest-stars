@@ -37824,5 +37824,126 @@
   "lang": "fr",
   "text": "Ce jour-là on put voir, dans le ciel, du côté de l’ouest, ==quelque chose de pareil à un arc-en-ciel d’une couleur de feu et qui se mouvait.== On l’aperçut à la quatrième heure du jour ; la fumée qui s’en échappait dura un assez long temps, elle avait une couleur qui ressemblait au vert et ==le bruit qui en sortait rappelait le grondement du canon==",
   "en": "That day ==something like a rainbow, of the color of fire and moving,== could be seen in the sky on the west side. It was seen at the fourth hour of the day [about ten in the morning]. The smoke that came from it lasted a fairly long time and had a color that looked like green, and ==the noise that came out of it was like the rumble of cannon.=="
+ },
+ {
+  "year": 1506,
+  "when": "Mar-Apr",
+  "title": "Stars fell like rain",
+  "rank": 1,
+  "gap": 220,
+  "image": "1506-china-tushu",
+  "w": 85,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.6,
+    0.96,
+    0.38
+   ]
+  ],
+  "who": "Chen Menglei and others",
+  "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 56",
+  "short": "Ming zhaodai dianze, quoted in 1726",
+  "how": "The encyclopedia, printed in 1726, copies this entry from the Ming zhaodai dianze, a chronicle of the Ming dynasty.",
+  "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
+  "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/42",
+  "lang": "zh",
+  "text": "按《明昭代典則》：正德元年==三月，隕星如雨==。",
+  "en": "According to the Ming zhaodai dianze: In the 1st year of Zhengde, ==in the 3rd month [March-April 1506], stars fell like rain==."
+ },
+ {
+  "year": 1734,
+  "when": "Jul 17-18",
+  "title": "A star as large as a sieve over Cairo",
+  "rank": 1,
+  "gap": 0,
+  "at": "Cairo",
+  "who": "Ahmad Shalabi ibn ‘Abd al-Ghani",
+  "work": "Awdah al-isharat, pp. 678-679",
+  "short": "Ahmad Shalabi, Cairo, 1734",
+  "how": "Ahmad Shalabi lived in Egypt and wrote this chronicle in Arabic in these years.",
+  "print": "We read it in a scan of a modern printed edition.",
+  "url": "https://aljam3.com/ar/51297/89669/679",
+  "lang": "ar",
+  "held": "An image of the page is available at the link, but its copyright status is uncertain, so it is not shown.",
+  "text": "ثم اعقب تلك المطر ليلة سادس عشر صفر سنة ١١٤٧ ==سادس ساعة من الليل ظهر كوكب فى السماء قدر الغربال اخفى نور القمر ونزل منه نار شبه نار المشغل وله قعقعة ودوى كدوى الرعد القاصف قد ايقض النايمين== لم ير مثله ولم يسمع. واخبرنى غير واحد من اهل المنادات ان تلك الصاعقة وقعت بارضهم فاهلكت اكثر من مايتى نخلة من نخل الامهات.",
+  "en": "Then after that rain, on the night of 16 Safar 1147 [17-18 July 1734], ==at the sixth hour of the night, a star appeared in the sky as large as a sieve. It hid the light of the Moon, and fire came down from it like the fire of a torch. It had a clatter and a roar like the roar of crashing thunder, which woke the sleepers.== Its like had not been seen or heard. More than one of the people of al-Manadat told me that this thunderbolt fell on their land and destroyed more than two hundred mother palms."
+ },
+ {
+  "year": 1832,
+  "when": "Nov 13",
+  "title": "Stars scattered over Najd until sunrise",
+  "rank": 1,
+  "gap": 80,
+  "at": "Islamic world",
+  "who": "Ibrahim ibn Salih ibn ‘Isa",
+  "work": "Tarikh ba‘d al-hawadith al-waqi‘a fi Najd, p. 117",
+  "short": "Ibn ‘Isa, before 1925",
+  "how": "Ibn ‘Isa, a historian of Najd who was born about 20 years after the event, wrote this chronicle in Arabic.",
+  "print": "We read it in a scan of the reprint of 1999.",
+  "url": "https://archive.org/details/20221020_20221020/page/n115/mode/2up",
+  "lang": "ar",
+  "held": "An image of the page is available at the link, but its copyright status is uncertain, so it is not shown.",
+  "text": "وفي سنة ١٢٤٨ ليلة الثلاثاء تاسع عشر جمادى الثانية ==تناثرت النجوم آخر الليل، ودامت إلى طلوع الشمس==.",
+  "en": "In the year 1248, on the night of Tuesday, 19 Jumada II [13 November 1832], ==the stars scattered at the end of the night, and this lasted until sunrise.=="
+ },
+ {
+  "year": 1869,
+  "when": "May 25",
+  "title": "Three reports like cannon at Mecca",
+  "rank": 1,
+  "gap": 0,
+  "at": "al-Ji'rana, near Mecca",
+  "who": "Al-Hadrawi, quoted by ‘Abdallah al-Ghazi",
+  "work": "Ifadat al-anam 2, p. 437",
+  "short": "Al-Hadrawi of Mecca, 1869",
+  "how": "Al-Hadrawi heard it himself. Al-Ghazi, a later historian of Mecca, copied the account from al-Hadrawi’s own chronicle, Taj tawarikh al-bashar.",
+  "print": "We read it in a scan of the edition of 2009.",
+  "url": "https://aljam3.com/ar/50957/89254/437",
+  "lang": "ar",
+  "held": "An image of the page is available at the link, but its copyright status is uncertain, so it is not shown.",
+  "text": "وفي سنة ١٢٨٦ ليلة الرابع عشر من شهر صفر ==انقض كوكب من السماء بعد العشاء الأخيرة أضاءت منه الدنيا، وسمع لوقوعه مثل رمي المدافع بقوة ثلاث مرات، حتى قرقعت الجبال لدويها==، وكنت في تلك الليلة بمسجد جعرانة ساجداً في صلاة العشاء من أرض مكة للاعتمار، وسمعت ذلك فأخبرت الرفقة لأتحقق الخبر، وكان معنا القاضي عيسى بن محمد علي خراز المكي، فأخبرني بمثل ما رأيت وسمعت، فحين قدمنا مكة المشرفة رأيت الخبر متواتراً.",
+  "en": "In the year 1286, on the night of the 14th of the month of Safar [25 May 1869], ==a star shot down from the sky after the last evening prayer, and the world was lit by it. At its fall something like the strong firing of cannon was heard three times, until the mountains clattered with its roar.== That night I was in the mosque of Ji‘rana, in the land of Mecca, bowed down in the evening prayer, on my way to make the lesser pilgrimage. I heard it and told my companions, to make sure of the report. With us was the judge ‘Isa ibn Muhammad ‘Ali Kharraz of Mecca, who told me the same as I had seen and heard. When we came to Mecca, I found the report on everyone’s lips."
+ },
+ {
+  "year": 1892,
+  "when": "Feb",
+  "title": "A stone fell on houses in Khawlan",
+  "rank": 1,
+  "gap": 36,
+  "at": "Khawlan, Yemen",
+  "image": "1892-yemen-wasii",
+  "w": 1000,
+  "h": 337,
+  "box": [
+   [
+    0.03,
+    0.27,
+    0.94,
+    0.17
+   ],
+   [
+    0.03,
+    0.53,
+    0.94,
+    0.17
+   ],
+   [
+    0.53,
+    0.76,
+    0.44,
+    0.2
+   ]
+  ],
+  "who": "‘Abd al-Wasi‘ al-Wasi‘i",
+  "work": "Tarikh al-Yaman, p. 150",
+  "short": "Al-Wasi‘i, printed about 1927",
+  "how": "Al-Wasi‘i, a scholar of Yemen, wrote this history in Arabic about 35 years later.",
+  "print": "Printed at Cairo in AH 1346 (1927 to 1928).",
+  "url": "https://ar.lib.eshia.ir/12969/1/150",
+  "lang": "ar",
+  "text": "(ومن الآيات الباهرة) في آخر شهر رجب من هذه السنة ==انه سمع دوي من السماء كالرعود القاصفة وحصل ارتجاج في الارض وفي خولان عقيب هذا الدوي سقطت حجرة من السماء وأخربت بيوتا من بنى سحام==",
+  "en": "Among the dazzling signs: at the end of the month of Rajab of this year, ==a roar like crashing thunder was heard from the sky, and the earth shook. In Khawlan, right after this roar, a stone fell from the sky and ruined houses of the Bani Suham.=="
  }
 ]

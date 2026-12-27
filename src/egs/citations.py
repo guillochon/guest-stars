@@ -7,7 +7,8 @@ bibctl key of the paper, a bibcode, the link of an excerpt, or the name of a rep
 - checked: the finished entry was read against the text of the source.
 A citation of a modern catalog of old records (CATALOGS) needs no row: the entry was taken over from the catalog, which vouches
 for its own sources, so it counts as checked. Its level is "trusted", to keep it apart from a text that we read again.
-A page of the source as printed is "p. N"; "PDF p. N" counts the pages of the file. `print` is a fingerprint of the
+A page of the source as printed is "p. N"; "PDF p. N" counts the pages of the file. An excerpt from a work that is not cited
+by page gives the place as the work counts it ("book 5, ch. 22", "col. 1022", "folio 20"). `print` is a fingerprint of the
 entry's text at the time. After an edit, "matched" no longer counts and "checked" counts as "used", until the entry is
 checked again.
 """

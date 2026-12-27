@@ -152,16 +152,17 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1618,Nov 10,White vapor in the east,Europe,Rome,41.89,12.49,region,Nov 10,observers in Europe
 1618,Nov 10,White vapor in the east,Korea,Seoul,37.57,126.98,region,Nov 16,Korean records
 1618,Nov 10,White vapor in the east,India,"Ramgarh, on the road from Dohad to Ujjain",22.9,74.6,inferred,Nov 10,the emperor Jahangir
-1618,Nov 10,White vapor in the east,India,Goa,15.5,73.91,named,,Venceslaus Kirwitzer
-1618,Nov 10,White vapor in the east,India,Cochin,9.97,76.24,named,,Antonius Rubinus
+1618,Nov 10,White vapor in the east,India,Goa,15.5,73.91,named,Nov 10,Venceslaus Kirwitzer
+1618,Nov 10,White vapor in the east,India,Cochin,9.97,76.24,named,Nov 10,Antonius Rubinus
 1618,Nov 10,White vapor in the east,Persia,Qazvin,36.27,50.0,named,c. Nov 21,Junabadi
 1618,Nov 10,White vapor in the east,Philippines,Manila,14.59,120.97,named,Nov 11,observers in Manila
 1618,Nov 10,White vapor in the east,Vietnam,Thang Long (Hanoi),21.03,105.84,region,9th lunar month,the Toan thu
 1618,Nov 16,Great comet of 1618,Europe,Rome,41.89,12.49,region,Nov 16,observers in Europe
 1618,Nov 16,Great comet of 1618,Korea,Seoul,37.57,126.98,region,Nov 30,Korean records
 1618,Nov 16,Great comet of 1618,India,"Ramgarh, on the road from Dohad to Ujjain",22.9,74.6,inferred,Nov 26,"the emperor Jahangir, on the same march"
-1618,Nov 16,Great comet of 1618,India,Goa,15.5,73.91,named,,Venceslaus Kirwitzer
-1618,Nov 16,Great comet of 1618,India,Cochin,9.97,76.24,named,,Antonius Rubinus
+1618,Nov 16,Great comet of 1618,India,Goa,15.5,73.91,named,Nov 24,Venceslaus Kirwitzer
+1618,Nov 16,Great comet of 1618,India,Cochin,9.97,76.24,named,Nov 26,Antonius Rubinus
+1618,Nov 24,A star like Venus beside the comet at Goa,India,Goa,15.5,73.91,named,Nov 24-28,Wenceslas Pantaleon Kirwitzer
 1618,Nov 16,Great comet of 1618,Persia,Qazvin,36.27,50.0,inferred,Nov 26,Junabadi
 1618,Nov 16,Great comet of 1618,Vietnam,Thang Long (Hanoi),21.03,105.84,region,Nov 27,"the Toan thu, as Ho Peng Yoke dates it"
 1618,Nov 16,Great comet of 1618,Philippines,Manila,14.59,120.97,named,Nov 24,observers in Manila

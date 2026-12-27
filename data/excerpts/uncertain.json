@@ -5923,9 +5923,9 @@
  },
  {
   "year": 1618,
-  "when": "",
-  "title": "A star like Venus, seen on the voyage to India",
-  "rank": 1,
+  "when": "Nov 24",
+  "title": "A star like Venus beside the comet at Goa",
+  "rank": 2,
   "gap": 33,
   "who": "Giovanni Battista Riccioli",
   "work": "Almagestum novum, book 8, p. 132",
@@ -5970,7 +5970,9 @@
     0.114
    ]
   ],
-  "url": "https://archive.org/details/bub_gb_KcKeqsUu7FwC/page/n159"
+  "url": "https://archive.org/details/bub_gb_KcKeqsUu7FwC/page/n159",
+  "at": "Goa",
+  "note": "Riccioli has the place wrong: Kirwitzer writes that the star was seen from Goa, beside the comet."
  },
  {
   "year": 1625,
@@ -6821,5 +6823,63 @@
   "url": "https://adsabs.harvard.edu/full/1881AN....100..305K",
   "cite": "Kreutz 1881",
   "at": "Bonn"
+ },
+ {
+  "year": 1618,
+  "when": "Nov 24",
+  "title": "A star like Venus beside the comet at Goa",
+  "rank": 1,
+  "image": "1618-goa-kirwitzer-star",
+  "w": 1000,
+  "h": 421,
+  "box": [
+   [
+    0.08,
+    0.02,
+    0.91,
+    0.09
+   ],
+   [
+    0.03,
+    0.15,
+    0.94,
+    0.09
+   ],
+   [
+    0.03,
+    0.275,
+    0.94,
+    0.09
+   ],
+   [
+    0.03,
+    0.4,
+    0.95,
+    0.09
+   ],
+   [
+    0.04,
+    0.525,
+    0.95,
+    0.09
+   ],
+   [
+    0.04,
+    0.655,
+    0.49,
+    0.09
+   ]
+  ],
+  "work": "Observationes cometarum, p. 12",
+  "short": "Kirwitzer, Goa, 1618",
+  "how": "Kirwitzer, a Jesuit on the way to China, saw the star himself and sent this account to Europe in February 1619.",
+  "url": "https://books.google.com/books?id=bS4jKDX9mcQC&pg=PA12",
+  "text": "==Dum nouum Cometam spectamus, apparet nobis in Oriente non procul ab eo remota stella alia lucidissima Veneri simillima siue colorem siue magnitudinem spectes, haec non paruam inter multos confusionem peperit; quidam & fortasse non malè Mercurium arbitrabantur==, quem Prutenicus calculus eo die in 14. gradum Scorpionis referebat, sed dubium faciebat stellę magnitudo quae Mercurium",
+  "en": "==While we were watching the new comet, there appeared to us in the east, not far from it, another very bright star, most like Venus in both color and size. It caused no small confusion among many. Some, perhaps not wrongly, thought it to be Mercury==, which the Prutenic tables put in the 14th degree of Scorpio on that day, but the size of the star raised a doubt, since [it seemed far to exceed] Mercury",
+  "who": "Wenceslas Pantaleon Kirwitzer",
+  "lang": "la",
+  "gap": 0,
+  "at": "Goa",
+  "print": "Printed at Ursel in Germany in 1620."
  }
 ]

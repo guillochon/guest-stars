@@ -5,6 +5,10 @@ import re
 from egs import DATA
 from egs.citations import LEVELS, check, fingerprint, load
 
+# A paper is cited by page. The text of an excerpt may count in its own way: a book, a column, a folio, a year of a reign.
+PAGE = re.compile(r"(PDF )?pp?\. ?(\d|[ivxlc]+\b).*")
+PLACE = re.compile(r"(?!.*://).*\d.*|biography of .+")
+
 
 def test_checks_match_the_catalog():
     with (DATA / "timeline.csv").open(encoding="utf-8", newline="") as f:
@@ -14,7 +18,9 @@ def test_checks_match_the_catalog():
     assert table
     for k, c in table.items():
         assert k in cited, f"no entry has this citation: {k}"
-        assert c["level"] in LEVELS and re.fullmatch(r"((PDF )?pp?\. ?\d.*)?", c["where"]) and c["key"], c
+        assert c["level"] in LEVELS and c["key"], c
+        w = c["where"]
+        assert not w or PAGE.fullmatch(w) or c["key"].startswith("excerpt: ") and PLACE.fullmatch(w), c
 
 
 def test_an_edit_lowers_the_check():

@@ -7564,5 +7564,104 @@
   "held": "We found no scan of the printed page. The link below opens the typed copy.",
   "note": "The 2nd of Meskerem 1875 is 12 September 1882. The month of Tahsas ended in early January 1883.",
   "rank": 7
+ },
+ {
+  "year": 1618,
+  "when": "Nov 10",
+  "title": "White vapor in the east",
+  "rank": 2,
+  "image": "1618-goa-kirwitzer-first",
+  "w": 1000,
+  "h": 473,
+  "box": [
+   [
+    0.79,
+    0.485,
+    0.18,
+    0.09
+   ],
+   [
+    0.02,
+    0.6,
+    0.95,
+    0.09
+   ],
+   [
+    0.02,
+    0.71,
+    0.95,
+    0.09
+   ],
+   [
+    0.02,
+    0.82,
+    0.95,
+    0.09
+   ],
+   [
+    0.03,
+    0.93,
+    0.94,
+    0.07
+   ]
+  ],
+  "work": "Observationes cometarum, p. 5",
+  "short": "Kirwitzer, Goa, 1618",
+  "how": "Kirwitzer, a Jesuit on the way to China, saw the comet from Goa and sent this account to Europe in February 1619.",
+  "url": "https://books.google.com/books?id=bS4jKDX9mcQC&pg=PA5",
+  "text": "Dies 11. 12. 13. suspensos nos tenuere, nam coelum matutinis horis crassioribus nubibus obductum non nisi intermicantem Cometem conspectui nostro exhibebat illud solum clarè ab omnibus animadversum quotidie magis magisque crescere; ==accedebat, quod in eius capite nulla appareret stella, quod in reliquis Cometis fieri non consueuit, sed is error nobis ereptus tubo optico fortè oblato quo clarissime stellam paruulam fumosam in eius capite== &",
+  "en": "The 11th, 12th and 13th [of November] kept us in suspense, for the morning sky was covered with thick clouds and showed us the comet only as it flashed between them. All noticed clearly only that it grew more and more each day. ==Besides, no star appeared in its head, which is not usual in other comets. But we were freed from that error by a telescope that happened to be offered to us, through which we [saw] very clearly a small, smoky star in its head==",
+  "note": "The next page compares its shape to a palm leaf that ran from the east to the middle of the sky.",
+  "who": "Wenceslas Pantaleon Kirwitzer",
+  "lang": "la",
+  "gap": 0,
+  "at": "Goa",
+  "print": "Printed at Ursel in Germany in 1620."
+ },
+ {
+  "year": 1618,
+  "when": "Nov 16",
+  "title": "Great comet of 1618",
+  "rank": 2,
+  "image": "1618-goa-kirwitzer-second",
+  "w": 1000,
+  "h": 223,
+  "box": [
+   [
+    0.07,
+    0.05,
+    0.9,
+    0.2
+   ],
+   [
+    0.02,
+    0.29,
+    0.96,
+    0.2
+   ],
+   [
+    0.02,
+    0.53,
+    0.96,
+    0.2
+   ],
+   [
+    0.02,
+    0.78,
+    0.23,
+    0.22
+   ]
+  ],
+  "work": "Observationes cometarum, p. 11",
+  "short": "Kirwitzer, near Goa, 1618",
+  "how": "Kirwitzer, a Jesuit on the way to China, saw the comet from an island beside Goa and sent this account to Europe in February 1619.",
+  "url": "https://books.google.com/books?id=bS4jKDX9mcQC&pg=PA11",
+  "text": "==Emicuit hic Cometa ante Solis ortum inter auroram & à nobis in Insula Iuari visus 24. Nouembr. Stella eius erat clarissima Veneri nihil cedens, cauda exigua==, & linea recta ducta per Arcturum &",
+  "en": "==This comet flashed out before sunrise in the dawn, and we saw it on the island of Juari [Divar, beside Goa] on 24 November. Its star was very bright and not inferior to Venus, and its tail was small==, and a straight line drawn through Arcturus and …",
+  "who": "Wenceslas Pantaleon Kirwitzer",
+  "lang": "la",
+  "gap": 0,
+  "at": "Goa",
+  "print": "Printed at Ursel in Germany in 1620."
  }
 ]

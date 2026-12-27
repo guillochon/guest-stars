@@ -836,6 +836,17 @@
   }
  },
  {
+  "year": 1872,
+  "when": "Feb 4",
+  "title": "Great aurora of February 1872",
+  "summary": "On the night of 4 February 1872 the northern lights were seen far toward the equator, from the Caribbean to India and East Asia.",
+  "move": {
+   "Silverman collects": "americas",
+   "At Puerto de la Cruz": "rome",
+   "A European list adds": "meso"
+  }
+ },
+ {
   "year": 1876,
   "when": "Nov 24",
   "title": "Nova Cygni 1876",

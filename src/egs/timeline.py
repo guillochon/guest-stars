@@ -2686,7 +2686,7 @@ CITATIONS: list[tuple[str, str]] = [
     ('Meiji Kaei nenkan roku', 'https://dl.ndl.go.jp/pid/772613/1/19'),  # 1: NDL scan, the page of August 1862
     ('Meyer, Annales Flandriae( \\d+)?', 'https://archive.org/details/rerumflandricaru00meye'),  # 1: Meyer, Rerum Flandricarum
     ('Miller 1955', 'https://en.wikipedia.org/wiki/SN_1054'),  # 4: paper not online; Wikipedia on SN 1054
-    ('Ming zhaodai dianze', 'https://ui.adsabs.harvard.edu/abs/1958SCoA....2..131I'),  # 4: work not found online; Imoto & Hasegawa 1958, which cites it
+    ('Ming zhaodai dianze', 'https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/42'),  # quoted in the encyclopedia of 1726
     ('Morrill 1864(, p\\. \\d+)?', 'https://en.wikipedia.org/wiki/James_Morrill'),  # 4: Wikipedia on the author
     ('Nan Tangshu (?P<n>\\d+)', 'https://github.com/kanripo/KR2i0018/blob/master/KR2i0018_{n:03d}.txt'),  # 1: Lu You's Nan Tangshu, Kanripo
     ('Nicephorus Callistus, HE', 'https://archive.org/details/bub_gb_m45aepFl9ggC'),  # 1: Latin tr., Basel 1562
@@ -2815,7 +2815,7 @@ CITATIONS: list[tuple[str, str]] = [
     ('John de Taxter, Chronica', 'https://archive.org/details/florentiiwigorni02flor'),  # 1: Thorpe 1849, Florence of Worcester vol. 2 with Bury continuation
     ('John of Reading, Chronica', 'https://archive.org/details/chronicajohannis00taituoft'),  # 1: Tait 1914
     ('(Kalhana, Rajatarangini|Stein 1900, vol\\. 2, p\\. \\d+ \\([IVX]+\\.\\d+\\))', 'https://archive.org/details/dli.pahar.1528'),  # 1: Stein 1900 translation vol. 2
-    ('Kirwitzer 1620', 'https://en.wikipedia.org/wiki/Wenceslas_Pantaleon_Kirwitzer'),  # 4: Wikipedia; 1620 treatise not found online
+    ('Kirwitzer 1620', 'https://books.google.com/books?id=bS4jKDX9mcQC'),
     ('Köhler 2002', 'https://de.wikipedia.org/wiki/Ulrich_K%C3%B6hler_(Ethnologe)'),  # 4: German Wikipedia on the author; paper not identified
     ('Leo Grammaticus, Chronographia', 'https://archive.org/details/leonisgrammatic00bekkgoog'),  # 1: Bekker 1842, CSHB
     ('Littara', 'https://it.wikipedia.org/wiki/Vincenzo_Littara'),  # 4: Italian Wikipedia
@@ -2942,7 +2942,7 @@ CITATIONS: list[tuple[str, str]] = [
     ('Howard 1960b', 'https://doi.org/10.2307/480740'),  # 2: Ethnohistory 7
     ('Howard 1976', 'https://doi.org/10.1080/2052546.1976.11908759'),  # 2: Plains Anthropologist memoir 11
     ('Hunan tongzhi( \\d+)?', 'https://en.wikipedia.org/wiki/Difangzhi'),  # 4: Wikipedia on Chinese local gazetteers
-    ("Ibn 'Isa", 'https://ui.adsabs.harvard.edu/abs/1992QJRAS..33....5R'),  # 4: no ed. found; cited via Rada & Stephenson 1992
+    ("Ibn 'Isa", 'https://archive.org/details/20221020_20221020/page/n115/mode/2up'),
     ('Ibn al-Athir, al-Kamil, AH \\d+', 'https://archive.org/details/kamil-Tornberg'),  # 1: Tornberg ed. (1851-76)
     ('Ibn al-Qalanisi, Tarikh Dimashq', 'https://archive.org/details/tarikhabiyala00ibnauoft'),  # 1: Amedroz ed. 1908
     ("Ibn Iyas, Bada'i' al-zuhur, AH \\d+", 'https://en.wikipedia.org/wiki/Ibn_Iyas'),  # 4: Wikipedia on the author
@@ -4627,7 +4627,7 @@ CITATIONS[:0] = [  # sources beyond the standard catalogs, 2026-12-24
     (r"Mugaburu, Diario de Lima 2, pp\. 125-126", "https://babel.hathitrust.org/cgi/pt?id=njp.32101021634645&seq=145"),
     (r"Mugaburu, Diario de Lima 2, p\. 116", "https://babel.hathitrust.org/cgi/pt?id=njp.32101021634645&seq=136"),
     (r"Zhupi yuzhi 125", "https://zh.wikisource.org/wiki/%E7%A1%83%E6%89%B9%E8%AB%AD%E6%97%A8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7125%E4%B9%8B14"),
-    (r"Ahmad Shalabi, Awdah al-isharat", "https://search.worldcat.org/search?q=%D8%A3%D9%88%D8%B6%D8%AD%20%D8%A7%D9%84%D8%A5%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA%20%D9%81%D9%8A%D9%85%D9%86%20%D8%AA%D9%88%D9%84%D9%89%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"),
+    (r"Ahmad Shalabi, Awdah al-isharat", "https://aljam3.com/ar/51297/89669/1"),
     (r"Tadhkirat al-nisyan \(tr\. Houdas 1901\).*", "https://archive.org/details/in.ernet.dli.2015.340470"),
     (r"Vargas Jurado, Tiempos coloniales", "https://archive.org/details/vargas-jurado.-la-patria-boba.-tiempos-coloniales-dias-de-independencia.-santa-fe-cautiva"),
     (r"Gazeta de Lima, 17(?:44|59)", "https://archive.org/details/gazetadelima00tern"),
@@ -4639,8 +4639,8 @@ CITATIONS[:0] = [  # sources beyond the standard catalogs, 2026-12-24
     (r"Bentley, Diary 4", "https://archive.org/details/diaryofwilliambe04bent"),
     (r"Mercurio Peruano 5", "https://archive.org/details/mercurioperuanod05cale"),
     (r"MacMichael 1922, vol\. 2, p\. 397", "https://archive.org/details/historyofarabsi02macm"),
-    (r"al-Ghazi, Ifadat al-anam 2", "https://search.worldcat.org/search?q=%D8%A5%D9%81%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D8%A7%D9%85%20%D8%A8%D8%B0%D9%83%D8%B1%20%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%20%D8%A8%D9%84%D8%AF%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85"),
-    (r"al-Wasi'i, Tarikh al-Yaman", "https://search.worldcat.org/search?q=%D9%81%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D9%87%D9%85%D9%88%D9%85%20%D9%88%D8%A7%D9%84%D8%AD%D8%B2%D9%86%20%D9%81%D9%8A%20%D8%AD%D9%88%D8%A7%D8%AF%D8%AB%20%D9%88%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D8%A7%D9%84%D9%8A%D9%85%D9%86"),
+    (r"al-Ghazi, Ifadat al-anam 2", "https://aljam3.com/ar/50957/89254/437"),
+    (r"al-Wasi'i, Tarikh al-Yaman", "https://ar.lib.eshia.ir/12969/1/150"),
     (r"al-Biqa'i, Izhar al-asr 2", "https://search.worldcat.org/search?q=%D8%A5%D8%B8%D9%87%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B9%D8%B5%D8%B1%20%D9%84%D8%A3%D8%B3%D8%B1%D8%A7%D8%B1%20%D8%A3%D9%87%D9%84%20%D8%A7%D9%84%D8%B9%D8%B5%D8%B1"),
     (r"al-Budayri, Hawadith Dimashq", "https://search.worldcat.org/search?q=%D8%AD%D9%88%D8%A7%D8%AF%D8%AB%20%D8%AF%D9%85%D8%B4%D9%82%20%D8%A7%D9%84%D9%8A%D9%88%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A8%D8%AF%D9%8A%D8%B1%D9%8A"),
     (r"al-Fakhiri, Tarikh", "https://search.worldcat.org/search?q=%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D8%A7%D9%84%D9%81%D8%A7%D8%AE%D8%B1%D9%8A"),
