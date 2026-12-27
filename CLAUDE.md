@@ -10,6 +10,16 @@
 - To read or check a source that we already have, look in the bibctl library first (`search`, then `read_pdf`; or
   `bibctl search` and `bibctl read` in a shell). Only if it is not there, look in `papers/`, then on the web.
 
+## Machine OCR goes through bibctl
+- bibctl holds the only RapidOCR that this project uses. Do not install RapidOCR, or another OCR program, in the
+  system Python, in `.venv` or in a scratch folder. If you need a script or a language that it cannot read, ask first.
+- For a paper in the library, use the text that bibctl already has (`read_pdf`, or `bibctl read`).
+- For any other image or PDF page, run `python research/ocr_page.py FILE [FIRST[-LAST]] [--json]`. It uses bibctl's
+  copy and gives each line with its place on the page. It reads Chinese, Japanese, Latin and Greek letters, not
+  Hangul, Cyrillic or Arabic.
+- You and your agents may also read a page picture yourselves, and OCR text is only a help to find a passage: check
+  the words of an excerpt against the page. Tell an agent that works with scans about this rule.
+
 ## A processed paper moves into the bibctl library
 - Files in `papers/` outside `processed/`, `reports/` and `bibdesk-import/` are waiting to be processed. When one is
   processed, ingest it in the same piece of work, not later: this rule is the standing permission to add it.

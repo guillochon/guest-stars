@@ -276,6 +276,8 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1892,Feb 1,Nova Aurigae 1892,Europe,Edinburgh,55.95,-3.19,named,Feb 1,Thomas Anderson
 1893,Jul 10,"Nova Normae 1893, IL Normae",Americas,Arequipa,-16.4,-71.54,named,Jul 10,"a plate, on which Mrs. Fleming found it in October"
 1895,Mar 17,SN 1895A in the galaxy NGC 4424,Europe,Heidelberg,49.41,8.69,named,Mar 17,Max Wolf
+1895,Mar 17,SN 1895A in the galaxy NGC 4424,Americas,"Cambridge, Massachusetts",42.38,-71.13,inferred,Apr 17,"the Harvard plates, on which Dorrit Hoffleit measured it in 1939"
+1895,Mar 17,SN 1895A in the galaxy NGC 4424,Americas,Arequipa,-16.4,-71.54,inferred,May 10,"the Harvard station's plates"
 1895,Jul 8,"Z Centauri, SN 1895B in the galaxy NGC 5253",Americas,Arequipa,-16.4,-71.54,named,Jul 8,the Harvard station's plates
 1895,Apr 8,"Nova Carinae 1895, RS Carinae",Americas,Arequipa,-16.4,-71.54,named,Apr 8,"plates, on which Mrs. Fleming found it"
 1897,Oct 15,"HV 849, a nova in the Small Magellanic Cloud",Americas,Arequipa,-16.4,-71.54,named,Oct,Harvard plates
