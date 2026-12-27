@@ -158,13 +158,24 @@ svg.region { width: 20px; height: 20px; flex: none; }
 .lanes .lanelabel:hover span { border-bottom-color: var(--ink); }
 .lanetip { position: fixed; z-index: 20; background: var(--panel); border: 1px solid var(--ink); box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px var(--ink), 0 10px 28px rgb(0 0 0 / .22); padding: 12px 16px 12px; min-width: 210px; max-width: 360px; pointer-events: none; }
 .lanetip .tiphead { font-family: var(--caps); font-size: 14px; letter-spacing: .08em; color: var(--rubric); border-bottom: 3px double var(--ink); padding-bottom: 4px; margin-bottom: 6px; }
-.lanetip .tiphead + ul + .tiphead { margin-top: 10px; }
+.lanetip .regionall + .tiphead { margin-top: 12px; }
 .lanetip ul { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 22px; }
 .lanetip ul:has(li:only-child), .lanetip ul:has(li:nth-child(2):last-child) { columns: 1; }
 .lanetip li { display: flex; align-items: center; gap: 6px; font-size: 15px; line-height: 1.5; break-inside: avoid; white-space: nowrap; }
 .lanetip li svg.region { width: 15px; height: 15px; }
 .lanetip li span { flex: 1; }
 .lanetip li i { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+/* The list of a lane's cultures can be pointed at, and a culture in it chosen. */
+.lanetip:not(.centtip) { pointer-events: auto; max-width: min(440px, calc(100vw - 16px)); max-height: calc(100vh - 16px); overflow-y: auto; overscroll-behavior: contain; }
+.lanetip li button { flex: 1; display: flex; align-items: center; gap: 6px; font: inherit; color: inherit; text-align: left; background: none; border: 0; padding: 0; cursor: pointer; }
+.lanetip li button:hover span { text-decoration: underline; text-underline-offset: 3px; }
+.lanetip li button:hover span, .lanetip li button[aria-pressed="true"] { color: var(--rubric); }
+.lanetip .showall { font: inherit; font-size: 14px; color: var(--rubric); background: none; border: 0; border-bottom: 1px solid currentColor; padding: 0; margin-top: 6px; cursor: pointer; }
+.lanetip .showall:disabled { visibility: hidden; }
+.lanetip .regionall { display: block; font: inherit; font-size: 14px; color: var(--ink); background: none; border: 0; border-bottom: 1px dotted currentColor; padding: 0; margin-top: 4px; cursor: pointer; }
+.lanetip .regionall:hover, .lanetip .regionall[aria-pressed="true"] { color: var(--rubric); }
+.lanes .lanelabel.chosen span { color: var(--rubric); border-bottom: 1px solid var(--rubric); }
+.types[hidden] { display: none; }
 .lanetip p { font-size: 13px; font-style: italic; color: var(--muted); margin-top: 8px; border-top: 1px dotted var(--rule); padding-top: 5px; }
 /* Records per century: stacked columns, one color and icon per region, below the register. */
 .centframe { padding: 16px 18px 10px; }
@@ -289,6 +300,7 @@ html { scroll-padding-top: calc(var(--bar, 0px) + 12px); }
 .ghosticon { width: 19px; height: 19px; color: var(--muted); opacity: .5; }
 .lanes .tracklabel { font-family: var(--body); font-style: italic; font-size: 12px;  letter-spacing: 0; color: var(--muted); }
 .lanes .tracklabel svg.region { width: 18px; height: 18px; }
+.lanes .tracklabel[hidden] { display: none; }
 #chart .arc.hot, #chart .arc.over { opacity: 1; stroke-width: 2; }
 #chart .arclabel.over { opacity: 1; }
 #chart .archit { fill: none; stroke: transparent; stroke-width: 10; pointer-events: stroke; }
@@ -550,6 +562,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
   <h2 class="filterhead" id="filterhead">Filter by</h2>
   <div class="filterbar" id="filterbar" role="group" aria-labelledby="filterhead">
     <div class="types" role="group" aria-label="Type"><div class="legendlabel">Type</div><div class="strip" id="types"></div></div>
+    <div class="types" id="culturerow" role="group" aria-label="Culture" hidden><div class="legendlabel">Culture</div><div class="strip"></div></div>
     <div class="trust" id="trust" role="group" aria-label="How far to trust a record"><div class="legendlabel">Trust</div><div class="strip">
       <button type="button" data-g="3" aria-pressed="true" aria-describedby="trust3"><i class="sw g-story"></i>Everything, stories too</button>
       <button type="button" data-g="2" aria-pressed="false" aria-describedby="trust2"><i class="sw g-uncertain"></i>Uncertain and better</button>
@@ -661,7 +674,19 @@ let AT = [X0], W = 0, picked = -1, filter = null, trust = 3;  // filter: the set
 const RANK = {confirmed: 0, record: 1, uncertain: 2, story: 3};
 const isBelow = e => !e.computed && RANK[e.grade] > trust;
 const ofType = (e, types = filter) => !types || types.has(e.type) || types.has(e.series);
-const isHidden = e => compactBox.checked && (isBelow(e) || !ofType(e));
+let cultures = null;  // the set of cultures to show, or null for all
+// An unrecorded event belongs to the chosen cultures if its arcs or dotted ties reach one of their records.
+let reached = new Set();
+const ofCulture = e => !cultures || (e.computed ? reached.has(e) : e.cultures.some(c => cultures.has(c)));
+function reach() {
+  reached = new Set();
+  if (cultures) ARCS.forEach(a => {
+    const tied = a.pts.flatMap(p => [p.i, ...p.loose]).map(i => EVENTS[i]);
+    if (tied.some(e => !e.computed && !isBelow(e) && ofCulture(e))) a.pts.forEach(p => EVENTS[p.i].computed && reached.add(EVENTS[p.i]));
+  });
+}
+const shows = e => ofType(e) && ofCulture(e);
+const isHidden = e => compactBox.checked && (isBelow(e) || !shows(e));
 function setAxis() {
   const byYear = new Map(), wide = [], shown = new Set(), emptied = new Set();
   EVENTS.forEach((e, i) => {
@@ -702,52 +727,92 @@ const xOf = y => { const t = Math.min(Math.max(y - Y0, 0), Y1 - Y0), k = Math.fl
 const yearAt = x => { let a = 0, b = Y1 - Y0; while (b - a > 1) { const m = (a + b) >> 1; AT[m] <= x ? a = m : b = m; } return Y0 + Math.min(Y1 - Y0, Math.max(0, a + (x - AT[a]) / (AT[a + 1] - AT[a]))); };
 // Tracks above the lanes hold computed markers that no record matches: one per periodic comet,
 // then T CrB, then the supernova remnants, long-period comets, solar storms and meteorite craters, packed so that no two
-// ranges of dates overlap on a track. TRACK(k) is the middle of track k.
-const NTR = 1 + Math.max(...EVENTS.filter(e => e.computed).map(e => e.track));
+// ranges of dates overlap on a track. Only the markers on view take a track, so the section grows and shrinks
+// with the filters; layTracks() sets TRACKS (the middle of each marker's track), TOP and H.
 // The first tracks hold the periodic comets and T CrB (to_tracks leaves them be). Each stands far enough
 // from the next for its arcs and their intervals; the tracks below hold single markers and lie closer.
-const BOWED = 5;
-const TRACK = k => 60 + Math.min(k, BOWED - 1) * 32 + Math.max(0, k - BOWED + 1) * 17;
-const LH = 84, TOP = TRACK(NTR) - 2, H = TOP + LANES.length * LH + 34;
+const BOWED = 5, LH = 84, TRACKS = new Map();
+let TOP = 0, H = 0;
+// The years that a marker needs on its track; the same as room() in to_tracks.
+const room = e => { const lo = e.lo == null ? e.year : e.lo, hi = e.lo == null ? e.year : e.hi == null ? lo + __OPEN__ : e.hi,
+  icon = e.year < -1100 ? 20 : e.year < -250 ? 15 : 3; return [Math.min(lo, e.year - icon), Math.max(hi, e.year + icon)]; };
+function layTracks() {
+  const seen = EVENTS.filter(e => e.computed && !isHidden(e)), own = new Map(), ends = [];
+  seen.filter(e => e.track >= BOWED).map(e => [e, ...room(e)]).sort((a, b) => a[1] - b[1] || a[2] - b[2]).forEach(([e, lo, hi]) => {
+    let k = ends.findIndex(end => lo > end + 2); if (k < 0) k = ends.length;
+    ends[k] = hi; own.set(e, BOWED + k);
+  });
+  const trackOf = e => own.get(e) ?? e.track, used = [...new Set(seen.map(trackOf))].sort((a, b) => a - b);
+  const at = new Map(); let y = 60;
+  used.forEach((t, n) => { if (n) y += t < BOWED ? 32 : 17; at.set(t, y); });
+  TRACKS.clear(); seen.forEach(e => TRACKS.set(e, at.get(trackOf(e))));
+  TOP = used.length ? y + 15 : 38; H = TOP + LANES.length * LH + 34;
+  chart.setAttribute("height", H);
+  document.querySelectorAll(".lanes .lanelabel").forEach(d => d.style.top = (TOP + d.dataset.li * LH) + "px");
+  const label = document.querySelector(".lanes .tracklabel"), tall = Math.max(30, y - 60 + 20);
+  label.hidden = !used.length; label.style.top = (60 + (y - 60) / 2 - tall / 2) + "px"; label.style.height = tall + "px";
+}
 
 const chart = document.getElementById("chart");
-chart.setAttribute("height", H);
 const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 
 LANES.forEach((l, i) => {
-  const y = TOP + i * LH;
   const d = document.createElement("div");
-  d.style.top = y + "px"; d.style.height = LH + "px";
+  d.style.height = LH + "px";
   d.className = "lanelabel"; d.dataset.li = i;
   d.innerHTML = `${region(l[0])}<span>${l[1]}</span>`;
   document.getElementById("lanes").append(d);
 });
+// The records of each culture, and the regions with their cultures: one region to a lane, except that the last lane holds three.
+const count = {}; EVENTS.forEach(e => { if (!e.computed) e.cultures.forEach(c => count[c] = (count[c] || 0) + 1); });
+const byCount = (a, b) => (count[b] || 0) - (count[a] || 0) || a.localeCompare(b);
+const GROUPED = LANES.flatMap((l, lane) => [
+  {lane, key: l[0], name: lane === LANES.length - 1 ? "Europe" : l[1], cs: l[2].slice().sort(byCount)},
+  ...lane === LANES.length - 1 ? [{lane, key: "americas", name: "The Americas", cs: Object.keys(count).filter(isAmericas).sort(byCount)},
+    {lane, key: "oceania", name: "Oceania", cs: OCEANIA.filter(c => count[c])}] : []]);
+const recorded = g => g.cs.filter(c => count[c]);
+const allChosen = g => !!cultures && recorded(g).every(c => cultures.has(c));
 // Hovering a lane's name lists the cultures it holds, with the number of records from each.
 {
   const tip = document.createElement("div"); tip.className = "lanetip"; tip.hidden = true; document.body.append(tip);
-  const count = {}; EVENTS.forEach(e => { if (!e.computed) e.cultures.forEach(c => count[c] = (count[c] || 0) + 1); });
-  const americas = Object.keys(count).filter(isAmericas).sort((a, b) => count[b] - count[a] || a.localeCompare(b));
-  const list = (cs, k) => `<ul>${cs.map(c => `<li>${region(k)}<span>${c}</span><i>${(count[c] || 0).toLocaleString("en")}</i></li>`).join("")}</ul>`;
-  const html = i => { const l = LANES[i], own = l[2].slice().sort((a, b) => (count[b] || 0) - (count[a] || 0));
-    let h = `<div class="tiphead">${i === LANES.length - 1 ? "Europe" : l[1]}</div>` + list(own, l[0]);
-    if (i === LANES.length - 1) h += `<div class="tiphead">The Americas</div>` + list(americas, "americas") + `<div class="tiphead">Oceania</div>` + list(OCEANIA.filter(c => count[c]), "oceania");
-    return h + `<p>Records per culture; a record seen in two cultures counts in both.</p>`; };
-  let on = null;
-  const show = d => { on = d; tip.innerHTML = html(+d.dataset.li); tip.hidden = false;
-    const r = d.getBoundingClientRect(), t = tip.getBoundingClientRect();
+  const list = (cs, k) => `<ul>${cs.map(c => `<li><button type="button" data-c="${c}" aria-pressed="${!!cultures?.has(c)}">${region(k)}<span>${c}</span><i>${(count[c] || 0).toLocaleString("en")}</i></button></li>`).join("")}</ul>`;
+  const html = i => { const h = GROUPED.filter(g => g.lane === i).map(g => `<div class="tiphead">${g.name}</div>` + list(g.cs, g.key)
+      + `<button type="button" class="regionall" data-g="${g.key}" aria-pressed="${allChosen(g)}">Select all of ${g.name.replace(/^The /, "the ")}</button>`).join("");
+    return h + `<p>Records per culture; a record seen in two cultures counts in both. Select a culture to show only its records, or Shift+click to select more than one.</p><button type="button" class="showall"${cultures ? "" : " disabled"}>Show all cultures</button>`; };
+  // The list stays for a moment after the pointer leaves the name, long enough to reach it.
+  let on = null, leaving = 0, shownAt = 0;
+  const stay = () => clearTimeout(leaving), leave = () => { stay(); leaving = setTimeout(() => hide(), 250); };
+  const show = d => { stay(); on = d; tip.innerHTML = html(+d.dataset.li); tip.hidden = false;
+    const r = d.getBoundingClientRect(), t = tip.getBoundingClientRect(); shownAt = r.top;
     const label = d.querySelector("span").getBoundingClientRect(), mid = r.top + r.height / 2;
     tip.style.left = Math.min(innerWidth - t.width - 8, (label.width ? label : r).right + 22) + "px";
     tip.style.top = Math.max(8, Math.min(innerHeight - t.height - 8, mid - 22)) + "px"; };
-  const hide = () => { on = null; tip.hidden = true; };
+  const hide = () => { stay(); on = null; tip.hidden = true; };
   document.querySelectorAll(".lanes .lanelabel").forEach(d => {
     d.addEventListener("mouseenter", () => show(d));
-    d.addEventListener("mouseleave", hide);
-    d.addEventListener("click", ev => { ev.stopPropagation(); on === d ? hide() : show(d); });
+    d.addEventListener("mouseleave", leave);
+    d.addEventListener("click", ev => { ev.stopPropagation(); show(d); });
   });
-  addEventListener("scroll", hide, {passive: true});
+  tip.addEventListener("mouseenter", stay);
+  tip.addEventListener("mouseleave", leave);
+  tip.addEventListener("mousedown", ev => { if (ev.shiftKey) ev.preventDefault(); });  // no text selection
+  tip.addEventListener("click", ev => {
+    ev.stopPropagation();
+    const b = ev.target.closest("button");
+    if (!b) return;
+    // The filter bar may gain or lose a line: keep the name where it was, so that the list stays by it.
+    const d = on, before = d.getBoundingClientRect().top, scrolled = tip.scrollTop;
+    if (b.dataset.c) chooseCulture(b.dataset.c, ev.shiftKey);
+    else if (b.dataset.g) chooseRegion(GROUPED.find(g => g.key === b.dataset.g), ev.shiftKey);
+    else setCultures([]);
+    scrollBy({top: d.getBoundingClientRect().top - before, behavior: "instant"});
+    show(d); tip.scrollTop = scrolled;  // the list stays, for another choice
+  });
+  // Hidden when the page scrolls the name away from the list.
+  addEventListener("scroll", () => { if (on && Math.abs(on.getBoundingClientRect().top - shownAt) > 2) hide(); }, {passive: true});
   document.addEventListener("click", hide);
 }
-{ const d = document.createElement("div"); d.className = "tracklabel"; d.style.top = (TRACK(0) - 10) + "px"; d.style.height = (TRACK(NTR - 1) - TRACK(0) + 20) + "px";
+{ const d = document.createElement("div"); d.className = "tracklabel";
   d.innerHTML = `<svg class="region ghosticon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-comet"/></svg><span>Unrecorded events</span>`;
   document.getElementById("lanes").append(d); }
 // Parts of the chart, from back to front.
@@ -759,6 +824,7 @@ const marks = EVENTS.map((e, idx) => ({e, idx, x: 0, pts: [], hid: false}));
 const arcsOf = {}, looseOf = {};
 function layOut() {
   setAxis();
+  layTracks();
   chart.setAttribute("width", W); chart.setAttribute("viewBox", `0 0 ${W} ${H}`);
   axisLayer.replaceChildren(); arcLayer.replaceChildren();
   for (let i = 0; i <= LANES.length; i++) axisLayer.append(el("line", {x1: 0, x2: W, y1: TOP + i * LH, y2: TOP + i * LH, stroke: "var(--rule)"}));
@@ -775,21 +841,22 @@ function layOut() {
     const at = SPOT.get(m.idx);
     m.hid = isHidden(m.e);
     m.x = at ? at.x : xOf(m.e.year);
-    m.pts = m.e.computed ? [{li: -1, y: TRACK(m.e.track)}] : at ? at.rows.map(([li, row]) => ({li, y: TOP + li * LH + 17 + row * 25})) : [];
+    m.pts = m.e.computed ? [{li: -1, y: TRACKS.get(m.e) ?? 0}] : at ? at.rows.map(([li, row]) => ({li, y: TOP + li * LH + 17 + row * 25})) : [];
   });
   // arcs between returns of one object, bowed upward; the label gives the interval in years
-  ARCS.forEach((a, ai) => a.pts.slice(1).forEach((q, k) => {
-    const p = a.pts[k], m1 = marks[p.i], m2 = marks[q.i];
-    [p.i, q.i].forEach(i => (arcsOf[i] = arcsOf[i] || new Set()).add(ai));
+  ARCS.forEach((a, ai) => a.pts.length > 1 && a.pts.forEach(p => (arcsOf[p.i] = arcsOf[p.i] || new Set()).add(ai)));
+  ARCS.forEach((a, ai) => a.pts.filter(p => ofCulture(EVENTS[p.i])).forEach((q, k, chain) => {
+    if (!k) return;
+    const p = chain[k - 1], m1 = marks[p.i], m2 = marks[q.i];
     if (m1.hid || m2.hid) return;
-    const yOf = (m, c) => c ? m.pts.find(t => LANES[t.li][2].includes(c)).y : m.pts[0].y;
+    const yOf = (m, c) => { const own = cultures && m.e.cultures.find(x => cultures.has(x)) || c; return own ? (m.pts.find(t => t.li === laneOf(own)) || m.pts[0]).y : m.pts[0].y; };
     const y1 = yOf(m1, p.culture), y2 = yOf(m2, q.culture);
     // a cubic whose two control points sit at the same height, so the arc rises from both ends
     // without overshooting; it stays below the year labels at the top
     const x1 = m1.x, x2 = m2.x, top = Math.min(y1, y2) - 11, dx = x2 - x1;
     // Among the unrecorded events the bow is low, to stay clear of the track above.
     const high = top < TOP, apex = Math.max(30, top - Math.min(high ? 18 : 60, dx * .22));
-    const path = el("path", {class: "arc", "data-t": a.kind === "nova" ? "nova" : "comet", "data-a": ai, d: `M${x1},${y1 - 11} C${x1 + dx * .3},${apex} ${x2 - dx * .3},${apex} ${x2},${y2 - 11}`});
+    const path = el("path", {"data-p": p.i, "data-q": q.i, class: "arc", "data-t": a.kind === "nova" ? "nova" : "comet", "data-a": ai, d: `M${x1},${y1 - 11} C${x1 + dx * .3},${apex} ${x2 - dx * .3},${apex} ${x2},${y2 - 11}`});
     const t = el("title"); t.textContent = `${a.label}: ${yr(m1.e.year)} to ${yr(m2.e.year)}`; 
     // a wide unseen copy of the arc, so that the pointer need not be on the thin line
     const ends = {"data-p": p.i, "data-q": q.i};
@@ -809,7 +876,8 @@ function layOut() {
     looseOf[li] = {ai, n};
     const g = marks[p.i], r = marks[li];
     if (g.hid || r.hid) return;
-    r.pts.forEach(t => arcLayer.append(el("line", {class: "loose", "data-g": p.i, "data-r": li, "data-t": EVENTS[p.i].type, x1: g.x, y1: g.pts[0].y + 7, x2: r.x, y2: t.y - 11})));
+    const lanes = cultures && new Set(r.e.cultures.filter(c => cultures.has(c)).map(laneOf));
+    r.pts.filter(t => !lanes?.size || lanes.has(t.li)).forEach(t => arcLayer.append(el("line", {class: "loose", "data-g": p.i, "data-r": li, "data-t": EVENTS[p.i].type, x1: g.x, y1: g.pts[0].y + 7, x2: r.x, y2: t.y - 11})));
   })));
   marks.forEach(m => { if (m.e.computed && m.e.lo != null && !m.hid) {
     const x1 = xOf(m.e.lo), x2 = m.e.hi == null ? xOf(Math.min(Y1, m.e.lo + __OPEN__)) : xOf(m.e.hi), y = m.pts[0].y;
@@ -836,7 +904,7 @@ function slice() {
   live.clear(); evLayer.replaceChildren(); joinLayer.replaceChildren();
 }
 slice();
-const stateOf = m => (filter && ofType(m.e) ? " match" : "") + (isBelow(m.e) ? " below" : "");
+const stateOf = m => ((filter || cultures) && shows(m.e) ? " match" : "") + (isBelow(m.e) ? " below" : "");
 function iconOf(m, p) {
   const ghost = m.e.computed, name = `${yr(m.e.year)}: ${ghost ? m.e.title : full(m.e)}`;
   const g = el("g", {class: (ghost ? "ev ghost" : "ev g-" + m.e.grade) + stateOf(m) + (m.idx === picked ? " on" : ""), "data-t": m.e.type, "data-s": m.e.series || "", tabindex: 0, role: "button", "data-i": m.idx, "aria-label": name});
@@ -882,6 +950,14 @@ chart.addEventListener("keydown", ev => {
   if (g && (ev.key === "Enter" || ev.key === " ")) { ev.preventDefault(); select(+g.dataset.i, true); }
 });
 
+function markMatches() {
+  const on = !!(filter || cultures);
+  chart.classList.toggle("focus", on);
+  chart.querySelectorAll("[data-t]").forEach(n => {
+    const d = n.dataset, ends = [d.i, d.r, d.p, d.q].filter(i => i !== undefined);
+    n.classList.toggle("match", on && (!filter || filter.has(d.t) || filter.has(d.s)) && (!cultures || ends.some(i => ofCulture(EVENTS[+i]))));
+  });
+}
 // Scrubber: the whole time axis in miniature, with every event as a dot in its lane and a
 // window that shows, and moves, the span in view.
 const scroller = document.getElementById("scroll"), scrub = document.getElementById("scrub");
@@ -973,7 +1049,7 @@ function relayOut() {
   const left = scroller.scrollLeft, m = marks[picked], keep = m && !m.hid && !isHidden(m.e) && m.x > left && m.x < left + view;
   const at = keep ? m.x - left : view / 2, year = yearAt(left + at);
   layOut(); slice(); drawScrub(); heat(picked);
-  chart.querySelectorAll("[data-t]").forEach(n => n.classList.toggle("match", !!(filter?.has(n.dataset.t) || filter?.has(n.dataset.s))));
+  markMatches();
   scroller.scrollLeft = (keep ? m.x : xOf(year)) - at;
   isCompact = marks.some(m => m.hid);
 }
@@ -1557,7 +1633,7 @@ function fitColumns() {
   const lines = (n, col) => Math.max(1, Math.ceil(1.04 * n / (w[col] - 28)));
   heights = order.map(i => { const m = wide[i]; return 15 + Math.max(27 * lines(m[1], 2), 22.5 * lines(m[3], 3), 22.5 * lines(m[5], 4)); });
 }
-const noRow = () => { const tr = document.createElement("tr"); tr.className = "empty"; tr.innerHTML = '<td colspan="5">No record matches. Try fewer words, or another type or trust level.</td>'; return tr; };
+const noRow = () => { const tr = document.createElement("tr"); tr.className = "empty"; tr.innerHTML = '<td colspan="5">No record matches. Try fewer words, or another type, culture or trust level.</td>'; return tr; };
 const setPad = (body, h) => { body.hidden = h <= 0; body.rows[0].cells[0].style.height = h + "px"; };
 function placeRows() {
   if (!order.length) return;
@@ -1593,7 +1669,7 @@ function resetRows() {
   placeRows();
 }
 function drawRows() {
-  order = EVENTS.map((e, i) => i).filter(i => { const e = EVENTS[i]; return !(e.computed || !ofType(e) || RANK[e.grade] > trust || !matches(i)); })
+  order = EVENTS.map((e, i) => i).filter(i => { const e = EVENTS[i]; return !(e.computed || !shows(e) || RANK[e.grade] > trust || !matches(i)); })
     .sort((p, q) => sortDir * (SORTS[sortKey](EVENTS[p], EVENTS[q]) || (sortKey === "year" ? 0 : sortDir * (EVENTS[p].year - EVENTS[q].year))));
   resetRows();
   const shown = order.length;
@@ -1628,11 +1704,41 @@ function setTypes(types) {
   const chosen = new Set(types);
   filter = chosen.size && chosen.size < Object.keys(TYPES).length ? chosen : null;
   fb.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x.dataset.t ? !!filter?.has(x.dataset.t) : !filter));
-  chart.classList.toggle("focus", !!filter);
-  chart.querySelectorAll("[data-t]").forEach(n => n.classList.toggle("match", !!(filter?.has(n.dataset.t) || filter?.has(n.dataset.s))));
+  markMatches();
   refresh();
   drawRows();
   drawCent();
+}
+// The cultures chosen in the lanes' lists drive the same three. The filter bar names each, and clears one or all.
+function setCultures(chosen) {
+  const set = new Set(chosen);
+  cultures = set.size ? set : null;
+  const row = document.getElementById("culturerow"), strip = row.querySelector(".strip");
+  row.hidden = !cultures;
+  const button = (html, label, then) => { const b = document.createElement("button"); b.type = "button"; b.innerHTML = html; if (label) { b.setAttribute("aria-label", label); b.setAttribute("aria-pressed", "true"); } b.addEventListener("click", then); return b; };
+  // A region with all its cultures chosen is named once, in their place.
+  const chip = (key, name, cs) => button(`${region(key)}${name} \u00d7`, `Stop showing ${name}`, () => setCultures([...cultures].filter(x => !cs.includes(x))));
+  const whole = GROUPED.filter(allChosen), covered = new Set(whole.flatMap(g => g.cs));
+  strip.replaceChildren(...cultures ? [button("All cultures", "", () => setCultures([])),
+    // "(all)" tells the region of Europe from the records that name only "Europe".
+    ...whole.map(g => chip(g.key, g.cs.length > 1 && g.cs.includes(g.name) ? `${g.name} (all)` : g.name, g.cs)),
+    ...[...cultures].filter(c => !covered.has(c)).map(c => chip(kindOf(c), c, [c]))] : []);
+  document.querySelectorAll(".lanes .lanelabel").forEach(d => d.classList.toggle("chosen", !!cultures && [...cultures].some(c => laneOf(c) === +d.dataset.li)));
+  reach();
+  relayOut();
+  drawRows();
+  drawCent();
+}
+// The same for a whole region.
+function chooseRegion(g, shift) {
+  const cs = recorded(g);
+  if (!shift) return setCultures(allChosen(g) && cultures.size === cs.length ? [] : cs);
+  const set = new Set(cultures), had = allChosen(g); cs.forEach(c => had ? set.delete(c) : set.add(c)); setCultures(set);
+}
+// As with the types: a click shows one culture, or all again if it was the only one; Shift+click adds or removes one.
+function chooseCulture(c, shift) {
+  if (!shift) return setCultures(cultures?.size === 1 && cultures.has(c) ? [] : [c]);
+  const set = new Set(cultures); set.delete(c) || set.add(c); setCultures(set);
 }
 // The trust level hides every record graded below it, on the timeline, in the register and in the chart by century.
 function setTrust(level) {
@@ -1640,7 +1746,8 @@ function setTrust(level) {
   document.querySelectorAll("#trust button").forEach(b => b.setAttribute("aria-pressed", +b.dataset.g === level));
   chart.querySelectorAll(".ev[data-i]").forEach(g => { const e = EVENTS[+g.dataset.i]; g.classList.toggle("below", isBelow(e)); });
   chart.querySelectorAll(".join").forEach(j => j.classList.toggle("below", RANK[EVENTS[+j.dataset.i].grade] > level));
-  refresh();
+  reach();
+  cultures ? relayOut() : refresh();
   drawRows();
   drawCent();
 }
@@ -1694,7 +1801,7 @@ addEventListener("claude:export", e => e.detail.setRows("#rows", EVENTS.filter(v
   const count = () => {
     const by = new Map();
     EVENTS.forEach(e => {
-      if (e.computed || isBelow(e) || !ofType(e)) return;
+      if (e.computed || isBelow(e) || !shows(e)) return;
       const c = cent(e.year);
       if (!by.has(c)) by.set(c, {c, n: Object.fromEntries(KINDS.map(([k]) => [k, 0])), events: 0, total: 0});
       const d = by.get(c); d.events++;
