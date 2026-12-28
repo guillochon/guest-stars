@@ -56,11 +56,14 @@ If a site shows a login that you do not have, skip the item. A finished item com
   the later parts on Books VII-XIII: for the star of 1283 and the comet of 1301. The part of 1981 stops in 1282.
 - **MGH Scriptores 13**, pp. 82-85: the annals of Saint-Nicaise (the fire like a dragon of 6 September 1202) and of Saint-Denis at Reims (the shower of April 1096). https://www.dmgh.de/mgh_ss_13/ is open to a reader, but bars our crawler.
 - **Eco del Comercio**, Santa Cruz de Tenerife, end of May 1854: the glow over Adeje of 26 May. The archive Jable (https://jable.ulpgc.es) refuses scripts. We have only the English translation of Vázquez & Vaquero 2010.
+- **Noël 1710**, *Observationes mathematicae et physicae in India et China factae* (Prague): the parts on comets and the zodiacal light, and perhaps new stars,
+  are unread. Read so far: the star catalog, pp. 41-56, the latitudes of Goa and Bahia, pp. 34-35, and the errata, p. 133 (findings 262 and 263). It is in full view in a browser: https://books.google.com/books?id=35-M_9XlKcIC
+- **Gouye 1692**, *Observations physiques et mathématiques* sent by the Jesuits from India and China: the comet seen in December 1689, pp. 77-80, and the rest of the book.
+  Read so far: Noël's first list of southern stars, pp. 101-111 (finding 263). It is open at https://archive.org/details/ita-bnc-mag-00001653-001
 
 ## No open copy found
 
-- **Noël 1710**, *Observationes mathematicae et physicae in India et China factae* (Prague): comets, the zodiacal light and perhaps new stars seen
-  by a Jesuit in Asia.
+- **Gouye 1688**, the first volume of the same observations, from Siam, with the notes of Antoine Thomas of 1681-82 on southern stars (cited by Frew 2004). Gallica refused our script.
 - Originals of meteor entries that still lack an excerpt: **Hayabiki nenreki taisei** (885);
   **Howard 1976** on the John K. Bear winter count (1741; Google Books finds the year on p. 33 but shows no text).
 

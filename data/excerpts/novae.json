@@ -9783,5 +9783,41 @@
   "en": "…[as] I was making ready, in the year 1660, on 24 October, not without truly great wonder, the sky being very clear, I found that this new star, called the one in the Breast, was ==much diminished, both in size and in brightness==. For when I had looked at it with fixed eyes for some hours on end, together with a friend, we found that it was now altogether far smaller, not only than the star in the Swan’s beak (than which it was once larger, as Kepler witnesses) but also than the one at the end of the wing, and even a little smaller than the one of the fifth magnitude in the neck. It was hardly equal to the southern, preceding one of the stars outside the figure, before the Swan’s southern wing, and its light and color were no less far duller than in earlier time. But what will happen next? Will it shrink more and more, or will it recover its former size again? Time will tell. I promise to be always a watchful observer of this phenomenon.",
   "at": "Danzig",
   "gap": 5
- }
+ },
+  {
+    "year": 1687,
+    "when": "about 1685-1689",
+    "title": "A Jesuit lists Eta Carinae at the second magnitude",
+    "rank": 1,
+    "image": "1687-noel-eta-carinae",
+    "w": 1000,
+    "h": 264,
+    "box": [
+      [
+        0.02,
+        0.31,
+        0.87,
+        0.35
+      ],
+      [
+        0.015,
+        0.73,
+        0.94,
+        0.22
+      ]
+    ],
+    "who": "François Noël",
+    "work": "Observations of the southern stars from Rachol and Macau",
+    "short": "Noël, 1692",
+    "lang": "fr",
+    "how": "The observer's own list, sent from Asia and printed in Paris.",
+    "text": "==Une au deſſus du ſecond Tetragone 157. 19. 57. 37. 2.== Une autre au deſſus 157. 32. 47. 36. 3. ==Une au deſſous 157. 32. 58. 24. 4 ou 5.==",
+    "en": "==One above the second quadrilateral: 157° 19′, 57° 37′, 2.== Another above: 157° 32′, 47° 36′, 3. ==One below: 157° 32′, 58° 24′, 4 or 5.==",
+    "note": "The numbers are the right ascension, the declination south and the magnitude. Eta Carinae then stood at 158° 16′ and 58° 3′ south.",
+    "print": "Printed in Gouye, Observations physiques et mathématiques (1692), p. 105.",
+    "url": "https://archive.org/details/ita-bnc-mag-00001653-001/page/n131",
+    "gap": 0,
+    "at": "Macau",
+    "cite": "Gouye 1692, p. 105"
+  }
 ]

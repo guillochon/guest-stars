@@ -8617,6 +8617,7 @@ year,when,title,citation,key,where,level,checked,print
 1635,Sep 7,The whole sky turned red over Kyoto,Hattori et al. 2022,excerpt: https://doi.org/10.3389/fspas.2022.832618,Fig. 7,checked,2026-12-26,327494a057
 1635,Sep 7,The whole sky turned red over Kyoto,Kunshin genkoroku 7,excerpt: https://doi.org/10.3389/fspas.2022.832618,,checked,2026-12-26,327494a057
 1636,Jul,Star with a noise like thunder over Shanghai,Yueshi bian 1,wikisource,,checked,2026-12-25,b283856b31
+1636,Nov 26,Great star with a very long tail at Ambon,"VOC archive 1124, scan 525",https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_1124_0525,,checked,2026-12-28,5d55e1fed3
 1636,Oct 4,A stone fell at Taikang,"Mingshi 28, fallen stones",wikisource,,checked,2026-12-25,1c555875b0
 1637,,Several black spots in the Sun,Yau & Stephenson 1988 no. 176,Yau:1988a,p. 193,matched,2026-12-25,599c6ca6aa
 1637,Aug 27,A star that went through the Moon,"Ota Nanpo, Ichiwa ichigen",excerpt: https://dl.ndl.go.jp/pid/993339/1/178,p. 349,checked,2026-12-26,728f7b05e6
@@ -8889,6 +8890,8 @@ year,when,title,citation,key,where,level,checked,print
 1672,Mar 2,Comet of 1672,Hasegawa 1980 no. 990,Hasegawa:1980a,p. 87,used,2026-12-25,acfc2e5027
 1672,Mar 2,Comet of 1672,"Hevelius, Philosophical Transactions 7",excerpt: https://archive.org/details/jstor-100917/page/n1,,used,2026-12-25,acfc2e5027
 1672,May 11,Thundering fireball over Jiande,Ahn 2005,Ahn:2005a,,checked,2026-12-25,f90da357cc
+1673,Aug 14,A fire like a torch over Hila on Ambon,"VOC archive 1293, scan 1255",https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_1293_1255,,checked,2026-12-28,4637a315ba
+1673,Aug 14,A fire like a torch over Hila on Ambon,"VOC archive 1293, scan 769",https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_1293_0769,,checked,2026-12-28,4637a315ba
 1673,Aug 29,"A comet star in the east, brighter than the evening star",Dutch newspaper of 3 October 1673,excerpt: https://resolver.kb.nl/resolve?urn=ddd:010680300:mpeg21:a0001,,checked,2026-12-26,d010c920e1
 1673,Feb 25,Green-white vapor like cloth across the sky,Qingshi gao 39,excerpt: https://archive.org/details/02078278.cn/page/n20,,checked,2026-12-26,4ebd5340ac
 1673,Feb 25,Green-white vapor like cloth across the sky,"Yau 1988, App. V no. 804",1988PhDT........52Y,p. 317,checked,2026-12-25,ace1050c26
@@ -9074,7 +9077,9 @@ year,when,title,citation,key,where,level,checked,print
 1695,Nov,Comet of 1695,"Leibbrandt, Precis of the Archives, Letters despatched 1696-1708, p. 22",excerpt: https://archive.org/details/precisofarchives03capeiala/page/n30,,used,2026-12-25,a3b0fabcdd
 1695,Nov,Comet of 1695,"Sewall, Diary 1",excerpt: https://archive.org/details/diasam05sewa/page/n463,,used,2026-12-25,a3b0fabcdd
 1695,Nov,Comet of 1695,"Tokugawa jikki, 1695",excerpt: https://dl.ndl.go.jp/pid/772968/1/259,,used,2026-12-25,a3b0fabcdd
+1695,Nov,Comet of 1695,"VOC archive 1577, scan 445",https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_1577_0445,,checked,2026-12-28,6e0accc7ef
 1695,Nov,Comet of 1695,"Yao Tinglin, Linian ji",excerpt: https://github.com/garychowcmu/daizhigev20/blob/master/%E5%8F%B2%E8%97%8F/%E5%BF%97%E5%AD%98%E8%AE%B0%E5%BD%95/%E5%8E%86%E5%B9%B4%E8%AE%B0.txt,,used,2026-12-25,a3b0fabcdd
+1695,Nov,Comet of 1695,our calculation (comets_dutch_indies.py),research/comets_dutch_indies.py,,checked,2026-12-28,6e0accc7ef
 1695,Nov 11,A great star from south to north,"Yao Tinglin, Linian ji",excerpt: https://github.com/garychowcmu/daizhigev20/blob/master/%E5%8F%B2%E8%97%8F/%E5%BF%97%E5%AD%98%E8%AE%B0%E5%BD%95/%E5%8E%86%E5%B9%B4%E8%AE%B0.txt,,checked,2026-12-25,61c53110f9
 1695,Oct 12,A star falls at dusk near Shanghai,"Yao Tinglin, Linian ji",excerpt: https://github.com/garychowcmu/daizhigev20/blob/master/%E5%8F%B2%E8%97%8F/%E5%BF%97%E5%AD%98%E8%AE%B0%E5%BD%95/%E5%8E%86%E5%B9%B4%E8%AE%B0.txt,,checked,2026-12-25,a01e66c820
 1696,Jan 5,A globe of fire paused over the peak of Potosí,"Arzáns, Historia de Potosí 2, p. 381",excerpt: https://archive.org/details/historiadelavill02arzn,,checked,2026-12-25,93e39f60c1
@@ -9088,6 +9093,9 @@ year,when,title,citation,key,where,level,checked,print
 1699,Oct 26,Comet Tempel-Tuttle,"Kirch, Miscellanea Berolinensia 5 (1737)",excerpt: https://archive.org/details/miscellaneaberol55preu/page/n63,,used,2026-12-25,e3894aba15
 1700,Aug,A white glow from the horizon to the zenith at Cuzco,Anales del Cuzco 1700,excerpt: https://archive.org/details/analesdelcuzco1600palm/page/n216,pp. 204-205,used,2026-12-26,55f8d6acaf
 1700,Dec 8,A great shining ball in Tosa,"Nanroshi, 1700",excerpt: https://dl.ndl.go.jp/pid/2553531/1/105,,checked,2026-12-25,df88fb19da
+1701,Aug 16,Star with a tail in the southwest near Makassar,"VOC archive 1647, scan 601",https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_1647_0601,,checked,2026-12-28,6357be1f0f
+1701,Aug 16,Star with a tail in the southwest near Makassar,"VOC archive 8173, scan 298",https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_8173_0298,,checked,2026-12-28,6357be1f0f
+1701,Aug 16,Star with a tail in the southwest near Makassar,our calculation (comets_dutch_indies.py),research/comets_dutch_indies.py,,checked,2026-12-28,6357be1f0f
 1701,Mar,Comet of 1701 in Yingshi,Hasegawa 1980 no. 1007,Hasegawa:1980a,p. 87,used,2026-12-25,9652eebf7a
 1701,Mar,Comet of 1701 in Yingshi,Jeungbo munheon bigo 6,excerpt: https://archive.org/details/chungbomunhonpig048800/page/n57,,used,2026-12-25,9652eebf7a
 1701,Mar,Comet of 1701 in Yingshi,"Manucci, Storia do Mogor 3, pp. 295-296",excerpt: https://archive.org/details/storiadomogororm03manuuoft/page/n337,,used,2026-12-25,9652eebf7a
@@ -9102,6 +9110,9 @@ year,when,title,citation,key,where,level,checked,print
 1702,Feb,Comet 1702a,Hasegawa 1980 no. 1009,Hasegawa:1980a,p. 87,used,2026-12-25,9061945194
 1702,Feb,Comet 1702a,Jeungbo munheon bigo 8,excerpt: https://archive.org/details/chungbomunhonpig048800/page/n169,,used,2026-12-25,9061945194
 1702,Feb,Comet 1702a,"Manucci, Storia do Mogor 3, pp. 383-384",excerpt: https://archive.org/details/storiadomogororm03manuuoft/page/n429,,used,2026-12-25,9061945194
+1702,Feb,Comet 1702a,"VOC archive 1662, scan 429",https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_1662_0429,,checked,2026-12-28,38987dc110
+1702,Feb,Comet 1702a,"VOC archive 8071, scan 493",https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_8071_0493,,checked,2026-12-28,38987dc110
+1702,Feb,Comet 1702a,"VOC archive 8915, scan 430",https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_8915_0430,,checked,2026-12-28,38987dc110
 1702,Feb,Comet 1702a,"Valentijn, Oud en nieuw Oost-Indien 5, p. 133",excerpt: https://archive.org/details/oudennieuwoostin05vale,p. 133,used,2026-12-25,9061945194
 1702,Feb,Comet 1702a,Zokushi gusho,excerpt: https://dl.ndl.go.jp/pid/991110/1/172,,used,2026-12-25,9061945194
 1703,Nov 16,Flame-like vapor in the north,Joseon wangjo sillok (Sukjong),excerpt: https://sillok.history.go.kr/id/ksa_12910008_001,book 38,checked,2026-12-26,66f899fa63
@@ -9162,6 +9173,9 @@ year,when,title,citation,key,where,level,checked,print
 1721,Jul 21,"Flame-like vapors in the southeast, south and southwest","Yau 1988, App. V no. 829",1988PhDT........52Y,p. 319,matched,2026-12-25,23f69e98cd
 1721,Jul 22,Flame-like vapors in the south and southeast,Joseon wangjo sillok (Gyeongjong),excerpt: https://sillok.history.go.kr/id/kta_10106028_001,book 4,checked,2026-12-26,33e459bc2e
 1721,Jul 22,Flame-like vapors in the south and southeast,"Yau 1988, App. V no. 830",1988PhDT........52Y,p. 319,matched,2026-12-25,33e459bc2e
+1721,Jun 30,A light to read by over Cirebon,"VOC archive 1965, scan 1335",https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_1965_1335,,checked,2026-12-28,f7a4b40eda
+1721,Jun 30,A light to read by over Cirebon,"VOC archive 1965, scan 1336",https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_1965_1336,,checked,2026-12-28,f7a4b40eda
+1721,Jun 30,A light to read by over Cirebon,"VOC archive 7737, scan 81",https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_7737_0081,,checked,2026-12-28,f7a4b40eda
 1721,Mar 29,"Flame-like vapors in the northwest, southwest and southeast",Joseon wangjo sillok (Gyeongjong),excerpt: https://sillok.history.go.kr/id/kta_10103002_001,book 3,checked,2026-12-26,ef8ef15b37
 1721,Mar 29,"Flame-like vapors in the northwest, southwest and southeast","Yau 1988, App. V no. 825",1988PhDT........52Y,p. 319,matched,2026-12-25,ef8ef15b37
 1721,May 5,A new star by day over the emperor's castle in Vienna,"Sammlung von Natur- und Medicin-Geschichten, May 1721",excerpt: https://archive.org/details/s1id13657540/page/n510,pp. 507-508,checked,2026-12-26,30f4c83d2b
@@ -9196,6 +9210,8 @@ year,when,title,citation,key,where,level,checked,print
 1727,Apr 12,Flame-like vapor,"Yau 1988, App. V no. 837",1988PhDT........52Y,p. 320,matched,2026-12-25,5a085f5cfd
 1727,Apr 19,Flame-like vapor in the night sky,Joseon wangjo sillok (Yeongjo),excerpt: https://sillok.history.go.kr/id/kua_10303028_001,book 11,checked,2026-12-26,ac6ba2c553
 1727,Apr 19,Flame-like vapor in the night sky,"Yau 1988, App. V no. 838",1988PhDT........52Y,p. 320,matched,2026-12-25,ac6ba2c553
+1727,Sep 22,"A star like the full Moon, with a noise like drums","VOC archive 2104, scan 383",https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_2104_0383,,checked,2026-12-28,619cdb86bd
+1727,Sep 22,"A star like the full Moon, with a noise like drums","VOC archive 2104, scan 384",https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_2104_0384,,checked,2026-12-28,619cdb86bd
 1728,Apr 16,Flame-like vapor in the east,Joseon wangjo sillok (Yeongjo),excerpt: https://sillok.history.go.kr/id/kua_10403008_001,book 16,checked,2026-12-26,49fe414850
 1728,Apr 16,Flame-like vapor in the east,"Yau 1988, App. V no. 839",1988PhDT........52Y,p. 320,matched,2026-12-25,49fe414850
 1728,Jan 29,A meteor with a sound like a gun,"Chotmaihet hon (Prachum phongsawadan 8, no. 1)",excerpt: https://th.wikisource.org/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%3APrachum_Phongsawadan_%2808%29_2460.djvu/21,,checked,2026-12-25,31333e21fe
@@ -9203,6 +9219,7 @@ year,when,title,citation,key,where,level,checked,print
 1729,Aug,Comet 1729,Hasegawa 1980 no. 1017,Hasegawa:1980a,p. 87,used,2026-12-25,d8044ca669
 1729,Dec 31,The Zhou Bo star of Yunnan,Zhupi yuzhi 125,excerpt: https://archive.org/details/06068415.cn/page/n94,,checked,2026-12-26,294ac19244
 1729,Feb 9,"Stars shook, flew and ran to the east",Ahn 2005,Ahn:2005a,,checked,2026-12-25,4005b8bbf0
+1729,Sep 22,A fiery light like the Sun over Ternate,"VOC archive 8097, scan 493",https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_8097_0493,,checked,2026-12-28,1519e71faa
 1730,Feb 15,Violet light over an army camp,Hayakawa et al. 2018b,factcheck_2026-12-20c,,checked,2026-12-25,230c76aec0
 1730,Feb 15,Violet light over an army camp,Qingshi gao 41,excerpt: https://archive.org/details/02078279.cn/page/n15,,used,2026-12-26,601d187169
 1730,Feb 15,Violet light over an army camp,"Yau 1988, App. V no. 840",1988PhDT........52Y,p. 320,checked,2026-12-25,230c76aec0
@@ -9230,6 +9247,9 @@ year,when,title,citation,key,where,level,checked,print
 1737,Feb,Comet 1737 I,"Bradley, Philosophical Transactions 40",excerpt: https://archive.org/details/jstor-103901/page/n2,,used,2026-12-25,bf3384ac57
 1737,Feb,Comet 1737 I,Hasegawa 1980 no. 1018,Hasegawa:1980a,p. 87,used,2026-12-25,bf3384ac57
 1737,Feb,Comet 1737 I,Jeungbo munheon bigo 6,excerpt: https://archive.org/details/chungbomunhonpig048800/page/n58,,used,2026-12-25,bf3384ac57
+1737,Feb,Comet 1737 I,"VOC archive 2410, scan 1535",https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_2410_1535,,checked,2026-12-28,b64893b160
+1737,Feb,Comet 1737 I,"VOC archive 8624, scan 210",https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_8624_0210,,checked,2026-12-28,b64893b160
+1737,Feb,Comet 1737 I,our calculation (comets_dutch_indies.py),research/comets_dutch_indies.py,,checked,2026-12-28,b64893b160
 1737,Feb 3 and 9,Venus and Aldebaran go behind the Moon,"Ota Nanpo, Ichiwa ichigen",excerpt: https://dl.ndl.go.jp/pid/993339/1/178,p. 349,checked,2026-12-26,53636acd14
 1737,Jul,Comet 1737 II,Hasegawa 1980 no. 1019,Hasegawa:1980a,p. 87,used,2026-12-25,0757e89f45
 1737,Jul,Comet 1737 II,Marsden 1973,factcheck_2026-12-20c,,used,2026-12-25,0757e89f45
@@ -10348,3 +10368,6 @@ year,when,title,citation,key,where,level,checked,print
 1900,Jun 20,"V2487 Ophiuchi, first known eruption",Schaefer 2010,Schaefer:2010a,PDF p. 15,checked,2026-12-25,f1f40f2e84
 1900,Sep,"AT Sagittarii and HS Sagittarii, two novae found on Harvard plates","Leavitt, Harvard College Observatory Circular 91",excerpt: https://articles.adsabs.harvard.edu/pdf/1904HarCi..91....1L,,used,2026-12-25,80fcb7a928
 1900,Sep,"AT Sagittarii and HS Sagittarii, two novae found on Harvard plates","Woods, Nova Sagittarii 1900.7, 1927",excerpt: https://articles.adsabs.harvard.edu/pdf/1927BHarO.851R...1W,,used,2026-12-25,80fcb7a928
+1687,about 1685-1689,A Jesuit lists Eta Carinae at the second magnitude,"Gouye 1692, p. 105",excerpt: https://archive.org/details/ita-bnc-mag-00001653-001/page/n131,p. 105,checked,2026-12-28,91751f7dc8
+1687,about 1685-1689,A Jesuit lists Eta Carinae at the second magnitude,"Noël 1710, p. 49",https://books.google.com/books?id=35-M_9XlKcIC&pg=PA49,p. 49,checked,2026-12-28,91751f7dc8
+1687,about 1685-1689,A Jesuit lists Eta Carinae at the second magnitude,Frew 2004,Frew:2004a,PDF p. 18,checked,2026-12-28,91751f7dc8

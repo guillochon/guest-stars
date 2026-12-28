@@ -423,9 +423,29 @@
         "short": "Guest et al. 2022",
         "full": "Guest, B. T., et al. 2022, AJ, 164, 231. An X-Ray Proper-motion Study of the Large Magellanic Cloud Supernova Remnant 0509-67.5. doi:10.3847/1538-3881/ac9792",
         "url": "https://doi.org/10.3847/1538-3881/ac9792"
+      },
+      {
+        "short": "Badenes et al. 2008",
+        "full": "Badenes, C., Hughes, J. P., Cassam-Chenaï, G., & Bravo, E. 2008, ApJ, 680, 1149. The Persistence of Memory, or How the X-Ray Spectrum of SNR 0509-67.5 Reveals the Brightness of Its Parent Type Ia Supernova. arXiv:0801.4761",
+        "url": "https://arxiv.org/abs/0801.4761"
+      },
+      {
+        "short": "Verbunt & van Gent 2011",
+        "full": "Verbunt, F. & van Gent, R. H. 2011, A&A, 530, A93. Early star catalogues of the southern sky: De Houtman, Kepler (Second and Third Classes), and Halley. arXiv:1104.0946",
+        "url": "https://arxiv.org/abs/1104.0946"
+      },
+      {
+        "short": "Feuillée, Journal 1 (1714), pp. 378-379",
+        "full": "Feuillée, L. 1714, Journal des observations physiques, mathématiques et botaniques, vol. 1 (Paris), pp. 378-379.",
+        "url": "https://archive.org/details/bub_gb_qvdzbIiq99YC/page/n421"
+      },
+      {
+        "short": "our calculation (lmc_1700.py)",
+        "full": "Our calculation, research/lmc_1700.py.",
+        "url": "https://github.com/guillochon/guest-stars/blob/main/research/lmc_1700.py"
       }
     ],
-    "note": "The motion of the shock between Hubble images taken ten years apart gives an age of about 315 years, so an explosion near 1700. The fit's own error is only 2 years, but other models and choices of data give 315 to 400. The light echoes give about 400 +/- 120 years, and their spectrum shows an overluminous Type Ia supernova. At peak it would have been near magnitude 1 or 2 low in the southern sky, but no record of it is known."
+    "note": "The motion of the shock between Hubble images taken ten years apart gives an age of about 315 years, so an explosion near 1700. The fit's own error is only 2 years, but other models and choices of data give 315 to 400. The light echoes give about 400 +/- 120 years, and their spectrum shows an overluminous Type Ia supernova. At its peak it would have been near magnitude -1, about as bright as Canopus, and it would have stayed visible for months. But it never rose north of about 22 degrees north, and no record of it is known. Badenes et al. take that silence as a sign that it exploded about 400 years ago and not much later. Two observers looked at the right place. Halley's catalog of 1679, from a year on St Helena, lists a faint star 0.6 degrees away, which is there today, and nothing else so close. At Valparaíso on 10 March 1709 Louis Feuillée saw no star in the Large Magellanic Cloud, by eye or by telescope. By our estimate, that rules out an explosion in the half year or so before either of them looked."
   },
   {
     "name": "SNR 0519-69.0 (LMC)",

@@ -6902,5 +6902,45 @@
   "text": "A. C. 945, Cometa miræ magnitudinis in Italiâ comparuit. Funccius & Lavatherus ex Antonin. & Urspurg: Lavath. addit anno 7, Ottonis I, qui juxta Calvisium convenit cum anno C. 942. D. Christ. eodem anno 945. ==Stellam novam propè Cassiopeam== visam recenset.",
   "en": "A.D. 945 a comet of wondrous size appeared in Italy. Funck and Lavater, from Antoninus and [the abbot of] Ursperg; Lavater adds: in the 7th year of Otto I, which by Calvisius agrees with A.D. 942. D. Christiani reports ==a new star seen near Cassiopeia== in the same year 945.",
   "gap": 723
+ },
+ {
+  "year": 1636,
+  "when": "Nov 26",
+  "title": "Great star with a very long tail at Ambon",
+  "rank": 1,
+  "gap": 0,
+  "image": "1636-voc-ambon",
+  "w": 1000,
+  "h": 420,
+  "box": [
+   [
+    0.03,
+    0.34,
+    0.95,
+    0.08
+   ],
+   [
+    0.03,
+    0.44,
+    0.96,
+    0.08
+   ],
+   [
+    0.03,
+    0.54,
+    0.38,
+    0.08
+   ]
+  ],
+  "at": "Ambon",
+  "who": "The clerks of the Dutch castle at Ambon",
+  "work": "Journal of the castle at Ambon, 26 November 1636. Dutch National Archives, archive of the Dutch East India Company (1.04.02), 1124, scan 525",
+  "short": "Journal of Ambon, 1636",
+  "how": "The clerks wrote down what the sentries and the corporal of the watch told them.",
+  "print": "The picture shows the manuscript, a copy made at the time for the Company, in the Dutch National Archives.",
+  "url": "https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_1124_0525",
+  "lang": "nl",
+  "text": "Tusschen den 25 ende 26 des smorgens ontrent drie ende 4 uijren verclaeren alle de schiltwachten die op de punten vant Casteel gestaen hebben, als meede den Corp.l die doenmaels de wacht hadde, datze ==gesien hebben recht uijt het zuijden op coomen een seer groote sterre met een zeer langen steert==, ende ontrent het Z. W. een lange tijt bleeff staen, ende daernaer wederom verdween. Wat den Almachtigen daer meede voor heeft, sal den tijt breeder aen den dagh brengen.",
+  "en": "Between the 25th and 26th, about three and 4 o'clock in the morning, all the sentries who stood on the points of the castle, and also the corporal who then had the watch, declare that they ==saw a very large star with a very long tail come up straight out of the south==. It stood for a long time about the southwest, and after that vanished again. What the Almighty means by it, time will bring further to light."
  }
 ]
