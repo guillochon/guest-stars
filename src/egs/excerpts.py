@@ -63,6 +63,8 @@ def marker(e: dict, r: dict, table: dict) -> list | str:
     `at` names a place of the event's rows in data/observers.csv or one of its cultures. If it is an object,
     it describes an observer of its own, who gets a marker unless there is one for that place.
     """
+    if e.get("computed"):
+        return [] if "at" not in r else "has an 'at', but its event has no world map"
     own = e.get("obs", [])
     at = r.get("at") or next((c for f, c in HOME.items() if r.get("file", "").startswith(f)), "")
     if isinstance(at, dict):
@@ -86,6 +88,13 @@ def marker(e: dict, r: dict, table: dict) -> list | str:
     return f"has an 'at' that is neither a place nor a culture of the event: {at}"
 
 
+def remnants() -> dict[tuple, dict]:
+    """The supernovae that data/remnants.json dates, by the key of an excerpt. Nobody recorded them: their
+    excerpts are what observers wrote about that part of the sky, so they need no marker on a map."""
+    data = json.loads((DATA / "remnants.json").read_text(encoding="utf-8"))
+    return {(r["year"], "", f"Supernova that left {r['name']}"): {"year": r["year"], "cultures": [], "computed": True} for r in data}
+
+
 def century(year: int) -> str:
     return f"bce{(-year - 1) // 100 + 1}" if year < 0 else f"ce{(year - 1) // 100 + 1}"
 
@@ -94,7 +103,7 @@ def build(events: list[dict], dest: Path) -> int:
     """Write the files of words and mark each event that has excerpts with the name of its file."""
     images = dest / "excerpts"
     images.mkdir(parents=True, exist_ok=True)
-    known = {(e["year"], e["when"], e["title"]): e for e in events if not e.get("computed")}
+    known = {(e["year"], e["when"], e["title"]): e for e in events if not e.get("computed") or e["type"] == "supernova"}
     table = places()
     files, bad, used = {}, [], set()
     all_rows = rows()
@@ -128,6 +137,7 @@ def main(names: list[str]) -> int:
     """Check some data files alone, without building the page: python -m egs.excerpts comets-japan.json"""
     with (DATA / "timeline.csv").open(encoding="utf-8", newline="") as f:
         known = {(int(r["year"]), r["when"], r["title"]): {"year": int(r["year"]), "cultures": r["cultures"].split("|")} for r in csv.DictReader(f)}
+    known |= remnants()
     for key, rs in observers().items():
         known[key]["obs"] = packed(rs)
     table = places()

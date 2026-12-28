@@ -23,6 +23,10 @@ National Diet Library. Look at every picture that they make: a page can be off b
   put it in `en` word for word, its author and book in `by` and a link in `by_url`. Without `by`, the page adds the
   footnote "Machine translation".
 
+- **A supernova that is dated only from its remnant** has no record. Its excerpts, in `remnants.json`, show what
+  observers of the time wrote about that part of the sky. The page says above them that none reports the supernova, and
+  they have no `at`. `year` and `title` are those of the entry on the page, and `when` is empty.
+
 ## Fields
 
 | Field | Content |

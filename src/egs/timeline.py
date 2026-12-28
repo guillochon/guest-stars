@@ -333,6 +333,8 @@ html { scroll-padding-top: calc(var(--bar, 0px) + 12px); }
 .skymap .star { fill: var(--ink); }
 .skymap .patch { fill: color-mix(in srgb, var(--lead) 30%, transparent); stroke: var(--lead); stroke-width: .8; }
 .skymap .pname { fill: var(--lead); font-family: var(--display); font-style: italic; font-size: 12px; paint-order: stroke; stroke: var(--paper); stroke-width: 3px; }
+.skymap .cloud { fill: color-mix(in srgb, var(--muted) 28%, transparent); }
+.skymap .guide { fill: var(--muted); font-family: var(--display); font-style: italic; font-size: 8.5px; paint-order: stroke; stroke: var(--paper); stroke-width: 2px; }
 .skymap .axis { fill: var(--muted); font-size: 9px; font-family: var(--body); }
 .skymap .enlarge { display: block; width: 100%; margin: 0; padding: 0; border: 0; background: none; font: inherit; cursor: zoom-in; }
 .skymap .enlarge:hover svg { border-color: var(--muted); }
@@ -363,7 +365,9 @@ html { scroll-padding-top: calc(var(--bar, 0px) + 12px); }
 /* As wide as the window, unless that would make the map taller than the window. */
 #bigmap .skymap .pan svg { width: min(100%, (100dvh - 150px) * 378 / 166); min-width: 820px; margin: 0 auto; }
 #bigmap .worldmap .pan svg { width: min(100%, (100dvh - 170px) * 360 / 144); }
+#bigmap .southmap .pan svg { width: min(100%, (100dvh - 150px) * 378 / 304); min-width: min(100%, 560px); }
 #bigmap .axis { font-size: 4.5px; }
+#bigmap .guide { font-size: 5.5px; stroke-width: 1.2px; }
 #bigmap .grid, #bigmap .con { stroke-width: .25; }
 #bigmap .eq, #bigmap .ecl { stroke-width: .35; }
 #bigmap .patch { stroke-width: .4; }
@@ -388,6 +392,7 @@ html { scroll-padding-top: calc(var(--bar, 0px) + 12px); }
 .found { font-family: var(--caps); font-size: 14px; letter-spacing: .06em; color: var(--rubric); }
 .aka { font-style: italic; color: var(--rubric); }
 #detail h3 .aka { font-size: .82em; }
+#rows tr.ghost td:nth-child(4) { font-style: italic; color: var(--muted); }
 #rows tr.empty td { font-style: italic; color: var(--muted); text-align: center; padding: 24px; cursor: default; }
 /* The register scrolls in a frame whose scrollbar we draw ourselves: a brass slider in a ruled
    channel. Browsers' own scrollbars are hidden, since Firefox will not draw a wide one. */
@@ -1104,7 +1109,7 @@ function recShow(e, maps) {
   recLoad(e.x).then(d => { const list = d[[e.year, e.when, e.title].join("|")]; if (list && maps.isConnected) maps.append(recSection(e, list)); }, () => {
     if (!maps.isConnected) return;
     const s = document.createElement("section"), h = document.createElement("h4"), p = document.createElement("p"), b = document.createElement("button");
-    s.className = "recs"; s.setAttribute("role", "status"); h.textContent = "The record itself"; p.className = "held"; b.type = "button"; b.className = "again"; b.textContent = "Try again";
+    s.className = "recs"; s.setAttribute("role", "status"); h.textContent = "Excerpts"; p.className = "held"; b.type = "button"; b.className = "again"; b.textContent = "Try again";
     b.onclick = () => { s.remove(); recShow(e, maps); };
     p.append("The excerpts of this record could not be loaded. ", b); s.append(h, p); maps.append(s);
   });
@@ -1133,7 +1138,7 @@ function recSection(e, list) {
   const s = document.createElement("section"); s.className = "recs";
   const draw = (n, focus) => {
     const r = list[n], tall = r.image && r.h > 1.6 * r.w;
-    const h = document.createElement("h4"); h.append("The record itself ");
+    const h = document.createElement("h4"); h.append(e.computed ? "What observers wrote about this part of the sky " : "The record itself ");
     if (list.length > 1) { const c = document.createElement("small"); c.textContent = `${n + 1} of ${list.length} excerpts`; h.append(c); }
     const o = document.createElement("div"); o.className = "open" + (tall ? " tall" : ""); if (list.length === 1) o.dataset.at = atOf(r);
     o.onpointerenter = () => hotPlace(atOf(r)); o.onpointerleave = () => hotPlace();
@@ -1157,7 +1162,8 @@ function recSection(e, list) {
       const wide = q.h <= 1.6 * q.w; if (q.image) p.style.backgroundSize = wide ? "240% auto" : "100% auto"; p.style.backgroundPosition = `${Math.min(100, Math.max(0, z[0] * 130))}% ${Math.min(100, (z[1] + z[3] / 2) * 100)}%`;
       const l = document.createElement("span"); l.textContent = q.short; x.append(p, l); x.onclick = () => draw(i, true); g.append(x);
       x.onpointerenter = x.onfocus = () => hotPlace(atOf(q)); x.onpointerleave = x.onblur = () => hotPlace(); });
-    s.replaceChildren(h, o); if (list.length > 1) { h.after(g); if (focus) g.children[n].focus({preventScroll: true}); }
+    s.replaceChildren(h, o); if (e.computed) { const p = document.createElement("p"); p.className = "foot"; p.style.margin = "0 0 10px"; p.textContent = "None of these reports the supernova."; h.after(p); }
+    if (list.length > 1) { o.before(g); if (focus) g.children[n].focus({preventScroll: true}); }
     if (drawn) { drawn.on = atOf(r); drawn.w = 0; fitWorld(); chosenPoints(); }
   };
   draw(0); return s;
@@ -1255,9 +1261,43 @@ function circle(c) {
   }
   return pts;
 }
+// Around the south pole, where the map above ends: distance from the pole is true, 6h is at the top and right
+// ascension increases counterclockwise, as on the sky.
+const SR = 140, SCX = 189, SCY = 152, SEDGE = -30;
+const south = (ra, dec) => { const r = (90 + dec) * SR / (90 + SEDGE), a = (ra - 90) * RAD; return [SCX - r * Math.sin(a), SCY - r * Math.cos(a)]; };
+const CLOUDS = [["Large Magellanic Cloud", 80.9, -69.8, 4], ["Small Magellanic Cloud", 13.2, -72.8, 2]];
+const GUIDES = [["Canopus", 96, -52.7], ["Achernar", 24.4, -57.2], ["Alpha Centauri", 219.9, -60.8], ["Fomalhaut", 344.4, -29.6]];
+function southMap(e, fig) {
+  const names = e.sky.map(a => a.name).join(", "), s = el("svg", {viewBox: "0 0 378 304", role: "img", "aria-label": `Map of the sky around the south pole, marking ${names}`});
+  fig.classList.add("southmap");
+  const cp = el("clipPath", {id: "skyclip"}); cp.append(el("circle", {cx: SCX, cy: SCY, r: SR})); s.append(cp);
+  const g = el("g", {"clip-path": "url(#skyclip)"}); s.append(g);
+  const put = (cls, x, y, text, anchor = "middle") => s.append(el("text", {class: cls, x, y, "text-anchor": anchor}, text));
+  const ring = c => circle(c).map(p => south(...p).join(",")).join(" ");
+  for (let ra = 0; ra < 360; ra += 30) { const [x, y] = south(ra, SEDGE); g.append(el("line", {class: "grid", x1: SCX, y1: SCY, x2: x, y2: y})); }
+  [-75, -60, -45].forEach(d => g.append(el("circle", {class: "grid", cx: SCX, cy: SCY, r: (90 + d) * SR / (90 + SEDGE)})));
+  s.append(el("circle", {class: "grid", cx: SCX, cy: SCY, r: SR}));
+  CLOUDS.forEach(([, ra, dec, r]) => g.append(el("polygon", {class: "cloud", points: ring({ra, dec, r})})));
+  SKY.lines.forEach(l => l.some(p => p[1] > SEDGE - 5 && p[1] > 0) || g.append(el("path", {class: "con", d: l.map((p, k) => (k ? "L" : "M") + south(...p).join(",")).join("")})));
+  SKY.stars.forEach(([ra, dec, mag]) => { if (dec >= SEDGE) return; const [cx, cy] = south(ra, dec); g.append(el("circle", {class: "star", cx, cy, r: Math.max(.45, 2.6 - mag * .45)})); });
+  e.sky.forEach(a => g.append(el("polygon", {class: "patch", points: ring(a)})));
+  CLOUDS.forEach(([n, ra, dec, r]) => { const [x, y] = south(ra, dec); put("guide", x, y + r * SR / (90 + SEDGE) + 7, n); });
+  GUIDES.filter(([, , d]) => d < SEDGE).forEach(([n, ra, dec]) => { const [x, y] = south(ra, dec); put("guide", x, y - 5, n); });
+  const seen = new Set();
+  e.sky.forEach(a => { const k = a.ra + "," + a.dec; if (seen.has(k)) return; seen.add(k); const [x, y] = south(a.ra, a.dec); put("pname", x, y - a.r * SR / (90 + SEDGE) - 4, a.name); });
+  for (let h = 0; h < 24; h += 2) { const [x, y] = south(h * 15, SEDGE + 3.4); put("axis", x, y + 3, h + "h"); }
+  [-75, -60, -45].forEach(d => { const [x, y] = south(285, d); put("axis", x + 2, y - 1.5, "\u2212" + -d + "\u00b0", "start"); });
+  const open = document.createElement("button"); open.type = "button"; open.className = "enlarge"; open.title = "Enlarge the map"; open.setAttribute("aria-label", `Enlarge the sky map marking ${names}`);
+  open.append(s); open.addEventListener("click", () => enlargeSky(e, fig)); fig.append(open);
+  const cap = document.createElement("figcaption"), top = 90 + Math.max(...e.sky.map(a => a.dec));
+  cap.textContent = (e.computed || e.type === "variable" ? `Marked: the position of ${e.type === "nova" || e.type === "variable" ? "" : "the remnant "}${e.sky[0].name}, which never rises north of about ${Math.round(top)}\u00b0 north.` : `Shaded: the part of the sky that the text names (${names}). The patches are approximate and show where the object was, not its path.`)
+    + " The sky around the south pole, down to 30\u00b0 south, with stars to magnitude 4.5 and the Western constellation figures.";
+  fig.append(cap);
+  return fig;
+}
 function skyMap(e) {
   const fig = document.createElement("figure"); fig.className = "skymap";
-  if (e.sky.length && e.sky.every(s => s.dec < -58)) { fig.innerHTML = `<p class="none">${e.sky[0].name} lies at declination ${Math.round(e.sky[0].dec)}\u00b0, south of this map and below the horizon of China, Korea, Japan and Europe.</p>`; return fig; }
+  if (e.sky.length && e.sky.every(s => s.dec < -58)) return southMap(e, fig);
   if (e.computed && !e.sky.length) { fig.innerHTML = '<p class="none">Computed, not recorded: we show no place in the sky.</p>'; return fig; }
   if (!e.sky.length) { fig.innerHTML = '<p class="none">The record names no place in the sky, so we show no sky map.</p>'; return fig; }
   const s = el("svg", {viewBox: `-14 -4 ${MW + 18} ${MH + 16}`, role: "img", "aria-label": `Sky map shading ${e.sky.map(a => a.name).join(", ")}`});
@@ -1519,7 +1559,8 @@ function enlargeSky(e, fig) {
   const s = fig.querySelector("svg").cloneNode(true);
   s.querySelector("clipPath").id = "bigskyclip"; s.querySelector("g").setAttribute("clip-path", "url(#bigskyclip)");
   s.querySelectorAll(".star").forEach(c => c.setAttribute("r", c.getAttribute("r") * .6));
-  panTo(enlarge(e, fig, "skymap", s), (mx(e.sky[0].ra) + 14) / (MW + 18));
+  const far = fig.classList.contains("southmap");
+  panTo(enlarge(e, fig, far ? "skymap southmap" : "skymap", s), far ? .5 : (mx(e.sky[0].ra) + 14) / (MW + 18));
 }
 // The world map is drawn anew for the larger size, with a list of the observers below it.
 function enlargeWorld(e, fig) {
@@ -1572,6 +1613,8 @@ let words = [];
 const matches = i => words.every(w => hay()[i].includes(w));
 search.addEventListener("input", () => { words = fold(search.value).split(/\s+/).filter(Boolean); drawRows(); document.querySelector(".tablewrap").scrollTop = 0; });
 search.addEventListener("keydown", ev => { if (ev.key === "Escape" && search.value) { search.value = ""; search.dispatchEvent(new Event("input")); } });
+// A search also finds the events that nobody recorded (remnants, returns of comets, storms); without one the register holds records only.
+const GHOST = "Computed, not a record";
 function rowOf(i) {
   const e = EVENTS[i], tr = document.createElement("tr");
   tr.classList.add("g-" + e.grade);
@@ -1579,6 +1622,7 @@ function rowOf(i) {
   tr.innerHTML = `<td class="y">${e.year_label}</td><td class="i">${icon(e.type)}</td><td></td><td></td><td></td>`;
   named(tr.children[2], e);
   e.cultures.forEach(c => { const s = document.createElement("span"); s.className = "culture"; s.innerHTML = region(kindOf(c)); s.append(c); tr.children[3].append(s); });
+  if (e.computed) { tr.classList.add("ghost"); tr.children[3].textContent = GHOST; }
   tr.children[4].append(cites(e));
   tr.addEventListener("click", () => { select(i, false); detail.scrollIntoView({block: "nearest"}); });
   return tr;
@@ -1596,8 +1640,8 @@ const ruler = font => { const w = new Map(); pen.font = font; return s => { let 
 const longest = (len, parts) => parts.reduce((n, w) => Math.max(n, len(w)), 0), BREAKS = /\s+|(?<=[-\u2010\u2013\u2014])/;
 function measure() {
   const title = ruler(`18px ${css("--display")}`), body = ruler(`15px ${css("--body")}`), src = ruler(`italic 15px ${css("--body")}`);
-  return EVENTS.map(e => { const t = full(e); return [e.year_label.length, title(t), longest(title, t.split(BREAKS)), e.cultures.reduce((n, c) => n + 34 + body(c), 0),
-    longest(body, e.cultures), src(e.source), longest(src, e.source.split(BREAKS))]; });
+  return EVENTS.map(e => { const t = full(e); return [e.year_label.length, title(t), longest(title, t.split(BREAKS)), e.computed ? body(GHOST) : e.cultures.reduce((n, c) => n + 34 + body(c), 0),
+    longest(body, e.computed ? GHOST.split(" ") : e.cultures), src(e.source), longest(src, e.source.split(BREAKS))]; });
 }
 let wide = null;     // for each event, the seven widths above; the web fonts change them
 let order = [];      // the events of the rows, in order
@@ -1670,11 +1714,12 @@ function resetRows() {
   placeRows();
 }
 function drawRows() {
-  order = EVENTS.map((e, i) => i).filter(i => { const e = EVENTS[i]; return !(e.computed || !shows(e) || RANK[e.grade] > trust || !matches(i)); })
+  order = EVENTS.map((e, i) => i).filter(i => { const e = EVENTS[i]; return !((e.computed && !words.length) || !shows(e) || RANK[e.grade] > trust || !matches(i)); })
     .sort((p, q) => sortDir * (SORTS[sortKey](EVENTS[p], EVENTS[q]) || (sortKey === "year" ? 0 : sortDir * (EVENTS[p].year - EVENTS[q].year))));
   resetRows();
-  const shown = order.length;
-  found.textContent = words.length ? `${shown.toLocaleString("en")} ${shown === 1 ? "record matches" : "records match"}` : "";
+  const extra = order.filter(i => EVENTS[i].computed).length, shown = order.length - extra;
+  const tally = (n, what) => `${n.toLocaleString("en")} ${what}${n === 1 ? "" : "s"}`;
+  found.textContent = !words.length ? "" : (shown || !extra ? tally(shown, "record") + (extra ? " and " : "") : "") + (extra ? tally(extra, "unrecorded event") : "") + (order.length === 1 ? " matches" : " match");
 }
 tablewrap.addEventListener("scroll", placeRows, {passive: true});
 // New widths, or the web fonts arriving, change the columns and the heights: lay out again at the same row.

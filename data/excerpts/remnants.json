@@ -1,0 +1,38 @@
+[
+ {
+  "year": 1695, "when": "", "title": "Supernova that left SNR 0509-67.5 (LMC)", "rank": 1, "gap": 0,
+  "image": "1695-snr0509-halley", "w": 1000, "h": 533, "box": [[0.015, 0.345, 0.975, 0.135]],
+  "who": "Edmond Halley", "work": "Catalogus stellarum australium, the stars of Dorado", "short": "Halley, 1679",
+  "how": "Halley measured the southern stars from the island of St Helena in 1677 and 1678.",
+  "print": "The picture shows the first printing, London 1679.",
+  "url": "https://archive.org/details/bim_early-english-books-1475-1640_catalogus-stellarum-aust_1679/page/n27",
+  "lang": "la",
+  "text": "DORADO, XIPHIAS. ==In Branchiis: ab ult. Erid. Ptol. 32. 39. 10; a Canobo 16. 47. 50. Longit. ♓ 12. 28½, Latitudo 85. 27½. Mag. 6.==",
+  "en": "Dorado, the swordfish. ==In the gills: from the last star of Ptolemy's Eridanus 32° 39′ 10″, from Canopus 16° 47′ 50″. Longitude 12° 28½′ in Pisces, latitude 85° 27½′ [south]. Magnitude 6.==",
+  "note": "This is Theta Doradus, which is there today. It is the only star in the list within a degree of the remnant."
+ },
+ {
+  "year": 1695, "when": "", "title": "Supernova that left SNR 0509-67.5 (LMC)", "rank": 2, "gap": 0,
+  "image": "1695-snr0509-feuillee", "w": 1000, "h": 489, "box": [[0.17, 0.665, 0.8, 0.08], [0.025, 0.75, 0.945, 0.08], [0.025, 0.835, 0.16, 0.075]],
+  "who": "Louis Feuillée", "work": "Journal des observations physiques, mathématiques et botaniques 1, p. 378", "short": "Feuillée, 1709",
+  "how": "Feuillée, a friar and astronomer, was sent to South America by the king of France. He put this remark in his journal at Valparaíso in March 1709.",
+  "print": "The picture shows the first printing, Paris 1714.",
+  "url": "https://archive.org/details/bub_gb_qvdzbIiq99YC/page/n421",
+  "lang": "fr",
+  "text": "Le grand nuage eſt une grande Tache blanchâtre qu’on voit dans la partie auſtrale du Ciel, ſemblable en couleur à la voye lactée, avec cette difference, que celle-cy eſt compoſée d’un grand nombre de petites Etoiles; ==au lieu que l’on n’en découvre aucune dans le grand nuage, ni à la vûë ſimple, ni avec les plus longues lunettes== avec leſquelles même on ne le diſtingue pas du reſte du Ciel.",
+  "en": "The great cloud [the Large Magellanic Cloud] is a large whitish patch that is seen in the southern part of the sky, similar in color to the Milky Way, with this difference, that the latter is made up of a great number of small stars, ==whereas none is found in the great cloud, neither with the naked eye nor with the longest telescopes==, with which it cannot even be told apart from the rest of the sky.",
+  "note": "It is a general remark and does not say on which nights he looked."
+ },
+ {
+  "year": 1695, "when": "", "title": "Supernova that left SNR 0509-67.5 (LMC)", "rank": 3, "gap": 0,
+  "image": "1695-snr0509-noel", "w": 1000, "h": 512, "box": [[0.015, 0.775, 0.955, 0.075]],
+  "who": "François Noël", "work": "Observationes mathematicae et physicae in India et China factae, p. 47", "short": "Noël, 1710",
+  "how": "Noël, a Jesuit missionary, observed the southern stars from India and China and on his voyages. He gives no date for this star.",
+  "print": "The picture shows the first printing, Prague 1710.",
+  "url": "https://books.google.com/books?id=35-M_9XlKcIC&pg=PA47",
+  "lang": "la",
+  "text": "==Alia prope Nubeculam majorem. 80. 41. 77. 39. 6.==",
+  "en": "==Another near the larger Cloud: 80° 41′, 77° 39′, 6.==",
+  "note": "The numbers are the right ascension, the declination south and the magnitude. The list of errors on p. 133 corrects 77° to 67°. The star has not been identified, and nothing shows that it was the supernova."
+ }
+]
