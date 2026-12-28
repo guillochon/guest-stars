@@ -6881,5 +6881,26 @@
   "gap": 0,
   "at": "Goa",
   "print": "Printed at Ursel in Germany in 1620."
+ },
+ {
+  "year": 945,
+  "when": "",
+  "title": "Leovitius's new star of 945 near Cassiopeia",
+  "rank": 1,
+  "image": "945-hevelius",
+  "w": 1000,
+  "h": 177,
+  "box": [],
+  "url": "https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR044098/page/n932",
+  "lang": "la",
+  "print": "Quoted in the Cometographia of Johannes Hevelius, printed at Gdańsk in 1668.",
+  "who": "Johannes Hevelius",
+  "at": "Europe",
+  "work": "Quoted in Hevelius, Cometographia, p. 817",
+  "short": "Hevelius, 1668",
+  "how": "Hevelius collected reports of old comets from printed books.",
+  "text": "A. C. 945, Cometa miræ magnitudinis in Italiâ comparuit. Funccius & Lavatherus ex Antonin. & Urspurg: Lavath. addit anno 7, Ottonis I, qui juxta Calvisium convenit cum anno C. 942. D. Christ. eodem anno 945. ==Stellam novam propè Cassiopeam== visam recenset.",
+  "en": "A.D. 945 a comet of wondrous size appeared in Italy. Funck and Lavater, from Antoninus and [the abbot of] Ursperg; Lavater adds: in the 7th year of Otto I, which by Calvisius agrees with A.D. 942. D. Christiani reports ==a new star seen near Cassiopeia== in the same year 945.",
+  "gap": 723
  }
 ]

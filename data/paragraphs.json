@@ -210,6 +210,13 @@
   }
  },
  {
+  "year": 1097,
+  "when": "Oct 2",
+  "title": "Broom star at Di entering Tianshi",
+  "summary": "A comet with a long tail was seen after sunset in October 1097, from Japan and China to England and Antioch.",
+  "move": {}
+ },
+ {
   "year": 1106,
   "when": "Feb 10",
   "title": "Broom star 60 chi long in the west",
@@ -217,6 +224,13 @@
   "move": {
    "Sekanina (2025)": "study"
   }
+ },
+ {
+  "year": 1110,
+  "when": "May 29",
+  "title": "Broom star at Kui and Lou",
+  "summary": "A comet was seen from late May until the middle of July 1110, from Japan and China to Iraq, Syria and England. It moved north toward the pole of the sky.",
+  "move": {}
  },
  {
   "year": 1145,
@@ -299,7 +313,8 @@
   "summary": "This comet of the autumn of 1433 was seen in China, Korea, Japan, Vietnam, Egypt and Poland.",
   "move": {
    "By our calculation this Ottoman eclipse": "meso",
-   "The tailed star of Oruç": "meso"
+   "The tailed star of Oruç": "meso",
+   "In Poland Maciej": "rome"
   }
  },
  {
@@ -445,6 +460,19 @@
   }
  },
  {
+  "year": 1580,
+  "when": "Oct 1",
+  "title": "Broom star in the southeast",
+  "summary": "This comet was seen from the beginning of October 1580 into the winter, from Japan and Korea to Mexico.",
+  "move": {
+   "It was first seen in the southeast": "summary",
+   "It was round and much larger": "rome",
+   "In December it was seen": "rome",
+   "At Königsberg": "rome",
+   "In another work Chimalpahin": "americas"
+  }
+ },
+ {
   "year": 1582,
   "when": "Mar 8",
   "title": "Red vapor filling the northern sky",
@@ -580,6 +608,19 @@
   }
  },
  {
+  "year": 1618,
+  "when": "Aug 25",
+  "title": "Comet 1618 I",
+  "summary": "This was the first of the three comets of 1618. It was seen before sunrise from the end of August, from Korea to West Africa, and was gone by the end of September.",
+  "move": {
+   "Probably this comet, then": "meso",
+   "At Kaffa": "meso",
+   "After an earthquake": "meso",
+   "The first of the three fits": "meso",
+   "It disappeared on 25": "rome"
+  }
+ },
+ {
   "year": 1652,
   "when": "Dec 14",
   "title": "Comet in Orion",
@@ -615,6 +656,19 @@
    "Seen across Europe": "summary",
    "The court chronicle of Manipur": "meso",
    "Late in 1665 Hayashi": "japan"
+  }
+ },
+ {
+  "year": 1665,
+  "when": "Mar 26",
+  "title": "Comet of 1665",
+  "summary": "This bright comet was seen before sunrise in March and April 1665, from Japan and Sulawesi to Quebec and Mexico.",
+  "move": {
+   "It was seen in Europe, China": "summary",
+   "At Quebec": "americas",
+   "At the end it stood": "rome",
+   "On 15 and 16 April": "rome",
+   "Boulliau wrote": "rome"
   }
  },
  {

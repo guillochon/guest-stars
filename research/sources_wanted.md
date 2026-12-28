@@ -189,7 +189,6 @@ Sources for regions with few or no records, from a search on 2026-12-21.
 - **Beijing Astronomical Observatory 1988**, *Zhongguo gudai tianxiang jilu zongji* (Nanjing): the sections on sunspots and on uncertain records, for the words of
   Strom's stars beside the Sun (finding 244), and the comets of 1539, 1564, 1625, 1644 and 1665.
 - **Hu Guang's collected works**, chapter 9: the memorial on the star of 1408, in full.
-- **Hevelius 1668**, *Cometographia* (Danzig): the observer's own words on the comets of 1647, 1652 and 1661.
 - **Celoria 1921**, *Sulle osservazioni di comete fatte da Paolo dal Pozzo Toscanelli* (Milan): the drawings of the comets of 1433, 1449, 1456, June 1457 and 1472.
 - **Riccardo de Albis 1653** on the comet of 1652 (Rome).
 - **Cornelius Gemma 1578**, *De prodigiosa specie naturaque cometae* (Antwerp): the comet of 1577 at Leuven.

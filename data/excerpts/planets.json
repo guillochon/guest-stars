@@ -8792,5 +8792,26 @@
   ],
   "url": "https://resolver.kb.nl/resolve?urn=ddd:010145085:mpeg21:a0075",
   "at": "Europe"
+ },
+ {
+  "year": 1167,
+  "when": "Dec 24",
+  "title": "Two fiery stars almost joined on Christmas Eve",
+  "rank": 2,
+  "image": "1167-hevelius",
+  "w": 1000,
+  "h": 160,
+  "box": [],
+  "url": "https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR044098/page/n938",
+  "lang": "la",
+  "print": "Quoted in the Cometographia of Johannes Hevelius, printed at Gdańsk in 1668.",
+  "who": "Johannes Hevelius",
+  "at": "Europe",
+  "work": "Quoted in Hevelius, Cometographia, p. 823",
+  "short": "Hevelius, 1668",
+  "how": "Hevelius copies the old report from later compilers and adds his doubt.",
+  "text": "A. C. 1168, in vigilia Natalis Domini duæ Stellæ ignei coloris, quarum una erat magna, altera parva; apparuerunt in occidente, & erant quasi conjunctæ, postea disjunctæ sunt, longo spatio apparere desiverunt. Sigebert. Lycosthenes. ==Dubito an hæ Stellæ fuerint Cometæ==.",
+  "en": "A.D. 1168, on the eve of the Lord’s Nativity two stars of fiery color, of which one was large, the other small, appeared in the west and were as if joined; afterward they were parted; [at] a long distance they ceased to appear. Sigebert, Lycosthenes. ==I doubt whether these stars were comets==.",
+  "gap": 501
  }
 ]

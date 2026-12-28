@@ -180,7 +180,7 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1652,Dec 14,Comet in Orion,Korea,Seoul,37.57,126.98,region,Dec 19,Korean records
 1652,Dec 14,Comet in Orion,Nahua,Tlaxcala,19.32,-98.24,inferred,,an annalist of the Puebla-Tlaxcala valley
 1652,Dec 14,Comet in Orion,Islamic world,San'a,15.35,44.21,inferred,,Yemeni observers
-1661,Feb 3,Comet of February 1661,Europe,Danzig,54.35,18.65,inferred,,Johannes Hevelius
+1661,Feb 3,Comet of February 1661,Europe,Danzig,54.35,18.65,named,Feb 3,Johannes Hevelius
 1664,Nov 17,Great comet of 1664,Americas,Quebec,46.81,-71.21,named,Nov 29,the Jesuits
 1664,Nov 17,Great comet of 1664,Americas,Boston,42.36,-71.06,inferred,,"John Josselyn, in New England"
 1664,Nov 17,Great comet of 1664,Vietnam,Thang Long (Hanoi),21.03,105.84,region,Dec 18,the Toan thu
@@ -649,3 +649,12 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1600,Aug 18,"P Cygni, Blaeu's new star",Europe,Antwerp,51.22,4.4,named,Dec 1604,Michiel Coignet
 1882,Dec 21,A bright star close to the Sun at Broughty Ferry,Europe,Broughty Ferry,56.47,-2.87,named,Dec 21,people of Broughty Ferry
 1630,Jun 8,A star at noon on the birthday of Charles II,England,London,51.51,-0.13,named,Jun 8,people of London
+1647,Sep 29,Comet in Coma Berenices,Europe,Malbork (Marienburg),54.04,19.03,named,Sep 29,a friend of Johannes Hevelius
+1652,Dec 14,Comet in Orion,Europe,Giessen,50.58,8.67,inferred,Dec 18,David Christiani
+1652,Dec 14,Comet in Orion,Europe,Padua,45.41,11.88,inferred,Dec 18,Hilario Spinelli
+1652,Dec 14,Comet in Orion,Islamic world,Aleppo,36.2,37.16,named,Dec 20,an English doctor
+1585,Oct 13,Broom star beside Yulin,Europe,Kassel,51.32,9.5,named,Oct 18,Christoph Rothmann
+1607,Sep 21,Halley's comet,Europe,Provence,43.95,5.2,inferred,Oct 8,Godefroid Wendelin
+1664,Nov 17,Great comet of 1664,Europe,Danzig,54.35,18.65,named,Dec 14,Johannes Hevelius
+1665,Mar 26,Comet of 1665,Europe,Danzig,54.35,18.65,named,Apr 6,Johannes Hevelius
+1399,,Three fiery tails near Eisenach,Europe,Eisenach,50.98,10.32,named,,people near Eisenach

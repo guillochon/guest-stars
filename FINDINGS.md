@@ -203,6 +203,22 @@ Vanden Broecke 2006) not read.*
 - **Could be wrong.** The canon was a contemporary. A Japanese chronicle has a comet in August 1223, although Ho counts that too as Halley's.
 - **Register.** 1223 Jul; 1222 Sep 10.
 
+### 256. The comet that Hevelius dates to 1200 is Ibn Ridwan's supernova of 1006
+
+*Strong. Not searched; earlier studies of the supernova may say it already. Added 2026-12-27.*
+
+- **Evidence.** The *Cometographia* (1668, p. 824) lists under 1200 a round comet three times as large as Venus, as bright as a quarter of the Moon, at 15 degrees of Scorpius, which was seen by "Haly Ben Rodoan" in his youth. These are Ibn Ridwan's words on the star of 1006, and Hevelius cites the same book and chapter (Quadripartitum 2.9).
+- **What follows.** A comet of 1200 in later lists that rests on this passage should be deleted.
+- **Register.** 1006 May 1.
+
+### 257. The comet of September 1647 stood in Coma Berenices, not in Corona Borealis
+
+*Strong for the place, likely for how the mistake arose. Not searched. Added 2026-12-27.*
+
+- **Evidence.** Hasegawa (1980, no. 980) has it first seen in Corona Borealis. Hevelius, who had the observer's drawing, puts it in Coma Berenices, about 10 degrees from Arcturus, in his text (pp. 456, 886) and on his chart (p. 457).
+- **Could be wrong.** The two names may have been confused by Hasegawa or by a source between, which we have not seen. The p. 456 text prints "ab Austro" for "ab Arcturo".
+- **Register.** 1647 Sep 29.
+
 ## Dates corrected
 
 ### 8. Two of Matteo Villani's lights belong to later years than the catalogs give
