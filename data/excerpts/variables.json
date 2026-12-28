@@ -1,0 +1,3310 @@
+[
+  {
+    "image": "1596-fabricius-mira",
+    "box": [
+      [
+        0.69,
+        0.01,
+        0.295,
+        0.115
+      ],
+      [
+        0.01,
+        0.135,
+        0.76,
+        0.115
+      ],
+      [
+        0.01,
+        0.88,
+        0.29,
+        0.115
+      ],
+      [
+        0.63,
+        0.88,
+        0.32,
+        0.115
+      ]
+    ],
+    "who": "David Fabricius",
+    "work": "Letter to Johannes Kepler, 14 January 1605 (old calendar)",
+    "short": "Fabricius to Kepler, 1605",
+    "gap": 8,
+    "lang": "la",
+    "cite": "Kepler, Opera omnia 2, ed. Frisch 1859",
+    "how": "The observer himself copied out his observations for Kepler, more than eight years later.",
+    "print": "Printed in Kepler, Opera omnia 2, 598 (1859). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/joanniskeplerias02kepl/page/n613",
+    "text": "Cum 3/13. Aug. a. 96. mane ♃ observarem, ==vidi claram stellam versus merid., paulo majorem stellis 3 in capite Arietis eratque rubri coloris.== … ==Erat secundae magnitudinis.== Hae observationes sunt certae. ==Post Michaelis festum disparuit.==",
+    "en": "When I was observing Jupiter on the morning of 3/13 August of the year 96, ==I saw a bright star toward the south, a little larger than the 3 stars in the head of Aries, and it was of a red color.== … ==It was of the second magnitude.== These observations are certain. ==After the feast of Michael it disappeared.==",
+    "w": 1000,
+    "h": 202,
+    "at": "Resterhafe",
+    "year": 1596,
+    "when": "Aug 13",
+    "title": "Mira, the star of Fabricius in Cetus",
+    "rank": 1
+  },
+  {
+    "image": "1609-fabricius",
+    "box": [
+      [
+        0.575,
+        0.19,
+        0.41,
+        0.14
+      ],
+      [
+        0.695,
+        0.33,
+        0.29,
+        0.14
+      ],
+      [
+        0.015,
+        0.465,
+        0.97,
+        0.13
+      ],
+      [
+        0.015,
+        0.6,
+        0.375,
+        0.13
+      ]
+    ],
+    "who": "David Fabricius",
+    "work": "Letter to Johannes Kepler, 12 March 1609 (old calendar)",
+    "short": "Fabricius to Kepler, 1609",
+    "gap": 0,
+    "lang": "la",
+    "cite": "Kepler, Opera omnia 2, ed. Frisch 1859",
+    "how": "The observer wrote to Kepler about five weeks after he had found the star again.",
+    "print": "Printed in Kepler, Opera omnia 2, 603 (1859). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/joanniskeplerias02kepl/page/n618",
+    "text": "Cum 5. Feb. ☌ ♃ et ♂ futuram observarem, ==animadverti in Cete stellam insolitam,== quam statim observavi. Cum in globo quaererem distantias, ==vidi eas convenire ad locum stellae in globo annotatae, quam anno 96. in Aug. et Sept. observavi, quae ab eo tempore a me visa non erat. Res mira.==",
+    "en": "When on 5 February I was observing the coming conjunction of Jupiter and Mars, ==I noticed in Cetus an unusual star,== which I observed at once. When I looked for the distances on the globe, ==I saw that they agreed with the place of the star marked on the globe that I observed in August and September of the year 96, and that I had not seen since that time. A wonderful thing.==",
+    "w": 1000,
+    "h": 187,
+    "at": "Osteel",
+    "year": 1609,
+    "when": "Feb 15-Mar 4",
+    "title": "Mira seen again by Fabricius",
+    "rank": 1
+  },
+  {
+    "image": "1631-schickard",
+    "box": [
+      [
+        0.42,
+        0.1,
+        0.57,
+        0.3
+      ],
+      [
+        0.015,
+        0.37,
+        0.975,
+        0.32
+      ],
+      [
+        0.015,
+        0.69,
+        0.48,
+        0.29
+      ]
+    ],
+    "who": "Wilhelm Schickard",
+    "work": "Observations at Tübingen, 4 October 1631 (old calendar)",
+    "short": "Schickard, 1631",
+    "gap": 0,
+    "lang": "la",
+    "cite": "Schickard, in Historia coelestis 1666",
+    "how": "The observer noted it the same night; his notes were printed 35 years later.",
+    "print": "Printed in Historia coelestis, p. 954 (Augsburg 1666), in the copy of the Royal Library, Copenhagen.",
+    "url": "https://archive.org/details/den-kbd-pil-220022001400-001/page/n1113",
+    "note": "The date, \"4 Octob.\", stands at the foot of the column before.",
+    "text": "==Eadem nocte attendi quod illa, quæ circa ventrem Ceti nova putatur, æquari clare possit ipsi Mencar.==",
+    "en": "==The same night I noticed that the star near the belly of Cetus, which is thought to be new, can clearly equal Menkar itself== [the star Alpha Ceti].",
+    "w": 1000,
+    "h": 196,
+    "at": "Tübingen",
+    "year": 1631,
+    "when": "Oct 14",
+    "title": "Mira as bright as Menkar",
+    "rank": 1
+  },
+  {
+    "image": "1638-holwarda",
+    "box": [
+      [
+        0.15,
+        0.29,
+        0.56,
+        0.075
+      ],
+      [
+        0.785,
+        0.57,
+        0.085,
+        0.07
+      ],
+      [
+        0.01,
+        0.64,
+        0.29,
+        0.07
+      ],
+      [
+        0.22,
+        0.712,
+        0.65,
+        0.07
+      ],
+      [
+        0.01,
+        0.782,
+        0.1,
+        0.07
+      ]
+    ],
+    "who": "Johannes Phocylides Holwarda",
+    "work": "His book of 1640, p. 197, quoted by Johannes Hevelius, Historiola mirae stellae, p. 147",
+    "short": "Holwarda, in Hevelius 1662",
+    "gap": 2,
+    "lang": "la",
+    "cite": "Hevelius, Mercurius in Sole visus 1662",
+    "how": "The observer published the account in 1640. Hevelius, who had read the book, copied the passage in 1662.",
+    "print": "Printed in Hevelius, Mercurius in Sole visus, p. 147 (Danzig 1662), in the copy of the Jagiellonian Library. The words of Holwarda are in italics.",
+    "url": "https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR044351/page/n170",
+    "text": "Johannes Phocylides Holwardus, anno 1638, & quidem primus omnium (quantum hactenus compertum est) initio Mensis Decembris, ==occasione Eclipsis Lunaris detexit:== … Denique magnitudo erat tam nudis oculis, quàm per Telescopium, ==quæ Stellas tertii fulgoris excederet,== quales in ore, & gena Ceti, ut & nodus Piscium sunt, verùm ==sensibiliter quoque minor erat Stellis secundæ magnitudinis,== mandibulâ nimirùm, atque Lucidâ in Capite Arietis.",
+    "en": "Johannes Phocylides Holwarda, in the year 1638, and indeed as the first of all (as far as is known until now), at the beginning of the month of December, ==detected it on the occasion of a lunar eclipse:== … Finally, its size, to the naked eye as well as through the telescope, was one ==that exceeded the stars of the third brightness,== such as those in the mouth and cheek of Cetus and the knot of Pisces; but ==it was also noticeably smaller than the stars of the second magnitude,== namely the jaw and the bright star in the head of Aries.",
+    "w": 1000,
+    "h": 592,
+    "at": "Franeker",
+    "year": 1638,
+    "when": "Dec 20-21",
+    "title": "Mira at a lunar eclipse, seen by Holwarda",
+    "rank": 1
+  },
+  {
+    "image": "1660-hevelius",
+    "box": [
+      [
+        0.14,
+        0.29,
+        0.73,
+        0.14
+      ],
+      [
+        0.01,
+        0.43,
+        0.86,
+        0.14
+      ],
+      [
+        0.01,
+        0.57,
+        0.375,
+        0.14
+      ]
+    ],
+    "who": "Johannes Hevelius",
+    "work": "Historiola mirae stellae, p. 151",
+    "short": "Hevelius, 1662",
+    "gap": 1,
+    "lang": "la",
+    "cite": "Hevelius, Mercurius in Sole visus 1662",
+    "how": "The observer published his own observations less than two years later.",
+    "print": "Printed in Hevelius, Mercurius in Sole visus, p. 151 (Danzig 1662), in the copy of the Jagiellonian Library.",
+    "url": "https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR044351/page/n174",
+    "text": "Die 10 & 13 Octobr. æqualis Mandibulæ videbatur, sed claritate eam superabat, tum lumine visa est paullò albicantior. ==Die 18, 20 & 24 Octob. major utiq; Mandibulâ, imò Lucidâ Arietis existebat; minor tamen paullò illa in Cauda Ceti Australiori.==",
+    "en": "On 10 and 13 October it seemed equal to the Jaw [Alpha Ceti], but exceeded it in clearness, and its light also seemed a little whiter. ==On 18, 20 and 24 October it was certainly larger than the Jaw, and even than the bright star of Aries; yet a little smaller than the more southern star in the tail of Cetus== [Beta Ceti].",
+    "w": 1000,
+    "h": 296,
+    "at": "Danzig",
+    "year": 1660,
+    "when": "Oct-Nov",
+    "title": "Mira named by Hevelius, and its period",
+    "rank": 1
+  },
+  {
+    "image": "1660-boulliau",
+    "at": "Paris",
+    "box": [
+      [
+        0.665,
+        0.01,
+        0.325,
+        0.145
+      ],
+      [
+        0.01,
+        0.155,
+        0.915,
+        0.145
+      ]
+    ],
+    "who": "Ismael Boulliau",
+    "work": "Ad astronomos monita duo, as reported in the Philosophical Transactions 1, 382",
+    "short": "Boulliau, 1667",
+    "gap": 6,
+    "lang": "en",
+    "cite": "Boulliau, in Phil. Trans. 1667",
+    "how": "The review in the journal of the Royal Society reports what Boulliau concluded from the observations of the star since 1638.",
+    "print": "Printed in the Philosophical Transactions, volume 1, number 21, p. 382. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/philosophicaltra1166roya/page/n405",
+    "en": "",
+    "text": "He collects also from the Observations, ==That one Period from the greatest Phasis to the next, consists of about 333. dayes:== but that the interval of the time betwixt the times of its beginning to appear equal to the Stars of the Sixt Magnitude, and of its ending to do so, consists of about 120. dayes: And that its greatest Appearance lasts about 15. dayes: All which yet he would have understood with some latitude.",
+    "w": 1000,
+    "h": 288,
+    "year": 1660,
+    "when": "Oct-Nov",
+    "title": "Mira named by Hevelius, and its period",
+    "rank": 2
+  },
+  {
+    "image": "1662-hevelius",
+    "box": [
+      [
+        0.262,
+        0.62,
+        0.57,
+        0.17
+      ],
+      [
+        0.31,
+        0.79,
+        0.522,
+        0.16
+      ]
+    ],
+    "who": "Johannes Hevelius",
+    "work": "Machina coelestis 2, observations of 18 April 1662",
+    "short": "Hevelius, 1662",
+    "gap": 0,
+    "lang": "la",
+    "cite": "Hevelius, Machina coelestis 2 (1679)",
+    "how": "The observer noted the distance at the instrument; he published his logs in 1679.",
+    "print": "Printed in Hevelius, Machina coelestis 2, 413 (Danzig 1679). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/Machinacoelesti2Heve/page/n542",
+    "text": "April. 18, Die ♂ vesp. … ==Tertia in Caudâ Hydræ, & in Poplite Serpentarii: 46 20 45. Eadem distantia: 46 20 45.== Sext. M. O.",
+    "en": "April 18, Tuesday evening. … ==The third [star] in the tail of Hydra, and the one in the knee of the Serpent-bearer [Ophiuchus]: 46° 20′ 45″. The same distance: 46° 20′ 45″.== Sextant M. O.",
+    "note": "The abbreviation \"Sext. M. O.\" names the instrument.",
+    "w": 1000,
+    "h": 160,
+    "at": "Danzig",
+    "year": 1662,
+    "when": "Apr 18-19",
+    "title": "R Hydrae, measured by Hevelius",
+    "rank": 1
+  },
+  {
+    "year": 1667,
+    "when": "",
+    "title": "Algol, Montanari's changing star in Medusa's head",
+    "rank": 1,
+    "image": "1667-montanari",
+    "w": 1000,
+    "h": 188,
+    "box": [
+      [
+        0.246,
+        0.033,
+        0.741,
+        0.248
+      ],
+      [
+        0.019,
+        0.273,
+        0.969,
+        0.248
+      ],
+      [
+        0.019,
+        0.521,
+        0.969,
+        0.248
+      ],
+      [
+        0.025,
+        0.76,
+        0.142,
+        0.24
+      ]
+    ],
+    "who": "Geminiano Montanari",
+    "work": "Sopra la sparizione d'alcune stelle, p. 375",
+    "short": "Montanari, 1671",
+    "at": "Bologna",
+    "gap": 4,
+    "how": "The writer had watched the star, and printed this four years after the first fading.",
+    "print": "From the Prose of the Accademia dei Gelati, Bologna, 1671. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/prosedesignoriac00zani/page/n400",
+    "lang": "it",
+    "text": "grandezza. ==Impiccioli del 1667. sino al quarto Lume; del 1669. racquistò i primieri raggi sino al secondo honore; e l'anno 1670. di poco oltre passaua i confini del quarto.==",
+    "en": "magnitude. ==In 1667 it shrank to the fourth light [magnitude]; in 1669 it won back its first rays, up to the second honor; and in the year 1670 it passed a little beyond the bounds of the fourth.==",
+    "note": "The sentence begins on the page before: \"I had already watched it for many years as of the third\"."
+  },
+  {
+    "year": 1667,
+    "when": "",
+    "title": "Algol, Montanari's changing star in Medusa's head",
+    "rank": 2,
+    "image": "1667-montanari-medusa",
+    "w": 1000,
+    "h": 287,
+    "box": [
+      [
+        0.86,
+        0.337,
+        0.125,
+        0.163
+      ],
+      [
+        0.012,
+        0.5,
+        0.972,
+        0.163
+      ],
+      [
+        0.012,
+        0.658,
+        0.972,
+        0.163
+      ],
+      [
+        0.012,
+        0.821,
+        0.287,
+        0.163
+      ]
+    ],
+    "who": "Geminiano Montanari",
+    "work": "Sopra la sparizione d'alcune stelle, p. 374",
+    "short": "Montanari, 1671: the head of Medusa",
+    "at": "Bologna",
+    "gap": 4,
+    "how": "The writer had watched the star, and printed this four years after the first fading.",
+    "print": "From the Prose of the Accademia dei Gelati, Bologna, 1671. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/prosedesignoriac00zani/page/n399",
+    "lang": "it",
+    "text": "E se punto applicarete l'occhio allo spauentoso capo di Medusa, scorgerete (& hormai senza pericolo d'impietrirui, se non vi rendesse immobili la merauiglia) ==che la più luminosa stella, che in esso risplenda, da frequenti mutazioni sorpresa, non possiede, che a vicende i più chiari splendori.== Io l'osseruaua già molt'anni di terza",
+    "en": "And if you turn your eye at all to the frightful head of Medusa, you will notice (and by now without danger of being turned to stone, unless wonder should make you motionless) ==that the brightest star that shines in it, overtaken by frequent changes, has its clearest splendor only by turns.== I had already watched it for many years as of the third"
+  },
+  {
+    "image": "1670-montanari-1709",
+    "box": [
+      [
+        0.805,
+        0.26,
+        0.185,
+        0.22
+      ],
+      [
+        0.015,
+        0.51,
+        0.975,
+        0.22
+      ],
+      [
+        0.01,
+        0.76,
+        0.57,
+        0.225
+      ]
+    ],
+    "who": "Giacomo Filippo Maraldi",
+    "work": "Memoir to the Academy of Sciences in Paris, 1709, p. 36",
+    "short": "Maraldi, 1709",
+    "gap": 39,
+    "lang": "fr",
+    "cite": "Maraldi 1709",
+    "how": "Maraldi had been shown the handwritten notes of Montanari, and reports them here.",
+    "print": "Printed in the Mémoires de l’Académie royale des sciences for 1709, p. 36. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/histoiredelacad09laca/page/n177",
+    "text": "Mais l’observation que Montanari fit de cette Etoile ne s’accorde pas avec la periode de quatre ans. ==Cet Astronome l’observa au mois d’Avril de l’an 1670. lorsqu’elle étoit de la quatriéme grandeur.==",
+    "en": "But the observation that Montanari made of this star does not agree with the period of four years. ==That astronomer observed it in the month of April of the year 1670, when it was of the fourth magnitude.==",
+    "w": 1000,
+    "h": 180,
+    "at": "Bologna",
+    "year": 1670,
+    "when": "Apr",
+    "title": "R Hydrae, marked by Montanari on his star atlas",
+    "rank": 1
+  },
+  {
+    "image": "1670-montanari-1706",
+    "box": [
+      [
+        0.265,
+        0.665,
+        0.72,
+        0.165
+      ],
+      [
+        0.01,
+        0.835,
+        0.985,
+        0.165
+      ]
+    ],
+    "who": "Giacomo Filippo Maraldi",
+    "work": "Memoir to the Academy of Sciences in Paris, 1706, p. 115",
+    "short": "Maraldi, 1706",
+    "gap": 36,
+    "lang": "fr",
+    "cite": "Maraldi 1706",
+    "how": "Maraldi reports the handwritten notes of Montanari, which he had been shown in Rome. Here he gives the year as 1672.",
+    "print": "Printed in the Mémoires de l’Académie royale des sciences for 1706, p. 115. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/histoiredelacad06laca/page/n294",
+    "text": "Cette Etoile ne se trouve point dans les Cartes celestes de Bayer, ni dans les anciens Catalogues; mais parmi les remarques manuscrites que M. Montanari a faites sur ces Cartes, & qui nous ont été communiquées à Rome par M. Bianchini, ==on trouve qu’au mois d’Avril de l’année 1672 il marqua une Etoile de la quatriéme grandeur en== …",
+    "en": "This star is not found on the star charts of Bayer, nor in the old catalogs; but among the handwritten remarks that Mr. Montanari made on these charts, and that were shown to us in Rome by Mr. Bianchini, ==one finds that in the month of April of the year 1672 he marked a star of the fourth magnitude in== …",
+    "w": 1000,
+    "h": 268,
+    "at": "Bologna",
+    "year": 1670,
+    "when": "Apr",
+    "title": "R Hydrae, marked by Montanari on his star atlas",
+    "rank": 2
+  },
+  {
+    "image": "1686-kirch",
+    "box": [
+      [
+        0.835,
+        0.11,
+        0.15,
+        0.1
+      ],
+      [
+        0.015,
+        0.21,
+        0.97,
+        0.1
+      ],
+      [
+        0.015,
+        0.31,
+        0.585,
+        0.1
+      ],
+      [
+        0.64,
+        0.31,
+        0.345,
+        0.1
+      ],
+      [
+        0.015,
+        0.405,
+        0.85,
+        0.1
+      ]
+    ],
+    "who": "Gottfried Kirch",
+    "work": "De varia apparentia stellae in collo Cygni",
+    "short": "Kirch, 1710",
+    "gap": 24,
+    "lang": "la",
+    "cite": "Kirch 1710",
+    "how": "The observer describes his own discovery; the paper was printed in 1710.",
+    "print": "Printed in Miscellanea Berolinensia 1, 209 (Berlin 1710); the page number is misprinted as 109. Scan from the Berlin-Brandenburg Academy.",
+    "url": "https://digilib.bbaw.de/digitallibrary/digilib.html?fn=/silo10/Bibliothek.tiff/01-misc/1/tif/&pn=233",
+    "text": "quærebam eam 1. & 6to (11° & 16°) Julii 1686. noctibus serenis, non autem reperiebam, sed potius ==animadvertebam stellam illam 5tæ magnitudinis in collo Cygni, à Bayero græca litera χ. signatam, desiderari. Die vero 9. (19.) Octobris deprehendi eam nudis oculis distinctè omnino.==",
+    "en": "I looked for it [the new star of 1670 and 1671] on 1 and 6 (11 and 16) July 1686, on clear nights, but did not find it; rather, ==I noticed that the star of the 5th magnitude in the neck of Cygnus, marked by Bayer with the Greek letter χ, was missing. But on 9 (19) October I found it quite distinctly with the naked eye.==",
+    "w": 1000,
+    "h": 419,
+    "at": "Leipzig",
+    "year": 1686,
+    "when": "Oct 19",
+    "title": "Chi Cygni, found to vary by Kirch",
+    "rank": 1
+  },
+  {
+    "image": "1704-maraldi",
+    "box": [
+      [
+        0.435,
+        0.08,
+        0.555,
+        0.065
+      ],
+      [
+        0.01,
+        0.15,
+        0.985,
+        0.065
+      ],
+      [
+        0.535,
+        0.29,
+        0.455,
+        0.065
+      ],
+      [
+        0.01,
+        0.36,
+        0.46,
+        0.07
+      ]
+    ],
+    "who": "Giacomo Filippo Maraldi",
+    "work": "Memoir to the Academy of Sciences in Paris, 14 April 1706, p. 116",
+    "short": "Maraldi, 1706",
+    "gap": 2,
+    "lang": "fr",
+    "cite": "Maraldi 1706",
+    "how": "The observer reported his own observations two years later.",
+    "print": "Printed in the Mémoires de l’Académie royale des sciences for 1706, p. 116. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/histoiredelacad06laca/page/n295",
+    "text": "Près de deux ans se passerent avant que nous la puissions appercevoir; mais ==enfin nous la vîmes à l’Observatoire Royal au commencement de Mars de l’année 1704,== au même endroit du Ciel où elle avoit été marquée 34 ans auparavant par M. Montanari. ==Elle étoit égale aux Etoiles de la quatriéme grandeur,== & plus belle que l’antepenultiéme de la Constellation de l’Hydre.",
+    "en": "Nearly two years passed before we could perceive it; but ==at last we saw it at the Royal Observatory at the beginning of March of the year 1704,== in the same place in the sky where it had been marked 34 years before by Mr. Montanari. ==It was equal to the stars of the fourth magnitude,== and finer than the last star but two of the constellation of Hydra.",
+    "w": 1000,
+    "h": 626,
+    "at": "Paris",
+    "year": 1704,
+    "when": "Mar-May",
+    "title": "R Hydrae, recognized as a variable by Maraldi",
+    "rank": 1
+  },
+  {
+    "image": "1779-herschel",
+    "box": [
+      [
+        0.26,
+        0.02,
+        0.725,
+        0.07
+      ],
+      [
+        0.01,
+        0.1,
+        0.84,
+        0.07
+      ],
+      [
+        0.07,
+        0.6,
+        0.915,
+        0.07
+      ],
+      [
+        0.02,
+        0.68,
+        0.58,
+        0.07
+      ]
+    ],
+    "who": "William Herschel",
+    "work": "Astronomical observations on the periodical star in Collo Ceti",
+    "short": "Herschel, 1780",
+    "gap": 0,
+    "lang": "en",
+    "en": "",
+    "cite": "Herschel 1780",
+    "how": "The observer copied these lines from his journal for the Royal Society; they were read on 11 May 1780.",
+    "print": "Printed in the Philosophical Transactions 70, 342 (1780). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/per_abstracts-of-the-papers-printed-in-the-philoso_1780_70_0/page/n48",
+    "note": "The first line belongs to the night of 30 October 1779; \"o ceti\" is Mira, and \"α arietis\" is the brightest star of Aries.",
+    "text": "— o’clock, ==o ceti being now in the meridian, is almost of a middle size between aldebaran and α arietis.== … Nov. 2, 1779, The lustre of the periodical star is still increased. … ==Nov. 20, 1779, The periodical star seemed to be as bright as before, but no brighter.== Nov. 30, 1779, o ceti is considerably decreased.",
+    "w": 1000,
+    "h": 683,
+    "at": "Bath",
+    "year": 1779,
+    "when": "Oct-Nov",
+    "title": "Mira at its brightest recorded maximum",
+    "rank": 1
+  },
+  {
+    "year": 1782,
+    "when": "Nov 12",
+    "title": "Algol's fading, timed by Goodricke",
+    "rank": 1,
+    "image": "1782-goodricke",
+    "w": 1000,
+    "h": 574,
+    "box": [
+      [
+        0.045,
+        0.01,
+        0.949,
+        0.079
+      ],
+      [
+        0.006,
+        0.092,
+        0.989,
+        0.079
+      ],
+      [
+        0.006,
+        0.173,
+        0.989,
+        0.079
+      ],
+      [
+        0.006,
+        0.26,
+        0.892,
+        0.079
+      ]
+    ],
+    "who": "John Goodricke",
+    "work": "Letter to Anthony Shepherd, York, 12 May 1783, p. 475",
+    "short": "Goodricke, 1783",
+    "at": "York",
+    "gap": 0,
+    "how": "The observer's own account, from a journal, six months after the first night.",
+    "print": "Printed in the Philosophical Transactions of the Royal Society, volume 73 (1783). Scan from JSTOR on the Internet Archive.",
+    "url": "https://archive.org/details/jstor-106502/page/n2",
+    "lang": "en",
+    "text": "==The first time I saw it vary was on the 12th of November 1782, between eight and nine o'clock at night, when it appeared of about the fourth magnitude; but the next day it was of the second magnitude, which is its usual appearance.== On the 28th of December following, I perceived it to vary again thus; at 5½ h. in the evening, it was about the fourth magnitude, as on the 12th of November last; but at 8½ h. I was much surprized to find it so quickly increased as to appear of the second magnitude. My friend Mr. Edward Pigott, whom I informed of this singular phænomenon as soon as I saw it, also observed it; and I had the pleasure to find that his observations coincided with mine. The subsequent observations"
+  },
+  {
+    "year": 1782,
+    "when": "Feb",
+    "title": "R Leonis, Koch's variable in the Lion",
+    "rank": 1,
+    "image": "1782-pigott-koch",
+    "w": 1000,
+    "h": 403,
+    "box": [
+      [
+        0.054,
+        0.418,
+        0.931,
+        0.113
+      ],
+      [
+        0.017,
+        0.532,
+        0.674,
+        0.113
+      ]
+    ],
+    "who": "Edward Pigott",
+    "work": "Observations and Remarks on Those Stars, p. 194",
+    "short": "Pigott on Koch, 1786",
+    "at": "Osnabrück",
+    "gap": 4,
+    "how": "Pigott reports Koch's observations from a letter, and had looked for the star too.",
+    "print": "Printed in the Philosophical Transactions of the Royal Society, volume 76 (1786). Scan from JSTOR on the Internet Archive.",
+    "url": "https://archive.org/details/jstor-106621/page/n6",
+    "lang": "en",
+    "text": "Mayer's N° 420, lately discovered to be variable by M. Koch. A few years before 1782, M. Koch saw the N° 420 undoubtedly less than the N° 419 of Mayer's Catalogue. ==In February 1782, he found them both exactly of the same brightness, therefore of the 7th magnitude.== From an extract of a letter I have lately seen, the variable was of the 9th magnitude in April, 1783, and of the 10th in April, 1784."
+  },
+  {
+    "year": 1782,
+    "when": "Feb",
+    "title": "R Leonis, Koch's variable in the Lion",
+    "rank": 2,
+    "image": "1790-koch",
+    "w": 1000,
+    "h": 264,
+    "box": [
+      [
+        0.104,
+        0.014,
+        0.875,
+        0.162
+      ],
+      [
+        0.021,
+        0.176,
+        0.957,
+        0.162
+      ],
+      [
+        0.021,
+        0.338,
+        0.439,
+        0.162
+      ]
+    ],
+    "who": "Julius August Koch",
+    "work": "Letter from Osnabrück, May 1790, p. 191",
+    "short": "Koch, 1790",
+    "at": "Osnabrück",
+    "gap": 8,
+    "how": "The discoverer writes about the star again, eight years later.",
+    "print": "Printed in the Astronomisches Jahrbuch for the year 1793, Berlin, 1790. Scan by Google on the Internet Archive.",
+    "url": "https://archive.org/details/berlinerastrono02insgoog/page/n199",
+    "lang": "de",
+    "text": "==Der veränderliche Stern im Löwen (Jahrb. f. 1788. S. 182.) war den 12ten März von der 8ten Größe, gegenwärtig aber ist derselbe nur noch 9ter Größe.== Der zunächst dabey stehende 419te Stern des Mayerschen Zodiacal-Sternverzeichnisses (No. 19 ♌ nach Flamsteed) ist von der 6ten Größe, und ich habe ihn allemal so beobachtet, ob ihn gleich Flamsteed in die 7te und Mayer",
+    "en": "==The variable star in the Lion (Jahrbuch for 1788, p. 182) was of the 8th magnitude on 12 March, but at present it is only of the 9th magnitude.== The star that stands closest to it, the 419th of Mayer's catalog of zodiacal stars (number 19 of the Lion in Flamsteed), is of the 6th magnitude, and I have always observed it so, although Flamsteed puts it in the 7th and Mayer"
+  },
+  {
+    "year": 1784,
+    "when": "Sep 10",
+    "title": "Beta Lyrae, Goodricke's variable star",
+    "rank": 1,
+    "image": "1784-goodricke-lyr",
+    "w": 1000,
+    "h": 418,
+    "box": [
+      [
+        0.055,
+        0.007,
+        0.934,
+        0.106
+      ],
+      [
+        0.014,
+        0.119,
+        0.972,
+        0.106
+      ],
+      [
+        0.008,
+        0.228,
+        0.972,
+        0.106
+      ],
+      [
+        0.006,
+        0.338,
+        0.975,
+        0.106
+      ]
+    ],
+    "who": "John Goodricke",
+    "work": "Letter to Sir H. C. Englefield, York, 10 January 1785, p. 153",
+    "short": "Goodricke, 1785",
+    "at": "York",
+    "gap": 0,
+    "how": "The observer's own account, four months later.",
+    "print": "Printed in the Philosophical Transactions of the Royal Society, volume 75 (1785). Scan from JSTOR on the Internet Archive.",
+    "url": "https://archive.org/details/jstor-106752/page/n1",
+    "lang": "en",
+    "text": "==On the 10th of September, 1784, whilst my attention was directed towards that part of the heavens where β Lyræ was situated, I was surprised to find this star much less bright than usual, whereupon I suspected that it might be a variable star:== my suspicions were afterwards confirmed by a series of observations, which have been regularly continued since that time, and which will presently follow in their proper place. At first I thought the light of this star subject to a periodical variation of nearly six days and nine hours, though the degree of its di[minution]"
+  },
+  {
+    "year": 1784,
+    "when": "Oct 19",
+    "title": "Delta Cephei, the model of the Cepheids",
+    "rank": 1,
+    "image": "1784-goodricke-cep",
+    "w": 1000,
+    "h": 874,
+    "box": [
+      [
+        0.057,
+        0.003,
+        0.93,
+        0.052
+      ],
+      [
+        0.023,
+        0.474,
+        0.956,
+        0.052
+      ],
+      [
+        0.017,
+        0.526,
+        0.962,
+        0.052
+      ],
+      [
+        0.017,
+        0.58,
+        0.304,
+        0.052
+      ]
+    ],
+    "who": "John Goodricke",
+    "work": "Letter to Nevil Maskelyne, York, 28 June 1785, p. 49",
+    "short": "Goodricke, 1785",
+    "at": "York",
+    "gap": 1,
+    "how": "The observer's own account, eight months after the first observation.",
+    "print": "Printed in the Philosophical Transactions of the Royal Society, volume 76 (1786). Scan from JSTOR on the Internet Archive.",
+    "url": "https://archive.org/details/jstor-106614/page/n2",
+    "lang": "en",
+    "text": "==My first observation was Oct. 19, 1784;== and as I wished to establish the several points of the variation with as great accuracy as the nature of the subject will admit of, I have delayed sending this account till now; but as observations made through so long an interval of time must be very numerous, and would only swell this paper to an unnecessary length, I have in the following series formed a selection, chiefly of those that were made under the most favourable circumstances; and I must add, that none of those that are omitted contradict the results. ==From this series I have settled, that the star has a periodical variation of 5 d. 8 h. 37′½, during which time it undergoes the following changes:== 1. It is at its greatest brightness about one day and thirteen hours. 2. Its diminution is performed in about one day and eighteen hours. 3. It is at its greatest obscuration about one day and twelve hours. 4. It increases in about thirteen hours."
+  },
+  {
+    "year": 1784,
+    "when": "Sep 10",
+    "title": "Eta Aquilae, Pigott's variable star",
+    "rank": 1,
+    "image": "1784-pigott",
+    "w": 1000,
+    "h": 523,
+    "box": [
+      [
+        0.164,
+        0.546,
+        0.828,
+        0.086
+      ],
+      [
+        0.006,
+        0.635,
+        0.986,
+        0.086
+      ],
+      [
+        0.006,
+        0.727,
+        0.986,
+        0.086
+      ],
+      [
+        0.006,
+        0.816,
+        0.986,
+        0.086
+      ],
+      [
+        0.006,
+        0.905,
+        0.232,
+        0.086
+      ]
+    ],
+    "who": "Edward Pigott",
+    "work": "Letter to Sir H. C. Englefield, read 23 December 1784, p. 127",
+    "short": "Pigott, 1784",
+    "at": "York",
+    "gap": 0,
+    "how": "The observer's own account, three months later.",
+    "print": "Printed in the Philosophical Transactions of the Royal Society, volume 75 (1785). Scan from JSTOR on the Internet Archive.",
+    "url": "https://archive.org/details/jstor-106750/page/n1",
+    "lang": "en",
+    "text": "For some years past I have been employed in verifying all the stars suspected to be variable, in order that hereafter we may know with certainty what to depend upon. This undertaking, which is nearly completed, has already proved of use in detecting many mistakes, and producing some discoveries; among which, the following is one of the most important. ==September 10, 1784, I first perceived a change in the brightness of the star η Antinoi, and by a series of observations made ever since, I find it subject to a variation very similar to that of Algol, though not exactly the same in any one particular.=="
+  },
+  {
+    "year": 1795,
+    "when": "May 18",
+    "title": "Alpha Herculis, William Herschel's periodic star",
+    "rank": 1,
+    "image": "1795-herschel",
+    "w": 1000,
+    "h": 383,
+    "box": [
+      [
+        0.051,
+        0.004,
+        0.935,
+        0.125
+      ],
+      [
+        0.014,
+        0.129,
+        0.972,
+        0.125
+      ],
+      [
+        0.014,
+        0.254,
+        0.972,
+        0.125
+      ],
+      [
+        0.014,
+        0.379,
+        0.972,
+        0.125
+      ],
+      [
+        0.014,
+        0.504,
+        0.972,
+        0.125
+      ],
+      [
+        0.014,
+        0.629,
+        0.972,
+        0.125
+      ]
+    ],
+    "who": "William Herschel",
+    "work": "On the Periodical Star α Herculis, p. 454",
+    "short": "Herschel, 1796",
+    "at": "Slough",
+    "gap": 1,
+    "how": "The observer's own summary, read to the Royal Society on 9 June 1796.",
+    "print": "Printed in the Philosophical Transactions of the Royal Society, volume 86 (1796). Scan from JSTOR on the Internet Archive.",
+    "url": "https://archive.org/details/jstor-107014/page/n3",
+    "lang": "en",
+    "text": "==In confirmation of this computation, the table shews that our periodical star was very faint in August, 1795; bright about the middle of September; faint towards the end of October; bright the latter part of November; faint in December; bright in January, 1796; not observed in February; bright in March; faint in April; and lastly, bright again in May.== This is just what should have happened according to the above determination, which, as we have seen, gives a period of eight"
+  },
+  {
+    "year": 1795,
+    "when": "May 28",
+    "title": "R Coronae Borealis, the star that vanishes",
+    "rank": 1,
+    "image": "1795-pigott-crb",
+    "w": 1000,
+    "h": 585,
+    "box": [
+      [
+        0.014,
+        0.745,
+        0.972,
+        0.083
+      ],
+      [
+        0.007,
+        0.825,
+        0.979,
+        0.083
+      ],
+      [
+        0,
+        0.905,
+        0.986,
+        0.083
+      ]
+    ],
+    "who": "Edward Pigott",
+    "work": "On the Periodical Changes of Brightness of Two Fixed Stars, p. 137",
+    "short": "Pigott, 1796",
+    "at": "Bath",
+    "gap": 1,
+    "how": "The observer's own account, written at Bath in August 1796.",
+    "print": "Printed in the Philosophical Transactions of the Royal Society, volume 87 (1797). Scan from JSTOR on the Internet Archive.",
+    "url": "https://archive.org/details/jstor-106921/page/n5",
+    "lang": "en",
+    "text": "The other Variable that I have discovered is, as already mentioned, in the Northern Crown. Its right ascension and declination have just been given, as likewise the plan of the stars near it. This star, although not in Flamstead's catalogue, is marked on Bayer's maps of the 6th magnitude. Several years ago, in 1783, 1784, and 1785, I suspected it to be changeable, which induced me to make the memorandums here copied in the Journal, since which time I have often seen it, but not perceiving any alteration, the dates were neglected ==until the spring of 1795; I then had the satisfaction of finding my suspicions confirmed, it being invisible; but on the 20th of June, it appeared of the 9.10th magnitude, and went through=="
+  },
+  {
+    "year": 1795,
+    "when": "May 28",
+    "title": "R Coronae Borealis, the star that vanishes",
+    "rank": 2,
+    "image": "1795-pigott-crb-journal",
+    "w": 1000,
+    "h": 922,
+    "box": [
+      [
+        0.01,
+        0.381,
+        0.611,
+        0.028
+      ],
+      [
+        0.01,
+        0.408,
+        0.963,
+        0.028
+      ],
+      [
+        0.073,
+        0.942,
+        0.916,
+        0.028
+      ],
+      [
+        0.073,
+        0.969,
+        0.901,
+        0.028
+      ]
+    ],
+    "who": "Edward Pigott",
+    "work": "Journal of observations at Bath, p. 140",
+    "short": "Pigott's journal, 1783-1795",
+    "at": "Bath",
+    "gap": 0,
+    "how": "Extracts from the observer's journal.",
+    "print": "Printed in the Philosophical Transactions of the Royal Society, volume 87 (1797). Scan from JSTOR on the Internet Archive.",
+    "url": "https://archive.org/details/jstor-106921/page/n8",
+    "lang": "en",
+    "text": "Extracts from my Journal, of the Observations on the Variable in the Northern Crown; made at Bath. … ==1795. May 28: not visible with an opera-glass. June 20: 9.10: evidently less than o; rather less than P; rather brighter than x.== … ==[Sept.] 20, 22: not visible with an excellent night-glass; therefore less than the 11th magnitude; a remarkably rapid disappearance; air clear.==",
+    "note": "The letters are names of neighboring stars on the plan that Pigott printed, and \"9.10\" means between the ninth and tenth magnitude."
+  },
+  {
+    "year": 1795,
+    "when": "Sep 25",
+    "title": "R Scuti, Pigott's variable in Sobieski's Shield",
+    "rank": 1,
+    "image": "1795-pigott-sct",
+    "w": 1000,
+    "h": 472,
+    "box": [
+      [
+        0.011,
+        0.319,
+        0.935,
+        0.052
+      ],
+      [
+        0.011,
+        0.368,
+        0.583,
+        0.052
+      ]
+    ],
+    "who": "Edward Pigott",
+    "work": "Journal of observations at Bath, p. 135",
+    "short": "Pigott's journal, 1795-96",
+    "at": "Bath",
+    "gap": 0,
+    "how": "Extracts from the observer's journal.",
+    "print": "Printed in the Philosophical Transactions of the Royal Society, volume 87 (1797). Scan from JSTOR on the Internet Archive.",
+    "url": "https://archive.org/details/jstor-106921/page/n3",
+    "lang": "en",
+    "text": "Extract from my Journal of the Observations on the Variable in Sobieski's Shield; made at Bath. ==1795. Sept. 25: 5: brighter than k, and less than l; it has lately been increasing. Oct. between 1 & 8: 5: ditto, ditto.== [Oct.] 26: 5: rather less than k; much brighter than P. 30: 6: much less than k, and rather brighter than P. Novemb. 6 & 7: 6: much less than k, and rather brighter than P. …",
+    "note": "The numbers after the dates are magnitudes, and the letters are names of neighboring stars on the plan that Pigott printed."
+  },
+  {
+    "year": 1811,
+    "when": "Oct",
+    "title": "R Aquarii, Harding's variable star",
+    "rank": 1,
+    "image": "1811-harding",
+    "w": 1000,
+    "h": 451,
+    "box": [
+      [
+        0.034,
+        0.336,
+        0.939,
+        0.104
+      ],
+      [
+        0.034,
+        0.448,
+        0.939,
+        0.104
+      ],
+      [
+        0.034,
+        0.556,
+        0.939,
+        0.104
+      ],
+      [
+        0.034,
+        0.664,
+        0.428,
+        0.104
+      ]
+    ],
+    "who": "Karl Ludwig Harding",
+    "work": "Letter from Göttingen, 3 March 1816, p. 450",
+    "short": "Harding, 1816",
+    "at": "Göttingen",
+    "gap": 5,
+    "how": "The discoverer writes after watching the star for more than four years.",
+    "print": "Printed in the Zeitschrift für Astronomie und verwandte Wissenschaften 1, Tübingen, 1816. Scan by Google on the Internet Archive.",
+    "url": "https://archive.org/details/bub_gb_dnUwAAAAYAAJ/page/n453",
+    "lang": "de",
+    "text": "Göttingen den 3. März 1816. Das kleine Verzeichniss veränderlicher Sterne (Jahrbuch 1818 S. 96.) kann ich noch mit einem ähnlichen ==vermehren, welchen ich seit dem Octbr. 1811 beobachte. In seinem stärksten Lichte hat er 6-7 Grösse, und nimmt dann nach einigen Monaten bis zum gänzlichen Verschwinden ab.== Die Periode seines Lichtwechsels lässt sich aber aus allen meinen bisherigen Beobachtungen eben so wenig schon angeben, als die",
+    "en": "Göttingen, 3 March 1816. The little list of variable stars (Jahrbuch for 1818, p. 96) I can ==enlarge by one more of the same kind, which I have observed since October 1811. In its strongest light it is of the 6th to 7th magnitude, and then after some months it fades until it vanishes completely.== But the period of its change of light can no more be given yet from all my observations so far than that"
+  },
+  {
+    "year": 1821,
+    "when": "",
+    "title": "Epsilon Aurigae, noticed faint by Fritsch",
+    "rank": 1,
+    "image": "1821-fritsch",
+    "w": 1000,
+    "h": 778,
+    "box": [
+      [
+        0.086,
+        0.771,
+        0.892,
+        0.045
+      ],
+      [
+        0.016,
+        0.816,
+        0.962,
+        0.045
+      ],
+      [
+        0.016,
+        0.859,
+        0.781,
+        0.045
+      ]
+    ],
+    "who": "Johann Heinrich Fritsch",
+    "work": "Letter to Johann Bode, 20 February 1821, p. 252",
+    "short": "Fritsch, 1821",
+    "at": "Quedlinburg",
+    "gap": 0,
+    "how": "A letter from the observer, printed in the same year.",
+    "print": "Printed in the Astronomisches Jahrbuch for the year 1824, Berlin, 1821. Scan by Google on the Internet Archive.",
+    "url": "https://archive.org/details/bub_gb_OPQNAAAAQAAJ/page/n261",
+    "lang": "de",
+    "text": "Herr Dr. und Oberprediger Fritsch zu Quedlinburg meldete mir unterm 20. Febr. 1821. … ==Den Stern ε in der Ziege des Fuhrmanns sahe ich oft gegen ζ und η so schwach, dass er kaum zu erkennen war. Hat man dies schon beobachtet?== Eben so war am 17. Ab. γ gr. Bär weit lichtschwächer als β und α, fast so matt als δ.",
+    "en": "Dr. Fritsch, chief preacher at Quedlinburg, reported to me on 20 February 1821: … ==The star ε in the Goat of the Charioteer [Auriga] I often saw so faint compared with ζ and η that it could hardly be made out. Has anyone observed this before?== In the same way, on the evening of the 17th, γ of the Great Bear was far fainter than β and α, almost as dull as δ.",
+    "note": "The lines between are about the comet that Fritsch was following."
+  },
+  {
+    "year": 1826,
+    "when": "",
+    "title": "R Serpentis, Harding's variable in the Serpent",
+    "rank": 1,
+    "image": "1826-argelander",
+    "w": 1000,
+    "h": 651,
+    "box": [
+      [
+        0.01,
+        0.912,
+        0.975,
+        0.045
+      ]
+    ],
+    "who": "Friedrich Argelander",
+    "work": "Table of variable stars, in Alexander von Humboldt's Cosmos, vol. 3, p. 232",
+    "short": "Argelander, 1850",
+    "at": "Europe",
+    "gap": 24,
+    "how": "A list made by the leading observer of variable stars 24 years after the discovery; it stands in for Harding's own report, which we could not find.",
+    "print": "English translation by Elise C. Otté, London 1851. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/cosmosasketchap06ottgoog/page/n237",
+    "lang": "en",
+    "text": "Table of the Variable Stars by F. Argelander. No. | Name of the Star | Length of Period | Brightness in the Maximum, Minimum | Name of Discoverer and date of Discovery. […] 12 Virginis R […] Harding 1809. 13 Aquarii R […] Ditto 1810. ==14 Serpentis R, 359 [days], 6·7, 0, Ditto 1826.==",
+    "en": "",
+    "note": "\"Ditto\" stands for Harding. The 0 for the minimum means that the star was then fainter than the tenth magnitude."
+  },
+  {
+    "year": 1839,
+    "when": "Nov 26",
+    "title": "Betelgeuse's changing light, seen by John Herschel",
+    "rank": 1,
+    "image": "1839-herschel",
+    "w": 1000,
+    "h": 288,
+    "box": [
+      [
+        0.019,
+        0.14,
+        0.963,
+        0.135
+      ],
+      [
+        0.019,
+        0.27,
+        0.963,
+        0.135
+      ],
+      [
+        0.019,
+        0.399,
+        0.599,
+        0.135
+      ]
+    ],
+    "who": "John Herschel",
+    "work": "Memoirs of the Royal Astronomical Society 11, p. 270",
+    "short": "Herschel, 1840",
+    "at": "Slough",
+    "gap": 0,
+    "how": "The observer's own account, read six weeks later.",
+    "print": "Printed in 1840. Scan from the Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1840MmRAS..11..269H",
+    "lang": "en",
+    "text": "On the very clear and brilliant night of the 26th November last, being ==engaged in a process of this kind, I was surprised, and I may almost say startled, by the extraordinary splendour of α Orionis, which far exceeded my idea at the moment of what was its natural state.== Proceeding to compare it with other stars of the first magnitude (Sirius being, of course, out of the question), their arrangement for the night was found to be as follows:— Capella || α Orionis | Rigel || Procyon ||| Aldebaran | Pollux.",
+    "note": "Each stroke between two names is one step of brightness."
+  },
+  {
+    "year": 1839,
+    "when": "Nov 26",
+    "title": "Betelgeuse's changing light, seen by John Herschel",
+    "rank": 2,
+    "image": "1839-herschel-january",
+    "w": 1000,
+    "h": 232,
+    "box": [
+      [
+        0.055,
+        0.014,
+        0.929,
+        0.168
+      ],
+      [
+        0.013,
+        0.175,
+        0.971,
+        0.168
+      ],
+      [
+        0.013,
+        0.336,
+        0.117,
+        0.168
+      ]
+    ],
+    "who": "John Herschel",
+    "work": "Memoirs of the Royal Astronomical Society 11, p. 272",
+    "short": "Herschel, January 1839",
+    "at": "Slough",
+    "gap": 0,
+    "how": "Lines from the observer's lists, copied out for the paper of 1840.",
+    "print": "Printed in 1840. Scan from the Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1840MmRAS..11..269H",
+    "lang": "en",
+    "text": "==Jan. 16, 1839.—Aldebaran is greater than Orion, both about their maximum of altitude. Superb sky. Difference a full large grade; there can be no doubt.== Jan. 17, 1839.—Procyon, Aldebaran, Orion, Pollux, Regulus. Jan. 22, 1839.—Rigel, Procyon, Aldebaran, Orion, Pollux, Regulus. Nov. 26, 1839.—Orion, Rigel, Procyon, Aldebaran, Pollux.",
+    "note": "\"Orion\" is short for Alpha Orionis, that is, Betelgeuse. The stars stand in order of brightness."
+  },
+  {
+    "image": "1839-argelander",
+    "box": [
+      [
+        0.27,
+        0.565,
+        0.405,
+        0.06
+      ],
+      [
+        0.27,
+        0.627,
+        0.37,
+        0.06
+      ],
+      [
+        0.27,
+        0.75,
+        0.65,
+        0.125
+      ]
+    ],
+    "who": "Friedrich Argelander",
+    "work": "Observations of variable stars, p. 409",
+    "short": "Argelander, 1839",
+    "gap": 0,
+    "lang": "de",
+    "cite": "Argelander 1869",
+    "how": "The observer noted the brightness each night; he published the notes 30 years later.",
+    "print": "Printed in Astronomische Beobachtungen auf der Sternwarte zu Bonn 7, 409 (1869). Scan from the Internet Archive.",
+    "url": "https://archive.org/details/astronomischebe01bonngoog/page/n419",
+    "note": "The letter o is Mira, α is Alpha Ceti, c is Beta Aurigae, d is Beta Tauri and β is Beta Ceti. A number is the difference in small steps, and the brighter star comes first.",
+    "text": "Oct. 5: ==o+>α, o 0.5 c, (d α) o.== 8: ==c 0.5 o: c viel höher.== 9: c 2 o. 12: ==o 4 α, c 2 o, o 1 (β α), o 4 γ Pegasi, o 2 ε Pegasi, o 1 β Ursae maj.==",
+    "en": "October 5: ==Mira is brighter than Alpha Ceti, half a step brighter than Beta Aurigae, and equal to the mean of Beta Tauri and Alpha Ceti.== 8: ==Beta Aurigae is half a step brighter than Mira, but stands much higher.== 9: Beta Aurigae is 2 steps brighter than Mira. 12: ==Mira is 4 steps brighter than Alpha Ceti, 2 steps fainter than Beta Aurigae, 1 step brighter than the mean of Beta and Alpha Ceti, 4 steps brighter than Gamma Pegasi, 2 steps brighter than Epsilon Pegasi and 1 step brighter than Beta Ursae Majoris.==",
+    "w": 1000,
+    "h": 586,
+    "at": "Bonn",
+    "year": 1839,
+    "when": "Oct 6",
+    "title": "Mira at a bright maximum, followed by Argelander",
+    "rank": 1
+  },
+  {
+    "year": 1845,
+    "when": "Oct",
+    "title": "R Leporis, Hind's Crimson Star",
+    "rank": 1,
+    "image": "1845-hind",
+    "w": 1000,
+    "h": 280,
+    "box": [
+      [
+        0.09,
+        0.03,
+        0.9,
+        0.14
+      ],
+      [
+        0.015,
+        0.195,
+        0.97,
+        0.14
+      ],
+      [
+        0.015,
+        0.36,
+        0.17,
+        0.14
+      ],
+      [
+        0.015,
+        0.685,
+        0.97,
+        0.14
+      ],
+      [
+        0.015,
+        0.845,
+        0.33,
+        0.14
+      ]
+    ],
+    "who": "John Russell Hind",
+    "work": "Letter of 28 March 1850, Astronomische Nachrichten 30, no. 713, col. 276",
+    "short": "Hind, 1850",
+    "at": "London",
+    "gap": 5,
+    "how": "The discoverer's own letter, written four and a half years after the discovery.",
+    "print": "Printed in 1850. Scan from the Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1850AN.....30..275H",
+    "lang": "en",
+    "text": "I may mention also ==a remarkable crimson star in Lepus of about the 7th. magn. the most curious coloured object I have seen.== The mean place for 1850 is AR. 4h52m46s76 δ = −12°2′9″3. ==I found this star in October 1845 and have kept a close watch upon it since.==",
+    "en": "",
+    "note": "The declination is a misprint for −15°2′, as Hind explained in 1852; a reader has struck it out by hand."
+  },
+  {
+    "year": 1845,
+    "when": "Oct",
+    "title": "R Leporis, Hind's Crimson Star",
+    "rank": 2,
+    "image": "1855-schmidt",
+    "w": 1000,
+    "h": 282,
+    "box": [
+      [
+        0.835,
+        0.32,
+        0.15,
+        0.16
+      ],
+      [
+        0.015,
+        0.485,
+        0.97,
+        0.16
+      ],
+      [
+        0.015,
+        0.65,
+        0.625,
+        0.16
+      ]
+    ],
+    "who": "Julius Schmidt",
+    "work": "On the variability of the Crimson Star, Astronomische Nachrichten 42, no. 991, col. 111",
+    "short": "Schmidt, 1855",
+    "at": "Olmütz",
+    "gap": 10,
+    "how": "The observer's own report, dated Olmütz, 5 October 1855.",
+    "print": "Printed in 1855. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/bub_gb_MGQ_AAAAcAAJ/page/n61",
+    "lang": "de",
+    "text": "Im October 1853 nahm ich die Beobachtung desselben an der Sternwarte in Olmütz wieder auf. Als Resultat meiner am 5 füss. Refractor angestellten Vergleichungen ==kann ich jetzt mittheilen, dass der Crimson Star mit Sicherheit zu den veränderlichen Sternen zu rechnen sei==, wenn gleich die Periode noch nicht ermittelt werden kann.",
+    "en": "In October 1853 I took up its observation again at the observatory in Olmütz. As the result of the comparisons that I made with the 5-foot refractor, ==I can now report that the Crimson Star is with certainty to be counted among the variable stars==, although the period cannot yet be determined."
+  },
+  {
+    "year": 1847,
+    "when": "Dec 5",
+    "title": "Epsilon Aurigae, the eclipse of 1847-48",
+    "rank": 1,
+    "image": "1847-argelander",
+    "w": 1000,
+    "h": 777,
+    "box": [
+      [
+        0.478,
+        0.363,
+        0.502,
+        0.064
+      ],
+      [
+        0.03,
+        0.424,
+        0.95,
+        0.064
+      ],
+      [
+        0.03,
+        0.484,
+        0.064,
+        0.064
+      ]
+    ],
+    "who": "Friedrich Argelander",
+    "work": "Letter to the Astronomische Nachrichten, Bonn, 21 December 1847, col. 369",
+    "short": "Argelander, 1847",
+    "at": "Aachen",
+    "gap": 0,
+    "how": "Argelander reports what Heis had seen 16 days before.",
+    "print": "Printed in the Astronomische Nachrichten 26, no. 624. Scan from the Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1848AN.....26..369A",
+    "lang": "de",
+    "text": "ε Aurigae hat eine viel längere Periode, die von 250 Tagen nicht sehr viel verschieden sein kann, und auch seine Veränderungen sind stärker. Dieser Stern ist mit η und ζ Aurigae und im Maximum mit γ Persei sehr gut zu vergleichen; er hat wahrscheinlich in den ersten Tagen dieses Monats sein Minimum gehabt, und wird etwa Mitte oder Ende März sein Maximum erreichen; ==in jenem ist er von Heis Dec. 5 um 3 bis 4 Stufen schwächer als ζ Aurigæ beobachtet worden,== während die größte bisher beobachtete Helligkeit ε 4 η gewesen ist, was ε 7 ζ geben würde, da η 3 Stufen heller ist als ζ, also eine Ausdehnung des Lichtwechsels von 10 Stufen oder eine Größe. … Der Stern scheint nur sehr kurze Zeit im Minimum zu verweilen, woher seine Veränderlichkeit auch wol bisher nicht aufgefunden ist; Dec. 18 war er schon wieder = ζ.",
+    "en": "ε Aurigae has a much longer period, which cannot be very different from 250 days, and its changes are stronger too. This star can be compared very well with η and ζ Aurigae and, at maximum, with γ Persei; it probably had its minimum in the first days of this month, and will reach its maximum about the middle or end of March; ==at the minimum it was observed by Heis on 5 December as 3 to 4 steps fainter than ζ Aurigae,== while the greatest brightness observed so far was 4 steps above η, which would make 7 steps above ζ, since η is 3 steps brighter than ζ: so the change of light extends over 10 steps, or one magnitude. … The star seems to stay at minimum for only a very short time, which is probably why its variability has not been found until now; on 18 December it was already equal to ζ again."
+  },
+  {
+    "year": 1848,
+    "when": "Sep 5",
+    "title": "Mu Cephei, Herschel's Garnet Star, found to vary",
+    "rank": 1,
+    "image": "1848-hind-cephei",
+    "w": 1000,
+    "h": 288,
+    "box": [
+      [
+        0.09,
+        0.02,
+        0.9,
+        0.15
+      ],
+      [
+        0.015,
+        0.18,
+        0.37,
+        0.15
+      ],
+      [
+        0.195,
+        0.51,
+        0.585,
+        0.15
+      ]
+    ],
+    "who": "John Russell Hind",
+    "work": "Letter of 5 September 1848, Astronomische Nachrichten 27, no. 648, col. 374",
+    "short": "Hind, 1848",
+    "at": "London",
+    "gap": 0,
+    "how": "The observer's own letter to the editor of the journal.",
+    "print": "Printed in 1848. Scan from the Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1848AN.....27..373H",
+    "lang": "en",
+    "text": "==The remarkable garnet-stars in Cepheus appears to be fluctuating in brilliancy.== Pazzi calls it—6, Taylor in 1834—5 — 5. 6, Argelander 1842 Sept. 11—3, Johnson in Sept. 1845 — 4 or. 4. 5 ==while I now make it 3 or at least 3. 4.== A very great proportion of telescopic variable stars, which I have noticed in prosecuting our search for planets, are strongly tinged with red.—",
+    "en": "",
+    "note": "\"Pazzi\" is Giuseppe Piazzi. A magnitude such as \"3. 4\" means between the third and the fourth."
+  },
+  {
+    "year": 1848,
+    "when": "Sep 5",
+    "title": "Mu Cephei, Herschel's Garnet Star, found to vary",
+    "rank": 2,
+    "image": "1848-herschel",
+    "w": 1000,
+    "h": 393,
+    "box": [
+      [
+        0.915,
+        0.37,
+        0.08,
+        0.12
+      ],
+      [
+        0.005,
+        0.5,
+        0.985,
+        0.12
+      ],
+      [
+        0.005,
+        0.63,
+        0.725,
+        0.12
+      ]
+    ],
+    "who": "William Herschel",
+    "work": "On the proper motion of the Sun and Solar System, Philosophical Transactions 73, p. 257",
+    "short": "Herschel, 1783",
+    "at": "Europe",
+    "gap": 0,
+    "how": "Herschel's own description, 65 years before Hind noticed the change.",
+    "print": "Printed in London in 1783. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/bim_eighteenth-century_philosophical-transactio_royal-society-great-bri_1783_73/page/n303",
+    "lang": "en",
+    "text": "A very considerable star, not marked by FLAMSTEAD, will be found near the head of Cepheus. Its right ascension in time, is about 2′ 19″ preceding FLAMSTEAD's 10th Cephei, and it is about 2° 20′ 3″ more south than the same star. ==It is of a very fine deep garnet colour, such as the periodical star ο Ceti was formerly, and a most beautiful object,== especially if we look for some time at a white star before we turn our telescope to it, such as α Cephei, which is near at hand.",
+    "en": "",
+    "note": "Omicron Ceti is Mira, the best known of the long-period variable stars."
+  },
+  {
+    "year": 1848,
+    "when": "Oct 11",
+    "title": "R Geminorum, Hind's variable star in the Twins",
+    "rank": 1,
+    "image": "1848-hind-geminorum",
+    "w": 1000,
+    "h": 767,
+    "box": [
+      [
+        0.04,
+        0.455,
+        0.955,
+        0.05
+      ]
+    ],
+    "who": "John Russell Hind",
+    "work": "On variable stars, Astronomische Nachrichten 35, no. 832, col. 268",
+    "short": "Hind, 1852",
+    "at": "London",
+    "gap": 4,
+    "how": "The discoverer's own list, printed four years after the discovery.",
+    "print": "Printed in 1852. Scan from the Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1852AN.....35..267H",
+    "lang": "en",
+    "text": "[I subjoin the approximate places for 1850] with the magnitudes between which the light varies and the date of discovery. No. | Mean R. A. 1850. | Mean N.P.D. 1850. | Magnitudes Max. and Minim. | Date of discovery. […] ==5 | 6h 58m 20s | 67° 4′1 | 7.8 — 11 ... | 1848 Octb. 11== […]",
+    "en": "",
+    "note": "The star is number 5, given only by its place in the sky; N.P.D. is the distance from the north pole. The numbers in the margin were added by hand later."
+  },
+  {
+    "year": 1853,
+    "when": "Sep 23",
+    "title": "R Cassiopeiae, Pogson's red variable",
+    "rank": 1,
+    "image": "1853-pogson",
+    "w": 1000,
+    "h": 132,
+    "box": [
+      [
+        0.008,
+        0.01,
+        0.22,
+        0.19
+      ],
+      [
+        0.712,
+        0.21,
+        0.28,
+        0.19
+      ],
+      [
+        0.008,
+        0.41,
+        0.667,
+        0.19
+      ],
+      [
+        0.055,
+        0.81,
+        0.635,
+        0.18
+      ]
+    ],
+    "who": "Norman Pogson",
+    "work": "Note on the discovery of R Cassiopeiae",
+    "short": "Pogson, 1853",
+    "at": "Oxford",
+    "gap": 0,
+    "how": "The discoverer's own note, printed in 1908.",
+    "print": "Printed in the Memoirs of the Royal Astronomical Society 58, 131 (1908). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1908MmRAS..58....1P",
+    "lang": "en",
+    "text": "==On September 23, 1853,== I was again induced to set for the place recorded in the catalogue, or more probably (but which has since escaped my memory) for the (9·7) observed in 1852, ==when I was surprised to find the missing object in its first given place and about the (8·5) magnitude,== thus proving that the conclusion arrived at by myself and Mr. Lucas was premature and false. ==\"Here, then, was a verification of the variability of the star in question,== and it was accordingly followed […]",
+    "en": ""
+  },
+  {
+    "year": 1853,
+    "when": "Sep 23",
+    "title": "R Cassiopeiae, Pogson's red variable",
+    "rank": 2,
+    "image": "1854-pogson",
+    "w": 925,
+    "h": 355,
+    "box": [
+      [
+        0.02,
+        0.355,
+        0.96,
+        0.086
+      ],
+      [
+        0.02,
+        0.446,
+        0.185,
+        0.086
+      ],
+      [
+        0.335,
+        0.717,
+        0.52,
+        0.088
+      ]
+    ],
+    "who": "Norman Pogson",
+    "work": "Catalogue of 53 variable stars, Monthly Notices of the Royal Astronomical Society 16, p. 187",
+    "short": "Pogson, 1856",
+    "at": "Oxford",
+    "gap": 3,
+    "how": "The discoverer's own account, three years after the discovery.",
+    "print": "Printed in 1856. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/monthlynoticesr45socigoog/page/n435",
+    "lang": "en",
+    "text": "\"53. R Cassiopeiæ. This star was first observed by Mr. Johnson with the transit instrument on 1850, Nov. 29, and recorded as of the 6·5 mag. In 1852 it was several times looked for, but not seen, and accordingly supposed variable, but not ==proved to be so till September 1853, when I found it sufficiently bright (8·5)== to bear observing with tolerable illumination. It rapidly diminished, falling through 3 entire magnitudes in about 40 days. In May 1854 it as rapidly increased, till about the end of June, when it was ==a fine flashing 7th mag., vividly red,== forming a striking contrast to the white stars of similar magnitude in its neighbourhood.",
+    "en": ""
+  },
+  {
+    "year": 1853,
+    "when": "Nov 24",
+    "title": "Rho Persei, a neighbor of Algol, found to vary",
+    "rank": 1,
+    "image": "1853-schmidt",
+    "w": 1000,
+    "h": 687,
+    "box": [
+      [
+        0.69,
+        0.135,
+        0.3,
+        0.07
+      ],
+      [
+        0.015,
+        0.207,
+        0.835,
+        0.07
+      ],
+      [
+        0.09,
+        0.855,
+        0.9,
+        0.07
+      ],
+      [
+        0.13,
+        0.925,
+        0.19,
+        0.07
+      ]
+    ],
+    "who": "Julius Schmidt",
+    "work": "On the variable star Algol in Perseus, Astronomische Nachrichten 39, no. 918, col. 84",
+    "short": "Schmidt, 1853",
+    "at": "Olmütz",
+    "gap": 0,
+    "how": "The observer's own report, dated Olmütz, 24 November 1853.",
+    "print": "Printed in 1854. Scan from the Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1854AN.....39...81.",
+    "lang": "de",
+    "text": "Aus diesen Angaben scheint mir deutlich hervorzugehen, dass in den letzten 8 Jahren Algol in seinem Minimo stets nahezu dieselbe Lichtintensität erreichte, ==dass aber ρ Persei mitunter in seiner Helligkeit Differenzen gezeigt hat,== die den Beobachtungsfehlern nicht wohl zugeschrieben werden dürfen. Die Vergleichungen zwischen Algol und ρ zeigen ein 10 mal grösseres Σ als die übrigen; und die äussersten Stufenwerthe schwanken zwischen +4,5 und −1,5. Diese Gränzen sind so ausserordentlich verschieden, dass sie, auch in Rücksicht auf ihr mehrmaliges Eintreten, ihren Grund keineswegs in den Beobachtungsfehlern allein haben können. Es bleibt also nur übrig anzunehmen, dass: 1) ==ρ Persei in noch unbekannter Periode selbst veränderlich sei,==",
+    "en": "From these figures it seems to me to follow clearly that in the last 8 years Algol always reached nearly the same intensity of light at its minimum, ==but that ρ Persei has at times shown differences in its brightness== that may not well be ascribed to errors of observation. The comparisons between Algol and ρ show a Σ [sum of the deviations] 10 times greater than the others; and the extreme values of the steps swing between +4.5 and −1.5. These limits are so extraordinarily different that, considering also that they occurred several times, they can by no means be due to errors of observation alone. It therefore only remains to assume that: 1) ==ρ Persei is itself variable in a period still unknown,==",
+    "note": "The steps are small units of brightness that an observer estimates by eye. Schmidt goes on to give two other explanations and finds them unlikely."
+  },
+  {
+    "year": 1855,
+    "when": "Dec",
+    "title": "R Lyrae, a small change seen by Baxendell",
+    "rank": 1,
+    "image": "1856-baxendell",
+    "w": 928,
+    "h": 419,
+    "box": [
+      [
+        0.085,
+        0.195,
+        0.9,
+        0.077
+      ],
+      [
+        0.02,
+        0.274,
+        0.96,
+        0.077
+      ],
+      [
+        0.02,
+        0.352,
+        0.96,
+        0.077
+      ],
+      [
+        0.02,
+        0.43,
+        0.78,
+        0.077
+      ]
+    ],
+    "who": "Joseph Baxendell",
+    "work": "On the variability of 13 Lyrae, Monthly Notices of the Royal Astronomical Society 16, p. 201",
+    "short": "Baxendell, 1856",
+    "at": "Manchester",
+    "gap": 0,
+    "how": "The discoverer's own note, dated 3 July 1856.",
+    "print": "Printed in 1856. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/monthlynoticesr45socigoog/page/n449",
+    "lang": "en",
+    "text": "On the Variability of 13 Lyræ. By Josh. Baxendell, Esq. (Communicated by Sir John Herschel.) \"==In December last I was led to suspect that 13 Lyræ was subject to a slight periodical change of brightness. A series of observations, which I have since made, has confirmed the suspicion, and given an approximate period of 48 days.== The range of variation is about 3-10ths of a magnitude, the highest maximum which I have yet observed being 4·28, and the lowest minimum 4·60. The last minimum occurred on the 14th of June. Like many of the other variables, 13 Lyræ belongs to the list of ruddy stars. \"Manchester, July 3d, 1856.\"",
+    "en": ""
+  },
+  {
+    "year": 1856,
+    "when": "May",
+    "title": "R Aquilae, a red variable found at Bonn",
+    "rank": 1,
+    "image": "1856-argelander",
+    "w": 1000,
+    "h": 555,
+    "box": [
+      [
+        0.72,
+        0.255,
+        0.255,
+        0.08
+      ],
+      [
+        0.015,
+        0.338,
+        0.965,
+        0.08
+      ],
+      [
+        0.015,
+        0.42,
+        0.7,
+        0.08
+      ]
+    ],
+    "who": "Friedrich Argelander",
+    "work": "Letter of 30 May 1856, Astronomische Nachrichten 43, no. 1029, col. 332",
+    "short": "Argelander, May 1856",
+    "at": "Bonn",
+    "gap": 0,
+    "how": "The announcement by the director of the observatory where the star was found.",
+    "print": "Printed in 1856. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/bub_gb_RWQ_AAAAcAAJ/page/n183",
+    "lang": "de",
+    "text": "Der zweite steht in 18h59m25s +8°1′ (Aequin. v. 1855). Er kommt in keinem der mir bekannten Cataloge vor, auch findet er sich weder auf den Berliner Charten von Inghirami und Capocci, noch auf der von Wolfers. ==Er ist aber von uns im Jahre 1854 dreimal beobachtet worden, Juli 18 als 7m, Aug. 30 als 6m und Sept. 11 als 6.7m.== Mitte des laufenden Maimonats war er auch vorhanden, aber nur etwa 10.11m. Man muss nun abwarten, ob er im Zu- oder Abnehmen ist. Bonn, 1856 Mai 30. Fr. Argelander.",
+    "en": "The second [new variable star] stands at 18h59m25s +8°1′ (equinox of 1855). It does not occur in any of the catalogs known to me, nor is it found on the Berlin charts of Inghirami and Capocci, or on that of Wolfers. ==But it was observed by us three times in the year 1854, on 18 July as 7m [of the seventh magnitude], on 30 August as 6m and on 11 September as 6.7m [between the sixth and the seventh].== In the middle of the current month of May it was also present, but only about 10.11m. One must now wait to see whether it is increasing or decreasing. Bonn, 30 May 1856. Fr. Argelander."
+  },
+  {
+    "year": 1856,
+    "when": "May",
+    "title": "R Aquilae, a red variable found at Bonn",
+    "rank": 2,
+    "image": "1856-argelander-max",
+    "w": 1000,
+    "h": 188,
+    "box": [
+      [
+        0.278,
+        0.265,
+        0.212,
+        0.12
+      ],
+      [
+        0.01,
+        0.385,
+        0.48,
+        0.12
+      ],
+      [
+        0.01,
+        0.505,
+        0.06,
+        0.12
+      ],
+      [
+        0.6,
+        0.62,
+        0.245,
+        0.12
+      ]
+    ],
+    "who": "Friedrich Argelander",
+    "work": "Astronomische Nachrichten 44, no. 1045, cols. 203-204",
+    "short": "Argelander, summer 1856",
+    "at": "Bonn",
+    "gap": 0,
+    "how": "The next report from Bonn, after the star had been brightest.",
+    "print": "Printed in 1856. Scan from the Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1856AN.....44..203A",
+    "lang": "de",
+    "text": "R Aquilae. Von diesem Veränderlichen, dessen Entdeckung ich in № 1029 angezeigt habe, ist jetzt ==das erste Maximum beobachtet worden; es ist in die ersten Tage des August gefallen,== und der Stern bestimmt schon seit einiger Zeit im Abnehmen. Seine Lichtabnahme scheint aber bedeutend langsamer vor sich zu gehn, als die Lichtzunahme, wenigstens in der Nähe der grössten Helligkeit. Diese ist offenbar auch sehr schwankend; im Jahre 1854 ist der Stern in den Helligkeiten 7m, 6m, 6.7m beobachtet worden, dieses Jahr hat er nur die 7.8. Grösse erreicht; von der Periode lässt sich noch nichts sagen, wahrscheinlich wird sie nicht viel von einem Jahre verschieden sein. Auch dieser Stern ist übrigens ==von bedeutend rother Farbe,== die sich schon im Cometensucher sehr auffallend zeigte. Fr. Argelander.",
+    "en": "R Aquilae. Of this variable, whose discovery I announced in No. 1029, ==the first maximum has now been observed; it fell in the first days of August,== and the star has certainly been decreasing for some time already. But its loss of light seems to go on considerably more slowly than its gain, at least near the greatest brightness. This is evidently also very changeable; in the year 1854 the star was observed at the brightnesses 7m, 6m, 6.7m, and this year it reached only the magnitude 7.8 [between the seventh and the eighth]; of the period nothing can yet be said, but it will probably not differ much from a year. This star too, by the way, is ==of a considerably red color,== which showed itself very strikingly even in the comet seeker [a small telescope with a wide field]. Fr. Argelander."
+  },
+  {
+    "year": 1857,
+    "when": "Jun 18",
+    "title": "30 Herculis (g Herculis) returns to naked-eye brightness",
+    "rank": 1,
+    "image": "1857-baxendell",
+    "w": 1000,
+    "h": 494,
+    "box": [
+      [
+        0.425,
+        0.005,
+        0.555,
+        0.07
+      ],
+      [
+        0.015,
+        0.07,
+        0.96,
+        0.07
+      ],
+      [
+        0.015,
+        0.14,
+        0.625,
+        0.07
+      ],
+      [
+        0.228,
+        0.49,
+        0.75,
+        0.07
+      ],
+      [
+        0.015,
+        0.56,
+        0.325,
+        0.07
+      ]
+    ],
+    "who": "Joseph Baxendell",
+    "work": "On the variability of 30 Herculis, Monthly Notices of the Royal Astronomical Society 17, p. 267",
+    "short": "Baxendell, 1857",
+    "at": "Manchester",
+    "gap": 0,
+    "how": "The discoverer's own note, dated 7 July 1857.",
+    "print": "Printed in 1857. Scan from the Internet Archive.",
+    "url": "https://archive.org/details/monthly-notices-of-the-royal-astronomical-society_1857-07-10_17_9/page/n12",
+    "lang": "en",
+    "text": "[In October and November 1855 the mean of several comparisons] gave its magnitude = 5·9. ==It is now, however, a conspicuous star, and not less than 4·9 magnitude,—the mean of several nights' estimations since June 18 being 4·85.== Professor Argelander rated this star 5·6 magnitude, or less than ν, 52 and 42 Herculis; but it is now brighter than any of these stars. On the other hand, it appears from the Radcliffe Observations of 1851 that it was of the 4·8—5·0 magnitude at the end of June and beginning of July of that year. ==It is very probable, therefore, that its light is subject to periodical changes;== but the observations hitherto made are not sufficient to afford even a rough approximation to the length of the period. The red colour which is so common amongst the variable stars (especially those of long period) is also very decided in this star. Manchester, July 7, 1857.",
+    "en": ""
+  },
+  {
+    "year": 1858,
+    "when": "Sep 16",
+    "title": "R Andromedae, a star missed at Bonn",
+    "rank": 1,
+    "image": "1858-argelander-andromedae",
+    "w": 1000,
+    "h": 908,
+    "box": [
+      [
+        0.78,
+        0.23,
+        0.21,
+        0.05
+      ],
+      [
+        0.015,
+        0.28,
+        0.97,
+        0.05
+      ],
+      [
+        0.015,
+        0.332,
+        0.225,
+        0.05
+      ],
+      [
+        0.505,
+        0.487,
+        0.48,
+        0.05
+      ],
+      [
+        0.015,
+        0.538,
+        0.65,
+        0.05
+      ]
+    ],
+    "who": "Friedrich Argelander",
+    "work": "Communications, Astronomische Nachrichten 54, no. 1288, col. 242",
+    "short": "Argelander, 1861",
+    "at": "Bonn",
+    "gap": 2,
+    "how": "The report of the director of the observatory, about two years after the discovery.",
+    "print": "Printed in 1861. Scan from the Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1861AN.....54..241A",
+    "lang": "de",
+    "text": "Neue veränderliche Sterne. R Andromedae. 1855 0h16m24s5 +37°46′3. Dieser Stern ist von Bessel in Z. 387 1827 Oct. 14 als 7m beobachtet, kommt sonst aber nirgends vor. In unserer Z. 767 findet er sich 1855 Nov. 9 als 6m notirt, ==dagegen fehlt er in Z. 1068, 1856 Oct. 22, sowie in der Revisionszone 272, 1858 Sept. 16.== Dieser Umstand gab Veranlassung, ihn zu untersuchen: Er wurde deshalb mehrfach am Heliometer und Meridiankreise gesucht, namentlich 1858 Oct. 15, 30, Nov. 12, 1859 Jan. 7, 20, 26; ==erst 1859 Febr. 8 und 15 sah ihn Schönfeld als einen hellen Stern 11m,== und seitdem nahm er bis zum Mai vorigen Jahres zu, in welchem Monate er sein Maximum erreichte, etwa Mai 21 oder 22. Später ist er hier nicht beobachtet worden. Noch mag bemerkt werden, dass der Stern 1794 Dec. 21 auch wohl schwach gewesen sein muss, da er an diesem Tage bei Lalande fehlt, obgleich ein nur 1m6s vorausgehender und 11′ nördlicher Stern beobachtet ist, und darauf eine Lücke von einer Zeitminute vorkommt.",
+    "en": "New variable stars. R Andromedae. 1855 0h16m24s5 +37°46′3. This star was observed by Bessel in zone 387 on 14 October 1827 as 7m [of the seventh magnitude], but otherwise occurs nowhere. In our zone 767 it is noted on 9 November 1855 as 6m, ==but it is missing in zone 1068, 22 October 1856, and also in the revision zone 272, 16 September 1858.== This circumstance gave occasion to examine it: it was therefore looked for several times with the heliometer and the meridian circle, namely on 15 and 30 October and 12 November 1858, and 7, 20 and 26 January 1859; ==only on 8 and 15 February 1859 did Schönfeld see it as a bright star of 11m,== and from then on it increased until May of last year, in which month it reached its maximum, about 21 or 22 May. Later it was not observed here. It may also be remarked that the star must probably have been faint on 21 December 1794 too, since it is missing in Lalande on that day, although a star only 1m6s ahead of it and 11′ to the north was observed, and after that there is a gap of one minute of time.",
+    "note": "The zones are strips of sky that were surveyed one after another."
+  },
+  {
+    "year": 1858,
+    "when": "May 7",
+    "title": "R Bootis, a new variable star found at Bonn",
+    "rank": 1,
+    "image": "1858-argelander-bootis",
+    "w": 1000,
+    "h": 243,
+    "box": [
+      [
+        0.78,
+        0.01,
+        0.21,
+        0.09
+      ],
+      [
+        0.515,
+        0.105,
+        0.475,
+        0.09
+      ],
+      [
+        0.515,
+        0.2,
+        0.155,
+        0.09
+      ],
+      [
+        0.71,
+        0.775,
+        0.255,
+        0.09
+      ]
+    ],
+    "who": "Friedrich Argelander",
+    "work": "Letter of 8 July 1858, Astronomische Nachrichten 48, no. 1152, cols. 377-378",
+    "short": "Argelander, 1858",
+    "at": "Bonn",
+    "gap": 0,
+    "how": "The discoverer's own letter to the editor of the journal.",
+    "print": "Printed in 1858. Scan from the Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1858AN.....48..377A",
+    "lang": "de",
+    "text": "In meinem letzten Briefe schrieb ich Ihnen von einem neuen Veränderlichen, den ich gefunden hätte; heute kann ich Näheres darüber mittheilen. Es ist dies der Stern, dessen Position für 1855 ist 14h30m47s9 +27°22′0. Der Stern kommt in keinem Cataloge vor; bei unsrer Durchmusterung wurde er 1856 März 6 als 9.10ter Grösse beobachtet; in der andern Zone, in welcher dieselbe Gegend des Himmels durchmustert wurde, № 898, beobachtet März 31 desselben Jahres, kommt der Stern nicht vor und war also damals jedenfalls auch schwach; ==1858 Mai 7 schätzte ich ihn im Meridiankreise gut 9m bis schwach 8.9m, am 19. desselben Monats gut 8m== und seitdem habe ich ihn regelmässig beobachtet, ihn bis 7.8m zunehmen und wieder bis gut 8.9m abnehmen sehen; das Maximum wird etwa Juni 3 eingetreten sein. Ueber die Periode lässt sich natürlich noch nichts bestimmen, nur das scheint aus den Beobachtungen hervorzugehen, dass die Lichtzunahme etwas rascher vor sich geht, als die Lichtabnahme. ==Ich nenne diesen Stern R Bootis.== Bonn 1858 Juli 8. Fr. Argelander.",
+    "en": "In my last letter I wrote to you of a new variable that I had found; today I can report more about it. It is the star whose position for 1855 is 14h30m47s9 +27°22′0. The star occurs in no catalog; in our survey [the Bonner Durchmusterung] it was observed on 6 March 1856 as of magnitude 9.10 [between the ninth and the tenth]; in the other zone in which the same region of the sky was surveyed, No. 898, observed on 31 March of the same year, the star does not occur, and so in any case it was faint then too; ==on 7 May 1858 I estimated it in the meridian circle as a good 9m to a faint 8.9m, on the 19th of the same month as a good 8m,== and since then I have observed it regularly, and have seen it increase to 7.8m and decrease again to a good 8.9m; the maximum will have occurred about 3 June. Of the period nothing can of course be determined yet; only this seems to follow from the observations, that the gain of light goes on somewhat faster than the loss. ==I name this star R Bootis.== Bonn, 8 July 1858. Fr. Argelander."
+  },
+  {
+    "year": 1860,
+    "when": "Aug 5",
+    "title": "S Coronae Borealis, Hencke's reddish new star",
+    "rank": 1,
+    "image": "1860-hencke",
+    "w": 1000,
+    "h": 404,
+    "box": [
+      [
+        0.025,
+        0.345,
+        0.47,
+        0.055
+      ],
+      [
+        0.025,
+        0.4,
+        0.47,
+        0.055
+      ],
+      [
+        0.025,
+        0.455,
+        0.47,
+        0.055
+      ],
+      [
+        0.025,
+        0.51,
+        0.06,
+        0.055
+      ],
+      [
+        0.615,
+        0.232,
+        0.375,
+        0.055
+      ],
+      [
+        0.52,
+        0.287,
+        0.47,
+        0.055
+      ],
+      [
+        0.52,
+        0.342,
+        0.245,
+        0.055
+      ]
+    ],
+    "who": "Karl Ludwig Hencke",
+    "work": "On a new variable star, Astronomische Nachrichten 54, no. 1281, cols. 131-132",
+    "short": "Hencke, 1860",
+    "at": "Driesen",
+    "gap": 0,
+    "how": "The discoverer's own report, dated Driesen, 30 September 1860.",
+    "print": "Printed in 1860 or 1861. Scan from the Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1861AN.....54..131H",
+    "lang": "de",
+    "text": "Auf einer Stelle des Himmels, deren Umgegend ich 1857 mindestens dreimal, und 1859 einmal durchmustert, auch beim Nachtragen mehrerer kleiner Sterne fleissig beobachtet habe, ==fand ich am 5ten Aug. d. J. und kurz darauf an 5 oder 6 verschiedenen Abenden einen früher dort nicht vorhanden gewesenen Stern von 7—8ter Grösse und etwas röthlichem Lichte.== […] Schon an jenen letzten Abenden hatte er etwas, aber kaum merklich an Glanz zugenommen, indess blieb er doch um ein Geringes schwächer, wie der oben erwähnte Stern № 28028. ==Ende August und Anfangs September d. J. ist er indess beinah bis zur 6—7ten Grösse gestiegen, also höchst wahrscheinlich ein neuer Stern.== Wohl dürfte es angemessen sein, ihn bald noch von mehreren Zeugen genauer bemessen und beobachten zu lassen, bevor er etwa wieder verschwindet, denn schon hat er Ende September seine Helligkeit wieder bis zur 7—8ten Grösse vermindert, wobei mir seine rothe Färbung etwas intensiver geworden zu sein scheint. […] Driesen 1860 Sept. 30. Dr. Hencke.",
+    "en": "At a place in the sky whose neighborhood I searched at least three times in 1857 and once in 1859, and also observed diligently while adding several small stars [to my charts], ==I found on 5 August of this year, and shortly afterwards on 5 or 6 different evenings, a star not present there before, of magnitude 7 to 8 and of somewhat reddish light.== […] Already on those last evenings it had increased in brightness somewhat, but hardly noticeably; it still remained a little fainter than the star No. 28028 mentioned above. ==At the end of August and the beginning of September of this year, however, it rose nearly to magnitude 6 to 7, and so is most probably a new star.== It would be fitting to have it soon measured and observed more exactly by several other witnesses, before it perhaps vanishes again, for by the end of September it had already lowered its brightness to magnitude 7 to 8 again, while its red color seems to me to have become somewhat more intense. […] Driesen, 30 September 1860. Dr. Hencke."
+  },
+  {
+    "year": 1871,
+    "when": "Jun 20",
+    "title": "R Carinae, a red variable star followed at Córdoba",
+    "rank": 1,
+    "gap": 0,
+    "image": "1871-gould-rcarinae",
+    "box": [
+      [
+        0.373,
+        0.21,
+        0.602,
+        0.04
+      ],
+      [
+        0.055,
+        0.26,
+        0.31,
+        0.04
+      ],
+      [
+        0.62,
+        0.513,
+        0.357,
+        0.04
+      ],
+      [
+        0.055,
+        0.563,
+        0.92,
+        0.04
+      ],
+      [
+        0.055,
+        0.613,
+        0.92,
+        0.04
+      ],
+      [
+        0.055,
+        0.662,
+        0.4,
+        0.04
+      ]
+    ],
+    "who": "Benjamin Apthorp Gould",
+    "work": "Uranometria Argentina, p. 251",
+    "short": "Gould on Rock's observations, 1871",
+    "how": "Gould directed the observatory and wrote this account from the observing books of the assistants.",
+    "print": "Printed at Buenos Aires in 1879, in Spanish and English side by side. The picture shows the English column of the copy in the Bavarian State Library.",
+    "url": "https://www.digitale-sammlungen.de/en/view/bsb11382241?page=271",
+    "text": "No. 145. The region in which this is situated was mapped in Dec. 1870, and the magnitudes of stars in the immediate vicinity were estimated 1871, Feb. 19 and June 9; but this star was not remarked on any of these occasions. ==It was noted by Mr. Rock, 1871 June 20, as 6.5==, but as the new scale had not yet been introduced, this estimate represents a much fainter magnitude. I identified the star as L.3993, which corresponded almost equally well with the position as plotted, and which was noted by Lacaille as 6½, while this one, L.3932, was called 7. ==The second estimate, July 6, showed the magnitude to be about 5.7, when the star was correctly identified and systematic observations at once begun.== A careful and valuable series of observations made by Mr. Rock show the maximum to have occured on July 17 of that year, its brightness being then intermediate between that of g and L Carinae, but nearer to the former. Between 1871 Nov. 18, and 1872 March",
+    "at": "Córdoba, Argentina",
+    "note": "L. is the catalog of Lacaille. In the printed magnitudes, a small raised M stands for the word magnitude.",
+    "w": 1000,
+    "h": 1042,
+    "en": "",
+    "lang": "en"
+  },
+  {
+    "year": 1871,
+    "when": "Apr 23",
+    "title": "R Centauri, a red variable star followed at Córdoba",
+    "rank": 1,
+    "gap": 0,
+    "image": "1871-gould-rcentauri",
+    "box": [
+      [
+        0.56,
+        0.176,
+        0.42,
+        0.042
+      ],
+      [
+        0.055,
+        0.231,
+        0.925,
+        0.042
+      ],
+      [
+        0.055,
+        0.285,
+        0.645,
+        0.042
+      ]
+    ],
+    "who": "Benjamin Apthorp Gould",
+    "work": "Uranometria Argentina, p. 268",
+    "short": "Gould, 1871 observations",
+    "how": "Gould directed the observatory and wrote this account from the observing books of the assistants.",
+    "print": "Printed at Buenos Aires in 1879, in Spanish and English side by side. The picture shows the English column of the copy in the Bavarian State Library.",
+    "url": "https://www.digitale-sammlungen.de/en/view/bsb11382241?page=288",
+    "text": "No. 331. The clear red hue of this star was mentioned by Herschel, jun. in the list of colored stars upon p. 448 of his volume of Cape observations, where he gives the magnitude as 7½. ==Its variability was manifest early in the course of our work, the first estimate made 1871 Apr. 23, being 6.2.== A series of comparisons was made in that year by Mr. Davis from June 15 to Aug. 16, at which time the magnitude was not far from 9.0. After that date it could no longer be descried with the opera-glass, and when last seen with the small telescope, 1871 Sept. 30, it could not have been much, if any, above 9¾. It was again visible 1872, Jan. 30, being then of about the same brightness as when last seen; and a very excellent series of comparisons was again made by Mr. Davis from Feb. 29 to Sept. 26, including a maximum and a minimum. On June 12 the magnitude was estimated by Mr. Thome as 7.6.",
+    "at": "Córdoba, Argentina",
+    "note": "In the printed magnitudes, a small raised M stands for the word magnitude.",
+    "w": 1000,
+    "h": 952,
+    "en": "",
+    "lang": "en"
+  },
+  {
+    "year": 1871,
+    "when": "Sep 16",
+    "title": "U Cygni, a red star that Knott found to vary",
+    "rank": 1,
+    "gap": 0,
+    "image": "1871-knott-ucygni",
+    "box": [
+      [
+        0.29,
+        0.39,
+        0.195,
+        0.062
+      ],
+      [
+        0.013,
+        0.462,
+        0.475,
+        0.062
+      ],
+      [
+        0.013,
+        0.6,
+        0.46,
+        0.062
+      ]
+    ],
+    "who": "George Knott",
+    "work": "Astronomische Nachrichten 78, no. 1862, col. 219-220",
+    "short": "Knott, September 1871",
+    "how": "The discoverer's own letter.",
+    "print": "Printed at Altona in 1871. The picture shows the copy in the Bavarian State Library.",
+    "url": "https://www.digitale-sammlungen.de/en/view/bsb11030607?page=120",
+    "at": "Cuckfield, Sussex",
+    "text": "In his note (Astr. Nachr. № 1843) on the red star near 32 Cygni Zone +47°, № 3077 of the Bonner Sternverzeichniss, Mr. Birmingham remarks that I had a suspicion that the star would prove to be variable. ==This suspicion has been fully confirmed by my observations during the present year.== Projecting my observations on cross-ruled paper I find that ==the star passed a maximum, 8,05 mag., on June 16th==, a result which may however be a few days in error. Further observations will be required before we can fix with any precision the elements of the light-curve, but the period would appear to be about one year with a range of not less than 1,3 mag. The variable will I presume be U Cygni.",
+    "note": "The right-hand column is about another red star, in Aquila.",
+    "w": 1000,
+    "h": 304,
+    "en": "",
+    "lang": "en"
+  },
+  {
+    "year": 1871,
+    "when": "Sep 16",
+    "title": "U Cygni, a red star that Knott found to vary",
+    "rank": 2,
+    "gap": 0,
+    "image": "1871-birmingham-ucygni",
+    "box": [
+      [
+        0.045,
+        0.07,
+        0.44,
+        0.2
+      ],
+      [
+        0.01,
+        0.3,
+        0.475,
+        0.2
+      ],
+      [
+        0.01,
+        0.52,
+        0.36,
+        0.2
+      ]
+    ],
+    "who": "John Birmingham",
+    "work": "Astronomische Nachrichten 77, no. 1843, col. 303-304",
+    "short": "Birmingham, April 1871",
+    "how": "Birmingham had noted the red star a year before, and passes on Knott's suspicion.",
+    "print": "Printed at Altona in 1871. The picture shows the copy in the Bavarian State Library.",
+    "url": "https://www.digitale-sammlungen.de/en/view/bsb11030606?page=162",
+    "at": "Tuam, Ireland",
+    "lang": "de",
+    "text": "==Zufolge einer Mittheilung von Herrn G. Knott ist vielleicht der von mir am 26. Mai 1870 beobachtete rothe Stern (s. Astr. Nachr. № 1809) auch veränderlich.== Dieser Stern der, wie ich glaube, nicht zuvor als ein rother bemerkt war, und zu dem ich in meinem Briefe von Juni 10 nur eine beiläufige Position gab, stimmt mit № 3077, Zone +47° Argelander genau überein. J. Birmingham. Millbrook, Tuam, Irland, 1871 April 17.",
+    "en": "==According to a communication from Mr. G. Knott, the red star that I observed on 26 May 1870 (see Astr. Nachr. no. 1809) is perhaps also variable.== This star, which I believe had not been noticed before as a red one, and for which I gave only a rough position in my letter of 10 June, agrees exactly with no. 3077 of zone +47° of Argelander [his star catalog]. J. Birmingham. Millbrook, Tuam, Ireland, 17 April 1871.",
+    "w": 1000,
+    "h": 99
+  },
+  {
+    "year": 1872,
+    "when": "Mar 9",
+    "title": "L2 Puppis, a bright red variable star found at Córdoba",
+    "rank": 1,
+    "gap": 0,
+    "image": "1872-gould-l2puppis",
+    "box": [
+      [
+        0.2,
+        0.662,
+        0.785,
+        0.052
+      ],
+      [
+        0.04,
+        0.728,
+        0.27,
+        0.052
+      ],
+      [
+        0.08,
+        0.792,
+        0.9,
+        0.052
+      ],
+      [
+        0.04,
+        0.922,
+        0.705,
+        0.055
+      ]
+    ],
+    "who": "Benjamin Apthorp Gould",
+    "work": "Uranometria Argentina, p. 278",
+    "short": "Gould on Davis's estimate, March 1872",
+    "how": "Gould directed the observatory and wrote this account from the observing books of the assistants.",
+    "print": "Printed at Buenos Aires in 1879, in Spanish and English side by side. The picture shows the English column of the copy in the Bavarian State Library.",
+    "url": "https://www.digitale-sammlungen.de/en/view/bsb11382241?page=298",
+    "text": "Their magnitudes were estimated in 1871, May 16, by Mr. Rock, as 4.8 and 4.9; and June 14 by Mr. Davis as 5.2 and 5.1. Neither of these values seem to have been quite correct; indeed they belong to that early stage of the work, during which the assistants were acquiring practice, and the observations in which have usually been omitted in deducing the final results. They show nevertheless that the two stars were nearly of equal brightness. On the review Mr. Rock found the respective magnitudes 1871, July 7, to be 5.2 and 4.6; ==and Mr. Davis, 1872, Mar. 9, estimated them as 5.5 and 3.6. Systematic observations were then begun, which== show that L1 probably varies at least from 5.2 to 5.5, ==and L2 from 3.5 or 3.6 to below 6.0.==",
+    "at": "Córdoba, Argentina",
+    "note": "The first number of each pair is for L1, the second for L2. In the printed magnitudes, a small raised M stands for the word magnitude.",
+    "w": 1000,
+    "h": 819,
+    "en": "",
+    "lang": "en"
+  },
+  {
+    "year": 1872,
+    "when": "Mar 9",
+    "title": "L2 Puppis, a bright red variable star found at Córdoba",
+    "rank": 2,
+    "gap": 0,
+    "image": "1872-gould-l2puppis-period",
+    "box": [
+      [
+        0.495,
+        0.135,
+        0.49,
+        0.1
+      ],
+      [
+        0.06,
+        0.262,
+        0.1,
+        0.1
+      ],
+      [
+        0.105,
+        0.76,
+        0.88,
+        0.1
+      ],
+      [
+        0.065,
+        0.885,
+        0.205,
+        0.1
+      ]
+    ],
+    "who": "Benjamin Apthorp Gould",
+    "work": "Uranometria Argentina, p. 279",
+    "short": "Gould on the period, 1879",
+    "how": "Gould directed the observatory and wrote this account from the observing books of the assistants.",
+    "print": "Printed at Buenos Aires in 1879, in Spanish and English side by side. The picture shows the English column of the copy in the Bavarian State Library.",
+    "url": "https://www.digitale-sammlungen.de/en/view/bsb11382241?page=299",
+    "text": "From these data, with numerous intermediate and subsequent observations, ==I infer a period of about 135 days==, with a variation rapid at the maximum, and comparatively slow near the minimum, which apparently occurs about six days nearer to the preceding than the following maximum. ==The star is red in all its stages, and remarkably so when faint.==",
+    "at": "Córdoba, Argentina",
+    "w": 1000,
+    "h": 417,
+    "en": "",
+    "lang": "en"
+  },
+  {
+    "year": 1872,
+    "when": "Apr 3",
+    "title": "S Carinae, a variable star found at Córdoba",
+    "rank": 1,
+    "gap": 0,
+    "image": "1872-gould-scarinae",
+    "box": [
+      [
+        0.715,
+        0.373,
+        0.265,
+        0.052
+      ],
+      [
+        0.06,
+        0.445,
+        0.92,
+        0.052
+      ],
+      [
+        0.06,
+        0.517,
+        0.92,
+        0.052
+      ],
+      [
+        0.06,
+        0.589,
+        0.385,
+        0.052
+      ]
+    ],
+    "who": "Benjamin Apthorp Gould",
+    "work": "Uranometria Argentina, p. 253",
+    "short": "Gould, observations of 1872 and 1874",
+    "how": "Gould directed the observatory and wrote this account from the observing books of the assistants.",
+    "print": "Printed at Buenos Aires in 1879, in Spanish and English side by side. The picture shows the English column of the copy in the Bavarian State Library.",
+    "url": "https://www.digitale-sammlungen.de/en/view/bsb11382241?page=273",
+    "text": "No. 177. The fluctuations of the light of this star appear to be between the approximate limits 6¼ and a little above 9, and the length of its period to be several months. In 1872 its magnitude was observed as follows: T., May 26, 7.0; Apr. 3, 6.9; H., May 24, 30 8; R., July 28, 7.9; Aug. 7, 7.4. ==In 1874 it was twice observed by Mr. Thome, May 21, 6.3; June 9, 7.3; observations which place the variability of the star beyond question.== In May, 1877, he estimated it as 8¾. Amid the great amount of other labor, sufficient observations have not been made to enable me to determine the light curve; but with the certainty of its variability I have not hesitated to designate it as S Carinae. The color is decidedly reddish.",
+    "at": "Córdoba, Argentina",
+    "note": "T., H. and R. are the observers Thome, Hathaway and Rock. In the printed magnitudes, a small raised M stands for the word magnitude.",
+    "w": 1000,
+    "h": 726,
+    "en": "",
+    "lang": "en"
+  },
+  {
+    "year": 1874,
+    "when": "Apr 26",
+    "title": "Epsilon Aurigae, the eclipse of 1874-75",
+    "rank": 1,
+    "image": "1874-schmidt",
+    "w": 1000,
+    "h": 557,
+    "box": [
+      [
+        0.015,
+        0,
+        0.965,
+        0.08
+      ],
+      [
+        0.144,
+        0.085,
+        0.836,
+        0.08
+      ],
+      [
+        0.144,
+        0.165,
+        0.119,
+        0.08
+      ],
+      [
+        0.015,
+        0.335,
+        0.965,
+        0.08
+      ],
+      [
+        0.144,
+        0.415,
+        0.264,
+        0.08
+      ]
+    ],
+    "who": "Julius Schmidt",
+    "work": "Astronomische Nachrichten 87, no. 2074, col. 151",
+    "short": "Schmidt, 1874-75",
+    "at": "Athens",
+    "gap": 1,
+    "how": "The observer's own summary of the two years.",
+    "print": "Printed in 1876. Scan from the Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1876AN.....87..145S",
+    "lang": "de",
+    "text": "==1874 ε = η. Seit April 26 ε − 1 η, seit Juli 8 ε = 2 η, stets abnehmend, bis ich im December ε − 4.5 η fand;== August bis December beobachtet in Deutschland. ==1875 Die grosse Lichtschwäche des Sterns hielt auch in diesem Jahr an.== ε − 5 η, so bis Mai, nach Beobachtungen in Berlin und Wien. Zu Athen fand ich im Juli ε − 3.5 η und ε − 4 η. Im October ε − 3 η, im November ε − 2 η, im December ε − 1 η. Gegen Ende December ε = η. Er hat demnach wieder seine gewöhnliche Lichtstärke erreicht.",
+    "en": "==1874: ε = η. From 26 April ε − 1 η [one step fainter than η], from 8 July ε = 2 η, always fading, until in December I found ε − 4.5 η;== observed in Germany from August to December. ==1875: The great faintness of the star continued in this year too.== ε − 5 η, and so until May, from observations in Berlin and Vienna. At Athens I found ε − 3.5 η and ε − 4 η in July. In October ε − 3 η, in November ε − 2 η, in December ε − 1 η. Near the end of December ε = η. It has therefore reached its usual brightness again.",
+    "note": "The steps are small units of brightness that an observer estimates by eye."
+  },
+  {
+    "year": 1874,
+    "when": "Apr 26",
+    "title": "Epsilon Aurigae, the eclipse of 1874-75",
+    "rank": 2,
+    "image": "1874-schmidt-second",
+    "w": 1000,
+    "h": 483,
+    "box": [
+      [
+        0.094,
+        0.128,
+        0.892,
+        0.092
+      ],
+      [
+        0.015,
+        0.224,
+        0.97,
+        0.092
+      ],
+      [
+        0.015,
+        0.321,
+        0.818,
+        0.092
+      ]
+    ],
+    "who": "Julius Schmidt",
+    "work": "Astronomische Nachrichten 87, no. 2074, col. 150",
+    "short": "Schmidt: the second fading",
+    "at": "Athens",
+    "gap": 1,
+    "how": "The introduction to the same summary, from observations of 33 years.",
+    "print": "Printed in 1876. Scan from the Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1876AN.....87..145S",
+    "lang": "de",
+    "text": "11. ε Aurigae. ==Im Verlauf von 28 Jahren ist nun zum 2. Mal jene auffallende Lichtschwäche des Sterns eingetreten, welche 1848 durch Heis bekannt gemacht== und näher untersucht wurde. Ich will im Folgenden einen ganz kurzen Ueberblick mittheilen über das Verhalten des Sterns in den letzten 33 Jahren, nur nach eigenen Beobachtungen, die für jedes Jahr angeben, ob ε dem Nachbarstern η an Licht nachstand oder ihm gleich kam.",
+    "en": "11. ε Aurigae. ==In the course of 28 years, that striking faintness of the star has now come for the second time, which was made known in 1848 by Heis== and studied more closely. In what follows I will give a very short survey of the behavior of the star in the last 33 years, only from my own observations, which state for each year whether ε was inferior in light to the neighboring star η or equal to it."
+  },
+  {
+    "year": 1874,
+    "when": "",
+    "title": "R Doradus, a very red variable star found at Córdoba",
+    "rank": 1,
+    "gap": 0,
+    "image": "1874-gould-rdoradus",
+    "box": [
+      [
+        0.71,
+        0.213,
+        0.27,
+        0.052
+      ],
+      [
+        0.06,
+        0.28,
+        0.92,
+        0.052
+      ],
+      [
+        0.06,
+        0.344,
+        0.92,
+        0.052
+      ],
+      [
+        0.06,
+        0.409,
+        0.445,
+        0.052
+      ]
+    ],
+    "who": "Benjamin Apthorp Gould",
+    "work": "Uranometria Argentina, p. 262",
+    "short": "Gould on Thome's observations",
+    "how": "Gould directed the observatory and wrote this account from the observing books of the assistants.",
+    "print": "Printed at Buenos Aires in 1879, in Spanish and English side by side. The picture shows the English column of the copy in the Bavarian State Library.",
+    "url": "https://www.digitale-sammlungen.de/en/view/bsb11382241?page=282",
+    "text": "estimated as 5.9 by Messrs. Davis and Rock, both of whom usually underestimated colored stars, and was at a later date estimated below 6.1 by Mr. Hathaway. On the revision Mr. Rock found it 6.5, ==and Mr. Thome subsequently made the variation certain by observing the star as 5.6, and following it through changes amounting to a full unit.== Its magnitude was noted by Lacaille as 6½; by Ellery in 1866, as 6¾ and 7, and in 1867, as 6; by Behrmann in the same years as 5⅔. The star should be denoted as R, although this letter has been accidentally omitted in the catalogue, where its limits of magnitude are also printed in the wrong column.",
+    "at": "Córdoba, Argentina",
+    "note": "In the printed magnitudes, a small raised M stands for the word magnitude.",
+    "w": 1000,
+    "h": 793,
+    "en": "",
+    "lang": "en"
+  },
+  {
+    "year": 1874,
+    "when": "",
+    "title": "R Doradus, a very red variable star found at Córdoba",
+    "rank": 2,
+    "gap": 0,
+    "image": "1874-gould-rdoradus-type",
+    "box": [
+      [
+        0.025,
+        0.08,
+        0.55,
+        0.25
+      ]
+    ],
+    "who": "Benjamin Apthorp Gould",
+    "work": "Uranometria Argentina, p. 261",
+    "short": "Gould on the red standard star",
+    "how": "Gould directed the observatory and wrote this account from the observing books of the assistants.",
+    "print": "Printed at Buenos Aires in 1879, in Spanish and English side by side. The picture shows the English column of the copy in the Bavarian State Library.",
+    "url": "https://www.digitale-sammlungen.de/en/view/bsb11382241?page=281",
+    "text": "==No. 9, which is excessively red,== was originally fixed on, by common consent of the four observers, to serve as a type for the magnitude 6.0. It was soon afterwards",
+    "at": "Córdoba, Argentina",
+    "note": "The sentence goes on at the top of the next page of the book.",
+    "w": 1000,
+    "h": 166,
+    "en": "",
+    "lang": "en"
+  },
+  {
+    "year": 1878,
+    "when": "Oct 30",
+    "title": "T Cephei, a red variable star found at Moscow",
+    "rank": 1,
+    "gap": 0,
+    "image": "1878-ceraski-tcephei",
+    "box": [
+      [
+        0.055,
+        0.622,
+        0.44,
+        0.036
+      ],
+      [
+        0.055,
+        0.662,
+        0.44,
+        0.036
+      ],
+      [
+        0.93,
+        0.413,
+        0.065,
+        0.036
+      ],
+      [
+        0.51,
+        0.452,
+        0.485,
+        0.036
+      ],
+      [
+        0.51,
+        0.492,
+        0.42,
+        0.036
+      ]
+    ],
+    "who": "Witold Ceraski",
+    "work": "Astronomische Nachrichten 94, no. 2243, col. 175-176",
+    "short": "Ceraski, January 1879",
+    "how": "The discoverer's own letter.",
+    "print": "Printed at Kiel in 1879. Scan from the NASA Astrophysics Data System; the pencil marks are of a later reader.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1879AN.....94..175C",
+    "at": "Moscow",
+    "lang": "de",
+    "text": "Ich habe die Ehre Ihnen mitzutheilen, dass der Stern der Durchmusterung 21h9m25s +67°49′.5 mag. 9.2 veränderlich ist, was man vielleicht noch nicht bemerkt hat. […] 1878 Aug. 31 (14/13) = 9.747. ==Oct. 30 (14/12) = 0.465, (14/15) = 0.535. Nov. 1 (14/12) = 0.544, (14/13) = 0.449, (14/15) = 0.545.== Color. 35°. Ausserordentlich schlechtes Wetter. […] Im Jahre 1877 ist der Stern als „röthlich“ bezeichnet (Ann. pag. 48). ==im Nov. 1878 sah ich den Stern von so rother Färbung, dass ich das Colorimeter zu verstellen genöthigt war==, was überhaupt zum ersten Mal bei meinen Beobachtungen geschehen ist. […] Moskau, 1879, Januar 5/17.",
+    "en": "I have the honor of informing you that the star of the Durchmusterung [the Bonn star catalog] at 21h 9m 25s, +67° 49′.5, magnitude 9.2, is variable, which has perhaps not been noticed yet. […] 1878 August 31, (14/13) = 9.747. ==October 30, (14/12) = 0.465, (14/15) = 0.535. November 1, (14/12) = 0.544, (14/13) = 0.449, (14/15) = 0.545.== Colorimeter 35 degrees. Extraordinarily bad weather. […] In 1877 the star is described as \"reddish\" (Annals, page 48). ==In November 1878 I saw the star of so red a color that I was obliged to change the setting of the colorimeter==, which happened for the first time in all my observations. […] Moscow, 5/17 January 1879.",
+    "note": "The numbers are logarithms of the brightness of the star, his number 14, compared with three neighbors; 0.449 means nearly three times as bright, and 9.747 means little more than half as bright. The two dates of the letter are in the Russian and the Western calendar.",
+    "w": 1000,
+    "h": 610
+  },
+  {
+    "year": 1883,
+    "when": "Feb 14",
+    "title": "V Monocerotis, a red variable star found at Bonn",
+    "rank": 1,
+    "gap": 0,
+    "image": "1883-schonfeld-vmon",
+    "box": [
+      [
+        0.435,
+        0.748,
+        0.045,
+        0.05
+      ],
+      [
+        0.01,
+        0.798,
+        0.47,
+        0.05
+      ],
+      [
+        0.01,
+        0.848,
+        0.47,
+        0.05
+      ],
+      [
+        0.01,
+        0.9,
+        0.055,
+        0.05
+      ],
+      [
+        0.14,
+        0.95,
+        0.21,
+        0.049
+      ]
+    ],
+    "who": "Eduard Schönfeld",
+    "work": "Astronomische Nachrichten 107, no. 2561, col. 269-270",
+    "short": "Schönfeld, November 1883",
+    "how": "The discoverer's own notice.",
+    "print": "Printed at Kiel. Scan from the NASA Astrophysics Data System; the pencil marks are of a later reader.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1884AN....107..269S",
+    "at": "Bonn",
+    "lang": "de",
+    "text": "Der Stern steht unweit der Südgrenze der Bonner Karten, ausserhalb derselben, ist also, obwohl bereits 1853 in den Cometensucher-Zonen beobachtet, nicht in das Bonner Sternverzeichniss eingegangen. […] Hiernach erschien die Gegend um so mehr einer Revision bedürftig, als Bremiker's Berliner Karte zwar schwache Nachbarsterne, hier aber nichts aufweist. ==Ich kam aber erst 1883 Febr. 14 dazu, und es fand sich hier im Schröder'schen Fernrohr bei Mondschein ein röthlicher Stern: 7m 6h15m25s.2 −2°7′.5==",
+    "en": "The star stands not far from the southern edge of the Bonn charts, outside them, and so it did not enter the Bonn star catalog, although it was observed as early as 1853 in the zones [sweeps] of the comet seeker [a small telescope with a wide field]. […] After this the region seemed all the more in need of revision, since Bremiker's Berlin chart shows faint neighboring stars, but nothing here. ==But I did not come to it until 14 February 1883, and here a reddish star was found in the Schröder telescope by moonlight: magnitude 7, 6h 15m 25.2s, −2° 7′.5.==",
+    "w": 1000,
+    "h": 398
+  },
+  {
+    "year": 1885,
+    "when": "Dec 13",
+    "title": "U Orionis, Gore's new star in Orion",
+    "rank": 1,
+    "gap": 0,
+    "image": "1885-gore-uorionis",
+    "box": [
+      [
+        0.077,
+        0.083,
+        0.913,
+        0.034
+      ],
+      [
+        0.022,
+        0.115,
+        0.968,
+        0.034
+      ],
+      [
+        0.022,
+        0.147,
+        0.968,
+        0.032
+      ],
+      [
+        0.022,
+        0.174,
+        0.268,
+        0.028
+      ]
+    ],
+    "who": "John Ellard Gore",
+    "work": "Monthly Notices of the Royal Astronomical Society 46, 108",
+    "short": "Gore, January 1886",
+    "how": "The discoverer's own report, with the brightness on each night.",
+    "print": "Printed at London in 1886. Scan from the NASA Astrophysics Data System.",
+    "url": "https://archive.org/details/paper-doi-10_1093_mnras_46_3_108/page/n0",
+    "at": "Ballysodare",
+    "text": "==I first saw this star with a binocular field-glass on December 13, 1885, at 9.20 P.M., Dublin mean time. My attention was attracted to it by its very reddish colour, and its absence from Harding's charts.== When first seen the star was slightly but distinctly brighter than χ² (57) Orionis—about 0.15 magnitude. It has since slowly diminished in brightness, and the following are my estimates of its magnitude […] 1885 Dec. 13 6.15 Clear sky. 14 6.4 Drifting clouds. 16 6.3 Strong moonlight. […] 1886 Jan. 6 7.3; 13 7.5; 16 7.7",
+    "w": 1000,
+    "h": 1139,
+    "en": "",
+    "lang": "en"
+  },
+  {
+    "year": 1885,
+    "when": "Dec 13",
+    "title": "U Orionis, Gore's new star in Orion",
+    "rank": 2,
+    "gap": 0,
+    "image": "1885-dunecht-uorionis",
+    "box": [
+      [
+        0.17,
+        0.158,
+        0.82,
+        0.052
+      ],
+      [
+        0.125,
+        0.21,
+        0.53,
+        0.052
+      ],
+      [
+        0.66,
+        0.262,
+        0.33,
+        0.052
+      ],
+      [
+        0.125,
+        0.313,
+        0.31,
+        0.052
+      ]
+    ],
+    "who": "Ralph Copeland and Ludwig Becker",
+    "work": "Dun Echt Circular No. 104, in Astronomische Nachrichten 113, no. 2698, col. 167",
+    "short": "Dun Echt circular, 17 December 1885",
+    "how": "The circular that spread the news, written four days after the discovery from Gore's letter and the writers' own observation.",
+    "print": "Reprinted at Kiel in the same month. The picture shows the copy in the Bavarian State Library.",
+    "url": "https://www.digitale-sammlungen.de/en/view/bsb11471755?page=90",
+    "at": "Dun Echt",
+    "text": "==Mr. J. E. Gore of Beltra, Ballysodare, Ireland, writes that at 9h20m p. m., on the 13th, observing with a binocular, he found a reddish star about 6 magnitude== and about 20′ following χ¹ (54) Orionis. Not finding it given by Harding, Lalande, Heis, or Birmingham, ==Mr. Gore suspects that it is either a »new star« or a remarkable variable.== Last night the undersigned found it of the 6½ magnitude and of an orange red colour. It has a very beautiful banded spectrum of the 3rd type, 7 dark bands being readily distinguished with the prism. The bright intervals seem full of bright lines especially in the green and blue. […] It is not in the Bonn maps. Lord Crawford's Observatory, Dun Echt, 1885 Dec. 17. Ralph Copeland, L. Becker.",
+    "note": "The German lines below are by the editor, A. Krueger: the telegram reached Kiel on the evening of 17 December, and on 20 December, in bright moonlight, he put the star at magnitude 6.5 and found its color strikingly yellow-red.",
+    "w": 1000,
+    "h": 400,
+    "en": "",
+    "lang": "en"
+  },
+  {
+    "year": 1885,
+    "when": "Dec 13",
+    "title": "U Orionis, Gore's new star in Orion",
+    "rank": 3,
+    "gap": 1,
+    "image": "1886-duner-uorionis",
+    "box": [
+      [
+        0.12,
+        0.035,
+        0.87,
+        0.09
+      ],
+      [
+        0.025,
+        0.12,
+        0.96,
+        0.09
+      ],
+      [
+        0.025,
+        0.205,
+        0.77,
+        0.09
+      ],
+      [
+        0.18,
+        0.795,
+        0.81,
+        0.09
+      ],
+      [
+        0.025,
+        0.88,
+        0.12,
+        0.09
+      ]
+    ],
+    "who": "Nils Dunér",
+    "work": "Astronomische Nachrichten 115, no. 2755, col. 311",
+    "short": "Dunér, November 1886",
+    "how": "Dunér had followed the star since December 1885, and wrote on 6 November 1886.",
+    "print": "Printed at Kiel in 1886. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1886AN....115..311D",
+    "at": "Lund",
+    "lang": "de",
+    "text": "==In den letzten Tagen vom October und den ersten vom November habe ich den Stern wieder beobachtet und ihn beträchtlich heller gefunden als im April.== Im Mittel aus 4 gut stimmenden Beobachtungen habe ich nämlich gefunden: 1886 Oct. 29 Grösse = 8m.5. Ausserdem kann ich, wenngleich die Beobachtungen nur einen Zeitraum von 9 Tagen umfassen, nicht daran zweifeln, ==dass die Helligkeit des Sterns gegenwärtig rasch wächst.== Die von mir auf Grund des Charakters des",
+    "en": "==In the last days of October and the first of November I observed the star again and found it considerably brighter than in April.== For I found, as the mean of 4 observations that agree well: 1886 October 29, magnitude 8.5. Besides, although the observations cover a period of only 9 days, I cannot doubt ==that the brightness of the star is now growing rapidly.== The [conjecture] that I [made] from the character of the",
+    "note": "The sentence goes on in the next column: the conjecture was that the star was only a variable that nobody had noticed.",
+    "w": 1000,
+    "h": 487
+  },
+  {
+    "year": 1885,
+    "when": "Dec 13",
+    "title": "U Orionis, Gore's new star in Orion",
+    "rank": 4,
+    "gap": 1,
+    "image": "1886-monck-uorionis",
+    "box": [
+      [
+        0.12,
+        0.18,
+        0.86,
+        0.072
+      ],
+      [
+        0.013,
+        0.248,
+        0.66,
+        0.072
+      ]
+    ],
+    "who": "William H. S. Monck",
+    "work": "The Observatory 10, 69",
+    "short": "Monck, December 1886",
+    "how": "Monck wrote from Dublin on 9 December 1886, a year after the discovery, about what others had observed.",
+    "print": "Printed at London in January 1887. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1887Obs....10...69M",
+    "at": "Ballysodare",
+    "text": "==Now that Mr. Gore's Nova Orionis has been found to be a variable star with a period of nearly a year,== the question why it was never observed until Mr. Gore detected it on the 13th of December, 1885, possesses considerable interest; for it seems pretty certain that its annual maxima cannot hitherto have been as large as they are now without attracting the notice of more than one astronomer. An explanation of the variability occurs to me which would also account for this peculiarity, viz., the intervention of a nebula between the star and the Earth, but so situated that when the Earth is at one extremity of its orbit the line joining the Earth and star passes through the nebula, while, when the Earth is at the other extremity, the joining line passes outside the nebula.",
+    "note": "No such nebula exists: the star itself changes.",
+    "w": 1000,
+    "h": 514,
+    "en": "",
+    "lang": "en"
+  },
+  {
+    "year": 1886,
+    "when": "Apr 26",
+    "title": "X Ophiuchi, a red variable star found by Espin",
+    "rank": 1,
+    "gap": 0,
+    "image": "1886-espin-xoph",
+    "box": [
+      [
+        0.12,
+        0.01,
+        0.87,
+        0.068
+      ],
+      [
+        0.022,
+        0.08,
+        0.785,
+        0.066
+      ],
+      [
+        0.74,
+        0.205,
+        0.25,
+        0.066
+      ],
+      [
+        0.022,
+        0.273,
+        0.375,
+        0.066
+      ]
+    ],
+    "who": "T. E. Espin",
+    "work": "Astronomische Nachrichten 115, no. 2746, col. 159",
+    "short": "Espin, September 1886",
+    "how": "The discoverer's own report, with all his estimates.",
+    "print": "Printed at Kiel in September 1886. Scan from the NASA Astrophysics Data System; the pencil mark is of a later reader.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1886AN....115..159E",
+    "at": "Wolsingham",
+    "text": "1. ==On April 26th last I found with the 17¼ Equatorial Reflector a fine red star of the 7.7 magnitude.== This was identified as DM. +8°.3780 and from the difference of Argelander's magnitude (8m.6) with my own ==I suspected the star might be variable.== The observations speedily shewed that such was the case. The following are all my observations of it: 1886 April 26 7m.7; 29 7.5; 30 7.0; May 14 7.0; 17 7.0; June 4 6.8; 1886 June 13 6m.8; 22 7.3; July 1 7.5; 20 7.8; Aug. 20 8.2. The star's place for 1885 is α = 18h32m51s.9, δ = +8°43′.5.",
+    "w": 1000,
+    "h": 632,
+    "en": "",
+    "lang": "en"
+  },
+  {
+    "year": 1889,
+    "when": "Jun 6",
+    "title": "RU Sagittarii, a variable found on a Harvard plate of 1889",
+    "rank": 1,
+    "gap": 2,
+    "w": 1000,
+    "h": 254,
+    "lang": "en",
+    "en": "",
+    "at": "Cambridge, Massachusetts",
+    "image": "1889-fleming-rusgr",
+    "box": [
+      [
+        0.505,
+        0.41,
+        0.47,
+        0.235
+      ]
+    ],
+    "who": "Williamina Fleming",
+    "work": "Stars having peculiar spectra. New variable star in Sagittarius, Astronomische Nachrichten 128, cols. 11-14",
+    "short": "Fleming, 1891",
+    "how": "The discoverer’s own note, dated 20 June 1891, two years after the photograph.",
+    "print": "Printed in the Astronomische Nachrichten 128 (1891). Scan from the NASA Astrophysics Data System. The notes by hand are a later reader’s.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1891AN....128...11P",
+    "text": "==The lines due to hydrogen are bright in the photographic spectrum of a third type star== whose approximate position for 1900 is in RA. 19h 51m.8, Decl. −42° 7′. Measures of this star made from photographic charts taken on June 17, June 21, July 5, October 7, 1889 and May 21, 1890 give the magnitudes 9.4, 9.3, 10.0, < 12.6, and 13.1 respectively, thus confirming the variability which was suspected from its class of spectrum. ==The spectrum plate on which the star appears was taken on June 6, 1889, and the magnitude derived from that plate is 9.1.==",
+    "note": "“Third type” is a class of red stars with banded spectra."
+  },
+  {
+    "year": 1890,
+    "when": "Oct 13",
+    "title": "R Trianguli, a variable found on a Harvard spectrum plate",
+    "rank": 1,
+    "gap": 0,
+    "w": 1000,
+    "h": 582,
+    "lang": "en",
+    "en": "",
+    "at": "Cambridge, Massachusetts",
+    "image": "1890-fleming-triangulum",
+    "box": [
+      [
+        0.02,
+        0.39,
+        0.955,
+        0.042
+      ],
+      [
+        0.53,
+        0.84,
+        0.44,
+        0.15
+      ]
+    ],
+    "who": "Williamina Fleming",
+    "work": "Stars having peculiar spectra including new variables in Triangulum and Hydra, Astronomische Nachrichten 126, cols. 117-120",
+    "short": "Fleming, 1890",
+    "how": "The discoverer’s own note, dated 21 October 1890 and sent in by Edward Pickering, the director of the Harvard observatory.",
+    "print": "Printed in the Astronomische Nachrichten 126 (1890). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1890AN....126..117P",
+    "text": "==DM. +33°470== | 2h 31m.0 | +33° 50′ | 9.2 | ==1890 Oct. 13== | 8 inch Draper telescope | III Type. ==Bright hydrogen lines.== … The stars DM. +33°470 and Cord. GC. 18770 in the above list have a spectrum in which the lines due to hydrogen are bright as in that of o Ceti and other variables of long period. ==They were therefore suspected of variability.==",
+    "note": "DM. +33°470 is the number of R Trianguli in the Bonn star catalog. The second of the two stars, in Hydra, was already known as W Hydrae."
+  },
+  {
+    "year": 1890,
+    "when": "Oct 13",
+    "title": "R Trianguli, a variable found on a Harvard spectrum plate",
+    "rank": 2,
+    "gap": 0,
+    "w": 1000,
+    "h": 61,
+    "lang": "en",
+    "en": "",
+    "at": "Wolsingham",
+    "image": "1890-espin-wolsingham",
+    "box": [
+      [
+        0.05,
+        0.49,
+        0.76,
+        0.38
+      ]
+    ],
+    "who": "Thomas Espin",
+    "work": "Wolsingham Observatory Circular No. 27, in Astronomische Nachrichten 126, col. 80",
+    "short": "Espin, 1890",
+    "how": "An observer’s own announcement, a few days after he saw the star.",
+    "print": "Printed in the Astronomische Nachrichten 126 (1890). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1890AN....126...79E",
+    "text": "Wolsingham Observatory Circular No. 27. The star DM. +33°470, α = 2h 28m 16s, δ = +33° 38′ (1855), Mag. 9.2, ==was observed on Nov. 7, 1890, as 7m.5== Or. III Type. ==The star is probably variable.== T. E. Espin.",
+    "note": "“Or.” stands for orange, and “III Type” is a class of red stars with banded spectra."
+  },
+  {
+    "year": 1890,
+    "when": "Mar 30-Apr 11",
+    "title": "RT Cygni, a variable found by its spectrum at Harvard",
+    "rank": 1,
+    "gap": 0,
+    "w": 1000,
+    "h": 719,
+    "lang": "en",
+    "en": "",
+    "at": "Cambridge, Massachusetts",
+    "image": "1890-pickering-cygnus",
+    "box": [
+      [
+        0.013,
+        0.168,
+        0.468,
+        0.139
+      ],
+      [
+        0.53,
+        0.175,
+        0.42,
+        0.08
+      ]
+    ],
+    "who": "Edward C. Pickering",
+    "work": "New variable star in Cygnus, Astronomische Nachrichten 124, cols. 271-272",
+    "short": "Pickering, 1890",
+    "how": "The announcement by the director of the observatory, dated 16 April 1890.",
+    "print": "Printed in the Astronomische Nachrichten 124 (1890). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1890AN....124..271P",
+    "text": "An examination of these plates by ==Mrs. Fleming led to the discovery that the star DM. +48°2942== whose approximate place for 1900 is in RA. 19h 40m.8 Decl. +48° 32′ ==gave a spectrum resembling that of o Ceti and other variables of long period.== A photographic chart was made and on comparison with the photographs previously taken of this region proved conclusively that the star is a variable. … ==1890 Mar. 30 6.5== … 1890 April 7 7.2 … 1890 April 11 7.6"
+  },
+  {
+    "year": 1890,
+    "when": "Mar 30-Apr 11",
+    "title": "RT Cygni, a variable found by its spectrum at Harvard",
+    "rank": 2,
+    "gap": 0,
+    "w": 1000,
+    "h": 206,
+    "lang": "en",
+    "en": "",
+    "at": "Cambridge, Massachusetts",
+    "image": "1890-fleming-cygnus",
+    "box": [
+      [
+        0.03,
+        0.41,
+        0.9,
+        0.55
+      ]
+    ],
+    "who": "Williamina Fleming",
+    "work": "Stars having peculiar spectra, Astronomische Nachrichten 125, cols. 155-156",
+    "short": "Fleming, July 1890",
+    "how": "The discoverer’s own note, dated 1 July 1890.",
+    "print": "Printed in the Astronomische Nachrichten 125 (1890). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1890AN....125..155P",
+    "text": "The star in Cygnus, DM. +48°2942, whose variability was announced in the Astr. Nachr. Vol. 124, p. 271, is ==now quite faint. Photographic charts obtained on June 2, June 25 and June 26, 1890, give the approximate magnitudes 10.5, 11.5 and 11.5== on these dates."
+  },
+  {
+    "year": 1890,
+    "when": "May 13",
+    "title": "RT Sagittarii, a variable found on a plate from Peru",
+    "rank": 1,
+    "gap": 0,
+    "w": 1000,
+    "h": 208,
+    "lang": "en",
+    "en": "",
+    "at": "Cambridge, Massachusetts",
+    "image": "1890-fleming-rtsgr",
+    "box": [
+      [
+        0.03,
+        0.415,
+        0.89,
+        0.1
+      ],
+      [
+        0.03,
+        0.79,
+        0.89,
+        0.17
+      ]
+    ],
+    "who": "Williamina Fleming",
+    "work": "New variable star in Sagittarius, Astronomische Nachrichten 125, cols. 365-366",
+    "short": "Fleming, 1890",
+    "how": "The discoverer’s own note, dated 12 September 1890.",
+    "print": "Printed in the Astronomische Nachrichten 125 (1890). Scan from the NASA Astrophysics Data System. The corrections by hand are a later reader’s.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1890AN....125..365B",
+    "text": "A further examination of the photographs of stellar spectra taken by Mr. S. J. Bailey at Chosica, in Peru, shows that ==the lines due to hydrogen are bright in the spectrum of a star== whose approximate position for 1900 is in RA. 20h 9m.4 and in Decl. −39° 29′. From its resemblance to the spectrum of known variables of long period ==it was at once suspected of variability== and examined on the photographic charts already taken, five of which covered this region. The approximate magnitudes derived from this examination were 8.8, 8.9, 8.5, 7.7 and 10.7, the dates on which the charts were taken being June 17, June 20, June 21, July 18 and October 14, 1889. ==The spectrum of the star was found on Plate 5196, taken May 13, 1890, when it was about the magnitude 8.5.==",
+    "note": "The place is that of 1875, not 1900, as the correction by hand says; for 1900 it agrees with RT Sagittarii."
+  },
+  {
+    "year": 1891,
+    "when": "Sep 10",
+    "title": "R Horologii, a bright southern variable found on a plate from Arequipa",
+    "rank": 1,
+    "gap": 1,
+    "w": 1000,
+    "h": 519,
+    "lang": "en",
+    "en": "",
+    "who": "Williamina Fleming",
+    "work": "New variable stars in the southern sky, Astronomische Nachrichten 130, cols. 125-126",
+    "short": "Fleming, 1892",
+    "how": "The discoverer’s own list, dated 6 June 1892.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....130..125P",
+    "print": "Printed in the Astronomische Nachrichten 130 (1892). Scan from the NASA Astrophysics Data System. The corrections by hand are a later reader’s.",
+    "at": "Cambridge, Massachusetts",
+    "image": "1891-fleming-rhor",
+    "box": [
+      [
+        0.25,
+        0.445,
+        0.49,
+        0.04
+      ],
+      [
+        0.01,
+        0.695,
+        0.48,
+        0.115
+      ]
+    ],
+    "text": "An examination of photographs of stellar spectra taken at Arequipa, in Peru, under the direction of Professor W. H. Pickering, and lately received at the Harvard College Observatory, Cambridge, has resulted in the discovery of five new variable stars in the southern sky. … ==Horologium 2h 49m.5 −50° 10′ Sept. 10, 1891== … ==The first of these is of interest since, at maximum, its brightness cannot be less than that of a star of the sixth magnitude.==",
+    "note": "The printed place is only approximate; a reader has corrected it by hand to 2h 50m.5 and −50° 15′."
+  },
+  {
+    "year": 1891,
+    "when": "Oct 3",
+    "title": "RR Sagittarii, a variable found on a Harvard plate from Arequipa",
+    "rank": 1,
+    "gap": 1,
+    "w": 1000,
+    "h": 519,
+    "lang": "en",
+    "en": "",
+    "who": "Williamina Fleming",
+    "work": "New variable stars in the southern sky, Astronomische Nachrichten 130, cols. 125-126",
+    "short": "Fleming, 1892",
+    "how": "The discoverer’s own list, dated 6 June 1892.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892AN....130..125P",
+    "print": "Printed in the Astronomische Nachrichten 130 (1892). Scan from the NASA Astrophysics Data System. The corrections by hand are a later reader’s.",
+    "at": "Cambridge, Massachusetts",
+    "image": "1891-fleming-rrsgr",
+    "box": [
+      [
+        0.25,
+        0.6,
+        0.49,
+        0.04
+      ],
+      [
+        0.01,
+        0.8,
+        0.48,
+        0.13
+      ]
+    ],
+    "text": "An examination of photographs of stellar spectra taken at Arequipa, in Peru, under the direction of Professor W. H. Pickering, and lately received at the Harvard College Observatory, Cambridge, has resulted in the discovery of five new variable stars in the southern sky. … ==Sagittarius 19 49.8 −29 27 Oct. 3, 1891== … Only one of these six stars, ==the fifth, is a catalogue star, Cord. GC. 27271, magn. 8½==, although all of them are, at maximum, of the eighth magnitude or brighter."
+  },
+  {
+    "year": 1891,
+    "when": "Oct 3",
+    "title": "RR Sagittarii, a variable found on a Harvard plate from Arequipa",
+    "rank": 2,
+    "gap": 1,
+    "w": 1000,
+    "h": 69,
+    "lang": "es",
+    "en": "[Right ascension] 19h 48m 9s.2 | [declination −29°] 30′.9 | … | ==1885 June 13, 9.7; July 18, 10; 1888 June 15, 9.7. 1891 Aug. 6, 10==",
+    "at": "Córdoba, Argentina",
+    "image": "1891-thome-rrsgr",
+    "box": [
+      [
+        0.02,
+        0.31,
+        0.85,
+        0.34
+      ]
+    ],
+    "who": "John M. Thome",
+    "work": "Cordoba Durchmusterung, vol. 16 of the Resultados del Observatorio Nacional Argentino, p. XLIV",
+    "short": "Thome, 1892",
+    "how": "The observer’s own list of suspected variables, with the dates and magnitudes of the observations.",
+    "print": "Printed in Buenos Aires in 1892. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892RNAO...16....1T",
+    "text": "19h 48m 9s.2 | [−29°] 30′.9 | … | ==1885 Jun. 13, 9.7; Jul. 18, 10; 1888 Jun. 15, 9.7.— 1891 Ago. 6, 10==",
+    "note": "Each date is followed by the magnitude that was seen. The place is that of 1875."
+  },
+  {
+    "year": 1892,
+    "when": "May 25",
+    "title": "RR Scorpii, a star suspected at Córdoba and proved at Harvard",
+    "rank": 1,
+    "gap": 0,
+    "w": 1000,
+    "h": 81,
+    "lang": "es",
+    "en": "[Right ascension] 16h 48m 40s.3 | [declination −30°] 23′.2 | 6 [magnitude in an older catalog] | June 15, 7.7; ==1888 Apr. 14, 7.5. 1892 May 25, 9.1==",
+    "at": "Córdoba, Argentina",
+    "image": "1892-thome-rrsco",
+    "box": [
+      [
+        0.02,
+        0.66,
+        0.76,
+        0.28
+      ]
+    ],
+    "who": "John M. Thome",
+    "work": "Cordoba Durchmusterung, vol. 16 of the Resultados del Observatorio Nacional Argentino, p. XLIV",
+    "short": "Thome, 1892",
+    "how": "The observer’s own list of suspected variables, with the dates and magnitudes of the observations.",
+    "print": "Printed in Buenos Aires in 1892. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1892RNAO...16....1T",
+    "text": "16h 48m 40s.3 | [−30°] 23′.2 | 6 | Jun. 15, 7.7; ==1888 Abr. 14, 7.5.— 1892 May. 25, 9.1==",
+    "note": "Each date is followed by the magnitude that was seen. The year of the June observation is not printed on this line, and the place is that of 1875."
+  },
+  {
+    "year": 1892,
+    "when": "May 25",
+    "title": "RR Scorpii, a star suspected at Córdoba and proved at Harvard",
+    "rank": 2,
+    "gap": 2,
+    "w": 1000,
+    "h": 177,
+    "lang": "en",
+    "en": "",
+    "at": "Cambridge, Massachusetts",
+    "image": "1894-fleming-rrsco",
+    "box": [
+      [
+        0.012,
+        0.14,
+        0.47,
+        0.76
+      ],
+      [
+        0.495,
+        0.7,
+        0.47,
+        0.2
+      ]
+    ],
+    "who": "Edward C. Pickering",
+    "work": "New variable stars in Sculptor, Scorpius, Ophiuchus and Aquila, Astronomische Nachrichten 135, cols. 161-164",
+    "short": "Pickering, 1894",
+    "how": "The announcement by the director of the Harvard observatory, dated 28 February 1894.",
+    "print": "Printed in the Astronomische Nachrichten 135 (1894). Scan from the NASA Astrophysics Data System. The name written by hand is a later reader’s.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1894AN....135..161P",
+    "text": "The second star is Oeltzen’s Argelander 16121 which is also Cord. DM. −30°13626 ==in the constellation Scorpius== RA. = 16h 50m.3 Decl. = −30° 26′ (1900). ==Its light varies on eighteen photographs from the magnitude 7.3 to 11.6. Its period is 278 days== and the last maximum occurred on August 26, 1893. … ==All of these variables were discovered by Mrs. Fleming==, in her regular examination of the Draper Memorial"
+  },
+  {
+    "year": 1894,
+    "when": "Feb 28",
+    "title": "S Sculptoris, a variable with a period of about a year",
+    "rank": 1,
+    "gap": 0,
+    "w": 1000,
+    "h": 635,
+    "lang": "en",
+    "en": "",
+    "at": "Cambridge, Massachusetts",
+    "image": "1894-pickering-sscl",
+    "box": [
+      [
+        0.03,
+        0.385,
+        0.93,
+        0.12
+      ],
+      [
+        0.03,
+        0.63,
+        0.93,
+        0.165
+      ]
+    ],
+    "who": "Edward C. Pickering",
+    "work": "New variable stars in Sculptor, Scorpius, Ophiuchus and Aquila, Astronomische Nachrichten 135, cols. 161-164",
+    "short": "Pickering, 1894",
+    "how": "The announcement by the director of the Harvard observatory, dated 28 February 1894.",
+    "print": "Printed in the Astronomische Nachrichten 135 (1894). Scan from the NASA Astrophysics Data System. The name written by hand is a later reader’s.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1894AN....135..161P",
+    "text": "Four new variable stars have been discovered from the presence of bright hydrogen lines in their photographic spectra. ==The first of these is the star Cord. Gen. Cat. 157, in the constellation Sculptor==, RA. = 0h 10m.4 Decl. = −32° 36′ (1900). ==Its variability was established from measurements of its image on twenty-four photographs on which its light varies from the magnitude 6.5 or 6.6 to 10.0.== All of the magnitudes are satisfactorily represented by assuming that its period is 366 days and that its last maximum occurred on October 27, 1893."
+  },
+  {
+    "year": 1894,
+    "when": "Feb 28",
+    "title": "S Sculptoris, a variable with a period of about a year",
+    "rank": 2,
+    "gap": 48,
+    "w": 1000,
+    "h": 256,
+    "lang": "en",
+    "en": "",
+    "at": "Washington, D.C.",
+    "image": "1846-washington-sscl",
+    "box": [
+      [
+        0.18,
+        0.225,
+        0.68,
+        0.08
+      ]
+    ],
+    "who": "Edward C. Pickering",
+    "work": "New variable stars in Sculptor, Scorpius, Ophiuchus and Aquila, Astronomische Nachrichten 135, col. 163",
+    "short": "Washington observation of 1846",
+    "how": "A list of older observations, which Pickering took from star catalogs and compared with the period of the star.",
+    "print": "Printed in the Astronomische Nachrichten 135 (1894). Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1894AN....135..161P",
+    "text": "A similar comparison with visual observations is given below, the authority being added in the first column. … ==Washington Zones 1846 Oct. 7== 0 E + 15 ==5m== 7m.6 −2m.6",
+    "note": "The first magnitude was observed, the second was computed from the period, and the last number is the difference."
+  },
+  {
+    "year": 1896,
+    "when": "Mar 10",
+    "title": "S Gruis, a variable found by Williamina Fleming",
+    "rank": 1,
+    "gap": 0,
+    "w": 1000,
+    "h": 297,
+    "lang": "en",
+    "en": "",
+    "at": "Cambridge, Massachusetts",
+    "image": "1896-pickering-sgru",
+    "box": [
+      [
+        0.015,
+        0.21,
+        0.96,
+        0.25
+      ]
+    ],
+    "who": "Edward C. Pickering",
+    "work": "New variable stars, Harvard College Observatory Circular No. 6",
+    "short": "Pickering, 1896",
+    "how": "The announcement by the director of the observatory, dated 10 March 1896.",
+    "print": "Printed as a circular of the Harvard College Observatory in 1896. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1896HarCi...6....1P",
+    "text": "An examination of the Henry Draper Memorial photographs of stellar spectra ==by Mrs. Fleming has led to the discovery of fourteen new variable stars of long period==, in addition to those previously announced. The spectrum of the fifth star in the following list is of the fourth type. All of the others have spectra of the third type, having also the hydrogen lines bright, and ==it was this peculiarity which led to their discovery.== The variability has been shown by comparison of a large"
+  },
+  {
+    "year": 1896,
+    "when": "Mar 10",
+    "title": "S Gruis, a variable found by Williamina Fleming",
+    "rank": 2,
+    "gap": 0,
+    "w": 1000,
+    "h": 427,
+    "lang": "en",
+    "en": "",
+    "at": "Cambridge, Massachusetts",
+    "image": "1896-pickering-sgru-table",
+    "box": [
+      [
+        0.015,
+        0.812,
+        0.955,
+        0.055
+      ]
+    ],
+    "who": "Edward C. Pickering",
+    "work": "New variable stars, Harvard College Observatory Circular No. 6, table",
+    "short": "Table of the new variables, 1896",
+    "how": "The table in the same circular.",
+    "print": "Printed as a circular of the Harvard College Observatory in 1896. Scan from the NASA Astrophysics Data System.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1896HarCi...6....1P",
+    "text": "==Grus== | 22h 19m.9 | −48° 57′ | 48 [plates] | ==7.2 | 12.3== | 90 | ==400 | May 10.==",
+    "note": "S Gruis is the second of the two stars in Grus. The columns give its place, the number of plates, the brightest and faintest magnitudes, a starting date, the period in days and the next maximum."
+  }
+]

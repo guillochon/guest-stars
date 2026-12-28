@@ -44,6 +44,7 @@ year,when,title,citation,key,where,level,checked,print
 -667,May-Jun,Red glow blazing high in the sky,Hayakawa et al. 2019,excerpt: https://arxiv.org/abs/1909.05498,,checked,2026-12-26,0e2d203ac3
 -667,May-Jun,Red glow blazing high in the sky,SAA 8 35 (Oracc),excerpt: https://oracc.museum.upenn.edu/saao/saa08/P336584/html,,checked,2026-12-26,0e2d203ac3
 -661,Jan 10,Five planets gathered as Duke Huan rose,Songshu 25,excerpt: https://archive.org/details/06058839.cn/page/n161,,checked,2026-12-25,6001716a26
+-655,,Stones rained on the Alban Mount,D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,da5252fe40
 -655,,Stones rained on the Alban Mount,Livy 1.31,excerpt: https://archive.org/details/titiliviaburbec10livygoog/page/n66,,checked,2026-12-25,2633220394
 -650,29 Iyyar,Sun dimmed for hours,SAA 10 104 (Oracc),excerpt: https://oracc.museum.upenn.edu/saao/saa10/P334747/html,,checked,2026-12-26,89c545d30e
 -645,Dec 24,Five stones fell in Song,Hanshu 27,excerpt: https://archive.org/details/06079782.cn/page/n137,,checked,2026-12-25,af09934d46
@@ -94,6 +95,7 @@ year,when,title,citation,key,where,level,checked,print
 -467,,Comet,Kronk 1999,Kronk:1999a,p. 3,checked,2026-12-27,a451667540
 -467,,Comet,Shiji 15,excerpt: https://archive.org/details/06054503.cn/page/n12,,used,2026-12-25,fc4ca2a6e6
 -467,,Stone fell at Aegospotami; comet in the evening,"Aristotle, Meteor. 1.7 344b",excerpt: https://archive.org/details/b24878546/page/n23,,checked,2026-12-25,242f175131
+-467,,Stone fell at Aegospotami; comet in the evening,D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,2033530a8b
 -467,,Stone fell at Aegospotami; comet in the evening,Ramsey 2007 no. 2,Ramsey:2007a,p. 178,used,2026-12-25,242f175131
 -464,,Sky seen to burn with much fire,Livy 3.5.14,excerpt: https://archive.org/details/tliviaburbecond00mlgoog/page/n127,,checked,2026-12-26,0b4291f4c8
 -464,,Sky seen to burn with much fire,Stothers 1979,Stothers:1979a,p. 92,checked,2026-12-26,0b4291f4c8
@@ -131,6 +133,7 @@ year,when,title,citation,key,where,level,checked,print
 -346,,Comet whose mane turned into a spear,Barrett 1978 no. 6,factcheck_2026-12-20c,,checked,2026-12-25,4d1e8807fc
 -346,,Comet whose mane turned into a spear,"Pliny, NH 2.90",excerpt: https://archive.org/details/bub_gb_lisPeM7-vDAC/page/n415,,used,2026-12-25,4d1e8807fc
 -346,,Comet whose mane turned into a spear,Ramsey 2007 no. 5,factcheck_2026-12-20c,,checked,2026-12-25,4d1e8807fc
+-344,,Stones rained and night seemed to fall by day,D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,58e88c10eb
 -344,,Stones rained and night seemed to fall by day,Livy 7.28,excerpt: https://archive.org/details/titiliviaburbec00waltgoog/page/n144,,checked,2026-12-26,ee2ecf1b57
 -344,,Torch led Timoleon's fleet to Italy,"Plutarch, Tim. 8",excerpt: https://archive.org/details/plutarchslives06plutuoft/page/n291,,checked,2026-12-25,4442282dc2
 -344,,Torch led Timoleon's fleet to Italy,Ramsey 2007 no. 6,Ramsey:2007a,p. 178,checked,2026-12-25,4442282dc2
@@ -175,16 +178,21 @@ year,when,title,citation,key,where,level,checked,print
 -217,spring,Sky split open at Falerii; sky ablaze at Capua,Livy 22.1,excerpt: https://archive.org/details/titiliviaburbec10livygoog/page/n232,,checked,2026-12-26,90b12d72ef
 -217,spring,Sky split open at Falerii; sky ablaze at Capua,Stothers 1979,Stothers:1979a,p. 92,checked,2026-12-26,90b12d72ef
 -217,winter 218/217,Phantom ships shone in the sky,Livy 21.62,excerpt: https://archive.org/details/titiliviaburbec10livygoog/page/n229,,checked,2026-12-26,d725742032
+-217,winter 218/217,Stones rained in Picenum,D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,c8d6eabd6f
 -217,winter 218/217,Stones rained in Picenum,Livy 21.62,excerpt: https://archive.org/details/titiliviaburbec10livygoog/page/n229,,checked,2026-12-26,d6c5ef4832
 -216,,Comet before Cannae,Ramsey 2007 no. 9,Ramsey:2007a,p. 178,checked,2026-12-25,3a0203c3c4
 -216,,Comet before Cannae,Silius 8.636-637,excerpt: https://archive.org/details/L277SiliusItalicusPunicaI18/page/n461,,used,2026-12-25,3a0203c3c4
+-216,,Stones rained on the Aventine and at Aricia,D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,6669c7cc00
 -216,,Stones rained on the Aventine and at Aricia,Livy 22.36,excerpt: https://archive.org/details/titiliviaburbec10livygoog/page/n271,,checked,2026-12-26,cbdd419ab7
+-215,,Stones rained around the temple at Lanuvium,D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,a81b5b8de0
 -215,,Stones rained around the temple at Lanuvium,Livy 23.31,excerpt: https://archive.org/details/titiliviaburbec00weisgoog/page/n265,,checked,2026-12-26,17bc0b9f95
 -214,,Altar in the sky at Hadria,Livy 24.10,excerpt: https://archive.org/details/titiliviaburbeco0000wilh/page/n38,,checked,2026-12-26,e616397793
 -214,,Bright star in the west,Ho 1962 no. 22,Ho:1962a,p. 143,checked,2026-12-25,dd90614610
 -214,,Bright star in the west,Shiji 6,excerpt: https://archive.org/details/06054498.cn/page/n52,,used,2026-12-25,dd90614610
 -212,,Huge rock seen flying at Reate,Livy 25.7,excerpt: https://archive.org/details/titiliviaburbec00weisgoog/page/n341,,checked,2026-12-25,ed0dbdb553
+-212,,Stones rained for two days on the Alban Mount,D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,cb1357067c
 -212,,Stones rained for two days on the Alban Mount,Livy 25.7,excerpt: https://archive.org/details/titiliviaburbec00weisgoog/page/n340,,checked,2026-12-26,00738a7b1b
+-211,,Stones rained at Eretum,D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,deb1d84ddd
 -211,,Stones rained at Eretum,Livy 26.23,excerpt: https://archive.org/details/tliviaburbecond00livigoog/page/n185,,checked,2026-12-26,314596b7b2
 -211,,The stone that foretold the First Emperor's death,Shiji 6,excerpt: https://archive.org/details/06054498.cn/page/n63,,checked,2026-12-25,637b35861f
 -210,Jun-Jul,Comet in Scorpius; broom star at Dajiao,ADART -209D (Oracc),excerpt: https://oracc.museum.upenn.edu/adsd/adart2/X202094/html,,used,2026-12-25,11badbd920
@@ -192,9 +200,11 @@ year,when,title,citation,key,where,level,checked,print
 -209,,Milk rain among the portents,Livy 27.11.5,excerpt: https://archive.org/details/tliviaburbecond00livigoog/page/n242,,checked,2026-12-26,28b807fc4a
 -209,,Milk rain among the portents,Stothers 1979,Stothers:1979a,p. 92,checked,2026-12-26,28b807fc4a
 -207,,Crooked-arrow star flowed west at Julu,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n66,,checked,2026-12-25,4ae04e246b
+-207,,Stones seemed to rain on the Armilustrum,D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,4f1a6c945d
 -207,,Stones seemed to rain on the Armilustrum,Livy 27.37,excerpt: https://archive.org/details/tliviaburbecond00livigoog/page/n289,,checked,2026-12-26,246a8a42ec
 -206,,Two suns at Alba; light at night at Fregellis,Livy 28.11,excerpt: https://archive.org/details/tliviaburbecond00livigoog/page/n334,,checked,2026-12-26,8e42f95ee2
 -206,,Two suns at Alba; light at night at Fregellis,Stothers 1979,Stothers:1979a,p. 92,checked,2026-12-26,8e42f95ee2
+-205,,Stones fell from the sky often in one year,D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,4e5106c45f
 -205,,Stones fell from the sky often in one year,Livy 29.10,excerpt: https://archive.org/details/titiliviaburbec00weisgoog/page/n572,,checked,2026-12-26,d44c878f78
 -205,May,Five planets gathered as the Han began,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n67,,checked,2026-12-25,900c033085
 -204,,Torch from east to west at Setia,Barrett 1978 no. 10,factcheck_2026-12-20c,,used,2026-12-25,6407a922f1
@@ -206,6 +216,7 @@ year,when,title,citation,key,where,level,checked,print
 -203,,Scattered fires then a great torch at Anagnia,Barrett 1978 no. 11,factcheck_2026-12-20c,,checked,2026-12-25,33bf8b68ce
 -203,,Scattered fires then a great torch at Anagnia,Livy 30.2,excerpt: https://archive.org/details/tliviaburbecond00livigoog/page/n478,,checked,2026-12-25,33bf8b68ce
 -203,,Scattered fires then a great torch at Anagnia,Ramsey 2007 no. 11,Ramsey:2007a,p. 179,checked,2026-12-25,33bf8b68ce
+-202,,Stones rained at Cumae and on the Palatine,D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,dcf3e6394d
 -202,,Stones rained at Cumae and on the Palatine,Livy 30.38,excerpt: https://archive.org/details/tliviaburbecond00livigoog/page/n538,,checked,2026-12-26,0d6e00569d
 -200,,Sky burned in Lucania,Livy 31.12,excerpt: https://archive.org/details/titiliviaburbec08livygoog/page/n39,,checked,2026-12-26,15bb2884d0
 -200,,Sky burned in Lucania,Stothers 1979,Stothers:1979a,p. 92,checked,2026-12-26,15bb2884d0
@@ -213,12 +224,16 @@ year,when,title,citation,key,where,level,checked,print
 -198,,Sky seen to burn at Arretium,Stothers 1979,Stothers:1979a,p. 92,checked,2026-12-26,967a218a49
 -197,,Light rose in the night at Frusino,Livy 32.29,excerpt: https://archive.org/details/titiliviaburbec08livygoog/page/n101,,checked,2026-12-26,e09110bcf2
 -197,,Light rose in the night at Frusino,Stothers 1979,Stothers:1979a,p. 92,checked,2026-12-26,e09110bcf2
+-194,,Stones rained at Hadria,D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,72da64b5b3
 -194,,Stones rained at Hadria,Livy 34.45,excerpt: https://archive.org/details/titiliviaburbec08livygoog/page/n190,,checked,2026-12-26,9e3f7c9f73
+-193,,"Stones rained at Aricia, Lanuvium and the Aventine",D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,87de8ad8d2
 -193,,"Stones rained at Aricia, Lanuvium and the Aventine",Livy 35.9,excerpt: https://archive.org/details/titiliviaburbec08livygoog/page/n211,,checked,2026-12-26,e16c511619
 -193,,The sky opened in the north-east,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n69,,checked,2026-12-26,c5a81418ff
 -193,,The sky opened in the north-east,"Yau 1988, App. V no. 1",1988PhDT........52Y,p. 245,matched,2026-12-25,c5a81418ff
 -192,,A stone fell at Mianzhu,Hanshu 27,excerpt: https://archive.org/details/06079782.cn/page/n141,,checked,2026-12-25,d599448e01
+-191,,Stones rained at Terracina and Amiternum,D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,735b5813f0
 -191,,Stones rained at Terracina and Amiternum,Livy 36.37,excerpt: https://archive.org/details/titiliviaburbec08livygoog/page/n281,,checked,2026-12-26,69adf7522e
+-188,,Stones rained on the Aventine,D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,cd49f3b962
 -188,,Stones rained on the Aventine,Livy 38.36,excerpt: https://archive.org/details/titiliviaburbec08livygoog/page/n378,,checked,2026-12-26,338894283e
 -188,,Stones rained on the Aventine,Obsequens 2,excerpt: https://archive.org/details/cornliusnpos00nisauoft/page/n847,,checked,2026-12-26,338894283e
 -186,,Fires from the sky in Picenum,Livy 39.22,excerpt: https://archive.org/details/titiliviaburbec00livigoog/page/n454,,checked,2026-12-26,57aafd079f
@@ -231,6 +246,7 @@ year,when,title,citation,key,where,level,checked,print
 -181,,Blood rain at the Volcanal and Concord,Livy 40.19.2,excerpt: https://archive.org/details/historyofrome04livy/page/n230,,checked,2026-12-26,d040a68f71
 -181,,Blood rain at the Volcanal and Concord,Obsequens 6,excerpt: https://archive.org/details/cornliusnpos00nisauoft/page/n847,,checked,2026-12-26,d040a68f71
 -181,,Blood rain at the Volcanal and Concord,Stothers 1979,Stothers:1979a,p. 92,checked,2026-12-26,d040a68f71
+-177,,A stone fell in the grove of Mars at Crustumerium,D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,c7e98d4a37
 -176,,Torch in the sky at Tusculum,Barrett 1978 no. 12,factcheck_2026-12-20c,,used,2026-12-25,6fbce9367f
 -176,,Torch in the sky at Tusculum,Livy 41.16,excerpt: https://archive.org/details/titiliviaburbec04livygoog/page/n77,,checked,2026-12-25,6fbce9367f
 -176,,Torch in the sky at Tusculum,Ramsey 2007 no. 12,Ramsey:2007a,p. 179,used,2026-12-25,6fbce9367f
@@ -238,12 +254,14 @@ year,when,title,citation,key,where,level,checked,print
 -174,,"Three suns, then many torches in one night",Livy 41.21,excerpt: https://archive.org/details/titiliviaburbec04livygoog/page/n82,,checked,2026-12-25,750e6be16c
 -174,,"Three suns, then many torches in one night",Ramsey 2007 app. 4a,Ramsey:2007a,p. 179,checked,2026-12-25,750e6be16c
 -173,,Phantom fleet in the sky at Lanuvium,Livy 42.2,excerpt: https://archive.org/details/titiliviaburbec04livygoog/page/n91,,checked,2026-12-26,63e1e20016
+-173,,Stones fell at Remens near Veii,D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,d0ae4cffaf
 -173,,Stones fell at Remens near Veii,Livy 42.2,excerpt: https://archive.org/details/titiliviaburbec04livygoog/page/n91,,checked,2026-12-26,4c42ef51ea
 -172,,Blood rained three days at Saturnia,Livy 42.20.5,excerpt: https://archive.org/details/titiliviaburbec04livygoog/page/n94,,checked,2026-12-26,6df615ec6a
 -172,,Blood rained three days at Saturnia,Stothers 1979,Stothers:1979a,p. 92,checked,2026-12-26,6df615ec6a
 -172,,Long star in the east,Hanshu 4,excerpt: https://archive.org/details/06058711.cn/page/n70,,used,2026-12-25,5e7eabaaf5
 -172,,Long star in the east,Ho 1962 no. 24,Ho:1962a,p. 143,checked,2026-12-27,0bdec24205
 -172,,Long star in the east,Kronk 1999,Kronk:1999a,p. 8,checked,2026-12-27,0bdec24205
+-169,,"Stones rained at Reate, Rome and Veii",D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,ffd00be6fe
 -169,,"Stones rained at Reate, Rome and Veii",Livy 43.13,excerpt: https://archive.org/details/titiliviaburbec04livygoog/page/n136,,checked,2026-12-26,514e89cea1
 -169,,"Stones rained at Reate, Rome and Veii",Livy 44.18,excerpt: https://archive.org/details/titiliviaburbec04livygoog/page/n151,,checked,2026-12-26,514e89cea1
 -169,,Torch at Anagnia; burning sky at Minturnae,Barrett 1978 no. 14,factcheck_2026-12-20c,,used,2026-12-25,8495132fbc
@@ -343,6 +361,7 @@ year,when,title,citation,key,where,level,checked,print
 -128,,Torch seen in the sky,Lycosthenes,excerpt: https://archive.org/details/BIUSante_01429/page/n188,,checked,2026-12-25,5c4c1c2aee
 -125,,Oil and milk rained near Veii,Obsequens 30,excerpt: https://archive.org/details/cornliusnpos00nisauoft/page/n852,,checked,2026-12-26,359a8a6ddf
 -125,,Oil and milk rained near Veii,Stothers 1979,Stothers:1979a,p. 92,checked,2026-12-26,359a8a6ddf
+-125,,Stones rained for three days at Arpi,D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,a06ba2b2fc
 -125,,Stones rained for three days at Arpi,Obsequens 30,excerpt: https://archive.org/details/cornliusnpos00nisauoft/page/n852,,checked,2026-12-26,90898c6e15
 -124,,Milk rain at the Graecostasis,Obsequens 31,excerpt: https://archive.org/details/cornliusnpos00nisauoft/page/n853,,checked,2026-12-26,80b44d7c8e
 -124,,Milk rain at the Graecostasis,Stothers 1979,Stothers:1979a,p. 92,checked,2026-12-26,80b44d7c8e
@@ -435,6 +454,7 @@ year,when,title,citation,key,where,level,checked,print
 -74,Apr 7,A star like the moon with many stars behind it,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n81,,checked,2026-12-25,4dcbb7b1f9
 -74,Apr 7,A star like the moon with many stars behind it,Ho 1962 no. 51*,Ho:1962a,p. 146,checked,2026-12-25,4dcbb7b1f9
 -74,Apr-May,Meteor into Ziwei with three thunderclaps,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n82,,checked,2026-12-25,a49fa0904a
+-73,,Fiery body fell between two armies,D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,09a10a0bb9
 -73,,Fiery body fell between two armies,"Plutarch, Luc. 8",excerpt: https://archive.org/details/plutarchslives02plutuoft/page/n507,,checked,2026-12-25,06106cc82c
 -69,Jan-Feb,Bushy star in the west near Venus,Hanshu 27,excerpt: https://archive.org/details/06079782.cn/page/n135,,used,2026-12-25,d9a0b4f60c
 -69,Jan-Feb,Bushy star in the west near Venus,Ho 1962 no. 52,Ho:1962a,p. 146,checked,2026-12-25,d9a0b4f60c
@@ -638,6 +658,7 @@ year,when,title,citation,key,where,level,checked,print
 70,Dec,Guest star in Xuanyuan for 48 days,Stephenson & Green 2009 no. 6,Stephenson:2009a,PDF p. 22,used,2026-12-25,161369030d
 71,March,Guest star from Mao to Xuanyuan,Ho 1962 no. 80,Ho:1962a,p. 150,checked,2026-12-25,36092be9d0
 71,March,Guest star from Mao to Xuanyuan,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n95,,used,2026-12-25,36092be9d0
+75,,"A stone Pliny saw in Gaul, newly fallen from the sky",D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,4f770f73d0
 75,,"A stone Pliny saw in Gaul, newly fallen from the sky","Pliny, NH 2.150",excerpt: https://archive.org/details/bub_gb_lisPeM7-vDAC/page/n481,,checked,2026-12-25,af3a8abccf
 75,Jul-Aug,Broom star at Zhang,Ho 1962 no. 81,Ho:1962a,p. 150,checked,2026-12-25,d1aee8a272
 75,Jul-Aug,Broom star at Zhang,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n97,,used,2026-12-25,d1aee8a272
@@ -652,6 +673,7 @@ year,when,title,citation,key,where,level,checked,print
 79,,Comet before Vespasian died,Cassius Dio 66.17.2,excerpt: https://archive.org/details/diosromanhistory08cassuoft_201706/page/n303,,used,2026-12-25,9e9093bcfc
 79,,Comet before Vespasian died,Ramsey 2007 no. 39,Ramsey:2007a,p. 181,used,2026-12-25,9e9093bcfc
 79,,Comet before Vespasian died,"Suetonius, Vesp. 23.4",excerpt: https://archive.org/details/suetonius02suetuoft/page/n330,,used,2026-12-25,9e9093bcfc
+79,Jul 12,A black stone like an iron block fell at Yingyin,Hou Hanshu 25,corpus KR2a0009,,used,2026-12-28,f27e72d3fe
 79,spring,Broom star in the east then north for twenty days,Ho 1962 no. 84,Ho:1962a,p. 150,checked,2026-12-25,ff8c03347f
 79,spring,Broom star in the east then north for twenty days,Samguk sagi 1,factcheck_2026-12-20c,,used,2026-12-25,ff8c03347f
 79,spring,Broom star in the east then north for twenty days,"Stephenson 2013, p. 215",Stephenson:2013a,PDF p. 45,used,2026-12-25,ff8c03347f
@@ -1152,6 +1174,7 @@ year,when,title,citation,key,where,level,checked,print
 354,Nov 7,Black spot like a hen's egg in the Sun,Jinshu 12,excerpt: https://archive.org/details/06079085.cn/page/n74,,checked,2026-12-25,1643611df0
 355,Apr 4,Two black spots like peaches in the Sun,Jinshu 12,excerpt: https://archive.org/details/06079085.cn/page/n74,,checked,2026-12-25,a33908f95f
 355,Apr 4,Two black spots like peaches in the Sun,Yau & Stephenson 1988 no. 21,Yau:1988a,p. 180,matched,2026-12-25,a33908f95f
+357,Feb 21,A stone fell at Huaili,Jinshu 8,corpus KR2a0015,,used,2026-12-28,a328431225
 358,Jun 26,Broom star from Tianchuan to Wei,Hasegawa 1980 no. 258,Hasegawa:1980a,p. 68,matched,2026-12-25,95f7ccc448
 358,Jun 26,Broom star from Tianchuan to Wei,Ho 1962 no. 172,Ho:1962a,p. 159,checked,2026-12-25,95f7ccc448
 358,Jun 26,Broom star from Tianchuan to Wei,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n97,,used,2026-12-25,95f7ccc448
@@ -1717,6 +1740,7 @@ year,when,title,citation,key,where,level,checked,print
 565,Apr 21,Broom star of April 565,Hasegawa 1980 no. 343,Hasegawa:1980a,p. 70,matched,2026-12-25,607071855d
 565,Apr 21,Broom star of April 565,Ho 1962 no. 225,Ho:1962a,p. 165,checked,2026-12-25,607071855d
 565,Apr 21,Broom star of April 565,Suishu 21,excerpt: https://archive.org/details/06079176.cn/page/n159,,used,2026-12-25,607071855d
+565,Apr-May,A red thing fell into the palace court at Ye,Suishu 23,corpus KR2a0023,,used,2026-12-28,1403548160
 565,Jul 22,Broom star at Santai,"Agnellus, Liber pontificalis ecclesiae Ravennatis",excerpt: https://archive.org/details/chronicaminorasa09momm/page/n350,,used,2026-12-25,7bfbc4527d
 565,Jul 22,Broom star at Santai,Hasegawa 1980 no. 344,Hasegawa:1980a,p. 70,matched,2026-12-25,7bfbc4527d
 565,Jul 22,Broom star at Santai,Ho 1962 no. 226,Ho:1962a,p. 165,checked,2026-12-25,7bfbc4527d
@@ -5665,6 +5689,7 @@ year,when,title,citation,key,where,level,checked,print
 1356,May 3,Guest star near the moon,Stephenson 1971,Stephenson:1971b,PDF p. 2,checked,2026-12-25,ffe55a70f0
 1356,May 3,Guest star near the moon,"Yau 1988, App. III no. 72",1988PhDT........52Y,p. 215,matched,2026-12-25,ffe55a70f0
 1356,Nov 20,A great staff of fire with a trembling sound,"Matteo Villani, Cronica",excerpt: https://archive.org/details/b29325365_0002/page/n276,,checked,2026-12-25,154ebf64b2
+1356,Nov-Dec,Dog-headed stone at Daming: a celestial dog,Ming zhaodai dianze,Huang:1600a,PDF p. 92,used,2026-12-28,7f9f9ac26b
 1356,Nov-Dec,Dog-headed stone at Daming: a celestial dog,Yuanshi 51,wikisource,,checked,2026-12-25,23d7dd739e
 1356,Sep 21,Broom star at Zhang,Hasegawa 1980 no. 751,Hasegawa:1980a,p. 81,matched,2026-12-25,efb892b224
 1356,Sep 21,Broom star at Zhang,Ho 1962 no. 461,Ho:1962a,p. 197,checked,2026-12-25,efb892b224
@@ -5766,6 +5791,7 @@ year,when,title,citation,key,where,level,checked,print
 1365,Mar 19,Red vapor in the south and north,Goryeosa 53,excerpt: https://dl.ndl.go.jp/pid/991069/1/103,,checked,2026-12-26,823e19f823
 1365,Mar 19,Red vapor in the south and north,"Yau 1988, App. V no. 322",1988PhDT........52Y,p. 276,matched,2026-12-25,823e19f823
 1365,summer,Dark spots on a blood-red Sun,Nikon chronicle,excerpt: https://archive.org/details/polnoesobranierusskihletopisejizdannoep32/page/n15,"vol. 11, p. 4",checked,2026-12-26,fa3d9ac7df
+1366,Aug-Sep,A star like a peck measure fell at Shizhou,Yuanshi 47,corpus KR2a0036,,used,2026-12-28,5752112e89
 1366,Jan 12,A great redness all night,"John of Reading, Chronica",excerpt: https://archive.org/details/chronicajohannis00taituoft/page/n185,pp. 168-169,checked,2026-12-26,c3646111fc
 1366,Nov 30,Red vapor in the east,Goryeosa 53,excerpt: https://dl.ndl.go.jp/pid/991069/1/103,,checked,2026-12-26,1bdf5466c6
 1366,Oct 21-23,Sparkling stars,"Beneš of Weitmil, Chronicle",excerpt: https://archive.org/details/fontesrerumbohem04emle/page/n569,,used,2026-12-25,b2bf0d46c2
@@ -5824,6 +5850,7 @@ year,when,title,citation,key,where,level,checked,print
 1368,Mar 19-23,Fire-like red vapor for five nights,"Yau 1988, App. V no. 334",1988PhDT........52Y,p. 277,matched,2026-12-25,d3dfb7789a
 1368,Mar-Apr,Great meteor with small ones and a loud roar,Yuanshi 47,excerpt: https://archive.org/details/06056888.cn/page/n27,,checked,2026-12-25,16618f91ec
 1368,Sep 7,Celestial dog fell to earth,Goryeosa 49,excerpt: https://dl.ndl.go.jp/pid/991069/1/34,,checked,2026-12-25,82f047af2a
+1369,,A star fell into the Yellow River at noon,"Gujin tushu jicheng, Shuzheng dian 55",papers/processed/wikisource-chapters,,used,2026-12-28,c875175937
 1369,Dec 15,Fire-like red vapor in the south-west,Goryeosa 53,excerpt: https://dl.ndl.go.jp/pid/991069/1/103,,checked,2026-12-26,450c1e6adb
 1369,Dec 15,Fire-like red vapor in the south-west,"Yau 1988, App. V no. 336",1988PhDT........52Y,p. 277,matched,2026-12-25,450c1e6adb
 1370,,A bloody sky with pillars for many nights,Nikon chronicle 6879,excerpt: https://archive.org/details/polnoesobranierusskihletopisejizdannoep32/page/n24,"vol. 11, p. 13",checked,2026-12-26,271fbb263e
@@ -6026,6 +6053,7 @@ year,when,title,citation,key,where,level,checked,print
 1392,Mar 18,Broom star across the sky,Hasegawa 1980 no. 783,Hasegawa:1980a,p. 82,matched,2026-12-25,8e32079040
 1392,Mar 18,Broom star across the sky,Ho 1962 no. 484,Ho:1962a,p. 200,checked,2026-12-25,8e32079040
 1393,Aug 4,Red glow in the western sky,"Taejo sillok 2/6/26, kaa_10206026_001",wikisource,,checked,2026-12-25,568e163dad
+1393,Jul 24,A stone like a dog's head fell at Puqi,Huguang tongzhi 1,papers/processed/wikisource-chapters,,used,2026-12-28,f13c7c1f67
 1393,Mar 12,Red glow in the west,"Taejo sillok 2/1/29, kaa_10201029_001",wikisource,,checked,2026-12-25,57221a4afc
 1393,Mar 18,Red glow in the south,"Taejo sillok 2/2/6, kaa_10202006_001",wikisource,,checked,2026-12-25,40e06a517f
 1393,Mar 8,Red glow on all four sides,"Taejo sillok 2/1/25, kaa_10201025_001",wikisource,,checked,2026-12-25,ea8fdbe712
@@ -6076,6 +6104,8 @@ year,when,title,citation,key,where,level,checked,print
 1398,Oct 21,Meteor from Niandao into Xu,"Taejo sillok 7/9/12, kaa_10709012_001",wikisource,,checked,2026-12-25,5a9b3cd3c0
 1398,Oct 30,Meteor from Vega to Altair,"Taejo sillok 7/9/21, kaa_10709021_001",wikisource,,checked,2026-12-25,e2e7b5fc24
 1398,Oct 5,Meteor from Kang into Nandou,"Taejo sillok 7/8/25, kaa_10708025_001",wikisource,,checked,2026-12-25,a855db493c
+1398,Oct-Nov,A long star fell in the west with thunder,"Gujin tushu jicheng, Shuzheng dian 55",papers/processed/wikisource-chapters,,used,2026-12-28,f2ef9bf0a3
+1398,Oct-Nov,A long star fell in the west with thunder,Ming zhaodai dianze,excerpt: https://archive.org/details/02079784.cn/page/n9,"book 12, folio 5",checked,2026-12-28,f2ef9bf0a3
 1399,,Three fiery tails near Eisenach,Hevelius 1668,Hevelius:1668a,p. 832,checked,2026-12-27,430d63130e
 1399,Apr 2,Cup-sized meteor from Jiao to Di,"Jeongjong sillok 1/2/26, kba_10102026_001",wikisource,,checked,2026-12-25,7ac1b85c23
 1399,Dec 12,Red glow on every side,"Jeongjong sillok 1/11/15, kba_10111015_001",wikisource,,checked,2026-12-25,9699c9df17
@@ -6252,6 +6282,7 @@ year,when,title,citation,key,where,level,checked,print
 1415,Feb 16,Meteor straight down from Beiji,"Taejong sillok 15/1/7, kca_11501007_001",wikisource,,checked,2026-12-25,662c1eefe0
 1415,Oct 10,Meteor from Kui into Wei,"Taejong sillok 15/9/8, kca_11509008_001",wikisource,,checked,2026-12-25,3d9c7673a6
 1415,Oct 21,Meteor from Daling into Gedao,"Taejong sillok 15/9/19, kca_11509019_001",wikisource,,checked,2026-12-25,855f1dae4a
+1415,Oct 22,A black stone fell south of Baoshan,"Gujin tushu jicheng, Zhifang dian 687",papers/processed/wikisource-chapters,,used,2026-12-28,576ff810fd
 1415,Oct 27,Red meteor from Beihe into Shangtai,"Taejong sillok 15/9/25, kca_11509025_003",wikisource,,checked,2026-12-25,42bd47ebe8
 1415,Sep,Broom star at Nandou,Gujin tushu jicheng 55,"excerpt: https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/35",,used,2026-12-25,b8ff791511
 1415,Sep,Broom star at Nandou,Hasegawa 1980 no. 802,Hasegawa:1980a,p. 82,matched,2026-12-25,b8ff791511
@@ -6299,6 +6330,7 @@ year,when,title,citation,key,where,level,checked,print
 1426,Oct 3,"A star that dimmed the Moon, then entered it",Satsukaiki,excerpt: https://dl.ndl.go.jp/pid/991114/1/195,,used,2026-12-26,72250f7649
 1427,Aug 29,Meteor from Wenchang to Xuanyuan,"Sejong sillok 9/8/8, kda_10908008_001",wikisource,,checked,2026-12-25,4a2cdf74aa
 1427,Feb 16,White vapor like the Milky Way across the sky,"Sejong sillok 9/1/20, kda_10901020_001",wikisource,,checked,2026-12-25,3b6f92b924
+1428,,A star fell by day at Gao Hao's house,"Gujin tushu jicheng, Shuzheng dian 55",papers/processed/wikisource-chapters,,used,2026-12-28,1de69ae4fe
 1428,Dec 19,Meteor with a red tail from Yulin,"Sejong sillok 10/11/13, kda_11011013_001",wikisource,,checked,2026-12-25,1cc496aaa6
 1428,Jan 10,Meteor straight down from Daling,"Sejong sillok 9/12/24, kda_10912024_001",wikisource,,checked,2026-12-25,1cb13a70f2
 1428,Jan 27,White meteor from Yi to Dongou,"Sejong sillok 10/1/11, kda_11001011_001",wikisource,,checked,2026-12-25,f1d70e9cb5
@@ -6424,6 +6456,7 @@ year,when,title,citation,key,where,level,checked,print
 1449,Dec 20,Broom star in Tianshi,Mingshi 27,excerpt: https://archive.org/details/nlc-892-cbm0194-367262/page/n59,,used,2026-12-25,10ea5181c7
 1449,Jul 6,A sky of five colors before dawn at Basel,"Appenwiler, Chronik (Basler Chroniken 4)",excerpt: https://archive.org/details/baslerchroniken04unse/page/n313,p. 302,checked,2026-12-26,78f154885b
 1449,May 14,White vapor in the north-east at night,"Sejong sillok 31/4/23, kda_13104023_002",wikisource,,checked,2026-12-25,cf345baa01
+1450,Apr 12-21,A star that fell was read as a sign of victory,Ming zhaodai dianze,excerpt: https://archive.org/details/02079788.cn/page/n11,"book 16, folio 6",checked,2026-12-28,d718765f7e
 1450,Nov 4,Dark vapor like smoke and fire,Mingshi 28,excerpt: https://archive.org/details/06056953.cn/page/n81,,checked,2026-12-26,a0802c2219
 1450,Nov 4,Dark vapor like smoke and fire,"Yau 1988, App. V no. 367",1988PhDT........52Y,p. 280,matched,2026-12-25,42f7ee64da
 1450,Oct 14,The comet over Rimini,Cronaca malatestiana,excerpt: https://archive.org/details/p2rerumitalicarums15card/page/n143,p. 134,checked,2026-12-26,0b7df1c9b6
@@ -6627,12 +6660,14 @@ year,when,title,citation,key,where,level,checked,print
 1484,May-Aug,Many-headed shooting star over Srinagar,"Srivara, Jaina-Rajatarangini",excerpt: https://archive.org/details/kingsofkashmira03kalhuoft/page/n311,,used,2026-12-25,65dc784690
 1485,Jan 11,A star fell at Beijing with a noise like thunder,"Seongjong sillok 16/2/18, kia_11602018_003",excerpt: https://sillok.history.go.kr/id/kia_11602018_003,,checked,2026-12-25,665a269f5d
 1485,Jan 11,A star fell at Beijing with a noise like thunder,"Seongjong sillok 16/2/28, kia_11602028_001",excerpt: https://sillok.history.go.kr/id/kia_11602028_001,,checked,2026-12-25,665a269f5d
+1485,Jan 17,Daylight fireball over Beijing on New Year's Day,Ming zhaodai dianze,excerpt: https://archive.org/details/02079793.cn/page/n44,"book 21, folio 22",checked,2026-12-28,e4dbf21324
 1485,Jan 17,Daylight fireball over Beijing on New Year's Day,"Seongjong sillok 16/2/18, kia_11602018_003",excerpt: https://sillok.history.go.kr/id/kia_11602018_003,,checked,2026-12-25,cdb75663fb
 1485,Jan 17,Daylight fireball over Beijing on New Year's Day,"Seongjong sillok 16/2/28, kia_11602028_001",excerpt: https://sillok.history.go.kr/id/kia_11602028_001,,checked,2026-12-25,cdb75663fb
 1486,Oct 5,Dozens of lights over a river plain,"Yau 1988, App. V no. 370",1988PhDT........52Y,p. 281,matched,2026-12-25,c405ab4302
 1486,Oct-Nov,A meteor train bent like a bow over Cairo,"al-Malati, Nayl al-amal",excerpt: https://shamela.ws/book/17097/2933,,checked,2026-12-25,3c25481fdc
 1487,Jan 17,Meteor from Ziwei into Huagai,"Seongjong sillok 17/12/23, kia_11712023_001",wikisource,,checked,2026-12-25,da2db76d3c
 1487,May 25,Two black stones dug up at Shulu,"Mingshi 28, fallen stones",wikisource,,checked,2026-12-25,ec3076a12d
+1487,Oct 26,A star like a dragon at the fifth watch,Ming zhaodai dianze,excerpt: https://archive.org/details/02079793.cn/page/n90,book 21,checked,2026-12-28,c01168825c
 1488,,Gate of heaven opened over Shaanxi,"Yau 1988, App. V no. 371",1988PhDT........52Y,p. 281,matched,2026-12-25,7ea3538860
 1488,,Gate of heaven opened over Shaanxi,"Zuiwei lu, treatise 1",excerpt: https://zh.wikisource.org/wiki/%E7%BD%AA%E6%83%9F%E9%8C%84_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%BF%97%E5%8D%B7%E4%B8%80,,checked,2026-12-26,7ea3538860
 1488,Jul 25,Meteor from Nu to Dou,"Seongjong sillok 19/6/17, kia_11906017_001",wikisource,,checked,2026-12-25,2451db299e
@@ -6707,6 +6742,7 @@ year,when,title,citation,key,where,level,checked,print
 1493,Oct 24,Meteor from the bowl of the Dipper,"Seongjong sillok 24/9/15, kia_12409015_001",wikisource,,checked,2026-12-25,18f4051c29
 1494,Aug 24,Meteor from Tianshi to Wei,"Seongjong sillok 25/7/24, kia_12507024_001",wikisource,,checked,2026-12-25,c3c659f978
 1494,Jul 27,Meteor from Zhinu to Xin,"Seongjong sillok 25/6/25, kia_12506025_001",wikisource,,checked,2026-12-25,920cecf803
+1494,Jun-Jul,Stars fell by day in three provinces,Ming zhaodai dianze,excerpt: https://archive.org/details/02079794.cn/page/n99,,checked,2026-12-28,2bfbda04ed
 1494,Mar 29,Meteor in Santai,"Seongjong sillok 25/2/23, kia_12502023_001",wikisource,,checked,2026-12-25,b9dfe49dee
 1494,May 25,Meteor from Tianshu to Wangliang,"Seongjong sillok 25/4/21, kia_12504021_001",wikisource,,checked,2026-12-25,6d851aaf0b
 1494,Oct 1,Meteor from Bi to Lang,"Seongjong sillok 25/9/3, kia_12509003_001",wikisource,,checked,2026-12-25,678fb9abf1
@@ -6720,6 +6756,7 @@ year,when,title,citation,key,where,level,checked,print
 1497,Mar 27,A black vapor became a stone at Xiuwu,"Mingshi 28, fallen stones",wikisource,,checked,2026-12-25,4fa9ead10f
 1497,May 12,White vapor across the sky,"Yeonsangun ilgi 3/4/11, kja_10304011_001",wikisource,,checked,2026-12-25,dc7ed3e2a1
 1497,Sep 20,Guest star beside Tianjiu,Ming Xiaozong shilu 128,excerpt: https://archive.org/details/nlc-892-cbm0104-366426/page/n27,,checked,2026-12-26,ea7e27839b
+1498,,A thing like a winnowing basket flew over Taishun,"Gujin tushu jicheng, Shuzheng dian 55",papers/processed/wikisource-chapters,,used,2026-12-28,812bbec2e6
 1498,Oct 25,Red fireball at dawn with dozens of small stars,Ahn 2005,Ahn:2005a,,checked,2026-12-25,b2be5cfdeb
 1499,,A great star over Yemen whose trace stood a long while,"al-Aydarus, al-Nur al-safir",excerpt: https://shamela.ws/book/6676/36,,checked,2026-12-25,4173cffd27
 1499,Aug 16,Star beside Zongxing,Hasegawa 1980 no. 863,Hasegawa:1980a,p. 84,matched,2026-12-25,d098b4caac
@@ -6753,6 +6790,7 @@ year,when,title,citation,key,where,level,checked,print
 1505,Apr,Comet in Aries,Hasegawa 1980 no. 867,Hasegawa:1980a,p. 84,matched,2026-12-25,e380722e2b
 1505,Apr,Comet in Aries,Hevelius 1668,Hevelius:1668a,pp. 842-843,checked,2026-12-27,e25bc4c8d0
 1505,Apr,Comet in Aries,"Trithemius, Chronicon Hirsaugiense",excerpt: https://archive.org/details/bub_gb_3whCAAAAcAAJ/page/n630,,used,2026-12-25,e380722e2b
+1505,Sep 18-Oct 9,The Sun without light for three weeks,Ming zhaodai dianze,excerpt: https://archive.org/details/02079795.cn/page/n146,"book 23, folio 73",checked,2026-12-28,949eb58402
 1505,Sep 18-Oct 9,The Sun without light for three weeks,Mingshi 27,excerpt: https://archive.org/details/06056952.cn/page/n99,,checked,2026-12-26,917516c2b0
 1505,Sep 18-Oct 9,The Sun without light for three weeks,Qinding Xu Wenxian tongkao 212,excerpt: https://zh.wikisource.org/wiki/%E6%AC%BD%E5%AE%9A%E7%BA%8C%E6%96%87%E7%8D%BB%E9%80%9A%E8%80%83_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7212,,checked,2026-12-26,917516c2b0
 1505,Sep 29,A great star that lit the road before dawn,"Pingré 1783, p. 480",excerpt: https://archive.org/details/comtographieou01ping/page/n499,p. 480,checked,2026-12-26,a59a41d949
@@ -6768,7 +6806,7 @@ year,when,title,citation,key,where,level,checked,print
 1506,Jul 31,Star outside the west wall of Ziwei,"Wassenberch, Chronik",excerpt: https://archive.org/details/diechronikender14kommgoog/page/n392,,used,2026-12-25,6cab6ff212
 1506,Jul 31,Star outside the west wall of Ziwei,Yeonsangun ilgi 12/7,excerpt: https://kyudb.snu.ac.kr/pf01/rendererImg.do?item_cd=JWS&book_cd=GK12728_00&vol_no=0046&page_no=005a,,used,2026-12-25,6cab6ff212
 1506,Jul 31,Star outside the west wall of Ziwei,Zokushi gusho 44,excerpt: https://dl.ndl.go.jp/pid/991109/1/261,,used,2026-12-25,6cab6ff212
-1506,Mar-Apr,Stars fell like rain,Ming zhaodai dianze,Chen:1726a,PDF p. 1,checked,2026-12-27,291ff1aa42
+1506,Mar-Apr,A star like the Moon fell,Ming zhaodai dianze,excerpt: https://archive.org/details/02079796.cn/page/n12,"book 24, folio 6",checked,2026-12-28,d460527545
 1506,Sep 2,A fiery light left a green stone at Jimo,"Mingshi 28, fallen stones",wikisource,,checked,2026-12-25,6d14c100c6
 1507,,Comet in Europe,Hasegawa 1980 no. 869,Hasegawa:1980a,p. 84,matched,2026-12-25,9a4e7d2ece
 1507,,Comet in Europe,"Pingré 1783, p. 482",excerpt: https://archive.org/details/comtographieou01ping/page/n501,p. 482,checked,2026-12-26,9a4e7d2ece
@@ -6854,6 +6892,8 @@ year,when,title,citation,key,where,level,checked,print
 1517,Mar 19,Fire-like vapor in the southwest,"Yau 1988, App. V no. 395",1988PhDT........52Y,p. 283,matched,2026-12-25,7c4f2b21ec
 1517,Mar 20,Fire-like vapor in the south,Joseon wangjo sillok (Jungjong),excerpt: https://sillok.history.go.kr/id/kka_11202028_006,book 27,checked,2026-12-26,962db5f2e7
 1517,Mar 20,Fire-like vapor in the south,"Yau 1988, App. V no. 396",1988PhDT........52Y,p. 283,matched,2026-12-25,962db5f2e7
+1517,Oct 12,A star fell on the night of a deadly hailstorm,Ming zhaodai dianze,excerpt: https://archive.org/details/02079797.cn/page/n36,,checked,2026-12-28,509ce5f4aa
+1518,,A star became a stone at Xiongzhou,"Gujin tushu jicheng, Shuzheng dian 56",papers/processed/wikisource-chapters,,used,2026-12-28,1af3fa569b
 1518,Feb 28,A stone fell at Linshui,"Mingshi 28, fallen stones",wikisource,,checked,2026-12-25,ce1dc7ccbd
 1518,Jan 17,Red vapor turning white at Ruizhou,Mingshi 28,excerpt: https://archive.org/details/06056953.cn/page/n83,,checked,2026-12-26,442a3758c2
 1518,Jan 17,Red vapor turning white at Ruizhou,"Yau 1988, App. V no. 397",1988PhDT........52Y,p. 283,matched,2026-12-25,d697123aa9
@@ -7284,9 +7324,11 @@ year,when,title,citation,key,where,level,checked,print
 1539,Nov-Dec,Stars fell like rain at Puxian,Shanxi tongzhi 163,excerpt: https://archive.org/details/06046201.cn/page/n26,,checked,2026-12-25,05462aae8f
 1540,Jan 3,A sign in the evening sky at Hamburg,Link 1962,Link:1962a,p. 353,used,2026-12-25,cec590da84
 1540,May-Jun,Sky drum and star rain at Zaoqiang,Ahn 2005,Ahn:2005a,,checked,2026-12-25,57755d5830
+1540,May-Jun,Sky drum and star rain at Zaoqiang,Mingshi 27,corpus KR2a0038,,used,2026-12-28,f244e9a841
 1541,Aug 21,Comet in Europe,Hasegawa 1980 no. 907,Hasegawa:1980a,p. 85,used,2026-12-25,f560a15c2d
 1541,Aug 21,Comet in Europe,Lubienietzki 1667,excerpt: https://archive.org/details/bub_gb_pip8vNxbypsC/page/n400,p. 344,checked,2026-12-26,f560a15c2d
 1541,Aug 21,Comet in Europe,"Pingré 1783, p. 501",excerpt: https://archive.org/details/comtographieou01ping/page/n520,p. 501,checked,2026-12-26,f560a15c2d
+1541,Sep-Oct,A star fell on a house at Xingning,"Gujin tushu jicheng, Shuzheng dian 56",papers/processed/wikisource-chapters,,used,2026-12-28,cfa7d374bc
 1542,Apr 21,Fire-like vapor in the southeast,Joseon wangjo sillok (Jungjong),excerpt: https://sillok.history.go.kr/id/kka_13704007_003,book 98,checked,2026-12-26,a01841c317
 1542,Apr 21,Fire-like vapor in the southeast,"Yau 1988, App. V no. 525",1988PhDT........52Y,p. 293,matched,2026-12-25,a01841c317
 1542,Feb 17,Flaming vapor lit the ground in the northeast,Joseon wangjo sillok (Jungjong),excerpt: https://sillok.history.go.kr/id/kka_13702003_003,book 97,checked,2026-12-26,8af4b0eccd
@@ -7616,6 +7658,7 @@ year,when,title,citation,key,where,level,checked,print
 1560,Mar 23,Fire-like vapors in the southeast and southwest,Joseon wangjo sillok (Myeongjong),excerpt: https://sillok.history.go.kr/id/kma_11502027_002,book 26,checked,2026-12-26,ee9bcb485a
 1560,Mar 23,Fire-like vapors in the southeast and southwest,"Yau 1988, App. V no. 639",1988PhDT........52Y,p. 302,matched,2026-12-25,ee9bcb485a
 1560,Mar 29,A wonderful figure in the sky,Silverman 1998,factcheck_2026-12-20c,,checked,2026-12-25,c74fd4904e
+1560,summer,A fallen stone that moved and vanished at Huating,"Gujin tushu jicheng, Shuzheng dian 56",papers/processed/wikisource-chapters,,used,2026-12-28,ed6fe22db5
 1561,Dec 28,Great aurora over Germany and Switzerland,Silverman 1998,factcheck_2026-12-20c,,checked,2026-12-25,7376d23d13
 1561,May 18,A strange star pierces the Moon,"Nochikagami 8, p. 570",excerpt: https://dl.ndl.go.jp/pid/991115/1/570,,used,2026-12-26,97d5f0b1fe
 1561,Nov 8,Fire-like vapor in the southwest,Joseon wangjo sillok (Myeongjong),excerpt: https://sillok.history.go.kr/id/kma_11610002_001,book 27,checked,2026-12-26,6238a0c769
@@ -7684,6 +7727,7 @@ year,when,title,citation,key,where,level,checked,print
 1567,May 7,Fire-like vapors in four directions,Joseon wangjo sillok (Myeongjong),excerpt: https://sillok.history.go.kr/id/kma_12203029_001,book 34,checked,2026-12-26,20403445c4
 1567,May 7,Fire-like vapors in four directions,"Yau 1988, App. V no. 662",1988PhDT........52Y,p. 304,matched,2026-12-25,20403445c4
 1567,spring,Black spots jostling in the Sun,Yau & Stephenson 1988 no. 149,Yau:1988a,,checked,2026-12-25,6682324c09
+1568,,A star fell by day at Loufan,"Gujin tushu jicheng, Shuzheng dian 56",papers/processed/wikisource-chapters,,used,2026-12-28,e0743d2bbb
 1568,Apr 6,Two black stones fell at Xincheng,"Mingshi 28, fallen stones",excerpt: https://archive.org/details/06056953.cn/page/n50,,checked,2026-12-25,2dc7252337
 1568,Mar 26,A fiery globe after sunset over Transylvania,"Bielz, Naturbegebenheiten in Siebenbürgen (1862-63), vol. 13, p. 99",excerpt: https://archive.org/details/verhandlung1315186264sieb/page/n112,,checked,2026-12-25,f80e6183ac
 1568,Sep 18,Sky split open northwest of Jiangzhou,Mingshi 27,excerpt: https://archive.org/details/06056952.cn/page/n96,,checked,2026-12-26,06e24047a7
@@ -7753,6 +7797,7 @@ year,when,title,citation,key,where,level,checked,print
 1573,Jul,Broom star,Gujin tushu jicheng 56,"excerpt: https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/46",,used,2026-12-25,372dafdf1d
 1573,Jul,Broom star,Hasegawa 1980 no. 928,Hasegawa:1980a,p. 85,used,2026-12-25,372dafdf1d
 1573,Jul,Broom star,"Pingré 1783, p. 511",Pingre:1783a,PDF p. 531,used,2026-12-25,372dafdf1d
+1574,,A stone that sparkled fell at Shouyang,"Gujin tushu jicheng, Shuzheng dian 56",papers/processed/wikisource-chapters,,used,2026-12-28,a0a08db9a1
 1574,1570-1579,Sky red on all sides before a famine,"Dutt 1898, p. 394",excerpt: https://archive.org/details/kingsofkashmira03kalhuoft/page/n417,p. 394,checked,2026-12-26,bb10fce4a5
 1574,1570-1579,Sky red on all sides before a famine,"Suka, Rajatarangini",excerpt: https://archive.org/details/kingsofkashmira03kalhuoft/page/n417,p. 394,checked,2026-12-26,bb10fce4a5
 1574,Feb 2,War and slaughter in the clouds at Candlemas,Link 1962,Link:1962a,p. 365,used,2026-12-25,57da517951
@@ -7811,6 +7856,8 @@ year,when,title,citation,key,where,level,checked,print
 1578,Nov-Dec,Broom star in the east,Ho 1962 no. 569,Ho:1962a,p. 212,checked,2026-12-25,d3c4ca5fdc
 1578,Nov-Dec,Broom star in the east,Jeungbo munheon bigo 6,excerpt: https://archive.org/details/chungbomunhonpig048800/page/n54,,used,2026-12-25,d3c4ca5fdc
 1578,Sep 21,A great new star reported to the king of Denmark,"Danske Magazin 2, p. 204",excerpt: https://archive.org/details/danskemagazin01unkngoog/page/n610,p. 204,used,2026-12-26,e3b9a6a389
+1579,,A round black stone fell at Ronghe,"Gujin tushu jicheng, Shuzheng dian 56",papers/processed/wikisource-chapters,,used,2026-12-28,7859c73115
+1579,,A round black stone fell at Ronghe,"Gujin tushu jicheng, Zhifang dian 330",papers/processed/wikisource-chapters,,used,2026-12-28,7859c73115
 1579,,Broom star,Gujin tushu jicheng 56,"excerpt: https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/47",,used,2026-12-25,2277e72df8
 1579,,Broom star,Hasegawa & Nakano 2001,factcheck_2026-12-20c,,used,2026-12-25,2277e72df8
 1579,,Broom star,Hasegawa 1980 no. 933,Hasegawa:1980a,p. 85,used,2026-12-25,2277e72df8
@@ -7941,6 +7988,7 @@ year,when,title,citation,key,where,level,checked,print
 1588,Oct 13,Aurora that did not climb high at Hven,"Tycho Brahe, Meteorologisk dagbog (1876), p. 112",excerpt: https://archive.org/details/meteorologiskeda00brahuoft/page/n129,p. 112,checked,2026-12-26,7a57d96aae
 1588,Oct 18,"Sun, Moon and a large star in a row","Gujin tushu jicheng, Zhifang dian 272","excerpt: https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_084_(1700-1725).djvu/58",,checked,2026-12-26,247ba97dd8
 1588,Oct 24,Aurora between clouds at Hven,"Tycho Brahe, Meteorologisk dagbog (1876), p. 113",excerpt: https://archive.org/details/meteorologiskeda00brahuoft/page/n130,p. 113,checked,2026-12-26,c6f41b94a8
+1588,Oct-Nov,"Three days of thunder, then a stone at Kelan","Gujin tushu jicheng, Shuzheng dian 56",papers/processed/wikisource-chapters,,used,2026-12-28,7519a06bd8
 1588,Sep 25,A great many aurorae at Hven,"Tycho Brahe, Meteorologisk dagbog (1876), p. 111",excerpt: https://archive.org/details/meteorologiskeda00brahuoft/page/n128,p. 111,checked,2026-12-26,e1d57c0b08
 1589,Aug 31,Aurora in the north at the end of August at Hven,"Tycho Brahe, Meteorologisk dagbog (1876), p. 131",excerpt: https://archive.org/details/meteorologiskeda00brahuoft/page/n148,p. 131,checked,2026-12-26,c9da638c2c
 1589,Dec 12,Aurora in a light north wind at Hven,"Tycho Brahe, Meteorologisk dagbog (1876), p. 137",excerpt: https://archive.org/details/meteorologiskeda00brahuoft/page/n154,p. 137,checked,2026-12-26,bdee0fe04e
@@ -8039,9 +8087,14 @@ year,when,title,citation,key,where,level,checked,print
 1595,Apr 30,Fire-like vapor among clouds in the northeast,"Yau 1988, App. V no. 678",1988PhDT........52Y,p. 306,matched,2026-12-25,3cf481f427
 1595,Aug 24-25,A large star in the east with small stars gathered round it,"Gujin tushu jicheng, Shuzheng dian 56","excerpt: https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/48",,checked,2026-12-26,a704a1a295
 1595,Feb 10,Saturn measured among auroras at Hven,"Tycho Brahe, Historia coelestis (1666), p. 699",excerpt: https://archive.org/details/den-kbd-pil-220022001400-001/page/n854,p. 699,checked,2026-12-26,4051015615
+1595,Jul 21,A steaming hole and a black stone at Zhaohua,"Gujin tushu jicheng, Shuzheng dian 56",papers/processed/wikisource-chapters,,used,2026-12-28,827634349f
+1595,Jul 21,A steaming hole and a black stone at Zhaohua,Sichuan tongzhi 38,papers/processed/wikisource-chapters,,used,2026-12-28,827634349f
 1595,Mar 20,Fire-like vapors in the southeast and southwest,Joseon wangjo sillok (Seonjo),excerpt: https://sillok.history.go.kr/id/kna_12802010_005,book 60,checked,2026-12-26,091c3ea316
 1595,Mar 20,Fire-like vapors in the southeast and southwest,"Yau 1988, App. V no. 677",1988PhDT........52Y,p. 306,matched,2026-12-25,091c3ea316
 1596,,Comet foretold drought and dearth,"Abu'l Fazl, Akbarnama",excerpt: https://archive.org/details/in.ernet.dli.2015.189291/page/n1103,,used,2026-12-25,0a149073d9
+1596,Aug 13,"Mira, the star of Fabricius in Cetus","GCVS, omi Cet",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,c993ea79e9
+1596,Aug 13,"Mira, the star of Fabricius in Cetus","Kepler, Opera omnia 2, ed. Frisch 1859",excerpt: https://archive.org/details/joanniskeplerias02kepl/page/n613,p. 598,used,2026-12-28,c993ea79e9
+1596,Aug 13,"Mira, the star of Fabricius in Cetus",Neuhäuser et al. 2024,Neuhauser:2024a,PDF pp. 15-17,used,2026-12-28,c993ea79e9
 1596,Aug 5,Broom star in the northwest,"Colín & Pastells, Labor evangélica 2, p. 93",excerpt: https://archive.org/details/laborevangelicam02coli/page/n100,,used,2026-12-25,49d12364fa
 1596,Aug 5,Broom star in the northwest,"Dai Viet su ky toan thu, Ban ky 17",excerpt: https://archive.org/details/dai-viet-su-ky-toan-thu_202604/%C4%90%E1%BA%A1i%20Vi%E1%BB%87t%20s%E1%BB%AD%20k%C3%BD%20to%C3%A0n%20th%C6%B0%20vol%209/page/n51/mode/1up,,used,2026-12-25,49d12364fa
 1596,Aug 5,Broom star in the northwest,"David Fabricius, Calendarium historicum (Emden yearbook 6), p. 107",excerpt: https://archive.org/details/Jahrbuch_der_Gesellschaft_fr_Bildende-6/page/n266,,used,2026-12-25,49d12364fa
@@ -8225,6 +8278,9 @@ year,when,title,citation,key,where,level,checked,print
 1608,May 10,Dark dot like a pear in a hazy Sun,Yau & Stephenson 1988 no. 157,Yau:1988a,p. 191,matched,2026-12-25,313fafc466
 1609,,Comet in the southwest,Hasegawa 1980 no. 957,Hasegawa:1980a,p. 86,used,2026-12-25,c9df299c12
 1609,,Comet in the southwest,Mingshi 27,excerpt: https://archive.org/details/nlc-892-cbm0194-367262/page/n58,,used,2026-12-25,c9df299c12
+1609,Feb 15-Mar 4,Mira seen again by Fabricius,"GCVS, omi Cet",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,95c11e1b3f
+1609,Feb 15-Mar 4,Mira seen again by Fabricius,"Kepler, Opera omnia 2, ed. Frisch 1859",excerpt: https://archive.org/details/joanniskeplerias02kepl/page/n618,pp. 603-604,used,2026-12-28,95c11e1b3f
+1609,Feb 15-Mar 4,Mira seen again by Fabricius,Neuhäuser et al. 2024,Neuhauser:2024a,PDF pp. 13-14,used,2026-12-28,95c11e1b3f
 1609,Oct 26,Another evening aurora at Osteel,"David Fabricius, Calendarium historicum (Emden yearbook 6), p. 122",excerpt: https://archive.org/details/Jahrbuch_der_Gesellschaft_fr_Bildende-6/page/n281,p. 122,checked,2026-12-26,06577c01a7
 1609,Oct 7,Blood-red in the west all night at Osteel,"David Fabricius, Calendarium historicum (Emden yearbook 6), p. 122",excerpt: https://archive.org/details/Jahrbuch_der_Gesellschaft_fr_Bildende-6/page/n281,p. 122,checked,2026-12-26,ea94e5a093
 1610,Feb,A burning sky over Bistritz,Link 1964,Link:1964a,p. 509,used,2026-12-25,4a584a97b8
@@ -8338,6 +8394,7 @@ year,when,title,citation,key,where,level,checked,print
 1618,Nov 16,Great comet of 1618,"al-Jurmuzi, al-Nubdha al-mushira",excerpt: https://github.com/OpenITI/1100AH/blob/master/data/1077Jurmuzi/1077Jurmuzi.NubdhaMushira/1077Jurmuzi.NubdhaMushira.Zaydiyya0000093-ara1,,used,2026-12-25,f8feeead45
 1618,Nov 17,Flame-like vapors in the northwest and northeast,Joseon wangjo sillok (Gwanghaegun),excerpt: https://sillok.history.go.kr/id/koa_11010001_002,book 48,checked,2026-12-26,2fbe4ab031
 1618,Nov 17,Flame-like vapors in the northwest and northeast,"Yau 1988, App. V no. 708",1988PhDT........52Y,p. 309,matched,2026-12-25,2fbe4ab031
+1618,Nov 22,A stone fell outside a gate of Nanjing,Mingshi 27,corpus KR2a0038,,used,2026-12-28,1066d46a15
 1618,Nov 24,A star like Venus beside the comet at Goa,Kirwitzer 1620,Kirwitzer:1620a,pp. 12-14,checked,2026-12-27,e9581f4a9f
 1618,Nov 24,A star like Venus beside the comet at Goa,Riccioli 1651,excerpt: https://archive.org/details/bub_gb_KcKeqsUu7FwC/page/n159,p. 132,checked,2026-12-27,e9581f4a9f
 1618,Nov 24,A star like Venus beside the comet at Goa,Zsoldos 2020,Zsoldos:2020a,PDF p. 4,checked,2026-12-27,e9581f4a9f
@@ -8370,6 +8427,7 @@ year,when,title,citation,key,where,level,checked,print
 1621,May 22,Red star in the east,Mingshi 27,excerpt: https://github.com/kanripo/KR2a0038/blob/master/KR2a0038_027.txt,,used,2026-12-26,87add25f5a
 1621,May 23,Black vapor rocking in the Sun,Ming shilu,excerpt: https://archive.org/details/nlc-892-cbm0197-367419/page/n102,,checked,2026-12-26,a7b0a3d20a
 1621,May 23,Black vapor rocking in the Sun,Yau & Stephenson 1988 no. 168,Yau:1988a,p. 192,checked,2026-12-26,a7b0a3d20a
+1622,,A stone went three chi into the ground at Jingmen,Huguang tongzhi 1,papers/processed/wikisource-chapters,,used,2026-12-28,a454c2e263
 1622,Feb 15,A bright and clear sky at night in Heidelberg,Link 1964,Link:1964a,p. 515,used,2026-12-25,9d13b9bb09
 1622,Feb 3,"A fiery sunset, then a terrible aurora",Link 1964,Link:1964a,p. 514,used,2026-12-25,e592f290fc
 1622,Jun,The Moon and a star seen inside the Sun,Yau & Stephenson 1988 no. 169,Yau:1988a,p. 192,matched,2026-12-25,3f26fe4018
@@ -8537,6 +8595,10 @@ year,when,title,citation,key,where,level,checked,print
 1630,Jun 8,A star at noon on the birthday of Charles II,Britanniae natalis 1630,excerpt: https://archive.org/details/bim_early-english-books-1475-1640_britanni-natalis_oxford-university_1630/page/n29,"p. 24, misprinted 16",used,2026-12-26,495a34d154
 1630,Jun 8,A star at noon on the birthday of Charles II,Soria et al. 2013,Soria:2013b,PDF p. 1,checked,2026-12-25,4570c4a2c2
 1631,Feb 25,Black spot in the Sun,Yau & Stephenson 1988 no. 174,Yau:1988a,p. 193,matched,2026-12-25,9326ef7b51
+1631,Oct 14,Mira as bright as Menkar,"GCVS, omi Cet",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,41875c5cb4
+1631,Oct 14,Mira as bright as Menkar,Neuhäuser et al. 2024,Neuhauser:2024a,PDF p. 30,used,2026-12-28,41875c5cb4
+1631,Oct 14,Mira as bright as Menkar,Pingré 1901,excerpt: https://archive.org/details/annalescelestedu00ping/page/n103,p. 86,used,2026-12-28,41875c5cb4
+1631,Oct 14,Mira as bright as Menkar,"Schickard, in Historia coelestis 1666",excerpt: https://archive.org/details/den-kbd-pil-220022001400-001/page/n1113,p. 954,used,2026-12-28,41875c5cb4
 1631,Sep 21,Blue-green vapor over a battle,Qingshi gao 39,excerpt: https://archive.org/details/02078278.cn/page/n19,,checked,2026-12-26,c16b729fb5
 1631,Sep 21,Blue-green vapor over a battle,"Yau 1988, App. V no. 779",1988PhDT........52Y,p. 315,matched,2026-12-25,c16b729fb5
 1632,Jun 1,Two morning stars rise together at Zhangzhou,Fujian tongzhi 65,excerpt: https://archive.org/details/06041773.cn/page/n147,,checked,2026-12-26,808bbabba7
@@ -8559,6 +8621,10 @@ year,when,title,citation,key,where,level,checked,print
 1637,,Several black spots in the Sun,Yau & Stephenson 1988 no. 176,Yau:1988a,p. 193,matched,2026-12-25,599c6ca6aa
 1637,Aug 27,A star that went through the Moon,"Ota Nanpo, Ichiwa ichigen",excerpt: https://dl.ndl.go.jp/pid/993339/1/178,p. 349,checked,2026-12-26,728f7b05e6
 1637,Jul 28,Dozens of small meteors before dawn,Ahn 2005,Ahn:2005a,,checked,2026-12-25,314cc9e885
+1638,Dec 20-21,"Mira at a lunar eclipse, seen by Holwarda",Argelander 1869,excerpt: https://archive.org/details/astronomischebe01bonngoog/page/n331,p. 321,used,2026-12-28,9c01b08912
+1638,Dec 20-21,"Mira at a lunar eclipse, seen by Holwarda","GCVS, omi Cet",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,9c01b08912
+1638,Dec 20-21,"Mira at a lunar eclipse, seen by Holwarda","Hevelius, Mercurius in Sole visus 1662",excerpt: https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR044351/page/n170,p. 147,used,2026-12-28,9c01b08912
+1638,Dec 20-21,"Mira at a lunar eclipse, seen by Holwarda",Neuhäuser et al. 2024,Neuhauser:2024a,PDF p. 30,used,2026-12-28,9c01b08912
 1638,Dec 23,Rows of red bands like swords in the northeast,"Yau 1988, App. V no. 784",1988PhDT........52Y,p. 315,checked,2026-12-25,9f9ce6bb1a
 1638,Dec 9,Black spot and black and blue vapors in the Sun,Mingshi 27,excerpt: https://archive.org/details/06056952.cn/page/n101,,checked,2026-12-26,05bf737dba
 1638,Dec 9,Black spot and black and blue vapors in the Sun,Yau & Stephenson 1988 no. 178,Yau:1988a,p. 193,checked,2026-12-26,05bf737dba
@@ -8698,6 +8764,10 @@ year,when,title,citation,key,where,level,checked,print
 1660,Jan 31,Flame-like vapor in the southeast,Joseon wangjo sillok (Hyeonjong),excerpt: https://sillok.history.go.kr/id/kra_10012020_001,book 1,checked,2026-12-26,fcd17d8086
 1660,Jan 31,Flame-like vapor in the southeast,"Yau 1988, App. V no. 801",1988PhDT........52Y,p. 317,matched,2026-12-25,fcd17d8086
 1660,Oct 4,Red star fell with a crash in the afternoon,Yueshi bian 1,wikisource,,checked,2026-12-25,4fa8bbf0e2
+1660,Oct-Nov,"Mira named by Hevelius, and its period","Boulliau, in Phil. Trans. 1667",excerpt: https://archive.org/details/philosophicaltra1166roya/page/n405,pp. 381-382,used,2026-12-28,c18e1a5b24
+1660,Oct-Nov,"Mira named by Hevelius, and its period","GCVS, omi Cet",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,c18e1a5b24
+1660,Oct-Nov,"Mira named by Hevelius, and its period","Hevelius, Mercurius in Sole visus 1662",excerpt: https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR044351/page/n174,"pp. 147, 151",used,2026-12-28,c18e1a5b24
+1660,Oct-Nov,"Mira named by Hevelius, and its period",Neuhäuser et al. 2024,Neuhauser:2024a,p. 9,used,2026-12-28,c18e1a5b24
 1661,Aug-Sep,A stone fell into a bedroom,Yau et al. 1994,Yau:1994a,,checked,2026-12-25,67f3a69aeb
 1661,Dec 14,Guest star moving from Nü to Xu,Hasegawa 1980 no. 985,Hasegawa:1980a,p. 87,used,2026-12-25,99799bbe87
 1661,Dec 14,Guest star moving from Nü to Xu,Jeungbo munheon bigo 6,excerpt: https://archive.org/details/chungbomunhonpig048800/page/n42,,used,2026-12-25,99799bbe87
@@ -8705,6 +8775,10 @@ year,when,title,citation,key,where,level,checked,print
 1661,Feb 3,Comet of February 1661,Hasegawa 1980 no. 984,Hasegawa:1980a,p. 87,used,2026-12-25,0b4e96c7f9
 1661,Feb 3,Comet of February 1661,"Hevelius, Cometographia",Hevelius:1668a,"pp. 458-459, 720-724, 892-894",checked,2026-12-27,6128fa76e0
 1661,Feb 3,Comet of February 1661,Jeungbo munheon bigo 6,excerpt: https://archive.org/details/chungbomunhonpig048800/page/n56,,used,2026-12-25,0b4e96c7f9
+1662,Apr 18-19,"R Hydrae, measured by Hevelius","GCVS, R Hya",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,2ef383e644
+1662,Apr 18-19,"R Hydrae, measured by Hevelius","Hevelius, Machina coelestis 2 (1679)",excerpt: https://archive.org/details/Machinacoelesti2Heve/page/n542,p. 413,used,2026-12-28,2ef383e644
+1662,Apr 18-19,"R Hydrae, measured by Hevelius",Maraldi 1709,excerpt: https://archive.org/details/histoiredelacad09laca/page/n177,p. 36,used,2026-12-28,2ef383e644
+1662,Apr 18-19,"R Hydrae, measured by Hevelius",Zijlstra et al. 2002,excerpt: https://arxiv.org/abs/astro-ph/0203328,Sect. 3,used,2026-12-28,2ef383e644
 1662,Dec 15,A pillar of fire over Scheibenberg,Link 1964,Link:1964a,p. 531,used,2026-12-25,951a5562dd
 1662,Jun 18,A star passes through the Moon over Shanxi,Shanxi tongzhi 163,wikisource,,checked,2026-12-25,88efe853dd
 1662,Mar 13,Three fiery pillars over Kaschau until midnight,Link 1964,Link:1964a,p. 531,used,2026-12-25,529840ed15
@@ -8763,6 +8837,9 @@ year,when,title,citation,key,where,level,checked,print
 1666,Sep 7,Stars fell like rain,"Dai Viet su ky toan thu, Ban ky 19",excerpt: https://archive.org/details/dai-viet-su-ky-toan-thu_202604/%C4%90%E1%BA%A1i%20Vi%E1%BB%87t%20s%E1%BB%AD%20k%C3%BD%20to%C3%A0n%20th%C6%B0%20vol%2010/page/n9/mode/1up,,checked,2026-12-25,e51ea8c37b
 1666,winter,Winter comet of 1666,Hasegawa 1980 no. 988,Hasegawa:1980a,p. 87,used,2026-12-25,363cd253a2
 1666,winter,Winter comet of 1666,Jeungbo munheon bigo 6,excerpt: https://archive.org/details/chungbomunhonpig048800/page/n57,,used,2026-12-25,363cd253a2
+1667,,"Algol, Montanari's changing star in Medusa's head","GCVS, bet Per",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,bb5345801f
+1667,,"Algol, Montanari's changing star in Medusa's head","Montanari 1671, pp. 374-375",excerpt: https://archive.org/details/prosedesignoriac00zani/page/n400,pp. 374-375,used,2026-12-28,bb5345801f
+1667,,"Algol, Montanari's changing star in Medusa's head","Zsoldos 2020, pp. 231-232",Zsoldos:2020a,pp. 231-232,checked,2026-12-28,bb5345801f
 1667,Feb 12,Red glow from the northeast to the northwest,Sangang shilue,excerpt: https://zh.wikisource.org/wiki/%E4%B8%89%E5%B2%A1%E8%AD%98%E7%95%A5/%E5%8D%B705,,checked,2026-12-26,93e7518a63
 1667,Feb 12,Red glow from the northeast to the northwest,"Yau 1988, App. V no. 803",1988PhDT........52Y,p. 317,checked,2026-12-25,93e7518a63
 1668,Apr 10,Two bright stars lost from the ship Argo,Montanari 1671,excerpt: https://archive.org/details/bim_eighteenth-century_philosophical-transacti_royal-society-great-bri_1732_1/page/n333,p. 247,used,2026-12-26,8191016a2e
@@ -8788,6 +8865,11 @@ year,when,title,citation,key,where,level,checked,print
 1669,Aug 23,A star like a torch over Pyeongan,"Seungjeongwon ilgi, 1669",excerpt: https://kyudb.snu.ac.kr/pf01/rendererImg.do?item_cd=SJW&book_cd=GK12788_00&vol_no=0216&page_no=082b,,checked,2026-12-25,f2b193aa66
 1669,Aug 8,A trailing light over Edo at dusk,"Hayashi Gahō, Kokushikan nichiroku, 1669",excerpt: https://dl.ndl.go.jp/pid/2579683/1/45,,checked,2026-12-25,e8cb90f1c8
 1669,Feb 13,The watchman of Weissenfels saw a bloody rod in the Moon,Link 1964,Link:1964a,p. 533,used,2026-12-25,63684dd5b8
+1670,Apr,"R Hydrae, marked by Montanari on his star atlas",Argelander 1869,excerpt: https://archive.org/details/astronomischebe01bonngoog/page/n351,p. 341,used,2026-12-28,baf220ac81
+1670,Apr,"R Hydrae, marked by Montanari on his star atlas","GCVS, R Hya",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,baf220ac81
+1670,Apr,"R Hydrae, marked by Montanari on his star atlas",Maraldi 1706,excerpt: https://archive.org/details/histoiredelacad06laca/page/n294,pp. 115-116,used,2026-12-28,baf220ac81
+1670,Apr,"R Hydrae, marked by Montanari on his star atlas",Maraldi 1709,excerpt: https://archive.org/details/histoiredelacad09laca/page/n177,p. 36,used,2026-12-28,baf220ac81
+1670,Apr,"R Hydrae, marked by Montanari on his star atlas",Zijlstra et al. 2002,excerpt: https://arxiv.org/abs/astro-ph/0203328,Sect. 3,used,2026-12-28,baf220ac81
 1670,Apr 12,"Two crosses over Wismar, a red army near Stralsund",Link 1964,Link:1964a,p. 533,used,2026-12-25,38cde5c09d
 1670,Feb 11,"A new star with rays, from 6 to 9 in the evening",Dutch newspaper of 27 February 1670,excerpt: https://resolver.kb.nl/resolve?urn=ddd:010926928:mpeg21:a0003,,checked,2026-12-26,cfbd7e4293
 1670,Feb 17,A star falls and lights Shanghai,"Yao Tinglin, Linian ji",excerpt: https://github.com/garychowcmu/daizhigev20/blob/master/%E5%8F%B2%E8%97%8F/%E5%BF%97%E5%AD%98%E8%AE%B0%E5%BD%95/%E5%8E%86%E5%B9%B4%E8%AE%B0.txt,,checked,2026-12-25,5f7e939ff1
@@ -8940,6 +9022,8 @@ year,when,title,citation,key,where,level,checked,print
 1686,Aug,Strange star moving to Liu,Qingshi gao,excerpt: https://archive.org/details/02078278.cn/page/n2,,used,2026-12-25,22ae211675
 1686,Aug,Strange star moving to Liu,"Yahya b. al-Husayn, Bahjat al-zaman",excerpt: https://github.com/OpenITI/1100AH/blob/master/data/1100YahyaIbnQasim/1100YahyaIbnQasim.BahjatZaman/1100YahyaIbnQasim.BahjatZaman.Zaydiyya0000094-ara1.completed,,used,2026-12-25,22ae211675
 1686,Jan 23,A flame as wide as four burning houses in the Rheingau,Link 1964,Link:1964a,p. 537,used,2026-12-25,7a2f287a98
+1686,Oct 19,"Chi Cygni, found to vary by Kirch","GCVS, chi Cyg",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,f06fc780ba
+1686,Oct 19,"Chi Cygni, found to vary by Kirch",Kirch 1710,excerpt: https://digilib.bbaw.de/digitallibrary/digilib.html?fn=/silo10/Bibliothek.tiff/01-misc/1/tif/&pn=233,pp. 208-210,used,2026-12-28,f06fc780ba
 1687,Jun 24,Blue vapor across the sky at Qiongzhou,"Yau 1988, App. V no. 816",1988PhDT........52Y,p. 318,matched,2026-12-25,899e289b5e
 1688,Apr 30,Star seen by day in an eclipse at Jiaocheng,Shanxi tongzhi 163,excerpt: https://archive.org/details/06046201.cn/page/n89,,checked,2026-12-26,f4f77c07cf
 1688,Feb 13,The Sasagase stone fell by a temple,Inseki-japan n.d.,web: https://inseki-japan.blogspot.com,,checked,2026-12-25,e614f0da44
@@ -9012,6 +9096,9 @@ year,when,title,citation,key,where,level,checked,print
 1703,Nov 5,Flame-like vapors in the southeast and southwest,Joseon wangjo sillok (Sukjong),excerpt: https://sillok.history.go.kr/id/ksa_12909026_001,book 38,checked,2026-12-26,9e0daf372a
 1703,Nov 5,Flame-like vapors in the southeast and southwest,"Yau 1988, App. V no. 818",1988PhDT........52Y,p. 318,matched,2026-12-25,9e0daf372a
 1704,Aug 29,A fire like a wind on the outskirts of Tarim,"al-Saqqaf 1940, vol. 2, pp. 54, 68",excerpt: https://archive.org/details/AAlexandrina-076418,"vol. 2, pp. 54, 68",used,2026-12-26,f6e16a92a1
+1704,Mar-May,"R Hydrae, recognized as a variable by Maraldi","GCVS, R Hya",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,a1385cb75f
+1704,Mar-May,"R Hydrae, recognized as a variable by Maraldi",Maraldi 1706,excerpt: https://archive.org/details/histoiredelacad06laca/page/n295,pp. 115-116,used,2026-12-28,a1385cb75f
+1704,Mar-May,"R Hydrae, recognized as a variable by Maraldi",Zijlstra et al. 2002,excerpt: https://arxiv.org/abs/astro-ph/0203328,p. 1,used,2026-12-28,a1385cb75f
 1705,,Comet foretold Aurangzeb's death,"Manucci, Storia do Mogor (tr. Irvine 1907-08), vol. 4, p. 247",excerpt: https://archive.org/details/storiadomogororm04manu/page/n288,,used,2026-12-25,a25b4b2dc6
 1705,Nov,A star became a stone at Geumseong,"Sukjong sillok 42, ksa_13111015_001",excerpt: https://sillok.history.go.kr/id/ksa_13111015_001,,checked,2026-12-25,d5b5bd8b38
 1706,Dec 10,A fire in the sky lit the castle of Szepesvár,"Réthly, Időjárási események 1701-1800, p. 37",excerpt: https://real-eod.mtak.hu/20021/,,checked,2026-12-25,34ab365ce6
@@ -9306,6 +9393,9 @@ year,when,title,citation,key,where,level,checked,print
 1778,Sep 22,Bright aurora over Lanzarote,"Vázquez & Vaquero 2010, p. 434",Vazquez:2010a,p. 434,checked,2026-12-25,42d5880713
 1779,Jan,Comet 1779,Hasegawa 1980 no. 1051,Hasegawa:1980a,p. 88,used,2026-12-25,a2cb87dc7b
 1779,Jan,Comet 1779,"Messier, Histoire de l'Académie royale des sciences 1779",excerpt: https://archive.org/details/histoiredelacad79hist/page/n429,,used,2026-12-25,a2cb87dc7b
+1779,Oct-Nov,Mira at its brightest recorded maximum,"GCVS, omi Cet",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,e0c2c76b4c
+1779,Oct-Nov,Mira at its brightest recorded maximum,Herschel 1780,excerpt: https://archive.org/details/per_abstracts-of-the-papers-printed-in-the-philoso_1780_70_0/page/n45,pp. 338-343,used,2026-12-28,e0c2c76b4c
+1779,Oct-Nov,Mira at its brightest recorded maximum,Neuhäuser et al. 2024,Neuhauser:2024a,"PDF pp. 21, 24",used,2026-12-28,e0c2c76b4c
 1780,Jul 9,A whizzing aurora over New Haven,"Stiles, Literary Diary 2, pp. 444-445",excerpt: https://archive.org/details/literarydiaryofe02stil/page/n457,p. 444,checked,2026-12-26,4c3f66274e
 1780,May 19,New England's Dark Day,McMurry et al. 2007,McMurry:2007a,,used,2026-12-25,a0ef802de3
 1780,May 19,New England's Dark Day,Williams 1785,excerpt: https://archive.org/details/mobot31753002119144/page/n286,p. 234,used,2026-12-26,a0ef802de3
@@ -9326,9 +9416,16 @@ year,when,title,citation,key,where,level,checked,print
 1781,Oct,Comet 1781 II,"Méchain, Mémoires de l'Académie royale des sciences (1782)",excerpt: https://archive.org/details/histoiredelacad82hist/page/n800,,used,2026-12-25,f68e09d4ad
 1781,Sep 25,"A rayed aurora at Cambridge, Massachusetts",Gannett 1785,excerpt: https://archive.org/details/mobot31753002119144/page/n383,p. 328,checked,2026-12-26,c993fa69dc
 1781,Sep 25,"A rayed aurora at Cambridge, Massachusetts",Records of the Moravians 4,excerpt: https://archive.org/details/recordsofthemora04frie/page/n226,p. 1701,checked,2026-12-26,c993fa69dc
+1782,Feb,"R Leonis, Koch's variable in the Lion","GCVS, R Leo",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,93664c11fa
+1782,Feb,"R Leonis, Koch's variable in the Lion","Hoffleit 1997, p. 126",Hoffleit:1997a,p. 126,checked,2026-12-28,93664c11fa
+1782,Feb,"R Leonis, Koch's variable in the Lion","Koch 1790, p. 191",excerpt: https://archive.org/details/berlinerastrono02insgoog/page/n199,"pp. 188, 191",used,2026-12-28,93664c11fa
+1782,Feb,"R Leonis, Koch's variable in the Lion","Pigott 1786, p. 194",excerpt: https://archive.org/details/jstor-106621/page/n6,p. 194,used,2026-12-28,93664c11fa
 1782,Feb 20-Dec 31,Aurorae australes noted at Rio de Janeiro,Sanches Dorta 1797,excerpt: https://archive.org/details/memoriasdaacadem01lisb/page/n373,p. 358,checked,2026-12-26,b983897192
 1782,Feb 20-Dec 31,Aurorae australes noted at Rio de Janeiro,"Vaquero & Trigo 2006, Table I",Vaquero:2006a,PDF p. 6,checked,2026-12-26,b983897192
 1782,May 5,Rayed aurora at Lisbon,"Vaquero & Trigo 2005, Table I no. 12",Vaquero:2005a,PDF p. 3,checked,2026-12-26,f08186342f
+1782,Nov 12,"Algol's fading, timed by Goodricke","GCVS, bet Per",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,8f6bd71cdb
+1782,Nov 12,"Algol's fading, timed by Goodricke",Goodricke 1783,excerpt: https://archive.org/details/jstor-106502/page/n2,pp. 474-482,used,2026-12-28,8f6bd71cdb
+1782,Nov 12,"Algol's fading, timed by Goodricke",Goodricke 1784,excerpt: https://archive.org/details/jstor-106591/page/n2,pp. 287-288,used,2026-12-28,8f6bd71cdb
 1782,Oct 8,Second rayed aurora at Lisbon,"Vaquero & Trigo 2005, Table I no. 13",Vaquero:2005a,PDF p. 3,checked,2026-12-26,b5c1a7c8c4
 1782,Sep-Oct,Stone full of holes fell in a courtyard at Tengxian,Qingshi gao 40,wikisource,,checked,2026-12-25,5aef5c4fc8
 1783,Apr 27,Aurora at Lisbon and Rio de Janeiro,Sanches Dorta 1797,excerpt: https://archive.org/details/memoriasdaacadem01lisb/page/n376,p. 361,used,2026-12-26,1b70e84d68
@@ -9345,6 +9442,14 @@ year,when,title,citation,key,where,level,checked,print
 1784,Jan,Comet 1784,"Méchain, Astronomisches Jahrbuch for 1787",excerpt: https://archive.org/details/berlinerastrono00berlgoog/page/n167,,used,2026-12-25,378c7bba88
 1784,Jul 7-Dec 30,Aurorae australes at Rio de Janeiro,Sanches Dorta 1799a,excerpt: https://archive.org/details/memoriasdaacadem02lisb/page/n370,p. 349,checked,2026-12-26,6bd3783c88
 1784,Jul 7-Dec 30,Aurorae australes at Rio de Janeiro,"Vaquero & Trigo 2006, Table I",Vaquero:2006a,PDF p. 6,checked,2026-12-25,6bd3783c88
+1784,Oct 19,"Delta Cephei, the model of the Cepheids","GCVS, del Cep",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,dc9e877386
+1784,Oct 19,"Delta Cephei, the model of the Cepheids",Goodricke 1786,excerpt: https://archive.org/details/jstor-106614/page/n2,pp. 48-50,used,2026-12-28,dc9e877386
+1784,Sep 10,"Beta Lyrae, Goodricke's variable star","GCVS, bet Lyr",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,95b1d13e8c
+1784,Sep 10,"Beta Lyrae, Goodricke's variable star",Goodricke 1785,excerpt: https://archive.org/details/jstor-106752/page/n1,pp. 153-155,used,2026-12-28,95b1d13e8c
+1784,Sep 10,"Beta Lyrae, Goodricke's variable star",Pigott 1785,excerpt: https://archive.org/details/jstor-106750/page/n1,p. 127,used,2026-12-28,95b1d13e8c
+1784,Sep 10,"Eta Aquilae, Pigott's variable star","GCVS, eta Aql",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,f354563f07
+1784,Sep 10,"Eta Aquilae, Pigott's variable star",Goodricke 1785,excerpt: https://archive.org/details/jstor-106752/page/n1,p. 153,used,2026-12-28,f354563f07
+1784,Sep 10,"Eta Aquilae, Pigott's variable star",Pigott 1785,excerpt: https://archive.org/details/jstor-106750/page/n1,pp. 127-128,used,2026-12-28,f354563f07
 1784,Sep 15,Black and silver arcs over Prague,"Seydl 1954, no. 171",Seydl:1954a,p. 175,used,2026-12-25,c1f08e7993
 1785,Aug 20,A very bright aurora before dawn at Rio de Janeiro,Sanches Dorta 1799b,excerpt: https://archive.org/details/memoriasdaacadem02lisb/page/n394,p. 371,checked,2026-12-26,6c74a20ce9
 1785,Aug 20,A very bright aurora before dawn at Rio de Janeiro,"Vaquero & Trigo 2006, Table I",Vaquero:2006a,PDF p. 6,checked,2026-12-25,0bdc445a14
@@ -9413,8 +9518,16 @@ year,when,title,citation,key,where,level,checked,print
 1794,Mar 7,A star inside the dark part of the Moon,Maskelyne 1794,excerpt: https://archive.org/details/jstor-106913/page/n1,pp. 435-440,used,2026-12-26,6fc53eae1c
 1794,Mar 7,A star inside the dark part of the Moon,Wilkins 1794,excerpt: https://archive.org/details/jstor-106912/page/n2,pp. 429-430,used,2026-12-26,6fc53eae1c
 1795,Aug 27,The Moon covers Jupiter,"Ota Nanpo, Ichiwa ichigen",excerpt: https://dl.ndl.go.jp/pid/993339/1/178,p. 349,checked,2026-12-26,f20d81c584
+1795,Dec 20,Stars flew like rain,Horyaku genraishu,Anonymous:1795a,PDF p. 71,checked,2026-12-28,e67b6b2070
+1795,May 18,"Alpha Herculis, William Herschel's periodic star","GCVS, alf Her",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,53e0e6b6c1
+1795,May 18,"Alpha Herculis, William Herschel's periodic star",Herschel 1796,excerpt: https://archive.org/details/jstor-107014/page/n1,pp. 452-456,used,2026-12-28,53e0e6b6c1
+1795,May 28,"R Coronae Borealis, the star that vanishes","GCVS, R CrB",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,4dc57e01c2
+1795,May 28,"R Coronae Borealis, the star that vanishes",Pigott 1797,excerpt: https://archive.org/details/jstor-106921/page/n5,"pp. 133, 137-140",used,2026-12-28,4dc57e01c2
 1795,Nov,Comet Encke,Hasegawa 1980 no. 1066,Hasegawa:1980a,p. 88,used,2026-12-25,1609426c69
 1795,Nov,Comet Encke,"Herschel, Philosophical Transactions 86",excerpt: https://archive.org/details/jstor-106999/page/n1,,used,2026-12-25,1609426c69
+1795,Sep 25,"R Scuti, Pigott's variable in Sobieski's Shield","Argelander 1847, col. 370",excerpt: https://articles.adsabs.harvard.edu/pdf/1848AN.....26..369A,col. 370,used,2026-12-28,656a914254
+1795,Sep 25,"R Scuti, Pigott's variable in Sobieski's Shield","GCVS, R Sct",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,656a914254
+1795,Sep 25,"R Scuti, Pigott's variable in Sobieski's Shield",Pigott 1797,excerpt: https://archive.org/details/jstor-106921/page/n3,pp. 133-136,used,2026-12-28,656a914254
 1796,Dec 14,Saturn beside the eclipsed Moon in Siam,"Chotmaihet hon (Prachum phongsawadan 8, no. 1)",excerpt: https://th.wikisource.org/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%3APrachum_Phongsawadan_%2808%29_2460.djvu/27,p. 11,checked,2026-12-26,5d4a0d6c13
 1797,Aug,Comet 1797,Hasegawa 1980 no. 1067,Hasegawa:1980a,p. 88,used,2026-12-25,b0c34e9298
 1797,Aug,Comet 1797,Memoir and Correspondence of Caroline Herschel,excerpt: https://archive.org/details/memoircorrespond00hersiala/page/n170,,used,2026-12-25,b0c34e9298
@@ -9459,11 +9572,14 @@ year,when,title,citation,key,where,level,checked,print
 1811,Oct,Great comet of 1811 (Flaugergues),Kyuyo 20,excerpt: https://zh.wikisource.org/wiki/%E7%90%83%E9%99%BD%E8%A8%98%E4%BA%8B/%E5%8D%B7%E4%B9%8B%E4%BA%8C%E5%8D%81,,used,2026-12-25,31b80fcfec
 1811,Oct,Great comet of 1811 (Flaugergues),"Odriozola, Documentos literarios 7",excerpt: https://archive.org/details/coleccindedocume07odri/page/n144,,used,2026-12-25,31b80fcfec
 1811,Oct,Great comet of 1811 (Flaugergues),"Prachum phongsawadan 1, no. 4",excerpt: https://th.wikisource.org/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%3APrachum_Phongsawadan_%2801%29_2457.djvu/280,,used,2026-12-25,31b80fcfec
+1811,Oct,"R Aquarii, Harding's variable star","GCVS, R Aqr",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,8db0ca8b60
+1811,Oct,"R Aquarii, Harding's variable star","Harding 1816, pp. 450-451",excerpt: https://archive.org/details/bub_gb_dnUwAAAAYAAJ/page/n453,pp. 450-451,used,2026-12-28,8db0ca8b60
 1812,Aug,Comet Pons-Brooks,Hasegawa 1980 no. 1075,Hasegawa:1980a,p. 88,used,2026-12-25,061fb5cedc
 1812,Aug,Comet Pons-Brooks,"Zach, Monatliche Correspondenz 26",excerpt: https://archive.org/details/monatlichecorre09zachgoog/page/n272,,used,2026-12-25,061fb5cedc
 1813,Apr,Comet 1813 II,Hasegawa 1980 no. 1076,Hasegawa:1980a,p. 88,used,2026-12-25,de8b1e9071
 1813,Apr,Comet 1813 II,"Wilhelm Olbers, sein Leben und seine Werke 1",excerpt: https://archive.org/details/wilhelmolberssei00olbeuoft/page/n364,,used,2026-12-25,de8b1e9071
 1813,Jun-Jul,A star red as blood for a week,"Brosset, Histoire de la Géorgie 2 (1857), p. 304",excerpt: https://www.digitale-sammlungen.de/en/view/bsb10359542?page=314,p. 304,used,2026-12-26,3942aca07e
+1813,Jun-Jul,A star red as blood for a week,Hokaishi nikki,Anonymous:1795a,PDF p. 29,checked,2026-12-28,8c01dff073
 1815,Apr,Comet Olbers,Hasegawa 1980 no. 1077,Hasegawa:1980a,p. 88,used,2026-12-25,c6c2972fc3
 1815,Apr,Comet Olbers,"Wilhelm Olbers, sein Leben und seine Werke 1",excerpt: https://archive.org/details/wilhelmolberssei00olbeuoft/page/n368,,used,2026-12-25,c6c2972fc3
 1815,Dec 6,Western aurora at Barcelona,"Vaquero et al. 2010, Table 1",Vaquero:2010a,PDF p. 3,checked,2026-12-26,47e3c6d968
@@ -9477,6 +9593,10 @@ year,when,title,citation,key,where,level,checked,print
 1819,Jul,Great comet of 1819 (Tralles),Hasegawa 1980 no. 1080,Hasegawa:1980a,p. 88,used,2026-12-25,cee731cfa9
 1819,Jul,Great comet of 1819 (Tralles),Jeungbo munheon bigo 6,excerpt: https://archive.org/details/chungbomunhonpig048800/page/n59,,used,2026-12-25,cee731cfa9
 1819,Jul,Great comet of 1819 (Tralles),"Wilhelm Olbers, sein Leben und seine Werke 1",excerpt: https://archive.org/details/wilhelmolberssei00olbeuoft/page/n387,,used,2026-12-25,cee731cfa9
+1821,,"Epsilon Aurigae, noticed faint by Fritsch","Fritsch 1821, p. 252",excerpt: https://archive.org/details/bub_gb_OPQNAAAAQAAJ/page/n261,p. 252,used,2026-12-28,c7583db609
+1821,,"Epsilon Aurigae, noticed faint by Fritsch","GCVS, eps Aur",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,c7583db609
+1821,,"Epsilon Aurigae, noticed faint by Fritsch",Kloppenborg et al. 2010,excerpt: https://arxiv.org/abs/1004.2464,PDF p. 1,checked,2026-12-28,c7583db609
+1821,,"Epsilon Aurigae, noticed faint by Fritsch","Ludendorff 1904, cols. 81-82",excerpt: https://articles.adsabs.harvard.edu/pdf/1904AN....164...81L,cols. 81-82,used,2026-12-28,c7583db609
 1821,,Star passed by with a loud noise,Chamberlain 1984,excerpt: https://archive.org/details/picturewritingof00mall/page/n835,,used,2026-12-25,a2bd7634b6
 1821,,Star passed by with a loud noise,Mallery 1893,excerpt: https://archive.org/details/picturewritingof00mall/page/n835,,used,2026-12-25,a2bd7634b6
 1821,Mar,Comet 1821,Hasegawa 1980 no. 1081,Hasegawa:1980a,p. 88,used,2026-12-25,3a6e5a02ec
@@ -9512,6 +9632,9 @@ year,when,title,citation,key,where,level,checked,print
 1825,Oct,Great comet of 1825 (Pons),Kyuyo 20,excerpt: https://zh.wikisource.org/wiki/%E7%90%83%E9%99%BD%E8%A8%98%E4%BA%8B/%E5%8D%B7%E4%B9%8B%E4%BA%8C%E5%8D%81,,used,2026-12-25,bd0de95357
 1825,Oct,Great comet of 1825 (Pons),"Mission Pavie 2 (1898), p. 101",excerpt: https://archive.org/details/missionpavieind02paviuoft/page/n160,,used,2026-12-25,bd0de95357
 1825,Oct,Great comet of 1825 (Pons),"Rümker, AN 5",excerpt: https://archive.org/details/bub_gb_v1Q_AAAAcAAJ/page/n50,,used,2026-12-25,bd0de95357
+1826,,"R Serpentis, Harding's variable in the Serpent","Argelander in Humboldt 1851, p. 232",excerpt: https://archive.org/details/cosmosasketchap06ottgoog/page/n237,"p. 232, no. 14",used,2026-12-28,a898bd07ee
+1826,,"R Serpentis, Harding's variable in the Serpent","GCVS, R Ser",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,a898bd07ee
+1826,,"R Serpentis, Harding's variable in the Serpent","Schönfeld 1875, p. 98",excerpt: https://archive.org/details/jahresberichtdes3940mann/page/n101,"p. 98, no. 80",used,2026-12-28,a898bd07ee
 1826,Dec,Comet 1826 V,"Gambart, AN 5",excerpt: https://archive.org/details/bub_gb_v1Q_AAAAcAAJ/page/n130,,used,2026-12-25,ba79a09c86
 1826,Dec,Comet 1826 V,Hasegawa 1980 no. 1093,Hasegawa:1980a,p. 89,used,2026-12-25,ba79a09c86
 1826,Dec,Comet 1826 V,"Schumacher, AN 5",excerpt: https://archive.org/details/bub_gb_v1Q_AAAAcAAJ/page/n130,,used,2026-12-25,ba79a09c86
@@ -9536,6 +9659,7 @@ year,when,title,citation,key,where,level,checked,print
 1828,Dec,Comet Encke,"Valz, AN 7",excerpt: https://archive.org/details/bub_gb_NJ8RAAAAYAAJ/page/n47,,used,2026-12-25,49090b1be7
 1830,Apr,Comet 1830 I,Hasegawa 1980 no. 1098,Hasegawa:1980a,p. 89,used,2026-12-25,aa47af7fce
 1830,Apr,Comet 1830 I,"South, MNRAS 1",excerpt: https://archive.org/details/monthly-notices-of-the-royal-astronomical-society_1830-05-14_1_28/page/n3,,used,2026-12-25,aa47af7fce
+1830,Aug 18,A light on the eve of the Kyoto earthquake,Horyaku genraishu,Anonymous:1795a,PDF p. 5,checked,2026-12-28,f0d735ef9f
 1830,Aug 8,"Light across the sky, then a sound",Kyuyo 20,excerpt: https://zh.wikisource.org/wiki/%E7%90%83%E9%99%BD%E8%A8%98%E4%BA%8B/%E5%8D%B7%E4%B9%8B%E4%BA%8C%E5%8D%81,,checked,2026-12-25,075b4e43ec
 1831,Aug 3-29,"Blue, green and violet Suns around the world","American Journal of Science 21 (1832), p. 198",excerpt: https://archive.org/details/mobot31753002152004/page/n212,p. 198,used,2026-12-26,718165778a
 1831,Aug 3-29,"Blue, green and violet Suns around the world","Bekli & Chadou 2020, Table 2 nos. 25-26",Bekli:2020a,PDF p. 8,checked,2026-12-25,718165778a
@@ -9568,6 +9692,11 @@ year,when,title,citation,key,where,level,checked,print
 1839,Aug 15,The Sun as red as the Moon from midday,"Sauter 2018, pp. 50, 202",Sauter:2018a,PDF p. 246,used,2026-12-25,a8774aedfa
 1839,Dec,Comet 1840 I,"Galle, AN 17",excerpt: https://archive.org/details/bub_gb_b-M0AQAAMAAJ/page/n243,,used,2026-12-25,b66d3d758f
 1839,Dec,Comet 1840 I,Hasegawa 1980 no. 1103,Hasegawa:1980a,p. 89,used,2026-12-25,b66d3d758f
+1839,Nov 26,"Betelgeuse's changing light, seen by John Herschel","GCVS, alf Ori",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,9f47917e23
+1839,Nov 26,"Betelgeuse's changing light, seen by John Herschel","Herschel, On the Variability of Alpha Orionis, 1840",excerpt: https://articles.adsabs.harvard.edu/pdf/1840MmRAS..11..269H,pp. 269-274,used,2026-12-28,9f47917e23
+1839,Oct 6,"Mira at a bright maximum, followed by Argelander",Argelander 1869,excerpt: https://archive.org/details/astronomischebe01bonngoog/page/n419,"pp. 331, 409",used,2026-12-28,4ea5d90142
+1839,Oct 6,"Mira at a bright maximum, followed by Argelander","GCVS, omi Cet",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,4ea5d90142
+1839,Oct 6,"Mira at a bright maximum, followed by Argelander",Neuhäuser et al. 2024,Neuhauser:2024a,p. 10,used,2026-12-28,4ea5d90142
 1840,Mar,Comet 1840 III,Hasegawa 1980 no. 1104,Hasegawa:1980a,p. 89,used,2026-12-25,66c6feace0
 1840,Mar,Comet 1840 III,"Schumacher, AN 17",excerpt: https://archive.org/details/bub_gb_b-M0AQAAMAAJ/page/n316,,used,2026-12-25,66c6feace0
 1841,Sep 10,Myriads of meteors over Calcutta,"Kapoor 2022, p. 535",Kapoor:2022a,PDF p. 18,checked,2026-12-25,444f8e67f6
@@ -9631,6 +9760,9 @@ year,when,title,citation,key,where,level,checked,print
 1845,Jun,Comet 1845 III,"Santini, MNRAS 7",excerpt: https://archive.org/details/paper-doi-10_1093_mnras_7_1_12/page/n0,,used,2026-12-25,04b781de73
 1845,Jun,Comet 1845 III,"al-Fakhiri, Tarikh",excerpt: https://search.worldcat.org/search?q=%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D8%A7%D9%84%D9%81%D8%A7%D8%AE%D8%B1%D9%8A,,used,2026-12-25,04b781de73
 1845,May-Jun,A large stone fell by a temple,Yau et al. 1994,Yau:1994a,,checked,2026-12-25,96d15d3873
+1845,Oct,"R Leporis, Hind's Crimson Star","GCVS, R Lep",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,9177a7c424
+1845,Oct,"R Leporis, Hind's Crimson Star","Hind 1850, col. 276",excerpt: https://articles.adsabs.harvard.edu/pdf/1850AN.....30..275H,col. 276,used,2026-12-28,9177a7c424
+1845,Oct,"R Leporis, Hind's Crimson Star","Schmidt 1855, cols. 111-112",excerpt: https://archive.org/details/bub_gb_MGQ_AAAAcAAJ/page/n61,cols. 111-112,used,2026-12-28,9177a7c424
 1846,,A globe of light with a lasting trail over Paraguay,"Diário de Pernambuco, 1846 no. 287",excerpt: https://archive.org/details/DiarioDePernambuco_PE_1846_00287/page/n0,,used,2026-12-25,358ff66677
 1846,Mar,"Biela's comet, split in two","Challis, MNRAS 7",excerpt: https://archive.org/details/paper-doi-10_1093_mnras_7_5_73/page/n0,,used,2026-12-25,38be08b652
 1846,Mar,"Biela's comet, split in two",Hasegawa 1980 no. 1112,Hasegawa:1980a,p. 89,used,2026-12-25,38be08b652
@@ -9638,6 +9770,12 @@ year,when,title,citation,key,where,level,checked,print
 1846,Mar,Comet de Vico,"de Vico, Comptes rendus 22",excerpt: https://archive.org/details/ComptesRendusAcademieDesSciences0022/page/n379,,used,2026-12-25,31bc67e1c9
 1846,May,Comet 1846 VII,Hasegawa 1980 no. 1114,Hasegawa:1980a,p. 89,used,2026-12-25,83e107cff6
 1846,May,Comet 1846 VII,"Schumacher, Comptes rendus 22",excerpt: https://archive.org/details/ComptesRendusAcademieDesSciences0022/page/n928,,used,2026-12-25,83e107cff6
+1847,Dec 5,"Epsilon Aurigae, the eclipse of 1847-48","Argelander 1847, col. 369",excerpt: https://articles.adsabs.harvard.edu/pdf/1848AN.....26..369A,col. 369,used,2026-12-28,7877c97660
+1847,Dec 5,"Epsilon Aurigae, the eclipse of 1847-48","GCVS, eps Aur",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,7877c97660
+1847,Dec 5,"Epsilon Aurigae, the eclipse of 1847-48",Kloppenborg et al. 2010,excerpt: https://arxiv.org/abs/1004.2464,PDF p. 1,checked,2026-12-28,7877c97660
+1847,Dec 5,"Epsilon Aurigae, the eclipse of 1847-48",Ludendorff 1904,excerpt: https://articles.adsabs.harvard.edu/pdf/1904AN....164...81L,col. 82 and results,used,2026-12-28,7877c97660
+1847,Dec 5,"Epsilon Aurigae, the eclipse of 1847-48","Schmidt 1843, col. 108",excerpt: https://articles.adsabs.harvard.edu/pdf/1843AN.....21..107S,col. 108,used,2026-12-28,7877c97660
+1847,Dec 5,"Epsilon Aurigae, the eclipse of 1847-48","Schmidt 1876, col. 150",excerpt: https://articles.adsabs.harvard.edu/pdf/1876AN.....87..145S,cols. 149-150,used,2026-12-28,7877c97660
 1847,Mar,Comet 1847 I,Hasegawa 1980 no. 1115,Hasegawa:1980a,p. 89,used,2026-12-25,c825220dd7
 1847,Mar,Comet 1847 I,"Hind, MNRAS 7",excerpt: https://archive.org/details/paper-doi-10_1093_mnras_7_14_256a/page/n0,,used,2026-12-25,c825220dd7
 1847,Oct,Comet 1847 VI,Hasegawa 1980 no. 1116,Hasegawa:1980a,p. 89,used,2026-12-25,8d2827161c
@@ -9657,7 +9795,13 @@ year,when,title,citation,key,where,level,checked,print
 1848,Nov 17,Great aurora of November 1848,"Vázquez & Vaquero 2010, pp. 434-435",Vazquez:2010a,pp. 434-435,checked,2026-12-25,cd5ea7dc43
 1848,Oct,Comet Encke,"Colla, MNRAS 8",excerpt: https://archive.org/details/paper-doi-10_1093_mnras_8_9_208a/page/n1,,used,2026-12-25,f9f4ae5052
 1848,Oct,Comet Encke,Hasegawa 1980 no. 1117,Hasegawa:1980a,p. 89,used,2026-12-25,f9f4ae5052
+1848,Oct 11,"R Geminorum, Hind's variable star in the Twins","GCVS, R Gem",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,70df97988e
+1848,Oct 11,"R Geminorum, Hind's variable star in the Twins","Hind 1852, col. 268",excerpt: https://articles.adsabs.harvard.edu/pdf/1852AN.....35..267H,"col. 268, no. 5",used,2026-12-28,70df97988e
 1848,Oct 18,Red glow in the north-northwest at Valladolid,Vaquero et al. 2007,Vaquero:2007a,PDF p. 2,checked,2026-12-25,005f902e9f
+1848,Sep 5,"Mu Cephei, Herschel's Garnet Star, found to vary","GCVS, mu Cep",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,46c0ca6047
+1848,Sep 5,"Mu Cephei, Herschel's Garnet Star, found to vary","Herschel 1783, p. 257",excerpt: https://archive.org/details/bim_eighteenth-century_philosophical-transactio_royal-society-great-bri_1783_73/page/n303,p. 257,used,2026-12-28,46c0ca6047
+1848,Sep 5,"Mu Cephei, Herschel's Garnet Star, found to vary","Hind 1848, col. 374",excerpt: https://articles.adsabs.harvard.edu/pdf/1848AN.....27..373H,col. 374,used,2026-12-28,46c0ca6047
+1848,Sep 5,"Mu Cephei, Herschel's Garnet Star, found to vary","Schönfeld 1875, p. 116",excerpt: https://archive.org/details/jahresberichtdes3940mann/page/n119,"p. 116, no. 135",used,2026-12-28,46c0ca6047
 1849,Apr,Comet 1849 II,Hasegawa 1980 no. 1119,Hasegawa:1980a,p. 89,used,2026-12-25,621f49015c
 1849,Apr,Comet 1849 II,MNRAS 9,excerpt: https://archive.org/details/paper-doi-10_1093_mnras_9_6_127a/page/n1,,used,2026-12-25,621f49015c
 1849,Apr,Comet 1849 III,Hasegawa 1980 no. 1120,Hasegawa:1980a,p. 89,used,2026-12-25,077d4701e9
@@ -9697,8 +9841,13 @@ year,when,title,citation,key,where,level,checked,print
 1853,Aug,Comet 1853 III,"al-Fakhiri, Tarikh",excerpt: https://search.worldcat.org/search?q=%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D8%A7%D9%84%D9%81%D8%A7%D8%AE%D8%B1%D9%8A,,used,2026-12-25,92bad04b6f
 1853,Feb,A red and a black shadow fighting in the Sun,Yau & Stephenson 1988 no. 209,Yau:1988a,p. 195,matched,2026-12-25,f8a9d606fd
 1853,May 17,Black spot on one side of the Sun,Yau & Stephenson 1988 no. 210-211,Yau:1988a,p. 195,matched,2026-12-25,5125e3907e
+1853,Nov 24,"Rho Persei, a neighbor of Algol, found to vary","GCVS, rho Per",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,885efa6954
+1853,Nov 24,"Rho Persei, a neighbor of Algol, found to vary","Schmidt 1854, cols. 83-92",excerpt: https://articles.adsabs.harvard.edu/pdf/1854AN.....39...81.,"cols. 83-84, 92",used,2026-12-28,885efa6954
 1853,Oct,Comet 1853 IV,Hasegawa 1980 no. 1127,Hasegawa:1980a,p. 89,used,2026-12-25,66c02dcd57
 1853,Oct,Comet 1853 IV,MNRAS 13,excerpt: https://archive.org/details/paper-doi-10_1093_mnras_13_9_276/page/n1,,used,2026-12-25,66c02dcd57
+1853,Sep 23,"R Cassiopeiae, Pogson's red variable","GCVS, R Cas",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,c7a8ad07c3
+1853,Sep 23,"R Cassiopeiae, Pogson's red variable","Pogson 1856, p. 187",excerpt: https://archive.org/details/monthlynoticesr45socigoog/page/n435,p. 187,used,2026-12-28,c7a8ad07c3
+1853,Sep 23,"R Cassiopeiae, Pogson's red variable","Pogson 1908, p. 131",Pogson:1908a,p. 131,used,2026-12-28,c7a8ad07c3
 1854,Jun,Comet 1854 III,"Argelander, MNRAS 14",excerpt: https://archive.org/details/paper-doi-10_1093_mnras_14_8_214/page/n0,,used,2026-12-25,5bc91d441b
 1854,Jun,Comet 1854 III,Hasegawa 1980 no. 1129,Hasegawa:1980a,p. 89,used,2026-12-25,5bc91d441b
 1854,Mar,Great comet of 1854,"Carrington, MNRAS 14",excerpt: https://archive.org/details/paper-doi-10_1093_mnras_14_5_152/page/n0,,used,2026-12-25,034859a1ec
@@ -9710,17 +9859,26 @@ year,when,title,citation,key,where,level,checked,print
 1855,Aug 16,A red star seen for seven minutes,Strom et al. 2012,Strom:2012a,PDF p. 8,checked,2026-12-25,949bd87ead
 1855,Dec,Comet 1855 IV,"Bruhns, AN 42",excerpt: https://archive.org/details/bub_gb_MGQ_AAAAcAAJ/page/n92,,used,2026-12-25,490450c195
 1855,Dec,Comet 1855 IV,Hasegawa 1980 no. 1130,Hasegawa:1980a,p. 89,used,2026-12-25,490450c195
+1855,Dec,"R Lyrae, a small change seen by Baxendell","Baxendell 1856, p. 201",excerpt: https://archive.org/details/monthlynoticesr45socigoog/page/n449,p. 201,used,2026-12-28,6f2813d72a
+1855,Dec,"R Lyrae, a small change seen by Baxendell","GCVS, R Lyr",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,6f2813d72a
 1855,Jan 20,Black spot in the Sun,Yau & Stephenson 1988 no. 213,Yau:1988a,p. 195,matched,2026-12-25,11a619834d
 1856,,Three balls of fire over a valley on Moorea,"Henry 1928, p. 225",excerpt: https://babel.hathitrust.org/cgi/pt?id=mdp.39015011368456&seq=11,p. 225,used,2026-12-25,f4f245f29f
 1856,Feb 8,Black spot in the Sun on a windy day,Yau & Stephenson 1988 no. 214-215,Yau:1988a,p. 195,matched,2026-12-25,958b8435dd
+1856,May,"R Aquilae, a red variable found at Bonn","Argelander 1856a, col. 332",excerpt: https://archive.org/details/bub_gb_RWQ_AAAAcAAJ/page/n183,col. 332,used,2026-12-28,25ce9bfac4
+1856,May,"R Aquilae, a red variable found at Bonn","Argelander 1856b, cols. 203-204",excerpt: https://articles.adsabs.harvard.edu/pdf/1856AN.....44..203A,cols. 203-204,used,2026-12-28,25ce9bfac4
+1856,May,"R Aquilae, a red variable found at Bonn","GCVS, R Aql",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,25ce9bfac4
 1857,Apr,Comet 1857 I,Hasegawa 1980 no. 1131,Hasegawa:1980a,p. 89,used,2026-12-25,4604b6f6f4
 1857,Apr,Comet 1857 I,"Hodgson, MNRAS 17",excerpt: https://archive.org/details/paper-doi-10_1093_mnras_17_6_171/page/n0,,used,2026-12-25,4604b6f6f4
 1857,Apr,Comet Brorsen,"Bruhns, Comptes rendus 44",excerpt: https://archive.org/details/ComptesRendusAcademieDesSciences0044/page/n634,,used,2026-12-25,f19d83326c
 1857,Apr,Comet Brorsen,Hasegawa 1980 no. 1132,Hasegawa:1980a,p. 89,used,2026-12-25,f19d83326c
 1857,Jul,Comet 1857 III,Hasegawa 1980 no. 1133,Hasegawa:1980a,p. 89,used,2026-12-25,9b539a0a5d
 1857,Jul,Comet 1857 III,"Villarceau, Comptes rendus 45",excerpt: https://archive.org/details/ComptesRendusAcademieDesSciences0045/page/n110,,used,2026-12-25,9b539a0a5d
+1857,Jun 18,30 Herculis (g Herculis) returns to naked-eye brightness,"Baxendell 1857, pp. 266-267",excerpt: https://archive.org/details/monthly-notices-of-the-royal-astronomical-society_1857-07-10_17_9/page/n12,pp. 266-267,used,2026-12-28,3518d6ca0c
+1857,Jun 18,30 Herculis (g Herculis) returns to naked-eye brightness,"GCVS, g Her",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,3518d6ca0c
 1857,Sep,Comet 1857 V,Hasegawa 1980 no. 1134,Hasegawa:1980a,p. 89,used,2026-12-25,460bcc46d4
 1857,Sep,Comet 1857 V,"Klinkerfues, Comptes rendus 45",excerpt: https://archive.org/details/ComptesRendusAcademieDesSciences0045/page/n269,,used,2026-12-25,460bcc46d4
+1858,May 7,"R Bootis, a new variable star found at Bonn","Argelander 1858, cols. 377-378",excerpt: https://articles.adsabs.harvard.edu/pdf/1858AN.....48..377A,cols. 377-378,used,2026-12-28,cbb128a119
+1858,May 7,"R Bootis, a new variable star found at Bonn","GCVS, R Boo",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,cbb128a119
 1858,Oct,Comet 1858 VII,"Bond, MNRAS 19",excerpt: https://archive.org/details/paper-doi-10_1093_mnras_19_6_224/page/n0,,used,2026-12-25,03ae8244de
 1858,Oct,Comet 1858 VII,Hasegawa 1980 no. 1136,Hasegawa:1980a,p. 89,used,2026-12-25,03ae8244de
 1858,Oct,Donati's comet,"Bond, Account of the Great Comet of 1858",excerpt: https://archive.org/details/accountofgreatco00bonduoft/page/n94,,used,2026-12-25,4b966eca04
@@ -9734,11 +9892,15 @@ year,when,title,citation,key,where,level,checked,print
 1858,Oct,Donati's comet,"Maclear, Memoirs of the Royal Astronomical Society",excerpt: https://archive.org/details/memoirsroyalast00socigoog/page/n71,,used,2026-12-25,4b966eca04
 1858,Oct,Donati's comet,"Xue Fucheng, Yong'an biji 2",excerpt: https://archive.org/details/02097134.cn/page/n33,,used,2026-12-25,4b966eca04
 1858,Oct,Donati's comet,"al-Fakhiri, Tarikh",excerpt: https://search.worldcat.org/search?q=%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D8%A7%D9%84%D9%81%D8%A7%D8%AE%D8%B1%D9%8A,,used,2026-12-25,4b966eca04
+1858,Sep 16,"R Andromedae, a star missed at Bonn","Argelander 1861, col. 242",excerpt: https://articles.adsabs.harvard.edu/pdf/1861AN.....54..241A,col. 242,used,2026-12-28,7019a19f7b
+1858,Sep 16,"R Andromedae, a star missed at Bonn","GCVS, R And",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,7019a19f7b
 1859,Aug 28-Sep 2,The Carrington aurora,"Vázquez & Vaquero 2010, Table 2",Vazquez:2010a,PDF p. 6,used,2026-12-25,03fbe27c55
 1859,May,Comet 1859,Hasegawa 1980 no. 1137,Hasegawa:1980a,p. 89,used,2026-12-25,10ffc62683
 1859,May,Comet 1859,"Secchi, Comptes rendus 48",excerpt: https://archive.org/details/ComptesRendusAcademieDesSciences0048/page/n977,,used,2026-12-25,10ffc62683
 1860,Apr 9,"Baxendell's star near Arcturus, T Bootis",Baxendell 1861,Baxendell:1861a,PDF p. 1,checked,2026-12-25,e7757949a4
 1860,Apr 9,"Baxendell's star near Arcturus, T Bootis",Shara et al. 1990,Shara:1990a,PDF p. 1,used,2026-12-25,e7757949a4
+1860,Aug 5,"S Coronae Borealis, Hencke's reddish new star","GCVS, S CrB",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,46f220360c
+1860,Aug 5,"S Coronae Borealis, Hencke's reddish new star","Hencke 1861, cols. 131-132",excerpt: https://articles.adsabs.harvard.edu/pdf/1861AN.....54..131H,cols. 131-132,used,2026-12-28,46f220360c
 1860,Dec 4,"Two black spots, one dark and one pale",Yau & Stephenson 1988 no. 216,Yau:1988a,p. 195,matched,2026-12-25,0292e8602d
 1860,Jun,Great comet of 1860,Dai Nam thuc luc,excerpt: https://commons.wikimedia.org/w/index.php?title=File%3A16.%E5%A4%A7%E5%8D%97%E5%AE%9E%E5%BD%95_%E5%A4%A7%E5%8D%97%E5%AF%A6%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%B2_%C4%90%E1%BA%A1i_Nam_th%E1%BB%B1c_l%E1%BB%A5c_T%E1%BA%ADp_16.pdf&page=50,,used,2026-12-25,c1b101ea19
 1860,Jun,Great comet of 1860,"Dezautière, Comptes rendus 50",excerpt: https://archive.org/details/ComptesRendusAcademieDesSciences0050/page/n1212,,used,2026-12-25,c1b101ea19
@@ -9841,19 +10003,42 @@ year,when,title,citation,key,where,level,checked,print
 1871,,"Peters's vanishing star in Virgo, X Virginis",Chandler 1893,Chandler:1893a,PDF p. 16,checked,2026-12-25,f5a1647036
 1871,,"Peters's vanishing star in Virgo, X Virginis",Lundmark 1921,Lundmark:1921a,PDF p. 3,used,2026-12-25,f5a1647036
 1871,,"Peters's vanishing star in Virgo, X Virginis",Packer 1894,Packer:1894a,PDF p. 2,checked,2026-12-25,f5a1647036
+1871,Apr 23,"R Centauri, a red variable star followed at Córdoba",Chandler 1896,Chandler:1896a,PDF p. 22,checked,2026-12-28,61ef39ce35
+1871,Apr 23,"R Centauri, a red variable star followed at Córdoba","GCVS, R Cen",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,61ef39ce35
+1871,Apr 23,"R Centauri, a red variable star followed at Córdoba","Gould 1879, pp. 268-269",excerpt: https://www.digitale-sammlungen.de/en/view/bsb11382241?page=288,pp. 268-269,used,2026-12-28,61ef39ce35
 1871,Dec,Comet Encke,Hasegawa 1980 no. 1152,Hasegawa:1980a,p. 90,used,2026-12-25,0a3baee633
 1871,Dec,Comet Encke,"Key, MNRAS 32",excerpt: https://archive.org/details/paper-doi-10_1093_mnras_32_5_217/page/n1,,used,2026-12-25,0a3baee633
+1871,Jun 20,"R Carinae, a red variable star followed at Córdoba",Chandler 1896,Chandler:1896a,PDF p. 20,checked,2026-12-28,d94dd9ab11
+1871,Jun 20,"R Carinae, a red variable star followed at Córdoba","GCVS, R Car",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,d94dd9ab11
+1871,Jun 20,"R Carinae, a red variable star followed at Córdoba","Gould 1879, pp. 251-252",excerpt: https://www.digitale-sammlungen.de/en/view/bsb11382241?page=271,pp. 251-252,used,2026-12-28,d94dd9ab11
+1871,Sep 16,"U Cygni, a red star that Knott found to vary",Birmingham 1871,excerpt: https://www.digitale-sammlungen.de/en/view/bsb11030606?page=162,col. 303-304,used,2026-12-28,1aaaa53279
+1871,Sep 16,"U Cygni, a red star that Knott found to vary",Chandler 1896,Chandler:1896a,PDF p. 24,checked,2026-12-28,1aaaa53279
+1871,Sep 16,"U Cygni, a red star that Knott found to vary","GCVS, U Cyg",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,1aaaa53279
+1871,Sep 16,"U Cygni, a red star that Knott found to vary",Knott 1871,excerpt: https://www.digitale-sammlungen.de/en/view/bsb11030607?page=120,col. 219-220,used,2026-12-28,1aaaa53279
+1872,Apr 3,"S Carinae, a variable star found at Córdoba",Chandler 1896,Chandler:1896a,PDF p. 21,used,2026-12-28,56dbf507f5
+1872,Apr 3,"S Carinae, a variable star found at Córdoba","GCVS, S Car",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,56dbf507f5
+1872,Apr 3,"S Carinae, a variable star found at Córdoba","Gould 1879, p. 253",excerpt: https://www.digitale-sammlungen.de/en/view/bsb11382241?page=273,p. 253,used,2026-12-28,56dbf507f5
 1872,Feb 4,Great aurora of February 1872,"Angot 1897, p. 253",excerpt: https://archive.org/details/auroraborealis00angogoog,p. 253,used,2026-12-26,9441c6b789
 1872,Feb 4,Great aurora of February 1872,"Bekli & Chadou 2020, Table 2 no. 29",Bekli:2020a,PDF p. 10,checked,2026-12-25,9441c6b789
 1872,Feb 4,Great aurora of February 1872,"Secchi, Comptes rendus 74",excerpt: https://archive.org/details/ComptesRendusAcademieDesSciences0074/page/n583,pp. 583-586,used,2026-12-26,9441c6b789
 1872,Feb 4,Great aurora of February 1872,"Vázquez & Vaquero 2010, p. 435",Vazquez:2010a,p. 435,checked,2026-12-25,9441c6b789
 1872,Feb 4,Great aurora of February 1872,"al-Ghazi, Ifadat al-anam 2",al-Ghazi:2009a,p. 437,checked,2026-12-27,8f4b71d9ad
+1872,Mar 9,"L2 Puppis, a bright red variable star found at Córdoba",Chandler 1896,Chandler:1896a,PDF p. 20,checked,2026-12-28,54f0dda118
+1872,Mar 9,"L2 Puppis, a bright red variable star found at Córdoba","GCVS, L2 Pup",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,54f0dda118
+1872,Mar 9,"L2 Puppis, a bright red variable star found at Córdoba","Gould 1879, pp. 278-279",excerpt: https://www.digitale-sammlungen.de/en/view/bsb11382241?page=298,pp. 278-279,used,2026-12-28,54f0dda118
 1873,Dec 16,"NSV 837, a possible nova in Perseus","Harvard Annals 35 (1894), p. 184",excerpt: https://archive.org/details/11482356bsb/page/n191,p. 184,used,2026-12-25,8e28f86135
 1873,Feb 23-24,Black spot in the Sun,Yau & Stephenson 1988 no. 222,Yau:1988a,,checked,2026-12-25,8d45717bdc
 1873,Jul 8,Three stones fell at Zhangxian,Qingshi gao 40,wikisource,,checked,2026-12-25,edfe61351b
 1873,Nov-Dec,Stone broke as it fell at Luotian,Qingshi gao 40,wikisource,,checked,2026-12-25,1f05bcfbd7
 1873,Sep,Comet 1873 V,Hasegawa 1980 no. 1153,Hasegawa:1980a,p. 90,used,2026-12-25,6a12c30496
 1873,Sep,Comet 1873 V,"Rayet and André, Comptes rendus 77",excerpt: https://archive.org/details/ComptesRendusAcademieDesSciences0077/page/n563,,used,2026-12-25,6a12c30496
+1874,,"R Doradus, a very red variable star found at Córdoba",Chandler 1896,Chandler:1896a,PDF p. 19,used,2026-12-28,2e74e3a5c2
+1874,,"R Doradus, a very red variable star found at Córdoba","GCVS, R Dor",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,2e74e3a5c2
+1874,,"R Doradus, a very red variable star found at Córdoba","Gould 1879, pp. 261-262",excerpt: https://www.digitale-sammlungen.de/en/view/bsb11382241?page=281,pp. 261-262,used,2026-12-28,2e74e3a5c2
+1874,Apr 26,"Epsilon Aurigae, the eclipse of 1874-75","GCVS, eps Aur",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,3fe4facc17
+1874,Apr 26,"Epsilon Aurigae, the eclipse of 1874-75",Kloppenborg et al. 2010,excerpt: https://arxiv.org/abs/1004.2464,PDF p. 1,checked,2026-12-28,3fe4facc17
+1874,Apr 26,"Epsilon Aurigae, the eclipse of 1874-75",Ludendorff 1904,excerpt: https://articles.adsabs.harvard.edu/pdf/1904AN....164...81L,,used,2026-12-28,3fe4facc17
+1874,Apr 26,"Epsilon Aurigae, the eclipse of 1874-75","Schmidt 1876, cols. 150-151",excerpt: https://articles.adsabs.harvard.edu/pdf/1876AN.....87..145S,cols. 150-151,used,2026-12-28,3fe4facc17
 1874,Dec 9,"Venus in front of the Sun, logged as a black spot",Hayakawa et al. 2019 (Venus transit),Hayakawa:2019a,PDF p. 6,checked,2026-12-25,678c9aebd0
 1874,Dec 9,"Venus in front of the Sun, logged as a black spot",Yau & Stephenson 1988 no. 224,Yau:1988a,p. 196,matched,2026-12-25,678c9aebd0
 1874,Jul,Coggia's comet of 1874,Hasegawa 1980 no. 1154,Hasegawa:1980a,p. 90,used,2026-12-25,27148a11a7
@@ -9886,6 +10071,9 @@ year,when,title,citation,key,where,level,checked,print
 1877,Feb,Comet 1877 I,Hasegawa 1980 no. 1155,Hasegawa:1980a,p. 90,used,2026-12-25,050f4ab8d2
 1877,Feb,Comet 1877 I,"Pritchard, MNRAS 37",excerpt: https://archive.org/details/paper-doi-10_1093_mnras_37_6_359/page/n1,,used,2026-12-25,050f4ab8d2
 1877,May 30,"Schwab's star beside d Bootis, AB Bootis",Schwab 1901,Schwab:1901a,PDF p. 1,used,2026-12-25,55ee84ca81
+1878,Oct 30,"T Cephei, a red variable star found at Moscow",Ceraski 1879,excerpt: https://articles.adsabs.harvard.edu/pdf/1879AN.....94..175C,col. 175-176,used,2026-12-28,45eaf240d5
+1878,Oct 30,"T Cephei, a red variable star found at Moscow",Chandler 1896,Chandler:1896a,PDF p. 25,checked,2026-12-28,45eaf240d5
+1878,Oct 30,"T Cephei, a red variable star found at Moscow","GCVS, T Cep",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,45eaf240d5
 1879,Nov-Dec,Stones rained on Huangxiang,Yau et al. 1994,Yau:1994a,,checked,2026-12-25,0a2a64f151
 1880,Dec,Comet 1880 V,"Bigourdan, Comptes rendus 92",excerpt: https://archive.org/details/ComptesRendusAcademieDesSciences0092/page/n1043,,used,2026-12-25,1eca2dbb08
 1880,Dec,Comet 1880 V,Hasegawa 1980 no. 1159,Hasegawa:1980a,p. 90,used,2026-12-25,1eca2dbb08
@@ -9925,6 +10113,9 @@ year,when,title,citation,key,where,level,checked,print
 1882,Sep,Great September comet of 1882,Yong'an biji 2,excerpt: https://archive.org/details/02097134.cn/page/n34,,used,2026-12-25,056187ac08
 1882,Sep 21,A star fell with a sound like thunder,"Dai Nam thuc luc, fourth series 68",wikisource,,checked,2026-12-25,c4158d9a49
 1883,Dec 26,Black spots moving on the setting Sun,Yau & Stephenson 1988 no. 225,Yau:1988a,p. 196,matched,2026-12-25,326209434d
+1883,Feb 14,"V Monocerotis, a red variable star found at Bonn",Chandler 1896,Chandler:1896a,PDF p. 20,checked,2026-12-28,3a12a996a6
+1883,Feb 14,"V Monocerotis, a red variable star found at Bonn","GCVS, V Mon",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,3a12a996a6
+1883,Feb 14,"V Monocerotis, a red variable star found at Bonn",Schönfeld 1883,excerpt: https://articles.adsabs.harvard.edu/pdf/1884AN....107..269S,col. 269-272,used,2026-12-28,3a12a996a6
 1883,Jan-Feb,Comet Brooks-Swift,Dai Nam thuc luc,excerpt: https://commons.wikimedia.org/w/index.php?title=File%3A18.%E5%A4%A7%E5%8D%97%E5%AE%9E%E5%BD%95_%E5%A4%A7%E5%8D%97%E5%AF%A6%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%B2_%C4%90%E1%BA%A1i_Nam_th%E1%BB%B1c_l%E1%BB%A5c_T%E1%BA%ADp_18.pdf&page=180,,used,2026-12-25,62cebdaf16
 1883,Jan-Feb,Comet Brooks-Swift,"Dai Nam thuc luc, fourth series 68",excerpt: https://commons.wikimedia.org/w/index.php?title=File%3A18.%E5%A4%A7%E5%8D%97%E5%AE%9E%E5%BD%95_%E5%A4%A7%E5%8D%97%E5%AF%A6%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%B2_%C4%90%E1%BA%A1i_Nam_th%E1%BB%B1c_l%E1%BB%A5c_T%E1%BA%ADp_18.pdf&page=180,,used,2026-12-25,62cebdaf16
 1883,Sep 9,A green Sun in Siam,"Chotmaihet hon of Chamuen Kongsin (Prachum phongsawadan 8, no. 2)",excerpt: https://th.wikisource.org/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%3APrachum_Phongsawadan_%2808%29_2460.djvu/72,p. 56,checked,2026-12-26,ee5595e7c7
@@ -9942,6 +10133,15 @@ year,when,title,citation,key,where,level,checked,print
 1885,Aug 20,"S Andromedae, supernova in M31",Pavey 1885,excerpt: https://adsabs.harvard.edu/full/1885SidM....4..280.,,used,2026-12-25,9a1af6cb39
 1885,Aug 20,"S Andromedae, supernova in M31","Ward, Astronomical Register 23, 242",excerpt: https://adsabs.harvard.edu/full/1885AReg...23..242W,,used,2026-12-25,9a1af6cb39
 1885,Aug 20,"S Andromedae, supernova in M31",Wolf et al. 1885,excerpt: https://adsabs.harvard.edu/full/1885AN....112..283V,,used,2026-12-25,9a1af6cb39
+1885,Dec 13,"U Orionis, Gore's new star in Orion",Chandler 1896,Chandler:1896a,PDF p. 19,checked,2026-12-28,5c34384690
+1885,Dec 13,"U Orionis, Gore's new star in Orion",Copeland & Becker 1885,excerpt: https://www.digitale-sammlungen.de/en/view/bsb11471755?page=90,col. 167,used,2026-12-28,5c34384690
+1885,Dec 13,"U Orionis, Gore's new star in Orion",Copeland 1886,excerpt: https://archive.org/details/paper-doi-10_1093_mnras_46_3_108/page/n1,p. 109,used,2026-12-28,5c34384690
+1885,Dec 13,"U Orionis, Gore's new star in Orion",Dunér 1886,excerpt: https://articles.adsabs.harvard.edu/pdf/1886AN....115..311D,col. 311-312,used,2026-12-28,5c34384690
+1885,Dec 13,"U Orionis, Gore's new star in Orion","GCVS, U Ori",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,5c34384690
+1885,Dec 13,"U Orionis, Gore's new star in Orion",Gore 1886a,excerpt: https://archive.org/details/paper-doi-10_1093_mnras_46_3_108/page/n0,p. 108,used,2026-12-28,5c34384690
+1885,Dec 13,"U Orionis, Gore's new star in Orion",Gore 1886b,excerpt: https://archive.org/details/paper-doi-10_1093_mnras_46_7_392/page/n0,p. 392,used,2026-12-28,5c34384690
+1885,Dec 13,"U Orionis, Gore's new star in Orion",Gore 1890,excerpt: https://archive.org/details/paper-doi-10_1093_mnras_50_8_518/page/n0,p. 518,checked,2026-12-28,5c34384690
+1885,Dec 13,"U Orionis, Gore's new star in Orion",Monck 1887,excerpt: https://articles.adsabs.harvard.edu/pdf/1887Obs....10...69M,pp. 69-71,used,2026-12-28,5c34384690
 1885,Dec 25,Broom star in the southeast,Dai Nam thuc luc,excerpt: https://commons.wikimedia.org/w/index.php?title=File%3A19.%E5%A4%A7%E5%8D%97%E5%AE%9E%E5%BD%95_%E5%A4%A7%E5%8D%97%E5%AF%A6%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%B2_%C4%90%E1%BA%A1i_Nam_th%E1%BB%B1c_l%E1%BB%A5c_T%E1%BA%ADp_19.pdf&page=182,,used,2026-12-25,1d5461778c
 1885,Dec 25,Broom star in the southeast,"Dai Nam thuc luc, sixth series 2",excerpt: https://commons.wikimedia.org/w/index.php?title=File%3A19.%E5%A4%A7%E5%8D%97%E5%AE%9E%E5%BD%95_%E5%A4%A7%E5%8D%97%E5%AF%A6%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84_%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%B2_%C4%90%E1%BA%A1i_Nam_th%E1%BB%B1c_l%E1%BB%A5c_T%E1%BA%ADp_19.pdf&page=182,,used,2026-12-25,1d5461778c
 1885,Feb,Comet Encke,Hasegawa 1980 no. 1167,Hasegawa:1980a,p. 90,used,2026-12-25,6a94cc1ccc
@@ -9952,6 +10152,10 @@ year,when,title,citation,key,where,level,checked,print
 1885,Nov 27,Andromedid storm of 1885,"Kapoor 2022, pp. 542-543",Kapoor:2022a,PDF p. 25,checked,2026-12-25,6f53950baa
 1886,Apr,Comet 1886 I,Hasegawa 1980 no. 1168,Hasegawa:1980a,p. 90,used,2026-12-25,f9d2e0d3e2
 1886,Apr,Comet 1886 I,"Wait, MNRAS 46",excerpt: https://archive.org/details/paper-doi-10_1093_mnras_46_8_457/page/n1,,used,2026-12-25,f9d2e0d3e2
+1886,Apr 26,"X Ophiuchi, a red variable star found by Espin",Chandler 1896,Chandler:1896a,PDF p. 23,checked,2026-12-28,5a01ac2ebb
+1886,Apr 26,"X Ophiuchi, a red variable star found by Espin",Espin 1886,excerpt: https://articles.adsabs.harvard.edu/pdf/1886AN....115..159E,col. 159,used,2026-12-28,5a01ac2ebb
+1886,Apr 26,"X Ophiuchi, a red variable star found by Espin",Espin 1887,excerpt: https://articles.adsabs.harvard.edu/pdf/1887AN....116...63E,col. 63-64,used,2026-12-28,5a01ac2ebb
+1886,Apr 26,"X Ophiuchi, a red variable star found by Espin","GCVS, X Oph",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,5a01ac2ebb
 1886,Aug 31,The night as bright as moonlight in Siam,"Chotmaihet hon of Chamuen Kongsin (Prachum phongsawadan 8, no. 2)",excerpt: https://th.wikisource.org/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%3APrachum_Phongsawadan_%2808%29_2460.djvu/78,,checked,2026-12-25,bfe9b06900
 1886,May,Comet 1886 II,Hasegawa 1980 no. 1169,Hasegawa:1980a,p. 90,used,2026-12-25,4a6d95a0e7
 1886,May,Comet 1886 II,"Lohse, MNRAS 47",excerpt: https://archive.org/details/paper-doi-10_1093_mnras_47_1_28/page/n1,,used,2026-12-25,4a6d95a0e7
@@ -9977,12 +10181,37 @@ year,when,title,citation,key,where,level,checked,print
 1888,Apr,Comet 1888 I,Hasegawa 1980 no. 1173,Hasegawa:1980a,p. 90,used,2026-12-25,e46a1172ea
 1889,Jan,Comet 1889 I,"Bigourdan, Comptes rendus 107",excerpt: https://archive.org/details/ComptesRendusAcademieDesSciences0107/page/n494,,used,2026-12-25,7e95786b5f
 1889,Jan,Comet 1889 I,Hasegawa 1980 no. 1174,Hasegawa:1980a,p. 90,used,2026-12-25,7e95786b5f
+1889,Jun 6,"RU Sagittarii, a variable found on a Harvard plate of 1889",Cannon 1907,excerpt: https://articles.adsabs.harvard.edu/pdf/1907AnHar..55....1C,"pp. 27, 57",checked,2026-12-28,7004c8b46b
+1889,Jun 6,"RU Sagittarii, a variable found on a Harvard plate of 1889",Chandler 1896,Chandler:1896a,PDF p. 24,checked,2026-12-28,7004c8b46b
+1889,Jun 6,"RU Sagittarii, a variable found on a Harvard plate of 1889","Fleming, Astronomische Nachrichten 128, col. 11",excerpt: https://articles.adsabs.harvard.edu/pdf/1891AN....128...11P,cols. 11-14,used,2026-12-28,7004c8b46b
+1889,Jun 6,"RU Sagittarii, a variable found on a Harvard plate of 1889","GCVS, RU Sgr",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,7004c8b46b
+1890,Mar 30-Apr 11,"RT Cygni, a variable found by its spectrum at Harvard",Cannon 1907,excerpt: https://articles.adsabs.harvard.edu/pdf/1907AnHar..55....1C,"pp. 26, 56",checked,2026-12-28,33dc58634f
+1890,Mar 30-Apr 11,"RT Cygni, a variable found by its spectrum at Harvard","Fleming, Astronomische Nachrichten 125, col. 155",excerpt: https://articles.adsabs.harvard.edu/pdf/1890AN....125..155P,cols. 155-156,used,2026-12-28,33dc58634f
+1890,Mar 30-Apr 11,"RT Cygni, a variable found by its spectrum at Harvard","GCVS, RT Cyg",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,33dc58634f
+1890,Mar 30-Apr 11,"RT Cygni, a variable found by its spectrum at Harvard","Pickering, Astronomische Nachrichten 124, col. 271",excerpt: https://articles.adsabs.harvard.edu/pdf/1890AN....124..271P,cols. 271-272,used,2026-12-28,33dc58634f
+1890,May 13,"RT Sagittarii, a variable found on a plate from Peru",Cannon 1907,excerpt: https://articles.adsabs.harvard.edu/pdf/1907AnHar..55....1C,p. 28,checked,2026-12-28,65303100d7
+1890,May 13,"RT Sagittarii, a variable found on a plate from Peru","Fleming, Astronomische Nachrichten 125, col. 365",excerpt: https://articles.adsabs.harvard.edu/pdf/1890AN....125..365B,cols. 365-366,used,2026-12-28,65303100d7
+1890,May 13,"RT Sagittarii, a variable found on a plate from Peru","GCVS, RT Sgr",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,65303100d7
 1890,May 29,"T Pyxidis, first known eruption","Harvard College Observatory, Bulletin 716",excerpt: https://articles.adsabs.harvard.edu/pdf/1920BHarO.716....1B,,used,2026-12-25,f0c76b4488
 1890,May 29,"T Pyxidis, first known eruption",Schaefer 2010,Schaefer:2010b,PDF p. 1,checked,2026-12-25,f0c76b4488
 1890,May 29,"T Pyxidis, first known eruption",Schaefer et al. 2010,Schaefer:2010b,PDF p. 1,checked,2026-12-25,f0c76b4488
+1890,Oct 13,"R Trianguli, a variable found on a Harvard spectrum plate",Cannon 1907,excerpt: https://articles.adsabs.harvard.edu/pdf/1907AnHar..55....1C,"pp. 8, 34",checked,2026-12-28,09e1261c8e
+1890,Oct 13,"R Trianguli, a variable found on a Harvard spectrum plate",Chandler 1896,Chandler:1896a,PDF p. 18,checked,2026-12-28,09e1261c8e
+1890,Oct 13,"R Trianguli, a variable found on a Harvard spectrum plate","Espin, Wolsingham Observatory Circular 27",excerpt: https://articles.adsabs.harvard.edu/pdf/1890AN....126...79E,"printed in Astronomische Nachrichten 126, col. 80",used,2026-12-28,09e1261c8e
+1890,Oct 13,"R Trianguli, a variable found on a Harvard spectrum plate","Fleming, Astronomische Nachrichten 126, col. 117",excerpt: https://articles.adsabs.harvard.edu/pdf/1890AN....126..117P,cols. 117-120,used,2026-12-28,09e1261c8e
+1890,Oct 13,"R Trianguli, a variable found on a Harvard spectrum plate","GCVS, R Tri",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,09e1261c8e
 1891,Jan,Saturn announced as a new star in Leo,Dutch newspaper of 13 February 1891,excerpt: https://resolver.kb.nl/resolve?urn=ddd:010145085:mpeg21:a0075,,checked,2026-12-26,0735538680
 1891,Oct,Comet Encke,Hasegawa 1980 no. 1176,Hasegawa:1980a,p. 90,used,2026-12-25,50a61de867
 1891,Oct,Comet Encke,"Stone, MNRAS 52",excerpt: https://archive.org/details/paper-doi-10_1093_mnras_52_2_119/page/n1,,used,2026-12-25,50a61de867
+1891,Oct 3,"RR Sagittarii, a variable found on a Harvard plate from Arequipa",Cannon 1907,excerpt: https://articles.adsabs.harvard.edu/pdf/1907AnHar..55....1C,"pp. 27, 57",checked,2026-12-28,1f8285ec4d
+1891,Oct 3,"RR Sagittarii, a variable found on a Harvard plate from Arequipa",Chandler 1896,Chandler:1896a,PDF p. 24,checked,2026-12-28,1f8285ec4d
+1891,Oct 3,"RR Sagittarii, a variable found on a Harvard plate from Arequipa","Fleming, Astronomische Nachrichten 130, col. 125",excerpt: https://articles.adsabs.harvard.edu/pdf/1892AN....130..125P,cols. 125-126,used,2026-12-28,1f8285ec4d
+1891,Oct 3,"RR Sagittarii, a variable found on a Harvard plate from Arequipa","GCVS, RR Sgr",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,1f8285ec4d
+1891,Oct 3,"RR Sagittarii, a variable found on a Harvard plate from Arequipa","Thome, Cordoba Durchmusterung, vol. 16",excerpt: https://articles.adsabs.harvard.edu/pdf/1892RNAO...16....1T,p. xliv,used,2026-12-28,1f8285ec4d
+1891,Sep 10,"R Horologii, a bright southern variable found on a plate from Arequipa",Cannon 1907,excerpt: https://articles.adsabs.harvard.edu/pdf/1907AnHar..55....1C,"pp. 8, 34",checked,2026-12-28,a5141ee495
+1891,Sep 10,"R Horologii, a bright southern variable found on a plate from Arequipa",Chandler 1896,Chandler:1896a,PDF p. 19,checked,2026-12-28,a5141ee495
+1891,Sep 10,"R Horologii, a bright southern variable found on a plate from Arequipa","Fleming, Astronomische Nachrichten 130, col. 125",excerpt: https://articles.adsabs.harvard.edu/pdf/1892AN....130..125P,cols. 125-126,used,2026-12-28,a5141ee495
+1891,Sep 10,"R Horologii, a bright southern variable found on a plate from Arequipa","GCVS, R Hor",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,a5141ee495
 1892,Apr,Comet 1892 I,"Barnard, MNRAS 59",excerpt: https://archive.org/details/paper-doi-10_1093_mnras_59_6_354/page/n1,,used,2026-12-25,bf56f2c8d5
 1892,Apr,Comet 1892 I,Hasegawa 1980 no. 1177,Hasegawa:1980a,p. 90,used,2026-12-25,bf56f2c8d5
 1892,Aug 13,Barnard's star beside Venus,Sheehan et al. 2025,Sheehan:2025a,PDF p. 1,checked,2026-12-25,3c9af04ad6
@@ -10021,6 +10250,11 @@ year,when,title,citation,key,where,level,checked,print
 1892,Feb 1,Nova Aurigae 1892,"Wolsingham Observatory Circular 33, AN 130, 237",excerpt: https://articles.adsabs.harvard.edu/pdf/1892AN....130..237.,,used,2026-12-25,086da53877
 1892,Feb 1,Nova Aurigae 1892,"Yendell, AJ 12",excerpt: https://articles.adsabs.harvard.edu/pdf/1892AJ.....12...63Y,,used,2026-12-25,086da53877
 1892,Feb 1,Nova Aurigae 1892,"Young, Astronomy and Astro-Physics 11, 291",excerpt: https://archive.org/details/sim_astronomy-and-astro-physics_1892-04_11_4/page/n40,,used,2026-12-25,086da53877
+1892,May 25,"RR Scorpii, a star suspected at Córdoba and proved at Harvard",Cannon 1907,excerpt: https://articles.adsabs.harvard.edu/pdf/1907AnHar..55....1C,"pp. 21, 49",checked,2026-12-28,804b627597
+1892,May 25,"RR Scorpii, a star suspected at Córdoba and proved at Harvard",Chandler 1896,Chandler:1896a,PDF p. 23,checked,2026-12-28,804b627597
+1892,May 25,"RR Scorpii, a star suspected at Córdoba and proved at Harvard","GCVS, RR Sco",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,804b627597
+1892,May 25,"RR Scorpii, a star suspected at Córdoba and proved at Harvard","Pickering, Astronomische Nachrichten 135, col. 161",excerpt: https://articles.adsabs.harvard.edu/pdf/1894AN....135..161P,cols. 161-164,used,2026-12-28,804b627597
+1892,May 25,"RR Scorpii, a star suspected at Córdoba and proved at Harvard","Thome, Cordoba Durchmusterung, vol. 16",excerpt: https://articles.adsabs.harvard.edu/pdf/1892RNAO...16....1T,p. xliv,used,2026-12-28,804b627597
 1892,Nov,Comet 1892 IV,Hasegawa 1980 no. 1179,Hasegawa:1980a,p. 90,used,2026-12-25,8a2b3fd168
 1893,Jul,Comet 1893 II,Hasegawa 1980 no. 1180,Hasegawa:1980a,p. 90,used,2026-12-25,3fceb42d12
 1893,Jul,Comet 1893 II,"Quénisset, Comptes rendus 117",excerpt: https://archive.org/details/ComptesRendusAcademieDesSciences0117/page/n159,,used,2026-12-25,3fceb42d12
@@ -10036,6 +10270,10 @@ year,when,title,citation,key,where,level,checked,print
 1894,Feb 24,Shackleton's star between Chi-1 and Chi-3 Orionis,Packer 1894,Packer:1894a,PDF p. 3,used,2026-12-25,feda33d8ee
 1894,Feb 24,Shackleton's star between Chi-1 and Chi-3 Orionis,Shackleton 1894,Shackleton:1894a,PDF p. 1,used,2026-12-25,feda33d8ee
 1894,Feb 27,Iron egg from a fireball at Gaolan,Qingshi gao 40,wikisource,,checked,2026-12-25,4c6f92f921
+1894,Feb 28,"S Sculptoris, a variable with a period of about a year",Cannon 1907,excerpt: https://articles.adsabs.harvard.edu/pdf/1907AnHar..55....1C,p. 7,checked,2026-12-28,81117e912d
+1894,Feb 28,"S Sculptoris, a variable with a period of about a year",Chandler 1896,Chandler:1896a,PDF p. 18,checked,2026-12-28,81117e912d
+1894,Feb 28,"S Sculptoris, a variable with a period of about a year","GCVS, S Scl",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,81117e912d
+1894,Feb 28,"S Sculptoris, a variable with a period of about a year","Pickering, Astronomische Nachrichten 135, col. 161",excerpt: https://articles.adsabs.harvard.edu/pdf/1894AN....135..161P,cols. 161-164,used,2026-12-28,81117e912d
 1894,May,Comet 1894 II,"Gale, MNRAS 54",excerpt: https://archive.org/details/paper-doi-10_1093_mnras_54_8_554/page/n0,,used,2026-12-25,e250ab1551
 1894,May,Comet 1894 II,Hasegawa 1980 no. 1181,Hasegawa:1980a,p. 90,used,2026-12-25,e250ab1551
 1895,Apr 8,"Nova Carinae 1895, RS Carinae",Bianchini et al. 2001,Bianchini:2001a,PDF p. 1,checked,2026-12-25,02896e355c
@@ -10061,6 +10299,9 @@ year,when,title,citation,key,where,level,checked,print
 1895,Nov,Comet 1895 IV,"Esmiol, Comptes rendus 121",excerpt: https://archive.org/details/ComptesRendusAcademieDesSciences0121/page/n759,,used,2026-12-25,e40d8c18e7
 1895,Nov,Comet 1895 IV,Hasegawa 1980 no. 1183,Hasegawa:1980a,p. 90,used,2026-12-25,e40d8c18e7
 1895,Oct 17,A moving rainbow of fire on the road to Adwa,"Gebre Sellassie, Chronicle of Menelik II, vol. 2, p. 396",excerpt: https://archive.org/details/chronique-du-regne-de-menelik-ii-roi-des-rois-dethiopie/page/n1308,,checked,2026-12-25,2f69bc9059
+1896,Mar 10,"S Gruis, a variable found by Williamina Fleming",Cannon 1907,excerpt: https://articles.adsabs.harvard.edu/pdf/1907AnHar..55....1C,p. 31,checked,2026-12-28,baaefe7bb6
+1896,Mar 10,"S Gruis, a variable found by Williamina Fleming","GCVS, S Gru",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,baaefe7bb6
+1896,Mar 10,"S Gruis, a variable found by Williamina Fleming","Pickering, Harvard College Observatory Circular 6",excerpt: https://articles.adsabs.harvard.edu/pdf/1896HarCi...6....1P,p. 1,used,2026-12-28,baaefe7bb6
 1896,before Jul 9,"NSV 12329, bright hydrogen lines in Sagittarius",Pickering & Fleming 1896,Pickering:1896a,PDF p. 1,checked,2026-12-25,11dcc37290
 1897,,"BB Ophiuchi, an old nova found on Harvard plates",Woods 1926,excerpt: https://articles.adsabs.harvard.edu/pdf/1926BHarO.835....3W,,used,2026-12-25,f5f4c61961
 1897,Aug 11,The Higashi-koen stone fell in Fukuoka,Inseki-japan n.d.,web: https://inseki-japan.blogspot.com,,checked,2026-12-25,796b42fb9d

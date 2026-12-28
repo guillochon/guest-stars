@@ -431,8 +431,9 @@ Perseid one, while 687 BCE does not fit the Eta Aquariids. Fujiwara & Hasegawa (
 Hasegawa (1999) 29 Geminids or Monocerotids; only 381 and 1077 are marked in our rows. Kinsman & Asher (2017, 2020) compute
 showers that match Maya royal dates; no Maya text says that a shower was seen, so those rows are graded low.
 
-**Rains of stones in Livy.** Fifteen rows, all graded uncertain. D'Orazio (2007) sorts the ancient falls and should be read before any is
-raised to a meteorite.
+**Rains of stones in Livy.** Seventeen rows, all graded uncertain except the legendary one of the Alban Mount. D'Orazio (2007) counts the
+showers of stones as volcanic and not as meteorites, so none is raised. Only falls of a single stone (467, 212 at Reate and 177 BCE) are
+taken as likely meteorites there.
 
 **776.** The white bands of 12 January 776 are an aurora to Stephenson et al. (2019) and a lunar halo to Neuhäuser. The "comet of
 January 776" (Hasegawa no. 437) is a miscopy of the comet of January 767 (Chapman et al. 2015).

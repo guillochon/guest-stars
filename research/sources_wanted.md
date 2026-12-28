@@ -6,6 +6,9 @@ repositories). Only works we have not read are listed: once a work is read, its 
 itself goes in the bibctl library (see `CLAUDE.md`). Each entry gives the reference, why it
 matters, and where to get it.
 
+This list is for events up to and including 1900. Sources on supernovae from 1901 on are listed at the bottom of the README of
+https://github.com/astrocatalogs/sne-internal.
+
 The page's "Literature requests" section asks readers for some of these, from `data/requests.csv`: when an entry comes
 out here, take its row out there too (`tests/test_site.py` checks).
 
@@ -59,15 +62,17 @@ If a site shows a login that you do not have, skip the item. A finished item com
 - **Noël 1710**, *Observationes mathematicae et physicae in India et China factae* (Prague): comets, the zodiacal light and perhaps new stars seen
   by a Jesuit in Asia.
 - Originals of meteor entries that still lack an excerpt: **Hayabiki nenreki taisei** (885);
-  **Horyaku genraishu**, in *Kinsei fuzoku kenbunshu* 3 (20 December 1795; the National Diet Library also lists it in *Zoku Nihon zuihitsu taisei*, supplement 6, 1982,
-  which it shows only in its reading rooms); **Howard 1976** on the John K. Bear winter count (1741; Google Books finds the year on p. 33 but shows no text).
-- **Ming zhaodai dianze**, the page on the stars that fell like rain in the spring of 1506: read only as the Gujin tushu jicheng quotes it.
+  **Howard 1976** on the John K. Bear winter count (1741; Google Books finds the year on p. 33 but shows no text).
+
+- **Holwarda 1640**, *Panselenos ekleiptike diaugazousa* (Franeker): the discovery of Mira's changes, from the lunar eclipse of December 1638. We quote
+  the passage from p. 197 as Hevelius printed it in 1662.
+- **Koch**, *Astronomisches Jahrbuch für das Jahr 1788* (Berlin), p. 182: the discoverer's own report on R Leonis in 1782. We have only the letters that Pigott and
+  the Jahrbuch printed later.
+- **Harding**, *Kleine Ephemeriden* (Göttingen), volumes for 1831-1833: probably holds the discoverer's own report on R Serpentis of 1826, which Argelander and
+  Schönfeld cite only by year.
 
 ## Paywalled articles (institutional login)
 
-- **D'Orazio 2007**, "Meteorite records in the ancient Greek and Latin literature", Geological Society Special Publications 273,
-  215-225: a catalog that sorts likely falls from myths; needed to grade Livy's rains of stones.
-  https://doi.org/10.1144/gsl.sp.2007.273.01.17 (the author's university also has a record: https://arpi.unipi.it/handle/11568/114186)
 - **Bekli, Chadou & Aïssani 2019**, "Théorie des comètes et observations inédites en Occident musulman", Arabic Sciences and
   Philosophy: unpublished comet observations from the Maghreb. https://doi.org/10.1017/s0957423918000103
 - **Köhler 2002**, "Meteors and comets in ancient Mexico", Geological Society of America Special Paper 356: Aztec records.
@@ -129,7 +134,7 @@ If a site shows a login that you do not have, skip the item. A finished item com
 - **Tumanyan 1968**, *History of Armenian astronomy*; **Vsekhsvyatskij & Tumanyan 1971** (Armenian comets;
   other papers cite it as 1970, Uchenye zapiski of Yerevan State University, natural sciences, no. 3, 52-71);
   **Astapovich & Tumanyan 1969** (Armenian meteors; Scientific Works of the same university 111, 40-47): Yerevan State University, National Library of Armenia.
-- **Chen Zungui 1984**, *Zhongguo tianwenxue shi* vol. 3, and **Xuan & Xia 1988**: the Chinese meteorite-fall lists.
+- **Xuan & Xia 1988**: a Chinese list of meteorite falls.
 - **Okazaki & Yokoo 1983** (Việt sử lược records 1040–1225, Journal of Oriental Studies 21, 40-44, Hong Kong) and
   **Okazaki & Tanokura 2011** (*Mapping the Oriental Sky*, NAOJ, 77-81; only occultations and planets, so low value).
 - **Şemdanizade**'s Ottoman chronicle, for the comets of the 18th century (Raşid is readable at MDZ,
@@ -138,22 +143,6 @@ If a site shows a login that you do not have, skip the item. A finished item com
 
 - **Barsegian & Parsamian 1990**, "Nova and Supernova Stars Observations in Armenia by Medieval Armenian Manuscripts", Soobshcheniya of the Byurakan
   Observatory 63, 92 (1990CoBAO..63...92B): new stars in Armenian manuscripts. ADS has the record and no scan; Byurakan Observatory or the National Library of Armenia.
-
-## Supernovae after 1900, for the light curves in sne-internal
-
-These are for https://github.com/astrocatalogs/sne-internal and not for the page. Each holds photometry of supernovae before 1990, or probably does.
-
-- **VSOLJ, the Japanese variable star observers** (http://vsolj.cetus-net.org/database.html): about 130 observations of SN 1989B, 1988A, 1972E and others.
-  We have them, but its terms bar passing the data on without permission.
-- **Nature and Nature Physical Science** (institutional login): Osmer et al. 1972 (https://doi.org/10.1038/physci238021a0) and Wamsteker et al. 1973
-  (https://doi.org/10.1038/physci241007b0) on SN 1972E; Graham et al. 1983 (https://doi.org/10.1038/304709a0), an infrared echo from a supernova;
-  Hawkins 1980 (https://doi.org/10.1038/286467a0); Nørgaard-Nielsen et al. 1989 (https://doi.org/10.1038/339523a0) on SN 1988U.
-- **Astrofizika 9, 260** (Shakhbazyan 1973, https://doi.org/10.1007/BF01007194) on the supernova in NGC 3656.
-- **Pis'ma v Astron. Zhurnal 8, 219** (Tsvetkov 1982) on SN 1981B, and 15, 301 (1989).
-- **Soobshcheniya of the Byurakan Observatory 28, 33** (Shahbazian 1960): the Coma supernova of 1959 before its discovery.
-- **Astronomicheskij Tsirkulyar** 570, 590, 648, 679, 723, 768, 906, 1035, 1143, 1292, 1460, 1499 and 1554: short notes with magnitudes.
-- **Contributi dell'Osservatorio di Asiago** 135, 142, 171 and 174: photometry of the 1960s.
-- **Shapley 1939**, PNAS 25, 569 (https://doi.org/10.1073/pnas.25.11.569), free at PubMed Central: three supernovae in NGC 3184.
 
 ## Needed to test our own findings (2026-12-21)
 

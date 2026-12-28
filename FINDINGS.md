@@ -219,6 +219,15 @@ Vanden Broecke 2006) not read.*
 - **Could be wrong.** The two names may have been confused by Hasegawa or by a source between, which we have not seen. The p. 456 text prints "ab Austro" for "ab Arcturo".
 - **Register.** 1647 Sep 29.
 
+### 258. The Chinese star shower of spring 1506 is a misquotation: the chronicle has one star like the Moon
+
+*Strong for the reading. Not searched. Added 2026-12-28.*
+
+- **Evidence.** Imoto & Hasegawa (1958, no. 17) list a shower for the 3rd month of Zhengde 1, from the *Ming zhaodai dianze*. The Gujin tushu jicheng (1726) quotes that chronicle with 隕星如雨, "stars fell like rain". The edition of 1600 prints 隕星如月, "a fallen star like the Moon" (book 24, folio 6; https://archive.org/details/02079796.cn/page/n12).
+- **What follows.** The entry should leave the lists of showers. It was probably one fireball.
+- **Could be wrong.** The two characters look alike, so the printer of 1600 could have made the slip, and not the encyclopedia. We have not seen a second edition of the chronicle.
+- **Register.** 1506 Mar-Apr.
+
 ## Dates corrected
 
 ### 8. Two of Matteo Villani's lights belong to later years than the catalogs give

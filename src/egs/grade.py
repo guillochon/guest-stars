@@ -68,6 +68,8 @@ def grade(e: dict, over: dict) -> tuple[str, str]:
         return "confirmed", "Physical evidence ties it down: a remnant, a known comet orbit or meteor stream, a meteorite, or a volcanic or magnetic record."
     if len(lanes) > 1 and e["type"] != "uncertain":
         return "confirmed", "Observers in more than one region recorded it independently."
+    if e["type"] == "variable":
+        return "confirmed", "The star still varies and is studied today, so its changes are physically confirmed."
     if e["year"] >= 1600 and e["type"] in ("comet", "nova", "supernova") and re.search(r"\b(Comet \d{4}|Great comet|telescop|orbit)", text, re.I):
         return "confirmed", "Followed by astronomers whose positions fix an orbit or a light curve."
     # a comet that Hasegawa lists is not a tale because the omen book of Lycosthenes has it too

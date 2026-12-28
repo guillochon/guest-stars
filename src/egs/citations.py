@@ -28,7 +28,7 @@ LEVELS = ["matched", "used", "checked"]
 CATALOGS = re.compile(r"""(?:
     Ahn\ 2005 | Al-Trabulsy\ 1993 | Angot\ 1897 | Barrett\ 1978 | Basurah\ (?:2006|2010|2012) | Bekli\ &\ Chadou\ 2020 |
     Bielz\ 1862 | Bielz,\ Naturbegebenheiten | Bigot\ de\ Morogues\ 1812 | Botley\ 1964 | Britton\ 1937 | CBAT\ nova\ list |
-    Chambers\ (?:1867|1902) | Chladni\ 1819 | Cook\ 1999 | Dall'Olmo\ (?:1978|1979|1980) | Downes\ &\ Szkody\ 1989 | Duerbeck\ 1987 |
+    Chambers\ (?:1867|1902) | Chen\ Zungui\ 1984 | Chladni\ 1819 | Cook\ 1999 | Dall'Olmo\ (?:1978|1979|1980) | Downes\ &\ Szkody\ 1989 | Duerbeck\ 1987 |
     Farrington\ (?:1900|1915) | Flight\ 1887 | Fritz\ 1873 | GCVS | Greg\ 1860 | Hasegawa\ (?:1980|2002) | Hasegawa\ &\ Nakano\ 2001 |
     Hayakawa\ et\ al\.\ (?:2015|2016|2017) | Hellmann\ 1921 | Ho\ (?:1962|1964) | Imoto\ &\ Hasegawa\ 1958 | Inseki-japan | Jenniskens\ 1995 |
     Kataoka\ et\ al\.\ 2017 | Kirkwood\ 1867 | Kronk\ 1999 | Link\ (?:1962|1964) | Lowe\ 1870 | Lundmark\ 1921 |

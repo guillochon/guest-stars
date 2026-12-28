@@ -8813,5 +8813,38 @@
   "text": "A. C. 1168, in vigilia Natalis Domini duæ Stellæ ignei coloris, quarum una erat magna, altera parva; apparuerunt in occidente, & erant quasi conjunctæ, postea disjunctæ sunt, longo spatio apparere desiverunt. Sigebert. Lycosthenes. ==Dubito an hæ Stellæ fuerint Cometæ==.",
   "en": "A.D. 1168, on the eve of the Lord’s Nativity two stars of fiery color, of which one was large, the other small, appeared in the west and were as if joined; afterward they were parted; [at] a long distance they ceased to appear. Sigebert, Lycosthenes. ==I doubt whether these stars were comets==.",
   "gap": 501
+ },
+ {
+  "year": 1813,
+  "when": "Jun-Jul",
+  "title": "A star red as blood for a week",
+  "rank": 2,
+  "image": "1813-hokaishi",
+  "at": "Edo",
+  "w": 247,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.02,
+    0.21,
+    0.97
+   ],
+   [
+    0.27,
+    0.01,
+    0.21,
+    0.5
+   ]
+  ],
+  "who": "Ishizuka Hokaishi",
+  "work": "Hokaishi nikki, part 1, chapter 12: \"Rumors in the town\"",
+  "short": "Hokaishi nikki, on 1813",
+  "how": "Ishizuka Hokaishi noted events and rumors of the city of Edo, now Tokyo.",
+  "print": "This copy is from Kinsei fuzoku kenbunshu, volume 3, printed in 1913.",
+  "lang": "ja",
+  "url": "https://ndlsearch.ndl.go.jp/books/R100000111-I000019911",
+  "text": "一、==五月中旬、南の方に惡星出現す、是を見るものは必ず死去すといふて、大に恐れける==、又此災ひを除くには、家ごとに牡丹餅をこしらへ食する時は、まぬが[るゝと云々]",
+  "en": "==In the middle of the 5th month [about 9 to 18 June 1813] an evil star appeared in the south. It was said that whoever saw it would surely die, and people were greatly afraid.== And to avert this disaster, it was said, every house should make botamochi and eat them."
  }
 ]

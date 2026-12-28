@@ -520,6 +520,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
   <defs>
     <symbol id="i-comet" viewBox="0 0 24 24"><path d="M3 4l9.5 9.5M6.5 3l7.6 9M3 7.5l8.6 7.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="16" cy="16" r="4.2" fill="currentColor"/></symbol>
     <symbol id="i-nova" viewBox="0 0 24 24"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z" fill="currentColor"/></symbol>
+    <symbol id="i-variable" viewBox="0 0 24 24"><path d="M12 4.5l1.7 5.8 5.8 1.7-5.8 1.7L12 19.5l-1.7-5.8L4.5 12l5.8-1.7z" fill="currentColor"/><path d="M5 5.6a9.5 9.5 0 0 1 14 0M19 18.4a9.5 9.5 0 0 1-14 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
     <symbol id="i-supernova" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M12 3l1.7 5 4.7-2.4-2.4 4.7 5 1.7-5 1.7 2.4 4.7-4.7-2.4L12 21l-1.7-5-4.7 2.4 2.4-4.7-5-1.7 5-1.7-2.4-4.7 4.7 2.4z" fill="currentColor"/></symbol>
     <symbol id="i-meteor" viewBox="0 0 24 24"><path d="M21 3L8 16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M17 3l-7 7M21 8l-6 6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><path d="M6.5 14.5l1.2 2.3 2.3 1.2-2.3 1.2-1.2 2.3-1.2-2.3L3 18l2.3-1.2z" fill="currentColor"/></symbol>
     <symbol id="i-sky" viewBox="0 0 24 24"><path d="M2 9c3-4 5 4 8 0s5 4 8 0 3 1 4 0M2 14c3-4 5 4 8 0s5 4 8 0 3 1 4 0M2 19c3-4 5 4 8 0s5 4 8 0 3 1 4 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
@@ -588,7 +589,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <h2>Register of records</h2>
     <div class="findrow"><label class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" id="search" placeholder="Search the register: a year, name, culture or source" aria-label="Search the register" autocomplete="off" spellcheck="false"></label><span id="found" class="found" aria-live="polite"></span><a class="dl" href="guest-stars.csv" download type="text/csv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10.5l5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Download CSV</a></div>
     <div class="frame regframe"><div class="tablewrap" id="tablewrap"><table><thead><tr><th data-k="year" aria-sort="ascending"><button type="button">Year</button></th><th data-k="type" aria-sort="none"><button type="button" aria-label="Type">Type</button></th><th data-k="title" aria-sort="none"><button type="button">Event</button></th><th data-k="cultures" aria-sort="none"><button type="button">Recorded in</button></th><th data-k="source" aria-sort="none"><button type="button">Source</button></th></tr></thead><tbody class="pad" hidden><tr><td colspan="5"></td></tr></tbody><tbody id="rows"></tbody><tbody class="pad" hidden><tr><td colspan="5"></td></tr></tbody></table></div><div class="vbar" id="vbar" aria-hidden="true"><div class="thumb"></div></div></div>
-    <p class="note">We assigned each type from the wording of the record: we class an object with a tail or motion as a comet, a guest star that stayed in one place as a nova candidate, and a bare “guest star” without more detail as uncertain. Korean dates follow the traditional reign years of the Samguk sagi, and many of its early entries are copied from Chinese histories. The time axis stretches where records crowd together, so a span of fifty years takes more room in a busy century than in a quiet one. While “Compact hidden” is checked, the years that a filter leaves empty are drawn closer together. After 1700 the comets are those that Hasegawa lists as seen by eye, most of them found with telescopes.</p>
+    <p class="note">We assigned each type from the wording of the record: we class an object with a tail or motion as a comet, a guest star that stayed in one place as a nova candidate, and a bare “guest star” without more detail as uncertain. The variable stars are those that the naked eye can see at their brightest, each at its discovery or an early sighting; we do not mark their later maxima. Korean dates follow the traditional reign years of the Samguk sagi, and many of its early entries are copied from Chinese histories. The time axis stretches where records crowd together, so a span of fifty years takes more room in a busy century than in a quiet one. While “Compact hidden” is checked, the years that a filter leaves empty are drawn closer together. After 1700 the comets are those that Hasegawa lists as seen by eye, most of them found with telescopes.</p>
     <p class="note">A page number after the link of a citation, which is not part of the link, is the page of the source that was read for the entry. An AI model did this reading, not a specialist. The CSV file says of each citation how it was checked: the finished entry was read against the source (“checked”), the source was read for the entry (“used”), or a script matched the date (“matched”). It is empty where we have kept no record.</p>
   </section>
   <section style="display:flex;flex-direction:column;gap:12px">
@@ -1283,7 +1284,7 @@ function skyMap(e) {
   open.setAttribute("aria-label", `Enlarge the sky map shading ${e.sky.map(a => a.name).join(", ")}`);
   open.append(s); open.addEventListener("click", () => enlargeSky(e, fig)); fig.append(open);
   const cap = document.createElement("figcaption");
-  cap.textContent = (e.computed ? `Marked: the position of ${e.type === "nova" ? "" : "the remnant "}${e.sky[0].name}.` : `Shaded: the part of the sky that the text names (${e.sky.map(a => a.name).join(", ")}). The patches are approximate and show where the object was, not its path.`) + ` Stars to magnitude 4.5 with the Western constellation figures; east is to the left; dotted line: ecliptic.`;
+  cap.textContent = (e.computed || e.type === "variable" ? `Marked: the position of ${e.type === "nova" || e.type === "variable" ? "" : "the remnant "}${e.sky[0].name}.` : `Shaded: the part of the sky that the text names (${e.sky.map(a => a.name).join(", ")}). The patches are approximate and show where the object was, not its path.`) + ` Stars to magnitude 4.5 with the Western constellation figures; east is to the left; dotted line: ecliptic.`;
   fig.append(cap);
   return fig;
 }
@@ -2081,7 +2082,7 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Himpel 1942", "https://ui.adsabs.harvard.edu/abs/1942AN....272..271H/abstract"),
     (r"Lundmark 1939", "https://ui.adsabs.harvard.edu/abs/1939MeLuF.155....1L/abstract"),
     (r"Zinner 1939", "https://ui.adsabs.harvard.edu/abs/1939AN....268...43Z/abstract"),
-    (r"GCVS, (?:AH Psc|NSV 837)", "https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs"),
+    (r"GCVS, .+", "https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs"),
     (r"Tempel 1880", "https://doi.org/10.1002/asna.18800982111"),
     (r"Deichmüller 1898", "https://doi.org/10.1002/asna.18981461302"),
     (r"our calculation \(second_witnesses\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/second_witnesses.py"),
@@ -2427,6 +2428,7 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Gujin tushu jicheng, Zhifang dian 174", "https://zh.wikisource.org/wiki/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E6%96%B9%E8%BC%BF%E5%BD%99%E7%B7%A8/%E8%81%B7%E6%96%B9%E5%85%B8/%E7%AC%AC0174%E5%8D%B7"),
     (r"Gujin tushu jicheng, Zhifang dian 208", "https://zh.wikisource.org/wiki/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E6%96%B9%E8%BC%BF%E5%BD%99%E7%B7%A8/%E8%81%B7%E6%96%B9%E5%85%B8/%E7%AC%AC0208%E5%8D%B7"),
     (r"Gujin tushu jicheng, Zhifang dian 330", "https://zh.wikisource.org/wiki/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E6%96%B9%E8%BC%BF%E5%BD%99%E7%B7%A8/%E8%81%B7%E6%96%B9%E5%85%B8/%E7%AC%AC0330%E5%8D%B7"),
+    (r"Gujin tushu jicheng, Zhifang dian 687", "https://zh.wikisource.org/wiki/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E6%96%B9%E8%BC%BF%E5%BD%99%E7%B7%A8/%E8%81%B7%E6%96%B9%E5%85%B8/%E7%AC%AC0687%E5%8D%B7"),
     (r"our calculation \(gazetteer_stars\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/gazetteer_stars.py"),
     (r"Frew 2004\b.*", "https://ui.adsabs.harvard.edu/abs/2004JAD....10....6F"),
     (r"Smith & Frew 2011\b.*", "https://doi.org/10.1111/j.1365-2966.2011.18993.x"),
@@ -2801,7 +2803,7 @@ CITATIONS: list[tuple[str, str]] = [
     ('Meiji Kaei nenkan roku', 'https://dl.ndl.go.jp/pid/772613/1/19'),  # 1: NDL scan, the page of August 1862
     ('Meyer, Annales Flandriae( \\d+)?', 'https://archive.org/details/rerumflandricaru00meye'),  # 1: Meyer, Rerum Flandricarum
     ('Miller 1955', 'https://en.wikipedia.org/wiki/SN_1054'),  # 4: paper not online; Wikipedia on SN 1054
-    ('Ming zhaodai dianze', 'https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/42'),  # quoted in the encyclopedia of 1726
+    ('Ming zhaodai dianze', 'https://archive.org/details/02079773.cn'),  # 1: edition of 1600, first of 28 volumes (02079773 to 02079800)
     ('Morrill 1864(, p\\. \\d+)?', 'https://en.wikipedia.org/wiki/James_Morrill'),  # 4: Wikipedia on the author
     ('Nan Tangshu (?P<n>\\d+)', 'https://github.com/kanripo/KR2i0018/blob/master/KR2i0018_{n:03d}.txt'),  # 1: Lu You's Nan Tangshu, Kanripo
     ('Nicephorus Callistus, HE', 'https://archive.org/details/bub_gb_m45aepFl9ggC'),  # 1: Latin tr., Basel 1562
@@ -3203,6 +3205,9 @@ CITATIONS: list[tuple[str, str]] = [
     ('Hevelius( 1668)?', 'https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR044098'),  # 1: Hevelius, Cometographia (Danzig 1668)
     ('Historia miscella \\d+', 'https://www.dmgh.de/mgh_auct_ant_2/'),  # 1: MGH Auct. ant. 2 (Droysen)
     ('Horyaku genraishu', 'https://ndlsearch.ndl.go.jp/books/R100000039-I12406170'),  # 3: NDL record, Zoku Nihon zuihitsu taisei bekkan 6 (1982)
+    ('Hokaishi nikki', 'https://ndlsearch.ndl.go.jp/books/R100000111-I000019911'),  # 3: NDL record, Zoku Nihon zuihitsu taisei bekkan 10 (1983)
+    ("D'Orazio 2007", 'https://doi.org/10.1144/gsl.sp.2007.273.01.17'),  # 2: Geological Society Special Publications 273
+    ('Chen Zungui 1984', 'https://zh.wikipedia.org/wiki/%E9%99%88%E9%81%B5%E5%A6%AB'),  # 4: book not online; Chinese Wikipedia on the author
     ('Hugo Floriacensis', 'https://www.dmgh.de/mgh_ss_9/'),  # 1: MGH SS 9
     ('Hyde 1937', 'https://en.wikipedia.org/wiki/George_E._Hyde'),  # 4: Wikipedia on George E. Hyde (Red Cloud's Folk)
     ('Ibn Abi Zar, Rawd al-qirtas \\(Rabat 1976\\) p\\. \\d+', 'https://ar.wikisource.org/wiki/الأنيس_المطرب_بروض_القرطاس'),  # 1: Arabic Wikisource text (not the Rabat 1976 edition)
@@ -3482,6 +3487,87 @@ TCRB = [(1217.8, "autumn 1217", (1217, "Comet in the southwest reported in Europ
         (1866.4, "12 May 1866", (1866, "T Coronae Borealis, the Blaze Star")), (1946.1, "9 Feb 1946", None)]
 TCRB_SIGMA, TCRB_START, TCRB_TIES = 2.0, -2500, 5.0  # years per cycle; where the timeline starts; largest uncertainty with ties to records
 TCRB_SKY = {"name": "T CrB", "ra": 239.876, "dec": 25.920, "r": 2}
+CITATIONS[:0] = [  # variable stars, 2026-12-28
+    (r"Argelander 1847, col\. 369", "https://articles.adsabs.harvard.edu/pdf/1848AN.....26..369A"),
+    (r"Argelander 1847, col\. 370", "https://articles.adsabs.harvard.edu/pdf/1848AN.....26..369A"),
+    (r"Argelander 1856a, col\. 332", "https://archive.org/details/bub_gb_RWQ_AAAAcAAJ/page/n183"),
+    (r"Argelander 1856b, cols\. 203-204", "https://articles.adsabs.harvard.edu/pdf/1856AN.....44..203A"),
+    (r"Argelander 1858, cols\. 377-378", "https://articles.adsabs.harvard.edu/pdf/1858AN.....48..377A"),
+    (r"Argelander 1861, col\. 242", "https://articles.adsabs.harvard.edu/pdf/1861AN.....54..241A"),
+    (r"Argelander 1869", "https://archive.org/details/astronomischebe01bonngoog/page/n331"),
+    (r"Argelander in Humboldt 1851, p\. 232", "https://archive.org/details/cosmosasketchap06ottgoog/page/n237"),
+    (r"Baxendell 1856, p\. 201", "https://archive.org/details/monthlynoticesr45socigoog/page/n449"),
+    (r"Baxendell 1857, pp\. 266-267", "https://archive.org/details/monthly-notices-of-the-royal-astronomical-society_1857-07-10_17_9/page/n12"),
+    (r"Birmingham 1871", "https://www.digitale-sammlungen.de/en/view/bsb11030606?page=162"),
+    (r"Boulliau, in Phil\. Trans\. 1667", "https://archive.org/details/philosophicaltra1166roya/page/n405"),
+    (r"Cannon 1907", "https://articles.adsabs.harvard.edu/pdf/1907AnHar..55....1C"),
+    (r"Ceraski 1879", "https://articles.adsabs.harvard.edu/pdf/1879AN.....94..175C"),
+    (r"Chandler 1896", "https://articles.adsabs.harvard.edu/pdf/1896AJ.....16..145C"),
+    (r"Copeland & Becker 1885", "https://www.digitale-sammlungen.de/en/view/bsb11471755?page=90"),
+    (r"Copeland 1886", "https://archive.org/details/paper-doi-10_1093_mnras_46_3_108/page/n1"),
+    (r"Dunér 1886", "https://articles.adsabs.harvard.edu/pdf/1886AN....115..311D"),
+    (r"Espin 1886", "https://articles.adsabs.harvard.edu/pdf/1886AN....115..159E"),
+    (r"Espin 1887", "https://articles.adsabs.harvard.edu/pdf/1887AN....116...63E"),
+    (r"Espin, Wolsingham Observatory Circular 27", "https://articles.adsabs.harvard.edu/pdf/1890AN....126...79E"),
+    (r"Fleming, Astronomische Nachrichten 125, col\. 155", "https://articles.adsabs.harvard.edu/pdf/1890AN....125..155P"),
+    (r"Fleming, Astronomische Nachrichten 125, col\. 365", "https://articles.adsabs.harvard.edu/pdf/1890AN....125..365B"),
+    (r"Fleming, Astronomische Nachrichten 126, col\. 117", "https://articles.adsabs.harvard.edu/pdf/1890AN....126..117P"),
+    (r"Fleming, Astronomische Nachrichten 128, col\. 11", "https://articles.adsabs.harvard.edu/pdf/1891AN....128...11P"),
+    (r"Fleming, Astronomische Nachrichten 130, col\. 125", "https://articles.adsabs.harvard.edu/pdf/1892AN....130..125P"),
+    (r"Fritsch 1821, p\. 252", "https://archive.org/details/bub_gb_OPQNAAAAQAAJ/page/n261"),
+    (r"Goodricke 1783", "https://archive.org/details/jstor-106502/page/n2"),
+    (r"Goodricke 1784", "https://archive.org/details/jstor-106591/page/n2"),
+    (r"Goodricke 1785", "https://archive.org/details/jstor-106752/page/n1"),
+    (r"Goodricke 1786", "https://archive.org/details/jstor-106614/page/n2"),
+    (r"Gore 1886a", "https://archive.org/details/paper-doi-10_1093_mnras_46_3_108/page/n0"),
+    (r"Gore 1886b", "https://archive.org/details/paper-doi-10_1093_mnras_46_7_392/page/n0"),
+    (r"Gore 1890", "https://archive.org/details/paper-doi-10_1093_mnras_50_8_518/page/n0"),
+    (r"Gould 1879, p\. 253", "https://www.digitale-sammlungen.de/en/view/bsb11382241?page=273"),
+    (r"Gould 1879, pp\. 251-252", "https://www.digitale-sammlungen.de/en/view/bsb11382241?page=271"),
+    (r"Gould 1879, pp\. 261-262", "https://www.digitale-sammlungen.de/en/view/bsb11382241?page=281"),
+    (r"Gould 1879, pp\. 268-269", "https://www.digitale-sammlungen.de/en/view/bsb11382241?page=288"),
+    (r"Gould 1879, pp\. 278-279", "https://www.digitale-sammlungen.de/en/view/bsb11382241?page=298"),
+    (r"Harding 1816, pp\. 450-451", "https://archive.org/details/bub_gb_dnUwAAAAYAAJ/page/n453"),
+    (r"Hencke 1861, cols\. 131-132", "https://articles.adsabs.harvard.edu/pdf/1861AN.....54..131H"),
+    (r"Herschel 1780", "https://archive.org/details/per_abstracts-of-the-papers-printed-in-the-philoso_1780_70_0/page/n45"),
+    (r"Herschel 1783, p\. 257", "https://archive.org/details/bim_eighteenth-century_philosophical-transactio_royal-society-great-bri_1783_73/page/n303"),
+    (r"Herschel 1796", "https://archive.org/details/jstor-107014/page/n1"),
+    (r"Herschel, On the Variability of Alpha Orionis, 1840", "https://articles.adsabs.harvard.edu/pdf/1840MmRAS..11..269H"),
+    (r"Hevelius, Mercurius in Sole visus 1662", "https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR044351/page/n170"),
+    (r"Hind 1850, col\. 276", "https://articles.adsabs.harvard.edu/pdf/1850AN.....30..275H"),
+    (r"Hind 1852, col\. 268", "https://articles.adsabs.harvard.edu/pdf/1852AN.....35..267H"),
+    (r"Hoffleit 1997, p\. 126", "https://ui.adsabs.harvard.edu/abs/1997JAVSO..25..115H/abstract"),
+    (r"Kirch 1710", "https://digilib.bbaw.de/digitallibrary/digilib.html?fn=/silo10/Bibliothek.tiff/01-misc/1/tif/&pn=233"),
+    (r"Kloppenborg et al\. 2010", "https://arxiv.org/abs/1004.2464"),
+    (r"Knott 1871", "https://www.digitale-sammlungen.de/en/view/bsb11030607?page=120"),
+    (r"Koch 1790, p\. 191", "https://archive.org/details/berlinerastrono02insgoog/page/n199"),
+    (r"Ludendorff 1904", "https://articles.adsabs.harvard.edu/pdf/1904AN....164...81L"),
+    (r"Ludendorff 1904, cols\. 81-82", "https://articles.adsabs.harvard.edu/pdf/1904AN....164...81L"),
+    (r"Maraldi 1706", "https://archive.org/details/histoiredelacad06laca/page/n294"),
+    (r"Maraldi 1709", "https://archive.org/details/histoiredelacad09laca/page/n177"),
+    (r"Monck 1887", "https://articles.adsabs.harvard.edu/pdf/1887Obs....10...69M"),
+    (r"Montanari 1671, pp\. 374-375", "https://archive.org/details/prosedesignoriac00zani/page/n400"),
+    (r"Pickering, Astronomische Nachrichten 124, col\. 271", "https://articles.adsabs.harvard.edu/pdf/1890AN....124..271P"),
+    (r"Pickering, Astronomische Nachrichten 135, col\. 161", "https://articles.adsabs.harvard.edu/pdf/1894AN....135..161P"),
+    (r"Pickering, Harvard College Observatory Circular 6", "https://articles.adsabs.harvard.edu/pdf/1896HarCi...6....1P"),
+    (r"Pigott 1785", "https://archive.org/details/jstor-106750/page/n1"),
+    (r"Pigott 1786, p\. 194", "https://archive.org/details/jstor-106621/page/n6"),
+    (r"Pigott 1797", "https://archive.org/details/jstor-106921/page/n5"),
+    (r"Pingré 1901", "https://archive.org/details/annalescelestedu00ping/page/n103"),
+    (r"Pogson 1856, p\. 187", "https://archive.org/details/monthlynoticesr45socigoog/page/n435"),
+    (r"Pogson 1908, p\. 131", "https://articles.adsabs.harvard.edu/pdf/1908MmRAS..58....1P"),
+    (r"Schickard, in Historia coelestis 1666", "https://archive.org/details/den-kbd-pil-220022001400-001/page/n1113"),
+    (r"Schmidt 1843, col\. 108", "https://articles.adsabs.harvard.edu/pdf/1843AN.....21..107S"),
+    (r"Schmidt 1854, cols\. 83-92", "https://articles.adsabs.harvard.edu/pdf/1854AN.....39...81."),
+    (r"Schmidt 1855, cols\. 111-112", "https://archive.org/details/bub_gb_MGQ_AAAAcAAJ/page/n61"),
+    (r"Schmidt 1876, col\. 150", "https://articles.adsabs.harvard.edu/pdf/1876AN.....87..145S"),
+    (r"Schmidt 1876, cols\. 150-151", "https://articles.adsabs.harvard.edu/pdf/1876AN.....87..145S"),
+    (r"Schönfeld 1875, p\. 116", "https://archive.org/details/jahresberichtdes3940mann/page/n119"),
+    (r"Schönfeld 1875, p\. 98", "https://archive.org/details/jahresberichtdes3940mann/page/n101"),
+    (r"Schönfeld 1883", "https://articles.adsabs.harvard.edu/pdf/1884AN....107..269S"),
+    (r"Thome, Cordoba Durchmusterung, vol\. 16", "https://articles.adsabs.harvard.edu/pdf/1892RNAO...16....1T"),
+    (r"Zijlstra et al\. 2002", "https://arxiv.org/abs/astro-ph/0203328"),
+]
 CITATIONS[:0] = [  # novae and supernovae of 1600-1900, 2026-12-23
     (r"Hsi 1957.*", "https://ui.adsabs.harvard.edu/abs/1957SvA.....1..161T/abstract"),
     (r"Lundmark 1921", "https://doi.org/10.1086/123101"),
@@ -4291,8 +4377,15 @@ CONSTELLATIONS = {
 }
 
 
+# The places (J2000) of the variable stars, by their names in the GCVS, which every such event cites.
+with (DATA / "variables.csv").open(encoding="utf-8", newline="") as _f:
+    VARIABLES = {"GCVS, " + r["star"]: {"name": r["name"], "ra": float(r["ra"]), "dec": float(r["dec"]), "r": 2} for r in csv.DictReader(_f)}
+
+
 def sky(e: dict) -> list[dict]:
     """Asterisms named in an event's record, in the order in which the text names them."""
+    if e["type"] == "variable":
+        return [dict(VARIABLES[s]) for x in e["source"].split(";") if (s := x.strip()) in VARIABLES]
     # People whose family name is also the name of a lodge are not places in the sky.
     text = re.sub(r"\b(?:Xu Xian|Xu Zonggan|Zhang Meng|Zhang Zhongshu|Zhang Duanyi|Fang Hui)\b", "", f"{e['title']} {e['detail']}")
     hits = []
@@ -4816,13 +4909,13 @@ OCEANIA = [c for c, g in LANE.items() if g == "oceania"]
 
 def region(culture: str) -> str:
     return LANE_KEY.get(LANE.get(culture), "americas")
-TYPE_LABEL = {"comet": "Comet", "nova": "Guest star (nova candidate)", "supernova": "Supernova",
+TYPE_LABEL = {"comet": "Comet", "nova": "Guest star (nova candidate)", "supernova": "Supernova", "variable": "Variable star",
               "meteor": "Meteor or fireball", "sky": "Sky glow or dimming", "sunspot": "Spot on the Sun", "planet": "Planet by day or planets together",
               "uncertain": "Comet or nova, unclear"}
 CSV_FIELDS = ["year", "year_label", "date", "type", "type_label", "event", "common_name", "recorded_in", "regions",
               "trust", "description", "sources", "source_urls", "sources_markdown", "source_pages", "source_checks"]
 LD = {"@context": "https://schema.org", "@type": "Dataset", "name": "Guest stars: annals of the sky, from antiquity to 1900",
-      "description": "Comets, guest stars (novae and supernovae), meteors and fireballs, aurorae, sunspots and other sky events "
+      "description": "Comets, guest stars (novae and supernovae), variable stars, meteors and fireballs, aurorae, sunspots and other sky events "
                      "recorded in the histories, catalogs and oral traditions of Asia, the Near East, India, Africa, "
                      "Europe, the Americas and Oceania, with a citation and a link for every source.",
       "url": SITE, "temporalCoverage": "-2164/1900", "creator": {"@type": "Person", "name": "James Guillochon"},
@@ -4840,7 +4933,7 @@ Columns:
 - year: integer year; negative is BCE (-687 is 687 BCE; there is no year 0).
 - year_label: the year as read, e.g. "687 BCE" or "1054 CE".
 - date: month and day or season when known (Julian before 1582, Gregorian after), else empty.
-- type: comet, nova, supernova, meteor, sky (aurora, red or dark sky), sunspot (a dark spot seen on the Sun by eye), planet (seen by day, or all five gathered), or uncertain.
+- type: comet, nova, supernova, variable (a star whose brightness rises and falls, such as Mira), meteor, sky (aurora, red or dark sky), sunspot (a dark spot seen on the Sun by eye), planet (seen by day, or all five gathered), or uncertain.
 - type_label: the type in words.
 - event: a short title. common_name: the modern name, if any (e.g. Halley's comet, SN 1054).
 - recorded_in: the cultures that recorded it, separated by "; ".

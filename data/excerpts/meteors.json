@@ -37828,8 +37828,8 @@
  {
   "year": 1506,
   "when": "Mar-Apr",
-  "title": "Stars fell like rain",
-  "rank": 1,
+  "title": "A star like the Moon fell",
+  "rank": 2,
   "gap": 220,
   "image": "1506-china-tushu",
   "w": 85,
@@ -37845,7 +37845,7 @@
   "who": "Chen Menglei and others",
   "work": "Gujin tushu jicheng (the imperial encyclopedia), section on heavenly and earthly signs, chapter 56",
   "short": "Ming zhaodai dianze, quoted in 1726",
-  "how": "The encyclopedia, printed in 1726, copies this entry from the Ming zhaodai dianze, a chronicle of the Ming dynasty.",
+  "how": "The encyclopedia, printed in 1726, copies this entry from the Ming zhaodai dianze, a chronicle of the Ming dynasty. It prints \"rain\" where the chronicle itself has \"Moon\".",
   "print": "This copy is a photographic reprint of 1934 of the edition that was printed with movable type in 1726.",
   "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/42",
   "lang": "zh",
@@ -37945,5 +37945,294 @@
   "lang": "ar",
   "text": "(ومن الآيات الباهرة) في آخر شهر رجب من هذه السنة ==انه سمع دوي من السماء كالرعود القاصفة وحصل ارتجاج في الارض وفي خولان عقيب هذا الدوي سقطت حجرة من السماء وأخربت بيوتا من بنى سحام==",
   "en": "Among the dazzling signs: at the end of the month of Rajab of this year, ==a roar like crashing thunder was heard from the sky, and the earth shook. In Khawlan, right after this roar, a stone fell from the sky and ruined houses of the Bani Suham.=="
+ },
+ {
+  "year": 1398,
+  "when": "Oct-Nov",
+  "title": "A long star fell in the west with thunder",
+  "rank": 1,
+  "image": "1398-huang",
+  "w": 44,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0,
+    0.96,
+    0.46
+   ]
+  ],
+  "who": "Huang Guangsheng",
+  "short": "Ming zhaodai dianze, printed 1600",
+  "how": "Huang Guangsheng, who died in 1586, wrote this chronicle of the Ming dynasty year by year.",
+  "print": "This copy is from the edition of 1600, printed from carved wooden blocks.",
+  "lang": "zh",
+  "work": "Ming zhaodai dianze, book 12",
+  "url": "https://archive.org/details/02079784.cn/page/n9",
+  "text": "==九月，長星西隕，有聲如雷==。",
+  "en": "==9th month [October-November 1398]: a long star fell in the west with a sound like thunder==."
+ },
+ {
+  "year": 1450,
+  "when": "Apr 12-21",
+  "title": "A star that fell was read as a sign of victory",
+  "rank": 1,
+  "image": "1450-huang",
+  "at": "Guangzhou",
+  "w": 98,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.31,
+    0.49,
+    0.61
+   ],
+   [
+    0.01,
+    0.2,
+    0.48,
+    0.34
+   ]
+  ],
+  "who": "Huang Guangsheng",
+  "short": "Ming zhaodai dianze, printed 1600",
+  "how": "Huang Guangsheng, who died in 1586, wrote this chronicle of the Ming dynasty year by year.",
+  "print": "This copy is from the edition of 1600, printed from carved wooden blocks.",
+  "lang": "zh",
+  "work": "Ming zhaodai dianze, book 16",
+  "url": "https://archive.org/details/02079788.cn/page/n11",
+  "text": "三月初旬夜，==有大星墜于河南岸==，軾以所占告曰：==四旬內破賊必矣==。",
+  "en": "One night in the first ten days of the 3rd month [12-21 April 1450] ==a great star fell on the south bank of the river==. Shi told them what it foretold: \"==Within forty days the rebels will surely be broken==.\""
+ },
+ {
+  "year": 1485,
+  "when": "Jan 17",
+  "title": "Daylight fireball over Beijing on New Year's Day",
+  "image": "1485-huang",
+  "at": "China",
+  "w": 142,
+  "h": 900,
+  "box": [
+   [
+    0.67,
+    0.36,
+    0.32,
+    0.63
+   ],
+   [
+    0.34,
+    0.04,
+    0.32,
+    0.95
+   ],
+   [
+    0.01,
+    0.04,
+    0.32,
+    0.86
+   ]
+  ],
+  "who": "Huang Guangsheng",
+  "short": "Ming zhaodai dianze, printed 1600",
+  "how": "Huang Guangsheng, who died in 1586, wrote this chronicle of the Ming dynasty year by year.",
+  "print": "This copy is from the edition of 1600, printed from carved wooden blocks.",
+  "lang": "zh",
+  "work": "Ming zhaodai dianze, book 21",
+  "url": "https://archive.org/details/02079793.cn/page/n44",
+  "text": "是年春正月甲申朔申刻，==有火自中天西墜，化白氣，復曲折上騰，聲如雷。踰時，西方復有大星，赤色，自中天西行近濁，尾跡化白氣，曲曲如蛇形，久之如雷震地==。",
+  "en": "In the spring of this year, on the first day of the 1st month, a jiashen day, at the hour of shen [about 3 to 5 pm on 17 January 1485], ==a fire fell to the west from the middle of the sky. It turned into white vapor, which bent and rose again, with a sound like thunder. After some time there was again a great star in the west, red, which went west from the middle of the sky to near the horizon. Its trail turned into white vapor, winding like a snake, and after a while there was a sound like thunder that shook the ground==.",
+  "rank": 3
+ },
+ {
+  "year": 1487,
+  "when": "Oct 26",
+  "title": "A star like a dragon at the fifth watch",
+  "rank": 1,
+  "image": "1487-huang",
+  "at": "Beijing",
+  "w": 142,
+  "h": 900,
+  "box": [
+   [
+    0.67,
+    0.73,
+    0.32,
+    0.26
+   ],
+   [
+    0.34,
+    0.04,
+    0.32,
+    0.95
+   ],
+   [
+    0.01,
+    0.04,
+    0.32,
+    0.2
+   ]
+  ],
+  "who": "Huang Guangsheng",
+  "short": "Ming zhaodai dianze, printed 1600",
+  "how": "Huang Guangsheng, who died in 1586, wrote this chronicle of the Ming dynasty year by year.",
+  "print": "This copy is from the edition of 1600, printed from carved wooden blocks.",
+  "lang": "zh",
+  "work": "Ming zhaodai dianze, book 21",
+  "url": "https://archive.org/details/02079793.cn/page/n90",
+  "text": "伏覩今月==初十日五鼓，有大星飛流，起西北，亘東南，光芒燭地，蜿蜒如龍蛇，人馬辟易==。",
+  "en": "I saw that ==on the 10th of this month [26 October 1487], at the fifth watch, a great star flew from the northwest across to the southeast. Its rays lit the ground, it wound like a dragon or a snake, and people and horses shied==."
+ },
+ {
+  "year": 1494,
+  "when": "Jun-Jul",
+  "title": "Stars fell by day in three provinces",
+  "rank": 1,
+  "image": "1494-huang",
+  "at": "Xuanfu",
+  "w": 42,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0,
+    0.96,
+    0.5
+   ]
+  ],
+  "who": "Huang Guangsheng",
+  "short": "Ming zhaodai dianze, printed 1600",
+  "how": "Huang Guangsheng, who died in 1586, wrote this chronicle of the Ming dynasty year by year.",
+  "print": "This copy is from the edition of 1600, printed from carved wooden blocks.",
+  "lang": "zh",
+  "work": "Ming zhaodai dianze",
+  "url": "https://archive.org/details/02079794.cn/page/n99",
+  "text": "==五月，宣府、山西、河南晝星隕==。",
+  "en": "==5th month [June-July 1494]: at Xuanfu, in Shanxi and in Henan stars fell by day==."
+ },
+ {
+  "year": 1506,
+  "when": "Mar-Apr",
+  "title": "A star like the Moon fell",
+  "rank": 1,
+  "image": "1506-huang",
+  "w": 43,
+  "h": 900,
+  "box": [
+   [
+    0.02,
+    0.13,
+    0.96,
+    0.27
+   ]
+  ],
+  "who": "Huang Guangsheng",
+  "short": "Ming zhaodai dianze, printed 1600",
+  "how": "Huang Guangsheng, who died in 1586, wrote this chronicle of the Ming dynasty year by year.",
+  "print": "This copy is from the edition of 1600, printed from carved wooden blocks.",
+  "lang": "zh",
+  "work": "Ming zhaodai dianze, book 24",
+  "url": "https://archive.org/details/02079796.cn/page/n12",
+  "text": "○==三月，隕星如月==。○",
+  "en": "==3rd month [March-April 1506]: a fallen star like the Moon==."
+ },
+ {
+  "year": 1517,
+  "when": "Oct 12",
+  "title": "A star fell on the night of a deadly hailstorm",
+  "rank": 1,
+  "image": "1517-huang",
+  "at": "Yanghe",
+  "w": 91,
+  "h": 900,
+  "box": [
+   [
+    0.51,
+    0.49,
+    0.48,
+    0.5
+   ],
+   [
+    0.01,
+    0.04,
+    0.48,
+    0.58
+   ]
+  ],
+  "who": "Huang Guangsheng",
+  "short": "Ming zhaodai dianze, printed 1600",
+  "how": "Huang Guangsheng, who died in 1586, wrote this chronicle of the Ming dynasty year by year.",
+  "print": "This copy is from the edition of 1600, printed from carved wooden blocks.",
+  "lang": "zh",
+  "work": "Ming zhaodai dianze",
+  "url": "https://archive.org/details/02079797.cn/page/n36",
+  "text": "九月，上幸大同陽和衛城。==二十七日方獵，天雨氷雹，軍士有死者。是夜又有星隕之異==。",
+  "en": "In the 9th month the emperor went to the fortress of Yanghe near Datong. ==On the 27th [12 October 1517] he was hunting when hail fell from the sky, and some soldiers died. That night there was also the wonder of a falling star==."
+ },
+ {
+  "year": 1795,
+  "when": "Dec 20",
+  "title": "Stars flew like rain",
+  "rank": 1,
+  "image": "1795-genraishu",
+  "at": "Edo",
+  "w": 340,
+  "h": 900,
+  "box": [
+   [
+    0.82,
+    0.38,
+    0.13,
+    0.61
+   ],
+   [
+    0.66,
+    0.02,
+    0.13,
+    0.67
+   ]
+  ],
+  "who": "Yamada Keio",
+  "short": "Horyaku genraishu, 1831",
+  "how": "Yamada Keio finished this collection of events and customs from the 1750s onward in 1831.",
+  "print": "This copy is from Kinsei fuzoku kenbunshu, volume 3, printed in 1913.",
+  "lang": "ja",
+  "url": "https://ndlsearch.ndl.go.jp/books/R100000039-I12406170",
+  "work": "Horyaku genraishu, book 6",
+  "text": "○寛政七年十一月、==冬至の前夜、星の飛事雨の降ごとし==、==或人暮相よりかくの如くと申けり==、何ゆゑなるや予に尋ける、天文學も知らず、唯見たさまを書置計なれば、",
+  "en": "In the 11th month of the 7th year of Kansei, ==on the night before the winter solstice [20 December 1795], stars flew like falling rain. Someone said that it had been like this since dusk== and asked me the reason. I know no astronomy and only write down what I saw."
+ },
+ {
+  "year": 1830,
+  "when": "Aug 18",
+  "title": "A light on the eve of the Kyoto earthquake",
+  "rank": 1,
+  "image": "1830-genraishu",
+  "at": "Kyoto",
+  "w": 153,
+  "h": 900,
+  "box": [
+   [
+    0.5,
+    0.04,
+    0.3,
+    0.95
+   ],
+   [
+    0.15,
+    0.03,
+    0.28,
+    0.7
+   ]
+  ],
+  "who": "Yamada Keio",
+  "short": "Horyaku genraishu, 1831",
+  "how": "Yamada Keio copied this from a letter that was written at Kyoto after the earthquake of 19 August 1830.",
+  "print": "This copy is from Kinsei fuzoku kenbunshu, volume 3, printed in 1913.",
+  "lang": "ja",
+  "url": "https://ndlsearch.ndl.go.jp/books/R100000039-I12406170",
+  "work": "Horyaku genraishu, book 19",
+  "text": "一、去る==朔日夜、丑寅より辰巳之方へ光り物通り、其光りの內に、燃候樣なる火相見得申候==、",
+  "en": "==On the night of the 1st [18 August 1830] a shining thing passed from the northeast to the southeast, and inside its light one could see a fire that seemed to burn==."
  }
 ]

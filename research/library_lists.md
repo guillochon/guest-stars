@@ -42,7 +42,7 @@ Books:
 | **Zapata y Mendoza 1995**, *Historia cronológica de Tlaxcala* | The same years, and 1556 Mar 1, 1557 Oct 10, 1564, 1569 Nov 9, 1585 Oct 13. |
 | **Raczka 1979**, *Winter Count* | The Bull Plume count's winters for 1799–1800 and 1833–34 (the Leonid storms). |
 | **Habib (ed.) 2000**, *Akbar and His India* | Mousavi's chapter, "Science and superstition under Akbar and Jahangir". |
-| **Chen Zungui 1984**, *Zhongguo tianwenxue shi* vol. 3; **Xuan & Xia 1988** | The meteorite-fall lists. |
+| **Xuan & Xia 1988** | The meteorite-fall list. |
 | **Tumanyan 1968**; **Vsekhsvyatskij & Tumanyan 1971**; **Astapovich & Tumanyan 1969** | Armenian comets and meteors: rows 117 Jan, 566, 684 Sep 6, 989 Aug 13, 1006 May 1, 1119. |
 
 Articles (ask for a scan; they are short):
