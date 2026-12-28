@@ -992,5 +992,21 @@
    "Antares varies": "study",
    "Schaefer (2018)": "study"
   }
+ },
+ {
+  "year": 1682,
+  "when": "Aug",
+  "title": "Halley's comet",
+  "summary": "Halley's comet was seen from the second half of August into September 1682, at first before dawn and then in the evening.",
+  "move": {
+   "It was seen in Europe": "summary",
+   "Servants of the Dutch": "summary",
+   "On 1 September they": "japan",
+   "In Java the garrison": "china",
+   "It was seen on the same evening": "china",
+   "On 7 September the Dutch": "china",
+   "Their journal calls": "china",
+   "The journal of the Cape": "meso"
+  }
  }
 ]

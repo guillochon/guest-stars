@@ -1,0 +1,244 @@
+[
+ {
+  "year": 1682,
+  "when": "Dec 12",
+  "title": "Comet seen by the sentries at Kupang on Timor",
+  "rank": 1,
+  "gap": 0,
+  "image": "1682-timor-december",
+  "w": 1000,
+  "h": 112,
+  "box": [
+   [
+    0.09,
+    0.29,
+    0.9,
+    0.23
+   ],
+   [
+    0.11,
+    0.54,
+    0.875,
+    0.22
+   ],
+   [
+    0.11,
+    0.77,
+    0.2,
+    0.2
+   ]
+  ],
+  "at": "Kupang",
+  "who": "The clerks of the Dutch fort Concordia",
+  "work": "Journal of fort Concordia at Kupang, 12 December 1682. Dutch National Archives, archive of the Dutch East India Company (1.04.02), 1391, scan 930",
+  "short": "Journal of the fort at Kupang, 1682",
+  "how": "The sergeant of the watch passed on what the sentries told him, and the clerks wrote it down the same day.",
+  "print": "The picture shows the manuscript, a copy made at the time for the Company, in the Dutch National Archives.",
+  "url": "https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_1391_0930",
+  "lang": "nl",
+  "text": "Hede morgen rapporteerde den waghthebbende serg.t dat d' schiltw.t ==d' klocke halff drie in den morgenstondt een comeet ster aan 't Z: O: gesien hebben welckers roe opwaarts na 't N: W: wees==.",
+  "en": "This morning the sergeant on watch reported that the sentries ==had seen a comet star in the southeast at half past two in the morning, whose rod [tail] pointed upward to the northwest==."
+ },
+ {
+  "year": 1682,
+  "when": "Aug",
+  "title": "Halley's comet",
+  "rank": 5,
+  "gap": 0,
+  "image": "1682-voc-macao",
+  "w": 1000,
+  "h": 289,
+  "box": [
+   [
+    0.01,
+    0.35,
+    0.77,
+    0.13
+   ],
+   [
+    0.01,
+    0.52,
+    0.79,
+    0.13
+   ],
+   [
+    0.01,
+    0.68,
+    0.67,
+    0.13
+   ]
+  ],
+  "at": "Islands near Macao",
+  "who": "The merchants of the Dutch ships off Canton",
+  "work": "Journal of the voyage to Canton, 27 August 1682. Dutch National Archives, archive of the Dutch East India Company (1.04.02), 1377, scan 347",
+  "short": "Dutch ships near Macao, 1682",
+  "how": "Written down day by day on the voyage.",
+  "print": "The picture shows the manuscript, a copy made at the time for the Company, in the Dutch National Archives.",
+  "url": "https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_1377_0347",
+  "lang": "nl",
+  "text": "==tegens den dach is hier een comeet star gesien, staande int N: O: omtrent 20 graden boven den horisont, sijn staart tamelijck lanck, streckte sigh na het noorden==, mits het hooge lant konden hem niet schieten.",
+  "en": "==Toward daybreak a comet star was seen here, standing in the northeast about 20 degrees above the horizon. Its tail, fairly long, stretched to the north.== Because of the high land we could not measure its height."
+ },
+ {
+  "year": 1682,
+  "when": "Aug",
+  "title": "Halley's comet",
+  "rank": 6,
+  "gap": 0,
+  "image": "1682-voc-solor",
+  "w": 1000,
+  "h": 247,
+  "box": [
+   [
+    0.01,
+    0.09,
+    0.97,
+    0.12
+   ],
+   [
+    0.14,
+    0.21,
+    0.82,
+    0.1
+   ],
+   [
+    0.14,
+    0.31,
+    0.84,
+    0.1
+   ]
+  ],
+  "at": "Solor",
+  "who": "The head of the Dutch post on Timor, on a voyage to Solor",
+  "work": "Journal of fort Concordia at Kupang, 7 September 1682. Dutch National Archives, archive of the Dutch East India Company (1.04.02), 1391, scan 901",
+  "short": "Dutch journal from Solor, 1682",
+  "how": "Written down day by day on the voyage.",
+  "print": "The picture shows the manuscript, a copy made at the time for the Company, in the Dutch National Archives.",
+  "url": "https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_1391_0901",
+  "lang": "nl",
+  "text": "==Savonts ontrent 7 uijren verthoonde aan d' lucht een comeet sterre W: N: W:, d' staert naer 't O: Z: O:, zijnde dit d' derde die binnen den tijt van twee jaeren herwaerts gesien zijn==, waerlijck een teeken van godts reghtvaardigh gramschap en genadige waarschauwinge van bekeringe, gave godt datwe van ons sondigh en godloos leven nogh moghten aff standt doen, op dat hij ons niet na onse verdienste maar na zijn vaderlijcke genade en goedertierenth.t moght kome te straffen.",
+  "en": "==In the evening about 7 o'clock a comet star showed itself in the sky, west-northwest, its tail to the east-southeast. This is the third that has been seen in these parts within two years==, truly a sign of God's just anger and a merciful warning to repent. God grant that we may yet give up our sinful and godless life, so that He may come to punish us not as we deserve but by His fatherly grace and mercy."
+ },
+ {
+  "year": 1682,
+  "when": "Aug",
+  "title": "Halley's comet",
+  "rank": 7,
+  "gap": 0,
+  "image": "1682-voc-hooghly",
+  "w": 1000,
+  "h": 1077,
+  "box": [
+   [
+    0.67,
+    0.005,
+    0.29,
+    0.045
+   ],
+   [
+    0.03,
+    0.075,
+    0.96,
+    0.06
+   ],
+   [
+    0.03,
+    0.15,
+    0.86,
+    0.06
+   ],
+   [
+    0.03,
+    0.225,
+    0.97,
+    0.06
+   ],
+   [
+    0.03,
+    0.3,
+    0.97,
+    0.06
+   ],
+   [
+    0.03,
+    0.385,
+    0.97,
+    0.06
+   ],
+   [
+    0.03,
+    0.465,
+    0.96,
+    0.06
+   ],
+   [
+    0.03,
+    0.54,
+    0.89,
+    0.06
+   ],
+   [
+    0.03,
+    0.62,
+    0.67,
+    0.06
+   ]
+  ],
+  "at": "Hooghly",
+  "who": "The director of the Dutch posts in Bengal, Nicolaes Bauckes, and his council",
+  "work": "Letter from Hooghly to the governor-general at Batavia, 11 November 1682. Dutch National Archives, archive of the Dutch East India Company (1.04.02), 1373, scan 744",
+  "short": "Dutch letter from Hooghly, 1682",
+  "how": "Written at Hooghly two months after the first sight of the comet.",
+  "print": "The picture shows the manuscript, a copy made at the time for the Company, in the Dutch National Archives.",
+  "url": "https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_1373_0744",
+  "lang": "nl",
+  "text": "==den derden 7ber voorleden, is alhier voor de eerste mael, en vervolgens op de binnen comtoiren deser directie, gesien, en aanschouwt, inden avond stont, een comeet, verthoonende sich int westen, een weijnigh aan de noort kant, streckende desselfs staert naer 't oosten, ongeveer 3: cobido langh==, zijnde desen staert starre bij ons, sedert gem.e dato, wel meermaels, maar egter niet heel klaar, en nu sedert een wijle gansch niet meer gesien",
+  "en": "==On 3 September last a comet was seen here for the first time, and afterwards at the inland posts of this directorate, in the evening. It showed itself in the west, a little to the north side, and its tail stretched to the east, about 3 cubits long.== Since that date we have seen this tailed star several times, but not very clearly, and for some time now not at all."
+ },
+ {
+  "year": 1682,
+  "when": "Aug",
+  "title": "Halley's comet",
+  "rank": 8,
+  "gap": 0,
+  "image": "1682-voc-cape",
+  "w": 1000,
+  "h": 465,
+  "box": [
+   [
+    0.14,
+    0.01,
+    0.82,
+    0.09
+   ],
+   [
+    0.14,
+    0.115,
+    0.85,
+    0.09
+   ],
+   [
+    0.14,
+    0.215,
+    0.85,
+    0.09
+   ],
+   [
+    0.14,
+    0.32,
+    0.81,
+    0.09
+   ]
+  ],
+  "at": "Cape of Good Hope",
+  "who": "The clerks of the Dutch settlement at the Cape",
+  "work": "Journal of the Castle of Good Hope, 8 September 1682. Dutch National Archives, archive of the Dutch East India Company (1.04.02), 4018, scan 408",
+  "short": "Journal of the Cape, 1682",
+  "how": "The journal of the settlement was kept day by day.",
+  "print": "The picture shows the manuscript, a copy made at the time for the Company, in the Dutch National Archives.",
+  "url": "https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_4018_0408",
+  "lang": "nl",
+  "text": "==Tussen ses en 7 uuren inden avondt heeft sigh alhier int W N W ontrent 6 graeden boven den Horisont, een Commeet star vertoont, belendende met de staert naa 't oosten==, sijnde bij kant van die natuer na men seght, doch niet soo groot als int laest van 't Jaer 1680 en int begin van 't Jaer 1681 sigh int nederlandt heeft vertoont, staende met de staart meede opwaerts, doch de star sijnde wel een weijnigh grooter en holderder",
+  "en": "==Between six and 7 o'clock in the evening a comet star showed itself here in the west-northwest, about 6 degrees above the horizon, with its tail toward the east.== People say that it is nearly of the same kind as the one that showed itself in the Netherlands at the end of the year 1680 and the beginning of 1681, which also stood with its tail upward. It is not so large, but the star is a little larger and brighter."
+ }
+]

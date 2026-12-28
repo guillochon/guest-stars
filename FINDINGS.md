@@ -228,6 +228,16 @@ Vanden Broecke 2006) not read.*
 - **Could be wrong.** The two characters look alike, so the printer of 1600 could have made the slip, and not the encyclopedia. We have not seen a second edition of the chronicle.
 - **Register.** 1506 Mar-Apr.
 
+### 259. The comet that sentries saw at Kupang on 12 December 1682 was not Halley's
+
+*Strong that it was not Halley's comet, likely that it was a comet. Searched in the VOC archive and the web, not in SciX. Added 2026-12-28.*
+
+- **Evidence.** The journal of fort Concordia reports a comet in the southeast at half past two in the morning, with its tail upward to the northwest. By the orbit of 1682, Halley's comet stood 1 degree above the horizon at that hour, at about magnitude 8 to 10. The same calculation puts it in the west-northwest on the evening of 7 September, where the journal reports it.
+- **No second witness.** The machine-read text of the Dutch East India Company's archive gave no other comet for November 1682 to January 1683. Its dated reports are of August and September. The *Qingshi gao* and Hasegawa (1980) list none.
+- **Not the banner star of Vietnam.** The *Dai Nam thuc luc* has a banner star in the southeast on a wuyin day of the 11th month of 1683 (28 December). It is not the same comet entered a year late: the 11th month of 1682 has no wuyin day.
+- **Could be wrong.** The sergeant passed on what the sentries said, and nobody else saw it. Machine-read text misses words. An outburst of Halley's comet by several magnitudes is not excluded, only unlikely.
+- **Register and code.** 1682 Dec 12 (new); `research/comet_timor_1682.py`.
+
 ## Dates corrected
 
 ### 8. Two of Matteo Villani's lights belong to later years than the catalogs give

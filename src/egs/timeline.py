@@ -606,7 +606,7 @@ __REQUESTS__
   </section>
   <section class="requests" id="acknowledgements">
     <h2>Acknowledgements</h2>
-    <p>Thank you to <a href="https://x.com/andyglover">@andyglover</a> for his contributions.</p>
+    <p>Thank you to <a href="https://x.com/andyglover">@andyglover</a> and <a href="https://x.com/scheme__theory">@scheme__theory</a> for their contributions.</p>
   </section>
 </main>
 <script type="application/json" id="data">__DATA__</script>
@@ -1979,6 +1979,8 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Chronijk van Hoorn(?:[, ].*)?", "https://archive.org/details/gri_33125010718365"),
     (r"Stephenson, Clark & Crawford 1977", "https://ui.adsabs.harvard.edu/abs/1977MNRAS.180..567S/abstract"),
     (r"Hakobyan, Minor chronicles \(1951-56\)(?:[, ].*)?", "https://archive.org/details/HakobyanManrZham01a"),
+    (r"VOC archive (?P<inv>\d+), scan (?P<scan>\d+)", "https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_{inv}_{scan:04d}"),
+    (r"our calculation \(comet_timor_1682\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/comet_timor_1682.py"),
     (r"Dagh-register Batavia 1681(?:[, ].*)?", "https://archive.org/details/in.ernet.dli.2015.69796"),
     (r"Dagh-register Batavia 1680(?:[, ].*)?", "https://archive.org/details/in.ernet.dli.2015.69797"),
     (r"Leibbrandt, Precis of the Archives, Journal 1662-1670(?:[, ].*)?", "https://archive.org/details/precisofarchives00cape_6"),
