@@ -61,6 +61,10 @@ If a site shows a login that you do not have, skip the item. A finished item com
 - **Gouye 1692**, *Observations physiques et mathématiques* sent by the Jesuits from India and China: the comet seen in December 1689, pp. 77-80, and the rest of the book.
   Read so far: Noël's first list of southern stars, pp. 101-111 (finding 263). It is open at https://archive.org/details/ita-bnc-mag-00001653-001
 
+- **Discurso astronomico on the comet of December 1689** (attributed to Valentin Estancel, seen from Pernambuco; National Library of Portugal,
+  Pombalina 484, ff. 170-177): a drawing and an account of the comet's path from 6 December, for our entry of 1689. The server breaks off for our scripts:
+  https://permalinkbnd.bnportugal.gov.pt/medias/fa/27/87/06/fa278706-31d5-40f7-a191-1052962ae4bf/Files/pba-484_0000.pdf#page=345
+
 ## No open copy found
 
 - **Gouye 1688**, the first volume of the same observations, from Siam, with the notes of Antoine Thomas of 1681-82 on southern stars (cited by Frew 2004). Gallica refused our script.

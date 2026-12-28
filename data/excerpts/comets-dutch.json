@@ -407,5 +407,294 @@
   "text": "Heeden is te dezer plaatse, gelegen op de noorder polus hoogte van twee graden 20 minuten, ==een kleene staert sterre gesien en gepeijld regt in 't westen, s'avonds ten 7 uuren== in 't ondergaan aan den horisont, 5½ a 6 graden onder de klare planeet Somahant off Pis Notius, wiens zuijder brete leijd 21 graden 0 minuten. Hij is gesien ==met de staart regt na 't zenith== tot den 28. deezer",
   "en": "Today at this place, which lies at a northern latitude of two degrees 20 minutes, ==a small tailed star was seen, with its bearing due west, at 7 o'clock in the evening==. It was setting at the horizon, 5½ to 6 degrees below the bright planet Somahant or Piscis Notius [the star Fomalhaut], whose southern latitude is 21 degrees 0 minutes. It was seen ==with its tail straight toward the zenith== until the 28th of this month.",
   "note": "By our calculation Fomalhaut had already set at that hour, so the writer probably took another star for it."
+ },
+ {
+  "year": 1680,
+  "when": "Nov",
+  "title": "Great comet of 1680 (Kirch)",
+  "rank": 19,
+  "gap": 0,
+  "image": "1680-voc-damar",
+  "w": 1000,
+  "h": 190,
+  "box": [
+   [
+    0.02,
+    0.37,
+    0.76,
+    0.2
+   ],
+   [
+    0.02,
+    0.56,
+    0.1,
+    0.2
+   ]
+  ],
+  "at": "Sea off Damar",
+  "who": "The crew of a Dutch sloop",
+  "work": "Journal of a voyage from Banda to Damar, 22 November 1680, copied into the journal of Banda. Dutch National Archives, archive of the Dutch East India Company (1.04.02), 1365, scan 443",
+  "short": "Journal of a Dutch sloop, 1680",
+  "how": "The journal of the voyage was kept day by day; the clerks at Banda copied it when the sloop came back.",
+  "print": "The picture shows the manuscript, a copy made at the time for the Company, in the Dutch National Archives.",
+  "url": "https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_1365_0443",
+  "lang": "nl",
+  "text": "'s nagts inde hondewagt is int o: ten n: ==een vreemde ster verscheenen, hebbende een lange dunne staert== dewelke wij met alle man gesien hebben, wat dit beduijden zal weet God",
+  "en": "At night, in the dog watch [the watch after midnight], ==a strange star appeared in the east by north, with a long thin tail==. All of us on board saw it. God knows what it will mean.",
+  "note": "A note in the margin says \"comet star\"."
+ },
+ {
+  "year": 1686,
+  "when": "Aug",
+  "title": "Strange star moving to Liu",
+  "rank": 5,
+  "gap": 0,
+  "image": "1686-cape-comet",
+  "w": 1000,
+  "h": 492,
+  "box": [
+   [
+    0.24,
+    0.13,
+    0.74,
+    0.1
+   ],
+   [
+    0.24,
+    0.25,
+    0.18,
+    0.1
+   ],
+   [
+    0.57,
+    0.69,
+    0.4,
+    0.1
+   ],
+   [
+    0.24,
+    0.79,
+    0.74,
+    0.1
+   ],
+   [
+    0.24,
+    0.89,
+    0.24,
+    0.1
+   ]
+  ],
+  "at": "Cape of Good Hope",
+  "who": "The clerks of the castle at the Cape of Good Hope",
+  "work": "Journal of the Cape of Good Hope, 12 August 1686. Dutch National Archives, 1.11.06.18, 36, scan 234",
+  "short": "Journal of the Cape, 1686",
+  "how": "The journal of the castle was kept day by day.",
+  "print": "The picture shows a copy that was made by hand in the 19th century, now in the Dutch National Archives.",
+  "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/36/file/NL-HaNA_1.11.06.18_36_0234",
+  "lang": "nl",
+  "text": "Maandagh 12.n d.o dese nagt is in 't 5 hemelshuis ==ten een uir op den horisont verschenen een comeet== in langte geconjungeerd met Saturnus en Venus, staande in de linker schouder van den Haas op 18 graden 4 min: suyderbreete en 80 gr: 8 m: langte, ==diens staart regt o: en w: strekte, zynde 35 hemelsche graden lang== in Gemini",
+  "en": "Monday the 12th of the same month. This night ==a comet appeared at the horizon at one o'clock==, in the 5th house of the sky, joined in longitude with Saturn and Venus. It stood in the left shoulder of the Hare, at 18 degrees 4 minutes of southern latitude and 80 degrees 8 minutes of longitude. ==Its tail stretched straight east and west and was 35 degrees of the sky long==, in Gemini.",
+  "note": "The copyist wrote the word \"Haas\" (Hare) unclearly; the numbers fit that constellation. By our calculation the comet's longitude was within a degree of the one that the writer gives, if it was counted along the equator."
+ },
+ {
+  "year": 1686,
+  "when": "Aug",
+  "title": "Strange star moving to Liu",
+  "rank": 6,
+  "gap": 0,
+  "image": "1686-voc-makassar-comet",
+  "w": 1000,
+  "h": 399,
+  "box": [
+   [
+    0.3,
+    0.02,
+    0.67,
+    0.1
+   ],
+   [
+    0.05,
+    0.14,
+    0.92,
+    0.1
+   ],
+   [
+    0.05,
+    0.26,
+    0.28,
+    0.12
+   ],
+   [
+    0.38,
+    0.5,
+    0.6,
+    0.1
+   ],
+   [
+    0.05,
+    0.62,
+    0.5,
+    0.12
+   ]
+  ],
+  "at": "Makassar",
+  "who": "The Dutch government of Makassar",
+  "work": "Letter from Makassar to Batavia, October 1686. Dutch National Archives, archive of the Dutch East India Company (1.04.02), 1436, scan 1264",
+  "short": "Letter from Makassar, 1686",
+  "how": "The government of Makassar wrote within about two months of the event.",
+  "print": "The picture shows the manuscript, a copy made at the time for the Company, in the Dutch National Archives.",
+  "url": "https://www.openarchieven.nl/transcripties/toon/NL-HaNA_1.04.02_1436_1264",
+  "lang": "nl",
+  "text": "dat sig ==van den 12.e aug.o smorgens tegens den dag tot den 26.e daar aan volgende, alhier, heeft verthoont, een commeet sterre== die in sijn opcomste door de lieffhebbers van de kunst gepeijlt wierde te staan int oost ten zuijden 9 graaden, ==onder de regtervoet Orionts, in het gat van de duijve Noaghs==, vertoonende sig de roede west ten zuijden onder 's hemels teecken Gemenie",
+  "en": "that ==from 12 August, in the morning toward day, until the 26th, a comet star showed itself here==. At its rising the lovers of the art took its bearing: it stood in the east by south 9 degrees, ==below the right foot of Orion, in the opening of Noah's Dove==. Its rod showed itself to the west by south, below the sign of Gemini."
+ },
+ {
+  "year": 1689,
+  "when": "Dec",
+  "title": "Comet of 1689",
+  "rank": 8,
+  "gap": 0,
+  "image": "1689-cape-comet",
+  "w": 1000,
+  "h": 242,
+  "box": [
+   [
+    0.28,
+    0.28,
+    0.68,
+    0.2
+   ],
+   [
+    0.19,
+    0.51,
+    0.73,
+    0.2
+   ],
+   [
+    0.19,
+    0.74,
+    0.16,
+    0.2
+   ]
+  ],
+  "at": "Cape of Good Hope",
+  "who": "The clerks of the castle at the Cape of Good Hope",
+  "work": "Journal of the Cape of Good Hope, 9 December 1689. Dutch National Archives, 1.11.06.18, 39, scan 325",
+  "short": "Journal of the Cape, 1689",
+  "how": "The journal of the castle was kept day by day.",
+  "print": "The picture shows a copy that was made by hand in the 19th century, now in the Dutch National Archives.",
+  "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/39/file/NL-HaNA_1.11.06.18_39_0325",
+  "lang": "nl",
+  "text": "Vrijdagh den 9.n d.o desen morgenstond ten drie uren is ==de staartstarre seer helder wederom gesien, zijnde desselvs staart meer dan 4 gr. groot==",
+  "en": "Friday the 9th of the same month. This morning at three o'clock ==the tailed star was seen again, very bright, and its tail was more than 4 degrees long==.",
+  "note": "The journal has the star on 24 November too, and again about four the next morning, until the Sun rose."
+ },
+ {
+  "year": 1695,
+  "when": "Nov",
+  "title": "Comet of 1695",
+  "rank": 10,
+  "gap": 0,
+  "image": "1695-noel-macao",
+  "w": 1000,
+  "h": 131,
+  "box": [
+   [
+    0.12,
+    0.42,
+    0.86,
+    0.28
+   ],
+   [
+    0.12,
+    0.71,
+    0.15,
+    0.26
+   ]
+  ],
+  "at": "Macao",
+  "who": "François Noël",
+  "work": "Observationes mathematicae et physicae in India et China factae, Prague 1710, p. 126",
+  "short": "Noël, Macao, 1695",
+  "how": "Noël saw the comet at Macao and published the notes 15 years later.",
+  "print": "The picture shows the book as printed at Prague in 1710.",
+  "url": "https://books.google.com/books?id=35-M_9XlKcIC&pg=PA126",
+  "lang": "la",
+  "text": "Observatio. ANNO 1695. Macai, die 2. Novemb. horâ 4. & 5. matutinâ ==vidi Cometæ caudam, quæ attollebatur supra horizontem gradus 15. circiter==, inter Ortum æquinoctialem, & Meridiem.",
+  "en": "Observation. In the year 1695 at Macao, on 2 November between 4 and 5 in the morning, ==I saw the tail of a comet, which rose about 15 degrees above the horizon==, between the equinoctial east and the south."
+ },
+ {
+  "year": 1695,
+  "when": "Nov",
+  "title": "Comet of 1695",
+  "rank": 11,
+  "gap": 0,
+  "image": "1695-cassini-bahia",
+  "w": 1000,
+  "h": 219,
+  "box": [
+   [
+    0.52,
+    0.21,
+    0.45,
+    0.19
+   ],
+   [
+    0.01,
+    0.4,
+    0.96,
+    0.2
+   ],
+   [
+    0.01,
+    0.6,
+    0.09,
+    0.18
+   ]
+  ],
+  "at": "Bahia",
+  "who": "Giovanni Domenico Cassini, after Father Jacob",
+  "work": "Mémoires de l'Académie royale des sciences for 1702, Paris 1704, p. 125",
+  "short": "Cassini on Bahia, 1695",
+  "how": "Cassini printed the notes that the missionaries had sent to Paris, some seven years after the event.",
+  "print": "The picture shows the book as printed at Paris in 1704, from the Bavarian State Library.",
+  "url": "https://www.digitale-sammlungen.de/en/view/bsb10500319?page=293",
+  "lang": "fr",
+  "text": "Elle fut observée à la Baye de tous les Saints au Bresil par ==le P. Jacob Jesuite François le 28 Octobre à l'Orient une heure avant le lever du Soleil==. Il marqua la situation de sa pointe d'où ses rayons se répandoient vers l'Occident.",
+  "en": "It was observed at the Bay of All Saints in Brazil by ==Father Jacob, a French Jesuit, on 28 October in the east, an hour before sunrise==. Jacob marked the place of its point, from which its rays spread toward the west."
+ },
+ {
+  "year": 1702,
+  "when": "Feb",
+  "title": "Comet 1702a",
+  "rank": 10,
+  "gap": 0,
+  "image": "1702-noel-batavia",
+  "w": 1000,
+  "h": 255,
+  "box": [
+   [
+    0.08,
+    0.15,
+    0.72,
+    0.14
+   ],
+   [
+    0.11,
+    0.6,
+    0.85,
+    0.14
+   ]
+  ],
+  "at": "Batavia",
+  "who": "François Noël",
+  "work": "Observationes mathematicae et physicae in India et China factae, Prague 1710, pp. 128-129",
+  "short": "Noël, Batavia, 1702",
+  "how": "Noël saw the tail at Batavia, just before going on board ship, and published the notes eight years later.",
+  "print": "The picture shows the book as printed at Prague in 1710. The passage runs over two pages, which are joined here.",
+  "url": "https://books.google.com/books?id=35-M_9XlKcIC&pg=PA128",
+  "lang": "la",
+  "text": "Observatio. ANNO 1702. Bataviæ in Insula Java, circa 24. Februarij, ==visa est inter Meridiem & Occasum cauda luminosa== desinens in cuspidem, in parte à Sole aversa, & latior in parte ad Solem vergente; major tamen illius latitudo non videtur attigisse plusquam 15. minuta unius gradûs cælestis; ==major longitudo, 15. gradus circiter; nec ullum visum est Caput==. Circa sextum diem Martij videri desijt. Cùm tunc essem ascensurus navim, ac posteà in navi, non potui illam caudam aliter observare.",
+  "en": "Observation. In the year 1702 at Batavia on the island of Java, about 24 February, ==a bright tail was seen between south and west==. It ended in a point on the side away from the Sun, and was broader on the side toward the Sun. Its greatest breadth does not seem to have been more than 15 minutes of a degree of the sky; ==its greatest length was about 15 degrees, and no head was seen==. It ceased to be seen about 6 March. As I was then about to board ship, and was afterward on the ship, I could not observe that tail in any other way."
  }
 ]

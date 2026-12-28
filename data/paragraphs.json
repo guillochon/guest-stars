@@ -697,6 +697,9 @@
   "title": "Great comet of 1680 (Kirch)",
   "summary": "The great comet of 1680, with a very long tail, was seen before dawn in November and, after it had passed the Sun, in the evening from late December.",
   "move": {
+   "In the Moluccas the crew": "china",
+   "On the second night it was brighter": "china",
+   "The clerks at Banda": "china",
    "It was seen in Europe, China,": "summary",
    "By our calculation it had passed": "china",
    "In Arakan": "china",
@@ -705,14 +708,26 @@
   }
  },
  {
+  "year": 1686,
+  "when": "Aug",
+  "title": "Strange star moving to Liu",
+  "summary": "In August and September 1686 a comet of about magnitude 1 was seen before dawn, from Asia to the Cape of Good Hope and Suriname.",
+  "move": {
+   "At Banda in the Moluccas": "china",
+   "By our calculation the comet rose": "meso",
+   "A ship brought word": "americas"
+  }
+ },
+ {
   "year": 1689,
   "when": "Dec",
   "title": "Comet of 1689",
-  "summary": "This comet was seen before dawn in December 1689, low in the southern sky. Most reports are from Asia and Africa.",
+  "summary": "This comet was seen before dawn in late November and December 1689, low in the southern sky. The reports come from Asia, Africa, the Americas and Europe.",
   "move": {
+   "By our calculation the comet's head was then still": "meso",
    "It was seen in Europe and Japan": "summary",
    "Dutch church visitors": "china",
-   "By our calculation the comet's head": "china"
+   "By our calculation the comet's head was still": "china"
   }
  },
  {
@@ -733,6 +748,8 @@
   "title": "Comet of 1695",
   "summary": "In late October and November 1695 a comet with a long tail was seen before dawn. It was reported from Europe, Asia, Africa and the Americas.",
   "move": {
+   "At Kupang on Timor": "china",
+   "By our calculation the comet's head": "china",
    "It was seen in Europe": "summary"
   }
  },
@@ -742,6 +759,11 @@
   "title": "Comet 1702a",
   "summary": "In February and early March 1702 the long tail of a comet was seen from Europe, India, Ceylon, the Moluccas, East Asia and the Americas.",
   "move": {
+   "At Ternate in the Moluccas": "china",
+   "On Ceylon": "meso",
+   "At the end of the month": "meso",
+   "On 7 March the comet": "meso",
+   "After that the Moon": "meso",
    "It was also recorded in Korea": "summary"
   }
  },
