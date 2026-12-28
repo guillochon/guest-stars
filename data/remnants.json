@@ -440,12 +440,17 @@
         "url": "https://archive.org/details/bub_gb_qvdzbIiq99YC/page/n421"
       },
       {
+        "short": "Noël 1710, p. 47",
+        "full": "Noël, F. 1710, Observationes mathematicae et physicae in India et China factae (Prague), p. 47.",
+        "url": "https://books.google.com/books?id=35-M_9XlKcIC&pg=PA47"
+      },
+      {
         "short": "our calculation (lmc_1700.py)",
         "full": "Our calculation, research/lmc_1700.py.",
         "url": "https://github.com/guillochon/guest-stars/blob/main/research/lmc_1700.py"
       }
     ],
-    "note": "The motion of the shock between Hubble images taken ten years apart gives an age of about 315 years, so an explosion near 1700. The fit's own error is only 2 years, but other models and choices of data give 315 to 400. The light echoes give about 400 +/- 120 years, and their spectrum shows an overluminous Type Ia supernova. At its peak it would have been near magnitude -1, about as bright as Canopus, and it would have stayed visible for months. But it never rose north of about 22 degrees north, and no record of it is known. Badenes et al. take that silence as a sign that it exploded about 400 years ago and not much later. Two observers looked at the right place. Halley's catalog of 1679, from a year on St Helena, lists a faint star 0.6 degrees away, which is there today, and nothing else so close. At Valparaíso on 10 March 1709 Louis Feuillée saw no star in the Large Magellanic Cloud, by eye or by telescope. By our estimate, that rules out an explosion in the half year or so before either of them looked."
+    "note": "The motion of the shock between Hubble images taken ten years apart gives an age of about 315 years, so an explosion near 1700. The fit's own error is only 2 years, but the same study allows about 303 to 330 years, and other studies give best values from 310 to 400. The light echoes give about 400 +/- 120 years, and their spectrum shows an overluminous Type Ia supernova. At its peak it would have been near magnitude -1, about as bright as Canopus, and it would have stayed visible for months. But it never rose north of about 22 degrees north, and no record of it is known. Badenes et al. take that silence as a sign that it exploded about 400 years ago and not much later. Three observers left something about this part of the sky, and none of it sets a firm limit on the date. Halley's catalog of 1679, from a year on St Helena, lists a faint star 0.6 degrees away, which is there today, and nothing else so close; how complete the catalog is there is not known. At Valparaíso, under 10 March 1709, Louis Feuillée wrote that no star is found in the Large Magellanic Cloud, by eye or by telescope, but this is a general remark and not a report of one night. François Noël's catalog, printed in 1710, lists a faint star of magnitude 6 about 1.2 degrees away that has not been identified. It has no date of observation, and it may be a copied position or a second entry for the star Theta Doradus. Nothing shows that it was the supernova."
   },
   {
     "name": "SNR 0519-69.0 (LMC)",
