@@ -3488,6 +3488,11 @@ TCRB = [(1217.8, "autumn 1217", (1217, "Comet in the southwest reported in Europ
 TCRB_SIGMA, TCRB_START, TCRB_TIES = 2.0, -2500, 5.0  # years per cycle; where the timeline starts; largest uncertainty with ties to records
 TCRB_SKY = {"name": "T CrB", "ra": 239.876, "dec": 25.920, "r": 2}
 CITATIONS[:0] = [  # variable stars, 2026-12-28
+    (r"Hamacher 2018", "https://arxiv.org/abs/1709.04634"),
+    (r"Leaman & Hamacher 2014", "https://arxiv.org/abs/1403.7849"),
+    (r"Meyer 1846", "https://archive.org/details/nativetribessou00benngoog/page/n279"),
+    (r"Schaefer 2018", "https://arxiv.org/abs/1808.01862"),
+    (r"Taplin 1879, p\. 57", "https://archive.org/details/nativetribessou00benngoog/page/n119"),
     (r"Argelander 1847, col\. 369", "https://articles.adsabs.harvard.edu/pdf/1848AN.....26..369A"),
     (r"Argelander 1847, col\. 370", "https://articles.adsabs.harvard.edu/pdf/1848AN.....26..369A"),
     (r"Argelander 1856a, col\. 332", "https://archive.org/details/bub_gb_RWQ_AAAAcAAJ/page/n183"),

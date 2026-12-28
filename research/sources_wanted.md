@@ -159,6 +159,10 @@ Sources for regions with few or no records, from a search on 2026-12-21.
 
 ### Paywalled, in print, or not traced
 
+- **Bates 1921 and 1933**, "The Great Plain's edge", The Australasian, 27 August 1921, p. 418, and "'Abo' astronomy: the constellation Orion", The Sydney Morning Herald, 9 September 1933, p. 9:
+  the printed story of Nyeeruna (Betelgeuse). We have the text only from her notes, in Leaman & Hamacher 2014. Both should be on https://trove.nla.gov.au, which was down on 2026-12-28.
+- **Berndt & Berndt 1951**, *From Black to White in South Australia* (Cheshire), p. 223, and **1993**, *A World That Was* (Melbourne University Press): the source for Waiyungari growing brighter,
+  which the versions of 1846 and 1879 lack. We have it only from Hamacher 2018. Does the text speak of the star, or of the season?
 - **Giorgobiani & Ramishvili 2002**, "Comets in ancient Georgian sources", and **Giorgobiani 1986** on a Georgian
   inscription at Lykhni tied to Halley's comet. The first is in the proceedings of the conference *Nasiraddin Tusi and
   Modern Astronomy* (Shamakhy, 2001), 57-65; the second in Istoriko-astronomicheskie issledovaniya 18, 61-64. They are the way into the *Kartlis Tskhovreba*.

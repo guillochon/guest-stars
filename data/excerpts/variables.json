@@ -3306,5 +3306,91 @@
     "url": "https://articles.adsabs.harvard.edu/pdf/1896HarCi...6....1P",
     "text": "==Grus== | 22h 19m.9 | −48° 57′ | 48 [plates] | ==7.2 | 12.3== | 90 | ==400 | May 10.==",
     "note": "S Gruis is the second of the two stars in Grus. The columns give its place, the number of plates, the brightest and faintest magnitudes, a starting date, the period in days and the next maximum."
+  },
+  {
+    "year": 1846,
+    "when": "",
+    "title": "Waiyungari, a red man who became a star (Antares or Mars)",
+    "rank": 1,
+    "image": "1846-meyer",
+    "w": 1000,
+    "h": 182,
+    "box": [
+      [
+        0.354,
+        0.5,
+        0.631,
+        0.243
+      ],
+      [
+        0.012,
+        0.743,
+        0.735,
+        0.243
+      ]
+    ],
+    "who": "H. E. A. Meyer",
+    "work": "Manners and Customs of the Aborigines of the Encounter Bay Tribe, p. 201 of the reprint",
+    "short": "Meyer, 1846",
+    "at": "Encounter Bay, South Australia",
+    "gap": 0,
+    "how": "Written down by a missionary from the words of Aboriginal people.",
+    "print": "First printed at Adelaide in 1846. The picture shows the reprint in The Native Tribes of South Australia (1879).",
+    "url": "https://archive.org/details/nativetribessou00benngoog/page/n279",
+    "lang": "en",
+    "text": "The stars were formerly men, and leave their huts in the evening, to go through the same employments which they did while on earth. ==Some are remarkable amongst them, as Pungngane, Waijungngari, and their Ningarope.==",
+    "note": "Pungngane is the brother and Ningarope the mother of Waijungngari. Meyer does not say that the star changes."
+  },
+  {
+    "year": 1846,
+    "when": "",
+    "title": "Waiyungari, a red man who became a star (Antares or Mars)",
+    "rank": 2,
+    "image": "1846-taplin",
+    "w": 1000,
+    "h": 314,
+    "box": [
+      [
+        0.229,
+        0.43,
+        0.757,
+        0.141
+      ],
+      [
+        0.012,
+        0.574,
+        0.157,
+        0.137
+      ]
+    ],
+    "who": "George Taplin",
+    "work": "The Narrinyeri, in The Native Tribes of South Australia, p. 57",
+    "short": "Taplin, 1879",
+    "at": "Point McLeay, South Australia",
+    "gap": 33,
+    "how": "Written down by a missionary from the words of Ngarrindjeri people.",
+    "print": "Printed at Adelaide in 1879.",
+    "url": "https://archive.org/details/nativetribessou00benngoog/page/n119",
+    "lang": "en",
+    "text": "Then he took a barbed spear and repeated the experiment, this time with success, for it held firmly in the sky, and by means of the line attached to it, he pulled himself up, and afterwards the two women. ==Three stars are still pointed out as Wyungare and his wives.== He is said to sit up there and fish for men with a fishing-spear, and when people start in their sleep it is thought to be because he touches them with the point of his weapon.",
+    "note": "Taplin does not say that the star changes."
+  },
+  {
+    "year": 1839,
+    "when": "Nov 26",
+    "title": "Betelgeuse's changing light, seen by John Herschel",
+    "rank": 3,
+    "who": "Daisy Bates",
+    "work": "Central Australian Astronomy: The Constellation Orion, folio 26/13-16 of the Bates papers",
+    "short": "Bates, before 1934",
+    "at": "Ooldea, South Australia",
+    "gap": 94,
+    "how": "Written down by a writer who lived near them, in notes without a date. A version close to it was printed in 1933.",
+    "print": "The notes are in the National Library of Australia. The words are from the copy in Leaman and Hamacher (2014).",
+    "held": "The copyright of the notes is uncertain, so no picture is shown. The newspaper that printed the story, The Sydney Morning Herald of 9 September 1933, is probably on Trove, the library's website.",
+    "url": "https://arxiv.org/abs/1403.7849",
+    "lang": "en",
+    "text": "…when she advances towards him, lifting her left foot, she frightens him so greatly that ==the fire magic of his arm becomes faint and dies out for a while. Again Nyeeruna's magic comes back in great force and brightness==…",
+    "note": "She is Kambugudha (the Hyades), whose left foot is Aldebaran. Nyeeruna is Orion, and his right hand is Betelgeuse."
   }
 ]

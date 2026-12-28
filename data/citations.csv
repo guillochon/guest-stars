@@ -9692,8 +9692,11 @@ year,when,title,citation,key,where,level,checked,print
 1839,Aug 15,The Sun as red as the Moon from midday,"Sauter 2018, pp. 50, 202",Sauter:2018a,PDF p. 246,used,2026-12-25,a8774aedfa
 1839,Dec,Comet 1840 I,"Galle, AN 17",excerpt: https://archive.org/details/bub_gb_b-M0AQAAMAAJ/page/n243,,used,2026-12-25,b66d3d758f
 1839,Dec,Comet 1840 I,Hasegawa 1980 no. 1103,Hasegawa:1980a,p. 89,used,2026-12-25,b66d3d758f
-1839,Nov 26,"Betelgeuse's changing light, seen by John Herschel","GCVS, alf Ori",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,9f47917e23
+1839,Nov 26,"Betelgeuse's changing light, seen by John Herschel","GCVS, alf Ori",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,5856b8d603
+1839,Nov 26,"Betelgeuse's changing light, seen by John Herschel",Hamacher 2018,Hamacher:2018a,"PDF pp. 3-4, 10-11",checked,2026-12-28,5856b8d603
 1839,Nov 26,"Betelgeuse's changing light, seen by John Herschel","Herschel, On the Variability of Alpha Orionis, 1840",excerpt: https://articles.adsabs.harvard.edu/pdf/1840MmRAS..11..269H,pp. 269-274,used,2026-12-28,9f47917e23
+1839,Nov 26,"Betelgeuse's changing light, seen by John Herschel",Leaman & Hamacher 2014,Leaman:2014a,"PDF pp. 7-10, 21-22",checked,2026-12-28,5856b8d603
+1839,Nov 26,"Betelgeuse's changing light, seen by John Herschel",Schaefer 2018,Schaefer:2018a,"PDF pp. 1-2, 4-5",checked,2026-12-28,5856b8d603
 1839,Oct 6,"Mira at a bright maximum, followed by Argelander",Argelander 1869,excerpt: https://archive.org/details/astronomischebe01bonngoog/page/n419,"pp. 331, 409",used,2026-12-28,4ea5d90142
 1839,Oct 6,"Mira at a bright maximum, followed by Argelander","GCVS, omi Cet",excerpt: https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=B/gcvs,,checked,2026-12-28,4ea5d90142
 1839,Oct 6,"Mira at a bright maximum, followed by Argelander",Neuhäuser et al. 2024,Neuhauser:2024a,p. 10,used,2026-12-28,4ea5d90142
@@ -9764,6 +9767,10 @@ year,when,title,citation,key,where,level,checked,print
 1845,Oct,"R Leporis, Hind's Crimson Star","Hind 1850, col. 276",excerpt: https://articles.adsabs.harvard.edu/pdf/1850AN.....30..275H,col. 276,used,2026-12-28,9177a7c424
 1845,Oct,"R Leporis, Hind's Crimson Star","Schmidt 1855, cols. 111-112",excerpt: https://archive.org/details/bub_gb_MGQ_AAAAcAAJ/page/n61,cols. 111-112,used,2026-12-28,9177a7c424
 1846,,A globe of light with a lasting trail over Paraguay,"Diário de Pernambuco, 1846 no. 287",excerpt: https://archive.org/details/DiarioDePernambuco_PE_1846_00287/page/n0,,used,2026-12-25,358ff66677
+1846,,"Waiyungari, a red man who became a star (Antares or Mars)",Hamacher 2018,Hamacher:2018a,PDF pp. 6-11,checked,2026-12-28,a3d4c6ac15
+1846,,"Waiyungari, a red man who became a star (Antares or Mars)",Meyer 1846,excerpt: https://archive.org/details/nativetribessou00benngoog/page/n279,pp. 201-202 of the reprint,checked,2026-12-28,a3d4c6ac15
+1846,,"Waiyungari, a red man who became a star (Antares or Mars)",Schaefer 2018,Schaefer:2018a,"PDF pp. 1-2, 4-5",checked,2026-12-28,a3d4c6ac15
+1846,,"Waiyungari, a red man who became a star (Antares or Mars)","Taplin 1879, p. 57",excerpt: https://archive.org/details/nativetribessou00benngoog/page/n119,pp. 56-57,checked,2026-12-28,a3d4c6ac15
 1846,Mar,"Biela's comet, split in two","Challis, MNRAS 7",excerpt: https://archive.org/details/paper-doi-10_1093_mnras_7_5_73/page/n0,,used,2026-12-25,38be08b652
 1846,Mar,"Biela's comet, split in two",Hasegawa 1980 no. 1112,Hasegawa:1980a,p. 89,used,2026-12-25,38be08b652
 1846,Mar,Comet de Vico,Hasegawa 1980 no. 1113,Hasegawa:1980a,p. 89,used,2026-12-25,31bc67e1c9

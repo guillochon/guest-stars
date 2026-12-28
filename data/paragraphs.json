@@ -958,5 +958,39 @@
    "In 1923 Arville": "study",
    "J. M. Thome": "study"
   }
+ },
+ {
+  "year": 1839,
+  "when": "Nov 26",
+  "title": "Betelgeuse's changing light, seen by John Herschel",
+  "summary": "Betelgeuse, the red star in the shoulder of Orion, changes in brightness. John Herschel noticed it in 1839, and an Aboriginal story from South Australia may tell of it too.",
+  "move": {
+   "At the Cape": "rome",
+   "Herschel watched it fall": "rome",
+   "Betelgeuse is a red": "rome",
+   "It varies between": "rome",
+   "In it Orion": "oceania",
+   "The \"fire magic\"": "oceania",
+   "The story has": "oceania",
+   "Daisy Bates": "oceania",
+   "Fredrick suggested": "study",
+   "Leaman and Hamacher": "study",
+   "In 2018 Hamacher": "study"
+  }
+ },
+ {
+  "year": 1846,
+  "when": "",
+  "title": "Waiyungari, a red man who became a star (Antares or Mars)",
+  "summary": "A Ngarrindjeri story of South Australia tells of a red man who became a star. Its light is said to grow at times, which may describe Antares, or else the planet Mars.",
+  "move": {
+   "There are two doubts": "study",
+   "The versions printed": "study",
+   "The Berndts, and": "study",
+   "Hamacher answers": "study",
+   "Hamacher (2018)": "study",
+   "Antares varies": "study",
+   "Schaefer (2018)": "study"
+  }
  }
 ]
