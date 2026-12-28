@@ -2431,6 +2431,8 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Frew 2004\b.*", "https://ui.adsabs.harvard.edu/abs/2004JAD....10....6F"),
     (r"Smith & Frew 2011\b.*", "https://doi.org/10.1111/j.1365-2966.2011.18993.x"),
     (r"Duerbeck 1987\b.*", "https://doi.org/10.1007/BF00187826"),
+    (r"de Vaucouleurs & Buta 1981\b.*", "https://doi.org/10.1086/130827"),
+    (r"de Vaucouleurs, Hansson & Lyngå 1985\b.*", "https://doi.org/10.1086/131488"),
     (r"de Vaucouleurs & Corwin 1985\b.*", "https://doi.org/10.1086/163374"),
     (r"Goldstein 1965", "https://doi.org/10.1086/109679"),
     (r"Basurah 2006\b.*", "https://doi.org/10.1016/j.jastp.2006.02.005"),

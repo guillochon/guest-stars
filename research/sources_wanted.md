@@ -136,6 +136,25 @@ If a site shows a login that you do not have, skip the item. A finished item com
   bsb10251825–29).
 - Unpublished Babylonian diary fragments in the British Museum.
 
+- **Barsegian & Parsamian 1990**, "Nova and Supernova Stars Observations in Armenia by Medieval Armenian Manuscripts", Soobshcheniya of the Byurakan
+  Observatory 63, 92 (1990CoBAO..63...92B): new stars in Armenian manuscripts. ADS has the record and no scan; Byurakan Observatory or the National Library of Armenia.
+
+## Supernovae after 1900, for the light curves in sne-internal
+
+These are for https://github.com/astrocatalogs/sne-internal and not for the page. Each holds photometry of supernovae before 1990, or probably does.
+
+- **VSOLJ, the Japanese variable star observers** (http://vsolj.cetus-net.org/database.html): about 130 observations of SN 1989B, 1988A, 1972E and others.
+  We have them, but its terms bar passing the data on without permission.
+- **Nature and Nature Physical Science** (institutional login): Osmer et al. 1972 (https://doi.org/10.1038/physci238021a0) and Wamsteker et al. 1973
+  (https://doi.org/10.1038/physci241007b0) on SN 1972E; Graham et al. 1983 (https://doi.org/10.1038/304709a0), an infrared echo from a supernova;
+  Hawkins 1980 (https://doi.org/10.1038/286467a0); Nørgaard-Nielsen et al. 1989 (https://doi.org/10.1038/339523a0) on SN 1988U.
+- **Astrofizika 9, 260** (Shakhbazyan 1973, https://doi.org/10.1007/BF01007194) on the supernova in NGC 3656.
+- **Pis'ma v Astron. Zhurnal 8, 219** (Tsvetkov 1982) on SN 1981B, and 15, 301 (1989).
+- **Soobshcheniya of the Byurakan Observatory 28, 33** (Shahbazian 1960): the Coma supernova of 1959 before its discovery.
+- **Astronomicheskij Tsirkulyar** 570, 590, 648, 679, 723, 768, 906, 1035, 1143, 1292, 1460, 1499 and 1554: short notes with magnitudes.
+- **Contributi dell'Osservatorio di Asiago** 135, 142, 171 and 174: photometry of the 1960s.
+- **Shapley 1939**, PNAS 25, 569 (https://doi.org/10.1073/pnas.25.11.569), free at PubMed Central: three supernovae in NGC 3184.
+
 ## Needed to test our own findings (2026-12-21)
 
 - **van Dieten 1975** (ed.), *Nicetae Choniatae Historia*, and **Magoulias 1984**, the English translation: only their notes on the omens at the revolt of Branas (finding 75).
