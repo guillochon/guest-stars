@@ -842,9 +842,11 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1695,Nov,Comet of 1695,India,Surat,21.17,72.83,named,Oct 30,Father Bouvet
 1695,Nov,Comet of 1695,China,Macao,22.19,113.54,named,Nov 2,François Noël
 1702,Feb,Comet 1702a,Java,Batavia,-6.13,106.81,named,Feb 24,François Noël
-1680,Nov,Great comet of 1680 (Kirch),Americas,Sea off Peru,-24.3,-80,region,Nov 29,Basil Ringrose
+1680,Nov,Great comet of 1680 (Kirch),Americas,Sea off Peru,-24.3,-80,inferred,Nov 29,Basil Ringrose
 1680,Nov,Great comet of 1680 (Kirch),India,Surat,21.17,72.83,named,Nov 30,John Fryer
 1686,Aug,Strange star moving to Liu,Persia,Near Bandar Abbas,27.3,56.2,named,Aug 22,Engelbert Kaempfer
 1702,Feb,Comet 1702a,,"Soyo, Congo",-6.13,12.37,inferred,Feb 24,Antonio Zucchelli
 1679,,Two strange comets said to have been seen at Quito,Americas,Quito,-0.22,-78.51,named,,"people of Quito, as Francisco de Peralta told Bartholomew Sharp"
 1696,Dec 30,A cloud like the Virgin and Child over Quito,Americas,Quito,-0.22,-78.51,named,Dec 30,a procession at Quito
+1509,Oct-Nov,A towering light like a ship's mast,Islamic world,Cairo,30.04,31.24,region,,Ibn Iyas
+1509,Oct-Nov,A towering light like a ship's mast,Islamic world,Zabid,14.2,43.32,named,Nov 11,Ibn al-Dayba

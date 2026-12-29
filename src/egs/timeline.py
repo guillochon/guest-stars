@@ -2189,6 +2189,7 @@ CITATIONS: list[tuple[str, str]] = [
     (r"al\-Isami, Samt al\-nujum", "https://raw.githubusercontent.com/OpenITI/1125AH/master/data/1111CabdMalikCasimi/1111CabdMalikCasimi.SamtNujum/1111CabdMalikCasimi.SamtNujum.Shamela0006617-ara1.completed"),
     (r"Ibn Nazif, al\-Tarikh al\-Mansuri", "https://raw.githubusercontent.com/OpenITI/0650AH/master/data/0650IbnNazifHamawi/0650IbnNazifHamawi.TarikhMansuri/0650IbnNazifHamawi.TarikhMansuri.Shamela0006607-ara1.completed"),
     (r"al\-Malati, Nayl al\-amal", "https://raw.githubusercontent.com/OpenITI/0925AH/master/data/0920IbnKhalilZaynDinMalati/0920IbnKhalilZaynDinMalati.NaylAmal/0920IbnKhalilZaynDinMalati.NaylAmal.Sham19Y0017097-ara1.completed"),
+    (r"Ibn al-Dayba, al-Fadl al-mazid(?:[, ].*)?", "https://archive.org/details/BBib-Alex-06163/page/n318"),
     (r"al\-Aydarus, al\-Nur al\-safir", "https://raw.githubusercontent.com/OpenITI/1050AH/master/data/1038CabdQadirCaydarus/1038CabdQadirCaydarus.TarikhNurSafir/1038CabdQadirCaydarus.TarikhNurSafir.JK000418-ara1"),
     (r"al\-San'ani, Tarikh al\-Yaman", "https://raw.githubusercontent.com/OpenITI/1150AH/master/data/1147CabdAllahSancani/1147CabdAllahSancani.TarikhYaman/1147CabdAllahSancani.TarikhYaman.JK001483-ara1"),
     (r"Yahya b\. al\-Husayn, Bahjat al\-zaman", "https://raw.githubusercontent.com/OpenITI/1100AH/master/data/1100YahyaIbnQasim/1100YahyaIbnQasim.BahjatZaman/1100YahyaIbnQasim.BahjatZaman.Zaydiyya0000094-ara1.completed"),

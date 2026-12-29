@@ -179,6 +179,8 @@ Sources for regions with few or no records, from a search on 2026-12-21.
   from p. 149: any account of the light over Debre Berhan close to its time, with a direction or a year (finding 273).
 - **Freeman-Grenville 1962**, *The East African Coast: Select Documents* (lending only at archive.org): the Kilwa chronicle and other
   texts of 1280-1605, any new star or lasting light in the south (finding 273).
+- **Serjeant 1963**, *The Portuguese off the South Arabian Coast* (Hadrami chronicles; archive.org gave a server error), and the
+  **Luang Prasoet chronicle of Ayutthaya** (Frankfurter 1909, Journal of the Siam Society 6): any star or comet of 1280-1605 (finding 273).
 - **Dekker 1990**, *Annals of Science* 47, 529 (doi 10.1080/00033799000200391), on early reports of the Magellanic Clouds: any voyage of
   1500-1600 that we have not read, and what it makes of Marco Polo's star (findings 273 and 274).
 - **Recinos & Goetz 1953**, *The Annals of the Cakchiquels*: the full text, with entries to about 1604 that Brinton

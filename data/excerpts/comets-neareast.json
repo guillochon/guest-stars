@@ -4602,6 +4602,25 @@
   "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens the text of the modern edition."
  },
  {
+  "year": 1509,
+  "when": "Oct-Nov",
+  "title": "A towering light like a ship's mast",
+  "rank": 1,
+  "who": "Ibn al-Dayba",
+  "work": "al-Fadl al-mazid, pp. 317-318",
+  "short": "Ibn al-Dayba, Zabid, 1509",
+  "lang": "ar",
+  "how": "Ibn al-Dayba was a scholar of Zabid who wrote the history of the city in his own lifetime.",
+  "text": "وفي يوم الأحد، الثامن والعشرين من الشهر المذكور، ==ظهر في السماء، في آخر الليل من مطلع العقرب، على هيئة طرف، قوس قزح ابيض له شعاع عظيم== وهو أزج، له رأس مائل نحو مطلع سهيل. ==واستدام يطلع كل ليلة، في الوقت المذكور، نحو ثلاث عشرة ليلة، ثم اضمحل.==",
+  "en": "On Sunday the 28th of the said month [Rajab, 11 November 1509] ==there appeared in the sky, at the end of the night, from the rising place of Scorpius, something like the end of a white rainbow with great rays==. It was arched, and had a head that leaned toward the rising place of Canopus. ==It kept rising every night at the said time for about thirteen nights, and then it faded away.==",
+  "at": "Zabid",
+  "print": "We read it in the edition by Joseph Chelhod (Sanaa and Beirut, 1983).",
+  "url": "https://archive.org/details/BBib-Alex-06163/page/n318",
+  "gap": 0,
+  "note": "The editor corrected the word for \"arched\", which is not clear in the manuscripts.",
+  "held": "We found no free picture of a manuscript or an old printing of this page. The link below opens a scan of the modern edition."
+ },
+ {
   "year": 1511,
   "when": "May 30",
   "title": "Comet in Leo",
