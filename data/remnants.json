@@ -606,12 +606,17 @@
         "url": "https://doi.org/10.1088/0004-637X/692/2/1489"
       },
       {
+        "short": "Long et al. 2022",
+        "full": "Long, X., Patnaude, D. J., Plucinsky, P. P., & Gaetz, T. J. 2022, ApJ, 932, 117. The Proper Motion of the Pulsar J1124-5916 in the Galactic Supernova Remnant G292.0+1.8. doi:10.3847/1538-4357/ac704b",
+        "url": "https://doi.org/10.3847/1538-4357/ac704b"
+      },
+      {
         "short": "Aslanidou et al. 2026",
         "full": "Aslanidou, M., et al. 2026, A&A, 712, A154. Expansion rate of the young, oxygen-rich supernova remnant G292.0+1.8. doi:10.1051/0004-6361/202659803",
         "url": "https://doi.org/10.1051/0004-6361/202659803"
       }
     ],
-    "note": "The knots expand from one point with a kinematic age of 2990 +/- 60 years as of 2008. The slow turn of the Earth's axis has carried this place south since then. By our calculation it stood near declination -44 at the time, and rose about 20 degrees above the southern horizon at Thebes in Egypt, 13 at Babylon and 11 at Luoyang. We know of no record that fits. The X-ray expansion gives 2,500 to 4,100 years, depending on the gas around it."
+    "note": "The knots expand from one point with a kinematic age of 2990 +/- 60 years as of 2008. The slow turn of the Earth's axis has carried this place south since then. By our calculation it stood near declination -44 at the time, and rose about 20 degrees above the southern horizon at Thebes in Egypt, 13 at Babylon and 11 at Luoyang. We know of no record that fits. The X-ray expansion gives 2,500 to 4,100 years, depending on the gas around it. The motion of its pulsar gives an age of about 2,000 years or more."
   },
   {
     "name": "Puppis A (G260.4-3.4)",
