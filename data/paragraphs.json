@@ -696,7 +696,7 @@
   "when": "Nov",
   "title": "Great comet of 1680 (Kirch)",
   "summary": "The great comet of 1680, with a very long tail, was seen before dawn in November and, after it had passed the Sun, in the evening from late December.",
-  "move": {
+  "move": {"It had a dull body": "americas", "By our calculation it was then about": "americas", 
    "In the Moluccas the crew": "china",
    "On the second night it was brighter": "china",
    "The clerks at Banda": "china",
@@ -712,7 +712,7 @@
   "when": "Aug",
   "title": "Strange star moving to Liu",
   "summary": "In August and September 1686 a comet of about magnitude 1 was seen before dawn, from Asia to the Cape of Good Hope and Suriname.",
-  "move": {
+  "move": {"Kaempfer does not name": "meso", "Near Gamron": "meso", 
    "At Banda in the Moluccas": "china",
    "By our calculation the comet rose": "meso",
    "A ship brought word": "americas"
@@ -758,7 +758,7 @@
   "when": "Feb",
   "title": "Comet 1702a",
   "summary": "In February and early March 1702 the long tail of a comet was seen from Europe, India, Ceylon, the Moluccas, East Asia and the Americas.",
-  "move": {
+  "move": {"In Congo the Capuchin": "meso", 
    "At Ternate in the Moluccas": "china",
    "On Ceylon": "meso",
    "At the end of the month": "meso",

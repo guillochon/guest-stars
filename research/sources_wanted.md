@@ -44,6 +44,8 @@ If a site shows a login that you do not have, skip the item. A finished item com
 
 ## Free in a normal browser (our scripts were stopped by bot checks)
 
+- **Two accounts of Beauchesne's voyage, 1698-1701** (BnF, Français 9097, ff. 132-170): any new star or Magellanic Cloud between February 1699
+  and June 1701 (finding 269). https://gallica.bnf.fr/ark:/12148/btv1b90614954
 - **Fritz 1873**, *Verzeichniss beobachteter Polarlichter*: the old European aurora catalog, in full view on Google Books. Read to 1716
   (pp. 14-27). Angot (1897) reprints the later entries for Europe below 55 degrees north, and we have those; from 1717 on, the
   entries for the north, America and the sea, and the sources Fritz names for each night, are unread. https://books.google.com/books?id=vD8D_NC3i8QC
@@ -138,6 +140,10 @@ If a site shows a login that you do not have, skip the item. A finished item com
 
 ## Not online anywhere (specialist libraries)
 
+- **Journals of Beauchesne's voyage, 1698-1701** (Service historique de la Défense, Vincennes): those of Beauchesne, De Labat (old number 5618) and
+  Jost de Villefort, listed by Dahlgren 1907; any new star near the Magellanic Clouds (finding 269).
+- **Log of HMS Roebuck, 1699-1701** (The National Archives, Kew, ADM 52/94): the night watches off Western Australia in
+  August and September 1699, for any new star near the Magellanic Clouds (finding 266).
 - **Tumanyan 1968**, *History of Armenian astronomy*; **Vsekhsvyatskij & Tumanyan 1971** (Armenian comets;
   other papers cite it as 1970, Uchenye zapiski of Yerevan State University, natural sciences, no. 3, 52-71);
   **Astapovich & Tumanyan 1969** (Armenian meteors; Scientific Works of the same university 111, 40-47): Yerevan State University, National Library of Armenia.
@@ -161,6 +167,12 @@ Sources for regions with few or no records, from a search on 2026-12-21.
 
 ### In print
 
+- **Duplessis, ed. Boch 2003**, *Périple de Beauchesne à la Terre de Feu, 1698-1701* (Transboréal, ISBN 2-913955-18-5): the engineer's journal of the same voyage; any new star or Magellanic Cloud (finding 269).
+- **Southern voyages of 1690-1720 that we did not find open at archive.org**: Duquesne's voyage of 1690-91 and Pouchot de Chantassin 1692 (French ships to India), Loyer 1714 (Guinea, 1701-03), and the Dutch company's servants Valentyn (1724-26), Barchewitz (1730), Worm and Böving. Any new star, comet or Magellanic Cloud (finding 270). Google Books and Gallica were not tried.
+- **Two comets at Quito, 1679**: any Spanish or Ecuadorian record of them; we know them only from what a prisoner told Bartholomew Sharp in 1680 (finding 271). Not read: the minutes of the town council of Quito for 1679-1700 (we found no edition online; a study of public prayers against natural disasters at Quito, ResearchGate 354332517, is said to cite those of 1684-87 and 1697-1703), *Actas del Cabildo Colonial de Guayaquil*, vol. 5, 1670-1679 (ed. Freile Granizo; only single sessions are on Wikisource), and Hacke's manuscript of Sharp's journal (Morgan Library, MA 3310; its site blocks scripts): does it have the drawing and the year 1679?
+- **Beaglehole & Beaglehole 1938**, *Ethnology of Pukapuka* (Bishop Museum Bulletin 150), fig. 55 and the text on the stars: which Magellanic Cloud is Mautonga, and any story about it (finding 265).
+- **Makemson 1941**, *The Morning Star Rises*: Mahu and Mahutonga in Polynesia (finding 265).
+- **Mountford 1956**, *Art, Myth and Symbolism* (Arnhem Land), pp. 481-501, and **Mountford 1976**, *Nomads of the Australian Desert*, pp. 450-460: the fires beside the Magellanic Clouds, known to us only from Johnson's list (finding 265).
 - **Recinos & Goetz 1953**, *The Annals of the Cakchiquels*: the full text, with entries to about 1604 that Brinton
   left out (in copyright).
 

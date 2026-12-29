@@ -1894,6 +1894,16 @@ WIKISOURCE = "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%9
 # Literature goes to the DOI where there is one, otherwise to its SciX record;
 # primary texts go to the edition the project searched.
 CITATIONS: list[tuple[str, str]] = [
+    (r"our calculation \(comets_voyages\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/comets_voyages.py"),
+    (r"our calculation \(quito_1690s\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/quito_1690s.py"),
+    (r"Ringrose, in Exquemelin 1699, p\. 85", "https://archive.org/details/bim_early-english-books-1641-1700_the-history-of-the-bucan_exquemelin-alexandre-ol_1699"),
+    (r"Fryer 1698, pp\. 418-419", "https://archive.org/details/ldpd_6420749_000/page/n439"),
+    (r"Kaempfer 1712, p\. 427", "https://archive.org/details/b30500606_0001"),
+    (r"Zucchelli 1715, p\. 445", "https://archive.org/details/11062316bsb"),
+    (r"Hacke 1699, Sharp's journal, p\. 13", "https://archive.org/details/bim_early-english-books-1641-1700_a-collection-of-original_hacke-william_1699/page/n80"),
+    (r"Rodríguez 1684, p\. 335", "https://archive.org/details/A102134/page/n362"),
+    (r"Matovelle, Imágenes y santuarios, pp\. 401-408", "https://www.oblatos.com/wp-content/uploads/2021/11/TOMO-V-Volumen-II-Santuarios.pdf"),
+    (r"Medina, La imprenta en Lima 2, no\. 683", "https://archive.org/details/laimprentaenlima02medi"),
     (r"our calculation \(guest_stars_before_600\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/guest_stars_before_600.py"),
     (r"our calculation \(nova_magnitudes\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/nova_magnitudes.py"),
     (r"our calculation \(halley_837_1145\.py\)(?:[, ].*)?", "https://github.com/guillochon/guest-stars/blob/main/research/halley_837_1145.py"),

@@ -1469,5 +1469,39 @@
   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015011368456&seq=11",
   "gap": 72,
   "at": "Papeto'ai, Moorea"
+ },
+ {
+  "year": 1679,
+  "when": "",
+  "title": "Two strange comets said to have been seen at Quito",
+  "rank": 1,
+  "image": "ca-1679-hacke",
+  "w": 1000,
+  "h": 1019,
+  "box": [
+   [
+    0.445,
+    0.142,
+    0.525,
+    0.046
+   ],
+   [
+    0.02,
+    0.19,
+    0.945,
+    0.046
+   ]
+  ],
+  "who": "Bartholomew Sharp, captain of buccaneers",
+  "work": "Captain Sharp's Journal of his Expedition, p. 13, in William Hacke, A Collection of Original Voyages",
+  "short": "Bartholomew Sharp, 1680",
+  "lang": "en",
+  "how": "Sharp heard of the comets in 1680 from a prisoner, the Spanish captain Francisco de Peralta. The book does not say whether Peralta had seen them or who made the drawing.",
+  "text": "I had also the Satisfaction to confer with Don Peralto concerning many Things, who among divers other remarkable Passages, as it came in by way of Discourse, told me of ==two strange Comets that had been seen the Year before, viz. 1679. at Quito,== which is a great City in the Kingdom of Peru, and appear'd in this Form.",
+  "en": "",
+  "print": "The book as it was printed in London in 1699, from a microfilm of the series Early English Books.",
+  "url": "https://archive.org/details/bim_early-english-books-1641-1700_a-collection-of-original_hacke-william_1699/page/n80",
+  "gap": 1,
+  "at": "Quito"
  }
 ]
