@@ -173,6 +173,14 @@ Sources for regions with few or no records, from a search on 2026-12-21.
 - **Beaglehole & Beaglehole 1938**, *Ethnology of Pukapuka* (Bishop Museum Bulletin 150), fig. 55 and the text on the stars: which Magellanic Cloud is Mautonga, and any story about it (finding 265).
 - **Makemson 1941**, *The Morning Star Rises*: Mahu and Mahutonga in Polynesia (finding 265).
 - **Mountford 1956**, *Art, Myth and Symbolism* (Arnhem Land), pp. 481-501, and **Mountford 1976**, *Nomads of the Australian Desert*, pp. 450-460: the fires beside the Magellanic Clouds, known to us only from Johnson's list (finding 265).
+- **Khoury 1983**, *As-Sufaliyya, the Poem of Sofala* (Coimbra), and **Tibbetts 1971**, *Arab Navigation in the Indian Ocean before the
+  Coming of the Portuguese*: Ibn Majid on the southern stars and the two white clouds, any new star near them (finding 273).
+- **Getatchew Haile 1992**, *The Mariology of Emperor Zär'a Ya'eqob of Ethiopia* (Orientalia Christiana Analecta 242), the Miracles of Mary
+  from p. 149: any account of the light over Debre Berhan close to its time, with a direction or a year (finding 273).
+- **Freeman-Grenville 1962**, *The East African Coast: Select Documents* (lending only at archive.org): the Kilwa chronicle and other
+  texts of 1280-1605, any new star or lasting light in the south (finding 273).
+- **Dekker 1990**, *Annals of Science* 47, 529 (doi 10.1080/00033799000200391), on early reports of the Magellanic Clouds: any voyage of
+  1500-1600 that we have not read, and what it makes of Marco Polo's star (findings 273 and 274).
 - **Recinos & Goetz 1953**, *The Annals of the Cakchiquels*: the full text, with entries to about 1604 that Brinton
   left out (in copyright).
 
