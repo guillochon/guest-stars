@@ -333,8 +333,6 @@ html { scroll-padding-top: calc(var(--bar, 0px) + 12px); }
 .skymap .star { fill: var(--ink); }
 .skymap .patch { fill: color-mix(in srgb, var(--lead) 30%, transparent); stroke: var(--lead); stroke-width: .8; }
 .skymap .pname { fill: var(--lead); font-family: var(--display); font-style: italic; font-size: 12px; paint-order: stroke; stroke: var(--paper); stroke-width: 3px; }
-.skymap .cloud { fill: color-mix(in srgb, var(--muted) 28%, transparent); }
-.skymap .guide { fill: var(--muted); font-family: var(--display); font-style: italic; font-size: 8.5px; paint-order: stroke; stroke: var(--paper); stroke-width: 2px; }
 .skymap .axis { fill: var(--muted); font-size: 9px; font-family: var(--body); }
 .skymap .enlarge { display: block; width: 100%; margin: 0; padding: 0; border: 0; background: none; font: inherit; cursor: zoom-in; }
 .skymap .enlarge:hover svg { border-color: var(--muted); }
@@ -363,11 +361,9 @@ html { scroll-padding-top: calc(var(--bar, 0px) + 12px); }
 #bigmap .skymap { width: 100%; max-width: none; }
 #bigmap .pan { overflow-x: auto; }
 /* As wide as the window, unless that would make the map taller than the window. */
-#bigmap .skymap .pan svg { width: min(100%, (100dvh - 150px) * 378 / 166); min-width: 820px; margin: 0 auto; }
+#bigmap .skymap .pan svg { width: min(100%, (100dvh - 150px) * 378 / 196); min-width: 820px; margin: 0 auto; }
 #bigmap .worldmap .pan svg { width: min(100%, (100dvh - 170px) * 360 / 144); }
-#bigmap .southmap .pan svg { width: min(100%, (100dvh - 150px) * 378 / 304); min-width: min(100%, 560px); }
 #bigmap .axis { font-size: 4.5px; }
-#bigmap .guide { font-size: 5.5px; stroke-width: 1.2px; }
 #bigmap .grid, #bigmap .con { stroke-width: .25; }
 #bigmap .eq, #bigmap .ecl { stroke-width: .35; }
 #bigmap .patch { stroke-width: .4; }
@@ -1244,8 +1240,8 @@ chart.addEventListener("click", ev => {
 });
 
 // Sky map: equirectangular, right ascension increasing to the left as on the sky,
-// declination -60 to +90. One unit per degree.
-const DEC0 = 90, DEC1 = -60, MW = 360, MH = DEC0 - DEC1;
+// declination -90 to +90. One unit per degree.
+const DEC0 = 90, DEC1 = -90, MW = 360, MH = DEC0 - DEC1;
 const mx = ra => MW - ra, my = dec => DEC0 - dec;
 const RAD = Math.PI / 180;
 function circle(c) {
@@ -1261,50 +1257,15 @@ function circle(c) {
   }
   return pts;
 }
-// Around the south pole, where the map above ends: distance from the pole is true, 6h is at the top and right
-// ascension increases counterclockwise, as on the sky.
-const SR = 140, SCX = 189, SCY = 152, SEDGE = -30;
-const south = (ra, dec) => { const r = (90 + dec) * SR / (90 + SEDGE), a = (ra - 90) * RAD; return [SCX - r * Math.sin(a), SCY - r * Math.cos(a)]; };
-const CLOUDS = [["Large Magellanic Cloud", 80.9, -69.8, 4], ["Small Magellanic Cloud", 13.2, -72.8, 2]];
-const GUIDES = [["Canopus", 96, -52.7], ["Achernar", 24.4, -57.2], ["Alpha Centauri", 219.9, -60.8], ["Fomalhaut", 344.4, -29.6]];
-function southMap(e, fig) {
-  const names = e.sky.map(a => a.name).join(", "), s = el("svg", {viewBox: "0 0 378 304", role: "img", "aria-label": `Map of the sky around the south pole, marking ${names}`});
-  fig.classList.add("southmap");
-  const cp = el("clipPath", {id: "skyclip"}); cp.append(el("circle", {cx: SCX, cy: SCY, r: SR})); s.append(cp);
-  const g = el("g", {"clip-path": "url(#skyclip)"}); s.append(g);
-  const put = (cls, x, y, text, anchor = "middle") => s.append(el("text", {class: cls, x, y, "text-anchor": anchor}, text));
-  const ring = c => circle(c).map(p => south(...p).join(",")).join(" ");
-  for (let ra = 0; ra < 360; ra += 30) { const [x, y] = south(ra, SEDGE); g.append(el("line", {class: "grid", x1: SCX, y1: SCY, x2: x, y2: y})); }
-  [-75, -60, -45].forEach(d => g.append(el("circle", {class: "grid", cx: SCX, cy: SCY, r: (90 + d) * SR / (90 + SEDGE)})));
-  s.append(el("circle", {class: "grid", cx: SCX, cy: SCY, r: SR}));
-  CLOUDS.forEach(([, ra, dec, r]) => g.append(el("polygon", {class: "cloud", points: ring({ra, dec, r})})));
-  SKY.lines.forEach(l => l.some(p => p[1] > SEDGE - 5 && p[1] > 0) || g.append(el("path", {class: "con", d: l.map((p, k) => (k ? "L" : "M") + south(...p).join(",")).join("")})));
-  SKY.stars.forEach(([ra, dec, mag]) => { if (dec >= SEDGE) return; const [cx, cy] = south(ra, dec); g.append(el("circle", {class: "star", cx, cy, r: Math.max(.45, 2.6 - mag * .45)})); });
-  e.sky.forEach(a => g.append(el("polygon", {class: "patch", points: ring(a)})));
-  CLOUDS.forEach(([n, ra, dec, r]) => { const [x, y] = south(ra, dec); put("guide", x, y + r * SR / (90 + SEDGE) + 7, n); });
-  GUIDES.filter(([, , d]) => d < SEDGE).forEach(([n, ra, dec]) => { const [x, y] = south(ra, dec); put("guide", x, y - 5, n); });
-  const seen = new Set();
-  e.sky.forEach(a => { const k = a.ra + "," + a.dec; if (seen.has(k)) return; seen.add(k); const [x, y] = south(a.ra, a.dec); put("pname", x, y - a.r * SR / (90 + SEDGE) - 4, a.name); });
-  for (let h = 0; h < 24; h += 2) { const [x, y] = south(h * 15, SEDGE + 3.4); put("axis", x, y + 3, h + "h"); }
-  [-75, -60, -45].forEach(d => { const [x, y] = south(285, d); put("axis", x + 2, y - 1.5, "\u2212" + -d + "\u00b0", "start"); });
-  const open = document.createElement("button"); open.type = "button"; open.className = "enlarge"; open.title = "Enlarge the map"; open.setAttribute("aria-label", `Enlarge the sky map marking ${names}`);
-  open.append(s); open.addEventListener("click", () => enlargeSky(e, fig)); fig.append(open);
-  const cap = document.createElement("figcaption"), top = 90 + Math.max(...e.sky.map(a => a.dec));
-  cap.textContent = (e.computed || e.type === "variable" ? `Marked: the position of ${e.type === "nova" || e.type === "variable" ? "" : "the remnant "}${e.sky[0].name}, which never rises north of about ${Math.round(top)}\u00b0 north.` : `Shaded: the part of the sky that the text names (${names}). The patches are approximate and show where the object was, not its path.`)
-    + " The sky around the south pole, down to 30\u00b0 south, with stars to magnitude 4.5 and the Western constellation figures.";
-  fig.append(cap);
-  return fig;
-}
 function skyMap(e) {
   const fig = document.createElement("figure"); fig.className = "skymap";
-  if (e.sky.length && e.sky.every(s => s.dec < -58)) return southMap(e, fig);
   if (e.computed && !e.sky.length) { fig.innerHTML = '<p class="none">Computed, not recorded: we show no place in the sky.</p>'; return fig; }
   if (!e.sky.length) { fig.innerHTML = '<p class="none">The record names no place in the sky, so we show no sky map.</p>'; return fig; }
   const s = el("svg", {viewBox: `-14 -4 ${MW + 18} ${MH + 16}`, role: "img", "aria-label": `Sky map shading ${e.sky.map(a => a.name).join(", ")}`});
   const cp = el("clipPath", {id: "skyclip"}); cp.append(el("rect", {x: 0, y: 0, width: MW, height: MH})); s.append(cp);
   const g = el("g", {"clip-path": "url(#skyclip)"}); s.append(g);
   for (let ra = 0; ra <= 360; ra += 30) g.append(el("line", {class: "grid", x1: mx(ra), x2: mx(ra), y1: 0, y2: MH}));
-  for (let dec = -60; dec <= 90; dec += 30) g.append(el("line", {class: dec ? "grid" : "eq", x1: 0, x2: MW, y1: my(dec), y2: my(dec)}));
+  for (let dec = DEC1; dec <= 90; dec += 30) g.append(el("line", {class: dec ? "grid" : "eq", x1: 0, x2: MW, y1: my(dec), y2: my(dec)}));
   let ecl = ""; for (let ra = 0; ra <= 360; ra += 5) ecl += `${ra ? "L" : "M"}${mx(ra)},${my(Math.atan(Math.sin(ra * RAD) * Math.tan(23.44 * RAD)) / RAD)}`;
   g.append(el("path", {class: "ecl", d: ecl}));
   SKY.lines.forEach(l => { let d = ""; l.forEach((p, k) => { d += (k && Math.abs(p[0] - l[k - 1][0]) < 180 ? "L" : "M") + `${mx(p[0])},${my(p[1])}`; }); g.append(el("path", {class: "con", d})); });
@@ -1312,6 +1273,7 @@ function skyMap(e) {
   e.sky.forEach(a => {
     let pts = circle(a);
     if (a.dec + a.r >= 90) pts = [[0, a.dec - a.r], [360, a.dec - a.r], [360, 90], [0, 90]];
+    if (a.dec - a.r <= -90) pts = [[0, a.dec + a.r], [360, a.dec + a.r], [360, -90], [0, -90]];
     [-360, 0, 360].forEach(sh => g.append(el("polygon", {class: "patch", points: pts.map(([ra, dec]) => `${mx(ra + sh)},${my(Math.min(90, dec))}`).join(" ")})));
   });
   const seen = new Set();
@@ -1319,7 +1281,7 @@ function skyMap(e) {
     const y = a.dec + a.r >= 90 ? my(a.dec - a.r) + 12 : my(a.dec) - a.r - 3;
     g.append(el("text", {class: "pname", x: Math.min(MW - 20, Math.max(20, mx(a.ra))), y: Math.max(9, y), "text-anchor": "middle"}, a.name)); });
   for (let h = 0; h < 24; h += 4) s.append(el("text", {class: "axis", x: mx(h * 15), y: MH + 9, "text-anchor": "middle"}, h + "h"));
-  [60, 30, 0, -30].forEach(d => s.append(el("text", {class: "axis", x: -2, y: my(d) + 2.5, "text-anchor": "end"}, (d > 0 ? "+" : d < 0 ? "−" : "") + Math.abs(d) + "°")));
+  [60, 30, 0, -30, -60].forEach(d => s.append(el("text", {class: "axis", x: -2, y: my(d) + 2.5, "text-anchor": "end"}, (d > 0 ? "+" : d < 0 ? "−" : "") + Math.abs(d) + "°")));
   const open = document.createElement("button"); open.type = "button"; open.className = "enlarge"; open.title = "Enlarge the map";
   open.setAttribute("aria-label", `Enlarge the sky map shading ${e.sky.map(a => a.name).join(", ")}`);
   open.append(s); open.addEventListener("click", () => enlargeSky(e, fig)); fig.append(open);
@@ -1559,8 +1521,7 @@ function enlargeSky(e, fig) {
   const s = fig.querySelector("svg").cloneNode(true);
   s.querySelector("clipPath").id = "bigskyclip"; s.querySelector("g").setAttribute("clip-path", "url(#bigskyclip)");
   s.querySelectorAll(".star").forEach(c => c.setAttribute("r", c.getAttribute("r") * .6));
-  const far = fig.classList.contains("southmap");
-  panTo(enlarge(e, fig, far ? "skymap southmap" : "skymap", s), far ? .5 : (mx(e.sky[0].ra) + 14) / (MW + 18));
+  panTo(enlarge(e, fig, "skymap", s), (mx(e.sky[0].ra) + 14) / (MW + 18));
 }
 // The world map is drawn anew for the larger size, with a list of the observers below it.
 function enlargeWorld(e, fig) {
