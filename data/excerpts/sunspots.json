@@ -3275,7 +3275,7 @@
  },
  {
   "year": 1361,
-  "when": "Mar 16",
+  "when": "Mar 16-19",
   "title": "Black spot on the Sun",
   "rank": 1,
   "who": "Court history of the Goryeo dynasty",
@@ -3284,8 +3284,8 @@
   "how": "Compiled by 1451 from the records of the Goryeo court.",
   "print": "Printed in Tokyo in 1909. National Diet Library.",
   "lang": "zh",
-  "text": "十年二月辛卯，==日有黑子==。",
-  "en": "In the 10th year [of King Gongmin], 2nd month, day xinmao [16 March 1361], ==the Sun had a black spot==.",
+  "text": "十年二月辛卯，==日有黑子，四日==。",
+  "en": "In the 10th year [of King Gongmin], 2nd month, day xinmao [16 March 1361], ==the Sun had a black spot, for four days==.",
   "gap": 90,
   "image": "sun-1361-mar16-goryeosa",
   "w": 128,
@@ -3295,7 +3295,7 @@
     0.036,
     0.137,
     0.464,
-    0.171
+    0.255
    ]
   ],
   "url": "https://dl.ndl.go.jp/pid/991069/1/8"

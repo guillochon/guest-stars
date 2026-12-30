@@ -110,7 +110,9 @@ If a site shows a login that you do not have, skip the item. A finished item com
 - **Croke 1995**, *The Chronicle of Marcellinus* (Byzantina Australiensia 7): https://brill.com/view/title/34770
 - **Whitby & Whitby 1986**, *Theophylact Simocatta* (Oxford).
 - **Sachs & Hunger**, *ADART* II (1989): the printed reconstruction of diary −165A, with the restored "torch" line.
-- **Vaquero & Vázquez 2009**, *The Sun Recorded Through History* (Springer): https://doi.org/10.1007/978-0-387-92790-9
+- **Aragam 1753**, *Relaçam de un prodigioso, e estupendo phenomeno visto na Cidade de Dehly* (Lisbon, Pedro Ferreira): the pamphlet
+  behind the "dragon" at Delhi of 22 May 1753 (row marked unchecked). No scan found.
+- **The picture of 10 February 1681 from Pressburg** (Vaquero & Vázquez 2009, fig. 6.12): its origin and its text (row marked unchecked).
 - **Telelis 2004**, *Μετεωρολογικά φαινόμενα και κλίμα στο Βυζάντιο* (Academy of Athens): the published catalog
   that grew from the 1995 thesis (`Telelis:1995a` in bibctl). Read: the cover, the contents and the English summary. Unread: the catalog itself.
 - **Nahua annal editions** cited by McDonough 2026, to move the Nahua rows from unchecked to known:

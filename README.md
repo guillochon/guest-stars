@@ -138,7 +138,7 @@ one row per catalog entry:
 - meteors and other events: Imoto & Hasegawa (1958), Rada & Stephenson (1992),
   Cook (1999), Dall'Olmo (1978), Yau et al. (1994), and papers on single
   aurorae, dust veils and novae.
-- sunspots seen by eye: Yau & Stephenson (1988) and Simpson (2020);
+- sunspots seen by eye: Yau & Stephenson (1988), Simpson (2020) and, after 1610 in the West, Vaquero & Vázquez (2009);
   `research/sunspots_auroras.py` compares them with the aurorae,
   `research/glows_two_continents.py` compares the aurorae of East Asia with those of the West,
   `research/hven_aurorae.py` tests the aurora nights of Tycho Brahe's weather diary,

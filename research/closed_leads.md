@@ -446,8 +446,9 @@ would put an eruption near 700; we have no guest star in Puppis or Vela near the
 like Saturn's; it has since turned red. This is a real change in a star seen in antiquity, but a slow one with no date, so it has no
 row. The page would need a type for it.
 
-**Sunspots seen by eye.** The page now has a type for them: 201 records, from Yau & Stephenson (1988) for East Asia (entries of one
-year and one court are folded together) and Simpson (2020) for the West, whose false and doubtful cases are left out. Left out of
+**Sunspots seen by eye.** The page now has a type for them: 222 records, from Yau & Stephenson (1988) for East Asia (entries of one
+year and one court are folded together), Simpson (2020) for the West, whose false and doubtful cases are left out, and Vaquero & Vázquez (2009)
+for western sightings after the telescope. Left out of
 Yau & Stephenson: no. 151 (dated only to 1573-1619), no. 185 (seen during the total eclipse of 1650 Oct 25), and nos. 228 on (after 1900).
 Their no. 224 is the transit of Venus of 1874 Dec 9 (Hayakawa et al. 2019). Two reports from al-Andalus, by Ibn Rushd (perhaps 1068)
 and Ibn Bajja (about 1100-1140), look genuine but have no year. The Königsberg report of 1593 Apr 18 is undecided. Wang & Li (2022)
@@ -457,6 +458,14 @@ a glow within three days, against about 2.7 when the spots are shifted by whole 
 each other over decades, and the link within days is not decided. Still folded into one row each: the Korean spots of 1185 (27 March, April,
 November) and the Chinese ones of 1371 (31 March, June-July, November). Two good cases are October 1604 (a Korean spot and Fabricius's auroras, FINDINGS.md 30) and December 1590: spots seen from an English ship on the 17th, 18th and 26th, and Tycho Brahe's
 aurora on the 20th, all in the new calendar.
+Left out of Vaquero & Vázquez (2009), whose Korean table (p. 72) comes from Lee et al. (2004):
+- 1105 Feb 7, "black light": Goryeosa 47 says that the Sun had no light at midday, with a double halo and ear-rings. It names no spot.
+- 1152 Apr 1: no such entry in Goryeosa 47. It is probably the spot of 1 April 1151, which is in the register.
+- 1660 May 22 and 1720 May 8: we did not find them in the Wikisource text of the Hyeonjong, revised Hyeonjong and Sukjong annals, where
+  those days have no entry. The book says that China recorded the spot of 1660 too, and that Boyle saw one by telescope on 25 May 1660.
+- Hudson's "slake" of May 1609 (p. 78): Simpson (2020) reads it as slack water.
+- Off Cape Horn, 18 May 1712 (Mairan 1754, p. 441, takes it for an aurora): Frézier himself (*Relation*, 1717, vol. 1, p. 64) describes a bluish globe
+  about three feet wide that lasted half a minute and vanished in the rigging, with some heat, so it was probably ball lightning.
 
 **Records against the 11-year cycle.** Two tests, both run by sliding the records in time and counting how often chance does as well.
 - 960-10 BCE, against the solar modulation of Brehm et al. (2025): no match. The 48 years with a possible aurora in Stothers, Hayakawa

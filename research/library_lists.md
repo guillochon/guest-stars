@@ -32,7 +32,6 @@ Books:
 | **Harrak 1999**, *The Chronicle of Zuqnīn, Parts III and IV* | The entries for AD 500, 502, 574, 760, 770, 772 and 773 (Seleucid years 811, 813, 885, 1071, 1081, 1083, 1084). |
 | **Schreiner 1975–79**, *Die byzantinischen Kleinchroniken*, 3 vols. | Index under Komet and Sternschnuppen. Rows: 750 Jan 25 and 764 Oct 2 (falling stars), 1577 Nov 1 (comet), 1594 Aug 4 (light before dawn). Vol. 2, the commentary, is arranged by date. |
 | **Sachs & Hunger 1989**, *Astronomical Diaries* vol. II | Diary −165 A, reverse lines 10′–11′: the restored "torch" line (row −166 Sep 16). |
-| **Vaquero & Vázquez 2009**, *The Sun Recorded Through History* | Chapter 6, "Terrestrial Aurorae and Solar–Terrestrial Relation". |
 | **Telelis 2004**, *Μετεωρολογικά φαινόμενα και κλίμα στο Βυζάντιο* | The catalog entries for comets, meteors, aurorae and red skies. |
 | **Ohsaki 1994**, *Kinsei Nihon tenmon shiryō* | Comets, guest stars and meteors after 1600 (row 1635 Sep 7 cites it). |
 | **Saitō 1999**, *Sadaie "Meigetsuki" no tenmon kiroku* | The entries for 1204 Feb 21–23 and Mar 29–30 (aurorae) and 1230 Dec 4 (the guest-star list). |
