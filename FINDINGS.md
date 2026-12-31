@@ -902,8 +902,23 @@ discuss the claim, are read only in abstract*
 - **1413.** Meteors from mid-sky to the north-west and from Bi to Shi stand on days 29 and 30 of both the 4th and the 6th month.
 - **1414 and 1415.** Three meteors in the same order stand in the 9th month of both years, on days 8, 18, 24 and 8, 19, 25.
 - **Which copy.** For the third, 1415 has the right name of the asterism, 北河, and 1414 has it turned round, 河北. That may point to 1415 as the better text.
+- **Glows too.** No. 281 finds the same with the glows of January 1405.
 - **Why it matters.** Counts of meteors from the Sillok, used to study showers, count these twice.
 - **Register.** 1397 Mar 4 and 24; 1398 Feb 21 and Mar 11; 1413 May 28 to Jul 27; 1414 Sep 21 to Oct 7; 1415 Oct 10 to 27.
+
+### 281. The Taejong annals enter the sky notes of January 1405 again a year later
+*Likely. The direction of the copying rests mainly on Venus. Added 2026-12-31, both months read in the online Sillok. Not searched in SciX.*
+- **Claim.** Red glows of the 12th month of Taejong 4 (January 1405) stand again in the 12th month of Taejong 5 (December 1405 and January 1406). Three are merged, a fourth is doubtful. No. 42 found the same with meteors in 1397-98 and 1414-15.
+- **Same days.** All four glows of the later month fall on days that also have a glow in the earlier one: 6 (south-west in both), 21 (east-north-east and east in both), 26 (north-east in both) and 24 (east, then south-east).
+  The halo with mock suns on day 2, the mock suns on days 10 and 12 and Venus by day on day 11 return as well. The day signs differ, so the notes were fitted to each year's calendar.
+- **Which year.** On 11 January 1405 Venus was 45 degrees from the Sun at magnitude -4.8, as good as it gets for seeing it by day. On 1 January 1406 it was 29 degrees away at -3.9; 7 of the 123 dated East Asian records of Venus
+  by day in the register, or 6%, are as poor. So the notes probably belong to 1405.
+- **The later month is not all copy.** It has Venus and Saturn meeting on day 24, and they stood 0.3 degrees apart on the evening of 14 January 1406 (58 degrees apart a year earlier).
+- **No such run elsewhere.** We compared the headlines of the sky notes of all 18 years of Taejong, and of the 37 months of later reigns whose glows return on the same day a year later. No other pair of months repeats its glows this way.
+- **A remainder.** Outside Taejong, 24 glows return on the same day of the month a year later, against 15 by chance (0.7% of runs do as well). The excess is spread over several days on either side, the directions agree no
+  better than on neighboring days, and the other sky notes of those months do not repeat. So we see no copying there, but we do not know what makes the excess.
+- **Could be wrong.** The two months were picked out because they matched. Glows gather in the dark of the Moon, which makes matching days easier: over the whole reign, 2% of runs give four matches.
+- **Register and code.** 1405 Jan 6, 21 and 26 (the rows of 1405 Dec 27, 1406 Jan 11 and 16 are merged into them); 1405 Jan 24; 1406 Jan 1 and 14. `research/sillok_repeats.py`.
 
 ### 43. David Fabricius saw that auroral rays do not meet at the zenith
 *Strong for the text. Checked 2026-12-21. Not found in SciX or on the web. The letter has been in print since the 19th century, so Kepler scholars may know it.*

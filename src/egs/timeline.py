@@ -1894,6 +1894,7 @@ WIKISOURCE = "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%9
 # Literature goes to the DOI where there is one, otherwise to its SciX record;
 # primary texts go to the edition the project searched.
 CITATIONS: list[tuple[str, str]] = [
+    (r"our calculation \(sillok_repeats\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/sillok_repeats.py"),
     (r"our calculation \(comets_year_early\.py\)", "https://github.com/guillochon/guest-stars/blob/main/research/comets_year_early.py"),
     (r"Chronicle of Waldsassen", "https://archive.org/details/bub_gb_lrQg6DCV9S0C/page/n105"),  # Oefele, Rerum Boicarum scriptores 1 (1763), p. 82
     (r"Giovanni Villani, Cronica 9\.65", "https://archive.org/details/cronicav04villuoft/page/n64"),  # Florence 1823, vol. 4, p. 61
