@@ -2684,6 +2684,9 @@ CITATIONS: list[tuple[str, str]] = [
     (r"Goryeosa( \d+)?(, \d+)*", "https://db.history.go.kr/goryeo/"),
     (r"\w+ (?:sillok|ilgi) [^,;]+, (?P<id>[kw][a-z]a_\d+_\d+)", "https://sillok.history.go.kr/id/{id}"),
     (r"(Joseon wangjo sillok|\w+ sillok).*", "https://sillok.history.go.kr/"),
+    (r"Ramsey 2006 no\. \w+", "https://doi.org/10.1353/syl.2006.0005"),
+    (r"Ramsey 2006 app\. \d+a", "https://doi.org/10.1353/syl.2006.0006"),
+    (r"Ramsey 2006 app\. 2", "https://doi.org/10.1353/syl.2006.0008"),
     (r"Ramsey 2007 (no\.|app\.) \w+", "https://doi.org/10.1177/002182860703800203"),
     (r"Stothers 1979", "https://doi.org/10.1086/352156"),
     (r"Yau 1988\b.*", "https://scixplorer.org/abs/1988PhDT........52Y/abstract"),
@@ -2962,7 +2965,7 @@ CITATIONS: list[tuple[str, str]] = [
     ('John of Reading, Chronica', 'https://archive.org/details/chronicajohannis00taituoft'),  # 1: Tait 1914
     ('(Kalhana, Rajatarangini|Stein 1900, vol\\. 2, p\\. \\d+ \\([IVX]+\\.\\d+\\))', 'https://archive.org/details/dli.pahar.1528'),  # 1: Stein 1900 translation vol. 2
     ('Kirwitzer 1620', 'https://books.google.com/books?id=bS4jKDX9mcQC'),
-    ('Köhler 2002', 'https://de.wikipedia.org/wiki/Ulrich_K%C3%B6hler_(Ethnologe)'),  # 4: German Wikipedia on the author; paper not identified
+    ('Köhler 2002', 'https://doi.org/10.1130/0-8137-2356-6.1'),  # 2: Geological Society of America Special Paper 356
     ('Leo Grammaticus, Chronographia', 'https://archive.org/details/leonisgrammatic00bekkgoog'),  # 1: Bekker 1842, CSHB
     ('Littara', 'https://it.wikipedia.org/wiki/Vincenzo_Littara'),  # 4: Italian Wikipedia
     ('Lycosthenes( 1557)?', 'https://archive.org/details/BIUSante_01429'),  # 1: Prodigiorum ac ostentorum chronicon, Basel 1557
@@ -3086,7 +3089,7 @@ CITATIONS: list[tuple[str, str]] = [
     ('Honorius Augustodunensis, Summa et imago mundi', 'https://www.dmgh.de/mgh_ss_10/index.htm'),  # 1: MGH SS 10
     ('Howard 1960a', 'https://archive.org/details/bulletin1731960smit/page/335'),  # 1: BAE Bull. 173 (Anth. Pap. 61), pp. 335-416
     ('Howard 1960b', 'https://doi.org/10.2307/480740'),  # 2: Ethnohistory 7
-    ('Howard 1976', 'https://doi.org/10.1080/2052546.1976.11908759'),  # 2: Plains Anthropologist memoir 11
+    ('Howard 1976', 'https://doi.org/10.1080/2052546.1976.11908760'),  # 2: Plains Anthropologist memoir 11
     ('Hunan tongzhi( \\d+)?', 'https://en.wikipedia.org/wiki/Difangzhi'),  # 4: Wikipedia on Chinese local gazetteers
     ("Ibn 'Isa", 'https://archive.org/details/20221020_20221020/page/n115/mode/2up'),
     ('Ibn al-Athir, al-Kamil, AH \\d+', 'https://archive.org/details/kamil-Tornberg'),  # 1: Tornberg ed. (1851-76)
@@ -3096,7 +3099,7 @@ CITATIONS: list[tuple[str, str]] = [
     ('Jeungbo munheon bigo( \\d+)?', 'https://zh.wikisource.org/wiki/增補文獻備考'),  # 1: Wikisource text
     ('Jiaxing fuzhi', 'https://en.wikipedia.org/wiki/Difangzhi'),  # 4: Wikipedia on Chinese local gazetteers
     ('Jingyan xianzhi', 'https://en.wikipedia.org/wiki/Difangzhi'),  # 4: Wikipedia on Chinese local gazetteers
-    ('John K\\. Bear count', 'https://doi.org/10.1080/2052546.1976.11908759'),  # 2: Howard 1976, Plains Anthropologist
+    ('John K\\. Bear count', 'https://doi.org/10.1080/2052546.1976.11908760'),  # 2: Howard 1976, Plains Anthropologist
     ('John of Worcester, Chronicle', 'https://archive.org/details/florentiiwigorni02flor'),  # 1: Thorpe ed. vol. 2, 1849
     ('Kazi Ahmad Ghaffari, Nigaristan', 'https://en.wikipedia.org/wiki/Ahmad_Ghaffari_Qazvini'),  # 4: Wikipedia on the author
     ('Konendai shiki', 'https://ui.adsabs.harvard.edu/abs/1958SCoA....2..131I'),  # 4: no ed. found; cited via Imoto & Hasegawa 1958
@@ -4596,6 +4599,12 @@ CITATIONS[:0] = [  # sources beyond the standard catalogs, 2026-12-24
     (r"Minamoto no Toshifusa, Suisaki, 28 August 1080", "https://dl.ndl.go.jp/pid/1918017/1/63"),
     (r"Ibn al-Qadi, Durrat al-hijal 3, p\. 280", "https://raw.githubusercontent.com/OpenITI/1025AH/master/data/1025IbnQadiMaknasi/1025IbnQadiMaknasi.DurratHijal/1025IbnQadiMaknasi.DurratHijal.Sham19Y0132965-ara1.completed"),
     (r"Bekli et al\. 2019", "https://doi.org/10.1017/s0957423918000103"),
+    (r"Ye et al\. 2018", "https://arxiv.org/abs/1802.08904"),
+    # known to us through Bekli et al. 2019, which quotes them in French
+    (r"Jughrafiya wa-tarikh al-Andalus", "https://doi.org/10.1017/s0957423918000103"),
+    (r"al-Zarkashi, Tarikh al-dawlatayn, p\. 297", "https://doi.org/10.1017/s0957423918000103"),
+    (r"Ibn Hamadush, Lisan al-maqal, p\. 107", "https://doi.org/10.1017/s0957423918000103"),
+    (r"as-Salati, Ma'alim al-istibsar", "https://doi.org/10.1017/s0957423918000103"),
     (r"Bielz 1862, p\. 155", "https://archive.org/details/verhandlung1315186264sieb"),
     (r"Chronicle of Susenyos \(Beta masaheft\)", "https://betamasaheft.eu/works/LIT3951ChronSusenyos"),
     (r"Iskandar Beg Munshi, Alam-ara-yi Abbasi \(tr\. Savory\) 2, p\. 1162", "https://archive.org/details/monshi-shah-abbas-english"),

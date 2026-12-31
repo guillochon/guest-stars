@@ -88,6 +88,7 @@ year,when,title,citation,key,where,level,checked,print
 -481,,Sparkling star,Ho 1962 no. 11,Ho:1962a,p. 142,checked,2026-12-25,ab7153a98f
 -480,,Horn-shaped comet at Salamis,Barrett 1978 no. 1,factcheck_2026-12-20c,,checked,2026-12-25,6bfb9492bf
 -480,,Horn-shaped comet at Salamis,"Pliny, NH 2.90",excerpt: https://archive.org/details/bub_gb_lisPeM7-vDAC/page/n415,,used,2026-12-25,6bfb9492bf
+-480,,Horn-shaped comet at Salamis,Ramsey 2006 no. 1,Ramsey:2006a,pp. 49-51,checked,2026-12-30,19a47bbb29
 -480,,Horn-shaped comet at Salamis,Ramsey 2007 no. 1,factcheck_2026-12-20c,,checked,2026-12-25,6bfb9492bf
 -470,,Broom star seen,Ho 1962 no. 12,Ho:1962a,p. 142,checked,2026-12-25,5520b9d18a
 -470,,Broom star seen,Shiji 15,excerpt: https://archive.org/details/06054503.cn/page/n10,,used,2026-12-25,5520b9d18a
@@ -96,6 +97,7 @@ year,when,title,citation,key,where,level,checked,print
 -467,,Comet,Shiji 15,excerpt: https://archive.org/details/06054503.cn/page/n12,,used,2026-12-25,fc4ca2a6e6
 -467,,Stone fell at Aegospotami; comet in the evening,"Aristotle, Meteor. 1.7 344b",excerpt: https://archive.org/details/b24878546/page/n23,,checked,2026-12-25,242f175131
 -467,,Stone fell at Aegospotami; comet in the evening,D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,2033530a8b
+-467,,Stone fell at Aegospotami; comet in the evening,Ramsey 2006 no. 2,Ramsey:2006a,pp. 52-56,checked,2026-12-30,33567a66e4
 -467,,Stone fell at Aegospotami; comet in the evening,Ramsey 2007 no. 2,Ramsey:2007a,p. 178,used,2026-12-25,242f175131
 -464,,Sky seen to burn with much fire,Livy 3.5.14,excerpt: https://archive.org/details/tliviaburbecond00mlgoog/page/n127,,checked,2026-12-26,0b4291f4c8
 -464,,Sky seen to burn with much fire,Stothers 1979,Stothers:1979a,p. 92,checked,2026-12-26,0b4291f4c8
@@ -110,6 +112,7 @@ year,when,title,citation,key,where,level,checked,print
 -430,,Comet at the plague of Athens,Ramsey 2007 app. 1a,Ramsey:2007a,p. 178,checked,2026-12-25,c66ad1c73a
 -426,Gamelion,Comet in the north at the winter solstice,"Aristotle, Meteor. 1.6 343b",excerpt: https://archive.org/details/b24878546/page/n19,,used,2026-12-25,f2b047466c
 -426,Gamelion,Comet in the north at the winter solstice,Barrett 1978 no. 4,factcheck_2026-12-20c,,used,2026-12-25,f2b047466c
+-426,Gamelion,Comet in the north at the winter solstice,Ramsey 2006 no. 3,Ramsey:2006a,pp. 56-59,checked,2026-12-30,2c81b3face
 -426,Gamelion,Comet in the north at the winter solstice,Ramsey 2007 no. 3,Ramsey:2007a,p. 178,used,2026-12-25,f2b047466c
 -419,May 17,Daylight fireball heard across the land,"ADART -418A obv. 7-8, 12 (Oracc)",excerpt: https://oracc.museum.upenn.edu/adsd/adart1/X104181/html,,checked,2026-12-25,36d8285dd1
 -394,,Fiery beam when Sparta lost the sea,"Pliny, NH 2.96",excerpt: https://archive.org/details/bub_gb_lisPeM7-vDAC/page/n424,,checked,2026-12-26,511e38363c
@@ -119,6 +122,7 @@ year,when,title,citation,key,where,level,checked,print
 -385,Dec 8-10,Rainbow in the northwest before sunrise,ADART -384 obv. 4' (Oracc),excerpt: https://oracc.museum.upenn.edu/adsd/adart1/X103840/html,,checked,2026-12-26,96943525c8
 -382,Oct 1-5,Shooting star lit the ground,ADART -381C obv. 2 (Oracc),excerpt: https://oracc.museum.upenn.edu/adsd/adart1/X103813/html,,checked,2026-12-25,f7b65ede0b
 -372,winter,Great comet at the fall of Helice,"Aristotle, Meteor. 1.6-7 343b-344b",excerpt: https://archive.org/details/b24878546/page/n20,,used,2026-12-25,d9ae73831f
+-372,winter,Great comet at the fall of Helice,Ramsey 2006 no. 4,Ramsey:2006a,pp. 60-66,checked,2026-12-30,fbaa638bfa
 -372,winter,Great comet at the fall of Helice,Ramsey 2007 no. 4,Ramsey:2007a,p. 178,used,2026-12-25,d9ae73831f
 -372,winter,Great comet at the fall of Helice,Sekanina 2025 (arXiv:2507.15228),Sekanina:2025a,PDF p. 17,checked,2026-12-25,d9ae73831f
 -371,,Faint tail on a star in the Dog,"Aristotle, Meteor. 1.6 343b",excerpt: https://archive.org/details/b24878546/page/n19,,checked,2026-12-26,401b37d901
@@ -129,13 +133,16 @@ year,when,title,citation,key,where,level,checked,print
 -361,,Broom star in the west,Shiji 15,excerpt: https://archive.org/details/06054503.cn/page/n48,,used,2026-12-25,836a7fda0f
 -359,,A star fell by day with a noise in Wei,Shiji 44,excerpt: https://archive.org/details/06054518.cn/page/n17,,checked,2026-12-25,3a7b097c97
 -350,,Fire fell to the earth under Philip,"Pliny, NH 2.97",excerpt: https://archive.org/details/bub_gb_lisPeM7-vDAC/page/n425,,checked,2026-12-25,332be50cc4
+-350,,Fire fell to the earth under Philip,Ramsey 2006 app. 3a,Ramsey:2006a,p. 193,checked,2026-12-30,7b19e58867
 -350,,Fire fell to the earth under Philip,Ramsey 2007 app. 3a,Ramsey:2007a,p. 178,used,2026-12-25,332be50cc4
 -346,,Comet whose mane turned into a spear,Barrett 1978 no. 6,factcheck_2026-12-20c,,checked,2026-12-25,4d1e8807fc
 -346,,Comet whose mane turned into a spear,"Pliny, NH 2.90",excerpt: https://archive.org/details/bub_gb_lisPeM7-vDAC/page/n415,,used,2026-12-25,4d1e8807fc
+-346,,Comet whose mane turned into a spear,Ramsey 2006 no. 5,Ramsey:2006a,pp. 67-68,checked,2026-12-30,98b719a567
 -346,,Comet whose mane turned into a spear,Ramsey 2007 no. 5,factcheck_2026-12-20c,,checked,2026-12-25,4d1e8807fc
 -344,,Stones rained and night seemed to fall by day,D'Orazio 2007,DOrazio:2007a,,used,2026-12-28,58e88c10eb
 -344,,Stones rained and night seemed to fall by day,Livy 7.28,excerpt: https://archive.org/details/titiliviaburbec00waltgoog/page/n144,,checked,2026-12-26,ee2ecf1b57
 -344,,Torch led Timoleon's fleet to Italy,"Plutarch, Tim. 8",excerpt: https://archive.org/details/plutarchslives06plutuoft/page/n291,,checked,2026-12-25,4442282dc2
+-344,,Torch led Timoleon's fleet to Italy,Ramsey 2006 no. 6,Ramsey:2006a,pp. 68-70,checked,2026-12-30,0d742c11ba
 -344,,Torch led Timoleon's fleet to Italy,Ramsey 2007 no. 6,Ramsey:2007a,p. 178,checked,2026-12-25,4442282dc2
 -343,Apr 3,Meteor that grew very bright near Leo,ADART -342A obv. 5 (Oracc),excerpt: https://oracc.museum.upenn.edu/adsd/adart1/X103421/html,,checked,2026-12-25,3de3cddbda
 -343,Mar 10-20,Three bright meteors in one month,"ADART -343 rev. 10', 12', 18' (Oracc)",excerpt: https://oracc.museum.upenn.edu/adsd/adart1/X103430/html,,checked,2026-12-25,d3107b1f36
@@ -282,6 +289,7 @@ year,when,title,citation,key,where,level,checked,print
 -164,autumn,Halley's comet,Kronk 1999,Kronk:1999a,pp. 8-10,checked,2026-12-27,8195b14774
 -163,Aug-Oct,Comet above Corona; sun seen at night at Capua,ADART -162 (Oracc),excerpt: https://oracc.museum.upenn.edu/adsd/adart3/X301620/html,,used,2026-12-25,5ee2faaaec
 -163,Aug-Oct,Comet above Corona; sun seen at night at Capua,Obsequens 14,excerpt: https://archive.org/details/cornliusnpos00nisauoft/page/n849,,used,2026-12-25,5ee2faaaec
+-163,Aug-Oct,Comet above Corona; sun seen at night at Capua,Ramsey 2006 no. 16,Ramsey:2006a,pp. 78-79,checked,2026-12-30,d25131e4b1
 -163,Aug-Oct,Comet above Corona; sun seen at night at Capua,Ramsey 2007 no. 16,Ramsey:2007a,PDF p. 22,used,2026-12-25,5ee2faaaec
 -163,Aug-Oct,Comet above Corona; sun seen at night at Capua,Steele & Ganguli 2022,Steele:2022a,PDF p. 26,checked,2026-12-25,5ee2faaaec
 -163,Sep 12,Meteor with a tail lit the ground,ADART -162 rev. 21-22 (Oracc),excerpt: https://oracc.museum.upenn.edu/adsd/adart3/X301620/html,,checked,2026-12-25,0149aa91a0
@@ -310,6 +318,7 @@ year,when,title,citation,key,where,level,checked,print
 -147,,Broom star in the north-west; a star burned 32 days,Ho 1962 no. 31,Ho:1962a,p. 144,checked,2026-12-25,08d6ea0ae4
 -147,,Broom star in the north-west; a star burned 32 days,Obsequens,excerpt: https://archive.org/details/cornliusnpos00nisauoft/page/n850,,used,2026-12-25,08d6ea0ae4
 -147,,Broom star in the north-west; a star burned 32 days,Obsequens 20,excerpt: https://archive.org/details/cornliusnpos00nisauoft/page/n850,,used,2026-12-25,08d6ea0ae4
+-147,,Comet as large as the sun,Ramsey 2006 no. 17,Ramsey:2006a,pp. 79-81,checked,2026-12-30,d01186b765
 -147,,Comet as large as the sun,Ramsey 2007 no. 17,Ramsey:2007a,p. 179,matched,2026-12-25,ab2e868670
 -147,,Comet as large as the sun,"Seneca, NQ 7.15.1",excerpt: https://archive.org/details/lannaeisenecaeo04senegoog/page/n302,,used,2026-12-25,ab2e868670
 -147,Jul-Aug,Fuzzy star moved from Fang to Ji in ten days,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n74,,used,2026-12-25,6f6df97135
@@ -346,10 +355,12 @@ year,when,title,citation,key,where,level,checked,print
 -134,,All the stars of heaven shook,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n77,,checked,2026-12-25,5264320462
 -134,,Comet in the year Mithridates was born,Barrett 1978 no. 21,factcheck_2026-12-20c,,used,2026-12-25,ee43900e76
 -134,,Comet in the year Mithridates was born,Justin 37.2.1-3,excerpt: https://archive.org/details/cornliusnpos00nisauoft/page/n540,,used,2026-12-25,ee43900e76
+-134,,Comet in the year Mithridates was born,Ramsey 2006 no. 19,Ramsey:2006a,pp. 83-88,checked,2026-12-30,35d4fed75e
 -134,,Comet in the year Mithridates was born,Ramsey 2007 no. 19,Ramsey:2007a,PDF p. 5,checked,2026-12-25,ee43900e76
 -134,,Comet in the year Mithridates was born,Triantafyllou et al. 2023,Triantafyllou:2023a,PDF p. 8,checked,2026-12-25,ee43900e76
 -134,Jun-Jul,Guest star at Fang; sun seen at night at Amiternum,Hanshu 26,excerpt: https://archive.org/details/06073042.cn/page/n138,,used,2026-12-25,67cad78846
 -134,Jun-Jul,Guest star at Fang; sun seen at night at Amiternum,Ho 1962 no. 40,Ho:1962a,p. 145,checked,2026-12-25,67cad78846
+-134,Jun-Jul,Guest star at Fang; sun seen at night at Amiternum,Ramsey 2006 app. 6a,Ramsey:2006a,pp. 195-197,checked,2026-12-30,8a895674ca
 -134,Jun-Jul,Guest star at Fang; sun seen at night at Amiternum,Ramsey 2007 app. 6a,Ramsey:2007a,p. 179,used,2026-12-25,67cad78846
 -134,Jun-Jul,Guest star at Fang; sun seen at night at Amiternum,Shipley 2025,Shipley:2025a,PDF p. 1,checked,2026-12-25,67cad78846
 -134,Jun-Jul,Guest star at Fang; sun seen at night at Amiternum,Stephenson & Green 2009 no. 1,Stephenson:2009a,PDF p. 2,checked,2026-12-25,67cad78846
@@ -435,6 +446,8 @@ year,when,title,citation,key,where,level,checked,print
 -87,Jul-Aug,Halley's comet,Hanshu 7,excerpt: https://archive.org/details/06058712.cn/page/n96,,used,2026-12-25,5fe55c9e09
 -87,Jul-Aug,Halley's comet,Ho 1962 no. 47,Ho:1962a,p. 145,checked,2026-12-25,5fe55c9e09
 -87,Jul-Aug,Halley's comet,"Pliny, NH 2.92",excerpt: https://archive.org/details/bub_gb_lisPeM7-vDAC/page/n418,,used,2026-12-25,5fe55c9e09
+-87,Jul-Aug,Halley's comet,Ramsey 2006 app. 2,Ramsey:2006a,pp. 215-218,checked,2026-12-30,02e75d4f65
+-87,Jul-Aug,Halley's comet,Ramsey 2006 no. 24,Ramsey:2006a,pp. 93-101,checked,2026-12-30,02e75d4f65
 -87,Jul-Aug,Halley's comet,Ramsey 2007 no. 24,Ramsey:2007a,p. 179,used,2026-12-25,5fe55c9e09
 -87,Jul-Aug,Halley's comet,Yau 1988,factcheck_2026-12-20c,,used,2026-12-25,5fe55c9e09
 -86,,Meteor fell on the Wanzai palace of Yan,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n80,,checked,2026-12-25,b0dbaaa32b
@@ -448,6 +461,7 @@ year,when,title,citation,key,where,level,checked,print
 -77,Oct-Nov,Guest star between the Dipper and the pole,Yang & Hoffmann 2024,Yang:2024a,PDF p. 1,checked,2026-12-25,5e7bd61eae
 -76,,Spark fell from a star and grew to the moon's size,Barrett 1978 no. 28,factcheck_2026-12-20c,,used,2026-12-25,ea6725a6d9
 -76,,Spark fell from a star and grew to the moon's size,"Pliny, NH 2.100",excerpt: https://archive.org/details/bub_gb_lisPeM7-vDAC/page/n430,,checked,2026-12-25,ea6725a6d9
+-76,,Spark fell from a star and grew to the moon's size,Ramsey 2006 app. 11a,Ramsey:2006a,pp. 199-200,checked,2026-12-30,863166f6dc
 -76,,Spark fell from a star and grew to the moon's size,Ramsey 2007 app. 11a,Ramsey:2007a,p. 180,used,2026-12-25,ea6725a6d9
 -76,May-Jun,Candle star between Kui and Lou,Hanshu 26,excerpt: https://archive.org/details/06060803.cn/page/n81,,checked,2026-12-25,ef6ef7ad2f
 -76,May-Jun,Candle star between Kui and Lou,Ho 1962 no. 51,Ho:1962a,p. 146,checked,2026-12-25,ef6ef7ad2f
@@ -462,6 +476,7 @@ year,when,title,citation,key,where,level,checked,print
 -69,Jul-Aug,Guest stars at Jiao and Guansuo,"Hasegawa 1980 nos. 113, 114",Hasegawa:1980a,p. 65,matched,2026-12-25,9b419ee552
 -69,Jul-Aug,Guest stars at Jiao and Guansuo,"Ho 1962 nos. 53, 54",Ho:1962a,p. 146,checked,2026-12-25,9b419ee552
 -63,,Fiery javelin from the west,Obsequens 61,excerpt: https://archive.org/details/cornliusnpos00nisauoft/page/n860,,checked,2026-12-26,ce0a738ca8
+-63,,Fiery javelin from the west,Ramsey 2006 app. 12a,Ramsey:2006a,pp. 200-203,checked,2026-12-30,a16021f590
 -63,,Fiery javelin from the west,Ramsey 2007 app. 12a,Ramsey:2007a,p. 180,checked,2026-12-25,ce0a738ca8
 -63,,Fiery javelin from the west,Stothers 1979,Stothers:1979a,p. 93,checked,2026-12-26,ce0a738ca8
 -61,Jul-Aug,Bushy star in the east,Hanshu 8,excerpt: https://archive.org/details/06058713.cn/page/n43,,used,2026-12-25,91c3c19a83
@@ -502,6 +517,7 @@ year,when,title,citation,key,where,level,checked,print
 -44,summer,Caesar's comet,Ho 1962 no. 59,Ho:1962a,p. 147,checked,2026-12-25,be3c7fb8ea
 -44,summer,Caesar's comet,Obsequens,excerpt: https://archive.org/details/cornliusnpos00nisauoft/page/n862,,used,2026-12-25,be3c7fb8ea
 -44,summer,Caesar's comet,"Pliny, Natural History 2.23",excerpt: https://archive.org/details/bub_gb_lisPeM7-vDAC/page/n420,,used,2026-12-25,be3c7fb8ea
+-44,summer,Caesar's comet,Ramsey 2006 no. 26,Ramsey:2006a,pp. 106-124,checked,2026-12-30,cc37575cc3
 -44,summer,Caesar's comet,Ramsey 2007 no. 26,Ramsey:2007a,p. 180,used,2026-12-25,be3c7fb8ea
 -44,summer,Caesar's comet,Samguk sagi 1,excerpt: https://dl.ndl.go.jp/pid/1920811/1/10,,used,2026-12-25,be3c7fb8ea
 -44,summer,Caesar's comet,"Stephenson 2013, p. 210",Stephenson:2013a,PDF p. 41,checked,2026-12-25,be3c7fb8ea
@@ -549,6 +565,7 @@ year,when,title,citation,key,where,level,checked,print
 -12,autumn,Halley's comet,Cassius Dio 54.29.8,excerpt: https://archive.org/details/diosromanhistor06cass/page/n371,,used,2026-12-25,d1c2a20648
 -12,autumn,Halley's comet,Hanshu 27,excerpt: https://archive.org/details/06079782.cn/page/n136,,used,2026-12-25,d1c2a20648
 -12,autumn,Halley's comet,Ho 1962 no. 61,Ho:1962a,p. 147,checked,2026-12-25,d1c2a20648
+-12,autumn,Halley's comet,Ramsey 2006 no. 30,Ramsey:2006a,pp. 129-132,checked,2026-12-30,ecc7b28ce8
 -12,autumn,Halley's comet,Ramsey 2007 no. 30,Ramsey:2007a,p. 180,used,2026-12-25,d1c2a20648
 -12,autumn,Halley's comet,Yau 1988,factcheck_2026-12-20c,,used,2026-12-25,d1c2a20648
 -10,,Bushy star at Sheti and Dajiao,Hanshu 27,excerpt: https://archive.org/details/06079782.cn/page/n31,,used,2026-12-25,44382f702e
@@ -612,6 +629,7 @@ year,when,title,citation,key,where,level,checked,print
 50,,Sky seemed on fire,Cassius Dio 60.33.2,excerpt: https://archive.org/details/diosromanhistory08cassuoft/page/n28,,checked,2026-12-26,80d692c4d2
 50,,Sky seemed on fire,Stothers 1979,Stothers:1979a,p. 93,checked,2026-12-26,80d692c4d2
 54,,Comet before Claudius died,Cassius Dio 60.35.1,excerpt: https://archive.org/details/diosromanhistory08cassuoft_201706/page/n41,,used,2026-12-25,edf20a5442
+54,,Comet before Claudius died,Ramsey 2006 no. 33,Ramsey:2006a,pp. 136-140,checked,2026-12-30,b3d0633dc1
 54,,Comet before Claudius died,Ramsey 2007 no. 33,Ramsey:2007a,p. 181,checked,2026-12-25,edf20a5442
 54,,Comet before Claudius died,"Seneca, NQ 7.21.3",excerpt: https://archive.org/details/lannaeisenecaeo04senegoog/page/n308,,used,2026-12-25,edf20a5442
 54,,Comet before Claudius died,"Suetonius, Claud. 46",excerpt: https://archive.org/details/suetonius02suetuoft/page/n92,,used,2026-12-25,edf20a5442
@@ -629,6 +647,7 @@ year,when,title,citation,key,where,level,checked,print
 59,summer,Bushy star at Tianchuan,Ho 1962 no. 72,Ho:1962a,p. 149,checked,2026-12-25,0f19baf632
 59,summer,Bushy star at Tianchuan,Samguk sagi 1,factcheck_2026-12-20c,,used,2026-12-25,0f19baf632
 59,summer,Bushy star at Tianchuan,"Stephenson 2013, p. 210",Stephenson:2013a,PDF p. 41,checked,2026-12-25,0f19baf632
+60,,Comet for six months under Nero,Ramsey 2006 no. 34,Ramsey:2006a,pp. 140-146,checked,2026-12-30,8167372b96
 60,,Comet for six months under Nero,Ramsey 2007 no. 34,factcheck_2026-12-20c,,checked,2026-12-25,d1a9fa640e
 60,,Comet for six months under Nero,"Seneca, NQ 7.21.3, 7.28.3",excerpt: https://archive.org/details/lannaeisenecaeo04senegoog/page/n308,,used,2026-12-25,d1a9fa640e
 60,Jul-Aug,Broom star north of Tianchuan for 135 days,Ho 1962 no. 73,Ho:1962a,p. 149,checked,2026-12-25,97923eb57a
@@ -638,12 +657,14 @@ year,when,title,citation,key,where,level,checked,print
 64,Feb-Mar,Meteor from Zhinü lit the ground,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n93,,checked,2026-12-25,d9d33b49dc
 64,May,Guest star with a bright vapor near Zuozhifa,Ho 1962 no. 75,Ho:1962a,p. 149,checked,2026-12-25,03a5616d18
 64,May,Guest star with a bright vapor near Zuozhifa,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n93,,used,2026-12-25,03a5616d18
+64,late,Comet at the end of the year,Ramsey 2006 no. 35,Ramsey:2006a,pp. 146-148,checked,2026-12-30,5ef3171bba
 64,late,Comet at the end of the year,Ramsey 2007 no. 35,Ramsey:2007a,p. 181,checked,2026-12-25,a423e14194
 64,late,Comet at the end of the year,"Suetonius, Nero 36",excerpt: https://archive.org/details/suetonius02suetuoft/page/n162,,used,2026-12-25,a423e14194
 65,Jul-Aug,Long star from Liu and Zhang to Taiwei,Ho 1962 no. 76,Ho:1962a,p. 149,checked,2026-12-25,12a538941a
 65,Jul-Aug,Long star from Liu and Zhang to Taiwei,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n93,,used,2026-12-25,12a538941a
 66,,Sword-like star and a comet for a year,Barrett 1978 no. 46,factcheck_2026-12-20c,,used,2026-12-25,77e27fe192
 66,,Sword-like star and a comet for a year,"Josephus, BJ 6.289",excerpt: https://archive.org/details/worksofflaviusjo12jose/page/n923,,used,2026-12-25,77e27fe192
+66,,Sword-like star and a comet for a year,Ramsey 2006 no. 36,Ramsey:2006a,pp. 148-158,checked,2026-12-30,9defb26f55
 66,,Sword-like star and a comet for a year,Ramsey 2007 no. 36,Ramsey:2007a,p. 181,used,2026-12-25,77e27fe192
 66,21 Artemisius,Chariots and armies in the sky,"Josephus, BJ 6.296-298",excerpt: https://archive.org/details/josephuswithengl03joseuoft/page/n472,,checked,2026-12-26,672602da07
 66,Feb-Mar,Halley's comet,Ho 1962 no. 78,Ho:1962a,p. 150,checked,2026-12-25,2a5e781072
@@ -652,6 +673,7 @@ year,when,title,citation,key,where,level,checked,print
 66,Jan 31,Guest star in the east,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n93,,used,2026-12-25,a44c537155
 69,,Comet under Vitellius,Barrett 1978 no. 46,factcheck_2026-12-20c,,used,2026-12-25,b0f0a4fe33
 69,,Comet under Vitellius,Cassius Dio 64.8.1,excerpt: https://archive.org/details/diosromanhistory08cassuoft_201706/page/n241,,used,2026-12-25,b0f0a4fe33
+69,,Comet under Vitellius,Ramsey 2006 no. 37,Ramsey:2006a,pp. 158-160,checked,2026-12-30,824df63400
 69,,Comet under Vitellius,Ramsey 2007 no. 37,Ramsey:2007a,p. 181,used,2026-12-25,b0f0a4fe33
 70,Dec,Guest star in Xuanyuan for 48 days,Ho 1962 no. 79,Ho:1962a,p. 150,checked,2026-12-25,161369030d
 70,Dec,Guest star in Xuanyuan for 48 days,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n94,,used,2026-12-25,161369030d
@@ -664,6 +686,7 @@ year,when,title,citation,key,where,level,checked,print
 75,Jul-Aug,Broom star at Zhang,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n97,,used,2026-12-25,d1aee8a272
 76,,Javelin-shaped comet of Titus's fifth consulship,Barrett 1978 no. 47,factcheck_2026-12-20c,,checked,2026-12-25,4302e7970f
 76,,Javelin-shaped comet of Titus's fifth consulship,"Pliny, NH 2.89",excerpt: https://archive.org/details/bub_gb_lisPeM7-vDAC/page/n414,,used,2026-12-25,4302e7970f
+76,,Javelin-shaped comet of Titus's fifth consulship,Ramsey 2006 no. 38,Ramsey:2006a,pp. 160-161,checked,2026-12-30,e2d0716179
 76,,Javelin-shaped comet of Titus's fifth consulship,Ramsey 2007 no. 38,factcheck_2026-12-20c,,checked,2026-12-25,4302e7970f
 76,Sep-Oct,Broom star from Tianshi to Qianniu,Ho 1962 no. 82,Ho:1962a,p. 150,checked,2026-12-25,e51d05f227
 76,Sep-Oct,Broom star from Tianshi to Qianniu,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n97,,used,2026-12-25,e51d05f227
@@ -671,6 +694,7 @@ year,when,title,citation,key,where,level,checked,print
 78,Jan 18,Broom star from Lou into Ziwei for 106 days,Ho 1962 no. 83,Ho:1962a,p. 150,checked,2026-12-25,7dc1b868b2
 78,Jan 18,Broom star from Lou into Ziwei for 106 days,Hou Hanshu 21,excerpt: https://archive.org/details/06079829.cn/page/n98,,used,2026-12-25,7dc1b868b2
 79,,Comet before Vespasian died,Cassius Dio 66.17.2,excerpt: https://archive.org/details/diosromanhistory08cassuoft_201706/page/n303,,used,2026-12-25,9e9093bcfc
+79,,Comet before Vespasian died,Ramsey 2006 no. 39,Ramsey:2006a,pp. 161-163,checked,2026-12-30,63af92cd53
 79,,Comet before Vespasian died,Ramsey 2007 no. 39,Ramsey:2007a,p. 181,used,2026-12-25,9e9093bcfc
 79,,Comet before Vespasian died,"Suetonius, Vesp. 23.4",excerpt: https://archive.org/details/suetonius02suetuoft/page/n330,,used,2026-12-25,9e9093bcfc
 79,Jul 12,A black stone like an iron block fell at Yingyin,Hou Hanshu 25,corpus KR2a0009,,used,2026-12-28,f27e72d3fe
@@ -824,6 +848,7 @@ year,when,title,citation,key,where,level,checked,print
 191,Oct,White Chiyou banner south of Jiao and Kang,"Historia Augusta, Life of Commodus 16",excerpt: https://archive.org/details/scriptoreshistor01camb/page/n341,,used,2026-12-25,3b5e998104
 191,Oct,White Chiyou banner south of Jiao and Kang,Ho 1962 no. 113,Ho:1962a,p. 153,checked,2026-12-25,3b5e998104
 191,Oct,White Chiyou banner south of Jiao and Kang,Hou Hanshu 22,excerpt: https://archive.org/details/06079830.cn/page/n17,,used,2026-12-25,3b5e998104
+191,Oct,White Chiyou banner south of Jiao and Kang,Ramsey 2006 no. 43,Ramsey:2006a,pp. 168-169,checked,2026-12-30,f5d0579283
 191,Oct,White Chiyou banner south of Jiao and Kang,Ramsey 2007 no. 43,Ramsey:2007a,p. 181,used,2026-12-25,3b5e998104
 191,Oct,White Chiyou banner south of Jiao and Kang,Samguk sagi 2,excerpt: https://dl.ndl.go.jp/pid/1920811/1/16,,used,2026-12-25,3b5e998104
 191,Oct,White Chiyou banner south of Jiao and Kang,"Stephenson 2013, p. 212",Stephenson:2013a,PDF p. 43,checked,2026-12-25,3b5e998104
@@ -1143,6 +1168,7 @@ year,when,title,citation,key,where,level,checked,print
 336,Feb 16,Broom star within Kui at dusk,Hasegawa 1980 no. 253,Hasegawa:1980a,p. 68,matched,2026-12-25,3adbf5340d
 336,Feb 16,Broom star within Kui at dusk,Ho 1962 no. 168,Ho:1962a,p. 159,checked,2026-12-25,3adbf5340d
 336,Feb 16,Broom star within Kui at dusk,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n95,,used,2026-12-25,3adbf5340d
+336,Feb 16,Broom star within Kui at dusk,Ramsey 2006 no. 46,Ramsey:2006a,pp. 173-175,checked,2026-12-30,89d0b18820
 336,Feb 16,Broom star within Kui at dusk,Ramsey 2007 no. 46,Ramsey:2007a,p. 182,used,2026-12-25,3adbf5340d
 336,Feb 16,Broom star within Kui at dusk,Samguk sagi 24,excerpt: https://dl.ndl.go.jp/pid/1920811/1/122,,used,2026-12-25,3adbf5340d
 336,Feb 16,Broom star within Kui at dusk,"Stephenson 2013, p. 211",Stephenson:2013a,PDF p. 42,checked,2026-12-25,3adbf5340d
@@ -1166,6 +1192,7 @@ year,when,title,citation,key,where,level,checked,print
 350,Mar 30,Broom star in the intercalary month,Ho 1962 no. 171,Ho:1962a,p. 159,checked,2026-12-25,781ce5691a
 350,Mar 30,Broom star in the intercalary month,Jinshu 8,excerpt: https://archive.org/details/06079083.cn/page/n51,,used,2026-12-25,781ce5691a
 351,May 7,Cross of light over Jerusalem,"Cyril of Jerusalem, Letter to Constantius 4",excerpt: https://archive.org/details/patrologiae_cursus_completus_gr_vol_033/page/n593,,checked,2026-12-26,ce2d190df2
+351,May 7,Cross of light over Jerusalem,Ramsey 2006 app. 19a,Ramsey:2006a,pp. 207-211,checked,2026-12-30,cb61a0f04e
 351,May 7,Cross of light over Jerusalem,Ramsey 2007 app. 19a,Ramsey:2007a,p. 182,checked,2026-12-26,ce2d190df2
 352,,A crow in a Sun red as fire,Jinshu 12,excerpt: https://archive.org/details/06079085.cn/page/n73,,checked,2026-12-25,e22c23b442
 352,Jul 21,Great meteor before sunset,Jinshu 13,excerpt: https://archive.org/details/06079086.cn/page/n110,,checked,2026-12-25,1d1a7909a3
@@ -1254,6 +1281,7 @@ year,when,title,citation,key,where,level,checked,print
 389,Aug,Star near Venus at cockcrow,Hevelius 1668,Hevelius:1668a,p. 807,checked,2026-12-27,a2708d07f6
 389,Aug,Star near Venus at cockcrow,Lynn 1884,Lynn:1884b,PDF p. 2,checked,2026-12-25,cd06a54581
 389,Aug,Star near Venus at cockcrow,"Marcellinus Comes, Chronicle",excerpt: https://archive.org/details/chronicaminorasa11momm/page/n73,,used,2026-12-25,cd06a54581
+389,Aug,Star near Venus at cockcrow,Ramsey 2006 no. 49,Ramsey:2006a,pp. 178-183,checked,2026-12-30,b225a74541
 389,Jul 17,Black spot like a plum in the Sun,Jinshu 12,excerpt: https://archive.org/details/06079085.cn/page/n76,,checked,2026-12-25,6ae5c55e39
 389,Jul 17,Black spot like a plum in the Sun,Yau & Stephenson 1988 no. 30,Yau:1988a,p. 181,matched,2026-12-25,6ae5c55e39
 390,Aug 7,White bushy star at Beihe,Hasegawa 1980 no. 270,Hasegawa:1980a,p. 69,matched,2026-12-25,5ada140f5e
@@ -3221,10 +3249,12 @@ year,when,title,citation,key,where,level,checked,print
 975,Aug 3,Broom star at Liu for 83 days,Anglo-Saxon Chronicle 975,excerpt: https://archive.org/details/anglosaxonchroni01thor/page/n272,,used,2026-12-25,0afd3fb786
 975,Aug 3,Broom star at Liu for 83 days,Annales Sangallenses maiores (MGH SS 1),excerpt: https://archive.org/details/gri_33125006186502/page/n117,,used,2026-12-25,0afd3fb786
 975,Aug 3,Broom star at Liu for 83 days,Annals of Corvey 975,excerpt: https://archive.org/details/gri_33125006186577/page/n16,,used,2026-12-25,0afd3fb786
+975,Aug 3,Broom star at Liu for 83 days,Bekli et al. 2019,Bekli:2019b,p. 99,checked,2026-12-30,dc52e0d10b
 975,Aug 3,Broom star at Liu for 83 days,Hasegawa 1980 no. 534,Hasegawa:1980a,p. 75,matched,2026-12-25,0afd3fb786
 975,Aug 3,Broom star at Liu for 83 days,Ho 1962 no. 346,Ho:1962a,p. 181,checked,2026-12-25,0afd3fb786
 975,Aug 3,Broom star at Liu for 83 days,"Ibn al-Athir, al-Kamil",excerpt: https://archive.org/details/kamil-Tornberg/kamil-Tornberg-vol-08/page/n491,,used,2026-12-25,0afd3fb786
 975,Aug 3,Broom star at Liu for 83 days,"Ibn al-Jawzi, al-Muntazam",excerpt: https://shamela.ws/book/12406,,used,2026-12-25,0afd3fb786
+975,Aug 3,Broom star at Liu for 83 days,Jughrafiya wa-tarikh al-Andalus,Bekli:2019b,p. 99,checked,2026-12-30,dc52e0d10b
 975,Aug 3,Broom star at Liu for 83 days,"Leo the Deacon, History 10",excerpt: https://archive.org/details/leonisdiaconica00theogoog/page/n217,,used,2026-12-25,0afd3fb786
 975,Aug 3,Broom star at Liu for 83 days,"Leo the Deacon, History 10.6",excerpt: https://archive.org/details/leonisdiaconica00theogoog/page/n217,,used,2026-12-25,0afd3fb786
 975,Aug 3,Broom star at Liu for 83 days,Nihon kiryaku,excerpt: https://dl.ndl.go.jp/pid/991095/1/484,,used,2026-12-25,0afd3fb786
@@ -3332,8 +3362,10 @@ year,when,title,citation,key,where,level,checked,print
 997,,Fearful comet in the south,Hasegawa 1980 no. 546,Hasegawa:1980a,p. 76,matched,2026-12-25,5976501656
 998,,Two inflamed stones in Saxony,Dall'Olmo 1978,factcheck_2026-12-20c,,checked,2026-12-25,783cc15046
 998,Feb 23,Broom star north of Yingshi for 14 days,Annales Sangallenses maiores (MGH SS 1),excerpt: https://archive.org/details/gri_33125006186502/page/n118,,used,2026-12-25,b646f22b45
+998,Feb 23,Broom star north of Yingshi for 14 days,Bekli et al. 2019,Bekli:2019b,pp. 99-100,checked,2026-12-30,b276985f60
 998,Feb 23,Broom star north of Yingshi for 14 days,Hasegawa 1980 no. 547,Hasegawa:1980a,p. 76,matched,2026-12-25,b646f22b45
 998,Feb 23,Broom star north of Yingshi for 14 days,Ho 1962 no. 352,Ho:1962a,p. 181,checked,2026-12-25,b646f22b45
+998,Feb 23,Broom star north of Yingshi for 14 days,Jughrafiya wa-tarikh al-Andalus,Bekli:2019b,p. 99,checked,2026-12-30,b276985f60
 998,Feb 23,Broom star north of Yingshi for 14 days,Shodo kanmon 45,excerpt: https://dl.ndl.go.jp/pid/1879557/1/458,,used,2026-12-25,b646f22b45
 998,Feb 23,Broom star north of Yingshi for 14 days,Songshi 56,excerpt: https://archive.org/details/06060924.cn/page/n51,,used,2026-12-25,b646f22b45
 998,Nov 6,A great light fell during a lunar eclipse,Martínez Usó & Marco Castillo 2017,Martinez-Uso:2017a,PDF p. 16,used,2026-12-25,7d97442882
@@ -6476,6 +6508,7 @@ year,when,title,citation,key,where,level,checked,print
 1456,Jun 14,Flames with thunder lasting two Lord's Prayers,Martínez Usó & Marco Castillo 2017,Martinez-Uso:2017a,PDF p. 35,used,2026-12-25,5af2ff99ea
 1456,Jun 14,Flames with thunder lasting two Lord's Prayers,"Matteo Palmieri, Liber de temporibus",excerpt: https://archive.org/details/p1rerumitalicaru26card/page/n241,,used,2026-12-25,5af2ff99ea
 1456,May 27,Halley's comet,"Al-Trabulsy 1993, p. 64",Al-Trabulsy:1993a,PDF p. 72,checked,2026-12-25,f169f6a083
+1456,May 27,Halley's comet,Bekli et al. 2019,Bekli:2019b,pp. 100-101,checked,2026-12-30,2a7f8f41e2
 1456,May 27,Halley's comet,Hasegawa 1980 no. 829,Hasegawa:1980a,p. 83,matched,2026-12-25,f169f6a083
 1456,May 27,Halley's comet,Hevelius 1668,Hevelius:1668a,p. 836,checked,2026-12-27,522b215f3b
 1456,May 27,Halley's comet,Ho 1962 no. 517,Ho:1962a,p. 203,checked,2026-12-25,f169f6a083
@@ -6486,6 +6519,7 @@ year,when,title,citation,key,where,level,checked,print
 1456,May 27,Halley's comet,"Platina, The Lives of the Popes",excerpt: https://archive.org/details/livesofpopes02plat/page/n272,,used,2026-12-25,f169f6a083
 1456,May 27,Halley's comet,"Schreiner, Die byzantinischen Kleinchroniken 33.55",excerpt: https://archive.org/details/ducaemichaelisd01boulgoog/page/n538,,used,2026-12-25,f169f6a083
 1456,May 27,Halley's comet,Zokushi gusho 38,excerpt: https://dl.ndl.go.jp/pid/991109/1/178,,used,2026-12-25,f169f6a083
+1456,May 27,Halley's comet,"al-Zarkashi, Tarikh al-dawlatayn, p. 297",Bekli:2019b,p. 101,checked,2026-12-30,2a7f8f41e2
 1457,Apr 14,Bottle-sized meteor that lit the ground with a sound,"Sejo sillok 3/3/21, kga_10303021_001",wikisource,,checked,2026-12-25,1409f786e1
 1457,Dec 7,Meteor from Huagai with a rumble,Ahn 2005,Ahn:2005a,,checked,2026-12-25,34a6554db0
 1457,Jan 14,Broom star at Bi,Hasegawa 1980 no. 830,Hasegawa:1980a,p. 83,matched,2026-12-25,9cd6e69976
@@ -6678,6 +6712,7 @@ year,when,title,citation,key,where,level,checked,print
 1489,,Broom star,Gujin tushu jicheng 55,"excerpt: https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/40",,used,2026-12-25,9894efebff
 1489,,Broom star,Hasegawa 1980 no. 857,Hasegawa:1980a,p. 84,matched,2026-12-25,9894efebff
 1489,,"Comet painted as a worm, 10 House",Codex Telleriano-Remensis 39v,excerpt: https://archive.org/details/codextellerianor00unse/page/n135,,used,2026-12-25,854004d3cf
+1489,,"Comet painted as a worm, 10 House",Köhler 2002,Koehler:2002a,pp. 4-5,checked,2026-12-30,ecb9f54927
 1489,Oct 14,Meteor into the horizon and a snake-like white vapor at sunset,"Seongjong sillok 20/9/20, kia_12009020_001",excerpt: https://sillok.history.go.kr/id/kia_12009020_001,,checked,2026-12-25,83df81e135
 1489,Oct 14,Meteor into the horizon and a snake-like white vapor at sunset,"Seongjong sillok 20/9/20, kia_12009020_005",excerpt: https://sillok.history.go.kr/id/kia_12009020_005,,checked,2026-12-25,83df81e135
 1490,Apr 14,Pillars of fire standing upright,"Yau 1988, App. V no. 373",1988PhDT........52Y,p. 281,matched,2026-12-25,74745a86e5
@@ -6881,6 +6916,7 @@ year,when,title,citation,key,where,level,checked,print
 1516,Jan,Comet in Europe,"Pingré 1783, p. 483",excerpt: https://archive.org/details/comtographieou01ping/page/n502,p. 483,checked,2026-12-26,418385fef9
 1516,Nov-Dec,A star fell into the camp,"Dai Viet su ky toan thu, Ban ky 15",excerpt: https://archive.org/details/dai-viet-su-ky-toan-thu_202604/%C4%90%E1%BA%A1i%20Vi%E1%BB%87t%20s%E1%BB%AD%20k%C3%BD%20to%C3%A0n%20th%C6%B0%20vol%208/page/n47/mode/1up,,checked,2026-12-25,8b7b404d1e
 1516,Nov-Dec,A star fell into the camp,Ho 1964 no. ii.8,Peng-Yoke:1964a,PDF p. 9,used,2026-12-25,8b7b404d1e
+1517,,A comet fell in three parts by day,Köhler 2002,Koehler:2002a,p. 5,checked,2026-12-30,2a66c724e0
 1517,,A comet fell in three parts by day,"Sahagún, Historia general 12 (1829)",excerpt: https://archive.org/details/historiadelaconq00sahaiala/page/n17,,checked,2026-12-25,1ebf1559e9
 1517,,Comet in Leo,Hasegawa 1980 no. 877,Hasegawa:1980a,p. 84,matched,2026-12-25,b09b53cc64
 1517,,Comet in Leo,Hevelius 1668,Hevelius:1668a,p. 844,checked,2026-12-27,beb1bae06b
@@ -7086,6 +7122,7 @@ year,when,title,citation,key,where,level,checked,print
 1531,Jul,Halley's comet,Hevelius 1668,Hevelius:1668a,p. 846,checked,2026-12-27,abcaac7b43
 1531,Jul,Halley's comet,Ho 1962 no. 547,Ho:1962a,p. 209,checked,2026-12-25,2fad1aadd0
 1531,Jul,Halley's comet,Jeungbo munheon bigo 6,excerpt: https://archive.org/details/chungbomunhonpig048800/page/n53,,used,2026-12-25,2fad1aadd0
+1531,Jul,Halley's comet,Köhler 2002,Koehler:2002a,p. 2,checked,2026-12-30,4dbc878b7e
 1531,Jul,Halley's comet,McDonough 2026,McDonough:2026a,PDF p. 13,used,2026-12-25,2fad1aadd0
 1531,Jul,Halley's comet,Mingshi 27,excerpt: https://archive.org/details/nlc-892-cbm0194-367262/page/n61,,used,2026-12-25,2fad1aadd0
 1531,Jul,Halley's comet,"Pingré 1783, p. 489",factcheck_2026-12-20c,,used,2026-12-25,2fad1aadd0
@@ -7742,6 +7779,7 @@ year,when,title,citation,key,where,level,checked,print
 1569,Nov 9,Broom star in Tianshi,Hevelius 1668,Hevelius:1668a,p. 854,checked,2026-12-27,afc62d3b53
 1569,Nov 9,Broom star in Tianshi,Ho 1962 no. 564,Ho:1962a,p. 211,checked,2026-12-25,b2d7570222
 1569,Nov 9,Broom star in Tianshi,Koyo gunkan 8,excerpt: https://dl.ndl.go.jp/pid/899828/1/25,,used,2026-12-25,b2d7570222
+1569,Nov 9,Broom star in Tianshi,Köhler 2002,Koehler:2002a,p. 2,checked,2026-12-30,669ef688fe
 1569,Nov 9,Broom star in Tianshi,Mingshi 27,excerpt: https://archive.org/details/nlc-892-cbm0194-367262/page/n62,,used,2026-12-25,b2d7570222
 1569,about June,A star at midday over the king's procession in Paris,"Haton, Mémoires 2, pp. 912-913",excerpt: https://archive.org/details/mmoiresdeclaudeh02hato/page/n405,pp. 912-913,used,2026-12-26,ff3cc50a11
 1569,about June,A star at midday over the king's procession in Paris,"Yu Hui-chun, Miam ilgi, 18 June 1569",excerpt: https://dl.ndl.go.jp/pid/2240418/1/12,,used,2026-12-26,ff3cc50a11
@@ -7879,6 +7917,7 @@ year,when,title,citation,key,where,level,checked,print
 1580,Oct 1,Broom star in the southeast,Ho 1962 no. 570,Ho:1962a,p. 212,checked,2026-12-25,0f0a1f9461
 1580,Oct 1,Broom star in the southeast,Ho 1964 no. 35,Peng-Yoke:1964a,PDF p. 10,checked,2026-12-25,0f0a1f9461
 1580,Oct 1,Broom star in the southeast,Jeungbo munheon bigo 6,excerpt: https://archive.org/details/chungbomunhonpig048800/page/n54,,used,2026-12-25,0f0a1f9461
+1580,Oct 1,Broom star in the southeast,Köhler 2002,Koehler:2002a,p. 2,checked,2026-12-30,91fb16be0e
 1580,Oct 1,Broom star in the southeast,McDonough 2026,McDonough:2026a,PDF p. 15,checked,2026-12-25,0f0a1f9461
 1580,Oct 1,Broom star in the southeast,Mingshi 27,excerpt: https://archive.org/details/nlc-892-cbm0194-367262/page/n62,,used,2026-12-25,0f0a1f9461
 1580,Oct 1,Broom star in the southeast,Pskov First Chronicle 7088,excerpt: https://archive.org/details/Polnoesobranierusskihletopisejizdannoep41/page/n328,,used,2026-12-25,0f0a1f9461
@@ -9307,6 +9346,8 @@ year,when,title,citation,key,where,level,checked,print
 1739,May 14,"A light brighter than the Moon, and a thunderclap","Brosset, Histoire de la Géorgie 2 (1857), p. 54",excerpt: https://www.digitale-sammlungen.de/en/view/bsb10359542?page=64,,checked,2026-12-25,f977fb5bf2
 1740,Jan 13,A star went behind the Moon at Imphal,"Cheitharon Kumpapa (tr. Parratt 2005), p. 149",excerpt: https://archive.org/details/cheitharol-kumbaba,pp. 149-150,checked,2026-12-26,2822b18493
 1740,Jun,Venus crossed the sky,"Dai Viet su ky toan thu, Tuc bien 3",wikisource,,checked,2026-12-25,449f757c28
+1741,,A humming noise heard throughout the land,Howard 1976,Howard:1976a,p. 33,checked,2026-12-30,92dd4cc70b
+1741,,A humming noise heard throughout the land,John K. Bear count,Howard:1976a,p. 33,checked,2026-12-30,92dd4cc70b
 1741,Jun 8,The Ogi stones fell in Saga,Inseki-japan n.d.,web: https://inseki-japan.blogspot.com,,checked,2026-12-25,a7216ef57d
 1741,Oct 30,"A star like Venus below Fomalhaut, seen from Krommenie","Pingré 1784, pp. 46-47",excerpt: https://archive.org/details/comtographieou02ping/page/n59,p. 46,used,2026-12-26,9e01ea7ddb
 1741,Oct 30,"A star like Venus below Fomalhaut, seen from Krommenie","Struyck 1753, p. 66",Struyck:1753a,p. 66,used,2026-12-25,9e01ea7ddb
@@ -9331,10 +9372,12 @@ year,when,title,citation,key,where,level,checked,print
 1744,Feb,De Chéseaux's comet of 1744,Anales del Cuzco 1744,excerpt: https://archive.org/details/analesdelcuzco1600palm/page/n342,,used,2026-12-25,adc5bd28d4
 1744,Feb,De Chéseaux's comet of 1744,"Ananda Ranga Pillai, Private Diary 1, pp. 245, 251",excerpt: https://archive.org/details/privatediaryofan01ananuoft/page/n294,,used,2026-12-25,adc5bd28d4
 1744,Feb,De Chéseaux's comet of 1744,"Annals of Ravanica, 1744",excerpt: https://archive.org/details/stari-srpski-rodoslovi-i-letopisi/page/n433,,used,2026-12-25,adc5bd28d4
+1744,Feb,De Chéseaux's comet of 1744,Bekli et al. 2019,Bekli:2019b,pp. 102-104,checked,2026-12-30,8b098dc8b0
 1744,Feb,De Chéseaux's comet of 1744,"Betts, Philosophical Transactions 43",excerpt: https://archive.org/details/jstor-104435/page/n4,,used,2026-12-25,adc5bd28d4
 1744,Feb,De Chéseaux's comet of 1744,"Buko nenpyo, 1743",excerpt: https://dl.ndl.go.jp/pid/949631/1/57,,used,2026-12-25,adc5bd28d4
 1744,Feb,De Chéseaux's comet of 1744,"Choe Heung-won, Baekburam jip 11",excerpt: https://db.itkc.or.kr/dir/node?dataId=ITKC_MO_0523A_0110_010_0040,,used,2026-12-25,adc5bd28d4
 1744,Feb,De Chéseaux's comet of 1744,Hasegawa 1980 no. 1024,Hasegawa:1980a,p. 88,used,2026-12-25,adc5bd28d4
+1744,Feb,De Chéseaux's comet of 1744,"Ibn Hamadush, Lisan al-maqal, p. 107",Bekli:2019b,p. 102,checked,2026-12-30,8b098dc8b0
 1744,Feb,De Chéseaux's comet of 1744,Jeungbo munheon bigo 6,excerpt: https://archive.org/details/chungbomunhonpig048800/page/n58,,used,2026-12-25,adc5bd28d4
 1744,Feb,De Chéseaux's comet of 1744,Kyuyo 13,excerpt: https://zh.wikisource.org/wiki/%E7%90%83%E9%99%BD%E8%A8%98%E4%BA%8B/%E5%8D%B7%E4%B9%8B%E5%8D%81%E4%B8%89,,used,2026-12-25,adc5bd28d4
 1744,Feb,De Chéseaux's comet of 1744,Meyer & Kronk 2025,Meyer:2025a,PDF p. 12,used,2026-12-25,adc5bd28d4
@@ -9420,6 +9463,7 @@ year,when,title,citation,key,where,level,checked,print
 1769,May-Jun,Venus rivaled the sun by day,"Dai Viet su ky toan thu, Tuc bien 5",wikisource,,checked,2026-12-25,64fdecaae5
 1769,Sep,Great comet of 1769 (Messier),"Ahom Buranji (Barua 1930), p. 293",excerpt: https://archive.org/details/dli.csl.4028/page/n300,,used,2026-12-25,3211243434
 1769,Sep,Great comet of 1769 (Messier),"Banks 1896, ch. 8",excerpt: https://archive.org/details/cu31924023252194/page/n243,,used,2026-12-25,3211243434
+1769,Sep,Great comet of 1769 (Messier),Bekli et al. 2019,Bekli:2019b,pp. 104-105,checked,2026-12-30,7ee0d8b447
 1769,Sep,Great comet of 1769 (Messier),"Bruce 1790, vol. 3, pp. 24-25",excerpt: https://archive.org/details/b33519031_0003/page/n44,,used,2026-12-25,3211243434
 1769,Sep,Great comet of 1769 (Messier),"Buko nenpyo, 1769",excerpt: https://dl.ndl.go.jp/pid/949631/1/71,,used,2026-12-25,3211243434
 1769,Sep,Great comet of 1769 (Messier),"Dai Viet su ky toan thu, Tuc bien 5",excerpt: https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E7%BA%8C%E7%B7%A8%E5%8D%B7%E4%B9%8B%E4%BA%94,,used,2026-12-25,3211243434
@@ -9432,19 +9476,24 @@ year,when,title,citation,key,where,level,checked,print
 1769,Sep,Great comet of 1769 (Messier),"Stiles, Literary Diary 1",excerpt: https://archive.org/details/literarydiaryofe01stil/page/n32,,used,2026-12-25,3211243434
 1769,Sep,Great comet of 1769 (Messier),"Tokugawa jikki, 1769",excerpt: https://dl.ndl.go.jp/pid/772971/1/156,,used,2026-12-25,3211243434
 1769,Sep,Great comet of 1769 (Messier),Zokushi gusho,excerpt: https://dl.ndl.go.jp/pid/991110/1/367,,used,2026-12-25,3211243434
+1769,Sep,Great comet of 1769 (Messier),"as-Salati, Ma'alim al-istibsar",Bekli:2019b,pp. 104-105,checked,2026-12-30,7ee0d8b447
 1770,,A red glow all night over Béjaïa,"Bekli & Chadou 2020, Table 1 no. 4",Bekli:2020a,PDF p. 4,checked,2026-12-25,647ae09e49
+1770,,A red glow all night over Béjaïa,Bekli et al. 2019,Bekli:2019b,p. 104,checked,2026-12-30,260f350e26
 1770,Apr 30,Sunspots through a telescope at Seoul,Seungjeongwon ilgi SJW-F46040050-02900,excerpt: https://kyudb.snu.ac.kr/pf01/rendererImg.do?item_cd=SJW&book_cd=GK12788_00&vol_no=1303&page_no=035a,"book 1303, folio 035a",used,2026-12-26,34291623ec
 1770,Jan 18,Great red aurora over Spain,"Angot 1897, p. 199",excerpt: https://archive.org/details/auroraborealis00angogoog,p. 199,used,2026-12-26,295c7e68dd
 1770,Jan 18,Great red aurora over Spain,Rico Sinobas 1855,excerpt: https://www.divulgameteo.es/fotos/meteoroteca/Auroras-Sinobas.pdf,p. 78,used,2026-12-26,295c7e68dd
 1770,Jan 18,Great red aurora over Spain,"Vázquez & Vaquero 2010, Table 1",Vazquez:2010a,PDF p. 14,checked,2026-12-25,295c7e68dd
 1770,Jul 5,Jupiter goes into the Moon,"Ota Nanpo, Ichiwa ichigen",excerpt: https://dl.ndl.go.jp/pid/993339/1/178,p. 349,checked,2026-12-26,1e3975a489
+1770,Jun,Comet Lexell,Bekli et al. 2019,Bekli:2019b,p. 105,checked,2026-12-30,131ee1f204
 1770,Jun,Comet Lexell,Hasegawa 1980 no. 1046,Hasegawa:1980a,p. 88,used,2026-12-25,c8d35483bd
 1770,Jun,Comet Lexell,Jeungbo munheon bigo 6,excerpt: https://archive.org/details/chungbomunhonpig048800/page/n43,,used,2026-12-25,c8d35483bd
 1770,Jun,Comet Lexell,Qingshi gao,excerpt: https://archive.org/details/02078278.cn/page/n4,,used,2026-12-25,c8d35483bd
 1770,Jun,Comet Lexell,"Rittenhouse, Transactions of the American Philosophical Society 1",excerpt: https://archive.org/details/jstor-1005015/page/n1,,used,2026-12-25,c8d35483bd
 1770,Jun,Comet Lexell,"Stiles, Literary Diary 1",excerpt: https://archive.org/details/literarydiaryofe01stil/page/n68,,used,2026-12-25,c8d35483bd
 1770,Jun,Comet Lexell,"Tokugawa jikki, 1770",excerpt: https://dl.ndl.go.jp/pid/772971/1/169,,used,2026-12-25,c8d35483bd
+1770,Jun,Comet Lexell,Ye et al. 2018,2018AJ....155..163Y,PDF pp. 1-4,checked,2026-12-31,f2da8e7dce
 1770,Jun,Comet Lexell,Zokushi gusho,excerpt: https://dl.ndl.go.jp/pid/991110/1/371,,used,2026-12-25,c8d35483bd
+1770,Jun,Comet Lexell,"as-Salati, Ma'alim al-istibsar",Bekli:2019b,p. 105,checked,2026-12-30,131ee1f204
 1770,Mar 19,Comet 1770 a,Hasegawa 1980 no. 1045,Hasegawa:1980a,p. 88,used,2026-12-25,560ee7f156
 1770,Mar-Apr,Iron-colored stone dug up at Le'an,Qingshi gao 40,wikisource,,checked,2026-12-25,3588211492
 1770,Sep 17,Red light in the north with white streaks,Hayakawa et al. 2017,Hayakawa:2017b,PDF p. 3,checked,2026-12-25,dc7e4e0488

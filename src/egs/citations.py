@@ -33,7 +33,7 @@ CATALOGS = re.compile(r"""(?:
     Hayakawa\ et\ al\.\ (?:2015|2016|2017) | Hellmann\ 1921 | Ho\ (?:1962|1964) | Imoto\ &\ Hasegawa\ 1958 | Inseki-japan | Jenniskens\ 1995 |
     Kataoka\ et\ al\.\ 2017 | Kirkwood\ 1867 | Kronk\ 1999 | Link\ (?:1962|1964) | Lowe\ 1870 | Lundmark\ 1921 |
     Martínez\ Usó\ &\ Marco\ Castillo\ 2017 | Meteoritical\ Bulletin\ Database | Newton\ 1972 | Nihon\ saiishi\ 1893 | Nihon\ temmon\ shiryo | Okazaki\ 2023 |
-    Phipson\ 1867 | Rada\ &\ Stephenson\ 1992 | Ramsey\ 2007 | Rico\ Sinobas\ 1855 | Rius\ 1998 | Roupas\ 2010 | Schove\ (?:1955|1984) |
+    Phipson\ 1867 | Rada\ &\ Stephenson\ 1992 | Ramsey\ (?:2006|2007) | Rico\ Sinobas\ 1855 | Rius\ 1998 | Roupas\ 2010 | Schove\ (?:1955|1984) |
     Seydl\ (?:1954|1955) | Shiryo\ soh?ran | Sicoli\ et\ al\.\ 2023 | Silverman\ 1998 | Simpson\ 2020 | Stephenson\ &\ Green\ 2009 | Stephenson\ (?:2013|2014) |
     Stothers\ 1979 | Tamazawa\ et\ al\.\ 2017 | Vaquero\ et\ al\.\ 2010 | Vyssotsky\ 1949 | Yau\ 1988 | Yau\ &\ Stephenson\ 1988 |
     Yau\ et\ al\.\ 1994

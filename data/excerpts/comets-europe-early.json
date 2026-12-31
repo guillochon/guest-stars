@@ -42,6 +42,46 @@
   "at": "Greece"
  },
  {
+  "year": -480,
+  "when": "",
+  "title": "Horn-shaped comet at Salamis",
+  "rank": 2,
+  "image": "cee--480-lydus",
+  "w": 1000,
+  "h": 152,
+  "box": [
+   [
+    0.586,
+    0.01,
+    0.395,
+    0.342
+   ],
+   [
+    0.011,
+    0.346,
+    0.971,
+    0.318
+   ],
+   [
+    0.008,
+    0.667,
+    0.626,
+    0.321
+   ]
+  ],
+  "url": "https://archive.org/details/iannoulaurentio00valegoog/page/n296",
+  "who": "John Lydus",
+  "work": "On the Months, book 4, on the kinds of comets",
+  "short": "John Lydus, about 550",
+  "lang": "grc",
+  "gap": 1030,
+  "how": "Lydus, an official in Constantinople, wrote about 1,030 years later and copied from older books.",
+  "text": "==ὁ δὲ Κεράστης δίκην Σελήνης κερατοειδής, ὅς, ἡνίκα Ξέρξης κατὰ τῆς Ἀττικῆς ἦλθεν, λέγεται φανῆναι.==",
+  "en": "==The Horned One is horn-shaped like the Moon. It is said to have appeared when Xerxes marched against Attica.==",
+  "print": "Printed in Leipzig and Darmstadt in 1827.",
+  "at": "Greece"
+ },
+ {
   "year": -426,
   "when": "Gamelion",
   "title": "Comet in the north at the winter solstice",
@@ -75,6 +115,35 @@
   "print": "Printed in Leipzig in 1871 (Tauchnitz edition).",
   "by": "E. W. Webster, Meteorologica (Oxford, 1923)",
   "by_url": "https://archive.org/details/meteorologica00aris/page/n30",
+  "at": "Greece"
+ },
+ {
+  "year": -426,
+  "when": "Gamelion",
+  "title": "Comet in the north at the winter solstice",
+  "rank": 2,
+  "image": "cee--426-hippocrates",
+  "w": 1000,
+  "h": 93,
+  "box": [
+   [
+    0.68,
+    0.009,
+    0.159,
+    0.483
+   ]
+  ],
+  "url": "https://archive.org/details/oeuvrescomplte05hippuoft/page/n167",
+  "who": "An unknown physician",
+  "work": "Epidemics, book 4, section 21, in the works of Hippocrates",
+  "short": "Hippocratic Epidemics, about 400 BCE",
+  "lang": "grc",
+  "gap": 26,
+  "how": "A physician's notes on patients and seasons. The writer may have seen the star.",
+  "text": "Ἡλίου χειμερινέων τροπέων, ἄστρον ==οὐ σμικρόν==· πέμπτῃ δ᾽ ὕστερον καὶ ἕκτῃ σεισμός.",
+  "en": "At the winter solstice, a star of ==no small size==. On the fifth day after it, and on the sixth, an earthquake.",
+  "print": "Printed in Paris in 1846, in the edition of Émile Littré.",
+  "note": "The physician does not call the star a comet and does not name the year.",
   "at": "Greece"
  },
  {
@@ -130,6 +199,72 @@
   "note": "This old edition spells the name of the archon Aristaios; the translator reads Asteius.",
   "by": "E. W. Webster, Meteorologica (Oxford, 1923)",
   "by_url": "https://archive.org/details/meteorologica00aris/page/n31",
+  "at": "Greece"
+ },
+ {
+  "year": -372,
+  "when": "winter",
+  "title": "Great comet at the fall of Helice",
+  "rank": 2,
+  "image": "cee--372-seneca",
+  "w": 1000,
+  "h": 283,
+  "box": [
+   [
+    0.741,
+    0.588,
+    0.245,
+    0.139
+   ],
+   [
+    0.007,
+    0.858,
+    0.222,
+    0.138
+   ]
+  ],
+  "url": "https://archive.org/details/lannaeisenecaeo04senegoog/page/n303",
+  "who": "Seneca, on the historian Ephorus",
+  "work": "Natural Questions, book 7, chapter 16",
+  "short": "Seneca, about 63",
+  "lang": "la",
+  "gap": 435,
+  "how": "Seneca wrote about 435 years later. Ephorus, whom he reports and does not believe, lived at the time of the comet.",
+  "text": "Ephorus vero non est religiosissimae fidei: saepe decipitur, saepe decipit, sicut hunc cometen, qui omnium mortalium oculis custoditus est, quia ingentis rei traxit eventum, cum Helicen et Burin ortu suo merserit, ait ilico ==discessisse in duas stellas==, quod praeter illum nemo tradidit.",
+  "en": "Ephorus is not a person of any scrupulous honour; he is often duped, often he tries to dupe. For example, he asserts that the great comet which, by its rising, sank Helice and Buris, which was carefully watched by the eyes of the whole world since it drew issues of great moment in its train, ==split up into two stars==; but nobody besides him has recorded it.",
+  "by": "John Clarke, Physical Science in the Time of Nero (London, 1910)",
+  "by_url": "https://archive.org/details/physicalsciencei00seneiala/page/n348",
+  "print": "Printed in Leipzig in 1907, in the edition of Alfred Gercke. The passage runs over two pages.",
+  "note": "Helice and Buris are two Greek cities that an earthquake and the sea destroyed.",
+  "at": "Greece"
+ },
+ {
+  "year": -372,
+  "when": "winter",
+  "title": "Great comet at the fall of Helice",
+  "rank": 3,
+  "image": "cee--372-diodorus",
+  "w": 1000,
+  "h": 153,
+  "box": [
+   [
+    0.01,
+    0.341,
+    0.879,
+    0.284
+   ]
+  ],
+  "url": "https://archive.org/details/diodoribibliothe03diod/page/n484",
+  "who": "Diodorus of Sicily",
+  "work": "Library of History, book 15, chapter 50",
+  "short": "Diodorus, about 40 BCE",
+  "lang": "grc",
+  "gap": 330,
+  "how": "Written about 330 years later from older Greek histories.",
+  "text": "ὤφθη μὲν γὰρ κατὰ τὸν οὐρανὸν ==ἐπὶ πολλὰς νύκτας λαμπὰς μεγάλη καομένη==, ἀπὸ τοῦ σχήματος ὀνομασθεῖσα πυρίνη δοκίς·",
+  "en": "For ==a great burning torch was seen== in the sky ==for many nights==; from its shape it was named the “fiery beam”.",
+  "print": "Printed in Leipzig (Teubner).",
+  "note": "Diodorus takes it for a sign that Sparta was to lose its power.",
   "at": "Greece"
  },
  {
@@ -841,6 +976,41 @@
   "cite": "Pliny, Natural History 2.23"
  },
  {
+  "year": -44,
+  "when": "summer",
+  "title": "Caesar's comet",
+  "rank": 4,
+  "image": "cee--44-servius",
+  "w": 1000,
+  "h": 81,
+  "box": [
+   [
+    0.254,
+    0.052,
+    0.734,
+    0.396
+   ],
+   [
+    0.01,
+    0.56,
+    0.564,
+    0.382
+   ]
+  ],
+  "url": "https://archive.org/details/serviigrammatic01thilgoog/page/n139",
+  "who": "Baebius Macer, quoted in the commentary of Servius",
+  "work": "Commentary on Virgil's Eclogues, on poem 9",
+  "short": "Baebius Macer, in Servius",
+  "lang": "la",
+  "gap": 440,
+  "how": "A commentary on Virgil from about 400 or later. It quotes Baebius Macer, an earlier Roman writer whose own book is lost.",
+  "text": "Baebius Macer ==circa horam octavam stellam amplissimam, quasi lemniscis, radiis coronatam, ortam dicit.==",
+  "en": "Baebius Macer says that ==at about the eighth hour a very large star rose, crowned with rays as if with ribbons.==",
+  "print": "Printed in Leipzig in 1887, in the edition of Georg Thilo.",
+  "note": "The eighth hour is early in the afternoon. The other Roman writers give the eleventh hour, about an hour before sunset.",
+  "at": "Rome"
+ },
+ {
   "year": -32,
   "when": "Feb-Mar",
   "title": "Torch rose over the sea for many days",
@@ -1123,6 +1293,45 @@
   "note": "Dio names it first among the signs that seemed to point to the death of Claudius.",
   "by": "Earnest Cary, Dio's Roman History (Loeb Classical Library)",
   "by_url": "https://archive.org/details/diosromanhistory08cassuoft_201706/page/n42",
+  "at": "Rome"
+ },
+ {
+  "year": 54,
+  "when": "",
+  "title": "Comet before Claudius died",
+  "rank": 4,
+  "image": "cee-54-calpurnius",
+  "w": 1000,
+  "h": 145,
+  "box": [
+   [
+    0.25,
+    0.048,
+    0.54,
+    0.284
+   ],
+   [
+    0.027,
+    0.394,
+    0.826,
+    0.28
+   ],
+   [
+    0.028,
+    0.727,
+    0.169,
+    0.273
+   ]
+  ],
+  "url": "https://archive.org/details/ecloguesofcalpu00calp/page/n70",
+  "who": "Calpurnius Siculus",
+  "work": "Eclogue 1, lines 77 to 79",
+  "short": "Calpurnius Siculus, a poet",
+  "lang": "la",
+  "how": "A poem on the start of a new emperor's reign. Many scholars take him to be Nero, who followed Claudius.",
+  "text": "Cernitis, ut ==puro nox iam vicesima coelo Fulgeat, et placida radiantem luce cometem Proferat==?",
+  "en": "Do you see how ==the twentieth night already gleams in a clear sky and brings out a comet that shines with a gentle light==?",
+  "print": "Printed in London in 1887.",
   "at": "Rome"
  },
  {
@@ -1659,6 +1868,54 @@
   "at": "Rome"
  },
  {
+  "year": 336,
+  "when": "Feb 16",
+  "title": "Broom star within Kui at dusk",
+  "rank": 2,
+  "image": "cee-336-theophanes",
+  "w": 1000,
+  "h": 137,
+  "box": [
+   [
+    0.77,
+    0.015,
+    0.209,
+    0.266
+   ],
+   [
+    0.043,
+    0.44,
+    0.938,
+    0.235
+   ],
+   [
+    0.042,
+    0.719,
+    0.512,
+    0.236
+   ]
+  ],
+  "url": "https://archive.org/details/bub_gb_QlPPAAAAMAAJ/page/n39",
+  "who": "Theophanes the Confessor",
+  "work": "Chronicle, under the year of the world 5826",
+  "short": "Theophanes, about 815",
+  "lang": "grc",
+  "gap": 480,
+  "how": "A monk near Constantinople, who wrote about 480 years later from older chronicles.",
+  "text": "καὶ ==ἐφάνη ἀστὴρ ἐν Ἀντιοχείᾳ ἐν ἡμέρᾳ ἐν τῷ οὐρανῷ κατὰ τὸ ἀνατολικὸν μέρος καπνίζων σφόδρα ὡς ἀπὸ καμίνου==, ἀπὸ ὥρας τρίτης ἕως ὥρας πέμπτης.",
+  "en": "And ==at Antioch a star appeared by day in the eastern part of the sky, smoking strongly as if from a furnace==, from the third hour until the fifth.",
+  "print": "Printed in Leipzig in 1883, in the edition of Carl de Boor. The passage runs over two pages.",
+  "note": "It may have been this comet, or a fireball that left a trail of smoke.",
+  "at": {
+   "place": "Antioch",
+   "lat": 36.2,
+   "lon": 36.16,
+   "certainty": "named",
+   "date": "",
+   "culture": "Rome"
+  }
+ },
+ {
   "year": 363,
   "when": "Aug-Sep",
   "title": "Bushy star at Jiao and Kang",
@@ -1734,7 +1991,7 @@
   "year": 389,
   "when": "Aug",
   "title": "Star near Venus at cockcrow",
-  "rank": 1,
+  "rank": 2,
   "image": "cee-389-marcellinus",
   "w": 1000,
   "h": 71,
@@ -13713,7 +13970,7 @@
   "year": 389,
   "when": "Aug",
   "title": "Star near Venus at cockcrow",
-  "rank": 2,
+  "rank": 3,
   "image": "389-nicephorus",
   "w": 1000,
   "h": 294,
@@ -13729,6 +13986,68 @@
   "en": "Little by little a huge host of other stars gathered to it. Had you seen that sight, you would have likened it to a ==swarm of bees== that fly in a ring around their leader. And the light that flashed from them all, as if from their mutual and violent clash, mingled and passed into a single flame, and, shining with a certain terror, gave exactly the look of a great and dreadful two-edged sword.",
   "gap": 930,
   "at": "Rome"
+ },
+ {
+  "year": 389,
+  "when": "Aug",
+  "title": "Star near Venus at cockcrow",
+  "rank": 1,
+  "image": "cee-389-philostorgius",
+  "w": 1000,
+  "h": 440,
+  "box": [
+   [
+    0.185,
+    0.495,
+    0.803,
+    0.081
+   ],
+   [
+    0.005,
+    0.581,
+    0.985,
+    0.079
+   ],
+   [
+    0.006,
+    0.665,
+    0.257,
+    0.079
+   ],
+   [
+    0.196,
+    0.831,
+    0.795,
+    0.081
+   ],
+   [
+    0.008,
+    0.916,
+    0.588,
+    0.079
+   ]
+  ],
+  "url": "https://archive.org/details/diegriechischenc0000vari/page/n304",
+  "who": "Philostorgius",
+  "work": "Church History, book 10, chapter 9, in the summary by Photius",
+  "short": "Philostorgius, about 430",
+  "lang": "grc",
+  "gap": 40,
+  "how": "Philostorgius lived at the time and wrote about 40 years later. His history is lost, and Photius copied out these parts of it in the 9th century.",
+  "text": "ἀστὴρ κατὰ τὸν οὐρανὸν ὤφθη παράδοξος καὶ ἀήθης· μεγάλων δ᾽ ἄρα κακῶν ἄγγελος τῇ οἰκουμένῃ γενήσεσθαι ἔμελλεν. ἐξέλαμψεν δὲ πρῶτον κατὰ μέσας νύκτας πλησίον τοῦ Ἑωσφόρου κατ᾽ αὐτὸν δὴ τὸν καλούμενον ζῳδιακὸν κύκλον, μέγας δὲ καὶ ἐκφεγγὴς ταῖς μαρμαρυγαῖς οὐ πολλῷ τοῦ Ἑωσφόρου λειπόμενος. Ἔπειτα ==συνδρομὴ πανταχόθεν ἀστέρων ἐπ᾽ αὐτὸν ἀθροιζομένων ἐγίνετο (εἰκάσαις ἂν σμήνῃ μελιττῶν περὶ τὸν ἡγούμενον σφαιρουμένων τὸ θέαμα)==. κἀντεῦθεν, οἱονεὶ τῆς πρὸς ἀλλήλους συνθλίψεως βιασαμένης, τὸ τῶν ἁπάντων φῶς εἰς μίαν τινὰ συγκραθὲν ἀνέλαμπεν φλόγα· καὶ ==μαχαίρας ἄντικρυς ἀμφήκους μεγάλης καὶ φοβερᾶς ἀπετέλεσεν εἶδος πληκτικῶς ἐξαυγαζομένης==",
+  "en": "a new and strange star was seen in the sky, which announced the coming of very great calamities upon the world. It appeared first at midnight, near the east, in the very circle which is called the Zodiac. It was large and bright, and in brilliance it was not much inferior to the morning star. After this, ==a concourse of stars gathered around it on every side, like a swarm of bees gathering in a cluster round their queen==. Then, as if impelled by some mutual collision, the light of all the stars mingled together, and shone forth in a single flame, ==assuming the shape of a double-edged sword, huge and terrible==.",
+  "by": "Edward Walford, The Ecclesiastical History of Sozomen and of Philostorgius (London, 1855)",
+  "by_url": "https://archive.org/details/theecclesiastica00sozouoft/page/n524",
+  "print": "Printed in Leipzig in 1913, in the edition of Joseph Bidez.",
+  "note": "The Greek says “near the morning star” (Venus) where the translator writes “near the east”. On the next page, Philostorgius says that the star was seen for 40 days.",
+  "at": {
+   "place": "Constantinople",
+   "lat": 41.01,
+   "lon": 28.97,
+   "certainty": "inferred",
+   "date": "",
+   "culture": "Rome"
+  }
  },
  {
   "year": 418,

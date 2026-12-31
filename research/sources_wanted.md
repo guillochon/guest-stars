@@ -70,8 +70,7 @@ If a site shows a login that you do not have, skip the item. A finished item com
 ## No open copy found
 
 - **Gouye 1688**, the first volume of the same observations, from Siam, with the notes of Antoine Thomas of 1681-82 on southern stars (cited by Frew 2004). Gallica refused our script.
-- Originals of meteor entries that still lack an excerpt: **Hayabiki nenreki taisei** (885);
-  **Howard 1976** on the John K. Bear winter count (1741; Google Books finds the year on p. 33 but shows no text).
+- Original of a meteor entry that still lacks an excerpt: **Hayabiki nenreki taisei** (885).
 
 - **Holwarda 1640**, *Panselenos ekleiptike diaugazousa* (Franeker): the discovery of Mira's changes, from the lunar eclipse of December 1638. We quote
   the passage from p. 197 as Hevelius printed it in 1662.
@@ -82,14 +81,6 @@ If a site shows a login that you do not have, skip the item. A finished item com
 
 ## Paywalled articles (institutional login)
 
-- **Bekli, Chadou & Aïssani 2019**, "Théorie des comètes et observations inédites en Occident musulman", Arabic Sciences and
-  Philosophy: unpublished comet observations from the Maghreb. https://doi.org/10.1017/s0957423918000103
-- **Köhler 2002**, "Meteors and comets in ancient Mexico", Geological Society of America Special Paper 356: Aztec records.
-  https://doi.org/10.1130/0-8137-2356-6.1
-- **Ramsey 2006**, "A descriptive catalogue of Greco-Roman comets from 500 B.C. to A.D. 400", Syllecta Classica 17:
-  the full catalog behind the 2007 summary. We need only the summary table (pp. 29-46) and appendix 1, objects judged not
-  to be comets (pp. 191-214), which may hold the 193 and 208 items.
-  https://doi.org/10.1353/syl.2006.0006 (appendix 1; the table is another file of the same issue)
 - **Yershova 2001**, "Comets and meteors in the beliefs of ancient mayas", Astronomical and Astrophysical Transactions 20, 1017.
   https://doi.org/10.1080/10556790108221607
 

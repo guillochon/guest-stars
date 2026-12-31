@@ -1,5 +1,4 @@
 kind,key,author,year,title,where,need,url
-article,Ramsey 2006,Ramsey,2006,A descriptive catalogue of Greco-Roman comets from 500 B.C. to A.D. 400,Syllecta Classica 17,"the full catalog, with its appendix of non-comets",https://doi.org/10.1353/syl.2006.0005
 article,Okazaki & Yokoo 1983,Okazaki & Yokoo,1983,"[on the sky records of the Việt sử lược, 1040–1225]","Journal of Oriental Studies 21, 40-44, Hong Kong",the Vietnamese records,
 article,Okazaki & Tanokura 2011,Okazaki & Tanokura,2011,[on Vietnamese sky records],"Mapping the Oriental Sky (NAOJ), 77-81",occultations and planets,
 article,Giorgobiani & Ramishvili 2002,Giorgobiani & Ramishvili,2002,Comets in ancient Georgian sources,"Nasiraddin Tusi and Modern Astronomy (Shamakhy), 57-65",the comets,
@@ -19,12 +18,10 @@ book,Mousavi 2000,Mousavi,2000,Science and superstition under Akbar and Jahangir
 book,Xuan & Xia 1988,Xuan & Xia,1988,[the Chinese meteorite-fall list],Chinese,the list of falls,
 book,Tumanyan 1968,Tumanyan,1968,History of Armenian astronomy,,comets and meteors,
 book,Vsekhsvyatskij & Tumanyan 1971,Vsekhsvyatskij & Tumanyan,1971,[on comets in Armenian sources],,the comet records,
-article,Köhler 2002,Köhler,2002,Meteors and comets in ancient Mexico,Geological Society of America Special Paper 356,the Aztec records,https://doi.org/10.1130/0-8137-2356-6.1
 article,Yershova 2001,Yershova,2001,Comets and meteors in the beliefs of ancient mayas,"Astronomical and Astrophysical Transactions 20, 1017",any dated records,https://doi.org/10.1080/10556790108221607
 book,Esquivel y Navia 1980,Esquivel y Navia,1980,Noticias cronológicas de la gran ciudad del Cuzco,Lima,"sky signs, 1600–1749",
 book,Robles,Robles,1665–1703,Diario de sucesos notables,Mexico City,comets and other sky signs,
 book,Mangrai 1981,Sao Saimong Mangrai,1981,The Padaeng Chronicle and the Jengtung State Chronicle Translated,University of Michigan,"a strange star of 1574, perhaps Tycho's supernova",https://doi.org/10.3998/mpub.19301
-article,Bekli,Bekli et al.,2019,Théorie des comètes et observations inédites en Occident musulman,Arabic Sciences and Philosophy,unpublished comet observations from the Maghreb,https://doi.org/10.1017/s0957423918000103
 book,Warner & Warner 1984,Warner & Warner,1984,Maclear & Herschel: Letters & Diaries at the Cape of Good Hope,Cape Town,the letter of 28 January 1838 on Eta Carinae,
 article,Shiba 2024,Shiba,2024,Geminid meteors in ancient Chinese records,"WGN 52, 42-45",the records from the 11th to the 15th century,https://ui.adsabs.harvard.edu/abs/2024JIMO...52...42S
 article,Winkler 2013,Winkler,2013,A Royal Star: On the 'Miracle of the Star' in Thutmoses III's Gebel Barkal Stela,Revue d'Égyptologie 64,what the star of the stela may have been,https://doi.org/10.2143/RE.64.0.3011336
@@ -33,6 +30,5 @@ book,Kronk 1999,Kronk,1999,"Cometography, vol. 1",Cambridge,the comets from 157 
 book,Kanda 1935,Kanda,1935,Nihon tenmon shiryō,Japanese,the Japanese records before 1600,https://dl.ndl.go.jp/pid/1063788
 book,Schove 1984,Schove,1984,Chronology of Eclipses and Comets AD 1–1000,,the tables of comets,https://archive.org/details/chronologyofecli0000scho
 book,Zinner 1926,Zinner,1926,[a list of new stars],German,the entry for Richer's star of 1673,
-article,Howard 1976,Howard,1976,[on the John K. Bear winter count],"Plains Anthropologist 21, memoir 11",the winter of 1741,https://doi.org/10.1080/2052546.1976.11908759
 article,Eco del Comercio,,,Eco del Comercio,a newspaper of Santa Cruz de Tenerife,the report of a glow over Adeje on 26 May 1854,https://jable.ulpgc.es
 book,Hayabiki nenreki taisei,,,Hayabiki nenreki taisei,Japanese,the stars that fell like rain in 885,

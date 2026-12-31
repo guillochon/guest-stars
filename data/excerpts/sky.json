@@ -3034,6 +3034,69 @@
   "url": "https://archive.org/details/patrologiae_cursus_completus_gr_vol_033/page/n593"
  },
  {
+  "year": 351,
+  "when": "May 7",
+  "title": "Cross of light over Jerusalem",
+  "rank": 2,
+  "image": "sky-351-philostorgius",
+  "w": 1000,
+  "h": 114,
+  "box": [
+   [
+    0.505,
+    0.33,
+    0.485,
+    0.33
+   ],
+   [
+    0.003,
+    0.698,
+    0.499,
+    0.302
+   ]
+  ],
+  "url": "https://archive.org/details/diegriechischenc0000vari/page/n227",
+  "who": "Philostorgius",
+  "work": "Church History, book 3, chapter 26, in the summary by Photius",
+  "short": "Philostorgius, about 430",
+  "lang": "grc",
+  "gap": 80,
+  "how": "Philostorgius wrote about 80 years later. His history is lost, and Photius copied out these parts of it in the 9th century.",
+  "text": "…γραφος τύπος ἐκεῖνος ἀπὸ τοῦ λεγομένου Κρανίου μέχρι καὶ τοῦ τῶν Ἐλαιῶν ὄρους διήκων ὡρᾶτο, ==ἴριδος μεγάλης στεφάνου τρόπον πανταχόθεν αὐτὸν περιελιττούσης==.",
+  "en": "This sign, which was portrayed by no human hand, was seen to stretch from the Mount of Calvary even to the Mount of Olives, and ==was accompanied by a large iris, like a crown, which surrounded it on all sides==.",
+  "by": "Edward Walford, The Ecclesiastical History of Sozomen and of Philostorgius (London, 1855)",
+  "by_url": "https://archive.org/details/theecclesiastica00sozouoft/page/n481",
+  "print": "Printed in Leipzig in 1913, in the edition of Joseph Bidez.",
+  "note": "An iris is a rainbow."
+ },
+ {
+  "year": 351,
+  "when": "May 7",
+  "title": "Cross of light over Jerusalem",
+  "rank": 3,
+  "image": "sky-351-paschale",
+  "w": 1000,
+  "h": 256,
+  "box": [
+   [
+    0.41,
+    0.839,
+    0.493,
+    0.161
+   ]
+  ],
+  "url": "https://archive.org/details/chroniconpascha00dindgoog/page/n557",
+  "who": "An unknown chronicler at Constantinople",
+  "work": "Chronicon Paschale, under 351",
+  "short": "Chronicon Paschale, about 630",
+  "lang": "grc",
+  "gap": 280,
+  "how": "A chronicle put together about 280 years later from older books.",
+  "text": "Τὸ σημεῖον τοῦ σταυροῦ τοῦ Χριστοῦ ὤφθη ἐν Ἱεροσολύμοις κατὰ τοῦτον τὸν χρόνον, ὥρα ἦν ὡς τρίτη, ἐν ἡμέρᾳ πεντηκοστῇ, φωτοειδὲς τεταμένον νώναις μαΐαις ἐν τῷ οὐρανῷ ἀπὸ τοῦ ὄρους τῶν ἐλαιῶν ἕως τοῦ Γολγοθᾶ, ἐν ᾧ τόπῳ ἐσταυρώθη ὁ κύριος κατὰ ἀνατολάς, ὅθεν ἀνελήφθη ὁ κύριος, κύκλῳ τοῦ φανέντος τιμίου σταυροῦ, ==στέφανος ὡς ἡ ἶρις τὸ εἶδος ἔχων.==",
+  "en": "The sign of the cross of Christ was seen in Jerusalem at this time. It was about the third hour, on the day of Pentecost, the Nones of May [7 May]. It stretched, shining, in the sky from the Mount of Olives, from which the Lord was taken up, in the east, to Golgotha, the place where the Lord was crucified. Around the precious cross that appeared was ==a crown that looked like the rainbow.==",
+  "print": "Printed in Bonn in 1832, in the edition of Ludwig Dindorf."
+ },
+ {
   "year": 396,
   "when": "",
   "title": "The sky seemed to burn",

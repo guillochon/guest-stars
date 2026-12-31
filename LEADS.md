@@ -70,7 +70,6 @@ get goes to `research/sources_wanted.md`. None of what follows is confirmed.
   the first positions of the comet of 1596 (finding 143) and explain the second star of 10 July.
 - **Bare comet notices in the Bustan al-jami'** with no month and no match: AH 148 (765-66), 241 (855-56, possibly the comet of September 857), 263 (one of the two comets of 877?) and 272. The years of the chronicle often run one to three years early (finding 234).
 - **Winter 1614 or 1618, Zhending:** a "banner of Chi You" in the southeast, its light like a tree of fireworks, for seven days. "Year 42" may be a slip for 46, the great comet.
-- **Maghribi comets** of 975, 998 and 1456 in Bekli et al. 2019 (doi 10.1017/s0957423918000103), read only in abstract.
 - **Mexico, 1519:** Mendieta's comet "fixed in the air" for many days in the year the Spaniards came. No month.
 - **Denmark, 23 April 1555:** a comet that nobody else reports (Monumenta historiae Danicae, 2nd series).
 - **Armenian comet texts:** Vsekhsvyatskij & Tumanyan (1970-71) print 64 of them. It is unread, so some of our lines from Hakobyan may be in it.

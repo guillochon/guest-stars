@@ -7,6 +7,16 @@
   "move": {}
  },
  {
+  "year": 389,
+  "when": "Aug",
+  "title": "Star near Venus at cockcrow",
+  "summary": "This comet was seen in the Roman Empire in the night sky of August and September 389. Two writers compared it with Venus.",
+  "move": {
+   "Philostorgius reports a strange": "rome",
+   "Philostorgius says that": "rome"
+  }
+ },
+ {
   "year": 418,
   "when": "Sep 15",
   "title": "Broom star west of Taiwei",
@@ -469,7 +479,8 @@
    "It was round and much larger": "rome",
    "In December it was seen": "rome",
    "At Königsberg": "rome",
-   "In another work Chimalpahin": "americas"
+   "In another work Chimalpahin": "americas",
+   "The town chronicle of Iglau": "rome"
   }
  },
  {

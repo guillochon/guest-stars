@@ -2348,6 +2348,25 @@
   "rank": 5
  },
  {
+  "year": 975,
+  "when": "Aug 3",
+  "title": "Broom star at Liu for 83 days",
+  "rank": 6,
+  "who": "Unknown historian of al-Andalus",
+  "work": "Jughrafiya wa-tarikh al-Andalus (Geography and History of al-Andalus)",
+  "short": "A history of al-Andalus, 15th century",
+  "lang": "fr",
+  "gap": 450,
+  "how": "An unknown Muslim writer of the 15th century, whose book tells the history of al-Andalus, the Muslim part of Spain.",
+  "text": "La nuit de son décès, ==une comète de couleur rouge se leva à l'est de l'Andalousie==, et elle continua son ascension durant les jours qui suivirent, jusqu'à ce qu'==une colonne verte émergeât de cette comète et l'engloutît==",
+  "en": "On the night of his death ==a red comet rose in the east of al-Andalus==, and it went on climbing during the days that followed, until ==a green column came out of this comet and swallowed it up==",
+  "print": "We read it in the French translation by Bekli and colleagues (2019).",
+  "url": "https://doi.org/10.1017/s0957423918000103",
+  "held": "We found no free picture of a manuscript or an old printing of this passage. The link below opens the paper with the translation.",
+  "note": "The death is that of the caliph al-Hakam II of Córdoba in October 976, more than a year after this comet was seen elsewhere. Bekli and colleagues think that it was probably this comet.",
+  "at": "Córdoba"
+ },
+ {
   "year": 989,
   "when": "Aug 13",
   "title": "Halley's comet",
@@ -2521,6 +2540,25 @@
   "note": "The year is AH 379. The month ran from early August to early September 989.",
   "rank": 7,
   "cite": "Sibt ibn al-Jawzi, Mir'at al-zaman"
+ },
+ {
+  "year": 998,
+  "when": "Feb 23",
+  "title": "Broom star north of Yingshi for 14 days",
+  "rank": 1,
+  "who": "Unknown historian of al-Andalus",
+  "work": "Jughrafiya wa-tarikh al-Andalus (Geography and History of al-Andalus)",
+  "short": "A history of al-Andalus, 15th century",
+  "lang": "fr",
+  "gap": 430,
+  "how": "An unknown Muslim writer of the 15th century, whose book tells the history of al-Andalus, the Muslim part of Spain.",
+  "text": "En l'an 388 H ==s'est levée une étoile de ḏawī al-ḏawā'ib==, qui fut suivie de vents violents et pluies.",
+  "en": "In the year 388 of the Hijra ==a star rose, one of those with locks of hair==, and violent winds and rains followed it.",
+  "print": "We read it in the French translation by Bekli and colleagues (2019).",
+  "url": "https://doi.org/10.1017/s0957423918000103",
+  "held": "We found no free picture of a manuscript or an old printing of this passage. The link below opens the paper with the translation.",
+  "note": "The year 388 began on 3 January 998.",
+  "at": "Córdoba"
  },
  {
   "year": 1003,
@@ -4417,6 +4455,58 @@
   "url": "https://archive.org/details/in.ernet.dli.2015.322928/page/n60",
   "gap": 60,
   "note": "The month is Jumada I of AH 860, which is April and the first days of May 1456. The comet was seen elsewhere from the end of May."
+ },
+ {
+  "year": 1456,
+  "when": "May 27",
+  "title": "Halley's comet",
+  "rank": 4,
+  "image": "cee-1456-zarkashi",
+  "w": 1000,
+  "h": 315,
+  "box": [
+   [
+    0.622,
+    0.017,
+    0.361,
+    0.13
+   ],
+   [
+    0.01,
+    0.184,
+    0.595,
+    0.126
+   ],
+   [
+    0.786,
+    0.518,
+    0.198,
+    0.126
+   ],
+   [
+    0.012,
+    0.681,
+    0.83,
+    0.135
+   ],
+   [
+    0.013,
+    0.848,
+    0.192,
+    0.13
+   ]
+  ],
+  "url": "https://archive.org/details/chroniquedesalmo00zarkuoft/page/n258",
+  "who": "Al-Zarkashi",
+  "work": "Chronicle of the Almohads and the Hafsids",
+  "short": "Al-Zarkashi of Tunis, 15th century",
+  "lang": "fr",
+  "how": "Al-Zarkashi wrote this history of the rulers of Tunis in Arabic in the 15th century.",
+  "text": "Au commencement de redjeb, ==apparut à Tunis, à l'est, avant le lever de l'aurore,== l'astre connu sous le nom de comète (aboû 'd-dhawâ'ib) et qui a des traînées lumineuses faisant corps avec lui ; ==à la fin du mois, il apparut après le coucher du soleil et à l'ouest.==",
+  "en": "At the beginning of Rajab, ==there appeared at Tunis, in the east, before the break of dawn,== the star known by the name of comet (abu al-dhawa'ib), which has trails of light that form one body with it. ==At the end of the month it appeared after sunset and in the west.==",
+  "print": "The French translation by Edmond Fagnan, printed in Constantine, Algeria, in 1895.",
+  "note": "Rajab of the year 860 began about 5 June 1456. The Arabic name means “the one with locks of hair”.",
+  "at": "Tunis"
  },
  {
   "year": 1468,
@@ -6830,7 +6920,7 @@
   "how": "Al-Budayri, a barber at Damascus, kept a diary in Arabic. Muhammad Sa‘id al-Qasimi revised it before 1900.",
   "text": "==وفي أوائل ذي الحجة، طلع نجم له ذنب، من جهة الغرب==، ويستمر إلى ما بعد الشتاء بقليل واستقام إلى أن دخلت السنة الجديدة … ==فبقي النجم الذي له ذنب يطلع من جهة الغرب، ثم صار يطلع من جهة الشرق، وذنبه إلى الغرب==.",
   "en": "==In the first days of Dhu al-Hijja a star with a tail rose in the west.== It lasted until a little after the winter and stayed until the new year came in. … ==The star with the tail kept rising in the west, and then it came to rise in the east, with its tail to the west.==",
-  "at": "Islamic world",
+  "at": "Damascus",
   "print": "We read it in the text of a modern printed edition (pp. 11 and 12).",
   "url": "https://github.com/OpenITI/1175AH/tree/master/data/1175AhmadBudayri",
   "gap": 0,
@@ -6891,6 +6981,25 @@
   "text": "En cette année 432—1744, ==le 1er décembre, il parut une étoile merveilleuse, comme jamais on n’en a vu. Brillante comme l’astre du matin, elle avait des rayons lumineux comme ceux que laisse après elle une torche.== Ce météore, qui causait une admiration générale, se levait dès l’entrée de la nuit et s’avançait rapidement vers l’occident, de telle manière que tous les spectateurs disaient qu’il marchait. Il ==se montra en décembre et continua d’être visible dans le Karthli jusqu’à la mi-février==, après quoi on ne le vit plus.",
   "rank": 10,
   "cite": "Papuna Orbeliani, Chronicle"
+ },
+ {
+  "year": 1744,
+  "when": "Feb",
+  "title": "De Chéseaux's comet of 1744",
+  "rank": 11,
+  "who": "Ibn Hamadush",
+  "work": "Lisan al-maqal (The Tongue of Speech)",
+  "short": "Ibn Hamadush of Algiers, 1744",
+  "lang": "fr",
+  "gap": 0,
+  "how": "Ibn Hamadush, a scholar of Algiers, wrote down what he saw himself.",
+  "text": "==j'ai observé la comète inclinée vers le sud, et sa queue, sous la forme de fils étincelants, dépassait les deux coudées== et était dirigée vers l'est",
+  "en": "==I observed the comet, leaning to the south, and its tail, in the form of sparkling threads, was more than two cubits long== and pointed to the east",
+  "print": "We read it in the French translation by Bekli and colleagues (2019).",
+  "url": "https://doi.org/10.1017/s0957423918000103",
+  "held": "We found no free picture of a manuscript or an old printing of this passage. The link below opens the paper with the translation.",
+  "note": "This was the night of 24 January 1744.",
+  "at": "Algiers"
  },
  {
   "year": 1759,
@@ -7063,6 +7172,24 @@
   "rank": 9
  },
  {
+  "year": 1769,
+  "when": "Sep",
+  "title": "Great comet of 1769 (Messier)",
+  "rank": 10,
+  "who": "As-Salati",
+  "work": "Ma'alim al-istibsar",
+  "short": "As-Salati of Algeria",
+  "lang": "fr",
+  "how": "As-Salati lived in the Soummam valley in Algeria and wrote in Arabic about what was seen there.",
+  "text": "est apparue ==une étoile dans le dabrān avec une grande queue s'étalant vers l'ouest==, ensuite la deuxième nuit à al-haq'a, et la troisième à al-han'a … ensuite ==elle apparaît après le coucher du soleil vers l'ouest et sa queue est plus petite== et s'étale vers l'est",
+  "en": "there appeared ==a star in al-Dabaran, with a great tail that spread to the west==, then on the second night in al-Haq'a, and on the third in al-Han'a … then ==it appears after sunset in the west, and its tail is smaller== and spreads to the east",
+  "print": "We read it in the French translation by Bekli and colleagues (2019).",
+  "url": "https://doi.org/10.1017/s0957423918000103",
+  "held": "The manuscripts are in the National Library of Algeria, and we found no free picture of them. The link below opens the paper with the translation, which shows the author's drawing of the comet.",
+  "note": "Al-Dabaran, al-Haq'a and al-Han'a are stations of the Moon in Taurus, Orion and Gemini.",
+  "at": "Soummam valley, Algeria"
+ },
+ {
   "year": 1770,
   "when": "Jun",
   "title": "Comet Lexell",
@@ -7100,6 +7227,24 @@
   "text": "==This Evening the Comet at IXʰ on the East of Pole star, within six or seven degrees of it==, & in range of Beta Ursa Maj. & pole star. On Saturday Evening at IXʰ it was just East & within five degrees of Alpha Lyræ: ==so has passed 46 degrees in 24 hours.==",
   "url": "https://archive.org/details/literarydiaryofe01stil/page/n68",
   "rank": 3
+ },
+ {
+  "year": 1770,
+  "when": "Jun",
+  "title": "Comet Lexell",
+  "rank": 4,
+  "who": "As-Salati",
+  "work": "Ma'alim al-istibsar",
+  "short": "As-Salati of Algeria",
+  "lang": "fr",
+  "how": "As-Salati lived in the Soummam valley in Algeria and wrote in Arabic about what was seen there.",
+  "text": "Ensuite en est apparue une autre moins longue ; ==elle avance près de al-ḍābiḥ vers le pôle Nord, et elle est plus rapide, en cinq nuits approximativement elle atteint le pôle==",
+  "en": "Then another appeared, less long. ==It moves from near al-Dhabih toward the north pole, and it is faster: in about five nights it reaches the pole==",
+  "print": "We read it in the French translation by Bekli and colleagues (2019).",
+  "url": "https://doi.org/10.1017/s0957423918000103",
+  "held": "The manuscripts are in the National Library of Algeria, and we found no free picture of them. The link below opens the paper with the translation.",
+  "note": "Al-Dhabih is a station of the Moon in Capricornus. As-Salati compares this comet with the great comet of 1769.",
+  "at": "Soummam valley, Algeria"
  },
  {
   "year": 1807,

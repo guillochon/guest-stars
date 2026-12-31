@@ -9819,5 +9819,40 @@
     "gap": 0,
     "at": "Macau",
     "cite": "Gouye 1692, p. 105"
+  },
+  {
+    "year": -134,
+    "when": "Jun-Jul",
+    "title": "Guest star at Fang; sun seen at night at Amiternum",
+    "rank": 2,
+    "image": "nova-bce134-obsequens",
+    "w": 1000,
+    "h": 146,
+    "box": [
+      [
+        0.066,
+        0.419,
+        0.916,
+        0.275
+      ],
+      [
+        0.026,
+        0.72,
+        0.146,
+        0.266
+      ]
+    ],
+    "url": "https://archive.org/details/cornliusnpos00nisauoft/page/n851",
+    "who": "Julius Obsequens",
+    "work": "Book of Prodigies, under the consuls of 134 BCE",
+    "short": "Obsequens, 4th or 5th century",
+    "lang": "la",
+    "gap": 500,
+    "how": "Obsequens wrote about 500 years later. He took the signs from Livy, who had them from the yearly records of the Roman priests.",
+    "text": "LXXXVI. (25.) P. Africano, C. Fulvio, coss. ==In Amiterno sol noctu visus, ejusque lux aliquandiu fuit visa.==",
+    "en": "86 (25). When Publius Africanus and Gaius Fulvius were consuls. ==At Amiternum the Sun was seen by night, and its light was seen for some time.==",
+    "print": "Printed in Paris in 1864 (Firmin Didot), with the works of Cornelius Nepos and others.",
+    "note": "Obsequens does not speak of a star or a comet.",
+    "at": "Amiternum"
   }
 ]

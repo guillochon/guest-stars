@@ -346,6 +346,48 @@
   "by_url": "https://archive.org/details/meteorologica00aris/page/n33"
  },
  {
+  "year": -467,
+  "when": "",
+  "title": "Stone fell at Aegospotami; comet in the evening",
+  "rank": 2,
+  "image": "meteor--467-seneca",
+  "w": 1000,
+  "h": 246,
+  "box": [
+   [
+    0.47,
+    0.36,
+    0.521,
+    0.17
+   ],
+   [
+    0.011,
+    0.53,
+    0.978,
+    0.17
+   ],
+   [
+    0.016,
+    0.84,
+    0.292,
+    0.16
+   ]
+  ],
+  "url": "https://archive.org/details/lannaeisenecaeo04senegoog/page/n292",
+  "who": "Seneca, on a book by Charmander",
+  "work": "Natural Questions, book 7, chapter 5",
+  "short": "Seneca, about 63",
+  "lang": "la",
+  "gap": 530,
+  "how": "Seneca wrote about 530 years later. The book on comets that he quotes is lost.",
+  "text": "Charmander quoque in eo libro, quem de cometis composuit, ait Anaxagorae ==visum grande insolitumque caelo lumen magnitudine amplae trabis, et id per multos dies fulsisse.==",
+  "en": "Charimander, too, in the book he wrote on comets, asserts that ==a great and unusual light in the sky of the size of a large beam was once seen== by Anaxagoras, ==and continued to shine for a long period.==",
+  "by": "John Clarke, Physical Science in the Time of Nero (London, 1910)",
+  "by_url": "https://archive.org/details/physicalsciencei00seneiala/page/n335",
+  "print": "Printed in Leipzig in 1907, in the edition of Alfred Gercke. The passage runs over two pages.",
+  "note": "Seneca does not mention the stone, and this light may or may not be the comet of its fall. The Latin says “for many days” where the translator writes “for a long period”."
+ },
+ {
   "year": -419,
   "when": "May 17",
   "title": "Daylight fireball heard across the land",
@@ -38721,5 +38763,24 @@
   "lang": "nl",
   "text": "den 19: april ontrent negen uuren in den avond is hier in donckere, maer ==een vier soo klaer als den dagh selfs met een groote rommelinge in de klaer sterre schijnende lugt gesien==. De waarseggers propheteren, dat er drie steden van de christenen soude vergaen aan de zeekant, en de orangseepse regeringh van desen jare een eijnde nemen. Gods tekenen en zijn niet sonder gevaar, daarom zijt op uE: hoede.",
   "en": "On 19 April, about nine o'clock in the evening, there was seen here in the dark ==a fire as bright as the day itself, with a great rumbling in the clear, starlit sky==. The soothsayers prophesy that three cities of the Christians on the coast will perish, and that Aurangzeb's reign will come to an end this year. God's signs are not without danger; be on your guard, therefore."
+ },
+ {
+  "year": 1741,
+  "when": "",
+  "title": "A humming noise heard throughout the land",
+  "rank": 1,
+  "who": "The Yanktonai keepers of the winter count",
+  "work": "Winter count of John K. Bear, year name for 1741",
+  "short": "John K. Bear winter count",
+  "lang": "dak",
+  "how": "A winter count names each year after one event. This one was kept by the Yanktonai, a Dakota people, and passed down to John K. Bear.",
+  "text": "MAKA KIN RMU",
+  "en": "The land hummed",
+  "print": "Published by James Howard in 1976 (p. 33).",
+  "url": "https://doi.org/10.1080/2052546.1976.11908760",
+  "held": "The pictures of this winter count are lost. The link below opens the paper of 1976 that prints its text.",
+  "note": "Howard explains the name as a buzzing or humming noise that was heard throughout the land.",
+  "at": "Dakota",
+  "cite": "John K. Bear count"
  }
 ]

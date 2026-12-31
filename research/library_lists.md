@@ -48,7 +48,6 @@ Articles (ask for a scan; they are short):
 
 | Article | Look up |
 |---|---|
-| **Ramsey 2006**, Syllecta Classica 17 | The whole catalog, and the appendix of non-comets for the items of 193 and 208. |
 | **Hattori et al. 2021**, PASJ 73, 1367 | The 1788 aurora at Mizuhara. |
 | **Jun Yong Hoon 2020**, KJHS 42(1), 29 | Which early Samguk sagi records copy Chinese ones. |
 | **Okazaki & Yokoo 1983** | The Việt sử lược records, 1040–1225. |
