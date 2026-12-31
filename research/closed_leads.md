@@ -267,8 +267,8 @@ cannot be traced back for centuries with any confidence, and they were faint.
 - **Imoto & Hasegawa no. 114** ("566 BCE") is the Song stone fall of 645 BCE, folded into that row.
 - **Hasegawa no. 23** (626 BCE, Pingré via de Mailla) is likely the 687 BCE "stars fell like rain" moved by
   one 60-year cycle; folded into the 687 BCE row.
-- **Possible duplicates left in place:** H483 (890) and the Anglo-Saxon Chronicle comet of 891; H612
-  (1096 Oct 7) and the comet of 1097 Oct 4; Rodgers's bare comets of 1029 and 1052 against Pingré's
+- **Duplicates merged on 2026-12-31 (finding 280):** H483 (890) into the comet of 891; H612 (1096 Oct 7) into that of 1097.
+- **Possible duplicates left in place:** Rodgers's bare comets of 1029 and 1052 against Pingré's
   1028/1031 and the Korean comet of 1053; the Byzantine aurora of 970 and the row for 971.
 - **Link's aurora of 934 Oct 14:** Dall'Olmo reads it as the Leonid shower of that night.
 - **Arabic meteor duplicates (Basurah 2012):** Rada & Stephenson no. 18 (952) is probably the shower of

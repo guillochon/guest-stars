@@ -366,10 +366,28 @@ thought it possible for 1473.*
   Aquinas and the earthquake of Ferrara, though the first two are omens and may be literary. 1385 is Pons-Brooks (Meyer et al. 2020).
 - **Open.** January 1371: Bonincontri has the deaths of Philip of Taranto (1374 for Pingré) and Boccaccio (1375) under the same year, so his date is worth little.
 - **What it changes.** Nine of the 15 pairs were not separate comets, about the excess that test 70 found. But with a window of 45 days as many pairs (16) lie a year the other way as this way (17), against 9 by chance, and
-  those 16 have not been looked at.
+  no. 280 looks at those 16.
 - **Could be wrong.** The Saxon chronicle was read only in Hevelius. No comet orbit of the 14th century is known well enough to test 1352, 1371 or 1382.
 - **Register and code.** 1299 Jan 6 (the row of 1298 is merged into it); 1402 Feb 8; 1403 Jan 10; 1471 Dec 25 (the rows of March 1472 and January 1473 are merged into it); 1381 Nov 7; 1382 Dec; 1352 Oct 15; 1458 Jul; 1371 Jan 15;
   1042 Oct 6. `research/comets_year_late.py`.
+
+### 280. Sixteen western comets that come a year before an Asian one: two are the same comet, entered early
+*Strong for 1096; 890 is Schove's (1984). The rest is a survey. Added 2026-12-31. Not searched in SciX.*
+- **Claim.** With a window of 45 days, 16 western comets fall a year before a comet in East Asia, against about 9 by chance (no. 279). Two are the Asian comet entered a year early, three may be, four belong to
+  another comet, five are rightly dated and two are open. The slip is no commoner this way than chance allows.
+- **October 1096, Germany, is the comet of October 1097.** Ekkehard of Aura saw a comet like a sword in the south "about 7 October" (MGH SS 6, p. 214), in a list of signs before the crusade that gives no year. The Annalista
+  Saxo copied the list under 1096, and Pingré and Hasegawa follow. Ekkehard's annals have "a comet appeared" under 1097 (p. 209) and none under 1096. The comet of 1097 was seen in the west from about 30 September to 14 October.
+- **May 890, England, is the comet of May 891.** It is only a line in Chambers's list; Schove already took it for the comet of the Anglo-Saxon Chronicle.
+- **It may be the same (3).** 519: the Byzantine comet stood in the east, as China's of October 520 did, and Sicoli et al. (2023) treat them as one; John of Nikiu puts it in 518, Zonaras in 520. 1460: Boece ties it to the
+  death of James II (3 August 1460), but the compilers in Hevelius put it before the death of Charles VII (22 July 1461), and China saw one from 5 August 1461. January 1528: Littara's comet at Noto was whitish and low in the west
+  in the evening, like the long light of January 1529 (no. 227). His dates are loose here: "Saturday 5 June", which he puts in 1527, fits 1518, 1529 or 1535.
+- **Another comet (4).** 942 is that of 941. January 500 is that of winter 498-99, October 1298 that of January 1299 and the comet of 1403 that of 1402 (no. 279).
+- **The year stands (5).** 389: Marcellinus has both this comet and that of 390. 1347: Giovanni Villani died in 1348, before the comet of that September. 1467: the comet of 1468 was never near Pisces
+  (`research/comets_year_early.py`). 1503: the chronicle of Waldsassen has it a year before the war of 1504. 1508: a prodigy of one hour, not a comet.
+- **Open (2).** 1302: tied only to the fall of Matteo Visconti, in a chronicle of about 1402. 1314: Villani (9.65) has it before the death of Philip IV in November 1314, but its month and its place, the end of Virgo, are also
+  those of the comet that China found on 29 October 1315, and he has no comet under 1315.
+- **Could be wrong.** The chronicle of Waldsassen was read in machine text, since the scan of the page is broken, and Schove's book has been seen only in snippets.
+- **Register and code.** 1097 Oct 2 (the row of 1096 is merged into it); 891 May 12 (the row of 890 is merged into it); 519; 520; 1096 (Egypt); 1314; 1460; 1467; 1503; 1528; 1529 Jan 24. `research/comets_year_early.py`.
 
 ### 73. The "comet of 1298" is that of January-March 1299
 *Strong for England, likely for Trier. Checked 2026-12-21. Not found in SciX.*
@@ -1899,7 +1917,7 @@ the first Persian identification is not ours. Iranian journals were not searched
 - The Ming shilu has the rites: on 1 March 1529 the emperor speaks of "a long star of several zhang in the last month of winter". It has no such light in the winter of 1527-28 (a word search).
 - Mingshi 27 puts the star on the first day of spring of the *first* month. The first day of spring was 26 January, still in the 12th month. Our old date, 9 February, was New Year's Day.
 - **What it was:** probably a comet's tail, some 55 to 60 degrees long. The zodiacal light lies along the same stars, but the full Moon was up on 24 January (`research/long_star_1529.py`). No text describes a head or a motion.
-- **Sicily:** the comet of Noto under January 1528 may be this one with a slipped year. Not shown.
+- **Sicily:** the comet of Noto under January 1528 may be this one with a slipped year (no. 280). Not shown.
 
 ### 228. Two more Korean records for the Sun: the aurora of 8 March 1582 and spots on 28 May 1604
 
@@ -2205,7 +2223,7 @@ the first Persian identification is not ours. Iranian journals were not searched
 | 64 | Are other "guest stars" and unnamed stars two planets close together? | *Null.* 30 dated entries, none with two bright planets within 1.5°, against 0.7 by chance. Nos. 48, 51 and 56 are left out, having been found by hand. | not kept |
 | 65 | Does the register hold early returns of the comets Pons-Brooks, Olbers, Brorsen-Metcalf and Pons-Gambart? | *Null.* 37 returns of 110-1660 could be seen by eye; 5 match a dated comet, against 5.1 when the dates are shifted by 4 to 40 years. | `research/periodic_comets.py` |
 | 66 | How good are the dates of the Goryeosa? | Of 212 meetings of the Moon with a planet, 162 fall on the right night, about 12 are off by one, 28 have a day sign that the month lacks. For "trespassed" (犯) the middle distance is 0.6°, and 99% are within 3°. | not kept |
-| 70 | Do comets known only from the West sit a fixed number of years from comets known in East Asia, as slips in dating would make them? | *Suggestive.* Of 124 dated western comets of 300-1650, 22 have an Asian comet at the same season one year earlier, against 13.4 by chance; only one of 76 other shifts does as well. So perhaps nine are dated a year late. No excess at 5 or 10 years, where a lost V or X would show. Nos. 67-69 came from this list, and no. 279 settles the rest. | not kept |
+| 70 | Do comets known only from the West sit a fixed number of years from comets known in East Asia, as slips in dating would make them? | *Suggestive.* Of 124 dated western comets of 300-1650, 22 have an Asian comet at the same season one year earlier, against 13.4 by chance; only one of 76 other shifts does as well. So perhaps nine are dated a year late. No excess at 5 or 10 years, where a lost V or X would show. Nos. 67-69 came from this list, and nos. 279 and 280 settle most of the rest. | not kept |
 | 71 | Was Pingré right where he suspected Venus? | He was for the star of January-February 1403 at Bologna (Venus at -4.3 to -4.6 those very weeks) and for that of 10 June 1566 at Turin at ten in the morning (-4.7, 60° high). He was wrong to exclude it in 1535 (no. 46). | `research/ephemeris.py` |
 | 103 | Were Sanches Dorta's aurorae at Rio de Janeiro (1781-88) seen on aurora nights in Europe? | *Null.* 15 of 49 dates are aurora nights in the list of Angot (1897), against 11.7 by chance; 28 of 120 shifts of the dates do as well. Of the four storms that Vaquero & Trigo (2006) single out, only 31 October 1787 has a match, though a wide one, from La Rochelle to Buda. So the list gives no support to the fainter Rio sightings, which they already suspected of being airglow. Not searched for earlier tests. | `research/rio_aurorae.py` |
 | 104 | Is the supernova that left Vela Junior in the register? | *Null.* With the distance and age of Suherli et al. (2026), it exploded between about 1300 BCE and 400 CE, peaked near magnitude -3 to -6 with up to three magnitudes of dust, and culminated 15 to 20 degrees high at Luoyang, Babylon and Memphis. Two southern stars of China fall in the window. The guest star of 107, south-west of Hu, was placed by Stephenson & Green near declination -45 and galactic latitude -20 to -25, about 20 degrees from the remnant, which lies south-east of Hu. The torch-like star of 178-184 stood low in the south-east, where the remnant's place rises, but for little more than ten days, when a supernova this bright would last for months. Most of the window has no surviving systematic watch of the sky, so the silence says little. | `research/vela_junior.py` |

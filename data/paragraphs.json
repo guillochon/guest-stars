@@ -94,6 +94,8 @@
   "title": "Broom star from Santai into Taiwei",
   "summary": "This great comet was seen in China, Japan, Iraq and England in the spring and early summer of 891. A Japanese guest star of the same year may be the same comet.",
   "move": {
+   "Hasegawa, from Chambers": "rome",
+   "Schove takes it": "rome",
    "Stephenson and Green took": "japan",
    "Neuhäuser, Neuhäuser and Chapman take": "china",
    "The day alone": "china",
@@ -224,7 +226,10 @@
   "when": "Oct 2",
   "title": "Broom star at Di entering Tianshi",
   "summary": "A comet with a long tail was seen after sunset in October 1097, from Japan and China to England and Antioch.",
-  "move": {}
+  "move": {
+   "The passage gives no year": "rome",
+   "It is this comet: Ekkehard": "rome"
+  }
  },
  {
   "year": 1106,
@@ -400,6 +405,7 @@
   "summary": "In late January 1529 a long pale light, probably the tail of a comet, was seen in the evening sky of China. A Korean writer recalled it later, and a letter from Italy may speak of the same comet.",
   "move": {
    "It may be the same object": "rome",
+   "In Sicily a historian": "rome",
    "The zodiacal light": "study",
    "The light was probably": "study",
    "On 1 March the emperor": "china"

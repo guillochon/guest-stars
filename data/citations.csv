@@ -1654,10 +1654,12 @@ year,when,title,citation,key,where,level,checked,print
 519,Oct-Dec,Comet in Italy listed by Pingré,Hasegawa 1980 no. 323,Hasegawa:1980a,p. 70,matched,2026-12-25,dbc2436b3e
 519,Oct-Dec,Comet in Italy listed by Pingré,"Malalas, Chronographia",excerpt: https://archive.org/details/ioannismalalaec00dindgoog/page/n503,,used,2026-12-25,dbc2436b3e
 519,Oct-Dec,Comet in Italy listed by Pingré,Michael the Syrian 9.12,excerpt: https://archive.org/details/MichelLeSyrien2/page/n174,,used,2026-12-25,dbc2436b3e
+519,Oct-Dec,Comet in Italy listed by Pingré,Sicoli et al. 2023,Osservatorio-Astronomico-Sormano-Italy:2023a,pp. 49-51,checked,2026-12-31,db79830469
 520,Nov 26,Fire-like red vapor in the north-west,Weishu 112,excerpt: https://archive.org/details/06079240.cn/page/n45,,checked,2026-12-26,8c9765effc
 520,Nov 26,Fire-like red vapor in the north-west,"Yau 1988, App. V no. 54",1988PhDT........52Y,p. 250,matched,2026-12-25,8c9765effc
 520,Oct 7,Broom star like a flame in the east,Hasegawa 1980 no. 324,Hasegawa:1980a,p. 70,matched,2026-12-25,f09aa9dd54
 520,Oct 7,Broom star like a flame in the east,Ho 1962 no. 216,Ho:1962a,p. 164,checked,2026-12-25,f09aa9dd54
+520,Oct 7,Broom star like a flame in the east,Sicoli et al. 2023,Osservatorio-Astronomico-Sormano-Italy:2023a,pp. 49-51,checked,2026-12-31,d5bf57745a
 520,Oct 7,Broom star like a flame in the east,Suishu 21,corpus,,used,2026-12-25,f09aa9dd54
 520,Oct 7,Broom star like a flame in the east,Weishu 105,excerpt: https://archive.org/details/06079233.cn/page/n127,,used,2026-12-25,f09aa9dd54
 520,Sep-Nov,Yellow dust hid the Sun for about two months,Weishu 105,excerpt: https://archive.org/details/06079232.cn/page/n22,,checked,2026-12-26,595124ed8b
@@ -2852,10 +2854,10 @@ year,when,title,citation,key,where,level,checked,print
 888,Jan 13,The sky seen open over the burial of Charles the Fat,Annales Fuldenses 888,excerpt: https://archive.org/details/gri_33125006186502/page/n450,p. 405,checked,2026-12-26,6518437888
 890,Jan 1,The sky on fire on New Year's night,Annals of Ulster 890.1,excerpt: https://archive.org/details/annalauladhannal01magu/page/n413,pp. 406-407,checked,2026-12-26,d28b12ae22
 890,Jan 1,The sky on fire on New Year's night,Chronicon Scotorum 889,excerpt: https://archive.org/details/chronicumscotoru00macfuoft/page/n234,,checked,2026-12-26,d28b12ae22
-890,May,Comet seen from England,Hasegawa 1980 no. 483,Hasegawa:1980a,p. 74,matched,2026-12-25,ca86401fa7
 891,May 12,Broom star from Santai into Taiwei,"Al-Trabulsy 1993, p. 66",Al-Trabulsy:1993a,PDF p. 74,checked,2026-12-25,dc37ea9e2f
 891,May 12,Broom star from Santai into Taiwei,Anglo-Saxon Chronicle 891,excerpt: https://archive.org/details/anglosaxonchroni01thor/page/n207,,used,2026-12-25,dc37ea9e2f
 891,May 12,Broom star from Santai into Taiwei,Annals of Corvey 891,excerpt: https://archive.org/details/gri_33125006186577/page/n14,,used,2026-12-25,dc37ea9e2f
+891,May 12,Broom star from Santai into Taiwei,Hasegawa 1980 no. 483,Hasegawa:1980a,p. 74,matched,2026-12-25,ca86401fa7
 891,May 12,Broom star from Santai into Taiwei,Hasegawa 1980 no. 484,Hasegawa:1980a,p. 74,matched,2026-12-25,dc37ea9e2f
 891,May 12,Broom star from Santai into Taiwei,Hasegawa 1980 no. 487,Hasegawa:1980a,p. 74,matched,2026-12-25,dc37ea9e2f
 891,May 12,Broom star from Santai into Taiwei,Ho 1962 no. 313,Ho:1962a,p. 177,checked,2026-12-25,dc37ea9e2f
@@ -4017,22 +4019,24 @@ year,when,title,citation,key,where,level,checked,print
 1096,Jul-Aug,Dozens of stars like a string of pearls,"Dai Nihon shiryo 3-4, p. 341",excerpt: https://dl.ndl.go.jp/pid/3450552/1/205,p. 341,used,2026-12-26,3507418cd2
 1096,Jul-Aug,Dozens of stars like a string of pearls,Dainihonshi 359,excerpt: https://dl.ndl.go.jp/pid/770006/1/40,,used,2026-12-26,3507418cd2
 1096,Jul-Aug,Dozens of stars like a string of pearls,"Go-Nijo Moromichi ki, 1096",excerpt: https://dl.ndl.go.jp/pid/3450552/1/205,p. 341,used,2026-12-26,3507418cd2
-1096,Oct 7,Comet in the south reported in Europe,"Ekkehard of Aura, Chronicon",excerpt: https://archive.org/details/gri_33125006186601/page/n229,,used,2026-12-25,0039eac39a
-1096,Oct 7,Comet in the south reported in Europe,Hasegawa 1980 no. 612,Hasegawa:1980a,p. 77,matched,2026-12-25,0039eac39a
 1097,Jul-Aug,A large star with a lock of hair,"Ibn al-Athir, al-Kamil",excerpt: https://archive.org/details/kamil-Tornberg/kamil-Tornberg-vol-10/page/n193,,used,2026-12-25,4021de2f52
 1097,Jul-Aug,A large star with a lock of hair,"Ibn al-Qalanisi, Tarikh Dimashq",excerpt: https://archive.org/details/tarikhabiyala00ibnauoft/page/n318,,used,2026-12-25,4021de2f52
 1097,Nov,The northern sky reddens over Edessa,"Matthew of Edessa, Chronicle",excerpt: https://archive.org/details/india.history.resource.87168/page/n255,p. 218,checked,2026-12-26,a1e995f405
 1097,Oct,Stars threw themselves forth,Dall'Olmo 1978,factcheck_2026-12-20c,,checked,2026-12-25,9455574cef
 1097,Oct,Stars threw themselves forth,"Ralph of Coggeshall, Chronicon Anglicanum",excerpt: https://archive.org/details/ChroniconAnglicanum/page/n44,,checked,2026-12-25,9455574cef
+1097,Oct 2,Broom star at Di entering Tianshi,Annalista Saxo,https://archive.org/details/gri_33125006186601,"pp. 728, 730",checked,2026-12-31,68c4ecdaf1
 1097,Oct 2,Broom star at Di entering Tianshi,Annals of Margam 1097,excerpt: https://archive.org/details/annalesmonastici01luar/page/n55,,used,2026-12-25,d028691957
 1097,Oct 2,Broom star at Di entering Tianshi,"Chuyuki, Eicho 2",excerpt: https://dl.ndl.go.jp/pid/1917947/1/33,,used,2026-12-25,d028691957
+1097,Oct 2,Broom star at Di entering Tianshi,"Ekkehard of Aura, Chronicon",excerpt: https://archive.org/details/gri_33125006186601/page/n229,,checked,2026-12-31,68c4ecdaf1
 1097,Oct 2,Broom star at Di entering Tianshi,Goryeosa 47,factcheck_2026-12-20c,,used,2026-12-25,d028691957
+1097,Oct 2,Broom star at Di entering Tianshi,Hasegawa 1980 no. 612,Hasegawa:1980a,p. 77,matched,2026-12-25,0039eac39a
 1097,Oct 2,Broom star at Di entering Tianshi,Hasegawa 1980 no. 613,Hasegawa:1980a,p. 77,matched,2026-12-25,d028691957
 1097,Oct 2,Broom star at Di entering Tianshi,Hevelius 1668,Hevelius:1668a,p. 821,checked,2026-12-27,4ce379ebdb
 1097,Oct 2,Broom star at Di entering Tianshi,Ho 1962 no. 390,Ho:1962a,p. 186,checked,2026-12-25,d028691957
 1097,Oct 2,Broom star at Di entering Tianshi,Hyakurensho 5,excerpt: https://dl.ndl.go.jp/pid/991104/1/36,,used,2026-12-25,d028691957
 1097,Oct 2,Broom star at Di entering Tianshi,Liaoshi 26,excerpt: https://archive.org/details/06054585.cn/page/n28,,used,2026-12-25,d028691957
 1097,Oct 2,Broom star at Di entering Tianshi,"Matthew of Edessa, Chronicle",excerpt: https://archive.org/details/india.history.resource.87168/page/n255,,used,2026-12-25,d028691957
+1097,Oct 2,Broom star at Di entering Tianshi,"Pingré 1783, p. 380",Pingre:1783a,pp. 380-381,checked,2026-12-31,68c4ecdaf1
 1097,Oct 2,Broom star at Di entering Tianshi,Shodo kanmon 45,excerpt: https://dl.ndl.go.jp/pid/1879557/1/454,,used,2026-12-25,d028691957
 1097,Oct 2,Broom star at Di entering Tianshi,"Sigebert of Gembloux, Chronicle 1097",excerpt: https://archive.org/details/gri_33125006186601/page/n384,,used,2026-12-25,d028691957
 1097,Oct 2,Broom star at Di entering Tianshi,Songshi 56,excerpt: https://archive.org/details/06060924.cn/page/n54,,used,2026-12-25,d028691957
@@ -5559,8 +5563,10 @@ year,when,title,citation,key,where,level,checked,print
 1313,Apr 13,Broom star at Dongjing,Zokushi gusho 16,excerpt: https://dl.ndl.go.jp/pid/991108/1/261,,used,2026-12-25,7a6ac4c495
 1313,Jan 6,Comet in Virgo from Epiphany,Gesta Trevirorum,excerpt: https://archive.org/details/bub_gb_4d8-AAAAcAAJ/page/n231,,used,2026-12-25,7a90e9c6a6
 1314,May 14,Celestial dog fell to earth,Goryeosa 49,excerpt: https://dl.ndl.go.jp/pid/991069/1/31,,checked,2026-12-25,9bdcfc2ea9
+1314,Oct,Comet in Virgo,"Giovanni Villani, Cronica 9.65",https://archive.org/details/cronicav04villuoft/page/n64,p. 61,checked,2026-12-31,dab1ca0abd
 1314,Oct,Comet in Virgo,Hasegawa 1980 no. 732,Hasegawa:1980a,p. 80,matched,2026-12-25,ed6a0f2e34
 1314,Oct,Comet in Virgo,Magnum Chronicon Belgicum,excerpt: https://archive.org/details/bub_gb__kdDAAAAcAAJ/page/n309,,used,2026-12-25,ed6a0f2e34
+1314,Oct,Comet in Virgo,"Pingré 1783, p. 426",Pingre:1783a,p. 426,checked,2026-12-31,dab1ca0abd
 1315,Jan 15,Venus seen by day,Goryeosa 49,excerpt: https://dl.ndl.go.jp/pid/991069/1/31,,checked,2026-12-25,12be3ce0b1
 1315,Oct 29,Guest star in Taiwei that became a broom star,Annales Islandici (1847),excerpt: https://archive.org/details/Islenzkirannalar000197461v0IsleReyk/page/n273,,used,2026-12-25,84ae5089f2
 1315,Oct 29,Guest star in Taiwei that became a broom star,"Giovanni de Mussi, Chronicle of Piacenza 1315",excerpt: https://archive.org/details/RerumItalicarumScriptores16/page/n296,,used,2026-12-25,84ae5089f2
@@ -6558,7 +6564,8 @@ year,when,title,citation,key,where,level,checked,print
 1459,,A flame split in two over Castile,Martínez Usó & Marco Castillo 2017,Martinez-Uso:2017a,PDF p. 35,checked,2026-12-25,11a09ff95b
 1459,Oct 28,A great star with a smoking tail over Barcelona,Martínez Usó & Marco Castillo 2017,Martinez-Uso:2017a,PDF p. 35,checked,2026-12-25,663a49baea
 1460,Aug 2,Comet in Scotland,Hasegawa 1980 no. 835,Hasegawa:1980a,p. 83,matched,2026-12-25,638e52ae9b
-1460,Aug 2,Comet in Scotland,"Pingré 1783, p. 466",excerpt: https://archive.org/details/comtographieou01ping/page/n485,p. 466,checked,2026-12-26,cea26da8b1
+1460,Aug 2,Comet in Scotland,Hevelius 1668,Hevelius:1668a,pp. 836-837,checked,2026-12-31,2dbd1003df
+1460,Aug 2,Comet in Scotland,"Pingré 1783, p. 466",Pingre:1783a,p. 466,checked,2026-12-31,2dbd1003df
 1460,Feb-Mar,Bushy star at Yi,Dai Viet su ky,excerpt: https://archive.org/details/dai-viet-su-ky-toan-thu_202604/%C4%90%E1%BA%A1i%20Vi%E1%BB%87t%20s%E1%BB%AD%20k%C3%BD%20to%C3%A0n%20th%C6%B0%20vol%207/page/n2/mode/1up,,used,2026-12-25,9747fde58f
 1460,Feb-Mar,Bushy star at Yi,"Dai Viet su ky toan thu, Ban ky 12",excerpt: https://archive.org/details/dai-viet-su-ky-toan-thu_202604/%C4%90%E1%BA%A1i%20Vi%E1%BB%87t%20s%E1%BB%AD%20k%C3%BD%20to%C3%A0n%20th%C6%B0%20vol%207/page/n2/mode/1up,,used,2026-12-25,9747fde58f
 1460,Feb-Mar,Bushy star at Yi,"Yau 1988, App. III no. 79",1988PhDT........52Y,p. 216,matched,2026-12-25,9747fde58f
@@ -6592,7 +6599,7 @@ year,when,title,citation,key,where,level,checked,print
 1467,Jun 2,Meteor from Hegu burst near Kui,Ahn 2005,Ahn:2005a,,checked,2026-12-25,bcee62887e
 1467,Oct,Comet in Pisces,Hasegawa 1980 no. 840,Hasegawa:1980a,p. 83,matched,2026-12-25,69af4320a6
 1467,Oct,Comet in Pisces,Lubienietzki 1667,excerpt: https://archive.org/details/bub_gb_pip8vNxbypsC/page/n349,p. 298,checked,2026-12-26,69af4320a6
-1467,Oct,Comet in Pisces,"Pingré 1783, p. 467",excerpt: https://archive.org/details/comtographieou01ping/page/n486,p. 467,checked,2026-12-26,69af4320a6
+1467,Oct,Comet in Pisces,"Pingré 1783, p. 467",Pingre:1783a,p. 467,checked,2026-12-31,e732c31a21
 1468,Sep 18,Star at Xing that became a broom star,"Cavitelli, Annales, 1468",excerpt: https://archive.org/details/bub_gb_LIXjsfMAGIsC/page/n437,,used,2026-12-25,360d5b93b5
 1468,Sep 18,Star at Xing that became a broom star,Hasegawa 1980 no. 841,Hasegawa:1980a,p. 83,matched,2026-12-25,360d5b93b5
 1468,Sep 18,Star at Xing that became a broom star,"Hekizan nichiroku, 1468",excerpt: https://dl.ndl.go.jp/pid/3450584/1/55,,used,2026-12-25,360d5b93b5
@@ -6823,8 +6830,9 @@ year,when,title,citation,key,where,level,checked,print
 1502,Nov 28,Star beside Tianmiao,Ho 1962 no. 539,Ho:1962a,p. 208,checked,2026-12-25,0a0a936d2e
 1502,Nov 28,Star beside Tianmiao,Mingshi 27,excerpt: https://archive.org/details/nlc-892-cbm0194-367262/page/n58,,used,2026-12-25,0a0a936d2e
 1503,Apr-May,Broom star in the east,"Dai Viet su ky toan thu, Ban ky 14",excerpt: https://archive.org/details/dai-viet-su-ky-toan-thu_202604/%C4%90%E1%BA%A1i%20Vi%E1%BB%87t%20s%E1%BB%AD%20k%C3%BD%20to%C3%A0n%20th%C6%B0%20vol%208/page/n18/mode/1up,,used,2026-12-25,76b8334c10
+1503,Aug,Comet in Europe,Chronicle of Waldsassen,https://archive.org/details/bub_gb_lrQg6DCV9S0C/page/n105,p. 82,used,2026-12-31,e64a03b943
 1503,Aug,Comet in Europe,Hasegawa 1980 no. 866,Hasegawa:1980a,p. 84,matched,2026-12-25,2873513cd5
-1503,Aug,Comet in Europe,"Pingré 1783, p. 479",excerpt: https://archive.org/details/comtographieou01ping/page/n498,p. 479,checked,2026-12-26,2873513cd5
+1503,Aug,Comet in Europe,"Pingré 1783, p. 479",Pingre:1783a,p. 479,checked,2026-12-31,c267386623
 1504,,A great star broke into splinters over Zabid,"al-Aydarus, al-Nur al-safir",excerpt: https://shamela.ws/book/6676/46,,checked,2026-12-25,1fa5bba03f
 1504,Jan,The sky opened before dawn in Bohemia,Link 1962,Link:1962a,p. 348,used,2026-12-25,439253e862
 1504,Oct-Nov,A large star fell with thunder,Yau et al. 1994,Yau:1994a,,checked,2026-12-25,1184db12bf
@@ -7071,8 +7079,8 @@ year,when,title,citation,key,where,level,checked,print
 1528,Apr 22,Dragon-shaped vapor of flame at Hejian,"Gujin tushu jicheng, Zhifang dian 92","excerpt: https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_070_(1700-1725).djvu/100",,checked,2026-12-26,c2ef23c0f0
 1528,Apr 22,Dragon-shaped vapor of flame at Hejian,"Yau 1988, App. V no. 441",1988PhDT........52Y,p. 287,matched,2026-12-25,c2ef23c0f0
 1528,Jan,Comet in Pisces,Hasegawa 1980 no. 889,Hasegawa:1980a,p. 84,matched,2026-12-25,17f59601ec
-1528,Jan,Comet in Pisces,Littara,excerpt: https://archive.org/details/bub_gb_OazmzAAEj7wC/page/n179,,used,2026-12-26,17f59601ec
-1528,Jan,Comet in Pisces,"Pingré 1783, p. 486",excerpt: https://archive.org/details/comtographieou01ping/page/n505,p. 486,used,2026-12-26,17f59601ec
+1528,Jan,Comet in Pisces,Littara,excerpt: https://archive.org/details/bub_gb_OazmzAAEj7wC/page/n179,pp. 156-158,checked,2026-12-31,d463aab510
+1528,Jan,Comet in Pisces,"Pingré 1783, p. 486",Pingre:1783a,p. 486,checked,2026-12-31,d463aab510
 1528,Jan,Comet in Pisces,Riccioli,excerpt: https://archive.org/details/bub_gb_KcKeqsUu7FwC/page/n36,p. 9,used,2026-12-26,17f59601ec
 1528,Jun 16,Fire-like vapor in the southwest,Joseon wangjo sillok (Jungjong),excerpt: https://sillok.history.go.kr/id/kka_12305030_007,book 61,checked,2026-12-26,b7af62fe61
 1528,Jun 16,Fire-like vapor in the southwest,"Yau 1988, App. V no. 442",1988PhDT........52Y,p. 287,matched,2026-12-25,b7af62fe61
@@ -7095,6 +7103,7 @@ year,when,title,citation,key,where,level,checked,print
 1529,Jan 24,Long star across the sky,Hasegawa 1980 no. 890,factcheck_2026-12-20c,,used,2026-12-25,7def8867c1
 1529,Jan 24,Long star across the sky,Ho 1962 no. 544,Ho:1962a,p. 209,checked,2026-12-25,7def8867c1
 1529,Jan 24,Long star across the sky,"Kim An-guk, Mojae jip 6",excerpt: https://db.itkc.or.kr/dir/node?dataId=ITKC_MO_0108A_0080_010_0880,,used,2026-12-25,7def8867c1
+1529,Jan 24,Long star across the sky,Littara,excerpt: https://archive.org/details/bub_gb_OazmzAAEj7wC/page/n179,pp. 156-158,checked,2026-12-31,398b8ac748
 1529,Jan 24,Long star across the sky,Mingshi 27,excerpt: https://archive.org/details/nlc-892-cbm0194-367262/page/n58,,used,2026-12-25,7def8867c1
 1529,Jan 24,Long star across the sky,"Sanudo, Diarii, vol. 49",excerpt: https://archive.org/details/idiariidimarinos49sanu/page/n257,,used,2026-12-25,7def8867c1
 1529,Jan 24,Long star across the sky,"Xu Xian, Xu Xiangyang Xiyuan zaji",excerpt: https://zh.wikisource.org/wiki/%E5%BE%90%E8%A5%84%E9%99%BD%E8%A5%BF%E5%9C%92%E9%9B%9C%E8%A8%98,,used,2026-12-25,7def8867c1

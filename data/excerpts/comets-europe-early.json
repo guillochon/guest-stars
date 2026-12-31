@@ -9170,10 +9170,10 @@
   }
  },
  {
-  "year": 1096,
-  "when": "Oct 7",
-  "title": "Comet in the south reported in Europe",
-  "rank": 1,
+  "year": 1097,
+  "when": "Oct 2",
+  "title": "Broom star at Di entering Tianshi",
+  "rank": 3,
   "image": "cee-1096-ekkehard",
   "w": 1000,
   "h": 76,
@@ -9193,10 +9193,10 @@
   ],
   "url": "https://archive.org/details/gri_33125006186601/page/n229",
   "who": "Ekkehard of Aura",
-  "work": "World Chronicle, under 1096",
+  "work": "World Chronicle, on the start of the First Crusade",
   "short": "Ekkehard, about 1101",
   "lang": "la",
-  "how": "Ekkehard saw the comet himself and wrote within about five years.",
+  "how": "Ekkehard saw the comet himself and wrote within about five years. The passage gives no year.",
   "gap": 5,
   "text": "Nam et ==nos cometem in plaga meridiana stantem suumque splendorem in obliquum gladii more protendentem tunc circa Nonas Octobris vidimus==",
   "en": "For ==we too saw a comet at that time, about 7 October, that stood in the southern part of the sky and stretched its brightness sideways like a sword==",
@@ -9208,7 +9208,8 @@
    "certainty": "inferred",
    "date": "",
    "culture": "Europe"
-  }
+  },
+  "cite": "Ekkehard of Aura, Chronicon"
  },
  {
   "year": 1097,
