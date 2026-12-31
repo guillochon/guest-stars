@@ -7332,6 +7332,40 @@
   "when": "Apr 13",
   "title": "Star like a broom star in the northwest",
   "rank": 1,
+  "image": "ccl-1591-shilu",
+  "w": 112,
+  "h": 900,
+  "box": [
+   [
+    0.638,
+    0.342,
+    0.29,
+    0.433
+   ],
+   [
+    0.065,
+    0.13,
+    0.29,
+    0.613
+   ]
+  ],
+  "url": "https://archive.org/details/nlc-892-cbm0195-367387/page/n35",
+  "who": "Court annals of the Ming dynasty",
+  "work": "Ming Shenzong shilu, chapter 234",
+  "short": "Ming court annals, Apr 1591",
+  "how": "The annals of the Wanli reign, compiled from the papers of the court and finished in 1630. This is from a report that the grand secretary Shen Shixing sent to the emperor on 30 April 1591.",
+  "print": "A manuscript copy in the National Library of China.",
+  "gap": 39,
+  "at": "China",
+  "lang": "zh",
+  "text": "三月二十日一更後，==西北方有星如彗，尾長尺餘==。欽天監云在胃宿度。==近又在東北方室璧宿度，尾長約二尺==，不勝驚駭。",
+  "en": "On the 20th day of the 3rd month [13 April], after the first watch, ==there was a star like a broom in the northwest, with a tail over 1 chi long==. The Directorate of Astronomy says that it was in the degrees of Wei [in Aries]. ==Lately it has been in the northeast, in the degrees of Shi and Bi [in Pegasus], with a tail about 2 chi long==. We cannot say how alarmed we are."
+ },
+ {
+  "year": 1591,
+  "when": "Apr 13",
+  "title": "Star like a broom star in the northwest",
+  "rank": 2,
   "image": "ccl-1591-mingshi",
   "w": 127,
   "h": 900,
@@ -7361,7 +7395,7 @@
   "year": 1591,
   "when": "Apr 13",
   "title": "Star like a broom star in the northwest",
-  "rank": 2,
+  "rank": 3,
   "gap": 74,
   "at": "Vietnam",
   "who": "Pham Cong Tru",

@@ -49,7 +49,6 @@ get goes to `research/sources_wanted.md`. None of what follows is confirmed.
 - **185 and 182 BCE, a star seen by day (Hanshu 3):** probably Venus. Xu, Pankenier & Jiang (2000) are not checked.
 - **Night comets of 1539 (Sep-Oct), 1564 (Sep-Oct), 1625 (Jul), 1644 (Apr) and 1665 (Aug)** are in the Beijing compilation of 1988 (Strom 2002, table 1), but not in
   the register. The comet of August 1665 has two records, which say that it was gone after "over 60 days" and "2 months".
-- H773 (1382): Hasegawa's Aug 19 against the Korean record's Sep 19.
 - **1056 comet at Zhen** is not in Goryeosa 47 or 48; it may be a copy of the 1075 comet at Zhen.
 - **1389 comet:** Hasegawa's table has Ophiuchus, his note the Niu mansion.
 - **1580 comet:** Pskov year 7088 ended in Aug 1580; the October comet falls in 7089.
@@ -108,6 +107,9 @@ get goes to `research/sources_wanted.md`. None of what follows is confirmed.
   that corrected two dates of Matteo Villani.
 - **Livy's rains of stones:** fifteen rows are graded uncertain until D'Orazio (2007) is read.
 - **Chladni's list (1819):** falls after 1800 and fireballs after 1700 are not read.
+- **Stars like rain in Shanxi, 3 November 1533:** the provincial gazetteer gives only the tenth month, in which the Leonid storm of 24-25 October fell. The day comes from Imoto & Hasegawa (1958), who cite the gazetteer of Lu'an, which we
+  have not seen. If it gives no day, the row belongs with the storm.
+- **Stars fell on St. Ambrose's night (4 April) in both 1095 and 1096.** Several annals have each year, but the feast is the same, so some of 1096 may be the shower of 1095 a year late.
 - **Campo del Cielo:** its new date of 410-540 CE is so far a meeting abstract.
 - **Liaoshi 3, "stars fell like rain in the south-west"**, 9th month, probably 936: not yet on the
   timeline; year unchecked.

@@ -2012,8 +2012,8 @@ year,when,title,citation,key,where,level,checked,print
 642,Aug 9,Guest star entered the moon,Stephenson 1968,Stephenson:1968a,PDF p. 6,used,2026-12-25,c74857f4d4
 642,Aug 9,Guest star entered the moon,"Yau 1988, App. III no. 39",1988PhDT........52Y,p. 211,matched,2026-12-25,c74857f4d4
 642,Jul 22,Meteor as large as the Moon,Xin Tangshu 32,excerpt: https://archive.org/details/06060821.cn/page/n148,,checked,2026-12-25,3bffd0e275
-643,Nov 1,Many stars flew west,Imoto & Hasegawa 1958 no. 89,factcheck_2026-12-20c,,checked,2026-12-25,baef174c52
-643,Nov 1,Many stars flew west,Samguk sagi 21,excerpt: https://dl.ndl.go.jp/pid/1920811/1/107,,checked,2026-12-25,baef174c52
+643,Nov 1,Many stars flew west,Imoto & Hasegawa 1958 no. 89,factcheck_2026-12-20c,,checked,2026-12-31,023db6b3a8
+643,Nov 1,Many stars flew west,Samguk sagi 21,excerpt: https://dl.ndl.go.jp/pid/1920811/1/107,,checked,2026-12-31,023db6b3a8
 644,Jul 29,Blue-black vapor across the sky,Xin Tangshu 34,excerpt: https://archive.org/details/06060822.cn/page/n64,,checked,2026-12-26,8c71cc4d79
 644,Jul 29,Blue-black vapor across the sky,"Yau 1988, App. V no. 70",1988PhDT........52Y,p. 251,matched,2026-12-25,8c71cc4d79
 644,Jun 14,Meteor from Dongbi with thunder,Jiu Tangshu 36,corpus,,matched,2026-12-25,709c8122ed
@@ -2872,7 +2872,7 @@ year,when,title,citation,key,where,level,checked,print
 891,May 12,Broom star from Santai into Taiwei,"al-Tabari, Tarikh",excerpt: https://archive.org/details/india.history.resource.86990/page/n211,,used,2026-12-25,dc37ea9e2f
 892,,Torches from every quarter after the fall of Benevento,Chronica Sancti Benedicti,excerpt: https://archive.org/details/gri_33125006186577/page/n219,,checked,2026-12-25,17d7d23fd7
 892,Dec 28,Tianchan star in the south-west,Hasegawa 1980 no. 486,Hasegawa:1980a,p. 74,matched,2026-12-25,ad9137007e
-892,Dec 28,Tianchan star in the south-west,Ho 1962 no. 314,Ho:1962a,p. 177,checked,2026-12-25,ad9137007e
+892,Dec 28,Tianchan star in the south-west,Ho 1962 no. 314,Ho:1962a,p. 177,checked,2026-12-31,b2b9019baf
 892,Dec 28,Tianchan star in the south-west,Xin Tangshu 32,excerpt: https://archive.org/details/06060821.cn/page/n145,,used,2026-12-25,ad9137007e
 892,Jun,Chiyou banner reaching to the horizon,Annals of Saint-Aubin 892,excerpt: https://archive.org/details/recueildannalesa00halp/page/n120,,used,2026-12-25,41f208222d
 892,Jun,Chiyou banner reaching to the horizon,Hasegawa 1980 no. 485,Hasegawa:1980a,p. 74,matched,2026-12-25,41f208222d
@@ -6033,8 +6033,10 @@ year,when,title,citation,key,where,level,checked,print
 1381,Nov 7,Broom star at Di,Zokushi gusho 28,excerpt: https://dl.ndl.go.jp/pid/991108/1/448,,used,2026-12-25,5d1084e184
 1381,Nov 7,Broom star at Di,"al-Maqrizi, al-Suluk",excerpt: https://shamela.ws/book/6667/1921,,used,2026-12-25,5d1084e184
 1382,Aug 19,Broom star at the east wall of Taiwei,Annales Mediolanenses 1382,excerpt: https://archive.org/details/RerumItalicarumScriptores16/page/n441,,used,2026-12-25,a90e97e6e8
-1382,Aug 19,Broom star at the east wall of Taiwei,Goryeosa 49,factcheck_2026-12-20c,,used,2026-12-25,a90e97e6e8
-1382,Aug 19,Broom star at the east wall of Taiwei,Ho 1962 no. 480,Ho:1962a,p. 200,checked,2026-12-25,a90e97e6e8
+1382,Aug 19,Broom star at the east wall of Taiwei,Goryeosa 49,factcheck_2026-12-20c,,checked,2026-12-31,35b7becf5c
+1382,Aug 19,Broom star at the east wall of Taiwei,Hasegawa 1980 no. 773,Hasegawa:1980a,p. 81,checked,2026-12-31,35b7becf5c
+1382,Aug 19,Broom star at the east wall of Taiwei,Ho 1962 no. 480,Ho:1962a,p. 200,checked,2026-12-31,35b7becf5c
+1382,Aug 19,Broom star at the east wall of Taiwei,"Pingré 1783, p. 463",Pingre:1783a,pp. 463-464,checked,2026-12-31,35b7becf5c
 1382,Dec,Comet in the west,"Pingré 1783, p. 444",Pingre:1783a,p. 444,checked,2026-12-31,3afed631b2
 1382,Dec,Comet in the west,"Thomas Walsingham, Historia Anglicana",excerpt: https://archive.org/details/historiaanglican02wals/page/n99,p. 68,checked,2026-12-31,3afed631b2
 1382,Jun 30,Venus seen by day,Goryeosa 49,excerpt: https://dl.ndl.go.jp/pid/991069/1/36,,checked,2026-12-25,4c21c46ea5
@@ -6592,12 +6594,12 @@ year,when,title,citation,key,where,level,checked,print
 1465,Nov 18,A comet of fire fell at Paris in the morning,"Jean de Roye, Chronique scandaleuse",excerpt: https://archive.org/details/journaldejeande02royegoog/page/n189,,checked,2026-12-25,b683b2c56a
 1465,Oct 3,Meteors from northeast to southwest,Ahn 2005,Ahn:2005a,,checked,2026-12-25,97ee06ed36
 1465,Sep 23,A large fireball over Paris,"Jean de Roye, Chronique scandaleuse",excerpt: https://archive.org/details/journaldejeande02royegoog/page/n158,,checked,2026-12-25,e396e3c13f
-1466,Jan 8,A long fiery beam in the north,"Angelus de Tummulillis, Notabilia temporum",excerpt: https://archive.org/details/notabiliatemporu00tumm/page/n160,pp. 139-140,checked,2026-12-26,eea339da1f
-1466,Jan 8,A long fiery beam in the north,"Dall'Olmo 1979, p. 1534",Dallolmo:1979a,p. 1534,checked,2026-12-25,eea339da1f
 1466,Jul 28,Meteor from due north with ten small ones,Ahn 2005,Ahn:2005a,,checked,2026-12-25,cb33cc913f
 1466,Oct 22,Meteors from southwest to northeast,Ahn 2005,Ahn:2005a,,checked,2026-12-25,48b69efcc9
 1467,Aug 19-21,Red light over a large star in the east,"Sejo sillok 13/7/20, kga_11307020_001",excerpt: https://sillok.history.go.kr/id/kga_11307020_001,book 43,checked,2026-12-26,bddb3f64a7
 1467,Aug 19-21,Red light over a large star in the east,"Yau 1988, App. V no. 369",1988PhDT........52Y,p. 281,matched,2026-12-25,bddb3f64a7
+1467,Jan 8,A long fiery beam in the north,"Angelus de Tummulillis, Notabilia temporum",excerpt: https://archive.org/details/notabiliatemporu00tumm/page/n160,pp. 139-140,checked,2026-12-31,6a3a0b2d0b
+1467,Jan 8,A long fiery beam in the north,"Dall'Olmo 1979, p. 1534",Dallolmo:1979a,p. 1534,checked,2026-12-31,6a3a0b2d0b
 1467,Jun 2,Meteor from Hegu burst near Kui,Ahn 2005,Ahn:2005a,,checked,2026-12-25,bcee62887e
 1467,Oct,Comet in Pisces,Hasegawa 1980 no. 840,Hasegawa:1980a,p. 83,matched,2026-12-25,69af4320a6
 1467,Oct,Comet in Pisces,Lubienietzki 1667,excerpt: https://archive.org/details/bub_gb_pip8vNxbypsC/page/n349,p. 298,checked,2026-12-26,69af4320a6
@@ -7223,7 +7225,7 @@ year,when,title,citation,key,where,level,checked,print
 1533,May 23,Fire-like vapor in the southwest,Joseon wangjo sillok (Jungjong),excerpt: https://sillok.history.go.kr/id/kka_12804030_007,book 74,checked,2026-12-26,d6ed5fd79a
 1533,May 23,Fire-like vapor in the southwest,"Yau 1988, App. V no. 465",1988PhDT........52Y,p. 289,matched,2026-12-25,d6ed5fd79a
 1533,May 28,Fire flowed to the ground at Qixian,"Mingshi 28, fallen stones",wikisource,,checked,2026-12-25,e5d82d7188
-1533,Nov 3,Stars fell like rain and reddened the sky,Shanxi tongzhi 163,excerpt: https://archive.org/details/06046201.cn/page/n23,,checked,2026-12-25,70e7c9fa59
+1533,Nov 3,Stars fell like rain and reddened the sky,Shanxi tongzhi 163,excerpt: https://archive.org/details/06046201.cn/page/n23,,checked,2026-12-31,e4ef05d60f
 1533,Oct 24,Blue and yellow-white vapor at Wenchang,Joseon wangjo sillok (Jungjong),excerpt: https://sillok.history.go.kr/id/kka_12810007_004,book 76,checked,2026-12-26,82691b4429
 1533,Oct 24,Blue and yellow-white vapor at Wenchang,"Yau 1988, App. V no. 467",1988PhDT........52Y,p. 289,matched,2026-12-25,82691b4429
 1533,Oct 24-25,Leonid storm of 1533,"Jungjong sillok 76, kka_12810007_004",excerpt: https://sillok.history.go.kr/id/kka_12810007_004,,used,2026-12-25,8e49eeb3d1
@@ -8061,11 +8063,12 @@ year,when,title,citation,key,where,level,checked,print
 1590,Feb 18,Aurora in great cold at Hven,"Tycho Brahe, Meteorologisk dagbog (1876), p. 141",excerpt: https://archive.org/details/meteorologiskeda00brahuoft/page/n158,p. 141,checked,2026-12-26,50de40756c
 1590,Jan 14,Aurora over all the sky at Hven,"Tycho Brahe, Meteorologisk dagbog (1876), p. 139",excerpt: https://archive.org/details/meteorologiskeda00brahuoft/page/n156,p. 139,checked,2026-12-26,34a84a46e6
 1590,Mar 12-14,Aurorae in early March at Hven,"Tycho Brahe, Meteorologisk dagbog (1876), p. 142",excerpt: https://archive.org/details/meteorologiskeda00brahuoft/page/n159,p. 142,checked,2026-12-26,018fb378a8
-1590,Mar 5,Broom star in the southeast,Gujin tushu jicheng 56,"excerpt: https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/47",,used,2026-12-25,55e3546684
-1590,Mar 5,Broom star in the southeast,Hasegawa 1980 no. 944,Hasegawa:1980a,p. 86,used,2026-12-25,55e3546684
+1590,Mar 5,Broom star in the southeast,Gujin tushu jicheng 56,"excerpt: https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_041_(1700-1725).djvu/47",,checked,2026-12-31,f3d8c1ae02
+1590,Mar 5,Broom star in the southeast,Hasegawa 1980 no. 944,Hasegawa:1980a,p. 86,checked,2026-12-31,f3d8c1ae02
 1590,Mar 5,Broom star in the southeast,Hevelius 1668,Hevelius:1668a,pp. 868-869,checked,2026-12-27,dfd584459f
 1590,Mar 5,Broom star in the southeast,"Linschoten, Itinerario 99",excerpt: https://archive.org/details/b33551182/page/n289,,used,2026-12-25,55e3546684
 1590,Mar 5,Broom star in the southeast,"Tycho Brahe, Observationes septem cometarum",excerpt: https://archive.org/details/tychonisbraheob00brahgoog/page/n115,,used,2026-12-25,55e3546684
+1590,Mar 5,Broom star in the southeast,our calculation from the orbit of C/1590 E1,research/moon_and_sun.py,,checked,2026-12-31,f3d8c1ae02
 1590,May,Black vapor in a dim Sun,Yau & Stephenson 1988 no. 152,Yau:1988a,p. 191,matched,2026-12-25,df73502221
 1590,Nov 19,Aurora in the north under cloud at Hven,"Tycho Brahe, Meteorologisk dagbog (1876), p. 164",excerpt: https://archive.org/details/meteorologiskeda00brahuoft/page/n181,p. 164,checked,2026-12-26,e58bb7ea8e
 1590,Nov 24,Aurora over nearly the whole sky at Hven,"Tycho Brahe, Meteorologisk dagbog (1876), p. 164",excerpt: https://archive.org/details/meteorologiskeda00brahuoft/page/n181,p. 164,checked,2026-12-26,7802890a06
@@ -8075,8 +8078,9 @@ year,when,title,citation,key,where,level,checked,print
 1591,Apr 12,Violet aurora rising from the south at Hven,"Tycho Brahe, Meteorologisk dagbog (1876), p. 174",excerpt: https://archive.org/details/meteorologiskeda00brahuoft/page/n191,p. 174,checked,2026-12-26,a4c1bc3175
 1591,Apr 13,Star like a broom star in the northwest,"Dai Viet su ky toan thu, Ban ky 17",excerpt: https://archive.org/details/dai-viet-su-ky-toan-thu_202604/%C4%90%E1%BA%A1i%20Vi%E1%BB%87t%20s%E1%BB%AD%20k%C3%BD%20to%C3%A0n%20th%C6%B0%20vol%209/page/n33/mode/1up,,used,2026-12-25,8e847df1c9
 1591,Apr 13,Star like a broom star in the northwest,Hasegawa 1980 no. 945,Hasegawa:1980a,p. 86,used,2026-12-25,8e847df1c9
-1591,Apr 13,Star like a broom star in the northwest,Ho 1962 no. 576,Ho:1962a,p. 213,checked,2026-12-25,8e847df1c9
-1591,Apr 13,Star like a broom star in the northwest,Mingshi 27,excerpt: https://archive.org/details/nlc-892-cbm0194-367262/page/n62,,used,2026-12-25,8e847df1c9
+1591,Apr 13,Star like a broom star in the northwest,Ho 1962 no. 576,Ho:1962a,p. 213,checked,2026-12-31,91f54943a0
+1591,Apr 13,Star like a broom star in the northwest,Ming Shenzong shilu 234,excerpt: https://archive.org/details/nlc-892-cbm0195-367387/page/n35,,checked,2026-12-31,91f54943a0
+1591,Apr 13,Star like a broom star in the northwest,Mingshi 27,excerpt: https://archive.org/details/nlc-892-cbm0194-367262/page/n62,,checked,2026-12-31,91f54943a0
 1591,Aug-Sep,Red vapor in three branches across the sky,"Yau 1988, App. V no. 671",1988PhDT........52Y,p. 305,matched,2026-12-25,24b1c1562e
 1591,Feb 26,"Dancing aurora low, then over the whole sky at Hven","Tycho Brahe, Meteorologisk dagbog (1876), p. 170",excerpt: https://archive.org/details/meteorologiskeda00brahuoft/page/n187,p. 170,checked,2026-12-26,93451fd713
 1591,Jun 17,Two stones fell at Zunhua,"Mingshi 28, fallen stones",wikisource,,checked,2026-12-25,b940ecd472
