@@ -389,6 +389,19 @@ thought it possible for 1473.*
 - **Could be wrong.** The chronicle of Waldsassen was read in machine text, since the scan of the page is broken, and Schove's book has been seen only in snippets.
 - **Register and code.** 1097 Oct 2 (the row of 1096 is merged into it); 891 May 12 (the row of 890 is merged into it); 519; 520; 1096 (Egypt); 1314; 1460; 1467; 1503; 1528; 1529 Jan 24. `research/comets_year_early.py`.
 
+### 282. Dates that do not fit the weekday in their text: four of 22 were a day early
+*Strong for 942, 1009 and 1216, likely for 1223. Added 2026-12-31. Not searched in SciX.*
+- **Claim.** Of the events with an exact day whose description names one weekday, 22 did not fit it. Nine are nights counted with the day after them, as in Arabic, Syriac and Old English (502, 916, 1002, 1032, 1066, 1131, 1179,
+  1430, 1522). In seven the weekday belongs to another date in the text, which it fits (947, 1033, 1299, 1580, 1582, 1596, 1652). Four were a day early, and two contradict themselves.
+- **942, Cordoba: 28 April, not 27.** Ibn Hayyan has the glow in the dark before dawn of Thursday, seven nights into Sha'ban. Thursday was the 28th, as Bekli & Chadou (2020) have it.
+- **1009, Baghdad: 2 March, not 1.** Ibn al-Jawzi has the fireball at sunset on Wednesday, the first of Rajab. His next note, Tuesday 13 Sha'ban, fits a Rajab that began on that Wednesday, and the new Moon was on 27 February.
+- **1216, England: 31 January, not 30.** Ralph of Coggeshall has it a little before dawn, in the night before Sunday 31 January. Dall'Olmo (1978) lists the 30th, probably for the evening before.
+- **1223, Damascus: 27 October, not 26.** The light was seen on the eve of the feast. Ibn Kathir says that the feast was a Saturday, so it was 28 October. Basurah (2006) has a Friday night but gives the 26th, a Thursday; Bekli & Chadou have the 27th.
+- **Open (2).** 1008: the annals of Quedlinburg have Monday of Easter week and 8 April; Easter Monday was 29 March. Venus was 46 and 44 degrees from the Sun on the two days, at magnitude -4.5 and -4.6, so it was probably Venus on either.
+  1421: the Nikon chronicle has All Saints' Sunday and 19 May, but the feast was on the 18th; the storm came around midnight.
+- **Could be wrong.** For 1223 the crescent might have been seen a day earlier in places, and the Saturday rests on Ibn Kathir, a century later.
+- **Register and code.** 942 Apr 28; 1008 Apr 8; 1009 Mar 2; 1131 Jan 11; 1216 Jan 31; 1223 Oct 27; 1421 May 19. `research/weekdays.py`.
+
 ### 73. The "comet of 1298" is that of January-March 1299
 *Strong for England, likely for Trier. Checked 2026-12-21. Not found in SciX.*
 - **England.** The Flores historiarum (Merton copy) has the comet under 1298, for three days after sunset, with rays toward the east. It stands between an earthquake on the eve of Epiphany and the
