@@ -2909,6 +2909,7 @@ CITATIONS: list[tuple[str, str]] = [
     ('Antonio di Pietro, Diario romano', 'https://archive.org/details/RerumItalicarumScriptores24'),  # 1: Diarium Romanum, Muratori RIS 24 (1738)
     ('Attaleiates, History', 'https://archive.org/details/michaelisattali01bekkgoog'),  # 1: Bekker 1853, CSHB
     ("(Baoding fuzhi|Haining xianzhi|Huimin xianzhi \\d+|Jianning fuzhi|Jingjiang xianzhi|Lu'an fuzhi|Nanchang fuzhi|Qiongzhou fuzhi|Shanghai xianzhi|Yanshan xianzhi|Yunnan tongzhi \\d+|Zezhou zhi)", 'https://en.wikipedia.org/wiki/Gazetteer#China'),  # 4: Wikipedia on Chinese local gazetteers; no edition located
+    ('Balfour, Annales of Scotland, p\\. (?P<p>\\d+)', 'https://archive.org/details/historicalworkso01balf/page/{p}'),  # 1: Historical works of Sir James Balfour 1 (Edinburgh 1824)
     ('Benedict of Soracte', 'https://www.dmgh.de/mgh_ss_3/index.htm'),  # 1: MGH SS 3 (dMGH)
     ('Boece, Scotorum historia \\d+', 'https://archive.org/details/scotorumhistoria00boec'),  # 1: Paris 1526 edition
     ('Botley 1964', 'https://ui.adsabs.harvard.edu/abs/1964JBAA...74..281B'),  # 2: JBAA 74, 281-297

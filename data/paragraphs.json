@@ -303,11 +303,24 @@
   }
  },
  {
+  "year": 1381,
+  "when": "Nov 7",
+  "title": "Broom star at Di",
+  "summary": "This comet of November and December 1381 was seen from Korea and Japan to Syria, Egypt, Morocco and Europe.",
+  "move": {
+   "A Saxon chronicle reports": "rome",
+   "It is probably this comet, entered": "rome",
+   "Rockenbach says": "rome"
+  }
+ },
+ {
   "year": 1402,
   "when": "Feb 8",
   "title": "Broom star east of Kui",
   "summary": "This great comet of February and March 1402 was bright enough to be seen by day. It was reported from Korea and Japan to Egypt and Russia.",
-  "move": {}
+  "move": {
+   "The calendar of Zwettl puts": "rome"
+  }
  },
  {
   "year": 1431,
@@ -368,7 +381,9 @@
    "The Myohoji": "japan",
    "The town chronicle of Iglau": "rome",
    "Beninga's chronicle of East Frisia": "rome",
-   "It puts the comet under 1478": "rome"
+   "It puts the comet under 1478": "rome",
+   "By our calculation it had passed": "rome",
+   "By our calculation this comet moved": "rome"
   }
  },
  {

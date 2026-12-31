@@ -344,6 +344,33 @@ Vanden Broecke 2006) not read.*
 - **Scotland, August-September 1269.** Boece dates it to the 20th year of Alexander III, which ran from July 1268 to July 1269. That makes it 1268, when Japan logged a comet on 27 August.
 - **Register.** 1265 Jul 25; 1269 Aug.
 
+### 279. Fifteen western comets that follow an Asian one by a year: seven are the same comet, entered late
+*Strong for 1403 (Zwettl), 1472-73 and 1298; likely for 1382, 1352 and 1458. Added 2026-12-31. Not searched in SciX. For 1403 (Zwettl) it is known: Meyer & Kronk 2025. Pingré already said it of 1352 and
+thought it possible for 1473.*
+- **Claim.** Test 70 found too many western comets one year after a comet in East Asia. We read the sources of the 15 pairs that had not been settled. Seven are the Asian comet entered a year late, two are
+  second entries of a comet that we already had, five are rightly dated, and one is open.
+- **1403, Austria, is the great comet of 1402.** The calendar of Zwettl (MGH SS 9, p. 696) has a comet seen near the Sun at midday, in the same year as the capture of King Wenceslas, his move to Vienna and a full year in
+  prison there until Martinmas. The annals of Melk (p. 514) put the capture in 1402 and the escape on 11 November 1403, so the year of the comet is 1402. Melk's own comet, from the beginning of March 1403, has no such
+  anchor and is only probably the same. The star at Bologna in January and February 1403 is Venus (no. 71).
+- **January 1473, Scotland, is the great comet of 1472.** The appendix to Boece has it from 17 January to 18 February between the pole and the Pleiades. Balfour (1824, p. 196) has the same place from 27 January to
+  8 February 1471, a year that ran to 24 March 1472 in Scotland. On Celoria's orbit the comet dropped from declination +75 on 22 January 1472 to +20, west of the Pleiades, on 27 January. The "second comets" of January
+  and March 1472 are the same one after it passed from the morning to the evening sky.
+- **October 1298, Egypt, is the comet of January 1299.** Ibn Taghribirdi names three months for one star: Muharram, the second Kanun and Tuba. The last two agree on late January. The middle ten days of the
+  fourth Muslim month of that year were 16-25 January 1299, so only the name of the Muslim month is wrong. Al-Trabulsy (1993) made two comets of it.
+- **November 1382, Saxony, is the comet of 1381.** The Saxon chronicle has 14 days about St. Martin's day; Korea has 15 days from 7 November 1381. Rockenbach has the deaths of two archbishops of Magdeburg follow the comet:
+  Ludwig of Meissen died on 17 February 1382 and Friedrich of Hoym on 9 November 1382, both before St. Martin's day of 1382. Walsingham's comet, in the west in December 1382, does not fit that of 1381 and keeps its year.
+- **October 1352, Bologna, is probably the comet of December 1351.** Ghirardacci has a star in the north, hot winds and a burning beam; the compilers in Hevelius (p. 831) have the same three in the same order under 1351.
+- **July 1458 is probably the comet of June 1457.** Only compilers of 1602 and later have it, in the sign of Taurus. On Celoria's orbit the comet of 1457 was in that sign from 4 to 14 July 1457.
+- **Settled before.** 1269 (no. 69) and January 500 (the Chronicle of Edessa has 499; Sicoli et al. 2023) make up the seven.
+- **The year stands.** 1042: Skylitzes puts it after the first acts of Constantine IX, crowned in June 1042, and gives indiction and year of the world to match. 375, 1274 and 1570 are tied to the death of Valentinian, the death of Thomas
+  Aquinas and the earthquake of Ferrara, though the first two are omens and may be literary. 1385 is Pons-Brooks (Meyer et al. 2020).
+- **Open.** January 1371: Bonincontri has the deaths of Philip of Taranto (1374 for Pingré) and Boccaccio (1375) under the same year, so his date is worth little.
+- **What it changes.** Nine of the 15 pairs were not separate comets, about the excess that test 70 found. But with a window of 45 days as many pairs (16) lie a year the other way as this way (17), against 9 by chance, and
+  those 16 have not been looked at.
+- **Could be wrong.** The Saxon chronicle was read only in Hevelius. No comet orbit of the 14th century is known well enough to test 1352, 1371 or 1382.
+- **Register and code.** 1299 Jan 6 (the row of 1298 is merged into it); 1402 Feb 8; 1403 Jan 10; 1471 Dec 25 (the rows of March 1472 and January 1473 are merged into it); 1381 Nov 7; 1382 Dec; 1352 Oct 15; 1458 Jul; 1371 Jan 15;
+  1042 Oct 6. `research/comets_year_late.py`.
+
 ### 73. The "comet of 1298" is that of January-March 1299
 *Strong for England, likely for Trier. Checked 2026-12-21. Not found in SciX.*
 - **England.** The Flores historiarum (Merton copy) has the comet under 1298, for three days after sunset, with rays toward the east. It stands between an earthquake on the eve of Epiphany and the
@@ -2178,7 +2205,7 @@ the first Persian identification is not ours. Iranian journals were not searched
 | 64 | Are other "guest stars" and unnamed stars two planets close together? | *Null.* 30 dated entries, none with two bright planets within 1.5°, against 0.7 by chance. Nos. 48, 51 and 56 are left out, having been found by hand. | not kept |
 | 65 | Does the register hold early returns of the comets Pons-Brooks, Olbers, Brorsen-Metcalf and Pons-Gambart? | *Null.* 37 returns of 110-1660 could be seen by eye; 5 match a dated comet, against 5.1 when the dates are shifted by 4 to 40 years. | `research/periodic_comets.py` |
 | 66 | How good are the dates of the Goryeosa? | Of 212 meetings of the Moon with a planet, 162 fall on the right night, about 12 are off by one, 28 have a day sign that the month lacks. For "trespassed" (犯) the middle distance is 0.6°, and 99% are within 3°. | not kept |
-| 70 | Do comets known only from the West sit a fixed number of years from comets known in East Asia, as slips in dating would make them? | *Suggestive.* Of 124 dated western comets of 300-1650, 22 have an Asian comet at the same season one year earlier, against 13.4 by chance; only one of 76 other shifts does as well. So perhaps nine are dated a year late. No excess at 5 or 10 years, where a lost V or X would show. Nos. 67-69 came from this list. | not kept |
+| 70 | Do comets known only from the West sit a fixed number of years from comets known in East Asia, as slips in dating would make them? | *Suggestive.* Of 124 dated western comets of 300-1650, 22 have an Asian comet at the same season one year earlier, against 13.4 by chance; only one of 76 other shifts does as well. So perhaps nine are dated a year late. No excess at 5 or 10 years, where a lost V or X would show. Nos. 67-69 came from this list, and no. 279 settles the rest. | not kept |
 | 71 | Was Pingré right where he suspected Venus? | He was for the star of January-February 1403 at Bologna (Venus at -4.3 to -4.6 those very weeks) and for that of 10 June 1566 at Turin at ten in the morning (-4.7, 60° high). He was wrong to exclude it in 1535 (no. 46). | `research/ephemeris.py` |
 | 103 | Were Sanches Dorta's aurorae at Rio de Janeiro (1781-88) seen on aurora nights in Europe? | *Null.* 15 of 49 dates are aurora nights in the list of Angot (1897), against 11.7 by chance; 28 of 120 shifts of the dates do as well. Of the four storms that Vaquero & Trigo (2006) single out, only 31 October 1787 has a match, though a wide one, from La Rochelle to Buda. So the list gives no support to the fainter Rio sightings, which they already suspected of being airglow. Not searched for earlier tests. | `research/rio_aurorae.py` |
 | 104 | Is the supernova that left Vela Junior in the register? | *Null.* With the distance and age of Suherli et al. (2026), it exploded between about 1300 BCE and 400 CE, peaked near magnitude -3 to -6 with up to three magnitudes of dust, and culminated 15 to 20 degrees high at Luoyang, Babylon and Memphis. Two southern stars of China fall in the window. The guest star of 107, south-west of Hu, was placed by Stephenson & Green near declination -45 and galactic latitude -20 to -25, about 20 degrees from the remnant, which lies south-east of Hu. The torch-like star of 178-184 stood low in the south-east, where the remnant's place rises, but for little more than ten days, when a supernova this bright would last for months. Most of the window has no surviving systematic watch of the sky, so the silence says little. | `research/vela_junior.py` |

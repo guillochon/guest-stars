@@ -3694,8 +3694,10 @@ year,when,title,citation,key,where,level,checked,print
 1041,Oct-Nov,Second broom star in the east,Ho 1962 no. 372,Ho:1962a,p. 184,checked,2026-12-25,2ee008c7f9
 1042,Jul 25,Many stars flew,Imoto & Hasegawa 1958 no. 43,factcheck_2026-12-20c,,checked,2026-12-25,e7197d9f38
 1042,Jul 25,Many stars flew,Jeungbo munheon bigo,excerpt: https://archive.org/details/chungbomunhonpig048800/page/n104,,checked,2026-12-25,e7197d9f38
-1042,Oct 6,Comet reported in Constantinople,Cedrenus,excerpt: https://archive.org/details/GeorgiusCedrenusCompendiumHistoriarumTomusAlterGRLT/page/n641,,used,2026-12-25,2a0f5a471f
+1042,Oct 6,Comet reported in Constantinople,Cedrenus,excerpt: https://archive.org/details/GeorgiusCedrenusCompendiumHistoriarumTomusAlterGRLT/page/n641,,checked,2026-12-31,b8122ef27e
 1042,Oct 6,Comet reported in Constantinople,Hasegawa 1980 no. 579,Hasegawa:1980a,p. 76,matched,2026-12-25,2a0f5a471f
+1042,Oct 6,Comet reported in Constantinople,"John Skylitzes, Synopsis (tr. Wortley 2010)",papers/processed/skylitzes2010-wortley,p. 399,checked,2026-12-31,b8122ef27e
+1042,Oct 6,Comet reported in Constantinople,"Pingré 1783, p. 371",Pingre:1783a,p. 371,checked,2026-12-31,b8122ef27e
 1043,,Comet reported in Europe,Hasegawa 1980 no. 580,Hasegawa:1980a,p. 77,matched,2026-12-25,f40bf26e02
 1043,,Comet reported in Europe,Hevelius 1668,excerpt: https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR044098/page/n934,p. 819,checked,2026-12-26,f40bf26e02
 1043,,Comet reported in Europe,Lycosthenes 1557,excerpt: https://archive.org/details/BIUSante_01429/page/n388,p. 377,checked,2026-12-26,f40bf26e02
@@ -5458,8 +5460,6 @@ year,when,title,citation,key,where,level,checked,print
 1297,Sep 14,Ominous star at Kui,"Moromoriki, 1345",excerpt: https://dl.ndl.go.jp/pid/1287934/1/7,,used,2026-12-25,e63778c13d
 1297,Sep 14,Ominous star at Kui,Yuanshi 48,excerpt: https://archive.org/details/06056888.cn/page/n95,,used,2026-12-25,e63778c13d
 1298,Jul-Aug,Green round stone fell at Chongren,Yuanshi 50,wikisource,,checked,2026-12-25,6ed32b405a
-1298,Oct 17-26,Star with locks between Taurus and Gemini,"Al-Trabulsy 1993, p. 80",Al-Trabulsy:1993a,PDF p. 88,checked,2026-12-25,d38815cef7
-1298,Oct 17-26,Star with locks between Taurus and Gemini,"Ibn Taghribirdi, al-Nujum al-zahira",excerpt: https://shamela.ws/book/11988/2695,,used,2026-12-25,d38815cef7
 1299,Dec 25,"Red ""comets"" in a dark Christmas night","Dall'Olmo 1979, p. 1532",Dallolmo:1979a,p. 1532,checked,2026-12-26,8da0f298b3
 1299,Dec 25,"Red ""comets"" in a dark Christmas night",Gesta Boemundi archiepiscopi Treverensis,excerpt: https://archive.org/details/gri_33125006186791/page/n502,p. 485,checked,2026-12-26,8da0f298b3
 1299,Dec 25,"Red ""comets"" in a dark Christmas night",Silverman 1998,factcheck_2026-12-20c,,used,2026-12-25,8da0f298b3
@@ -5472,6 +5472,7 @@ year,when,title,citation,key,where,level,checked,print
 1299,Jan 6,Comet in the south,Hasegawa 1980 no. 717,Hasegawa:1980a,p. 80,matched,2026-12-25,87020766ac
 1299,Jan 6,Comet in the south,Ho 1962 no. 444,Ho:1962a,p. 194,checked,2026-12-25,87020766ac
 1299,Jan 6,Comet in the south,Ho 1964 no. 18,Peng-Yoke:1964a,PDF p. 7,checked,2026-12-25,87020766ac
+1299,Jan 6,Comet in the south,"Ibn Taghribirdi, al-Nujum al-zahira",excerpt: https://shamela.ws/book/11988/2695,,checked,2026-12-31,f6e391b1af
 1299,Jan 6,Comet in the south,Yuanshi 48,excerpt: https://archive.org/details/06056888.cn/page/n97,,used,2026-12-25,87020766ac
 1299,Jan 6,Comet in the south,Zokushi gusho 12,excerpt: https://dl.ndl.go.jp/pid/991108/1/198,,used,2026-12-25,87020766ac
 1299,Jan 6,Comet in the south,"al-Maqrizi, al-Suluk",excerpt: https://shamela.ws/book/6667/760,,used,2026-12-25,87020766ac
@@ -5681,8 +5682,10 @@ year,when,title,citation,key,where,level,checked,print
 1351,Nov 24,Bushy star at Kui,Yuanshi 49,excerpt: https://archive.org/details/06056889.cn/page/n27,,used,2026-12-25,e6c1890d26
 1352,Oct 12,A great fireball over northern Italy,"Guglielmo Schiavina, Annales Alexandrini",excerpt: https://archive.org/details/HistoriaePatriaeMonumenta11/page/n213,,checked,2026-12-25,303048244c
 1352,Oct 12,A great fireball over northern Italy,"Matteo Villani, Cronica",excerpt: https://archive.org/details/b29325365_0001/page/n370,,checked,2026-12-25,5ae2b52c87
-1352,Oct 12,Comet in the east,Ghirardacci,excerpt: https://archive.org/details/bub_gb_LTXMSrNiEsQC/page/n231,,used,2026-12-25,f6a90a3db6
-1352,Oct 12,Comet in the east,Hasegawa 1980 no. 748,Hasegawa:1980a,p. 81,matched,2026-12-25,f6a90a3db6
+1352,Oct 15,Comet in the north at Bologna,Ghirardacci,excerpt: https://archive.org/details/bub_gb_LTXMSrNiEsQC/page/n231,,checked,2026-12-31,1f535448d5
+1352,Oct 15,Comet in the north at Bologna,Hasegawa 1980 no. 748,Hasegawa:1980a,p. 81,matched,2026-12-25,f6a90a3db6
+1352,Oct 15,Comet in the north at Bologna,Hevelius 1668,Hevelius:1668a,p. 831,checked,2026-12-31,1f535448d5
+1352,Oct 15,Comet in the north at Bologna,"Pingré 1783, p. 437",Pingre:1783a,p. 437,checked,2026-12-31,1f535448d5
 1352,Sep 20,Two red bands of cloud,Dainihonshi 359,excerpt: https://dl.ndl.go.jp/pid/770006/1/52,,checked,2026-12-26,e231549c65
 1352,Sep 20,Two red bands of cloud,Zokushi gusho 25,excerpt: https://dl.ndl.go.jp/pid/991108/1/375,,checked,2026-12-26,e231549c65
 1353,,Comet in Europe,Alsted,excerpt: https://archive.org/details/thesauruschronol00alst/page/n338,p. 333,checked,2026-12-26,f7ed4aa2c4
@@ -5913,8 +5916,9 @@ year,when,title,citation,key,where,level,checked,print
 1370,Oct 27,Red vapor like a burning object in the north,Dainihonshi 359,excerpt: https://dl.ndl.go.jp/pid/770006/1/52,,checked,2026-12-26,9c1c33c062
 1370,Oct 27,Red vapor like a burning object in the north,"Yau 1988, App. V no. 339",1988PhDT........52Y,p. 278,matched,2026-12-25,9c1c33c062
 1370,Oct 27,Red vapor like a burning object in the north,Zokushi gusho 26,excerpt: https://dl.ndl.go.jp/pid/991108/1/418,,checked,2026-12-26,9c1c33c062
-1371,Jan 15,Comet in the north,"Bonincontri, Annales",excerpt: https://archive.org/details/RerumItalicarumScriptores21/page/n31,,used,2026-12-25,580f123f91
+1371,Jan 15,Comet in the north,"Bonincontri, Annales",excerpt: https://archive.org/details/RerumItalicarumScriptores21/page/n31,,checked,2026-12-31,bb3c6c677c
 1371,Jan 15,Comet in the north,Hasegawa 1980 no. 763,Hasegawa:1980a,p. 81,matched,2026-12-25,580f123f91
+1371,Jan 15,Comet in the north,"Pingré 1783, p. 442",Pingre:1783a,p. 442,checked,2026-12-31,bb3c6c677c
 1371,Jan 2,Black spot on the Sun,"Goryeosa 42, 47",excerpt: https://dl.ndl.go.jp/pid/991069/1/8,,checked,2026-12-25,cd94b7850f
 1371,Jan 2,Venus seen by day,Goryeosa 49,excerpt: https://dl.ndl.go.jp/pid/991069/1/34,,checked,2026-12-25,31a0987763
 1371,Jan-Feb,Red vapor in the west,Goryeosa 53,wikisource,,checked,2026-12-25,5fdb257b02
@@ -6015,14 +6019,16 @@ year,when,title,citation,key,where,level,checked,print
 1381,Nov 7,Broom star at Di,Annales Mediolanenses 1381,excerpt: https://archive.org/details/RerumItalicarumScriptores16/page/n441,,used,2026-12-25,5d1084e184
 1381,Nov 7,Broom star at Di,Goryeosa 49,factcheck_2026-12-20c,,used,2026-12-25,5d1084e184
 1381,Nov 7,Broom star at Di,Hasegawa 1980 no. 771,Hasegawa:1980a,p. 81,matched,2026-12-25,5d1084e184
+1381,Nov 7,Broom star at Di,Hevelius 1668,Hevelius:1668a,p. 832,checked,2026-12-31,a654d96477
 1381,Nov 7,Broom star at Di,Ho 1962 no. 477,Ho:1962a,p. 199,checked,2026-12-25,5d1084e184
+1381,Nov 7,Broom star at Di,"Pingré 1783, p. 443",Pingre:1783a,p. 443,checked,2026-12-31,a654d96477
 1381,Nov 7,Broom star at Di,Zokushi gusho 28,excerpt: https://dl.ndl.go.jp/pid/991108/1/448,,used,2026-12-25,5d1084e184
 1381,Nov 7,Broom star at Di,"al-Maqrizi, al-Suluk",excerpt: https://shamela.ws/book/6667/1921,,used,2026-12-25,5d1084e184
 1382,Aug 19,Broom star at the east wall of Taiwei,Annales Mediolanenses 1382,excerpt: https://archive.org/details/RerumItalicarumScriptores16/page/n441,,used,2026-12-25,a90e97e6e8
 1382,Aug 19,Broom star at the east wall of Taiwei,Goryeosa 49,factcheck_2026-12-20c,,used,2026-12-25,a90e97e6e8
 1382,Aug 19,Broom star at the east wall of Taiwei,Ho 1962 no. 480,Ho:1962a,p. 200,checked,2026-12-25,a90e97e6e8
-1382,Dec,Comet in the west,Hevelius 1668,Hevelius:1668a,p. 832,checked,2026-12-27,a64bc0582f
-1382,Dec,Comet in the west,"Thomas Walsingham, Historia Anglicana",excerpt: https://archive.org/details/historiaanglican02wals/page/n99,,used,2026-12-25,e5fe5d6113
+1382,Dec,Comet in the west,"Pingré 1783, p. 444",Pingre:1783a,p. 444,checked,2026-12-31,3afed631b2
+1382,Dec,Comet in the west,"Thomas Walsingham, Historia Anglicana",excerpt: https://archive.org/details/historiaanglican02wals/page/n99,p. 68,checked,2026-12-31,3afed631b2
 1382,Jun 30,Venus seen by day,Goryeosa 49,excerpt: https://dl.ndl.go.jp/pid/991069/1/36,,checked,2026-12-25,4c21c46ea5
 1382,Mar 11,Bushy star in the north,Annales Mediolanenses 1382,excerpt: https://archive.org/details/RerumItalicarumScriptores16/page/n441,,used,2026-12-25,9017b85524
 1382,Mar 11,Bushy star in the north,Goryeosa 49,factcheck_2026-12-20c,,used,2026-12-25,9017b85524
@@ -6181,11 +6187,14 @@ year,when,title,citation,key,where,level,checked,print
 1402,Apr 23,White vapor from Di and Fang to the north,"Taejong sillok 2/3/21, kca_10203021_001",wikisource,,checked,2026-12-25,fb9319caa7
 1402,Feb 8,Broom star east of Kui,"Al-Trabulsy 1993, p. 84",Al-Trabulsy:1993a,PDF p. 92,checked,2026-12-25,080a08abb7
 1402,Feb 8,Broom star east of Kui,Annales Mediolanenses 1402,excerpt: https://archive.org/details/RerumItalicarumScriptores16/page/n472,,used,2026-12-25,080a08abb7
+1402,Feb 8,Broom star east of Kui,Annals of Melk 1403,excerpt: https://archive.org/details/gri_33125006186635/page/n533,,checked,2026-12-31,721f9be568
+1402,Feb 8,Broom star east of Kui,Calendar of Zwettl,excerpt: https://archive.org/details/gri_33125006186635/page/n717,,checked,2026-12-31,721f9be568
 1402,Feb 8,Broom star east of Kui,Hevelius 1668,Hevelius:1668a,p. 833,checked,2026-12-27,00e2099cab
 1402,Feb 8,Broom star east of Kui,Ho 1962 no. 487,Ho:1962a,p. 200,checked,2026-12-25,080a08abb7
 1402,Feb 8,Broom star east of Kui,"Ibn Hajar, Inba' al-ghumr",excerpt: https://shamela.ws/book/26001/1462,,used,2026-12-25,080a08abb7
 1402,Feb 8,Broom star east of Kui,"Jacopo de Delayto, Este Annals, 1402",excerpt: https://archive.org/details/RerumItalicarumScriptores18/page/n521,,used,2026-12-25,080a08abb7
 1402,Feb 8,Broom star east of Kui,Jeungbo munheon bigo 6,excerpt: https://archive.org/details/chungbomunhonpig048800/page/n51,,used,2026-12-25,080a08abb7
+1402,Feb 8,Broom star east of Kui,"Pingré 1783, p. 451",Pingre:1783a,p. 451,checked,2026-12-31,721f9be568
 1402,Feb 8,Broom star east of Kui,Pskov First Chronicle 6911,excerpt: https://archive.org/details/4_20241122/page/n151,,used,2026-12-25,080a08abb7
 1402,Feb 8,Broom star east of Kui,Suprasl chronicle 6910,excerpt: https://archive.org/details/4_20241122/page/n151,,used,2026-12-25,080a08abb7
 1402,Feb 8,Broom star east of Kui,"Walsingham, English History, 1402",excerpt: https://archive.org/details/historiaanglican02wals/page/n279,,used,2026-12-25,080a08abb7
@@ -6211,10 +6220,8 @@ year,when,title,citation,key,where,level,checked,print
 1403,Feb 16,"Red vapors east, white vapor west","Taejong sillok 3/1/25, kca_10301025_001",excerpt: https://sillok.history.go.kr/id/kca_10301025_001,book 5,checked,2026-12-26,890ad3971d
 1403,Feb 16,"Red vapors east, white vapor west","Yau 1988, App. V no. 350",1988PhDT........52Y,p. 279,matched,2026-12-25,890ad3971d
 1403,Feb 17,White vapor in the north all night,"Taejong sillok 3/1/26, kca_10301026_001",wikisource,,checked,2026-12-25,baa3e6902c
-1403,Jan-Apr,Comet in Europe,Annals of Melk 1403,excerpt: https://archive.org/details/gri_33125006186635/page/n533,,used,2026-12-25,5adbcd0944
-1403,Jan-Apr,Comet in Europe,Calendar of Zwettl,excerpt: https://archive.org/details/gri_33125006186635/page/n717,,used,2026-12-25,5adbcd0944
-1403,Jan-Apr,Comet in Europe,Hasegawa 1980 no. 790,Hasegawa:1980a,p. 82,matched,2026-12-25,5adbcd0944
-1403,Jan-Apr,Comet in Europe,"Pingré 1783, p. 451",Pingre:1783a,PDF p. 471,used,2026-12-25,5adbcd0944
+1403,Jan 10-Feb 17,"Star brighter than the Moon at Bologna, probably Venus",Hasegawa 1980 no. 790,Hasegawa:1980a,p. 82,matched,2026-12-25,5adbcd0944
+1403,Jan 10-Feb 17,"Star brighter than the Moon at Bologna, probably Venus","Pingré 1783, p. 451",Pingre:1783a,p. 451,checked,2026-12-31,6ceba7bf37
 1403,Mar 8,Red vapor in the east,"Taejong sillok 3/2/16, kca_10302016_001",excerpt: https://sillok.history.go.kr/id/kca_10302016_001,book 5,checked,2026-12-26,a4d8b445e2
 1403,Mar 8,Red vapor in the east,"Yau 1988, App. V no. 351",1988PhDT........52Y,p. 279,matched,2026-12-25,a4d8b445e2
 1404,Mar 1,Bushy star in the east,Hasegawa 1980 no. 792,Hasegawa:1980a,p. 82,matched,2026-12-25,48caccef70
@@ -6547,7 +6554,7 @@ year,when,title,citation,key,where,level,checked,print
 1458,Dec 24,Star at Xing,Mingshi 27,excerpt: https://archive.org/details/nlc-892-cbm0194-367262/page/n57,,used,2026-12-25,c76008216e
 1458,Jul,Comet in Taurus,Hasegawa 1980 no. 833,Hasegawa:1980a,p. 83,matched,2026-12-25,921165c181
 1458,Jul,Comet in Taurus,Lubienietzki 1667,excerpt: https://archive.org/details/bub_gb_pip8vNxbypsC/page/n346,p. 295,checked,2026-12-26,921165c181
-1458,Jul,Comet in Taurus,"Pingré 1783, p. 466",excerpt: https://archive.org/details/comtographieou01ping/page/n485,p. 466,checked,2026-12-26,921165c181
+1458,Jul,Comet in Taurus,"Pingré 1783, p. 466",Pingre:1783a,p. 466,checked,2026-12-31,a35d1b498c
 1459,,A flame split in two over Castile,Martínez Usó & Marco Castillo 2017,Martinez-Uso:2017a,PDF p. 35,checked,2026-12-25,11a09ff95b
 1459,Oct 28,A great star with a smoking tail over Barcelona,Martínez Usó & Marco Castillo 2017,Martinez-Uso:2017a,PDF p. 35,checked,2026-12-25,663a49baea
 1460,Aug 2,Comet in Scotland,Hasegawa 1980 no. 835,Hasegawa:1980a,p. 83,matched,2026-12-25,638e52ae9b
@@ -6611,16 +6618,21 @@ year,when,title,citation,key,where,level,checked,print
 1471,Aug 22,Red-white meteor from Tianbian into Xu,"Seongjong sillok 2/8/7, kia_10208007_001",wikisource,,checked,2026-12-25,abd90ac97d
 1471,Dec 11,Meteor like a bowl,"Seongjong sillok 2/10/30, kia_10210030_001",wikisource,,checked,2026-12-25,7cd4c09c77
 1471,Dec 25,Broom star at Tiantian,"Al-Trabulsy 1993, p. 85",Al-Trabulsy:1993a,PDF p. 182,used,2026-12-25,66693bc44f
+1471,Dec 25,Broom star at Tiantian,"Balfour, Annales of Scotland, p. 196",excerpt: https://archive.org/details/historicalworkso01balf,p. 196,checked,2026-12-31,e0b052c86f
 1471,Dec 25,Broom star at Tiantian,"Chikanaga kyoki, 1472",excerpt: https://dl.ndl.go.jp/pid/3450587/1/18,,used,2026-12-25,66693bc44f
 1471,Dec 25,Broom star at Tiantian,"Daijoin jisha zojiki, 1472",excerpt: https://dl.ndl.go.jp/pid/3450587/1/19,,used,2026-12-25,66693bc44f
 1471,Dec 25,Broom star at Tiantian,Hasegawa 1980 no. 847,Hasegawa:1980a,p. 83,matched,2026-12-25,66693bc44f
+1471,Dec 25,Broom star at Tiantian,Hasegawa 1980 no. 848,Hasegawa:1980a,p. 83,matched,2026-12-25,986a3984a2
+1471,Dec 25,Broom star at Tiantian,Hasegawa 1980 no. 849,Hasegawa:1980a,p. 83,matched,2026-12-25,5f5200a3c6
 1471,Dec 25,Broom star at Tiantian,Hevelius 1668,Hevelius:1668a,pp. 838-840,checked,2026-12-27,5b3a791f2d
 1471,Dec 25,Broom star at Tiantian,Ho 1962 no. 530,Ho:1962a,p. 206,checked,2026-12-25,66693bc44f
 1471,Dec 25,Broom star at Tiantian,"Ibn Iyas, Bada'i' al-zuhur",excerpt: https://archive.org/details/in.ernet.dli.2015.322928/page/n138,,used,2026-12-25,66693bc44f
 1471,Dec 25,Broom star at Tiantian,Jeungbo munheon bigo 6,excerpt: https://archive.org/details/chungbomunhonpig048800/page/n52,,used,2026-12-25,66693bc44f
 1471,Dec 25,Broom star at Tiantian,Kak 2003,Kak:2003a,PDF p. 2,used,2026-12-25,66693bc44f
 1471,Dec 25,Broom star at Tiantian,"Kim Jong-jik, Jeompiljae jip 7",excerpt: https://db.itkc.or.kr/dir/node?dataId=ITKC_MO_0066A_0070_010_0360,,used,2026-12-25,66693bc44f
+1471,Dec 25,Broom star at Tiantian,"Miechowita, Chronica Polonorum 4",excerpt: https://archive.org/details/chronicaabortupo00miec/page/n321,,checked,2026-12-31,e0b052c86f
 1471,Dec 25,Broom star at Tiantian,Mingshi 27,excerpt: https://archive.org/details/nlc-892-cbm0194-367262/page/n60,,used,2026-12-25,66693bc44f
+1471,Dec 25,Broom star at Tiantian,"Pingré 1783, p. 476",Pingre:1783a,p. 476,checked,2026-12-31,e0b052c86f
 1471,Dec 25,Broom star at Tiantian,Pskov First Chronicle 6980,excerpt: https://archive.org/details/polnoesobranierusskihletopisejizdannoep88/page/n182,,used,2026-12-25,66693bc44f
 1471,Dec 25,Broom star at Tiantian,"Regiomontanus, Scripta clarissimi mathematici",excerpt: https://archive.org/details/ARes35402/page/n97,,used,2026-12-25,66693bc44f
 1471,Dec 25,Broom star at Tiantian,Sofia Second Chronicle 6980,excerpt: https://archive.org/details/polnoesobranierusskihletopisejizdannoep88/page/n182,,used,2026-12-25,66693bc44f
@@ -6638,14 +6650,9 @@ year,when,title,citation,key,where,level,checked,print
 1471,autumn,Comet in Virgo,Hevelius 1668,Hevelius:1668a,p. 837,checked,2026-12-27,68b8f6ad96
 1471,autumn,Comet in Virgo,"Miechowita, Chronica Polonorum 4",excerpt: https://archive.org/details/chronicaabortupo00miec/page/n321,,used,2026-12-25,e7513d914d
 1472,Jun 15,Bowl-sized meteor from the zenith to the south-east,"Seongjong sillok 3/5/9, kia_10305009_001",wikisource,,checked,2026-12-25,4dc3b35277
-1472,Mar,Comet in Aries,Hasegawa 1980 no. 848,Hasegawa:1980a,p. 83,matched,2026-12-25,986a3984a2
-1472,Mar,Comet in Aries,"Miechowita, Chronica Polonorum 4",excerpt: https://archive.org/details/chronicaabortupo00miec/page/n321,,used,2026-12-25,986a3984a2
 1472,Mar 1,A great flaming beam at night in southern Italy,"Angelus de Tummulillis, Notabilia temporum",excerpt: https://archive.org/details/notabiliatemporu00tumm/page/n207,,checked,2026-12-25,6af7498b9c
 1473,,A light like the Sun at Siena,"Tommaso Fecini, Cronaca senese",excerpt: https://archive.org/details/p6brerumitalicarums15card/page/n323,,checked,2026-12-25,93c3310215
 1473,Feb 3,Two great lights came down from the sky at Paris,"Jean de Roye, Chronique scandaleuse",excerpt: https://archive.org/details/journaldejeande02royegoog/page/n338,,checked,2026-12-25,0b3f3c1010
-1473,Jan,Comet in Europe,Hasegawa 1980 no. 849,Hasegawa:1980a,p. 83,matched,2026-12-25,5f5200a3c6
-1473,Jan,Comet in Europe,"Miechowita, Chronica Polonorum 4",excerpt: https://archive.org/details/chronicaabortupo00miec/page/n324,,used,2026-12-25,5f5200a3c6
-1473,Jan,Comet in Europe,"Pingré 1783, p. 476",Pingre:1783a,PDF p. 497,used,2026-12-25,5f5200a3c6
 1474,Aug 14,A star with a long tail for forty minutes,"Al-Trabulsy 1993, p. 86",Al-Trabulsy:1993a,PDF p. 94,checked,2026-12-25,c19e675b85
 1474,Aug 14,A star with a long tail for forty minutes,"Ibn Iyas, Bada'i' al-zuhur",excerpt: https://archive.org/details/in.ernet.dli.2015.322928/page/n157,,used,2026-12-25,c19e675b85
 1474,Aug 14,A star with a long tail for forty minutes,"al-Malati, Nayl al-amal",excerpt: https://shamela.ws/book/17097/2562,,used,2026-12-25,c19e675b85
