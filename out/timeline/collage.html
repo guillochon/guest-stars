@@ -371,7 +371,9 @@ function show() {
     } else if (!near && b.node && !b.node.contains(document.activeElement)) { b.node.remove(); b.node = null; }
   }
   if (jumped && Math.abs(jumped.y - scrollY) < 3) { jump.value = jumped.f; return; } // stays as chosen until the next scroll
-  const here = bands.find(b => b.top + b.H > up + TOP + 40); if (here) jump.value = ITEMS[here.from].e.file;
+  // The century in the middle of the screen; at the start of the page, the first one.
+  const line = up + TOP + Math.min(scrollY, (vh - TOP) / 2), here = bands.find(b => b.top + b.H > line);
+  if (here) jump.value = ITEMS[here.from + Math.max(0, Math.floor((line - here.top) / here.H * here.n))].e.file;
 }
 let asked = false, jumped = null;
 const ask = () => { if (!asked) { asked = true; requestAnimationFrame(() => { asked = false; show(); }); } };
