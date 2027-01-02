@@ -143,16 +143,28 @@ def test_collage_shows_every_excerpt():
     page = (dest / "collage.html").read_text(encoding="utf-8")
     assert 'href="collage.html"' in (dest / "index.html").read_text(encoding="utf-8")
     assert not re.search(r"__[A-Z_]+__", page), "a placeholder was not filled in"
-    tiles, files = [], {}
+    tiles, sizes, files = [], [], {}
     for year, when, title, kind, name, _, _, small in json.loads(re.search(r'<script type="application/json" id="data">(.*?)</script>', page, re.S).group(1)):
         if name not in files:
             files[name] = json.loads((dest / "excerpts" / f"{name}.json").read_text(encoding="utf-8"))
         words = files[name][f"{year}|{when}|{title}"]
         assert kind in TYPE_LABEL and len(words) == len(small)
         for s, r in zip(small, words):
-            assert s[0] == r["short"] and (s[1:3] + s[5:] == [r["w"], r["h"], r["image"]] if r.get("image") else len(s) == 3 and s[1])
+            assert s[0] == r["short"] and (s[1:3] + s[5:6] == [r["w"], r["h"], r["image"]] if r.get("image") else len(s) == 3 and s[1])
             tiles.append((year, when, title, r["short"], r.get("image")))
+            sizes.append((r["image"], s[6]) if r.get("image") else None)
     assert sorted(tiles, key=str) == sorted(((r["year"], r["when"], r["title"], r["short"], r.get("image")) for r in rows()), key=str)
+    # The pictures come in few files, since the host refuses a reader who asks for thousands. Each cut is one whole picture.
+    packs = json.loads(re.search(r"const PACKS = (.*?);", page).group(1))
+    assert len(packs) < 200 and sum(n for _, n in packs) == len(tiles)
+    assert {name for name, _ in packs} == {p.stem for p in (dest / "packs").glob("*.bin")}
+    todo = iter(sizes)
+    for name, n in packs:
+        body, at = (dest / "packs" / f"{name}.bin").read_bytes(), 0
+        for image, size in filter(None, [next(todo) for _ in range(n)]):
+            assert body[at:at + size] == (dest / "excerpts" / f"{image}.webp").read_bytes(), image
+            at += size
+        assert at == len(body)
 
 
 def test_light_curves():

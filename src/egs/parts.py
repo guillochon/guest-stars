@@ -82,13 +82,14 @@ DIALOG_CSS = r"""#bigmap { box-sizing: border-box; width: 100vw; max-width: none
 #bigmap .close { flex: none; min-height: 40px; padding: 4px 16px; border: 1px solid var(--rule); background: none; color: inherit; font-family: var(--body); font-size: 16px; cursor: pointer; }
 """
 
-# A page that uses this defines recHome, the address of the timeline page, and has the dialog #bigmap.
+# A page that uses this defines recHome, the address of the timeline page, and recSrc, which gives the
+# address of a picture, and it has the dialog #bigmap.
 RECS_JS = r"""const recFiles = {};
 const recGet = n => fetch(`excerpts/${n}.json`).then(r => { if (!r.ok) throw r.status; return r.json(); });
 const recLoad = n => recFiles[n] ||= recGet(n).catch(() => new Promise(r => setTimeout(r, 1200)).then(() => recGet(n))).catch(x => { delete recFiles[n]; throw x; });
 const recMark = s => s.split("==").map((t, i) => { const n = document.createElement(i % 2 ? "mark" : "span"); n.textContent = t; return n; });
 const recBoxes = r => r.box.map(b => { const i = document.createElement("i"); ["left", "top", "width", "height"].forEach((k, j) => i.style[k] = b[j] * 100 + "%"); return i; });
-const recImg = r => { const m = new Image(r.w, r.h); m.src = "excerpts/" + r.image + ".webp"; m.alt = "Lines from " + r.work + ", " + r.who; return m; };
+const recImg = r => { const m = new Image(r.w, r.h); m.src = recSrc(r.image); m.alt = "Lines from " + r.work + ", " + r.who; return m; };
 function recLine(cls, label, body) { const p = document.createElement("p"); p.className = cls; if (label) { const l = document.createElement("span"); l.className = "lab"; l.textContent = label; p.append(l); } p.append(...[].concat(body)); return p; }
 function recBig(r) {
   const d = document.createElement("div"); d.className = "bigshot"; d.append(recImg(r), ...recBoxes(r));

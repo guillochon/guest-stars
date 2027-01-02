@@ -2,14 +2,20 @@
 
 ``build`` runs after ``excerpts.build`` and reads the files that it wrote. The page holds only what it needs to lay
 out the wall; the words of an excerpt load from those files when it is selected.
+
+GitHub Pages refuses a reader who asks for thousands of files, so the wall does not load its pictures one by one.
+``pack`` joins them, in the order of the wall, into files of about a megabyte in out/timeline/packs/. They are not in
+git: every build writes them, also the one that publishes the site.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 from pathlib import Path
 
 from .parts import fill
 
+PACK = 1_200_000  # bytes of a pack, about
 QUOTE = 180  # characters of a record without a picture that its tile shows
 
 PAGE = r"""<!DOCTYPE html>
@@ -61,6 +67,7 @@ a { color: var(--rubric); text-underline-offset: 2px; }
 .side .bar button:disabled { opacity: .35; cursor: default; }
 .side .bar button:focus-visible, .head select:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
 .side .shut { display: none; }
+.note { position: fixed; left: 12px; bottom: 12px; z-index: 1; padding: 6px 12px; background: var(--panel); border: 1px solid var(--rule); font-size: 15px; }
 .side .when { font-size: 15px; color: var(--muted); }
 .side h2 { margin: 2px 0 4px; font-family: var(--display); font-weight: 400; font-size: 27px; line-height: 1.15; }
 .side .go { margin-bottom: 14px; font-size: 16px; }
@@ -98,12 +105,16 @@ __DIALOG_CSS__
     <div id="info" aria-live="polite"></div>
   </aside>
 </div>
+<p class="note" id="note" role="status" hidden></p>
 <dialog id="bigmap" aria-labelledby="bigmaptitle"><div class="bar"><h2 id="bigmaptitle"></h2><button class="close" type="button">Close</button></div><div id="bigmapbody"></div></dialog>
 <script type="application/json" id="data">__DATA__</script>
 <script>
 const TYPES = __TYPES__;
+const PACKS = __PACKS__; // the name of each pack of pictures, and how many excerpts it covers
 const recHome = "./"; // where the links to the timeline page lead
 const bigmap = document.getElementById("bigmap");
+const urls = new Map(); // the pictures of the packs that are loaded
+const recSrc = name => urls.get(name) || "excerpts/" + name + ".webp";
 __RECS_JS__
 /* layout: begin */
 // The wall is a stack of bands, each as wide as the wall. A band takes the next excerpts in order and nests them
@@ -189,14 +200,51 @@ function band(items, from, W) {
 const EVENTS = [], ITEMS = [];
 for (const [year, when, title, type, file, computed, cultures, list] of JSON.parse(document.getElementById("data").textContent)) {
   const e = {year, when, title, type, file, computed, cultures, key: [year, when, title].join("|"), count: list.length}; EVENTS.push(e);
-  list.forEach((r, n) => ITEMS.push(typeof r[1] === "number" ? {e, n, short: r[0], w: r[1], h: r[2], x: r[3], y: r[4], image: r[5]}
+  list.forEach((r, n) => ITEMS.push(typeof r[1] === "number" ? {e, n, short: r[0], w: r[1], h: r[2], x: r[3], y: r[4], image: r[5], size: r[6]}
     : {e, n, short: r[0], q: r[1], lang: r[2], wide: /^(zh|ja|ko)$/.test(r[2])}));
 }
+{ let i = 0; PACKS.forEach(([, n], k) => { for (let at = 0; n--; i++) { ITEMS[i].pack = k; if (ITEMS[i].image) { ITEMS[i].at = at; at += ITEMS[i].size; } } }); }
 const yr = y => y < 0 ? (-y) + " BCE" : y + " CE";
 const idOf = it => it.image || it.e.key + "|" + it.n;
 const wall = document.getElementById("wall"), side = document.getElementById("side"), info = document.getElementById("info"), jump = document.getElementById("jump");
 const narrow = matchMedia("(max-width: 860px)"), TOP = 54; // the height of the bar at the top, --top
 let bands = [], tall = 0, width = 0, picked = -1;
+
+// The pictures come in packs, a few requests for a screen and not one for each tile: the host refuses a reader who
+// asks for thousands of files. Only the packs of bands that stay near the screen for a moment are loaded, two at a
+// time and the nearest first. After a refusal we ask for nothing for a while, and longer each time.
+const AT_ONCE = 2, KEEP = 60, packs = new Map(), note = document.getElementById("note");
+let soon = 0, busy = 0, wait = 0, until = 0;
+const want = (ms = 150) => { clearTimeout(soon); soon = setTimeout(fetchPacks, Math.max(ms, until - Date.now())); };
+function fetchPacks() {
+  const mid = innerHeight / 2 - wall.getBoundingClientRect().top, need = new Set();
+  bands.filter(b => b.node).sort((a, b) => Math.abs(a.top + a.H / 2 - mid) - Math.abs(b.top + b.H / 2 - mid))
+    .forEach(b => b.node.querySelectorAll("img[data-pack]").forEach(m => need.add(+m.dataset.pack)));
+  for (const k of need) {
+    if (busy >= AT_ONCE) return;
+    if (packs.has(k)) continue;
+    busy++; packs.set(k, null);
+    fetch(`packs/${PACKS[k][0]}.bin`).then(r => { if (!r.ok) throw r.status; return r.arrayBuffer(); }).then(body => {
+      const mine = ITEMS.filter(it => it.pack === k && it.image);
+      mine.forEach(it => urls.set(it.image, URL.createObjectURL(new Blob([new Uint8Array(body, it.at, it.size)], {type: "image/webp"}))));
+      packs.set(k, mine); wait = 0; note.hidden = true;
+      wall.querySelectorAll(`img[data-pack="${k}"]`).forEach(m => { m.src = urls.get(m.dataset.name); delete m.dataset.pack; });
+      forget();
+    }).catch(() => {
+      packs.delete(k); wait = Math.min(600, wait * 2 || 30); until = Date.now() + wait * 1000;
+      note.textContent = "Some pictures could not be loaded. The page will try again in a little while."; note.hidden = false;
+    }).finally(() => { busy--; want(0); });
+  }
+}
+// Let go of the packs loaded longest ago, so that a long scroll does not fill the memory.
+function forget() {
+  const used = new Set(bands.filter(b => b.node).flatMap(b => b.tiles.map((_, j) => ITEMS[b.from + j].pack)));
+  for (const [k, mine] of packs) {
+    if (packs.size <= KEEP) return;
+    if (!mine || used.has(k)) continue;
+    mine.forEach(it => { URL.revokeObjectURL(urls.get(it.image)); urls.delete(it.image); }); packs.delete(k);
+  }
+}
 
 // Lay out bands until `enough` says so, or to the end.
 function grow(enough) {
@@ -212,7 +260,7 @@ function tile(it, i, [l, t, w, h]) {
   b.style.cssText = `left:${l}px;top:${t}px;width:${w}px;height:${h}px`;
   b.title = `${yr(it.e.year)}: ${it.e.title}\n${it.short}`; b.setAttribute("aria-label", `${it.short}. ${yr(it.e.year)}: ${it.e.title}`);
   if (it.image) {
-    const m = new Image(); m.alt = ""; m.decoding = "async"; m.src = "excerpts/" + it.image + ".webp";
+    const m = new Image(), src = urls.get(it.image); m.alt = ""; m.decoding = "async"; if (src) m.src = src; else { m.dataset.pack = it.pack; m.dataset.name = it.image; }
     // Only the longest strips are cut: then the marked words stay in the middle.
     const scale = Math.max(w / it.w, h / it.h), at = (c, seen) => seen > .995 ? 50 : 100 * Math.min(1, Math.max(0, (c - seen / 2) / (1 - seen)));
     m.style.objectPosition = `${at(it.x, w / (it.w * scale))}% ${at(it.y, h / (it.h * scale))}%`; b.append(m);
@@ -234,7 +282,7 @@ function show() {
       b.node = document.createElement("div"); b.node.style.cssText = `position:absolute;left:0;top:${b.top}px`;
       b.node.append(...b.tiles.map((r, j) => tile(ITEMS[b.from + j], b.from + j, r)));
       const after = bands.find(o => o.top > b.top && o.node); wall.insertBefore(b.node, after ? after.node : null);
-      b.node.querySelectorAll(".text").forEach(fitText);
+      b.node.querySelectorAll(".text").forEach(fitText); want();
     } else if (!near && b.node && !b.node.contains(document.activeElement)) { b.node.remove(); b.node = null; }
   }
   if (jumped && Math.abs(jumped.y - scrollY) < 3) { jump.value = jumped.f; return; } // stays as chosen until the next scroll
@@ -335,12 +383,40 @@ def quote(text: str) -> str:
     return words if len(words) <= QUOTE else words[:QUOTE].rsplit(" ", 1)[0] + " …"
 
 
-def small(r: dict) -> list:
-    """What the wall needs of an excerpt: its size and the middle of its marked words, or a quotation."""
+def small(r: dict, images: Path) -> list:
+    """What the wall needs of an excerpt: its size, the middle of its marked words, its picture and the bytes of that, or a quotation."""
     if not r.get("image"):
         return [r["short"], quote(r["text"]), r["lang"]]
     x, y, w, h = (r["box"] or [[0, 0, 1, 1]])[0]
-    return [r["short"], r["w"], r["h"], round(x + w / 2, 2), round(y + h / 2, 2), r["image"]]
+    return [r["short"], r["w"], r["h"], round(x + w / 2, 2), round(y + h / 2, 2), r["image"], (images / f"{r['image']}.webp").stat().st_size]
+
+
+def pack(tiles: list[list], dest: Path) -> list[list]:
+    """Join the pictures of the wall into packs; returns the name of each and how many tiles it covers.
+
+    A name comes from the content, so a page never cuts its pictures from a pack of another build."""
+    out, body, count = [], bytearray(), 0
+    folder = dest / "packs"
+    folder.mkdir(exist_ok=True)
+
+    def close() -> None:
+        name = hashlib.sha256(body).hexdigest()[:12]
+        if not (path := folder / f"{name}.bin").exists() or path.stat().st_size != len(body):
+            path.write_bytes(body)
+        out.append([name, count])
+
+    for t in tiles:
+        if len(body) >= PACK:
+            close()
+            body, count = bytearray(), 0
+        if isinstance(t[1], int):
+            body += (dest / "excerpts" / f"{t[5]}.webp").read_bytes()
+        count += 1
+    close()
+    for old in folder.glob("*.bin"):
+        if old.stem not in {name for name, _ in out}:
+            old.unlink()
+    return out
 
 
 def build(events: list[dict], dest: Path, types: dict[str, str]) -> int:
@@ -353,9 +429,10 @@ def build(events: list[dict], dest: Path, types: dict[str, str]) -> int:
             files[name] = json.loads((dest / "excerpts" / f"{name}.json").read_text(encoding="utf-8"))
         if rows := files[name].get(f"{e['year']}|{e['when']}|{e['title']}"):
             data.append([e["year"], e["when"], e["title"], e["type"], name, int(bool(e.get("computed"))),
-                         ", ".join(e["cultures"]), [small(r) for r in rows]])
+                         ", ".join(e["cultures"]), [small(r, dest / "excerpts") for r in rows]])
     count = sum(len(d[-1]) for d in data)
     page = (fill(PAGE).replace("__COUNT__", f"{count:,}").replace("__TYPES__", json.dumps(types))
+            .replace("__PACKS__", json.dumps(pack([s for d in data for s in d[-1]], dest), separators=(",", ":")))
             .replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")))
     (dest / "collage.html").write_text(page, encoding="utf-8", newline="\n")
     return count

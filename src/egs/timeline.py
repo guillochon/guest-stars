@@ -1028,6 +1028,7 @@ document.querySelectorAll(".fold").forEach(b => b.addEventListener("click", () =
 
 // Excerpts: the lines of the record itself, best witness first. Words and images load when an event is opened.
 const recHome = ""; // where the links to the timeline page lead
+const recSrc = name => "excerpts/" + name + ".webp";
 __RECS_JS__
 function recShow(e, maps) {
   recLoad(e.x).then(d => { const list = d[[e.year, e.when, e.title].join("|")]; if (list && maps.isConnected) maps.append(recSection(e, list)); }, () => {

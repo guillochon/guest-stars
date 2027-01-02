@@ -9,3 +9,5 @@ scix_fulltext/
 .claude/
 papers/
 social/
+# The pictures of the collage in packs: every build writes them (src/egs/collage.py)
+out/timeline/packs/
