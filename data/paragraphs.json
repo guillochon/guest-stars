@@ -402,13 +402,20 @@
   "year": 1529,
   "when": "Jan 24",
   "title": "Long star across the sky",
-  "summary": "In late January 1529 a long pale light, probably the tail of a comet, was seen in the evening sky of China. A Korean writer recalled it later, and a letter from Italy may speak of the same comet.",
+  "summary": "In late January 1529 a long pale light, probably the tail of a comet, was seen in the evening sky of China. A Portuguese fleet off Bombay very probably saw it in February. A Korean writer recalled it later, and a letter from Italy may speak of the same comet.",
   "move": {
    "It may be the same object": "rome",
    "In Sicily a historian": "rome",
    "The zodiacal light": "study",
    "The light was probably": "study",
-   "On 1 March the emperor": "china"
+   "On 1 March the emperor": "china",
+   "In India a Portuguese fleet lay off Bombay": "meso",
+   "Diogo de Couto reports a white, shining sign": "meso",
+   "It ran from northwest to southeast, with its point toward Diu": "meso",
+   "Couto calls it a comet, and adds": "meso",
+   "Couto wrote some 70 years later": "meso",
+   "By our calculation the stars that the Chinese name stood over Bombay": "meso",
+   "It was very probably the same light.": "meso"
   }
  },
  {
@@ -433,7 +440,10 @@
   "title": "Broom star at Wuche",
   "summary": "This comet of the summer of 1533 was seen from China to Russia. In Peru the captive Atahualpa took it for a sign of his death.",
   "move": {
-   "The town chronicle of Iglau": "rome"
+   "The town chronicle of Iglau": "rome",
+   "A Spanish report that Gonzalo": "americas",
+   "About 20 days before the end": "americas",
+   "Atahualpa said that a great lord": "americas"
   }
  },
  {
@@ -620,7 +630,15 @@
    "It rose so near the Sun": "japan",
    "Meyer and Kronk think that the Manila": "china",
    "The Vietnamese ministers": "china",
-   "The chronicle of King Susenyos": "meso"
+   "The chronicle of King Susenyos": "meso",
+   "Two Spanish captains": "americas",
+   "Their caravels were": "americas",
+   "Their log for 6": "americas",
+   "They saw it again on the 7th": "americas",
+   "The log gives no hour": "americas",
+   "By our calculation the comet of the Kreutz": "americas",
+   "Its head was at the horizon": "americas",
+   "The great comet that followed was": "americas"
   }
  },
  {
@@ -636,7 +654,11 @@
    "Ho Peng Yoke dates": "china",
    "One came out on 9": "meso",
    "Pagans outside": "meso",
-   "The Jesuit Pedro": "meso"
+   "The Jesuit Pedro": "meso",
+   "In India Manuel de Faria": "meso",
+   "The second looked north and was shaped": "meso",
+   "The Jesuit Nicolas Trigault": "meso",
+   "By February 1619 merchants": "meso"
   }
  },
  {
@@ -658,7 +680,10 @@
   "title": "Comet in Orion",
   "summary": "This comet was seen from the middle of December 1652 into January 1653. It passed through Orion and on toward the Pleiades, and it was followed from Mexico and Brazil to Korea and the Cape of Good Hope.",
   "move": {
-   "It was seen in Europe and China": "summary"
+   "It was seen in Europe and China": "summary",
+   "On Banda, in the": "china",
+   "It had been seen every night throughout": "china",
+   "On Formosa (now Taiwan)": "china"
   }
  },
  {
@@ -687,7 +712,28 @@
    "The Jesuits at Quebec": "americas",
    "Seen across Europe": "summary",
    "The court chronicle of Manipur": "meso",
-   "Late in 1665 Hayashi": "japan"
+   "Late in 1665 Hayashi": "japan",
+   "On 16 December it rose in": "meso",
+   "It looked like a planet": "meso",
+   "It went through Hydra": "meso",
+   "By our calculation the comet was then about one": "meso",
+   "They measured it 74": "china",
+   "By our calculation both heights": "china",
+   "The king and the whole": "china",
+   "On Formosa (now Taiwan) the Dutch garrison": "china",
+   "The interpreters there were not": "japan",
+   "By the end of December the tail pointed": "japan",
+   "In Korea the Dutch castaway": "korea",
+   "One stood in the southeast for about": "korea",
+   "Both were probably this comet": "korea",
+   "The court was so alarmed": "korea",
+   "Near the sea no light": "korea",
+   "Many people ate up": "korea",
+   "They asked the Dutch again": "korea",
+   "In Ceylon the English prisoner": "meso",
+   "Knox remembered that the star": "meso",
+   "Its tail had pointed to the west before": "meso",
+   "By our calculation the tail did turn": "meso"
   }
  },
  {
@@ -709,7 +755,15 @@
   "title": "Comet of 1668",
   "summary": "In March 1668 a long tail stood in the western sky after sunset, and most people who saw it could find no head. It was reported from Europe, East Asia, Arabia, West Africa and the Americas.",
   "move": {
-   "It was seen in Europe": "summary"
+   "It was seen in Europe": "summary",
+   "It was very clear, stood": "meso",
+   "They could find no star at its end": "meso",
+   "It was like a rod that stretched": "meso",
+   "In Kongo the people who worked": "meso",
+   "Carli calls it one of": "meso",
+   "In Ceylon Robert Knox describes": "meso",
+   "The king of Kandy sent": "meso",
+   "Knox dates this to February 1666": "meso"
   }
  },
  {
@@ -728,7 +782,9 @@
   "when": "Nov",
   "title": "Great comet of 1680 (Kirch)",
   "summary": "The great comet of 1680, with a very long tail, was seen before dawn in November and, after it had passed the Sun, in the evening from late December.",
-  "move": {"It had a dull body": "americas", "By our calculation it was then about": "americas", 
+  "move": {
+   "It had a dull body": "americas",
+   "By our calculation it was then about": "americas",
    "In the Moluccas the crew": "china",
    "On the second night it was brighter": "china",
    "The clerks at Banda": "china",
@@ -736,7 +792,17 @@
    "By our calculation it had passed": "china",
    "In Arakan": "china",
    "The entry stands under the 10th": "china",
-   "The comet was in the west only": "china"
+   "The comet was in the west only": "china",
+   "Off the north coast of Celebes": "china",
+   "On 19 January 1681 it stood 42½": "china",
+   "On 5 February it was very faint": "china",
+   "By our calculation the four distances": "china",
+   "At Malacca, on the Malay": "china",
+   "It was 7 degrees 18": "china",
+   "At Kupang on Timor": "china",
+   "On 12 January it stood there": "china",
+   "At Sillida on Sumatra": "china",
+   "On the Malabar Coast of India the Dutch wrote": "meso"
   }
  },
  {
@@ -744,10 +810,17 @@
   "when": "Aug",
   "title": "Strange star moving to Liu",
   "summary": "In August and September 1686 a comet of about magnitude 1 was seen before dawn, from Asia to the Cape of Good Hope and Suriname.",
-  "move": {"Kaempfer does not name": "meso", "Near Gamron": "meso", 
+  "move": {
+   "Kaempfer does not name": "meso",
+   "Near Gamron": "meso",
    "At Banda in the Moluccas": "china",
    "By our calculation the comet rose": "meso",
-   "A ship brought word": "americas"
+   "A ship brought word": "americas",
+   "On Ambon, in the same islands": "china",
+   "Their letter of 9 October": "china",
+   "By our calculation it passed about 7 degrees from Sirius": "china",
+   "In Tonkin (northern Vietnam)": "china",
+   "In Siam the Dutch": "china"
   }
  },
  {
@@ -759,7 +832,17 @@
    "By our calculation the comet's head was then still": "meso",
    "It was seen in Europe and Japan": "summary",
    "Dutch church visitors": "china",
-   "By our calculation the comet's head was still": "china"
+   "By our calculation the comet's head was still": "china",
+   "A Dutch ship at anchor off Ternate": "china",
+   "The tail was 45 degrees": "china",
+   "The head rose a little after Venus": "china",
+   "By our calculation the compass bearings": "china",
+   "At Banda many soldiers saw it": "china",
+   "On 20 December their chief": "china",
+   "Clouds and rain kept the Dutch": "china",
+   "It was seen at Banda from 9 to 26": "china",
+   "At Ternate the curved": "china",
+   "It was last seen there on 22": "china"
   }
  },
  {
@@ -790,13 +873,18 @@
   "when": "Feb",
   "title": "Comet 1702a",
   "summary": "In February and early March 1702 the long tail of a comet was seen from Europe, India, Ceylon, the Moluccas, East Asia and the Americas.",
-  "move": {"In Congo the Capuchin": "meso", 
+  "move": {
+   "In Congo the Capuchin": "meso",
    "At Ternate in the Moluccas": "china",
    "On Ceylon": "meso",
    "At the end of the month": "meso",
    "On 7 March the comet": "meso",
    "After that the Moon": "meso",
-   "It was also recorded in Korea": "summary"
+   "It was also recorded in Korea": "summary",
+   "At Bantam on Java it was seen about": "china",
+   "It set before nine": "china",
+   "In the Gulf of Pegu, off": "china",
+   "On the 28th, at 15 degrees": "china"
   }
  },
  {
@@ -811,7 +899,22 @@
    "The Toan thu gives": "china",
    "The Georgian historian Papuna": "meso",
    "It was seen in Kartli": "meso",
-   "A Japanese list of sky events": "japan"
+   "A Japanese list of sky events": "japan",
+   "The Dutch ship Crabbendijk": "meso",
+   "Its journal notes it in the North": "meso",
+   "The Dutch at the Cape of Good Hope saw it in March": "meso",
+   "On 10 April the ship Knappenhof": "meso",
+   "By our calculation the comet stood low in the east-southeast": "meso",
+   "In the Indian Ocean a member": "meso",
+   "It was near the eastern horizon": "meso",
+   "In less than two weeks the tail": "meso",
+   "The head was so bright that": "meso",
+   "The writer measured": "meso",
+   "By our calculation the distance was within": "meso",
+   "Another Dutch ship, at 28": "meso",
+   "Its tail was narrower": "meso",
+   "Nicolaas Struyck, who printed": "meso",
+   "By our calculation the comet of 1744 rose": "meso"
   }
  },
  {
@@ -825,7 +928,24 @@
    "It was also recorded in China": "china",
    "Tupaia, the navigator": "oceania",
    "At Newport, Rhode Island": "americas",
-   "In the south of Vietnam": "china"
+   "In the south of Vietnam": "china",
+   "The Brahmins wondered": "meso",
+   "Le Gentil foretold": "meso",
+   "On the Atlantic the Spanish": "rome",
+   "The Dutch ship Castor": "rome",
+   "Off the coast of Madagascar": "meso",
+   "Alexandre-Gui Pingré followed it at sea": "rome",
+   "On 4 September he thought": "rome",
+   "On the morning of 11 September": "rome",
+   "Both saw it curved": "rome",
+   "Ahutoru, a man of Tahiti": "oceania",
+   "Ahutoru told Bougainville": "oceania",
+   "They called a comet evetou-eave": "oceania",
+   "In the Indian Ocean, west of Sumatra": "meso",
+   "It was like a hazy star of the second": "meso",
+   "Stavorinus measured it 50": "meso",
+   "By our calculation these distances were": "meso",
+   "At the beginning of November Stavorinus": "meso"
   }
  },
  {
@@ -836,7 +956,10 @@
   "move": {
    "John Warren observed": "meso",
    "The astrologers' diary of Siam": "china",
-   "At Salem, Massachusetts": "americas"
+   "At Salem, Massachusetts": "americas",
+   "Two missionaries, Benjamin Kohlmeister": "americas",
+   "On the clear night of 8 September": "americas",
+   "By our calculation it stood there": "americas"
   }
  },
  {
@@ -857,7 +980,10 @@
   "summary": "A storm of Leonid meteors came before dawn on 13 November 1833. Many peoples of the Plains named the winter for it.",
   "move": {
    "Over North America": "summary",
-   "Denison Olmsted": "study"
+   "Denison Olmsted": "study",
+   "In Greenland the director": "americas",
+   "The Greenlanders had been frightened": "americas",
+   "The French officer who heard": "americas"
   }
  },
  {
@@ -870,7 +996,44 @@
    "It was also recorded in Japan": "summary",
    "Its tail could": "summary",
    "At Rio de Janeiro many": "americas",
-   "In central Arabia": "meso"
+   "In central Arabia": "meso",
+   "On the Atlantic the Dutch ship Walvisch": "rome",
+   "In the far south, near 69": "rome",
+   "They logged it as a beam": "rome",
+   "In the Atlantic a British ship": "rome",
+   "From four American whalers": "americas",
+   "In the log of the William Thompson": "americas",
+   "Two evenings later a large": "americas",
+   "On 3 March a bright comet was also": "americas",
+   "The log of the Hibernia": "americas",
+   "On 10 March it was found": "americas",
+   "The Cortes lay at Tahiti": "americas",
+   "At Ningbo on the coast": "china",
+   "William Milne, a missionary who lived": "china",
+   "At Calcutta a correspondent": "meso",
+   "The ray grew brighter": "meso",
+   "On Hawaii the missionary Titus Coan": "americas",
+   "At their camp on Mauna Kea": "americas",
+   "At Kurnool in southern India": "meso",
+   "The Tungabhadra had risen": "meso",
+   "In Persia an earthquake": "meso",
+   "People attributed it to the comet": "meso",
+   "At Genadendal in South Africa": "meso",
+   "At Platberg, farther inland": "meso",
+   "On the coast of Queensland, near West Hill": "oceania",
+   "Joseph Beete Jukes, the naturalist": "oceania",
+   "At Valparaiso the tail measured 48": "americas",
+   "An earthquake was felt there while": "americas",
+   "On 4 April the comet could just": "americas",
+   "Off the Anambas Islands, between": "oceania",
+   "Brooke's printed journal dates": "oceania",
+   "From the British warship Dublin, in": "rome",
+   "Captain Tucker measured its": "rome",
+   "At Cape Coast Castle, in present-day": "meso",
+   "Off the same coast its tail": "meso",
+   "A passenger on the ship Lawrence": "rome",
+   "At Pernambuco (Recife) in Brazil": "americas",
+   "Its head was small but extremely": "americas"
   }
  },
  {
@@ -924,7 +1087,22 @@
   "title": "Great comet of 1861 (Tebbutt)",
   "summary": "In the summer of 1861 a bright comet with a very long tail stood in the northern sky. It was seen from Europe, East Asia, Siam and Australia.",
   "move": {
-   "On 5 July it was": "china"
+   "On 5 July it was": "china",
+   "In the far south of the Pacific": "oceania",
+   "Mr. Veitch, the master": "oceania",
+   "By our calculation both distances": "oceania",
+   "By 15 June the tail": "oceania",
+   "John Tebbutt had found": "oceania",
+   "Her captain, Raphael": "americas",
+   "At Seeb in Oman": "meso",
+   "By our calculation it stood about 30": "meso",
+   "In the South Atlantic the American ship Rival": "americas",
+   "The British ship Saladin": "rome",
+   "On 22 June its tail": "rome",
+   "Captain James Baillie measured": "rome",
+   "Baillie lost the comet": "rome",
+   "At Sidon, on the coast": "meso",
+   "By our calculation the places are right to two": "meso"
   }
  },
  {
@@ -951,7 +1129,23 @@
   "move": {
    "Silverman collects": "americas",
    "At Puerto de la Cruz": "rome",
-   "A European list adds": "meso"
+   "A European list adds": "meso",
+   "The southern lights reached": "meso",
+   "In Mozambique": "meso",
+   "In Africa it was also": "meso",
+   "On Mauritius, off": "meso",
+   "On Réunion, off": "meso",
+   "Near the north end of Greenland": "americas",
+   "The compass needles were disturbed all day": "americas",
+   "At a quarter past seven in the evening the horizon": "americas",
+   "Emil Bessels drew the aurora": "americas",
+   "Meldrum also printed the logs of eight": "meso",
+   "On the Olive Branch the sky": "meso",
+   "From the Oleander, southeast of Africa": "meso",
+   "Farthest north was the Pendragon": "meso",
+   "At midnight its officers wrote of": "meso",
+   "The captain of the William Fairbairn": "meso",
+   "In the West Indies Stephen Dix": "americas"
   }
  },
  {
@@ -972,7 +1166,27 @@
    "It was red below": "china",
    "After more than a month": "china",
    "It moved as far": "china",
-   "By our calculation it stood 8": "china"
+   "By our calculation it stood 8": "china",
+   "In West Africa the French doctor": "meso",
+   "It was watched there through October": "meso",
+   "From the American warship USS Essex": "americas",
+   "On 16 October, off Peru": "americas",
+   "The log of the American whaler Bartholomew": "americas",
+   "By our calculation both are right": "china",
+   "Yun Yuding wrote in a diary": "china",
+   "From the British warship Triumph, in": "rome",
+   "In the far south of the Pacific D. W.": "rome",
+   "Barker measured the distance of the comet": "rome",
+   "Officers of the Earnock in": "rome",
+   "Captain Metcalf of the British liner": "rome",
+   "On four mornings up to 3 October Metcalf": "rome",
+   "By our calculation the largest error was 2.5": "rome",
+   "At Keta, on the coast": "meso",
+   "In India a letter from Multan": "meso",
+   "The writer first saw it before sunrise": "meso",
+   "The same letter says that the astronomer at Madras": "meso",
+   "In the middle of the North Atlantic, Lieutenant": "rome",
+   "It lay in a cone of faint light": "rome"
   }
  },
  {
@@ -1060,7 +1274,559 @@
    "It was seen on the same evening": "china",
    "On 7 September the Dutch": "china",
    "Their journal calls": "china",
-   "The journal of the Cape": "meso"
+   "The journal of the Cape says": "meso",
+   "At Ayutthaya, the capital of Siam": "china",
+   "The Dutch there reported it in a letter of 10 December": "china",
+   "That fits this comet, which stood": "china"
   }
+ },
+ {
+  "year": 1723,
+  "when": "Oct",
+  "title": "Comet 1723",
+  "summary": "A comet with a short tail was seen in October 1723 in Europe, East Asia, Vietnam and Java. It passed very close to the Earth in the middle of the month.",
+  "move": {
+   "It was brightest near magnitude 3": "summary",
+   "The next night, about four": "china",
+   "The star was very small and dull": "china",
+   "On the evening of 15 October": "china",
+   "By our calculation the comet, then": "china",
+   "By our calculation the comet crossed that": "china",
+   "A Dominican in Tonkin": "china"
+  }
+ },
+ {
+  "year": 1759,
+  "when": "Apr",
+  "title": "Halley's comet",
+  "summary": "Halley's comet came back in the spring of 1759, as Edmond Halley had foretold. It was seen before dawn from the end of March and in the evening from late April.",
+  "move": {
+   "Halley's comet had gone": "rome",
+   "On 28 March the Dutch": "rome",
+   "Alexandre-Gui Pingré": "rome",
+   "On 23 April the Noordbeveland": "rome",
+   "The Dutch ship Haarlemmerhout": "rome",
+   "In the Atlantic north of": "rome",
+   "On the 27th it stood": "rome",
+   "They had seen it earlier": "rome",
+   "By our calculation the comet stood in each": "rome",
+   "It was also recorded in China": "summary",
+   "On Bourbon Mr. de La Nux": "meso",
+   "On 14 May it was down": "meso"
+  }
+ },
+ {
+  "year": 1825,
+  "when": "Oct",
+  "title": "Great comet of 1825 (Pons)",
+  "summary": "The comet was seen with the unaided eye from September to December 1825, from the Pacific and East Asia to Europe.",
+  "move": {
+   "On the Pacific east of the Marq": "oceania",
+   "Off southern Greece the chaplain": "rome",
+   "The comet was pale": "rome",
+   "By our calculation it rose": "rome",
+   "In India it was first": "meso",
+   "A Singapore newspaper wrote": "meso",
+   "The same newspaper had": "meso",
+   "On Maui in Hawaii": "oceania",
+   "The missionary William Richards": "oceania",
+   "By our calculation the comet was 9": "oceania",
+   "By our calculation it then stood about 6": "rome",
+   "On the North Pacific, east of Japan": "oceania",
+   "Hyacinthe de Bougainville gave": "oceania",
+   "Off southern Chile it was found": "americas",
+   "Frederick William Beechey describes": "americas",
+   "By our calculation it stood about one degree": "americas"
+  }
+ },
+ {
+  "year": 1853,
+  "when": "Apr",
+  "title": "Comet 1853 II",
+  "summary": "A comet passed close to the Earth at the end of April 1853 and was seen from ships in the southern oceans.",
+  "move": {
+   "At the end of April 1853": "summary",
+   "Off Cape Horn three": "americas",
+   "The Houqua saw": "americas",
+   "The Paragon saw": "americas",
+   "On 3 May, the log says": "americas",
+   "In the South Atlantic HMS Rattlesnake": "rome",
+   "By our calculation the distance from Sirius": "rome",
+   "HMS Serpent saw": "rome",
+   "Hasegawa's list puts": "study",
+   "From the British brig Penguin, off": "rome",
+   "It stood 14.5 degrees from": "rome",
+   "By our calculation that distance was 14.6": "rome",
+   "Edwards drew it with the left": "rome"
+  }
+ },
+ {
+  "year": 1853,
+  "when": "Aug",
+  "title": "Comet 1853 III",
+  "summary": "A comet with a long tail stood in the evening sky of August 1853 and was seen again before dawn in September.",
+  "move": {
+   "On the Atlantic the Dutch ship Amsterdam": "rome",
+   "The USS Dolphin saw": "rome",
+   "On Norfolk Island": "oceania",
+   "It was also recorded in Korea": "summary",
+   "At Murzuq in the Sahara": "meso",
+   "Its head was like a star of the first": "meso"
+  }
+ },
+ {
+  "year": 1858,
+  "when": "Oct",
+  "title": "Donati's comet",
+  "summary": "Donati's comet had a long tail and was seen all over the world in the autumn of 1858.",
+  "move": {
+   "On the Pacific, about 120": "oceania",
+   "Its head was yellow": "oceania",
+   "Near Ternate in the Moluccas Alfred": "china",
+   "Its tail was about 20 degrees long": "china",
+   "Wallace told his": "china",
+   "They had often heard": "china",
+   "The log of the USS Jamestown": "americas",
+   "It was also recorded in Korea": "summary",
+   "In the Canadian Arctic it was seen": "americas",
+   "Captain Leopold McClintock had it measured": "americas",
+   "The annals of Cambodia also report": "china",
+   "In the South Atlantic the officers of four": "rome",
+   "From HMS Siren it was": "rome",
+   "On the Charles stars were": "rome",
+   "Captain Trivett of the": "rome",
+   "James Clarke of the": "rome"
+  }
+ },
+ {
+  "year": 1862,
+  "when": "Aug",
+  "title": "Comet Swift-Tuttle",
+  "summary": "The comet was seen in August and September 1862. It began near the north pole of the sky and moved south.",
+  "move": {
+   "It was first seen near the north": "korea",
+   "It was brightest in August": "summary",
+   "Hasegawa's table": "summary",
+   "By our calculation the Korean": "korea"
+  }
+ },
+ {
+  "year": 1881,
+  "when": "Jul",
+  "title": "Great comet of 1881 (Tebbutt)",
+  "summary": "A bright comet was seen with the unaided eye in June and July 1881.",
+  "move": {
+   "The logs of American": "americas",
+   "The USS Jamestown, at Sitka": "americas",
+   "On the Pacific the crew": "americas",
+   "By our calculation most": "china",
+   "The Chinese minister": "china",
+   "It was also recorded in Korea": "summary",
+   "King Kalākaua": "rome",
+   "In his ship near Sicily": "rome",
+   "In the South Atlantic D. W. Barker": "rome",
+   "By our calculation half of Barker's": "rome"
+  }
+ },
+ {
+  "year": 1859,
+  "when": "Aug 28-Sep 2",
+  "title": "The Carrington aurora",
+  "summary": "In the last days of August and on 1 and 2 September 1859 auroras were seen almost as far as the equator, in the north and in the south.",
+  "move": {
+   "Around the white-light flare": "summary",
+   "Ships in the far south": "oceania",
+   "The Phoenician saw": "oceania",
+   "Before dawn on 29 August": "meso",
+   "From the Hendrina": "meso",
+   "On 2 September the Southern": "oceania",
+   "Ships in the Atlantic near": "rome",
+   "Before dawn on Sep 2": "americas",
+   "The American bark James W. Paige": "americas",
+   "Lightning struck the ship": "americas",
+   "That night, from eight": "americas",
+   "On 28 August the red light": "americas"
+  }
+ },
+ {
+  "year": 1870,
+  "when": "Oct 24-25",
+  "title": "Great aurora of October 1870",
+  "summary": "On 24 and 25 October 1870 auroras were seen in southern Europe and the Near East, and southern lights in Australia, New Zealand and southern Africa.",
+  "move": {
+   "Two magnetic storms": "rome",
+   "Silverman's catalog lists": "rome",
+   "It was listed even at Baghdad": "meso",
+   "The southern lights were seen on both": "oceania",
+   "At Eden in Australia": "oceania",
+   "In the Indian Ocean, at 42": "meso",
+   "In Africa they": "meso"
+  }
+ },
+ {
+  "year": 1874,
+  "when": "Jul",
+  "title": "Coggia's comet of 1874",
+  "summary": "",
+  "move": {
+   "On the Pacific, Count": "oceania",
+   "The Chinese filled": "oceania",
+   "Fellow travelers said": "oceania",
+   "In South Africa Andrew A. Anderson": "meso"
+  }
+ },
+ {
+  "year": 1731,
+  "when": "May 10-11",
+  "title": "A dark ball on the blood-red Sun over the Inland Sea",
+  "summary": "In May 1731 Dutch travelers in Japan saw a great dark spot on a red, hazy Sun at sunset and again the next morning.",
+  "move": {}
+ },
+ {
+  "year": 1742,
+  "when": "Mar",
+  "title": "Comet Grigg-Mellish",
+  "summary": "A comet with a long tail was seen before dawn in February and March 1742, from the Cape of Good Hope to Ireland and Japan. In early March it stood in the east and northeast, and each night it rose farther north.",
+  "move": {
+   "It was brightest near magnitude 1": "summary",
+   "On 28 February, between two": "meso",
+   "They took it as a bad sign": "meso",
+   "On the north coast of Seram": "china",
+   "At Ternate, in the Moluccas": "china",
+   "It was seen there again on the 5th": "china",
+   "At Pasuruan, in the east": "china",
+   "Its tail was very long and broad": "china",
+   "By our calculation the comet stood where these": "study",
+   "In Europe a Mr. Grant": "rome",
+   "On the Anadyr River": "rome",
+   "It came up about midnight": "rome",
+   "By our calculation the comet was then in": "rome",
+   "If the dates had been": "rome"
+  }
+ },
+ {
+  "year": 1766,
+  "when": "Apr",
+  "title": "Comet Helfenzrieder",
+  "summary": "A comet with a tail was seen in April 1766 in the evening in Europe, Korea and Japan. After it had passed the Sun, it was seen before dawn at the Cape of Good Hope and on the island of Bourbon until 13 May.",
+  "move": {
+   "It was brightest near magnitude 3": "summary",
+   "On the island of Bourbon": "meso",
+   "Mr. de La Nux": "meso",
+   "On 29 April it had": "meso",
+   "On 3 May the nucleus": "meso",
+   "The tail grew to 5": "meso",
+   "On 13 May the comet": "meso",
+   "Pingré thought that these": "study",
+   "By our calculation La Nux was": "study",
+   "In the Falkland Islands, in the South Atlantic": "americas",
+   "They saw it again on 7 May": "americas",
+   "Bougainville, who founded the colony": "americas",
+   "By our calculation the comet stood just there": "americas"
+  }
+ },
+ {
+  "year": 1770,
+  "when": "Jun",
+  "title": "Comet Lexell",
+  "summary": "Lexell's comet was seen in Europe, East Asia, North Africa, America and the Indian Ocean in June and July 1770. On 1 July it passed the Earth at about six times the distance of the Moon and it was never seen again.",
+  "move": {
+   "It was brightest near magnitude 2": "summary",
+   "On 1 July it passed": "study",
+   "It was never seen again": "study",
+   "On the island of Bourbon": "meso",
+   "He measured its distance": "meso",
+   "Its nucleus was reddish": "meso",
+   "Early on 1 July it stood": "meso",
+   "To the eye, low in thick air": "meso",
+   "That evening it could": "meso",
+   "By our calculation most of the distances": "meso",
+   "At Newport, Rhode Island": "americas",
+   "In the Soummam valley": "meso",
+   "The astronomer Guillaume Le Gentil": "meso",
+   "To everyone's surprise": "meso",
+   "It had moved at least 40": "meso"
+  }
+ },
+ {
+  "year": 1760,
+  "when": "Jan",
+  "title": "Comet 1759 III",
+  "summary": "A comet rushed past the Earth in January 1760. It was seen in Europe, China and Korea, and moved several degrees in a night.",
+  "move": {
+   "It was brightest near magnitude 2": "summary",
+   "By our own calculation the comet passed": "korea",
+   "At Amsterdam it was seen on 8 January": "rome",
+   "It had no tail, but a fairly": "rome",
+   "Nicolaas Struyck wrote so": "rome",
+   "On the 9th it moved 5": "rome"
+  }
+ },
+ {
+  "year": 1500,
+  "when": "Apr",
+  "title": "Broom star above Leibizhen",
+  "summary": "Stargazers in China, Korea, Japan and Europe watched a broom star (a comet) from May to July 1500, and the fleet of Cabral saw it on the South Atlantic. It was probably the great comet of 1861 at its previous visit.",
+  "move": {
+   "On the South Atlantic the fleet": "rome",
+   "The chronicler João de Barros says": "rome",
+   "Fernão Lopes de Castanheda says": "rome",
+   "After it was gone a storm": "rome",
+   "By our calculation the stars where the Chinese": "rome",
+   "In Poland Maciej": "rome"
+  }
+ },
+ {
+  "year": 1509,
+  "when": "Oct-Nov",
+  "title": "A towering light like a ship's mast",
+  "summary": "In October and November 1509 a tall light was seen in the southeast at dawn in Egypt and Yemen. It was probably a comet. Bartolomé de las Casas remembered a comet like a burning sword over Hispaniola at about that time.",
+  "move": {
+   "The Egyptian chronicler": "meso",
+   "Across the Atlantic, on the island of Hispaniola": "americas",
+   "Las Casas lived there and wrote": "americas",
+   "People said that a friar": "americas",
+   "Nicuesa sailed from Santo Domingo": "americas",
+   "It was probably the same object as in Egypt": "americas"
+  }
+ },
+ {
+  "year": 1585,
+  "when": "Oct 13",
+  "title": "Broom star beside Yulin",
+  "summary": "In October and November 1585 a round, misty comet was watched in China, Korea, Japan and Europe and by Nahua writers in Mexico. Thomas Harriot very probably saw it from the first English colony in North America.",
+  "move": {
+   "In North America Thomas Harriot": "americas",
+   "Some of them took the English": "americas",
+   "Harriot names no day": "americas"
+  }
+ },
+ {
+  "year": 1848,
+  "when": "Nov 17",
+  "title": "Great aurora of November 1848",
+  "summary": "",
+  "move": {
+   "On the island of São Miguel": "rome",
+   "The same report mentions another": "rome"
+  }
+ },
+ {
+  "year": 1835,
+  "when": "Oct",
+  "title": "Halley's comet",
+  "summary": "Halley's comet was at its brightest in October 1835, with a long tail. It was seen in Europe, East Asia and Arabia, and from ships in three oceans.",
+  "move": {
+   "In central Arabia a star": "meso",
+   "It moved to the south, was then": "meso",
+   "At sea off Bombay": "meso",
+   "In the tropical Atlantic it was seen": "americas",
+   "It stood in the northwest and moved": "americas",
+   "On 19 October at seven": "americas",
+   "The log of the London whaler": "rome",
+   "Foreign residents of Canton": "china"
+  }
+ },
+ {
+  "year": 1844,
+  "when": "Dec 18",
+  "title": "Great comet of 1844-45",
+  "summary": "A great comet stood in the evening sky of the south from the middle of December 1844 and could be seen without a telescope until the end of January 1845.",
+  "move": {
+   "It was first seen at the Cape": "meso",
+   "In late December and early January": "summary",
+   "Observers in India and British Guiana": "study",
+   "South of Fiji it was seen": "americas",
+   "The day of such a log": "americas",
+   "The log puts it about 25": "americas",
+   "From the whaler Elizabeth": "americas",
+   "Leichhardt named the stream": "oceania",
+   "On the coast of Arakan": "china",
+   "People at Kyaukpyu": "china",
+   "The small comet stood": "china",
+   "In the Arabian Sea, off the western": "meso",
+   "Its head was like a star of the fourth": "meso",
+   "At Colombo in Ceylon": "meso"
+  }
+ },
+ {
+  "year": 1845,
+  "when": "Jun 18",
+  "title": "A meteor at dusk whose trail shone for half an hour over Anatolia",
+  "summary": "Soon after sunset on 18 June 1845 a meteor burst out in the north near Adalia (Antalya), with a trail that could be seen for at least 20 minutes. A great light was also seen from Mount Lebanon that evening.",
+  "move": {
+   "Ten minutes of": "rome"
+  }
+ },
+ {
+  "year": 1868,
+  "when": "Nov 14",
+  "title": "Leonid storm of 1868",
+  "summary": "Before dawn on 14 November 1868 the Leonids returned over the Atlantic and America for hours on end, at about 2,500 an hour at the peak.",
+  "move": {
+   "At Washington 5,078": "americas",
+   "At Haverford near": "americas",
+   "The trails of two": "americas",
+   "British ships had": "rome",
+   "Off Kinsale, on": "rome",
+   "The log of the": "rome",
+   "On the British India": "rome",
+   "Captain Raymond had": "rome",
+   "The Siberia's captain": "rome",
+   "Captain Laperdrix of the French ship": "rome"
+  }
+ },
+ {
+  "year": 1832,
+  "when": "Nov 13",
+  "title": "Stars scattered over Najd until sunrise",
+  "summary": "In the morning of 13 November 1832, a year before the great star storm of 1833, countless meteors were seen from Arabia to Bengal.",
+  "move": {
+   "In Afghanistan the English": "meso",
+   "One morning before daybreak": "meso",
+   "Everyone in the camp": "meso",
+   "Masson learned later": "meso",
+   "Masson gives no date": "meso",
+   "The march from Kabul": "meso",
+   "We conclude that it": "meso",
+   "In India the same": "meso",
+   "From Agra came": "meso"
+  }
+ },
+ {
+  "year": 1807,
+  "when": "Oct",
+  "title": "Great comet of 1807",
+  "summary": "The comet stood in the evening sky from September to December 1807 and was seen in Asia, Europe and South America.",
+  "move": {
+   "It was found independently in Bengal": "meso",
+   "When the Brahmins and ministers": "meso",
+   "He could not be worse": "meso",
+   "At Mauritius Thomas Addison": "meso",
+   "It stood in the west-northwest": "meso"
+  }
+ },
+ {
+  "year": 1825,
+  "when": "Sep 27",
+  "title": "Meteorites fall in the streets of Honolulu",
+  "summary": "Stones fell near Molokai and into the streets of Honolulu on the morning of 27 September 1825. Hawaiians, missionaries and a Russian crew heard them, and pieces are kept in museums.",
+  "move": {}
+ },
+ {
+  "year": 1882,
+  "when": "Nov 17",
+  "title": "The auroral beam of November 1882",
+  "summary": "During a great magnetic storm a beam of light crossed the sky of England within two minutes, and auroras were seen from the Arctic to Australia.",
+  "move": {
+   "At Fort Conger on Ellesmere Island": "americas",
+   "It went on nearly all day": "americas",
+   "It seemed so low": "americas"
+  }
+ },
+ {
+  "year": 1867,
+  "when": "Nov 14",
+  "title": "Leonid storm of 1867",
+  "summary": "Meteors fell in very large numbers over North America and the West Indies on the morning of 14 November 1867, a year after the great storm over Europe. Many were seen over China a night later.",
+  "move": {
+   "At five in the morning on 14 November": "americas",
+   "Bright sparks were falling": "americas",
+   "Then a brilliant meteor burst": "americas",
+   "At Trinidad 1,600": "americas",
+   "At Nassau in the Bahamas": "americas",
+   "O. B. Bradford of the American": "china",
+   "He said that several hundred": "china",
+   "This was some 11 hours after": "study"
+  }
+ },
+ {
+  "year": 1884,
+  "when": "Jan",
+  "title": "Comet Pons-Brooks",
+  "summary": "The comet that returns every 71 years, and that Jean-Louis Pons had found in 1812, could be seen with the unaided eye in January 1884. It was seen in Europe, Asia and the Americas and from ships on three oceans.",
+  "move": {
+   "On six British ships, from": "rome",
+   "One of them was HMS Amethyst": "rome",
+   "Near the Canary Islands A. S. Thomson": "rome",
+   "At Vizagapatam in India": "meso",
+   "North of Puerto Rico the crew": "americas",
+   "By our calculation the comet stood there": "china"
+  }
+ },
+ {
+  "year": 1849,
+  "when": "Nov",
+  "title": "Comet 1849 c",
+  "summary": "A comet with a short curved tail was seen on one evening in November 1849 from a ship in the tropical Atlantic. Nobody is known to have seen it again.",
+  "move": {
+   "It was brightest near magnitude 1": "summary",
+   "T. M. Jenkins, a priest of": "americas",
+   "The head was very distinct and": "americas",
+   "The tail was bright, curved and": "americas",
+   "The whole crew watched it for": "americas",
+   "Jenkins died at Rio": "americas",
+   "Captain Horner, when asked": "americas",
+   "Horner gave the date by": "americas",
+   "Some thought that it was the comet": "study",
+   "As far as we know it was": "americas"
+  }
+ },
+ {
+  "year": 1872,
+  "when": "Nov 27",
+  "title": "Andromedid storm of 1872",
+  "summary": "On the evening of 27 November 1872 thousands of slow meteors fell over Europe, the Atlantic and the Indian Ocean. They were the remains of Biela's comet, which had split and disappeared.",
+  "move": {
+   "The American ship R. C. Winthrop": "americas",
+   "It began at dark and lasted": "americas",
+   "The crew judged that there were": "americas",
+   "Four fifths of them looked": "americas",
+   "On the Atlantic southwest of the Cape": "rome",
+   "They came in shoals, five or six": "rome",
+   "At Mauritius, off Africa, Edward": "meso",
+   "The train of one of them could": "meso",
+   "Captain Gaston of the ship": "meso",
+   "From half past seven until about two": "meso",
+   "In the Red Sea, about 100": "meso",
+   "Meyer had also seen many": "meso"
+  }
+ },
+ {
+  "year": 1882,
+  "when": "May",
+  "title": "Comet 1882 I (Wells)",
+  "summary": "",
+  "move": {
+   "On the next evening Captain W. Gillies": "americas"
+  }
+ },
+ {
+  "year": 1885,
+  "when": "Nov 27",
+  "title": "Andromedid storm of 1885",
+  "summary": "On the evening of 27 November 1885 a storm of meteors came from the remains of Biela's comet, the second after that of 1872, with several thousand an hour.",
+  "move": {
+   "In the Adriatic the archaeologist Flinders": "rome",
+   "Two people on board saw one of them": "rome",
+   "On Mauritius, off Africa, they fell": "meso",
+   "Charles Meldrum and three others counted": "meso",
+   "At Piraeus in Greece, Lephay": "rome",
+   "Off Cape Palmas in West Africa": "meso"
+  }
+ },
+ {
+  "year": 1883,
+  "when": "Aug 27-Sep 28",
+  "title": "The Sun turns blue and green around the world after Krakatoa",
+  "summary": "The Sun looked blue or green for weeks as the dust of the volcano Krakatoa went round the Earth in September 1883.",
+  "move": {}
+ },
+ {
+  "year": 1892,
+  "when": "Aug 12-17",
+  "title": "Two German steamers and strange lights in the sky",
+  "summary": "On 12 August 1892 a reddish light passed over a German steamer in the southern Indian Ocean while northern lights stood over Europe. Five nights later another German steamer saw a bright band in the sky near Newfoundland.",
+  "move": {}
  }
 ]

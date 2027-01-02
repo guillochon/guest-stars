@@ -874,3 +874,570 @@ year,when,title,cultures,place,lat,lon,certainty,date,observer
 1744,Feb,De Chéseaux's comet of 1744,Islamic world,Algiers,36.75,3.06,named,Jan 24,Ibn Hamadush
 1769,Sep,Great comet of 1769 (Messier),Islamic world,"Soummam valley, Algeria",36.5,4.5,inferred,late Aug,as-Salati
 1770,Jun,Comet Lexell,Islamic world,"Soummam valley, Algeria",36.5,4.5,inferred,,as-Salati
+1652,Dec 14,Comet in Orion,Moluccas,Banda,-4.53,129.9,named,Dec 17,the Dutch post on Banda
+1652,Dec 14,Comet in Orion,,Formosa (Taiwan),23.0,120.16,inferred,Dec 19,the Dutch on Formosa
+1664,Nov 17,Great comet of 1664,India,"Cannanore, Malabar coast",11.87,75.37,named,early Dec,the Dutch post at Cannanore
+1664,Nov 17,Great comet of 1664,India,Nagapattinam,10.77,79.84,named,Nov 28,the Dutch post at Nagapattinam
+1664,Nov 17,Great comet of 1664,India,Pulicat,13.42,80.32,named,Dec 12,the Dutch post at Pulicat
+1664,Nov 17,Great comet of 1664,India,"Hooghly, Bengal",22.9,88.4,named,Dec,the Dutch post at Hooghly
+1664,Nov 17,Great comet of 1664,,"Keelung, Formosa (Taiwan)",25.15,121.77,named,Dec 20,the Dutch garrison at Keelung
+1664,Nov 17,Great comet of 1664,Japan,Nagasaki,32.74,129.87,named,Dec 19,the Dutch post at Nagasaki
+1665,Mar 26,Comet of 1665,Japan,"Totsuka, on the road to Edo",35.4,139.53,named,Apr 11,Dutch merchants on the way to Edo
+1668,Mar 5,Comet of 1668,India,Surat,21.17,72.83,inferred,Mar 5,the Dutch at Surat
+1668,Mar 5,Comet of 1668,India,"Hooghly, Bengal",22.9,88.4,inferred,Mar 6,the Dutch in Bengal
+1680,Nov,Great comet of 1680 (Kirch),Moluccas,Sea off north Celebes,0.9,123.2,named,Jan 13,"Robbertus Padtbrugge, on the Wapen van Middelburg"
+1680,Nov,Great comet of 1680 (Kirch),Moluccas,Ternate,0.79,127.38,named,Jan,the Dutch at Ternate
+1680,Nov,Great comet of 1680 (Kirch),Malacca,Malacca,2.19,102.25,named,Jan 19,the Dutch at Malacca
+1680,Nov,Great comet of 1680 (Kirch),Timor,Kupang,-10.17,123.58,named,Nov 24,the Dutch at Kupang
+1680,Nov,Great comet of 1680 (Kirch),,"Sillida, Sumatra",-1.33,100.57,named,early Jan,the Dutch mine at Sillida
+1702,Feb,Comet 1702a,South Africa,Cape of Good Hope,-33.93,18.42,named,Feb 22,the Dutch at the Cape
+1702,Feb,Comet 1702a,Java,Bantam,-6.03,106.15,named,Feb 25,the Dutch at Bantam
+1723,Oct,Comet 1723,Java,Cheribon,-6.72,108.57,named,Oct 10,the Dutch at Cheribon
+1723,Oct,Comet 1723,Java,Bantam,-6.03,106.15,named,Oct 17,the Dutch at Bantam
+1744,Feb,De Chéseaux's comet of 1744,Europe,South Atlantic,-24.0,-22.5,named,Mar 6,the ship Crabbendijk
+1744,Feb,De Chéseaux's comet of 1744,South Africa,Cape of Good Hope,-33.93,18.42,named,Mar,the Dutch at the Cape
+1744,Feb,De Chéseaux's comet of 1744,Europe,South Atlantic,-28.0,-16.0,named,Apr 10,the ship Knappenhof
+1766,Apr,Comet Helfenzrieder,South Africa,Cape of Good Hope,-33.93,18.42,named,end of Apr,the Dutch at the Cape
+1759,Apr,Halley's comet,Europe,Southern Indian Ocean,-40.1,22.3,named,Mar 28,the ship Noordbeveland
+1759,Apr,Halley's comet,Europe,Off the Canary Islands,28.5,-23.9,named,Apr 4,the ship Haarlemmerhout
+1759,Apr,Halley's comet,Europe,Atlantic north of Suriname,25.5,-54,named,Apr 26,the ship Suriname
+1769,Sep,Great comet of 1769 (Messier),India,Pondicherry,11.93,79.83,named,Aug,Guillaume Le Gentil
+1769,Sep,Great comet of 1769 (Messier),Europe,North Atlantic,32.0,-70.0,inferred,Aug 27,the mail ship El Rey
+1769,Sep,Great comet of 1769 (Messier),Europe,Atlantic off West Africa,6.3,-10.8,named,Sep 4,the ship Castor
+1769,Sep,Great comet of 1769 (Messier),Europe,Sea off Madagascar,-25.0,43.0,inferred,Aug 27,a Dutch slave ship
+1819,Jul,Great comet of 1819 (Tralles),Europe,North Atlantic,43.6,-21.5,named,Jul 4,the Maria Reigersbergen
+1819,Jul,Great comet of 1819 (Tralles),Americas,Missouri River,38.6,-91.0,inferred,Jul 7,Major Long's expedition
+1825,Oct,Great comet of 1825 (Pons),Rus,North Pacific,34.0,-165.0,inferred,Sep 10,Otto von Kotzebue
+1826,Dec,Comet 1826 V,Americas,Great Bear Lake,65.2,-123.5,named,Dec 1,John Franklin's party
+1830,Apr,Comet 1830 I,England,Pacific off southern Chile,-50.0,-78.0,inferred,Mar,Philip Parker King
+1835,Oct,Halley's comet,Americas,Sea off Bombay,18.9,72.5,inferred,Oct,W. S. W. Ruschenberger
+1843,Feb,Great March comet of 1843,Europe,South Atlantic,-10.5,-13.3,named,Mar 2,the ship Walvisch
+1843,Feb,Great March comet of 1843,England,Weddell Sea,-69.0,-15.0,named,Mar 10,James Clark Ross
+1843,Feb,Great March comet of 1843,England,Hobart,-42.88,147.33,named,Mar 5,John Lort Stokes
+1843,Feb,Great March comet of 1843,England,North Atlantic,36.3,-16.0,named,Mar 9,a British ship
+1844,Dec 18,Great comet of 1844-45,Europe,"Comet Creek, Queensland",-23.6,148.55,named,Dec 28,"Harry Brown, of Ludwig Leichhardt's party"
+1853,Apr,Comet 1853 II,Americas,Sea off Cape Horn,-56.9,-70.0,named,Apr 29,the clipper Houqua
+1853,Apr,Comet 1853 II,Americas,Pacific west of Cape Horn,-52.0,-82.0,named,Apr 30,the clipper Paragon
+1853,Apr,Comet 1853 II,Americas,Sea off Cape Horn,-56.0,-66.4,named,May 1,the clipper Surprise
+1853,Apr,Comet 1853 II,England,South Atlantic,-42.0,-58.0,inferred,Apr 30,HMS Rattlesnake
+1853,Apr,Comet 1853 II,England,Sea off northwest Australia,-19.5,111.75,named,May 3,HMS Serpent
+1853,Aug,Comet 1853 III,Europe,Atlantic off Nova Scotia,41.3,-63.4,named,Aug 22,the ship Amsterdam
+1853,Aug,Comet 1853 III,Americas,North Atlantic,49.8,-10.5,inferred,Aug 21,the USS Dolphin
+1853,Aug,Comet 1853 III,Islamic world,Medina,24.47,39.61,named,Aug,people of Medina
+1853,Aug,Comet 1853 III,England,Norfolk Island,-29.05,167.95,named,Sep 13,Byron Drury
+1858,Oct,Donati's comet,Europe,Pacific near the Solomon Islands,-6.5,161.0,named,Oct 7,the frigate Novara
+1858,Oct,Donati's comet,Moluccas,Ternate,0.79,127.38,named,Oct,Alfred Russel Wallace
+1858,Oct,Donati's comet,Americas,Sea off Virginia,36.9,-76.3,inferred,Sep 15,the USS Jamestown
+1860,Jun,Great comet of 1860,Europe,"Larnaca, Cyprus",34.9,33.63,named,Jun 23,travelers on the yacht Claymore
+1860,Jun,Great comet of 1860,Europe,Central Australia,-20.0,134.2,inferred,Jul 5,John McDouall Stuart
+1861,Jul,Great comet of 1861 (Tebbutt),England,South Pacific,-50.0,-165.0,inferred,Jun 3,HMS Niger
+1861,Jul,Great comet of 1861 (Tebbutt),Europe,Northern Australia,-17.5,133.6,inferred,Jun 11,John McDouall Stuart
+1861,Jul,Great comet of 1861 (Tebbutt),Americas,Gulf of Mexico,28.5,-89.0,inferred,Jun 30,"Raphael Semmes, on the CSS Sumter"
+1862,Aug,Comet Swift-Tuttle,Europe,"Daly Waters, Australia",-16.25,133.37,named,Aug 26,John McDouall Stuart's party
+1881,Jul,Great comet of 1881 (Tebbutt),Americas,"Sitka, Alaska",57.05,-135.34,named,Jun 24,the USS Jamestown
+1881,Jul,Great comet of 1881 (Tebbutt),Americas,North Pacific,45.8,-139.0,named,Jun 26,the USS Rodgers
+1884,Jan,Comet Pons-Brooks,Americas,Atlantic north of Puerto Rico,24.6,-65.2,named,Jan 15,the steamer Albatross
+1888,Apr,Comet 1888 I,Americas,Galápagos Islands,0.0,-91.0,inferred,Apr 10,the steamer Albatross
+1631,Jul-Sep,Pettie-dancers in the sky over Hudson Bay,England,Hudson Strait,62.3,-71.0,named,Jul 29,Luke Foxe
+1771,May 12,A sky red as fire on the way to Havana,Europe,Atlantic north of the Canary Islands,34.72,-20.03,named,May 12,the mail ship El Colon
+1778,Jul 7,An aurora at midnight west of the Azores,Europe,Atlantic near the Azores,40.0,-31.5,named,Jul 7,the ship Liebre
+1786,Aug 22,A fine aurora in the middle of the Atlantic,England,Middle of the Atlantic,40.4,-35.2,named,Aug 22,the ship Asia
+1789,Jun 12,A red sky like the northern lights southwest of the Azores,Europe,Atlantic southwest of the Azores,31.7,-37.6,named,Jun 12,the ship Ceres
+1790,Jan 29,An aurora from the Bay of Biscay to Silesia,Europe,Atlantic west of the Bay of Biscay,45.3,-10.8,named,Jan 29,the ship Unie
+1820,Mar 14-25,Southern lights that turned night into day for Bellingshausen,Rus,Southern Indian Ocean,-60.8,82.4,named,Mar 15,Fabian Bellingshausen
+1837,Jan 25,Flaming northern lights from the Azores to Switzerland,Europe,Atlantic near the Azores,41.4,-25.9,named,Jan 25,the frigate Aurora
+1847,Sep 13,Northern lights south of Newfoundland,Europe,Atlantic south of Newfoundland,40.0,-55.9,named,Sep 13,the ship Dordrecht
+1848,Feb 14,Beams like an aurora over the Son River in India,India|England,"Barun, on the Son River",24.87,84.37,named,Feb 14,Joseph Dalton Hooker
+1852,Jul 6,Northern lights off Nova Scotia,Europe,Atlantic south of Nova Scotia,42.1,-62.5,named,Jul 6,the ship Margaretha en Maria
+1853,Jun 5,Southern lights off Cape Horn in the year of the clippers,Americas,Pacific west of Cape Horn,-55.8,-75.5,named,Jun 5,the clipper White Squall
+1853,Jun 5,Southern lights off Cape Horn in the year of the clippers,Americas,Atlantic east of Tierra del Fuego,-52.5,-65.6,named,Nov 13,the ship Senator
+1860,Apr 22,A cloud red as blood over the southern Indian Ocean,England,Southern Indian Ocean,-41.4,76.1,inferred,Apr 22,the ship Pioneer
+1886,Jul 27,"A brilliant aurora at Norfolk, Virginia",Americas,"Norfolk, Virginia",36.82,-76.29,named,Jul 27,the USS Jamestown
+1893,Feb 4,Rosy lights above a thunderstorm in tropical Queensland,Australia,"Branscombe, near Mackay",-21.17,149.13,named,Feb 4,J. Ewen Davidson
+1778,Jun 28,An aurora listed from Cádiz and Senegal,Europe,Atlantic south of the Azores,36.3,-32.0,named,Jun 28,the ship Astuto
+1778,Jun 28,An aurora listed from Cádiz and Senegal,Europe,Middle of the Atlantic,31.5,-32.6,named,Jun 28,the ship Liebre
+1786,Mar 22,An aurora from Rome to Silesia,England,Atlantic southwest of Ireland,48.5,-11.9,named,Mar 22,the ship Royal Charlotte
+1787,Jul 13,A midsummer aurora from Rome to Berlin,England,Southern Indian Ocean,-37.6,61.2,named,Jul 13,the ship Lord Walsingham
+1789,Nov 14-15,Aurora over Mexico City,Europe,Atlantic east of Florida,29.5,-74.9,named,Nov 14,the mail ship El Patagon
+1837,Oct 18,An aurora over all Germany and at Parma,Europe,Pacific off California,36.65,-122.1,named,Oct 18,the frigate Vénus
+1837,Nov 14,Fiery red cloud over Tenerife,Europe,Pacific off Monterey,36.4,-122.2,named,Nov 14,the frigate Vénus
+1837,Nov 14,Fiery red cloud over Tenerife,Americas,New Haven,41.31,-72.92,named,Nov 14,Denison Olmsted
+1848,Nov 17,Great aurora of November 1848,Europe,Atlantic southwest of the Azores,31.6,-31.1,named,Nov 17,the ship Eolus
+1859,Aug 28-Sep 2,The Carrington aurora,Europe,South Pacific,-53.8,-147.9,named,Aug 28,the ship Phoenician
+1859,Aug 28-Sep 2,The Carrington aurora,Europe,Indian Ocean southeast of Africa,-41.0,34.0,named,Aug 29,the ship Hendrina
+1859,Aug 28-Sep 2,The Carrington aurora,Americas,Pacific west of Cape Horn,-50.0,-80.0,named,Sep 2,the clipper Southern Cross
+1859,Aug 28-Sep 2,The Carrington aurora,Europe,Southern Indian Ocean,-39.4,73.7,named,Sep 2,the ship Kosmopolit
+1869,May 13,Aurora over Athens and the Azores,Australia,Sydney,-33.87,151.21,named,May 14,observers at Sydney
+1870,Oct 24-25,Great aurora of October 1870,,"Wellington, New Zealand",-41.29,174.78,named,Oct 24,James Hector
+1870,Oct 24-25,Great aurora of October 1870,Australia,"Eden, New South Wales",-37.06,149.9,named,Oct 24,observers at Eden
+1870,Oct 24-25,Great aurora of October 1870,Europe,Southern Indian Ocean,-42.0,39.0,named,Oct 24,"H. P. Wright, on the Gasfarth"
+1870,Oct 24-25,Great aurora of October 1870,South Africa,Vaal River,-27.0,27.0,inferred,Oct 23,observers on the Vaal River
+1870,Oct 24-25,Great aurora of October 1870,Europe,"Saint-Denis, Réunion",-20.88,55.45,named,Oct 25,Mr. Vinson
+1872,Feb 4,Great aurora of February 1872,South Africa,Southern Mozambique,-22.27,35.25,named,Feb 4,St. Vincent Erskine
+1872,Feb 4,Great aurora of February 1872,South Africa,Cape Town,-33.93,18.48,named,Feb 4,E. J. Stone
+1872,Feb 4,Great aurora of February 1872,Europe,Mauritius,-20.16,57.5,named,Feb 4,Charles Meldrum
+1872,Feb 4,Great aurora of February 1872,Europe,"Saint-Denis, Réunion",-20.88,55.45,named,Feb 4,Mr. Vinson
+1882,Apr 16,Aurora at Key West,Europe,South Pacific,-46.0,-92.0,named,Apr 16,the ship Emma Römer
+1882,Apr 16,Aurora at Key West,Europe,South Pacific,-41.0,-141.0,named,Apr 16,the ship Triton
+1882,Apr 16,Aurora at Key West,Australia,Geraldton,-28.77,114.61,named,Apr 17,observers at Geraldton
+1882,Oct 2,An aurora from the Alban Hills to the Atlantic,Australia,Sydney,-33.87,151.21,named,Oct 2,observers at Sydney
+1882,Oct 2,An aurora from the Alban Hills to the Atlantic,Europe,Southern Indian Ocean,-40.0,74.0,named,Oct 2,the ship Canopus
+1882,Nov 17,The auroral beam of November 1882,Australia,Melbourne,-37.81,144.96,named,Nov 17,observers at Melbourne
+1882,Nov 17,The auroral beam of November 1882,Europe,Southern Indian Ocean,-45.4,47.0,named,Nov 17,the ship Wega
+1882,Nov 17,The auroral beam of November 1882,Americas,"Newport, Rhode Island",41.5,-71.32,named,Nov 12,the USS Jamestown
+1618,Nov 10,White vapor in the east,Europe,Atlantic off Brazil,-14.3,-36.0,named,Nov 6,Bartolomé and Gonzalo García de Nodal
+1744,Feb,De Chéseaux's comet of 1744,England,Southern Indian Ocean,-30.0,45.0,inferred,Mar 4,the ship Centurion
+1825,Oct,Great comet of 1825 (Pons),Americas,Pacific east of the Marquesas,-7.83,-120.5,named,Sep 20,the schooner Dolphin
+1874,Jul,Coggia's comet of 1874,England,North Atlantic,45.0,-45.0,inferred,Jul 13,"J. F. Campbell, on the Batavia"
+1874,Jul,Coggia's comet of 1874,Europe,North Pacific,45.0,180.0,inferred,Jul 1,Reinhold Anrep-Elmpt
+1881,Jul,Great comet of 1881 (Tebbutt),Americas,Off Sicily,37.5,15.6,named,Jun,"William Armstrong, with King Kalākaua of Hawaii"
+1871,Apr 9,An aurora at Palermo,England,"Tangier, Morocco",35.78,-5.81,named,Apr 9,Joseph Dalton Hooker
+1831,Jul 5-6,A southern aurora for eight hours on the way to Tasmania,Europe,South of Australia,-43.0,138.3,named,Jul 5,the corvette La Favorite
+1847,Aug 4-5,Northern lights over the Galathea on its way home,Europe,North Atlantic,45.0,-32.0,named,Aug 4,the corvette Galathea
+1789,Sep,Northern lights two or three times near the Azores,Europe,Near the Azores,40.0,-27.0,named,Sep,Paulinus a Sancto Bartholomaeo
+1896,Mar 12,Southern lights that lit the whole deck,Europe,Ocean south of Australia,-45.5,122.0,named,Mar 12,the ship Senator Versmann
+1838,Oct 30,Rays like an aurora near the equator,Americas,Atlantic near the equator,1.5,-18.0,named,Oct 30,the USS Peacock
+1731,May 10-11,A dark ball on the blood-red Sun over the Inland Sea,Europe,Inland Sea of Japan,34.4,133.4,inferred,May 10,Dutch travelers from Edo to Nagasaki
+1580,Feb 7,A red shield that became a half moon,Europe,Strait of Magellan,-53.22,-73.36,named,Feb 7,Pedro Sarmiento de Gamboa
+1541,Apr 30,A ray of fire below the Moon over the Red Sea,Europe,Northern Red Sea,27.5,33.95,named,Apr 30,João de Castro
+1580,Apr 2,A blue and white fire as thick as a scepter off Brazil,Europe,Atlantic off Brazil,-19.7,-35.0,named,Apr 2,Pedro Sarmiento de Gamboa
+1673,Oct 10 and 12,Fire in the sky as bright as day after earthquakes at Ambon,Moluccas,Haruku,-3.58,128.5,named,Oct 10,the Dutch on Haruku and Nusalaut
+1673,Oct 10 and 12,Fire in the sky as bright as day after earthquakes at Ambon,Moluccas,Ambon,-3.69,128.17,named,Oct 12,the Dutch at Castle Victoria
+1760,Dec 1,A globe that broke into two pyramids of fire over Mauritius,Europe,"Port Louis, Mauritius",-20.16,57.5,named,Dec 1,Guillaume Le Gentil
+1762,Jun 11,A hairy fire larger than the Moon over Mauritius,Europe,"Port Louis, Mauritius",-20.16,57.5,named,Jun 11,Guillaume Le Gentil
+1770,Apr 19,Two red flashes by day and two dull reports over Mauritius,Europe,"Port Louis, Mauritius",-20.16,57.5,named,Apr 19,Guillaume Le Gentil
+1766,Nov 19,A fire that lit the deck of the Dolphin like noon,England,South Atlantic,-35.7,-50.0,named,Nov 19,HMS Dolphin
+1772,Aug 16,A long bluish fire near the Cape Verde Islands,England,Atlantic near the Cape Verde Islands,13.0,-22.5,inferred,Aug 16,"George Forster, on the Resolution"
+1774,Sep 30,A fireball that hissed off New Caledonia,England,Sea off New Caledonia,-22.47,167.27,named,Sep 30,"George Forster, on the Resolution"
+1786,Mar 21,A light greater than lightning off Patagonia,Europe,Atlantic off Patagonia,-46.0,-62.0,inferred,Mar 21,the frigate Santa María de la Cabeza
+1786,Apr 28,A great piece of fire fell into the sea beside the Ceres,Europe,South Atlantic,-34.8,1.1,named,Apr 28,the ship Ceres
+1786,May 24,A very bright meteor south of Africa,England,Ocean south of Africa,-35.2,27.5,named,May 24,the ship Asia
+1787,Mar 16,A fiery ball whose trail stayed for three minutes,Europe,Indian Ocean,-23.9,64.9,named,Mar 16,the ship Straalen
+1790,Dec 4,A meteor nearly as large as the full Moon off West Africa,Europe,Atlantic off West Africa,5.8,-20.6,named,Dec 4,the ship Ystroom
+1803,Oct 10,A fireball whose trail was measured for an hour,Rus,Atlantic west of Portugal,37.67,-14.1,named,Oct 10,the ships Nadezhda and Neva
+1816,Oct 20,A column of fire over a milk-white sea near Java,Europe,Indian Ocean near Java,-7.0,103.9,named,Oct 20,the ship Maria Reigersbergen
+1818,Mar 2,A fireball east of the Pleiades lit the Rurik like day,Rus,Indian Ocean,-22.03,70.33,named,Mar 2,the ship Rurik
+1821,Jul 14,A fire in the storm off the Río de la Plata,England,Atlantic off the Río de la Plata,-36.0,-50.0,inferred,Jul 13,Daniel Tyerman and George Bennet
+1821,Sep 16,A meteor like the Moon burst into a dozen pieces in the South Pacific,England,South Pacific east of Tahiti,-16.98,-133.0,named,Sep 16,Daniel Tyerman and George Bennet
+1831,Nov 13,More than two meteors a minute for three hours off Cartagena,Europe,Mediterranean near Cartagena,37.5,-0.9,named,Nov 13,"Captain Bérard, on the Loiret"
+1837,Oct 14-15,A meteor almost as large as the Moon over the Vénus,Europe,Pacific west of California,37.0,-132.0,inferred,Oct 14,the frigate Vénus
+1841,May 31,A zigzag fire over Puget Sound that glowed for half an hour,Americas,Puget Sound,47.6,-122.5,named,May 31,the United States Exploring Expedition
+1842,Nov 11,Falling stars seen from the Boreas in the Atlantic,Europe,Atlantic west of the Canary Islands,21.3,-29.0,named,Nov 11,the ship Boreas
+1846,Jul 26,A fireball in broad daylight off the coast of China,Europe,East China Sea,28.5,122.0,inferred,Jul 26,the corvette Galathea
+1847,Aug 19,Three fireballs in the Caribbean,Europe,Caribbean Sea,17.5,-70.1,named,Aug 19,the ship Dordrecht
+1848,May 19,A falling lump of fire that blinded the crew,Europe,Atlantic south of Bermuda,26.1,-65.2,named,May 19,the ship Dordrecht
+1850,Oct 8,A meteor fell with a great noise near Agadez,West Africa,"Near Agadez, Niger",17.6,8.3,inferred,Oct 8,Heinrich Barth
+1853,Jul 8-9,A blue ball with a red tail over Commodore Perry's ships,Americas,"Uraga, Japan",35.24,139.72,named,Jul 8,Commodore Perry's ships
+1855,Oct 25,A ball like the Moon that burned for eleven minutes over Zanzibar,England,Zanzibar,-6.16,39.19,named,Oct 25,Atkins Hamerton
+1876,Nov 30,An orange meteor crossed 60 degrees of sky over the Sunbeam,England,Pacific near the Tuamotu Islands,-18.0,-142.0,inferred,Nov 30,"Annie Brassey, on the Sunbeam"
+1708,Feb 23,"Venus below the young Moon, taken for a comet",Europe,Atlantic near the Canary Islands,30.4,-15.0,inferred,Feb 23,a Dutch ship
+1742,Mar,Comet Grigg-Mellish,South Africa,Cape of Good Hope,-33.92,18.42,named,Feb 5,the Dutch at the Cape
+1742,Mar,Comet Grigg-Mellish,Europe,Eastern Indian Ocean,-17.58,94.0,inferred,Feb 28,a Dutch ship
+1742,Mar,Comet Grigg-Mellish,India,Masulipatnam,16.17,81.13,named,Mar 1,the Dutch at Masulipatnam
+1742,Mar,Comet Grigg-Mellish,Moluccas,"Sawai, Seram",-2.94,129.19,named,Mar 2,Lodewijk Timmerman
+1742,Mar,Comet Grigg-Mellish,Moluccas,Ternate,0.79,127.38,named,Mar 4,the Dutch at Ternate
+1742,Mar,Comet Grigg-Mellish,Java,Pasuruan,-7.64,112.9,named,Mar 4,the Dutch at Pasuruan
+1742,Mar,Comet Grigg-Mellish,India,Surat,21.2,72.83,named,Mar-Apr,the Dutch at Surat
+1742,Apr 11-14,"A second comet, seen from three Dutch ships",Europe,Indian Ocean southeast of Africa,-33.9,36.9,inferred,Apr 11,a Dutch ship
+1742,Apr 11-14,"A second comet, seen from three Dutch ships",Europe,Sea south of Africa,-35.6,25.5,inferred,Apr 14,a Dutch ship
+1748,May,Comet 1748 a,South Africa,Cape of Good Hope,-33.92,18.42,named,Apr 24,a Dutch sailor
+1748,May,Comet 1748 a,Europe,Dresden,51.05,13.74,inferred,Apr 28,Eberhard Christian Kindermann
+1748,May,Comet 1748 I,South Africa,Cape of Good Hope,-33.92,18.42,named,Apr 24,a Dutch sailor
+1689,Dec,Comet of 1689,Moluccas,Ternate,0.79,127.38,named,Dec 11,a Dutch ship off Ternate
+1702,Feb,Comet 1702a,Europe,Gulf of Pegu,15.17,95.5,inferred,Feb 28,a Dutch ship
+1766,Apr,Comet Helfenzrieder,Europe,"Saint-Paul, Réunion",-21.01,55.27,named,Apr 28,Mr. de La Nux
+1770,Jun,Comet Lexell,Europe,"Saint-Paul, Réunion",-21.01,55.27,named,Jun 26,Mr. de La Nux
+1758,Jun,Comet 1758,Europe,"Saint-Paul, Réunion",-21.01,55.27,named,May 26,Mr. de La Nux
+1758,Jun,Comet 1758,England,London,51.51,-0.13,named,Jun 18,people at London
+1759,Apr,Halley's comet,Europe,"Saint-Paul, Réunion",-21.01,55.27,named,Mar 26,Mr. de La Nux
+1769,Sep,Great comet of 1769 (Messier),Europe,Atlantic between the Canary Islands and Cádiz,32.5,-12.0,inferred,Aug 27,Alexandre-Gui Pingré
+1769,Sep,Great comet of 1769 (Messier),Europe,"Saint-Paul, Réunion",-21.01,55.27,named,Aug 26,Mr. de La Nux
+1771,Jan,Comet 1770 II,Europe,"Saint-Paul, Réunion",-21.01,55.27,named,Jan 9,Mr. de La Nux
+1784,Jan,Comet 1784,Europe,"Saint-Paul, Réunion",-21.01,55.27,named,"Dec 15, 1783",Mr. de La Nux
+1784,Jan,Comet 1784,South Africa,Cape of Good Hope,-33.92,18.42,named,Jan 10,people at the Cape
+1784,Jan,Comet 1784,Europe,Guadeloupe,16.0,-61.73,named,Jan 16,people in Guadeloupe
+1784,Jan,Comet 1784,Europe,Malta,35.9,14.51,named,Jan 20,Chevalier d'Angos
+1760,Jan,Comet 1759 III,Europe,Amsterdam,52.37,4.9,named,Jan 8,Nicolaas Struyck
+1680,Nov,Great comet of 1680 (Kirch),India,Malabar Coast,9.97,76.24,inferred,,the Dutch on the Malabar Coast
+1773,Aug 11,"Venus in the evening haze, taken for a comet",Europe,Southern Indian Ocean,-34.35,59.1,named,Aug 11,Pierre-Marie-François de Pagès
+1664,Nov 17,Great comet of 1664,Korea,Southwest Korea,34.76,127.66,inferred,Dec,Hendrick Hamel
+1770,Jun,Comet Lexell,Europe,Mauritius,-20.16,57.5,named,late Jun,Guillaume Le Gentil
+1709,May 14,A ball of fire over Lima and a city at prayer,Americas,Lima,-12.05,-77.03,named,May 14,people of Lima
+1772,Feb 21,A red-hot cannonball over the mastheads near the equator,Europe,Atlantic north of the equator,3.4,-20.0,inferred,Feb 21,Anders Sparrman
+1664,Nov 17,Great comet of 1664,Sri Lanka,Kandy,7.2,80.65,inferred,Dec 31,Robert Knox
+1668,Mar 5,Comet of 1668,West Africa,"Bamba, Kongo",-7.3,14.3,inferred,Mar,Dionigi Carli
+1668,Mar 5,Comet of 1668,Sri Lanka,Kandy,7.29,80.63,inferred,about Mar,Robert Knox
+1788,Sep 5,An aurora from Rome and Padua to Silesia,England,Port Jackson (Sydney),-33.86,151.21,named,Sep 5,John White
+1833,Nov 13,The great Leonid storm of 1833,Americas,"Frederikshaab (Paamiut), Greenland",61.99,-49.67,named,Nov,Müller of the Danish trading post
+1833,Nov 13,The great Leonid storm of 1833,Americas,"Godthaab (Nuuk), Greenland",64.18,-51.74,named,Nov,Kauffelot of the Danish trading post
+1882,Sep,Great September comet of 1882,West Africa,Kita,13.04,-9.49,named,Sep 30,Dupouy
+1882,Apr 16,Aurora at Key West,Americas,Atlantic off Florida,30.17,-78.32,named,Apr 16,"R. W. Mead, USS Vandalia"
+1879,Nov 12,Shooting stars all night over an Arctic whaler,Americas,Cumberland Sound,63.25,-64.17,named,Nov 12,"J. O. Spicer, schooner Era"
+1885,Feb 25,A mass of fire falls beside the bark Innerwick,England,North Pacific,37.0,170.25,named,Feb 25,crew of the Innerwick
+1885,Dec 12,The schooner J. C. Ford is set on fire from the sky,Americas,Pacific east of Hawaii,23.88,-143.43,named,Dec 12,Captain T. H. Griffiths and the crew of the J. C. Ford
+1887,Sep 15,"A great fireball over the Gulf of Maine, seen from four ships",Americas,Augusta,44.31,-69.78,named,Sep 15,a correspondent at Augusta
+1887,Sep 15,"A great fireball over the Gulf of Maine, seen from four ships",Americas,Halifax,44.65,-63.57,named,Sep 15,people of Halifax
+1887,Sep 15,"A great fireball over the Gulf of Maine, seen from four ships",England,"south of Bird Rocks, Gulf of Saint Lawrence",47.75,-61.15,named,Sep 15,"T. L. Rogers, Wylo"
+1887,Sep 15,"A great fireball over the Gulf of Maine, seen from four ships",England,Atlantic south of Nova Scotia,41.52,-63.72,named,Sep 15,"John Rees, France"
+1887,Sep 15,"A great fireball over the Gulf of Maine, seen from four ships",England,Gulf of Maine,42.83,-68.25,named,Sep 15,"Francis Potts, British Crown"
+1766,Apr,Comet Helfenzrieder,Americas,"Port Saint-Louis, Falkland Islands",-51.55,-58.13,inferred,May 3,French colonists of the Falkland Islands
+1769,Sep,Great comet of 1769 (Messier),Society Islands,Paris,48.86,2.35,named,1769,Ahutoru of Tahiti
+1682,Aug,Halley's comet,Siam,Ayutthaya,14.35,100.57,named,Sep,Dutch lodge at Ayutthaya
+1897,Apr 20,Six green arches over the steamer Aorangi,England,Southern Indian Ocean,-47.5,96.25,named,Apr 20,"M. W. Campbell Hepworth, Aorangi"
+1492,Sep 15,A flame of fire falls into the sea before Columbus,Europe,"Mid-Atlantic, west of the Canary Islands",28,-37,inferred,Sep 15,Columbus and his crews
+1513,May,A cross in the sky over the land of Prester John,Europe,"Southern Red Sea, near Jabal Zubayr",15.1,42.17,inferred,May,Fleet of Afonso de Albuquerque
+1513,Jun-Jul,A ray of fire from Ethiopia toward Mecca,Europe,"Kamaran Island, Red Sea",15.33,42.6,named,Jun-Jul,Fleet of Afonso de Albuquerque
+1541,Mar 11,The Moon half red and half black before Pizarro was killed,Americas,Lima,-12.05,-77.03,inferred,Mar 11,Spaniards of Peru
+1568,Feb 9,The star at noon that named a bay in the Solomon Islands,Europe,"Estrella Bay, Santa Isabel",-7.8,159.7,named,Feb 9,Fleet of Álvaro de Mendaña
+1619,Dec 3,Three suns over Jens Munk in Hudson Bay,Europe,"Churchill, Hudson Bay",58.77,-94.17,named,Dec 3,Jens Munk
+1500,Apr,Broom star above Leibizhen,Europe,"South Atlantic, between Brazil and the Cape",-30,-25,inferred,May 12,Fleet of Pedro Álvares Cabral
+1529,Jan 24,Long star across the sky,India,Off Bombay (Mumbai),18.9,72.8,named,Feb 9,Portuguese and Gujarati crews
+1538,Sep,A burning beam breaks up over the Ottoman fleet at Diu,India,Diu,20.71,70.98,named,Sep,Garrison of Diu and the Ottoman fleet
+1554,Aug 24,A great fireball before the battle with the galleys off Oman,Europe,"Muscat Bay, Oman",23.62,58.59,named,Aug 24,Fleet of Fernando de Menezes
+1582,Feb-Apr,The sky opens and flames rain down off Cape Guardafui,Europe,"Off Mount Felix, Gulf of Aden",12.1,50.6,inferred,Feb-Apr,Fleet of Jerónimo Mascarenhas
+1686,Aug,Strange star moving to Liu,Moluccas,Ambon,-3.69,128.18,named,Aug 13,"the Dutch council at Ambon, with Rumphius"
+1686,Aug 17,A lump of fire like an arrow over Banda,Moluccas,"Hila, Ambon",-3.58,128.09,named,Aug 17,people of Hila
+1686,Aug 17,A lump of fire like an arrow over Banda,Moluccas,Buru,-3.4,126.7,named,Aug 17,people of Buru
+1689,Dec,Comet of 1689,Moluccas,Banda,-4.52,129.9,named,Dec 9,the Dutch at Banda
+1509,Oct-Nov,A towering light like a ship's mast,Americas,Hispaniola,18.47,-69.9,named,about Nov,Bartolomé de las Casas
+1585,Oct 13,Broom star beside Yulin,Americas,Roanoke Island,35.9,-75.7,inferred,autumn,Thomas Harriot
+1607,Feb 22,A blazing star and then a storm on the way to Virginia,Europe,"Tropical Atlantic, on the way to Martinique",17,-45,inferred,Feb 22,"George Percy, with the Virginia fleet"
+1618,Nov 16,Great comet of 1618,Islamic world,Aleppo,36.2,37.16,inferred,,news sent to merchants in London
+1581,Jun,A sword-shaped comet over the castle of Lisbon,Europe,Lisbon,38.71,-9.14,named,before Jun 4,a Spanish letter writer
+1848,Nov 17,Great aurora of November 1848,Europe,"São Miguel, Azores",37.8,-25.5,named,Nov 17,villagers of São Miguel
+1862,Dec 10,An aurora taken for a volcano in the Azores,Europe,"Pedro Miguel, Faial, Azores",38.57,-28.63,named,Dec 10,parishioners of Pedro Miguel
+1530,Nov 30,Comet in Europe,Europe,Portugal,38.57,-7.91,inferred,summer,Garcia de Resende
+1835,Oct,Halley's comet,Americas,"Tropical Atlantic, the whaler Edward Quesnel",14.5,-41.5,named,Oct 13-20,Joseph R. Harris
+1835,Oct,Halley's comet,England,"Off northwestern Australia, the whaler Japan",-15.3,117.1,named,Oct 19-Nov 10,James Brown
+1843,Feb,Great March comet of 1843,Americas,"Equatorial Pacific, the whaler William Thompson",-0.8,-115,inferred,Mar 3-6,the keeper of the log
+1843,Feb,Great March comet of 1843,Americas,"Masafuera, off Chile",-33.8,-80.8,named,Mar 3-8,"Richard Gardner, on the whaler Charles"
+1843,Feb,Great March comet of 1843,Americas,"Off southwestern Australia, the whaler Hibernia",-34.4,113.6,named,Mar 2-10,Nathan P. Simmons
+1843,Feb,Great March comet of 1843,Americas,Tahiti,-17.53,-149.57,named,Mar 2-7,"Martin Malloy, on the whaler Cortes"
+1844,Dec 18,Great comet of 1844-45,Americas,"South of Fiji, the whaler Cortes",-21,178.8,named,Dec 18-25,Martin Malloy
+1844,Dec 18,Great comet of 1844-45,Americas,"Ocean southwest of Australia, the whaler Elizabeth",-41.7,114,named,Dec 29-30,Elihu Gifford
+1882,May,Comet 1882 I (Wells),Americas,"Off Patagonia, USS Essex",-46.8,-63,named,Jun 18,Karl Rohrer
+1882,Sep,Great September comet of 1882,Americas,"Off northern Chile, USS Essex",-27.1,-72.1,named,Sep 30,Karl Rohrer and C. P. Rees
+1882,Sep,Great September comet of 1882,Americas,"South of Western Australia, the whaler Bartholomew Gosnold",-37.3,120.2,named,Sep 18-Oct 8,Silas Pope
+1886,Nov,Comet 1886 IX,Americas,"Arabian Sea, USS Essex",9.4,61.1,named,Nov 24-25,Ensign Rodman
+1895,Nov 14,An object like a comet under the Pole Star,Americas,"Atlantic, USS Essex",23.9,-28.5,named,Nov 14,J. N. Jordan
+1887,Nov 17,A meteor trail that curled up into a glowing cloud,Americas,"Pacific north of the Caroline Islands, USS Essex",10.8,160.6,named,Nov 17,H. C. Poundstone
+1837,Apr 12,"A zigzag meteor near Hawaii, with heat felt on deck",Americas,"Pacific northeast of Hawaii, the whaler Roman",20.2,-153.5,named,Apr 12,Robert M. Joy
+1845,Nov 12,A storm of meteors from near the Southern Cross,Americas,"Near Tristan da Cunha, the whaler Laurens",-37.1,-12.0,named,about Nov 12,Samuel Stafford
+1900,Nov 6,A meteor flash almost as bright as sunlight,Americas,"Atlantic, USS Essex",25.5,-23.2,named,Nov 6,E. L. Beach
+1882,Feb 20,A meteor broke in two off the Canary Islands,Americas,"Atlantic southwest of the Canary Islands, USS Essex",24.9,-17.8,named,Feb 20,Karl Rohrer
+1883,Sep 23,Flashes called northern lights off the coast of Korea,Americas,"Roze Island, off Chemulpo",37.47,126.6,named,Sep 23,W. M. Irwin
+1851,Sep 7,A large meteor crossed the sky level with the horizon off Aden,England,"Gulf of Aden, the Zenobia",12,46.19,named,Sep 7,Dr. Crawford
+1811,Oct,Great comet of 1811 (Flaugergues),Americas,Northern coast of Labrador,59.5,-65.3,inferred,Sep 8,Benjamin Kohlmeister and George Kmoch
+1825,Oct,Great comet of 1825 (Pons),England,"Modon (Methoni), Greece",36.8,21.7,named,Sep 21-23,Charles Swan
+1841,Jun 23,A dazzling meteor over an emigrant ship,England,"Atlantic off Portugal, an emigrant ship",41,-12,inferred,about Jun 23,John Hood
+1856,Jul 31,Two great meteors over the Royal Charter,England,"Atlantic west of the Sahara, the Royal Charter",22.9,-22.6,named,Jul 31,"passengers, reported by William Scoresby"
+1896,Dec 5,A fireball seen across German East Africa left a cloud in the evening sky,Europe,Dar es Salaam,-6.82,39.29,named,Dec 5,Hans Maurer
+1896,Dec 5,A fireball seen across German East Africa left a cloud in the evening sky,Europe,Bagamoyo,-6.44,38.9,named,Dec 5,the postal secretary Bader
+1896,Dec 5,A fireball seen across German East Africa left a cloud in the evening sky,Europe,Pangani,-5.43,38.98,named,Dec 5,Dr. Schreber
+1896,Dec 5,A fireball seen across German East Africa left a cloud in the evening sky,Europe,Lindi,-10.0,39.71,named,Dec 5,the customs officer Reimer
+1896,Dec 5,A fireball seen across German East Africa left a cloud in the evening sky,East Africa,Chole Island,-7.97,39.77,named,Dec 5,Jamadar bin Isha
+1896,Dec 5,A fireball seen across German East Africa left a cloud in the evening sky,East Africa,Inland from Mikindani,-10.9,39.3,inferred,Dec 5,Shekh bin Shaush
+1896,Dec 5,A fireball seen across German East Africa left a cloud in the evening sky,Europe,Moshi,-3.35,37.34,named,Dec 5,Captain Johannes
+1896,Dec 16,A pear-shaped fireball west of Kilimanjaro,Europe,Moshi,-3.35,37.34,named,Dec 16,people at Moshi
+1900,Jan 3,"A rich shower of January meteors, looked up in the logs of ships",England,London,51.51,-0.13,region,Jan 2-3,Alexander Herschel
+1900,Jan 3,"A rich shower of January meteors, looked up in the logs of ships",Europe,"Atlantic west of Portugal, the Atlantic",43,-18,named,Jan 3,H. Dojen
+1900,Jan 3,"A rich shower of January meteors, looked up in the logs of ships",Europe,"Tropical Atlantic, the Capella",20,-41,named,Jan 3,H. Wilms
+1900,Jan 3,"A rich shower of January meteors, looked up in the logs of ships",Europe,"Atlantic off northwestern Spain, the Flottbek",45,-14,named,Jan 3,M. Schoemaker
+1894,Apr 12,A meteor trail that turned into the likeness of a comet,Europe,"South Atlantic, the bark Gotha",-17.5,-3.1,named,Apr 12,F. Rumpff
+1896,Aug 13,A blue-white meteor twice the width of Venus in the China Sea,Europe,"Pedra Branca, off Hong Kong, the Aglaia",22.3,115.1,named,Aug 13,the crew of the Aglaia
+1898,Jun 11,A meteor that seemed to climb before it fell,Europe,"Near the Cape Verde Islands, the Mendoza",18.5,-22,named,Jun 11,A. Scharfe
+1898,Oct 20,A glowing trail that drifted for ten minutes,Europe,"Tropical Atlantic, the Regulus",17.48,-40.87,named,Oct 20,E. E. Behrens
+1898,Dec 25,"A meteor from Rigel past Sirius, with a faint crackle",Europe,"Off northeastern Brazil, the Paraguassú",-7.22,-34.05,named,Dec 25,C. Bär
+1899,Feb 18,A green glare and a ball like the Moon behind clouds,Europe,"West of Brittany, the Paranaguá",48.03,-5.8,named,Feb 18,H. Köhler
+1899,Aug 30,Northern lights bright enough to read by in the Atlantic,Europe,"North Atlantic south of Iceland, the Christiania",54.6,-29.28,named,Aug 30-Sep 1,A. von Schroetter
+1876,Oct 13,A bright meteor visible for five minutes off Patagonia,Europe,"Atlantic off Patagonia, the Civiale",-44.8,-61,named,Oct 13,the crew of the Civiale
+1807,Oct,Great comet of 1807,England,"Port Louis, Mauritius",-20.16,57.5,named,Sep 23,Thomas Addison
+1818,Oct 17,Arches of northern lights over John Ross’s ship,England,"Atlantic west of Ireland, the Isabella",51,-25,named,Oct 17,W. Robertson
+1820,Apr 18,Three fireballs over the Diyala plain frightened a village,Islamic world,"Delli Abbas, in Iraq",34.0,44.9,named,Apr 18,villagers
+1824,Dec 12,Five meteors in a quarter of an hour at Port Bowen in the Arctic,England,"Port Bowen, Arctic Canada",73.23,-88.9,named,Dec 12,James Ross and Mr. Bell
+1829,Oct 19,"A globe of fire over Cape Town, and a sound like a gun",South Africa,Cape Town,-33.93,18.42,named,Oct 19,W. H. B. Webster
+1844,Jun 30,A fireball over Constantinople five minutes before sunset,Islamic world,Constantinople,41.01,28.98,named,Jun 30,a letter writer
+1851,Jul 12,A meteor like a comet on the night of a lunar eclipse in Canada,England,"Slave River, Canada",59.3,-111.5,inferred,Jul 12,William Hooper
+1853,Jun 15,"A falling star that looked exactly like a comet, over Okinawa",Americas,"Naha, Okinawa",26.17,127.7,named,Jun 15,George Jones
+1875,Dec 29,A meteor that lit the ice floe near the North Pole,England,"Floeberg Beach, Ellesmere Island",82.45,-61.4,named,Dec 29,the crew of the Alert
+1875,Dec 29,A meteor that lit the ice floe near the North Pole,England,"Discovery Bay, Ellesmere Island",81.74,-64.75,named,Feb 9,the crew of the Discovery
+1876,Jan 2-4,Meteors in the Arctic and over the Atlantic at the start of January,England,"Discovery Bay, Ellesmere Island",81.74,-64.75,named,Jan 2,the crew of the Discovery
+1876,Jan 2-4,Meteors in the Arctic and over the Atlantic at the start of January,Europe,North Atlantic,45,-25,inferred,Jan 4,a ship’s crew
+1768,Dec 23,A stream of fire and two explosions over Cook’s Endeavour,England,"South Atlantic, the Endeavour",-36.77,-49.53,named,Dec 23,Sydney Parkinson
+1840,Jul 28,Meteors in great numbers over the Erebus in the southern Indian Ocean,England,"Southern Indian Ocean, the Erebus",-47,97,named,Jul 28,James Clark Ross
+1843,Nov 10-12,An explosion in a clear sky over the lower Danube,England,Danube near Trajan’s Bridge,44.62,22.67,named,Nov,G. T. Vigne
+1845,Jun 18,A meteor at dusk whose trail shone for half an hour over Anatolia,Islamic world,Hills northwest of Antalya,37.1,30.5,inferred,Jun 18,F. Hawlett
+1845,Jun 18,A meteor at dusk whose trail shone for half an hour over Anatolia,Islamic world,"Ainab, Mount Lebanon",33.76,35.56,named,Jun 18,a letter writer
+1845,Jun 18,A meteor at dusk whose trail shone for half an hour over Anatolia,England,"South of Sicily, the brig Victoria",36.68,13.74,named,Jun 18,the crew
+1846,Jun 3,"A light like the Moon, and a bang, at Moreton Bay",Australia,"Brisbane River, Moreton Bay",-27,152.5,named,Jun 3,David McConnell
+1850,Feb 7-10,Two large meteors from the Palinurus off Karachi,England,"Off Karachi, the Palinurus",24.88,66.27,named,Feb 7,a letter writer on board
+1858,Aug 9,Hundreds of stars shot over a British warship off Japan,England,"Off Izu, Japan, the Furious",34.2,138.6,inferred,Aug 9,Sherard Osborn
+1861,Mar 4,A fireball by day over southeastern Australia,Australia,Melbourne,-37.81,144.96,inferred,Mar 4,"Georg Neumayer, from reports"
+1861,Mar 4,A fireball by day over southeastern Australia,Europe,"Off Cape Otway, the Constance",-39.2,143.1,named,Mar 4,Captain Söderbergh
+1866,Oct 19,A violet fireball between England and Ireland,England,At sea between England and Ireland,53,-5.3,inferred,Oct 19,J. Seymour Davies
+1866,Nov 14,Leonid storm of 1866,South Africa,Cape Town,-33.93,18.48,named,Nov 14,the Cape Observatory
+1867,Nov 14,Leonid storm of 1867,Americas,"Shanghai, the Ashuelot and the Monocacy",31.24,121.49,named,Nov 15,the officers of the watch
+1867,Nov 14,Leonid storm of 1867,Americas,"Near the Nankou Pass, China",40.25,116.1,inferred,Nov 15,O. B. Bradford
+1868,Nov 14,Leonid storm of 1868,Americas,Washington,38.9,-77.05,named,Nov 14,the Naval Observatory
+1868,Nov 14,Leonid storm of 1868,Americas,"Haverford, Pennsylvania",40.01,-75.31,named,Nov 14,Samuel Gummere
+1868,Nov 14,Leonid storm of 1868,England,"Off Kinsale, the Preston",51.7,-8.52,named,Nov 14,Captain Donald
+1868,Nov 14,Leonid storm of 1868,England,"North Atlantic, the Spray of the Ocean",15,-32,named,Nov 14,P. Slaughter
+1868,Nov 14,Leonid storm of 1868,England,"South Atlantic, the British India",-26.05,-27.62,named,Nov 13,C. T. Raymond
+1868,Nov 14,Leonid storm of 1868,England,"Off New York, the Siberia",40.8,-71,inferred,Nov 14,Captain Mostyn
+1869,Nov 14,"The Leonids return once more, in smaller numbers",Europe,Moncalieri,45.0,7.68,named,Nov 14,the observatory
+1869,Nov 14,"The Leonids return once more, in smaller numbers",Europe,Perugia,43.11,12.39,named,Nov 14,the observatory
+1869,Nov 14,"The Leonids return once more, in smaller numbers",England,"Port Said, Egypt",31.26,32.3,named,Nov 14,George Tupman
+1869,Nov 14,"The Leonids return once more, in smaller numbers",England,Mauritius,-20.16,57.5,named,Nov 14,Charles Meldrum
+1869,Nov 14,"The Leonids return once more, in smaller numbers",Americas,"Santa Barbara, California",34.42,-119.7,named,Nov 14,George Davidson and E. Davidson
+1869,Nov 14,"The Leonids return once more, in smaller numbers",Americas,"Pensacola, Florida",30.41,-87.22,named,Nov 14,observers
+1872,May 16,A meteor like a Catherine wheel off Acapulco,England,"Off southern Mexico, the Fawn",14.92,-99.97,named,May 16,Cecil G. Horne
+1815,Feb 18,"The Durala stone, worshipped where it fell",India,"Durala, Punjab",30.38,76.68,named,Feb 18,villagers
+1822,Aug 7,"A stone woke the sleepers of Kadonah, near Agra",India,"Kadonah, near Agra",27.2,78.1,inferred,Aug 7,a watchman
+1825,Nov 3,A pale ball of fire over Calcutta in daylight,India,Calcutta,22.57,88.35,named,Nov 3,Valentine Blacker
+1825,Dec 2,A meteor close to the comet over Calcutta,India,Calcutta,22.57,88.35,named,Dec 2,a newspaper writer
+1828,May 14,A fire spirit passed over Malacca,Malacca,Malacca,2.19,102.25,named,May 14,the townspeople
+1831,Jan 2,A stone fell by night at Mangapatnam,India,"Mangapatnam, near Jammalamadugu",14.72,78.32,named,Jan 2,villagers
+1832,Jun 23,Three balls of fire that joined into one over Delhi,India,Delhi,28.65,77.23,named,Jun 23,a letter writer
+1832,Nov 13,Stars scattered over Najd until sunrise,India,"Balrampur, Bengal",23.1,86.2,inferred,Nov 13,a traveler
+1832,Nov 13,Stars scattered over Najd until sunrise,India,Agra,27.18,78.02,named,Nov,a letter writer
+1833,Mar 18,An astronomer timed the sound of a fireball at Madras,India,Madras Observatory,13.07,80.25,named,Mar 18,T. G. Taylor
+1837,Jan 11,A fireball little smaller than the Sun near Sehore,India,"Berasia, near Sehore",23.63,77.43,named,Jan 11,a letter writer
+1840,Mar,Stones from a clear sky at Dinajpur,India,Dinajpur,25.63,88.64,named,Mar,a letter writer
+1841,Nov 13,A watch for the November meteors at Simla,India,Simla,31.1,77.17,named,Nov 13,J. T. Boileau and assistants
+1842,Apr 11,A trail like a rocket that hung in Scorpius for five minutes,India,"Charka, central India",24.1,81.33,named,Apr 11,Captain Shortrede
+1842,Aug 10,A surveyor lay on a cot at Allahabad and noted some 60 meteors,India,Allahabad,25.44,81.85,named,Aug 10,Captain Shortrede
+1843,Jun 29,The Manegaon stone fell in Khandesh,India,"Manegaon, Khandesh",20.97,76.1,named,Jun 29,villagers
+1848,Feb 15,A stone fell beside a threshing floor at Negloor,India,"Negloor, Dharwar district",14.87,75.7,named,Feb 15,"Ninga, a farmer"
+1848,Oct 29,A blue-lit fireball over the harbor of Bombay,India,Bombay,18.95,72.83,named,Oct 29,a newspaper writer
+1848,Oct 29,A blue-lit fireball over the harbor of Bombay,India,Poona,18.52,73.86,named,Sep 7,a newspaper writer
+1849,Mar 19,"A fireball over the Deccan, seen from Bombay to Mandleshwar",India,Bombay,18.95,72.83,named,Mar 19,letter writers
+1849,Mar 19,"A fireball over the Deccan, seen from Bombay to Mandleshwar",India,Ahmednagar,19.09,74.74,named,Mar 19,letter writers
+1849,Mar 19,"A fireball over the Deccan, seen from Bombay to Mandleshwar",India,Malegaon,20.55,74.53,named,Mar 19,H. W. B. B.
+1849,Mar 19,"A fireball over the Deccan, seen from Bombay to Mandleshwar",India,Aurangabad,19.88,75.32,named,Mar 19,townspeople
+1849,Mar 19,"A fireball over the Deccan, seen from Bombay to Mandleshwar",India,Buldana,20.53,76.18,named,Mar 19,W. H. B.
+1849,Mar 19,"A fireball over the Deccan, seen from Bombay to Mandleshwar",India,Asirgarh,21.47,76.29,named,Mar 19,letter writers
+1849,Mar 19,"A fireball over the Deccan, seen from Bombay to Mandleshwar",India,Surat,21.17,72.83,named,Mar 19,a letter writer
+1849,Mar 19,"A fireball over the Deccan, seen from Bombay to Mandleshwar",India,Near Mandleshwar,21.97,76.0,named,Mar 19,L. H. E.
+1849,Apr 13,A fireball on the stroke of the evening gun,India,Hingoli,19.72,77.15,named,Apr 13,J. J. H.
+1849,Apr 13,A fireball on the stroke of the evening gun,India,Poona,18.52,73.86,named,Apr 13,a newspaper writer
+1849,Apr 13,A fireball on the stroke of the evening gun,India,Bombay,18.95,72.83,named,Apr 13,Z.
+1849,Jun 25,A fireball and a bang like a heavy gun at Karachi,India,Karachi,24.86,67.01,named,Jun 25,letter writers
+1849,Nov 7-8,Two nights of fireballs and shooting stars at Bombay,India,Bombay,18.95,72.83,named,Nov 7-8,letter writers
+1850,Mar 18,"A spark that turned into white fire, seen from the steamer Berenice",England,"Arabian Sea off Dwarka, the Berenice",22.9,68.3,inferred,Mar 18,the crew
+1850,Apr 10,"A slow fireball seen from Bombay, Surat and Malwa",India,Bombay,18.95,72.83,named,Apr 10,George Buist
+1850,Apr 10,"A slow fireball seen from Bombay, Surat and Malwa",India,Surat,21.17,72.83,named,Apr 10,a letter writer
+1850,Apr 10,"A slow fireball seen from Bombay, Surat and Malwa",India,Mahidpur,23.49,75.66,named,Apr 10,a letter writer
+1850,Jun 10,A meteor with a roll like musket fire at Krishnanagar,India,Krishnanagar,23.4,88.5,named,Jun 10,J. C. Brown
+1820,May 5,"A ""hairy"" comet at Canton that was probably a star cluster",England,Canton,23.12,113.25,named,May 5,Mr. Reeves
+1814,Jul 7,A light that seemed to set the houses of Tirhoot on fire,India,"Tirhoot, Bihar",26.12,85.39,inferred,Jul 7,a letter writer
+1844,Nov 4,A stone fell beside a watchman in a field at Voolapilly,India,"Voolapilly, near Mandapeta",16.87,81.93,inferred,Nov 4,a field watchman
+1845,Aug 2,An astronomer counted the seconds after a fireball at Madras,India,Madras,13.07,80.25,named,Aug 2,T. G. Taylor
+1858,Aug 27,A streak of light hung over Zanzibar for twenty minutes,East Africa,Zanzibar,-6.16,39.19,named,Aug 27,C. P. Rigby
+1832,Nov 13,Stars scattered over Najd until sunrise,Islamic world,"Seghan, near Bamian",35.18,67.7,named,Nov,Charles Masson
+1807,Oct,Great comet of 1807,India,"Camp of Daulat Rao Sindhia, Gwalior",26.22,78.18,inferred,1807,Daulat Rao Sindhia and his court
+1821,Mar,Comet 1821,India,Madras,13.07,80.25,named,Feb-Mar,a newspaper writer
+1821,Mar,Comet 1821,India,Bombay,18.95,72.83,named,Mar,many persons
+1824,Jan,Comet 1823,India,Calcutta,22.57,88.35,named,Jan,a newspaper writer
+1824,Jan,Comet 1823,India,Bombay,18.95,72.83,named,Jan 13,a newspaper writer
+1825,Oct,Great comet of 1825 (Pons),India,Calcutta,22.57,88.35,named,Oct 8,a newspaper writer
+1860,Jun,Great comet of 1860,England,"Coral Sea, the King Lear",-26,156,inferred,Jul 6-11,the crew
+1861,Jul,Great comet of 1861 (Tebbutt),England,"Seeb, Oman",23.68,58.25,named,Jul 2,W. M. Pengelley
+1686,Aug,Strange star moving to Liu,Vietnam,Hanoi,21.03,105.85,named,Aug 18,the Dutch lodge
+1686,Aug,Strange star moving to Liu,Siam,Ayutthaya,14.35,100.57,named,Aug 26-27,the Dutch lodge
+1898,Nov 14,"A meteor ""the size of an oil barrel"" over Lake Superior",Americas,"Lake Superior, the Masaba",47.6,-87.0,inferred,Nov 14,H. C. McCallum and crew
+1886,Dec 11,A meteor that jarred a schooner in the Caribbean,Americas,"Caribbean Sea, the S. B. Vrooman",13.42,-65.92,named,Dec 11,George W. Smith
+1843,Feb,Great March comet of 1843,China,Ningbo,29.87,121.55,named,Mar 7,"William Milne, and people of the city"
+1843,Feb,Great March comet of 1843,India,Calcutta,22.55,88.33,inferred,Mar 6,"W. E., a letter writer"
+1835,Oct,Halley's comet,China,Canton,23.13,113.26,named,Oct 12,foreign residents
+1846,Aug 4,A falling star during an earthquake at Ningbo,China,Ningbo,29.87,121.55,named,Aug 4,"a foreign resident, and people of the city"
+1846,May 14,"A meteor from Orion over Canton, Hong Kong and Macau",China,Canton,23.13,113.26,named,May 14,foreign residents
+1846,May 14,"A meteor from Orion over Canton, Hong Kong and Macau",China,Hong Kong,22.28,114.16,named,May 14,residents
+1846,May 14,"A meteor from Orion over Canton, Hong Kong and Macau",China,Macau,22.19,113.54,named,May 14,residents
+1843,Feb,Great March comet of 1843,Americas,"Mauna Kea, Hawaii",19.75,-155.5,named,Mar 8,"Titus Coan, John Paris and seven Hawaiians"
+1882,May,Comet 1882 I (Wells),West Africa,"Bailundo, Angola",-12.2,15.86,named,Jun,"Francis O. Nichols, and the people of Bailundo"
+1878,Jul 23,A meteor over a boat in the Atlantic,Americas,"North Atlantic, the Nautilus",48.5,-17,named,Jul 23,William and Asa Andrews
+1872,Nov 27,Andromedid storm of 1872,Americas,"North of Madeira, the R. C. Winthrop",34.22,-17.32,named,Nov 27,the crew
+1859,Aug 28-Sep 2,The Carrington aurora,Americas,"Atlantic, the James W. Paige",34,-69.5,named,Sep 1-2,the crew
+1859,Aug 28-Sep 2,The Carrington aurora,Americas,"Gulf of Mexico, the Cahawba",25.5,-86,inferred,Aug 28,the company of the steamship
+1852,May 21,A meteor lights up the mail steamer Merlin,England,"Atlantic, the Merlin",23.42,-64.92,named,May 21,Alfred Loder
+1889,Apr 7,A ball of fire falls beside the steamer Tropic,England,"Off Cape Hatteras, the Tropic",35.0,-75.0,inferred,Apr 7,the captain and crew
+1894,Jan 26,A blue meteor turns red over the steamer Standard,Europe,"Atlantic, the Standard",39,-69.33,named,Jan 26,Second Officer Paradies
+1894,Jan 28,"The ""meteor"" of the Corean that the captain called a whopper",England,"West of Ireland, the Corean",54.3,-17.35,named,Jan 28,Chief Officer Aitkin and Third Officer Cameron
+1895,Feb 1,A ball of fire shakes the tank steamer Rock Light,England,"North Atlantic, the Rock Light",44,-44,named,Feb 1,"Captain Collier, Chief Officer Waters and the crew"
+1899,Oct 10,A meteor bursts beside the steamer George Dumois,Europe,"Near the Bahamas, the George Dumois",23,-74.37,named,Oct 10,Captain Jentoft and the crew
+1899,Dec 9,A dozen meteors follow one another over the steamer Grossmont,England,"Atlantic, the Grossmont",33.23,-32.85,named,Dec 9,Captain Fleetham and the crew
+1825,Oct,Great comet of 1825 (Pons),Americas,"Lahaina, Maui, Hawaii",20.87,-156.68,named,mid-September,the people of Lahaina
+1825,Sep 27,Meteorites fall in the streets of Honolulu,Americas,"Lahaina, Maui, Hawaii",20.87,-156.68,named,Sep 27,William Richards and the people of Lahaina
+1825,Sep 27,Meteorites fall in the streets of Honolulu,Americas,"Honolulu, Hawaii",21.31,-157.86,named,Sep 27,Hiram Bingham and the people of Honolulu
+1825,Sep 27,Meteorites fall in the streets of Honolulu,Rus,"Off Honolulu, the Predpriyatie",21.28,-157.88,named,Sep 27,Otto von Kotzebue
+1861,Jul,Great comet of 1861 (Tebbutt),Americas,"South Atlantic, the Rival",-25.53,-22.88,named,May 30,Captain F. Hatch
+1861,Jul,Great comet of 1861 (Tebbutt),England,"South of Africa, the Saladin",-40,10,named,Jun 8,Captain James Baillie
+1844,Dec 18,Great comet of 1844-45,Burma,"Kyaukpyu, Arakan",19.43,93.55,named,"Jan 2, 1845",Archibald Bogle and the people of Kyaukpyu
+1843,Feb,Great March comet of 1843,India,Kurnool,15.83,78.04,named,Mar 4,Captain Newbold
+1843,Feb,Great March comet of 1843,Persia,Khoy,38.55,44.95,named,spring,the people of Persia
+1843,Feb,Great March comet of 1843,South Africa,Genadendal,-34.03,19.56,named,Mar 2,the missionaries
+1843,Feb,Great March comet of 1843,South Africa,Platberg,-29.0,27.2,named,March,"James Cameron, Boers and Africans"
+1832,Apr 11,A fireball at daybreak over Tirhut,India,"Singhia, Tirhut",25.87,85.2,inferred,Apr 11,J. Stephenson
+1832,May 20,A green meteor shaped like a pear,India,"Singhia, Tirhut",25.87,85.2,inferred,May 20,J. Stephenson
+1839,Aug 10,Nine August meteors from Hindu College in Calcutta,India,Calcutta (Kolkata),22.57,88.36,named,Aug 10,J. Middleton
+1841,Feb,A meteor that sounded like an attack on the frontier of Assam,India,"Sibsagar, Assam",26.98,94.63,named,Feb,Captain Hannay
+1843,Apr 4,A meteor bursts twice over Assam,India,"Sibsagar, Assam",26.98,94.63,named,Apr 4,Captain Hannay
+1850,Sep 4,"""The sky had split"": a meteor trail over Agra",India,Agra,27.18,78.01,named,Sep 4,"J. Middleton, Mr. Williams and a servant"
+1882,Nov 17,The auroral beam of November 1882,Americas,"Fort Conger, Ellesmere Island",81.73,-64.75,named,Nov 17,Lady Franklin Bay Expedition
+1872,Feb 4,Great aurora of February 1872,Americas,"Thank God Harbor, Greenland",81.6,-61.73,named,Feb 4,"Emil Bessels and R. W. D. Bryan, the Polaris"
+1869,Nov 2,A meteor lights a Greenland fjord in carmine,Europe,"Cape Giesecke, East Greenland",74.5,-21.3,inferred,Nov 2,a sledge party of the Germania
+1879,Mar 20,The ring of light around the North Pole,Europe,"Pitlekai, winter harbor of the Vega",67.08,-173.4,named,Mar 20,Adolf Erik Nordenskiöld and the Vega
+1880,Jan 4,A meteor over the Jeannette in the ice,Americas,"Arctic Ocean north of Siberia, the Jeannette",72.0,-178.0,inferred,Jan 4,George W. De Long
+1882,Jan 21,An aurora of twenty-two hours at Fort Conger,Americas,"Fort Conger, Ellesmere Island",81.73,-64.75,named,Jan 21,Adolphus Greely
+1882,Nov 14,A meteor leaves a red trail over Fort Conger,Americas,"Fort Conger, Ellesmere Island",81.73,-64.75,named,Nov 14,D. C. Ralston and Edward Israel
+1893,Oct 27,A fireball behind the backs of the men of the Fram,Europe,"Arctic Ocean north of Siberia, the Fram",78.3,135.0,inferred,Oct 27,Fridtjof Nansen and the crew of the Fram
+1895,Dec 12,Shower after shower of stars over Nansen's hut,Europe,"Franz Josef Land, Nansen's hut",81.2,55.6,inferred,Dec 12,Fridtjof Nansen
+1898,Mar 14,Southern lights over the first winter in the Antarctic ice,Europe,"Bellingshausen Sea, the Belgica",-71.5,-88.0,inferred,Mar 14,Frederick A. Cook and the Belgica
+1899,Jun 3,Red and green shafts over Cape Adare,England,"Cape Adare, Antarctica",-71.3,170.2,named,Jun 3,Louis Bernacchi
+1832,Jan 2,A meteor as large as the Moon in the fourth winter of the Victory,England,"Victoria Harbour, Gulf of Boothia",70.15,-91.5,inferred,Jan 2,John Ross and the crew of the Victory
+1850,Dec 2,A green globe splits from a red meteor in the Arctic dawn,England,"Griffith Island, Canadian Arctic",74.57,-95.4,named,Dec 2,the crews of Horatio Austin's ships
+1850,Dec 3,Small stones picked up beside HMS Investigator,England,"Prince of Wales Strait, HMS Investigator",72.78,-117.73,named,Dec 3,Johann August Miertsching
+1851,Jan 2,Sixteen shooting stars in a quarter of an hour in the Arctic night,England,"Griffith Island, Canadian Arctic",74.57,-95.4,named,Jan 2,the crews of Horatio Austin's ships
+1851,Nov 12-15,Four days of meteors over the Bay of Mercy,England,"Mercy Bay, Banks Island",74.1,-118.0,named,Nov 12-15,Alexander Armstrong
+1854,Nov 14,A watch for the November meteors that did not come,Americas,"Rensselaer Harbor, Greenland",78.62,-70.9,named,Nov 14,Elisha Kent Kane
+1857,Oct 24,A meteor taken for lightning on the Fox,England,"Baffin Bay, the Fox",75.3,-67.0,inferred,Oct 24,Leopold McClintock
+1858,Oct,Donati's comet,England,"Port Kennedy, Canadian Arctic",72.02,-94.3,named,Sep 13,Leopold McClintock
+1860,Oct 13,A meteor crosses the northern lights over Baffin Island,Americas,"Cyrus Field Bay, Baffin Island",62.9,-65.0,inferred,Oct 13,Charles Francis Hall
+1864,Oct 18,"An aurora like a river of molten gold, and its sound",Americas,"Roes Welcome Sound, Hudson Bay",64.8,-87.5,inferred,Oct 18,Charles Francis Hall and the Inuit
+1891,Dec 21,Two meteors on the shortest day in northern Greenland,Americas,"Red Cliff House, Greenland",77.67,-70.7,inferred,Dec 21,Robert Peary
+1838,Oct 18,Thirty falling stars from the Twins and the Bull,Americas,"Equatorial Atlantic, USS Vincennes",6.7,-20.6,named,Oct 18,Charles Wilkes and the crew of the Vincennes
+1838,Nov 13-14,Meteors from Leo over the South Atlantic,Americas,"South Atlantic, USS Vincennes",-7.5,-25.5,named,Nov 13-14,the crew of the Vincennes
+1839,Aug 9-10,Four quarters of the sky watched for the August meteors,Americas,"South Pacific, USS Vincennes",-18.2,-128.45,named,Aug 9-10,the officers and naturalists of the Vincennes
+1839,Sep 20-28,Evening meteors over Port Darwin,England,Port Darwin,-12.46,130.83,named,Sep 20-28,John Lort Stokes
+1839,Nov 7-11,"A meteor that shot upward, and a great many others, on the Victoria River",England,"Victoria River, Northern Territory",-15.5,130.5,inferred,Nov 8,John Lort Stokes
+1840,Feb 7,"Pink aurora at Adelaide, taken for a sign of plague",Americas,"Southern Ocean, USS Peacock",-49.0,155.38,named,Feb 7,William Hudson and the crew of the Peacock
+1840,Feb 7,"Pink aurora at Adelaide, taken for a sign of plague",England,"Tasman Sea off Sydney, the brig Victoria",-34.0,153.0,inferred,Feb 7,naturalists of the United States Exploring Expedition
+1840,Feb 17,"Southern lights that dimmed Canopus, on the night of an eclipse of the Moon",Americas,"Antarctic coast, USS Vincennes",-64.4,97.6,named,Feb 17,Charles Wilkes and the crew of the Vincennes
+1742,Mar,Comet Grigg-Mellish,Rus,"Anadyr fort, Chukotka",64.9,170.5,inferred,Mar 9-11,Dmitry Laptev
+1825,Oct,Great comet of 1825 (Pons),Europe,"North Pacific, the Thétis",33.0,158.5,named,Sep 24,Hyacinthe de Bougainville
+1825,Oct,Great comet of 1825 (Pons),England,"Pacific off southern Chile, HMS Blossom",-39.5,-76.0,inferred,Oct 4,Frederick William Beechey
+1843,Feb,Great March comet of 1843,England,"West Hill, Queensland",-21.83,149.45,inferred,Mar 3,Joseph Beete Jukes
+1845,Jun,Comet 1845 III,England,"North Atlantic, the ship Panama",42.0,-55.0,inferred,Jun 6,Captain Cameron of the Panama
+1819,Nov 28,Slow white meteors in the Arctic twilight at Melville Island,England,"Winter Harbour, Melville Island",74.79,-110.81,named,Nov 28,Edward Sabine
+1820,Jan 15,The one great aurora of Parry's first Arctic winter,England,"Winter Harbour, Melville Island",74.79,-110.81,named,Jan 15,Edward Sabine and William Parry
+1822,Nov 20,A meteor on the night of the great earthquake in Chile,Americas,Valparaiso,-33.04,-71.63,named,Nov 20,a letter writer at Valparaiso
+1822,Nov 20,A meteor on the night of the great earthquake in Chile,England,Quintero,-32.78,-71.53,named,Nov 19-20,Maria Graham
+1841,Aug 9,Sailors posted to count falling stars on the Erebus,England,"Tasman Sea, HMS Erebus and Terror",-33.68,165.3,named,Aug 8-9,James Clark Ross and the crews of the Erebus and Terror
+1842,Jul 2,A meteor that lit ten miles of the Chilean coast,Americas,"off Coquimbo, USS United States",-29.95,-71.5,named,Jul 2,the keeper of a journal on the frigate United States
+1853,Jun 29,"A greenish blue fireball from Scorpius, and a light like an eye",Americas,"North Atlantic, the John P. Kennedy",28.0,-42.0,inferred,Jun 29-30,"Mr. Kennon, Captain Collins and Alexander Habersham"
+1875,Oct-Nov,An emerald-green meteor and a jumping star in the far north,England,"Floeberg Beach, HMS Alert",82.46,-61.5,named,Oct-Nov,Albert Markham and the ship's doctor
+1769,Sep,Great comet of 1769 (Messier),Europe,"Indian Ocean west of Sumatra, Stavorinus",-3.87,83.4,named,Aug 30,Johan Splinter Stavorinus
+1792,Oct,A rustling meteor over the cliffs of Madeira,England,"Santa Cruz, Madeira",32.69,-16.79,named,Oct,John Barrow
+1823,Nov 12,"A meteor taken for a bird of brilliant plumage, off the coast of Malabar",England,"off Cannanore, Owen's squadron",11.9,75.2,inferred,Nov 12,the crew of one of Owen's ships
+1825,Aug 11-12,"A meteor like a ship blowing up, seen from HMS Blonde",England,"South Pacific, HMS Blonde",-25.0,-150.0,inferred,Aug 11-12,the crew of the Blonde
+1841,Nov 13-14,Only 20 meteors on a night when many were expected,England,"tropical Atlantic, the Wilberforce",-5.0,-9.0,inferred,Nov 13-14,William Allen and Thomas Thomson
+1842,Apr 1,A meteor like a falling blue light off the Slave Coast,England,off Little Popo (Aného),6.2,1.6,named,Apr 1,William Allen and Thomas Thomson
+1843,Feb,Great March comet of 1843,Americas,Valparaiso,-33.04,-71.63,named,Mar 13 to Apr 4,a correspondent of the Boston Post
+1843,Feb,Great March comet of 1843,England,off the Anambas Islands,3.0,106.3,inferred,Mar 9,James Brooke
+1843,Feb,Great March comet of 1843,England,"eastern Pacific, HMS Dublin",-18.35,-107.5,named,Mar 3-26,Captain Tucker
+1843,Feb,Great March comet of 1843,England,"Cape Coast, Ghana",5.1,-1.24,named,Mar 3 to Apr 1,George Maclean
+1843,Feb,Great March comet of 1843,England,"off the coast of West Africa, HMS Persian",5.33,0.0,named,Mar 7,J. Burdwood
+1843,Feb,Great March comet of 1843,England,Pernambuco (Recife),-8.06,-34.88,named,Mar 1,H. A. Cowper
+1844,Dec 18,Great comet of 1844-45,England,"Arabian Sea, the brig Anonyma",16.17,73.08,named,Dec 29,Captain Bethune
+1844,Dec 18,Great comet of 1844-45,England,Colombo,6.93,79.85,named,Jan 5-8,W. H. Simms
+1858,Oct,Donati's comet,England,"South Atlantic, HMS Siren",-15.12,-33.73,named,Oct 7,the officers of HMS Siren
+1858,Oct,Donati's comet,England,"South Atlantic, the Charles",-36.28,-22.87,named,Oct 11,J. W. Callow
+1858,Oct,Donati's comet,England,"South Atlantic, the Labouchere",-5.33,-29.92,named,Oct 5,Captain Trivett
+1858,Oct,Donati's comet,England,"South Atlantic, the Marco Polo",-53.0,-56.77,named,Oct 11,James Clarke
+1861,Jul,Great comet of 1861 (Tebbutt),England,Sidon,33.56,35.37,named,Jul 1-2,A. L. Mansell
+1867,Nov 14,Leonid storm of 1867,England,"off Martinique, HMS Gannet",14.9,-61.2,named,Nov 14,W. Chimmo
+1867,Nov 14,Leonid storm of 1867,England,Trinidad,10.65,-61.5,named,Nov 14,people on Trinidad
+1867,Nov 14,Leonid storm of 1867,England,Nassau,25.08,-77.37,named,Nov 14,Captain Stuart
+1874,Jul,Coggia's comet of 1874,South Africa,near the Limpopo River,-23.5,28.9,named,Jul 27 to Aug 8,Andrew A. Anderson
+1881,Jul,Great comet of 1881 (Tebbutt),England,"South Atlantic, the Superb",-36.57,-2.17,named,May 29,D. W. Barker
+1882,Sep,Great September comet of 1882,England,"Atlantic west of Africa, HMS Triumph",11.2,-24.67,named,Sep 10-13,Joseph Reed
+1882,Sep,Great September comet of 1882,England,"South Pacific, the Superb",-49.0,-173.0,named,Sep 28,D. W. Barker
+1882,Sep,Great September comet of 1882,England,"South Atlantic, the Earnock",-28.7,-26.87,named,Sep 24,George F. Parson
+1882,Sep,Great September comet of 1882,England,"Red Sea, the Almora",24.9,35.9,named,Oct 14,T. P. Parry
+1884,Jan,Comet Pons-Brooks,England,"near the Río de la Plata, HMS Amethyst",-34.95,-54.95,named,Jan 20,S. S. O. Morris
+1884,Jan,Comet Pons-Brooks,England,"North Atlantic, the St. Kilda",31.37,-54.53,named,Jan 14,Captain Rosseter
+1884,Jan,Comet Pons-Brooks,England,"South Pacific, the Superb",-26.45,-127.67,named,Jan 15,D. W. Barker
+1884,Jan,Comet Pons-Brooks,England,"south of Africa, the British Envoy",-41.67,12.92,named,Jan 23,Captain Holdich
+1884,Jan,Comet Pons-Brooks,India,Vizagapatam,17.69,83.22,named,Jan 15,A. V. Nursing Row
+1886,Apr,Comet 1886 I,England,"equatorial Atlantic, the Earl of Shaftesbury",4.2,-22.0,named,May 5,William Randall
+1886,Nov,Comet 1886 IX,England,"Atlantic near Bermuda, the Neto",31.9,-67.88,named,Dec 5,William Browne
+1887,Jan 18,The headless comet of 1887,England,"South Atlantic, the British Merchant",-28.28,-21.42,named,Jan 21,E. J. Molony
+1888,Apr,Comet 1888 I,England,"off southern Brazil, the Olbers",-30.02,-48.5,named,Feb 26,James Clarke
+1888,Apr,Comet 1888 I,England,"South Atlantic, the Atlantic",-22.28,-26.75,named,Mar 10-14,R. Belding
+1888,Apr,Comet 1888 I,England,"Indian Ocean, the Alcester",-3.4,88.53,named,Mar 22,L. C. Dart
+1892,Apr,Comet 1892 I,England,"South Atlantic, the Earnock",-29.33,-28.33,named,Apr 8,George F. Parson
+1892,Apr,Comet 1892 I,England,"South Atlantic, the Eaton Hall",-17.5,-27.88,named,Apr 6,G. M. Lourison
+1892,Apr 6,A meteor shot out from under a comet in the South Atlantic,England,"South Atlantic, the Eaton Hall",-17.5,-27.88,named,Apr 6,G. M. Lourison
+1887,Jan 18,The headless comet of 1887,Europe,Cape of Good Hope,-33.93,18.48,inferred,Jan 18,a farmer and a fisherman near Cape Town
+1849,Nov,Comet 1849 c,Americas,"tropical Atlantic, the Maryland",-13.53,-34.9,named,Nov 14 or 28,T. M. Jenkins and Captain Horner
+1853,Apr,Comet 1853 II,England,"off the southern coast of Africa, HMS Penguin",-35.0,21.87,named,May 1,W. B. Edwards
+1853,Aug,Comet 1853 III,Europe,Murzuq,25.92,13.92,named,Aug 23-29,Eduard Vogel
+1853,Jul 7-Oct 3,A summer of shooting stars over Murzuq in the Sahara,Europe,Murzuq,25.92,13.92,named,Jul 7 to Oct 3,Eduard Vogel
+1866,Oct 25,Star-like bodies crossed the noon sky off Fremantle,Europe,off Fremantle,-32.03,115.65,named,Oct 25,F. B. Duone
+1879,Jul 28-29,Three meteors a minute over the tropical Atlantic,England,"tropical Atlantic, the Superb",-7.0,-25.0,named,Jul 28-29,D. W. Barker
+1880,Jan 31,Great southern comet of 1880,England,"off Paita, HMS Triumph",-4.8,-81.2,named,Feb 7-9,A. H. Markham
+1872,Feb 4,Great aurora of February 1872,England,"Indian Ocean, the Pendragon",-13.72,84.22,named,Feb 4,the officers of the Pendragon
+1872,Feb 4,Great aurora of February 1872,England,"Indian Ocean, the Olive Branch",-27.78,59.8,named,Feb 4,the officers of the Olive Branch
+1872,Feb 4,Great aurora of February 1872,England,"southeast of Africa, the Oleander",-38.43,31.88,named,Feb 4,the officers of the Oleander
+1872,Feb 4,Great aurora of February 1872,England,"between Puerto Rico and Puerto Plata, HMS Mersey",19.3,-68.5,inferred,Feb 4,Stephen Dix
+1872,Nov 27,Andromedid storm of 1872,England,"tropical Atlantic, the steamer Halley",11.5,-26.83,named,Nov 27,E. D. Jones
+1872,Nov 27,Andromedid storm of 1872,England,Mauritius,-20.3,57.5,named,Nov 27,Edward Newton and C. Bruce
+1857,Jul 27-Aug 2,Many fine meteors over the frigate Novara in the tropical Atlantic,Europe,"tropical Atlantic, the Novara",-10.0,-33.0,inferred,Jul 27 to Aug 2,the officers of the Novara
+1862,Jul 27-28,A great number of meteors over Havana,Americas,Havana,23.13,-82.38,named,Jul 27-28,André Poey
+1875,May 3,The Moon uncovers Venus for a steamer south of India,England,"off the southern tip of India, the Peshawur",6.805,77.05,named,May 3,Raphael Meldola and Pietro Tacchini
+1874,Feb 9-Mar 6,The southern lights through the spectroscope of HMS Challenger,England,"off Antarctica, HMS Challenger",-64.0,89.0,named,Feb 21,J. P. Maclear
+1874,Feb 9-Mar 6,The southern lights through the spectroscope of HMS Challenger,England,"southern Indian Ocean, HMS Challenger",-53.5,109.0,named,Mar 3,J. P. Maclear
+1888,Oct 26,A meteor that swelled like a lamp turned up,Europe,"North Atlantic, the Rugia",46.1,-38.1,named,Oct 26,Captain Karlowa and Franke
+1888,Oct 31,"Violet, green and white northern lights over the steamer Moravia",Europe,"west of Ireland, the Moravia",55.6,-21.2,named,Oct 31,Captain Barends
+1892,Aug 12-17,Two German steamers and strange lights in the sky,Europe,"southern Indian Ocean, the Solingen",-44.6,85.3,named,Aug 12,Captain N. Trulsen
+1892,Aug 12-17,Two German steamers and strange lights in the sky,Europe,"near Newfoundland, the Fürst Bismarck",45.8,-50.7,named,Aug 17,Captain A. Albers
+1882,May,Comet 1882 I (Wells),England,"off southern Brazil, the Neva",-28.8,-48.28,named,Jun 19,Captain W. Gillies
+1882,Sep,Great September comet of 1882,England,"East China Sea, the Oceanic",27.87,124.17,named,Sep 25-Oct 3,Captain Metcalf
+1882,Oct 2,An aurora from the Alban Hills to the Atlantic,England,"North Atlantic, the Arizona",51.0,-28.0,named,Oct 2,H. Mellish
+1880,Aug 12-13,An economist watches the August auroras in Norway,England,Christiania (Oslo),59.91,10.74,named,Aug 12,William Stanley Jevons
+1880,Aug 12-13,An economist watches the August auroras in Norway,England,"Oslo Fjord, the steamer Angelo",59.5,10.6,named,Aug 13,William Stanley Jevons
+1885,Nov 27,Andromedid storm of 1885,England,"Adriatic Sea, the steamer Tanjore",42.0,17.5,inferred,Nov 27,Flinders Petrie
+1885,Nov 27,Andromedid storm of 1885,England,Mauritius,-20.1,57.55,named,Nov 27,Charles Meldrum
+1888,Apr 6,A meteor crosses the whole sky over the Arabian Sea,England,"Arabian Sea, the Prometheus",10.33,62.0,named,Apr 6,C. Weatherall Baker
+1883,Aug 27-Sep 28,The Sun turns blue and green around the world after Krakatoa,Americas,"Pacific Ocean, the schooner Jennie Walker",8.33,-155.47,named,Sep 4,the master of the Jennie Walker
+1883,Aug 27-Sep 28,The Sun turns blue and green around the world after Krakatoa,England,Fanning Island,3.9,-159.35,named,Sep 4,Mr. Greig
+1883,Aug 27-Sep 28,The Sun turns blue and green around the world after Krakatoa,England,"Arabian Sea, the steamer Pelican",10.07,64.2,named,Sep 9-10,the chief officer of the Pelican
+1883,Aug 27-Sep 28,The Sun turns blue and green around the world after Krakatoa,England,"Bay of Bengal, the Cleomene",12.0,86.0,named,Sep 9-11,the captain of the Cleomene
+1883,Aug 27-Sep 28,The Sun turns blue and green around the world after Krakatoa,India,Madras,13.08,80.28,named,Sep 10-11,people of Madras
+1852,Aug 9-10,The Perseids over the French fleet off Sardinia,Europe,"off Cagliari, Sardinia, the Ville de Paris",39.0,9.5,named,Aug 9-10,Ernest de Jonquières
+1864,Sep 24,A noon fireball burst near Mont-de-Marsan,Europe,"off Barcelona, the Favori",40.95,3.32,named,Sep 24,the commander of the Favori
+1866,Nov 14,Leonid storm of 1866,Europe,"Atlantic off Flores, the Impératrice-Eugénie",39.98,-30.51,named,Nov 13,Edm. Guillemin
+1868,Nov 14,Leonid storm of 1868,Europe,"South Atlantic, the Philippe-Auguste",-22.0,-30.0,named,Nov 14,Captain Laperdrix
+1894,Apr 28-29,Southern lights over the Isle of Arran in the Indian Ocean,England,"Indian Ocean, the Isle of Arran",-41.37,76.28,named,Apr 28-29,Captain Carse
+1892,Aug 12-17,Two German steamers and strange lights in the sky,England,"Mundesley, Norfolk",52.88,1.43,named,Aug 12,Edmund McClure
+1892,Aug 12-17,Two German steamers and strange lights in the sky,England,Boppard on the Rhine,50.23,7.59,named,Aug 12,H. Harries
+1891,Aug 2,Northern lights from the deck of the liner Teutonic,England,"North Atlantic, the Teutonic",48.5,-30.0,named,Aug 2,H. Harries
+1895,Feb 17,Southern lights close to the mastheads of the Antarctic,Europe,"Southern Ocean, the Antarctic",-58.0,165.0,inferred,Feb 17,Carsten Borchgrevink
+1733,May 17,Comet seen from the Cape and from Potosí,Europe,"in sight of the Cape of Good Hope, the Ypenroode",-34.98,18.3,named,May 17,the crew of the Ypenroode
+1896,Nov 17,A meteor falls ahead of the steamer Willkommen,Europe,"North Atlantic, the Willkommen",48.17,-44.0,named,Nov 17,the crew of the Willkommen
+1885,Nov 27,Andromedid storm of 1885,Europe,"Piraeus, the Vénus",37.94,23.63,named,Nov 27,Lieutenant Lephay
+1897,Apr 20,Six green arches over the steamer Aorangi,England,"Indian Ocean, the Aorangi, farther east",-45.0,120.0,named,Apr 23,the crew of the Aorangi
+1896,Aug 21-23,Southern lights on three nights over the Hawkesbury,England,"Indian Ocean, the Hawkesbury",-48.03,100.35,named,Aug 21-23,the crew of the Hawkesbury
+1896,Aug 21-23,Southern lights on three nights over the Hawkesbury,England,"Indian Ocean, the Thermopylae",-46.73,114.1,named,Oct,the crew of the Thermopylae
+1897,Jan 2-Aug 1,Southern lights in the logs of the Damascus and the Hawkesbury,England,"Indian Ocean, the Damascus",-48.15,107.17,named,"Jan 2, Aug 1",the crew of the Damascus
+1897,Jan 2-Aug 1,Southern lights in the logs of the Damascus and the Hawkesbury,England,"southern Indian Ocean, the Hawkesbury",-51.57,93.88,named,Mar 1-5,the crew of the Hawkesbury
+1881,Sep 12,Dancing balls of light beside an aurora off Newfoundland,Americas,"off Newfoundland, the Atlantic",47.0,-51.0,inferred,Sep 12,"Engler, reporting for the Atlantic"
+1881,Sep 12,Dancing balls of light beside an aurora off Newfoundland,Americas,"Albany, New York",42.65,-73.75,named,Sep 12,observers at Albany
+1885,Mar 15,An aurora caught on a photographic plate at Christiania,Europe,Christiania (Oslo),59.91,10.75,named,Mar 15,Sophus Tromholt
+1885,Mar 15,An aurora caught on a photographic plate at Christiania,England,"North Sea off Essex, the Sunk lightship",51.85,1.52,inferred,Mar 15,the men of the Sunk lightship
+1872,Nov 27,Andromedid storm of 1872,Europe,"Indian Ocean off Madagascar, the Pénélope",-19.87,50.42,named,Nov 27,Captain Gaston
+1872,Nov 7,A meteor like a half-dark Moon over Mauritius,England,Mauritius,-20.3,57.5,named,Nov 7,the Reverend W. Wright
+1870,Sep 24,Aurora over the Gulf coast,Europe,southern Indian Ocean,-44.0,65.0,named,Sep 24,Adolf Bernhard Meyer
+1872,Nov 27,Andromedid storm of 1872,Europe,"Red Sea, west of Aden",12.7,43.3,inferred,Nov 27-28,Adolf Bernhard Meyer
+1885,Nov 27,Andromedid storm of 1885,Europe,"off Cape Palmas, West Africa",4.49,-7.74,named,Nov 27,Baron Schwerin
+1882,Sep,Great September comet of 1882,West Africa,Keta,5.92,0.99,named,Sep 25,Walter Higginson and B. Manning
+1886,Oct 30,A meteor that lit the sea at the Falsterbo lightship,Europe,"Falsterbo lightship, Sweden",55.3,12.75,inferred,Oct 30,the men of the Falsterbo lightship
+1882,Sep,Great September comet of 1882,India,near Multan,30.2,71.5,inferred,Sep 22,country people near Multan
+1882,Sep,Great September comet of 1882,England,middle of the North Atlantic,32.37,-31.57,named,Oct 24,Lieutenant J. H. Thomson
+1882,Dec 12,A roaring meteor and its trail over the steamer Alaska,Americas,"North Pacific off California, the Alaska",38.35,-134.12,inferred,Dec 12,an officer of the Alaska
+1864,Jun 8,"A silver band across the sky of Hobart, apart from the aurora",Australia,"Hobart, Tasmania",-42.88,147.33,named,Jun 8,Francis Abbott
+1864,Nov 13,Shooting stars under a full Moon off Malta,England,"off Malta, the Ellora",35.9,14.6,inferred,Nov 13,the watch of the Ellora
+1866,Aug 7-20,A captain counts off the August meteors south of Japan,England,"Pacific south of Japan, the James Longton",28.83,134.33,named,Aug 7-20,Captain H. S. Millard
+1876,Jun 14,A thundering meteor along the whole Suez Canal,Egypt,"Deversoir, Suez Canal",30.42,32.34,named,Jun 14,"Fabrizio, stationmaster"
+1876,Jun 14,A thundering meteor along the whole Suez Canal,Egypt,"El Ferdan, Suez Canal",30.66,32.33,named,Jun 14,"Cauvy, stationmaster"
+1876,Jun 14,A thundering meteor along the whole Suez Canal,Egypt,Suez,29.97,32.55,named,Jun 14,Chartrey

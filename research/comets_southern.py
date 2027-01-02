@@ -1,7 +1,7 @@
 """Do Dutch, Portuguese and Jesuit reports from the south match the great comets of 1680, 1686, 1689 and 1695?
 
 Positions on parabolic orbits (JPL Small-Body Database) in local mean time: C/1680 V1 from a sloop off Damar in the Banda Sea,
-C/1686 R1 from the Cape of Good Hope, Banda and Makassar, C/1689 X1 from the Cape and Pernambuco, C/1695 U1 from Macao.
+C/1686 R1 from the Cape of Good Hope, Banda, Ambon, Makassar, Hanoi and Ayutthaya, C/1689 X1 from the Cape and Pernambuco, C/1695 U1 from Macao.
 Right ascension and declination are of the date.
 
 Run: python research/comets_southern.py
@@ -14,10 +14,14 @@ from comet_timor_1682 import julian, sun
 c.ORBITS.update({"C/1680 V1": (.00622, 60.7, 277, 351, 2335019.988), "C/1686 R1": (.336, 35, 358, 81.9, 2337117.825),
                  "C/1689 X1": (.0644, 63.2, 284, 78.1, 2338289.159)})
 DAMAR, CAPE, BANDA = (-7.3, 128.4), (-33.93, 18.42), (-4.52, 129.9)
+AMBON = (-3.69, 128.18)
 MAKASSAR, PERNAMBUCO, MACAO = (-5.13, 119.41), (-8.05, -34.9), (22.19, 113.54)
+TONKIN, AYUTTHAYA = (21.03, 105.85), (14.35, 100.57)
 CASES = [("C/1680 V1", 1680, m, d, 3, DAMAR) for m in (11, 12) for d in (23, 24, 25)] + \
         [("C/1686 R1", 1686, 8, 12, h, CAPE) for h in (1, 3, 5)] + [("C/1686 R1", 1686, 8, 14, 3, BANDA)] + \
+        [("C/1686 R1", 1686, 8, d, h, AMBON) for d, h in ((13, 3.5), (17, 18.5), (26, 4), (26, 5), (26, 5.5))] + \
         [("C/1686 R1", 1686, 8, d, 5, MAKASSAR) for d in (12, 26)] + \
+        [("C/1686 R1", 1686, 8, 18, 4.5, TONKIN), ("C/1686 R1", 1686, 8, 27, 5, AYUTTHAYA)] + \
         [("C/1689 X1", 1689, m, d, 4, CAPE) for m, d in ((11, 24), (11, 25), (12, 9), (12, 24))] + \
         [("C/1689 X1", 1689, 12, d, 4.5, PERNAMBUCO) for d in (6, 10, 23)] + [("C/1695 U1", 1695, 11, d, 5, MACAO) for d in (2, 8)]
 

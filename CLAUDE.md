@@ -35,6 +35,15 @@
   they match and that every citation has a URL. A new source needs a pattern in `CITATIONS` in
   `src/egs/timeline.py`: an open full text first, then a DOI or ADS page, then a catalog record, then Wikipedia.
 
+## A source from original documentation comes with an excerpt
+- When a record from original documentation is added (a log, a letter, a diary, a chronicle, a report printed by or
+  for the person who saw it), whether for a new event or for an old one, add its excerpt to `data/excerpts/` in the
+  same piece of work, before the commit. Follow `data/excerpts/README.md`: a picture of the page, the words, a
+  translation if they are not in English, and who wrote it.
+- If the page may not be shown or has no scan, add the excerpt as text, with a `held` note that says why there is no
+  picture. If even the words cannot be had, tell the user which events lack an excerpt and why.
+- Modern catalogs and later compilations do not get an excerpt.
+
 ## Push after every commit
 - When a commit is made, push it to `origin main` in the same step. A push publishes the site through GitHub Pages, so
   build the page and run the test files first.

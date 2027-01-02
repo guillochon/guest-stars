@@ -99,6 +99,12 @@ get goes to `research/sources_wanted.md`. None of what follows is confirmed.
 - **Siam, about October 1529:** a white band in the west before the king's death; the Thai text may mean a white rainbow.
 - **Summer 1770, Armenia:** a bright star "six cubits" long in the south for three nights (Hakobyan 2, p. 456). It may be Comet Lexell, which is not known for a tail.
 - **22 February 1607, Atlantic:** a "blazing star" seen from the ships bound for Jamestown on one night (Purchas 18, p. 404). A meteor or a comet.
+- **Comets in ships' logs that fit no known comet:** the Spanish packet *El Gallego*, 24 August 1769, 9 pm, 11.8 S 27.7 W: a great glow with many stars, with a sketch (AGI, Correos 194B R2, Capt. José Francisco Becerra), when the comet of 1769 was below the horizon; USS *Jamestown*, 13 August 1845, 4 am, at Porto Grande (Cape Verde): "Discovered a comet in the East"; the French *Ceres*, 2 December 1788, 29.9 S 40.3 E. The pages have not been seen.
+- **Handwritten whaling logs (New Bedford, Nantucket and Providence collections at archive.org):** there is no usable machine text, but the hands are easy to read. Look up the evenings of 1811, 1819, 1835, 1843, 1844, 1858, 1861 and 1882 page by page (method and cases in `research/comets_whaling_logs.py`). The log day starts at noon.
+- **Comet of 1766 (D/1766 G1):** La Nux's notes from Réunion could give a better orbit.
+- **Pingré's own papers** in the Bibliothèque Sainte-Geneviève: observations at Paris 1759-1795 (MS 1812) and the journal of the *Flore* (MS 532); also MS 1080-1082, 2313, 2320, 2324 and 2341. Unread.
+- **Comet at Ternate, December 1689:** the observations of Reijnard du Roij are an appendix to VOC 1497 (scan 477). The appendix has not been found.
+- **Comets at Quito about 1546 (Herrera) and with Gonzalo Pizarro in 1542:** not compared with each other or with other sources.
 
 ## Auroras, meteors, the Sun and planets
 
@@ -163,3 +169,22 @@ get goes to `research/sources_wanted.md`. None of what follows is confirmed.
 - **Great eruptions without a dim Sun (findings 246 and 247):** nothing yet for 266, 574, 1171, 1230, 1345, 1453, 1600 and 1695. Searched: the MGH volumes that we hold, some English and Bohemian annals, the Chinese encyclopedias, the
   Goryeosa and part of the Joseon annals. Not searched: the Italian, French and Russian chronicles, the Japanese annals, and the Joseon annals after 1601 for 1602-1603 and 1695-1698.
 - **Haze with a strong smell at Prague, July 1139:** polar ice has a small northern eruption (1.1 Tg of sulfur) dated to about 1137, within the error of the date. A second witness would help.
+- **Meteors over the bark *Laurens*, about 12 November 1845:** hundreds of thousands from near the Southern Cross, near Tristan da Cunha, known only from a memoir written 40 years later. Logs of other whalers in the South Atlantic that night could confirm it.
+- **Sword in the sky at Lisbon, early June 1581:** not traced to a source of the time.
+- **Bright meteor or planet off Cape Horn, 30 or 31 March 1822** (Maria Graham, HMS *Doris*): stationary in the southwest for a long time.
+- **Green fireball near Bermuda, 21 November, 7 pm, year not given** (Nautical Magazine 1865, p. 201).
+- **Logs of USS *Essex*:** more than 40 volumes at archive.org have been searched only through their catalog notes.
+- **James Brooke's comet of "9 February" 1843** (finding 320): the arrival of the *Royalist* at Singapore, in the Singapore Free Press of February or March 1843, would show whether the date in Brooke's printed journal is a month early. The
+  newspaper is in the NewspaperSG archive, which has to be read in a browser.
+- **Meteors that light up an aurora:** Ferdinand von Wrangel writes that on the coast of Siberia new streamers rose where a shooting star passed near an auroral arch (Wrangel 1840, p. 399). No dated case yet.
+- **Aurora australis at 33 degrees south, 19 and 20 November 1822** (Maria Graham at Quintero, on the nights after the great earthquake in Chile): no aurora is known for those nights. It may have been airglow or an earthquake light.
+- **Spectrum of the southern lights, HMS *Challenger*, 3 March 1874** (Nature 17, p. 12): the printed scale shows the auroral lines scratched beside the lines D, b, F and G, so their wavelengths can be measured from
+  the figure. Is the strongest the green line of oxygen at 557.7 nm?
+- **Meteor over the Gulf of Smyrna, spring 1886**, seen from the steamer *Algérie* (L. Aubouy, Comptes rendus 102): not read.
+- **Two great auroras at Patras in Greece, 25 October 1870 and 4 February 1872** (Boys, "On the climate of Patras", Quarterly Journal of the Meteorological Society 2, archive.org `quarterlyjourna20britgoog`): both deep red; the
+  first followed an earthquake and frightened people, who thought that a volcano had opened. Read only in machine text; the page has not been found yet.
+- **Sound of the aurora on the brig *Amanda*, winter of 1846** (Nature 24, 2 June 1881): heard "as if the folds of heavy silk were shaken" the night before land was made at Barra Head. A shipping list for the arrival at Greenock
+  would give the date.
+- **Ball of fire on the barque *Gemsbok*, 9 October 1882** (Knowledge 3, 2 February 1883, p. 64): it hurt three seamen in a snow squall, so it was probably ball lightning.
+- **First news of the great comet of 1882 at Madras:** it came from the captain of a ship (Knowledge 3, 26 January 1883, p. 59). Pogson's own note, in a Madras newspaper of September 1882, would name the ship.
+- **More bands like the one over Hobart on 8 June 1864** (finding 325): Abbott sent other auroras to the British Meteorological Society and the Monthly Notices, and the Tasmanian newspapers of June 1864 may hold a second observer.

@@ -239,14 +239,425 @@ Vanden Broecke 2006) not read.*
 - **Register and code.** 1682 Dec 12 (new); `research/comet_timor_1682.py`.
 
 ### 284. The comet of 1590 was probably seen in Yunnan before Tycho Brahe found it
-*Likely. Added 2026-12-31. A web search found nothing; not searched in SciX.*
+*Likely. Added 2026-12-31. Not found in SciX (2026-12-31); Kronk (1999) is not checked.*
 - **Claim.** The gazetteer of Yunnan reports a broom star in the southeast in the 18th year of Wanli, gone after 10 days, without a month. Hasegawa (1980, no. 944) takes it for Tycho's comet. But from 5 March on that comet was in
   the northwest in the evening. It fits the southeast only in the weeks before.
 - **Calculation.** By Hind's orbit it stood low in the southeast before dawn at Kunming from about 5 to 24 February, at most 7 degrees up when the Sun was 9 degrees below the horizon, at a bearing of 118 to 134 degrees. It then passed
   within about 10 degrees of the Sun near 28 February. The year Wanli 18 began on 4 February, so the season agrees. Several hundred orbits that stay within a quarter of a degree of Hind's on Tycho's days all give the same.
+  Hind's orbit fits Tycho's places to 0.1 degree ([Hind 1846](https://scixplorer.org/abs/1846MNRAS...7..168H/abstract)), so that margin is wide.
 - **Why it was missed in Europe.** It was at declination -34 to -22 degrees, too low for Hven.
-- **Could be wrong.** The record has no month and may be of another comet. The orbit rests on 11 days in March, and Tycho's own errors may be larger than the quarter of a degree that we allowed.
+- **What was known.** That the two are one comet is Hasegawa's. Hasegawa does not say that the direction fits only February. Hind and Green (2004, thesis, section 8.8.4) mention no Chinese record of it.
+- **Could be wrong.** The record has no month and may be of another comet. Green suspects that the comet flared up near the day on which Tycho found it; then it may have been too faint in February. Without a flare, Green's figures
+  (absolute magnitude 5, give or take 1) make it about magnitude 2.4 on 10 February and 1.7 on the 20th, before the loss of light near the horizon.
+- **Not checked.** The entry for 1590 in Kronk (1999), of which we have only the first pages, and the Beijing compilation of 1988. Hind's paper also names Martin Mylius's annals of Görlitz and a treatise by Matthias Menius (1591),
+  which might report an earlier sighting.
 - **Register and code.** 1590 Mar 5; `research/comet_1590.py`.
+
+### 286. A Spanish ship saw the sungrazing comet of 1618 off Brazil days before anyone else is known to have
+*Likely. Added 2027-01-02. Not found in SciX (2027-01-02).*
+- **Claim.** The "very large comet" that the brothers Bartolomé and Gonzalo García de Nodal logged in the southwest on 6, 7 and 8 November 1618, at 14 to 18 degrees south, was C/1618 V1, at its passage by the Sun.
+- **Calculation.** By the orbits of Meyer and Kronk (2026), the comet stood at azimuth 245 to 253 degrees at dusk, its head at the horizon and within 0.1 au of the Sun on those evenings, with the tail upward on the 6th. The great comet
+  C/1618 W1 was then only in the morning sky, in the southeast.
+- **What was known.** Markham (1911) took it for the great comet of that winter. Meyer and Kronk give 9-10 November for the first certain sight. Struyck (1740, as Pingré cites it) already had reports of 7 November from Speyer and from a Dutch ship near Jacatra.
+- **Could be wrong.** The log gives no hour. On the evening of the 7th the comet was at the Sun, and two of the three orbits tried turn the tail below the horizon; only the third leaves it up. The ship's longitude is our estimate.
+- **Register and code.** 1618 Nov 10; `research/comet_nodal_1618.py`.
+
+### 287. The comet of a Dutch sailor at the Cape in April 1748 was one of the two known comets, not a third
+*Likely for the Cape, open for Dresden. Added 2027-01-02. Not found in SciX (2027-01-02).*
+- **Claim.** The comet seen at the Cape of Good Hope at four in the morning on 24 April 1748 fits C/1748 H1. Pingré (1784) joined it with Kindermann's sights of 28 April and 3 May as a third comet, and Hasegawa (1980, no. 1028) follows him.
+- **Calculation.** C/1748 H1 rose there just before three, at azimuth 74 degrees, and was 13 degrees high at four, at azimuth 65. The sailor says that it rose in the east by north (79 degrees). It was going north by about 4 degrees of latitude a day, which explains why it was lost.
+- **Could be wrong.** The sailor puts it near the beginning of Aries; the orbit puts it in longitude 344 degrees, 20 degrees north of the ecliptic. Kindermann's places fit neither known comet well, and do not agree with each other (Pingré).
+- **Register and code.** 1748 May "Comet 1748 a" and "Comet 1748 I"; `research/comets_struyck_ships.py`.
+
+### 288. Sailors reported Halley's comet, in 1759, among the first after it had passed the Sun
+*Strong. Added 2027-01-02. Not found in SciX for CLIWOC and comets (2027-01-02); Kronk (1999) is not checked.*
+- **Claim.** The Dutch ship *Noordbeveland* logged a comet in the east in the night of 28 March 1759, in the southern Indian Ocean at 40 degrees south. That is the third known sight of Halley's comet after its passage on 13 March, three or four days before Messier's.
+- **Evidence.** By the orbit it rose there between three and four in the morning in the east, 9 degrees high at four. Pingré has only La Nux on Bourbon (26 March) and sailors at Lisbon (27 March) before that.
+- **More logs.** The *Haarlemmerhout* (4 April) and the *Suriname* (26-28 April, 10 to 13 degrees high in the south) also fit the orbit.
+- **Could be wrong.** "Third known" rests on Pingré's list. Other ships' journals may hold earlier sights.
+- **Register and code.** 1759 Apr; `research/comets_ship_logs.py`.
+
+### 289. C/1853 G1 was an easy sight for ships in the far south, though lists put it at magnitude 6
+*Strong. Added 2027-01-02. Not found in SciX for CLIWOC and comets (2027-01-02).*
+- **Claim.** Five ships noted this comet between 29 April and 3 May 1853, when it was 0.09 to 0.2 au from the Earth. One calls it bright and one good-sized, and HMS *Rattlesnake* measured a tail of 4 degrees 52 minutes.
+- **Evidence.** All five places fit the orbit. The *Rattlesnake*'s distance from Sirius is 34.3 degrees against 35.4 calculated. Its distance from Pollux does not fit (52.3 against 63.6) and is probably a misprint or another star.
+- **Why it matters.** Hasegawa (1980, no. 1125) gives a maximum of magnitude 6. Magnitudes of southern comets in such lists rest on northern observers.
+- **Could be wrong.** No log gives a magnitude.
+- **Register and code.** 1853 Apr; `research/comets_ship_logs.py`.
+
+### 290. HMS *Niger* found the great comet of 1861 for itself
+*Strong. Added 2027-01-02. Not found in SciX (2027-01-02).*
+- **Claim.** Officers of HMS *Niger*, between New Zealand and Cape Horn, found the comet on 3 June 1861 without knowing of Tebbutt's discovery of 13 May. On 10 June they measured it 39 degrees 46 minutes from Achernar and 35 degrees 21 minutes from Canopus.
+- **Calculation.** The orbit gives 39.8 and 35.4 degrees.
+- **What was known.** The letter was printed in the *Nautical Magazine* of 1863 (pp. 304-306). We have not seen it used.
+- **Register and code.** 1861 Jul; `research/comets_ship_logs.py`.
+
+### 291. Dutch company journals place six comets in the sky of the Indies, and the places fit the orbits
+*Strong. Added 2027-01-02. The archive's transcriptions were searched; not found in SciX for CLIWOC and comets (2027-01-02).*
+- **Claim.** Ships and posts of the Dutch East India Company noted the comets of 1664, 1680, 1689, 1723, 1742 and 1744, and their directions, heights and distances from stars fit the known orbits.
+- **The best series.** For 1689 the head's bearings from the sea near Ternate on 11, 15, 18 and 22 December are 125, 131, 140 and 146 degrees; the orbit gives 128, 136, 142 and 150. For 1742 five posts from Masulipatnam to Java and the Moluccas saw the comet between 1 and 12
+  March, from the east to the north-northeast. For 1723 Cheribon and Bantam saw it on 12, 15 and 17 October, when it crossed the whole southern sky.
+- **Why it matters.** The Ternate bearings of C/1689 X1 and the distances of C/1680 V1 are measurements that we have not seen in the literature on these comets; Kronk (1999) is not checked.
+- **Could be wrong.** The text was read by machine and checked only where we use it. Ship's bearings are good to about 5 degrees at best, and the compass error is not known.
+- **Register and code.** 1664 Nov 17, 1680, 1689 Dec, 1723 Oct, 1742 Mar, 1744 Feb; `research/comets_company_journals.py`, `research/comets_struyck_ships.py`.
+
+### 292. La Nux's measurements of the comets of 1766 and 1770 were good, and may improve the orbit of a lost comet
+*Strong for the quality, suggestive for the orbit. Added 2027-01-02. Not found in SciX (2027-01-02).*
+- **Claim.** Pingré (1784, pp. 78-82) found La Nux's distances of Helfenzrieder's comet (D/1766 G1) from the island of Bourbon up to two degrees wrong, and denied that the star beside the comet on 8 May was Mu Piscium. The modern orbit shows that La Nux was right.
+- **Calculation.** Ten distances from Gamma Pegasi and Beta Ceti, 29 April to 6 May 1766, differ from JPL's orbit by 0 to 11 arcminutes. Mu Piscium stood about a third of a degree from the comet on 8 May. Of 30 distances of Lexell's comet in June 1770, 25 are right to 16 arcminutes;
+  four are off by 20 to 38, and one is 5 degrees too small, a slip of writing or of our reading.
+- **A new piece of orbit.** From 9 to 13 May La Nux timed the comet and Mu Piscium as they rose over the same mountain. By JPL's orbit the comet should then have come up sooner behind the star: it would have stood 12 to 28 arcminutes higher than La Nux's times allow. JPL's orbit rests on 9 April to 3 May, so these notes lie beyond it. One orbit that
+  also fits them has a period of 4.40 years in place of 4.35, which is within its error.
+- **Could be wrong.** Messier's own positions were not fitted; JPL's orbit stood in for them, so the fit is a test and not a new orbit. JPL's arc probably includes La Nux's points up to 3 May, so the agreement up to that day is not independent. The comet was faint and its center hard to see after 9 May.
+- **The Cape.** A measurement at the Cape of Good Hope on 8 May (Venus to the comet 16 degrees 46 minutes) is 2 degrees too large.
+- **Register and code.** 1766 Apr, 1770 Jun; `research/comets_la_nux.py`. The notes are Ms. 2319 of the Bibliothèque Sainte-Geneviève (https://archive.org/details/BSG_MS2319).
+
+### 293. Two Spanish ships support the aurora of Senegal on 28 June 1778
+*Likely. Added 2027-01-02. Not found in SciX for CLIWOC and aurora (2027-01-02).*
+- **Claim.** Angot's list has an aurora in Senegal on 28 June 1778, without a source. The *Astuto* (36 degrees north) and the *Liebre* (31.5 degrees north) logged the same aurora at sea that night. The *Astuto* saw red from 10 to 50 degrees high.
+- **Could be wrong.** Senegal is 15 degrees farther south than the *Liebre*. The logs make the report easier to believe but do not prove it.
+- **Register.** 1778 Jun 28.
+
+### 294. On 13 July 1787 auroras were seen in both hemispheres
+*Likely. Added 2027-01-02. Not found in SciX for CLIWOC and aurora (2027-01-02).*
+- **Claim.** The East India ship *Lord Walsingham* saw southern lights at 37.6 degrees south in the Indian Ocean in the night in which Angot lists an aurora from Rome to Berlin.
+- **Chance.** An aurora on a random night of those years would match a night in Angot's list this well about once in 50 times.
+- **Could be wrong.** The log is dated 14 July. British logs ran from noon to noon, so the night is that of the 13th.
+- **Register.** 1787 Jul 13.
+
+### 295. A great naked-eye sunspot seen from a ship in Japan on 10 and 11 May 1731
+*Likely. Added 2027-01-02. Not found in SciX among 17 papers on naked-eye sunspots that name 1731 and Japan; their tables are not all read (2027-01-02).*
+- **Claim.** The journal of the Dutch post at Nagasaki reports a dark brown ball in the middle of the rayless, blood-red Sun before sunset on 10 May 1731, seen by three people in the Inland Sea, and again the next morning.
+- **Calculation.** The Sun's disk turns by about 110 degrees for an onlooker between that evening and the next morning. That explains why the ball, first a little to the west, was then a little to the east.
+- **Could be wrong.** A planet is excluded, because no transit fell in 1731. That it was a spot rests on the same mark on two days.
+- **Register and code.** 1731 May 10-11; `research/ship_log_checks.py`.
+
+### 299. A second comet of April 1742 is missing from the modern list
+*Suggestive. Added 2027-01-02. Not found in SciX (2027-01-02); Kronk (1999) is not checked.*
+- **Claim.** Three Dutch ships between Batavia and the Cape saw a comet low in the southeast and east by south on the mornings of 11 and 14 April 1742, with a tail of 30 degrees on the 14th. Struyck collected the reports and Pingré (1784, pp. 47-49) repeats them. Hasegawa (1980) lists none.
+- **Calculation.** The comet that Europe was watching (C/1742 C1) was about 45 degrees below their horizon.
+- **Could be wrong.** All three reports come through Struyck, and the originals are not found. The tail's length is from one ship.
+- **Register and code.** 1742 Apr 11-14; `research/comets_struyck_ships.py`.
+
+### 300. A white sword over the fleet off Bombay in February 1529 was the long light of China
+*Strong. Added 2027-01-02. Not found in SciX (2027-01-02) or in Pingré (1783); Kronk (1999) is not checked.*
+- **Claim.** In the night before Ash Wednesday 1529, off Bombay, Portuguese and Gujarati crews saw a white shining sign like a broad sword from northwest to southeast (Couto, Década 4, book 5, ch. 5, pp. 356-360). It is the long light that China reports from Kui to Shen, which finding 227 dates to these weeks.
+- **Calculation.** On 9 February 1529 at half past six in the evening Kui stood at azimuth 298 and Shen at about 150 over Bombay, so the Chinese line ran from northwest to southeast there. The thin Moon set less than an hour after the Sun.
+- **Date.** Couto writes 6 February, but names Ash Wednesday, which was the 10th.
+- **Could be wrong.** The zodiacal light lies along much the same line on a moonless February evening, though not as far as Shen. Couto wrote some 70 years later, and the other chroniclers of the battle do not mention the sign.
+- **Register and code.** 1529 Jan 24; `research/comets_portuguese_fleets.py`.
+
+### 301. The comet that Cabral's fleet saw on the South Atlantic in May 1500 was the comet of China
+*Strong. Added 2027-01-02. The comet of the fleet is known from Barros; the link was not found in SciX (2027-01-02) or in Pingré (1783). Kronk (1999) is not checked.*
+- **Claim.** Barros (1.5.2) and Castanheda (vol. 1, pp. 97-98) tell of a great comet seen from 12 May 1500, for eight or ten days, between Brazil and the Cape of Good Hope. China reports a broom star at Leibizhen from 8 May.
+- **Calculation.** At 30 degrees south and 25 degrees west, the stars of Leibizhen rose in the east-southeast about midnight. Castanheda puts the comet in the east, and Barros toward the Cape.
+- **Use.** It is the only southern sighting that we know of this comet, which Hasegawa & Nakano (1995) identify with C/1861 J1.
+- **Could be wrong.** Neither chronicler sailed with the fleet, and neither gives a place among the stars.
+- **Register and code.** 1500 Apr; `research/comets_portuguese_fleets.py`.
+
+### 302. Las Casas's burning sword over Hispaniola was probably the light of November 1509
+*Likely. Added 2027-01-02. Not found in SciX (2027-01-02) or in Pingré (1783).*
+- **Claim.** Bartolomé de las Casas, who lived on Hispaniola, remembered a comet like a burning sword from the time when Diego de Nicuesa's men were leaving (Historia de las Indias 2.68). Nicuesa sailed in late November 1509. Cairo reports a light like a ship's mast at dawn in October or November, and Zabid one like the end of a rainbow from 11 November, for about thirteen nights.
+- **Could be wrong.** Las Casas gives no date, no direction and no hour, and adds "if I have not forgotten". The comet of the Vietnamese annals, in the west from 12 November, would also fit.
+- **Question.** Mexico's light in the east, seen for more than 40 nights "about 1509", may be the same object. Its date is too loose to decide.
+- **Register.** 1509 Oct-Nov; 1509.
+
+### 303. Knox's comet dates the revolt at Nilambe to the last days of December 1664
+*Likely. Added 2027-01-02. Not found in SciX (2027-01-02).*
+- **Claim.** Robert Knox dates the revolt against the king of Kandy to 21 December 1664. That is 31 December in the new calendar. Knox says that the comet stood overhead and that its tail turned from west to east on the very night after.
+- **Calculation.** By the orbit of C/1664 W1 the tail swung from west to east over Ceylon between 29 and 30 December.
+- **Could be wrong.** The king's own letter, in Dutch translation (VOC 1245, scans 921 and 1031), gives a Tuesday and the fifth day of the Moon in January. 20 January 1665 fits both, but the news could hardly have reached Cochin by 7 February, when the Dutch there wrote of it. 30 December was also a Tuesday.
+- **Register and code.** 1664 Nov 17; `research/comet_1664_kandy.py`.
+
+### 304. The aurora seen at Sydney on 5 September 1788 was followed the same day in Europe
+*Likely. Added 2027-01-02. Not found in SciX (2027-01-02).*
+- **Claim.** John White saw an aurora australis at Sydney Cove about half past six in the evening on 5 September 1788. European observers report an aurora on the evening of the same date, about eleven hours later.
+- **Use.** It is an early pair of southern and northern displays from one magnetic storm.
+- **Could be wrong.** Auroras were frequent near the sunspot maximum of 1788, so the match may be chance.
+- **Register.** 1788 Sep 5.
+
+### 305. A fireball of 17 August 1686 was seen over 400 kilometers of the Moluccas
+*Likely. Added 2027-01-02. Not found in SciX (2027-01-02).*
+- **Claim.** The journal of Banda reports a lump of fire from the east that broke up near Gunung Api at half past six. A letter from Ambon of 9 October 1686, with Rumphius among its signers, says that the fire was also seen at Hila and on Buru, without a bang.
+- **Could be wrong.** The letter gives no date, and puts Buru an hour earlier, which one fireball cannot be. Hours were kept by sandglass.
+- **Same letter.** It says that the comet stood by the Great Dog on 26 August. By calculation it passed Sirius on the 17th and was 40 degrees away on the 26th.
+- **Register and code.** 1686 Aug 17; 1686 Aug; `research/comets_southern.py`.
+
+### 306. The "comet" under the Pole Star on 14 November 1895 was probably the trail of a Leonid meteor
+*Suggestive. Added 2027-01-02. Not found in SciX (2027-01-02).*
+- **Claim.** At 4:30 in the morning the log of USS Essex (23.8 N, 28.8 W) reports an object like a comet, with a tail of about 3 degrees, 8 to 10 degrees under the Pole Star. It was probably the trail of a Leonid fireball.
+- **Calculation.** The comets Perrine (C/1895 W1), Brooks (C/1895 W2) and Swift (D/1895 Q1) stood in the east, the southeast and the west. The point from which the Leonids come was 61 degrees high.
+- **Evidence.** The logs of 15, 16 and 17 November, with clear skies, do not mention the object.
+- **Parallel.** On 12 April 1894 the trail of a meteor over the German bark *Gotha* in the South Atlantic drew together around a starlike point until it "looked exactly like a comet", and passed behind a cloud after about three minutes (*Annalen der Hydrographie* 24 (1896), pp. 330-331).
+- **Could be wrong.** The officer does not mention a meteor, or say how long the object lasted. A comet seen once cannot be excluded.
+- **Register and code.** 1895 Nov 14; `research/comets_uss_essex.py`.
+
+### 307. The comet logged on USS Essex on 24 November 1886 was Barnard-Hartwig's, not Finlay's
+*Strong. Added 2027-01-02. Not found in SciX (2027-01-02).*
+- **Claim.** The library catalog of the ship's logs names Finlay's comet. The log gives a comet 12 degrees high in the east-northeast at 4:30 in the morning, in the Arabian Sea, and this fits only comet C/1886 T1 (Barnard-Hartwig).
+- **Calculation.** Barnard-Hartwig stood 13 degrees high at azimuth 76, where the log has about 73. Finlay's comet was 78 degrees below the horizon.
+- **Register and code.** 1886 Nov; `research/comets_uss_essex.py`.
+
+### 308. The fireball of Moshi dated 5 December 1895 may be the one of 5 December 1896 over Dar es Salaam
+*Suggestive. Added 2 January 2027. Not found in SciX (2 January 2027).*
+
+- **Claim.** Hans Maurer (1901, p. 33) prints 5 December 1896 for the fireball seen from Pangani to Mikindani at 6:35 p.m., and in the next sentence 5 December 1895 for a fireball as large as the Moon at Moshi "at the same time", half past six. The second year may be a slip or a misprint, and the two reports one fireball.
+- **Calculation.** The directions from Dar es Salaam (southwest) and Pangani (south-southwest) cross 237 km from Dar es Salaam, and 115 km if Pangani's is half a compass point off. The direction from Moshi (south) crosses that from Dar es Salaam at 303 km, and at 163 km if it is half a point off. A burst 30 degrees high at Dar es Salaam was then 68 to 98 km up in the nearer cases, which is a usual height for a fireball, and 144 to 188 km in the others, which is too high. At 6:35 the Sun was 7 degrees down and lit everything above 54 km, which explains the white cloud after the burst; by 6:50 it lit only what was above 115 km.
+- **Could be wrong.** Maurer may mean the same hour a year earlier, and both dates are in bold type. The Moshi direction fits only with a shift of about half a point, and the colors differ (red at Moshi, red or green at Dar es Salaam). The logbook of the Moshi station would settle it.
+- **Register and code.** 1896 Dec 5; `research/fireball_1896_east_africa.py`.
+
+### 309. Some of the meteors that James Ross counted in the Arctic on 12 December 1824 may have been Geminids
+*Suggestive. Added 2 January 2027. Not found in SciX (2 January 2027).*
+
+- **Claim.** William Parry's third voyage reports five meteors in less than a quarter of an hour at Port Bowen at 11:15 p.m. on 12 December 1824, and "several very bright meteors" on the evening of 14 December, in a month with more falling stars than his men had ever known. This is the season of the Geminids, which were not recognized as a shower until the 1860s (a Chinese record of 1077 is the oldest proposed, by Hasegawa 1999).
+- **Calculation.** The solar longitude was 263.7 degrees, 1.5 degrees after today's peak. The radiant stood 44 degrees up in the southeast. The bright third meteor ran slowly from near Beta Tauri to the Pleiades; its path drawn backward passes 5 degrees from the Geminid radiant.
+- **Could be wrong.** The same path also passes 5 degrees from the radiant of the weaker northern Taurids. The fourth meteor went from nearly the same place toward Gemini, so it was no Geminid, and the fifth, low in the east, is undecided. Two observers and a quarter of an hour give a rate with a large error.
+- **Register and code.** 1824 Dec 12; `research/geminids_1824_parry.py`.
+
+### 310. The stars that shot over HMS Furious off Japan on 9 August 1858 were probably Perseids
+*Suggestive. Added 2 January 2027. Not found in SciX (2 January 2027).*
+
+- **Claim.** Sherard Osborn wrote that between 11 p.m. and 1 a.m., on the way to Shimoda, "hundreds" of stars shot "from the north-east to the west overhead". He took it for a sign of a storm. The British Association's catalog of 1865 lists only the one great meteor of that night.
+- **Calculation.** The Perseid radiant stood 23 to 38 degrees up at azimuth 35 to 41 degrees (northeast) in those two hours, and the Moon was new and below the horizon. Meteors from there would cross the zenith toward the southwest and west. The night is two or three days before the usual peak.
+- **Parallel.** On the night of 28 July 1840 meteors "in great numbers" were seen from HMS Erebus at 47 degrees south, 97 degrees east. The committee of 1865 compared them with a shower from near Fomalhaut. The radiants of the southern Delta Aquariids and of the Piscis Austrinids stood 48 and 58 degrees up there at midnight, also without a Moon. Ross says that the meteors went in all directions, so the record cannot tell the two apart.
+- **Could be wrong.** "Hundreds" is a word and not a count. If it is right, the rate was well above what is usual two or three days before the peak. Osborn wrote for general readers, and no log of the ship has been checked.
+- **Register and code.** 1858 Aug 9, 1840 Jul 28; `research/showers_over_warships.py`.
+
+### 311. The fireball of 19 March 1849 burst about 30 km above the Deccan, west-northwest of Aurangabad
+*Likely. Added 2 January 2027. Not found in SciX (2 January 2027).*
+
+- **Claim.** George Buist (1850, pp. 209-211) printed letters about this fireball from nine or more places between Bombay and the Narmada. One writer guessed that it had gone from the Malsej Ghat toward Ellora, and another that it was 10 to 30 miles up. No path was worked out.
+- **Calculation.** The directions of the burst in seven letters from six places, with three altitudes, fit one point well (chi-squared 7.8 for seven degrees of freedom, with 15 degrees allowed for a compass point and 10 degrees for an altitude). It is at 19.7 N, 75.05 E, 32 km up, about 35 km from Aurangabad. Leaving out any one letter moves it by 30 km at most on the ground, and by 13 km in height.
+- **Check.** At Aurangabad, which was not used in the fit, the meteor passed overhead and thunder came after "some minutes, say three". The sound would have needed 2.4 minutes.
+- **Could be wrong.** The height is poorly fixed (7 to 60 km at about 68 percent). The directions of the beginning do not agree with one another, so the path before the burst is unknown. Some of the letters answer earlier letters, so they are not fully independent.
+- **Register and code.** 1849 Mar 19; `research/fireball_1849_deccan.py`.
+
+### 312. The fire spirit that passed over Malacca belongs to 14 May 1828
+*Strong. Added 2 January 2027. Not found in SciX (2 January 2027).*
+
+- **Claim.** Buist's list of meteors (1850, p. 197) gives this fireball the date "14th ----, observed at Malacca", without a month or a year.
+- **Evidence.** The Asiatic Journal for February 1829 (vol. 27, p. 231) reprints the same notice from the Malacca Observer of 20 May, among news of May to July 1828. The newspaper came out every second Tuesday. The issues of 12 and 26 August 1828, which the same volume quotes (p. 509), were Tuesdays, and 20 May 1828 was a Tuesday 12 weeks before the first of them. In 1827 the day was a Sunday.
+- **Register and code.** 1828 May 14.
+
+### 313. The falling stars that Charles Masson saw in Afghanistan were the Leonids of 13 November 1832
+*Strong. Added 2 January 2027. Not found in SciX (2 January 2027).*
+
+- **Claim.** Masson (1839, p. 98; again in 1842, vol. 2, pp. 419-420) tells of numberless falling stars before daybreak at Seghan, near Bamian, seen also at Kabul and on the Jhelum, without a date.
+- **Evidence.** Masson's narrative gives Islamic dates for the first marches: the party left Kabul on 4 Jumada I and was at the Helmand on the 8th (29 September and 3 October 1832, within a day). After the shower the Hazara chief Yezdanbakhsh was put to death on a Friday in Rajab (24 November to 23 December). The great Leonid shower of 13 November 1832 is the one storm known in between, and it was seen in Arabia and India the same morning. Snow and an early winter fit too.
+- **Could be wrong.** The shower is fixed only between early October and the end of December. Another unknown storm in those weeks is very unlikely.
+- **Register and code.** 1832 Nov 13.
+
+### 314. The comet reported from Canton in May 1820 was probably the star cluster Omega Centauri
+*Likely. Added 2 January 2027. Not found in SciX (2 January 2027).*
+
+- **Claim.** The Asiatic Journal (vol. 12, 1821, p. 487) prints a comet that Mr. Reeves found at Canton on 5 May 1820 in the body of the Centaur, tailless and "one of those called Hairy". No comet of May 1820 is in our register from any other source.
+- **Calculation.** Reeves's line through the foot and the eastern arm of the Southern Cross passes 1.1 degrees from Omega Centauri. A line through the western foot of the Centaur (Hadar) and Epsilon Centauri passes 0.3 degrees from it. The cluster (magnitude 3.9) is the one object in that part of the sky that looks hairy and tailless to the naked eye. At Canton it stood 20 degrees up between 10 and 11 in the evening. The Moon was past full, and from 5 May to 12 May it was below the horizon in the evening, which explains why the object was noticed then and "has become of late more visible".
+- **Could be wrong.** Reeves reports a small movement to the northeast, which a cluster does not have. Mu, Nu and Phi Centauri lie near the line of the Cross as well, so the lines alone do not fix the place, and a faint comet near them cannot be ruled out.
+- **Register and code.** 1820 May 5; `research/comet_1820_canton.py`.
+
+### 315. Kotzebue's second voyage is dated in the Julian calendar, and a meteorite confirms it
+*Strong. Added 2 January 2027. Not found in SciX (2 January 2027).*
+
+- **Claim.** The dates in Otto von Kotzebue's *A New Voyage round the World* (1830), on the Russian ship Predpriyatie, are
+  Julian, 12 days behind ours. Kotzebue first saw the great comet of 1825 (C/1825 N1, Pons) on 10 September, not on 29 August.
+  Our register had taken the printed date as Gregorian.
+- **Evidence.** The introduction to volume 1 (p. 3) says that the voyage is reckoned in the "old style". Two events in the sky
+  confirm it. Kotzebue watched the Honolulu meteorites fall on the morning after the ship anchored on 13 September (vol. 2, pp.
+  250-251), so on 14 September. The missionaries William Richards (*Missionary Herald* 23, p. 43) and Hiram Bingham (*American
+  Journal of Science* 49, pp. 407-408) both date the fall to 27 September 1825. At Kamchatka the ship's astronomer observed an
+  eclipse of the Sun, printed as 14 July 1824 (vol. 2, p. 23). The only eclipse there that summer was on 26 June, which is 14 June in the old
+  style, so that only the month is a slip.
+- **Calculation.** The comet itself could not show the error. On the orbit it stood 5 degrees from Aldebaran on 29 August and 6
+  degrees on 10 September, and the book says only that it was in the neighborhood of that star.
+- **Could be wrong.** By Kotzebue's count the meteorites fell on 26 September, a day before the missionaries' date. We cannot say
+  which count slipped. The comet may therefore have been seen a day later, on 11 September. The voyage of the Rurik (1815-1818)
+  is different: in January 1817 the crew kept Christmas "according to the old style" in the days before 12 January, so that
+  journal is in the new style, and the fireball of 2 March 1818 keeps its date.
+- **Register and code.** 1825 Oct "Great comet of 1825 (Pons)", 1825 Sep 27 "Meteorites fall in the streets of Honolulu" (new);
+  `research/comets_ship_logs.py`.
+
+### 316. Sailors in the Arctic counted the Quadrantids at about 64 an hour on 2 January 1851
+*Likely. Added 2 January 2027. Not found in SciX (2 January 2027).*
+
+- **Claim.** A count in the handwritten newspaper of Horatio Austin's Franklin search ships, at Griffith Island in the Canadian
+  Arctic, is an early rate for the Quadrantids: 16 shooting stars in a quarter of an hour on 2 January 1851 (*Arctic
+  Miscellanies*, 1852, p. 251). The shower was first noticed in Europe about 1835 (Murray et al. 1980), and its narrow core is
+  thought to be only 200 to 300 years old (Abedin et al. 2015), so rates from its first decades are of use to the models.
+- **Calculation.** The civil day of 2 January 1851 at Griffith Island began at solar longitude 283.41 (J2000), 6 hours after the
+  peak of the modern shower, and ended 30 hours after it. The Sun did not rise, the Moon was new, and the radiant never sets
+  there and stood 36 to 60 degrees high. Ordinary nights of the Arctic winter gave about one tenth as many: Elisha Kent Kane
+  counted 51 in eight hours on 14-15 November 1854 and "as many" in December and February (*Arctic Explorations* 1, p. 428).
+- **Evidence.** The newspaper calls the first week of January "remarkable for the number of falling stars". It knew no name or date for
+  the shower, so that the day was not chosen to fit one. On 2 January 1876 eight meteors in half an hour were counted from HMS
+  Discovery, also in the high Arctic.
+- **Could be wrong.** The hour is not given, and a quarter of an hour may have been picked because it was rich. The radiant is not
+  given either: the meteors were seen in all parts of the sky, most of them in the southwest. 16 meteors alone leave an error of
+  about a quarter in the rate.
+- **Register and code.** 1851 Jan 2 "Sixteen shooting stars in a quarter of an hour in the Arctic night" (new), 1876 Jan 2-4,
+  1854 Nov 14 (new); `research/quadrantids_arctic.py`.
+
+### 317. A merchant captain's sextant followed the great comet of 1861 for a month, right to about a degree
+*Strong. Added 2 January 2027. Not found in SciX (2 January 2027).*
+
+- **Claim.** James Baillie of the British ship Saladin measured how far the comet of 1861 (C/1861 J1, Tebbutt) stood from bright
+  stars on four dates between 8 June and 5 July, on the way from the Cape to Calcutta. The distances fit the modern orbit. The
+  American ship Rival had met the comet in the South Atlantic on 30 May, and both logs are printed in the *Journal of the Asiatic
+  Society of Bengal* 30 (1861), pp. 405 and 410.
+- **Calculation.** Log and orbit: 8 June, Canopus 34 and 34.8 degrees, Achernar 37 and 38.6; 22 June, Canopus 44 and 43.3,
+  Achernar 53 and 53.3; 27 June, Aldebaran 13 and 12.8; 5 July, Dubhe 6 and 5.8. From the Rival the comet was judged 10
+  degrees high in the south-southeast at five in the morning. We calculate 7 degrees, and a direction nearer southeast by east.
+- **Evidence.** Baillie's estimates on 8 and 27 June also follow the comet's approach to the Earth, from 0.66 to 0.16 astronomical units: first
+  a star of the second magnitude, then a head two thirds as wide as the full Moon. Baillie recognized the comet of the northern evening sky on 5 July as
+  the one of the southern mornings, six days after it had passed between the Earth and the Sun.
+- **Could be wrong.** The printed log gives whole degrees. "Eridani Depernon" for Achernar is our reading of a misprint, and the distance
+  on the same line supports it.
+- **Register and code.** 1861 Jul "Great comet of 1861 (Tebbutt)"; `research/comets_ship_logs.py`.
+
+### 318. The Wilkes expedition counted the Orionids on 18 October 1838, a year before the earliest sighting on Denning's list
+*Likely. Added 2 January 2027. Not found in SciX (2 January 2027).*
+
+- **Claim.** The 30 falling stars counted in half an hour from the USS Vincennes before dawn on 18 October 1838, "shooting in all
+  directions from the constellations Gemini and Taurus", were Orionids (Wilkes, *Narrative* 1, 1845, p. 38). Denning (1888, MNRAS 48,
+  112) credits Schmidt and Herschel with identifying the shower in 1863-65 and names Herrick's shower of 20-26 October 1839 as the
+  only earlier one.
+- **Calculation.** At 6.7 degrees north the radiant of today (94, +16), on the border of Orion, Gemini and Taurus, was 52 to
+  78 degrees high from two to five in the morning. The Moon was one day before new and below the horizon. The solar longitude was 206.6
+  (J2000), near the modern peak at 208, and 205.9 is the peak in Denning's own list. 30 meteors in half an hour is a rate of about 60 to
+  75 an hour for a radiant overhead, about three times a modern Orionid return.
+- **Evidence.** The observers named the radiant themselves, without knowing of a shower, and rightly placed it between the two
+  constellations. On the USS Peacock, 60 miles away, the meteors were "much more brilliant and in greater numbers". On 14 November
+  the same log puts the Leonids in Leo, so the watch knew how to trace meteors back.
+- **Could be wrong.** We do not know how many people counted, and several would make the rate too high. Sporadic meteors and the Taurids are
+  in the count. The printed log of the Vincennes does not mention the meteors on the 18th, only "several meteors" late in the evening
+  before. Charles Erskine, a sailor, remembered "sixty or eighty falling in a minute" in 1890, which Wilkes does not support.
+- **Register and code.** 1838 Oct 18 "Thirty falling stars from the Twins and the Bull" and 1838 Nov 13-14 (both new);
+  `research/showers_wilkes.py`.
+
+### 319. Most of the "August meteors" that Wilkes's officers counted in 1839 were not Perseids
+*Strong. Added 2 January 2027. Not found in SciX (2 January 2027).*
+
+- **Claim.** The 170 meteors counted from the USS Vincennes early on 9 August 1839, and the 105 of the next night, came mostly from southern
+  showers and from no shower at all, although the watch was set for the August meteors. A rate for the Perseids must not be taken from them.
+- **Calculation.** At 18.2 degrees south the Perseid radiant rose at about two in the morning and was 7 degrees high at three and 12 at four,
+  when the count ended. It was below the horizon for nearly half the count, which began at half past twelve. If all 170
+  had been Perseids, the rate for a radiant overhead would have been several hundred an hour.
+- **Evidence.** Wilkes's order gave each watcher one quarter of the sky, so four people counted together. 49 an hour for four is
+  an ordinary rate on a moonless night in early August, when the Southern Delta Aquariids are still active.
+- **The same on HMS Erebus.** Ross set a watch for the August meteors on 8 and 9 August 1841 at 33.7 degrees south. 15 falling
+  stars were counted from ten to eleven in the evening of the 9th, under a half-clouded sky, when the Perseid radiant was 34 degrees
+  or more below the horizon.
+- **Could be wrong.** The count for each hour is not printed: it may have risen steeply at the end. The notes of the watchers, with the place
+  of each meteor among the stars, may survive in the papers of the expedition and would settle it.
+- **Register and code.** 1839 Aug 9-10 "Four quarters of the sky watched for the August meteors" (new) and 1841 Aug 9 "Sailors posted to count falling stars on the Erebus" (new);
+  `research/showers_wilkes.py`.
+
+### 320. The comet in James Brooke's journal puts the voyage to Singapore in March 1843, not February
+*Likely. Added 2 January 2027. Not found in SciX (2 January 2027).*
+
+- **Claim.** In Mundy's edition of 1848, Brooke's journal has a date of 9 February in the text and the margin for the day after the
+  Royalist left the Sarawak River. The same entry says that "every evening the comet is seen with a tail of at least twenty degrees".
+  That is the great comet of 1843, and the entry was written about 9 March. Later lives of Brooke (St. John 1879, for example)
+  take the February date from the journal.
+- **Calculation.** On 9 February the comet was 0.76 au from the Sun, 18 days before it passed the Sun, and stood in the southwest
+  at dusk (azimuth 233, 35 degrees high). On 9 March it was 0.49 au from the Sun and at azimuth 256 to 257. Brooke gives "west-south by
+  half south". If that is west by south, half south, it means azimuth 253. Tails of 20 to 50 degrees were reported all over the world
+  in the first half of March, and none before the last days of February.
+- **Could be wrong.** If "west-south" means west-southwest, the bearing is azimuth 242, between the two. The comet may have been noticed
+  from the first week of February, so a faint comet on the 9th is possible, but not with such a tail. The ship's arrival
+  in the Singapore Free Press would settle it.
+- **Register and code.** 1843 Feb "Great March comet of 1843"; `research/comets_ship_logs.py`.
+
+### 321. Ships' officers measured comets with the sextant to about 4 arcminutes, and 20 of their figures can be corrected
+*Strong. Added 2 January 2027. Not found in SciX (2 January 2027).*
+
+- **Claim.** Monthly Notices printed tables of the distances of comets from bright stars and planets that captains and officers
+  measured at sea. The Royal Society printed one from HMS Penguin (1853) and Nature four from the liner Oceanic (1882). We compared 305 distances from 23 or 24 ships and 11 comets, from the great comet of 1843 to Swift's comet of 1892, with
+  the orbits. The median error is 4.4 arcminutes as printed, and 4.0 after the corrections below; 296 of 305 are then right to half
+  a degree. The best sets are those of HMS Amethyst (0.3 arcminutes) and A. S. Thomson (0.7) in January 1884, and of Captain Metcalf on the Oceanic (0.8) in September 1882. A ship's sextant
+  distance of a comet from this time can be used to check dates, places and orbits.
+- **Corrections.** Eleven distances have a wrong star: Markab on the Earnock in January 1884 is Algenib (five distances),
+  Bellatrix on the Earl of Shaftesbury in May 1886 is Betelgeuse (two), and on the Superb on 7 to 8 November 1882 "Achernar" is Canopus and
+  "Canopus" is Sirius; for the other two see Main below. Seven have a wrong figure: Superb, 13 October 1882, Sirius 53°50'29" for 53°0'29"; 5 November 1882,
+  Canopus 50°40'4" for 50°4'40"; 16 February 1884, Aldebaran 72°47'34" for 72°7'34"; Thomson, 17 January 1884, Markab 22°20'51" for 21°20'51";
+  British Envoy, 26 January 1884, Canopus 75°27' for 85°27'; Anonyma, 30 December 1844, Fomalhaut 26°32' for 28°32'; Malabar, 13 March 1843,
+  Canopus 65°30' for 69°30'. The Marco Polo distances of 22 October 1858 (Venus and Antares) fit 21 October, to 2 and 12 arcminutes.
+- **Evidence.** For the comet of 1843, R. Main reduced the distances in 1847 and made three of these corrections (Regulus on the
+  Malabar is Rigel, Fomalhaut on HMS Dublin is Achernar, and the Canopus distance above). We found the same three from the orbit before we read
+  Main's memoir. R. L. Branham (2005) used sextant distances from Monthly Notices for the orbit of the comet of 1854; we
+  know of no comparison of the ships.
+- **Could be wrong.** A star or a figure was changed only where one simple change brings the distance to within about 20 arcminutes.
+  Nine errors of 30 arcminutes or more are not explained. The largest are Thomson, 18 January 1884 (Markab, 53 arcminutes), Almora, 14 October 1882 (Procyon, 68), Superb,
+  14 November 1882 (Canopus, 35), and all three distances of the Eaton Hall on 6 April 1892 (50 to 149). Ship's times and places are as printed,
+  and for a few dates the place is ours; this matters only for refraction. Some tables are means of several readings.
+- **Register and code.** The comets of 1843, 1844, 1853, 1858, 1881, 1882, 1884, 1886 (two), 1888 and 1892; `research/comets_sextant.py`.
+
+### 322. The ship Superb may have met a strong shower of Southern Delta Aquariids in July 1879
+*Suggestive. Added 2 January 2027. Not found in SciX (2 January 2027).*
+
+- **Claim.** On 28 July 1879, at 7 degrees south in the Atlantic, D. W. Barker counted an average of three meteors a minute from midnight to
+  four, and two a minute on the 29th. Barker printed the paths of 17 of them from star to star (Monthly Notices 40, pp. 364-365), without a word
+  on where they came from. The date is that of the Southern Delta Aquariids, and the paths agree with that shower better than with chance.
+- **Calculation.** Of 17 paths, 15 run away from the radiant, and five of these pass within 10 degrees of it when they are drawn backwards. For
+  a random point of the sky the mean is 1.5, and the same meteors sent in random directions give five or more in 11 of 4,000 trials.
+- **Evidence.** Other people far from Europe met many meteors on the same dates: HMS Erebus on 28 July 1840 (see finding 310), the Austrian
+  frigate Novara in the tropical Atlantic between 27 July and 2 August 1857, and A. Poey at Havana on 27 and 28 July 1862. Neumayer found a
+  maximum at Melbourne on 27 July to 2 August in 1858-1862 (British Association Report for 1868, p. 407).
+- **Could be wrong.** Several places between Pisces and Phoenix do slightly better (seven paths), so more than one shower was probably
+  active, and the rest were not members. Three a minute is many times the usual rate of this shower; the count may be of more than one
+  watcher, or a guess. The Moon, 69 percent lit, set only after one in the morning on the 28th. A few star names are uncertain ("τ Eridani" stands for nine stars).
+- **Register and code.** 1857 Jul 27-Aug 2, 1862 Jul 27-28, 1879 Jul 28-29; `research/aquariids_1879.py`.
+
+### 323. The great meteor over the steamer Prometheus on 6 April 1888 probably grazed the Earth
+*Likely. Added 2 January 2027. Not found in SciX (2 January 2027).*
+
+- **Claim.** C. Weatherall Baker saw a meteor as large as the Moon cross the whole sky from the Prometheus in the Arabian Sea (10°20' N, 62° E). It
+  rose in the north by west, passed over the ship and was last seen as a dull red ball a few degrees above the horizon in the south by
+  east, after about 30 seconds (Nature 38, p. 203). Only a body that flies almost level through the upper air can do so, as the
+  fireballs of 1783, 1860 and 1972 did.
+- **Calculation.** For a level flight 50 to 70 km up, the path between 3 degrees on one side and 3 degrees on the other is 1,070 to 1,340 km, which
+  takes 30 seconds at 36 to 45 km/s. The body came from near right ascension 43, declination +75, 75 degrees from the direction
+  of the Earth's motion. From there a body on a closed orbit arrives at 40 km/s at most, so the time and the path agree if the height was nearer
+  50 km, or if the time was a little longer.
+- **Could be wrong.** One witness gives the time as "about" 30 seconds. If the meteor was lost at 10 degrees and not at 3, the path was much shorter and a
+  steeper flight is possible. Nobody else is known to have reported it. Ships between Socotra, the Maldives and Bombay, and people in
+  Sindh and Gujarat, may have seen it at about 11 p.m. Indian time.
+- **Register and code.** 1888 Apr 6 "A meteor crosses the whole sky over the Arabian Sea"; `research/fireball_1888_prometheus.py`.
+
+### 324. From a liner near the Azores the Leonid storm of 1866 was seen just as its source rose
+*Likely. Added 2 January 2027. Not found in SciX (2 January 2027).*
+
+- **Claim.** Edm. Guillemin was on the French liner Impératrice-Eugénie, 45 miles northeast of Flores, on the evening of 13 November 1866 (Comptes
+  rendus 63, pp. 961-962). The falling stars all came from one point behind a low band of cloud, in the direction N 59° E. Those that passed overhead went
+  from horizon to horizon and took six seconds. These were meteors that grazed the upper air while the radiant of the Leonids, the
+  point in the sky from which they come, stood on the horizon.
+- **Calculation.** We moved the radiant of the storms of 1999 to 2001 back to 1866. It rose at the ship at about 23:10 ship's time, at azimuth 59 to
+  60 degrees, the direction that Guillemin gives. A Leonid that flies level 110 km up crosses the sky within 60 degrees of
+  the zenith in 5 seconds.
+- **The peak.** The stars fell fastest before 11 p.m., one in seven or eight seconds, and then slowed, although the radiant was climbing.
+  That is 1 hour Universal Time, and the storm is usually put at its peak a few minutes after it.
+- **Could be wrong.** Guillemin has the stars begin at about 10 p.m., when the radiant was still 11 degrees below the horizon; none could then have passed
+  overhead. The ship's clock may have been up to an hour slow, or the times are rough.
+- **Register and code.** 1866 Nov 14 "Leonid storm of 1866"; `research/leonids_1866_azores.py`.
+
+### 325. The white band over Hobart on 8 June 1864 may have been a STEVE
+*Suggestive. Added 2 January 2027. Not found in SciX (2 January 2027).*
+
+- **Claim.** Francis Abbott at Hobart watched a narrow white band cross the whole sky from east to west for 55 minutes, apart from a strong aurora low in the south. It has the place, shape, time and length of life of the phenomenon that has
+  been called STEVE since 2016.
+- **Calculation.** Abbott says that at 8:45 pm the band ran from alpha Capricorni to alpha Leonis over Scorpius, Libra, Virgo and Jupiter. By our calculation its ends then stood 6 degrees high a little south of east and 13 degrees high in
+  the west-northwest, and its middle 55 to 61 degrees high in the north. Abbott also gives an altitude of 60 degrees. So the band lay on the side of the equator as seen from the aurora, where STEVE and the red arcs are found. The Sun was 45
+  degrees below the horizon and the Moon had set. At a height of 130 to 270 km the band would have been 75 to 155 km north of Hobart, and its width of 8.5 degrees would be 20 to 45 km.
+- **Could be wrong.** Abbott calls the band white and silvery and names no purple. A quiet auroral arc that had moved north, or a proton arc, could look alike. No second observer is known.
+- **Register and code.** Event of 8 June 1864; `research/band_1864_hobart.py`; Abbott, Proceedings of the British Meteorological Society 2 (1864), pp. 274-275.
+
+### 326. The Suez Canal meteor of 1876 fell on 14 June, not on the 15th
+*Strong. Added 2 January 2027. Not found in SciX (2 January 2027).*
+
+- **Claim.** Ferdinand de Lesseps gave the French academy 15 June 1876 as the date of the great meteor over the Suez Canal, and the English Mechanic repeated it. It fell on the evening of 14 June.
+- **Evidence.** The telegrams from the stations are printed with the note and are dated 15 June. Five of the seven say "hier" or "hier soir" (yesterday evening); the other two give only the hour.
+- **Could be wrong.** Only if all five stations wrote on the 16th and the date of the telegrams was printed wrongly.
+- **Register and code.** Event of 14 June 1876; Lesseps, Comptes rendus 83 (1876), p. 28. The thunder came two minutes after the light at kilometer 133 and almost at once at Deversoir, so the meteor ended nearer to Deversoir: two minutes
+  of sound are about 40 km.
 
 ## Dates corrected
 
@@ -918,6 +1329,29 @@ discuss the claim, are read only in abstract*
 - **Could be wrong.** The orbit rests on the same few records, and we have seen only its table, not how he derived it.
 - **Register and code.** 1266 Jan 18; `research/hasegawa2002_orbits.py`.
 
+### 296. The "comet" of 23 February 1708 was Venus coming out from behind the Moon
+*Strong. Added 2027-01-02. Not found in SciX (2027-01-02).*
+- **Claim.** Hasegawa's comet no. 1013, from Struyck (1753) by way of Pingré (1784, pp. 40-41), rests on one Dutch ship at 30 degrees 24 minutes north. Its crew saw a comet below the Moon, and both set together an hour and a quarter later. It was never seen again in a very clear sky.
+- **Calculation.** The Moon, 5 percent lit, covered Venus that evening. For a ship at 15 to 18 degrees west, Venus came out just below the Moon between 18:52 and 19:04, and set about ten minutes before it. The evening before and the evening after they were 12 degrees apart.
+- **The hour and a quarter.** Venus set 40 to 52 minutes after it came out at those longitudes. It is 77 minutes at 24 degrees west. The printed longitude (1 degree 47 minutes) depends on the prime meridian used, which we do not know.
+- **Could be wrong.** We have not seen the ship's journal or Struyck's own text.
+- **Register and code.** 1708 Feb 23, now a planet; `research/comet_1708_venus.py`.
+
+### 297. The comet that Kerguelen's ships saw on 11 August 1773 was Venus
+*Likely. Added 2027-01-02. Not found in SciX (2027-01-02).*
+- **Claim.** Pagès (*Voyages autour du monde* 2, 1782, pp. 46-47) reports a comet 4 degrees high in the west-northwest at half past six in the evening, at 34 degrees 21 minutes south, with its tail upward.
+- **Calculation.** Venus stood at 4.1 degrees, azimuth 285. The comet of that year, C/1773 T1, was 22 degrees below the horizon.
+- **Could be wrong.** The tail would have to be a beam of light in the haze. The book was checked in one printing.
+- **Register and code.** 1773 Aug 11 (new, as a planet); `research/comets_ship_logs.py`.
+
+### 298. Sarmiento's red shield in the Strait of Magellan was the rising half Moon
+*Likely. Added 2027-01-02. Not found in SciX (2027-01-02).*
+- **Claim.** On 7 February 1580 Pedro Sarmiento de Gamboa's crew saw a red, shield-like thing rise in the southeast by south an hour after nightfall, grow long like a lance over a mountain, and become like a half moon. It was the Moon.
+- **Calculation.** The Moon, 54 percent lit, rose at about a quarter past nine at azimuth 131 to 134 degrees, an hour and three quarters after sunset.
+- **Evidence.** Markham's translation (1895) hides this: it has "at one o'clock" and "in shape of a dagger" where the Spanish has an hour after nightfall and a shield.
+- **Could be wrong.** Southeast by south is 146 degrees, some 13 more than the Moon's place. The mountains may have hidden it until later, when it stood farther to the east.
+- **Register and code.** 1580 Feb 7; `research/ship_log_checks.py`.
+
 ## Texts: copies, readings and translations
 
 ### 42. The early Joseon annals repeat whole sets of meteors
@@ -1416,6 +1850,8 @@ know of no observations from the northern hemisphere.*
 - **Claim.** The comet that ships saw off the Cape of Good Hope on 17 May 1733 is the one that Arzáns logged at Potosí for ten nights from 17 May.
 - **Evidence.** The same day and the same part of the sky, the west after sunset. Arzáns wrote this part of his chronicle as things happened.
 - **Could be wrong.** He gives no star or constellation. His hour, six in the evening, is early for a faint comet.
+- **A misprint to avoid.** J. A. C. Oudemans worked out a place from the log of the Ypenroode, which saw the comet in the northwest by west at about 8 p.m. on 17 May. Comptes rendus 93 (1881), p. 174, prints
+  the declination as -18°33'. A body there would set in the west-southwest, so it must be north. The abstract of Koninckx et al. puts the place in Gemini, which agrees.
 - **Register.** 1733 May 17.
 
 ### 158. The second guest star of the Jin court may have been Jupiter in 1140

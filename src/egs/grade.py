@@ -23,7 +23,7 @@ GRADES = ("confirmed", "record", "uncertain", "story")
 
 LANE = {}
 for lane, cs in {
-    "near": ["Assyria", "Babylonia", "Hittites", "Judah", "Islamic world", "Syria", "Armenia", "Georgia", "Persia", "Egypt", "India", "Sri Lanka", "West Africa", "South Africa", "Ethiopia"],
+    "near": ["Assyria", "Babylonia", "Hittites", "Judah", "Islamic world", "Syria", "Armenia", "Georgia", "Persia", "Egypt", "India", "Sri Lanka", "West Africa", "South Africa", "East Africa", "Ethiopia"],
     "china": ["China", "Vietnam", "Burma", "Java", "Philippines", "Siam", "Laos", "Cambodia", "Makassar", "Timor", "Moluccas", "Malacca", "Mongolia"], "korea": ["Korea"], "japan": ["Japan", "Ryukyu"],
     "west": ["Greece", "Rome", "Judea", "Byzantium", "Europe", "Ireland", "Iceland", "England", "Francia", "Rus"],
     "oceania": ["Aboriginal Australia", "Boorong", "Ngarrindjeri", "Bindal", "Whadjuk", "Dieri", "Aboriginal Tasmania",

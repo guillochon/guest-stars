@@ -17,30 +17,33 @@ out here, take its row out there too (`tests/test_site.py` checks).
 Sites that refuse our scripts, or need a login. Put PDFs, screenshots or pasted text in `papers/`; "nothing found" is a result too.
 If a site shows a login that you do not have, skip the item. A finished item comes out of this list.
 
-1. **Godae illok** 孤臺日錄, a private Korean diary that covers both 1592 and 1604 (10 minutes). Open
+1. **Mededeelingen uit de journalen**, Royal Dutch Meteorological Institute, 1896 (5 minutes). A whole book of meteors, star showers, auroras, zodiacal lights and other
+   sights from the logs of Dutch ships, found through a notice in the shipping weekly Hansa. Open https://books.google.com/books?id=DSEIAQAAIAAJ and use Download PDF; if that copy has no
+   download, try `id=8oBCETbjLSEC`. The first edition (J. E. Cornelissen, 1867) is `id=hf9hAAAAcAAJ`. Google refuses our scripts, and the institute has no scan.
+2. **Godae illok** 孤臺日錄, a private Korean diary that covers both 1592 and 1604 (10 minutes). Open
    https://db.itkc.or.kr/inLink?dataId=ITKC_BT_1443A (we built this link; if it fails, search the site for `고대일록`). Search `객성`, `客星`, `혜성`, `요성`.
    Save each entry with a star and its date. Did anyone outside the court see the stars of 1592, or the supernova of 1604?
-2. **Schaefer 2023**, supplementary table (3 minutes). Open https://doi.org/10.1093/mnras/stad735, then "Supplementary data", and download the file of
+3. **Schaefer 2023**, supplementary table (3 minutes). Open https://doi.org/10.1093/mnras/stad735, then "Supplementary data", and download the file of
    visual magnitudes of T Coronae Borealis (2,621 lines). We have Schönfeld's from the printed notes; the table adds Schmidt's and Backhouse's of 1866-1879 on the modern scale.
-3. **Dutch newspapers of spring 1681** (10 minutes): https://www.delpher.nl/nl/kranten. Search `comeet`, `staartster` and `komeet`, 1 March to 30 June 1681.
+4. **Dutch newspapers of spring 1681** (10 minutes): https://www.delpher.nl/nl/kranten. Search `comeet`, `staartster` and `komeet`, 1 March to 30 June 1681.
    Was a comet seen about 21 April, as at Hoorn and in Vietnam?
-4. **Hartford Courant**, 12 May to 30 June 1866 (10 minutes): https://www.proquest.com/hnphartfordcourant or https://www.newspapers.com/paper/hartford-courant/4465/.
+5. **Hartford Courant**, 12 May to 30 June 1866 (10 minutes): https://www.proquest.com/hnphartfordcourant or https://www.newspapers.com/paper/hartford-courant/4465/.
    Search `Taft` with `star`, `"new star"`, `"Northern Crown"`. Was T Coronae Borealis seen before 12 May?
-5. **Korean Historical Materials** (15 minutes): https://db.history.go.kr/diachronic/level.do?itemId=sa. In this series only (사료총서) search `客星`, `妖星`, `星變`. Save the
+6. **Korean Historical Materials** (15 minutes): https://db.history.go.kr/diachronic/level.do?itemId=sa. In this series only (사료총서) search `客星`, `妖星`, `星變`. Save the
    hits of 1592-1594 and 1604-1605, above all from the diaries Swaemirok 瑣尾錄 and Gyeam illok 溪巖日錄.
-6. **Trove, Eta Carinae 1842-1850** (15 minutes, then stop):
+7. **Trove, Eta Carinae 1842-1850** (15 minutes, then stop):
    https://trove.nla.gov.au/search/category/newspapers?keyword=%22Eta%20Argus%22&dateFrom=1842-01-01&dateTo=1850-12-31. Also try `Argus Canopus Sirius star` and `"Robur Caroli"`.
    Any comparison of its brightness with another star.
-7. **Annals of King Jungjong**, 26 January 1529 (10 minutes): https://sillok.history.go.kr/id/kka_12312017_001 (we built this link; otherwise choose 23년, 12월 at
+8. **Annals of King Jungjong**, 26 January 1529 (10 minutes): https://sillok.history.go.kr/id/kka_12312017_001 (we built this link; otherwise choose 23년, 12월 at
    https://sillok.history.go.kr/search/inspectionMonthList.do?id=kka). From 23년 12월 13일 to 24년 1월 20일 look for `白氣`, `長庚`, `長星`, `彗`, `星變`.
-8. **Klint's omen book** (20 minutes): https://www.alvin-portal.org/alvin/view.jsf?pid=alvin-record:112185 (link not certain). The whole PDF, or the pages for 1572, 1577 and 1580 with a star or comet.
-9. **Thoren, The Lord of Uraniborg** (5 minutes): https://www.google.com/search?tbm=bks&q=%22Lord+of+Uraniborg%22+Thoren+Skanderborg+%22new+star%22+1578. Search inside for
+9. **Klint's omen book** (20 minutes): https://www.alvin-portal.org/alvin/view.jsf?pid=alvin-record:112185 (link not certain). The whole PDF, or the pages for 1572, 1577 and 1580 with a star or comet.
+10. **Thoren, The Lord of Uraniborg** (5 minutes): https://www.google.com/search?tbm=bks&q=%22Lord+of+Uraniborg%22+Thoren+Skanderborg+%22new+star%22+1578. Search inside for
     `Skanderborg` and `Mars 1578`. Was the king's star of 1578 already known to be Mars?
-10. **Seonjo sillok**, picture of the old page for 16 November 1604 (1 minute): https://sillok.history.go.kr/id/wna_13709125_001. The Mount Taebaek copy, book 101, chapter 179, leaf 8.
+11. **Seonjo sillok**, picture of the old page for 16 November 1604 (1 minute): https://sillok.history.go.kr/id/wna_13709125_001. The Mount Taebaek copy, book 101, chapter 179, leaf 8.
     The site marks these pictures as free to use with credit; ours shows only the text.
-11. **Dai Nihon shiryo, the comet of 7 September 1622** (10 minutes): https://wwwap.hi.u-tokyo.ac.jp/ships/ (we have not opened this site). In the database of 大日本史料 search `彗星` for 元和八年 (1622).
+12. **Dai Nihon shiryo, the comet of 7 September 1622** (10 minutes): https://wwwap.hi.u-tokyo.ac.jp/ships/ (we have not opened this site). In the database of 大日本史料 search `彗星` for 元和八年 (1622).
     The page with Takasuke's diary (孝亮宿禰日次記) for 八月二日 is in part 12, in the section on the sky at the end of the year. Did Takasuke see the comet, where, and for how long?
-12. **Pogson 1908**, Memoirs of the Royal Astronomical Society 58, introduction and Appendix I from p. xxi (10 minutes, low priority): HathiTrust or Google Books. Pogson's observations of the cluster M80 after May 1860.
+13. **Pogson 1908**, Memoirs of the Royal Astronomical Society 58, introduction and Appendix I from p. xxi (10 minutes, low priority): HathiTrust or Google Books. Pogson's observations of the cluster M80 after May 1860.
 
 ## Free in a normal browser (our scripts were stopped by bot checks)
 
@@ -209,3 +212,8 @@ Sources for regions with few or no records, from a search on 2026-12-21.
 - **Le Monnier 1741**, *Histoire céleste* (Paris): La Hire on the comet of 1678.
 - **Morrill 1864**, *Sketch of a Residence*, p. 61: the comet of 1861 among the Bindal of Queensland.
 - **Wellington newspapers of March 1843 and January 1845**: the great comets of those years in New Zealand. Papers Past refuses scripts; https://paperspast.natlib.govt.nz/newspapers/NZCPNA18430307.2.7
+- **Struyck 1740**, *Inleiding tot de algemeene geographie*, and **Struyck 1753**, *Vervolg van de beschryving der staartsterren* (Amsterdam): comets from the journals of Dutch ships. The second is at https://babel.hathitrust.org/cgi/pt?id=mdp.39015006988854, which refuses scripts.
+- **Van den Broecke 1634**, *Korte historiael ende journaelsche aenteyckeninghe* (Haarlem): the comets of 1618 in the Indies.
+- **Kerguelen 1782**, *Relation de deux voyages dans les mers australes et des Indes* (Paris): a comet of August 1773 that was probably Venus.
+- **Fleurieu 1773**, *Voyage fait par ordre du roi en 1768 et 1769* (Paris): the comet of 1769 from the *Isis*.
+- **Annalen der Hydrographie und Maritimen Meteorologie** (Berlin), notes from German ships in volumes that we did not find online: 1880 no. XII p. 666 (aurora in the Caribbean); 1883 pp. 225-226 (the comet of 1882); 1884 no. XII p. 716 (a light at sea); 1886 no. I p. 37; 1887 no. II pp. 67, 80 and no. III p. 123 (auroras, shooting stars); 1888 no. I p. 51 and 1889 no. II p. 85 (southern lights); 1889 no. VIII p. 312 (the *Capella*); 1892 no. IV p. 150 (southern lights in the Indian Ocean, 6 March 1889), no. VII p. 258 (a luminous cloud, 9 March 1892), no. VIII p. 293, no. XI p. 388 and no. XII p. 429 (meteors).
