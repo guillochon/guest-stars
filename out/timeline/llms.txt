@@ -3,6 +3,7 @@
 > A timeline of comets, guest stars, meteors, aurorae and other sky events recorded from antiquity to 1900 in the
 > histories, catalogs and oral traditions of Asia, the Near East, India, Africa, Europe, the Americas and Oceania.
 
+The words of the records, with pictures of the pages where we may show them, are in [collage.html](https://guillochon.github.io/guest-stars/collage.html).
 The data, one row per recorded event, with every source cited and linked:
 
 - [guest-stars.csv](https://guillochon.github.io/guest-stars/guest-stars.csv): UTF-8 CSV with a header row.

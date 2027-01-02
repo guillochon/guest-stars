@@ -84,6 +84,9 @@ matching step.
 | `egs timeline` | `data/timeline.csv`, the hand-checked event table | `out/timeline/index.html` |
 | `egs infographic` | the page, which it rebuilds first | `social/infographic.png`, `.txt` |
 
+`egs timeline` also writes `out/timeline/collage.html` (`src/egs/collage.py`), which shows every excerpt of
+`data/excerpts/` in one wall of pictures without gaps, in order of date, with the details of the selected one beside it.
+
 The timeline is published to GitHub Pages by `.github/workflows/pages.yml` on
 every push to `main`. Each citation in its source column links to the cited
 work; the patterns are `CITATIONS` in `src/egs/timeline.py`, and `egs timeline`

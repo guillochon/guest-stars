@@ -135,6 +135,26 @@ def test_excerpts_are_shown_as_the_rules_say():
     assert [century(y) for y in (-134, -100, 1, 100, 101, 1572)] == ["bce2", "bce1", "ce1", "ce1", "ce2", "ce16"]
 
 
+def test_collage_shows_every_excerpt():
+    """collage.html holds each excerpt once, with the size of its picture, and finds its words in the files beside it."""
+    from egs import OUT
+    from egs.excerpts import rows
+    dest = OUT / "timeline"
+    page = (dest / "collage.html").read_text(encoding="utf-8")
+    assert 'href="collage.html"' in (dest / "index.html").read_text(encoding="utf-8")
+    assert not re.search(r"__[A-Z_]+__", page), "a placeholder was not filled in"
+    tiles, files = [], {}
+    for year, when, title, kind, name, _, _, small in json.loads(re.search(r'<script type="application/json" id="data">(.*?)</script>', page, re.S).group(1)):
+        if name not in files:
+            files[name] = json.loads((dest / "excerpts" / f"{name}.json").read_text(encoding="utf-8"))
+        words = files[name][f"{year}|{when}|{title}"]
+        assert kind in TYPE_LABEL and len(words) == len(small)
+        for s, r in zip(small, words):
+            assert s[0] == r["short"] and (s[1:3] + s[5:] == [r["w"], r["h"], r["image"]] if r.get("image") else len(s) == 3 and s[1])
+            tiles.append((year, when, title, r["short"], r.get("image")))
+    assert sorted(tiles, key=str) == sorted(((r["year"], r["when"], r["title"], r["short"], r.get("image")) for r in rows()), key=str)
+
+
 def test_light_curves():
     """data/lightcurves.json: each point is whole, belongs to its event and has a linked source; build() checks the places."""
     from egs.lightcurves import check, day, rows

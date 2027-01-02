@@ -11,9 +11,10 @@ import re
 import shutil
 from pathlib import Path
 
-from . import DATA, OUT, ROOT, citations, excerpts, lightcurves
+from . import DATA, OUT, ROOT, citations, collage, excerpts, lightcurves
 from .grade import LANE, grade, overrides
 from .paragraphs import GROUPS, arrangements, paragraphs
+from .parts import fill
 from .places import land, observers, packed, places
 
 PAGE = r"""<!DOCTYPE html>
@@ -39,41 +40,7 @@ PAGE = r"""<!DOCTYPE html>
    Color: celadon glaze and blue-black ink, as on a Han star map; an indigo rubric and a brass
    pointer; one pigment per culture (cinnabar, jade, lapis, Tyrian purple). By night the plate
    turns to a lacquered dark green. */
-:root {
-  --paper: #d9e1d6;
-  --panel: #e6ece1;
-  --ink: #14202a;
-  --muted: #4a5a58;
-  --rule: #9daca3;
-  --accent: #8a5f12;
-  --link: #c07c00;
-  --rubric: #243f86;
-  --lead: #b0490c;
-  --c-china: #b4271b;
-  --c-korea: #17694f;
-  --c-meso: #2e62b8;
-  --c-rome: #772c84;
-  --c-japan: #0b6f80;
-  --c-americas: #56690f;
-  --c-oceania: #87501f;
-  --display: "IM Fell DW Pica", "Gentium Book Plus", Georgia, serif;
-  --caps: "IM Fell DW Pica SC", "IM Fell DW Pica", Georgia, serif;
-  --body: "Gentium Book Plus", "Iowan Old Style", Georgia, serif;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    color-scheme: dark;
-    --paper: #0b1716; --panel: #10211f; --ink: #e2e9da; --muted: #93a69c; --rule: #2c4641;
-    --accent: #dcb15c; --link: #ffd23c; --rubric: #9fb8f5; --lead: #f0a15a;
-    --c-china: #ff8466; --c-korea: #5fd0a5; --c-meso: #86aaf7; --c-rome: #d79be3; --c-japan: #4fcfe4; --c-americas: #bfd46a; --c-oceania: #e0a878;
-  }
-}
-:root[data-theme="dark"] {
-  color-scheme: dark;
-  --paper: #0b1716; --panel: #10211f; --ink: #e2e9da; --muted: #93a69c; --rule: #2c4641;
-  --accent: #dcb15c; --link: #ffd23c; --rubric: #9fb8f5; --lead: #f0a15a;
-  --c-china: #ff8466; --c-korea: #5fd0a5; --c-meso: #86aaf7; --c-rome: #d79be3; --c-japan: #4fcfe4; --c-americas: #bfd46a; --c-oceania: #e0a878;
-}
+__PALETTE__
 * { box-sizing: border-box; }
 html, body { margin: 0; }
 body {
@@ -353,11 +320,7 @@ html { scroll-padding-top: calc(var(--bar, 0px) + 12px); }
 .observers { list-style: none; margin: 10px 0 0; padding: 0; columns: 3 260px; column-gap: 30px; font-size: 15px; line-height: 1.4; }
 .observers li { break-inside: avoid; padding: 0 0 5px; }
 .observers i { color: var(--muted); }
-#bigmap { box-sizing: border-box; width: 100vw; max-width: none; max-height: 100dvh; margin: auto 0; padding: 12px 20px 16px; border: 0; background: var(--panel); color: var(--ink); overflow: auto; }
-#bigmap::backdrop { background: rgb(0 0 0 / .65); }
-#bigmap .bar { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 8px; }
-#bigmap h2 { margin: 0; font-family: var(--display); font-size: 24px; font-weight: 400; line-height: 1.15; }
-#bigmap .close { flex: none; min-height: 40px; padding: 4px 16px; border: 1px solid var(--rule); background: none; color: inherit; font-family: var(--body); font-size: 16px; cursor: pointer; }
+__DIALOG_CSS__
 #bigmap .skymap { width: 100%; max-width: none; }
 #bigmap .pan { overflow-x: auto; }
 /* As wide as the window, unless that would make the map taller than the window. */
@@ -477,42 +440,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
 #detail .lcurve td, #detail .lcurve th { font: 400 14px/1.35 var(--body); letter-spacing: 0; text-transform: none; white-space: normal; position: static; }
 #detail .lcurve td:first-child { min-width: 6.2em; }
 #detail .lcurve th { color: var(--muted); }
-.recs { border-top: 1px solid var(--rule); padding-top: 12px; }
-.recs h4 { margin: 0 0 8px; font-family: var(--display); font-style: italic; font-weight: 400; font-size: 23px; line-height: 1.2; }
-.recs h4 small { font-family: var(--body); font-style: normal; font-size: 14px; color: var(--muted); }
-.recs .open.tall { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 18px; align-items: start; }
-.recs .shot { position: relative; display: block; padding: 0; border: 1px solid var(--rule); background: #fff; cursor: zoom-in; line-height: 0; font: inherit; width: 100%; }
-.recs .tall .shot { width: auto; }
-.recs .shot img, .bigshot img { display: block; width: 100%; height: auto; }
-.recs .tall .shot img { width: auto; height: 460px; }
-.recs .shot:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
-/* An excerpt and its marker on the world map share one highlight: the chosen excerpt always, another while the pointer is on either. */
-.recs .other[aria-pressed=true], .recs .other.hot, .recs .other:focus-visible { outline: 3px solid var(--link); outline-offset: 0; border-color: transparent; }
-.recs .open.hot .shot, .recs .open.hot .held { outline: 3px solid var(--link); outline-offset: 2px; }
-.worldmap .ring { fill: none; stroke: none; }
-.worldmap .mark.on .ring, .worldmap .mark.hot .ring { stroke: var(--link); }
-.worldmap .hit { fill: transparent; stroke: none; }
-.recs .shot i, .bigshot i { position: absolute; background: #ffd23c; opacity: .42; mix-blend-mode: multiply; border-radius: 2px; pointer-events: none; }
-.recs .words > * { margin: 0 0 9px; max-width: none; }
-.recs .open:not(.tall) .words { margin-top: 10px; }
-.recs .orig { font-size: 16px; line-height: 1.6; }
-.recs .orig[lang=zh], .recs .orig[lang=ja] { font-family: "Songti SC", "Noto Serif CJK SC", SimSun, "Yu Mincho", serif; font-size: 17px; }
-.recs .orig[lang=fa] { font-size: 19px; direction: rtl; text-align: right; }
-.recs mark { background: color-mix(in srgb, #ffd23c 45%, transparent); color: inherit; padding: 0 1px; }
-.recs .lab { font-family: var(--caps); font-size: 13px; letter-spacing: .06em; color: var(--rubric); margin-right: 6px; }
-.recs .cred { font-size: 14px; line-height: 1.4; color: var(--muted); border-top: 1px dotted var(--rule); padding-top: 7px; }
-.recs .cred b { color: var(--ink); }
-.recs .others { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin: 0 0 16px; }
-.recs .other { display: flex; flex-direction: column; text-align: left; padding: 0; border: 1px solid var(--rule); background: var(--panel); color: var(--ink); font: inherit; font-size: 14px; line-height: 1.3; cursor: pointer; }
-.recs .other span { display: block; padding: 6px 8px; }
-.recs .other div { width: 100%; height: 74px; background: #fff no-repeat; border-bottom: 1px solid var(--rule); }
-.recs .foot { font-size: 14px; color: var(--muted); }
-.recs .held { border: 1px dotted var(--rule); padding: 12px 14px; font-size: 15px; line-height: 1.45; }
-.recs .other .noimg { display: grid; place-items: center; background: color-mix(in srgb, var(--muted) 14%, var(--paper)); color: var(--muted); }
-.recs .again { padding: 0; border: 0; background: none; color: var(--link); font: inherit; text-decoration: underline; cursor: pointer; }
-.recs .noimg svg { height: 58px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-.recs .noimg .sheet { fill: var(--paper); }
-.bigshot { position: relative; margin: 0 auto; line-height: 0; background: #fff; }
+__RECS_CSS__
 @media (max-width: 480px) { .recs .open.tall { gap: 12px; } .recs .tall .shot img { height: 400px; } .recs .others { grid-template-columns: 1fr 1fr; } }
 </style>
 </head>
@@ -543,6 +471,7 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, transparent
     <div class="kicker">Annals of the sky from antiquity to 1900</div>
     <nav class="toplinks" aria-label="About this site">
       <span class="byline">by James at <a href="https://astrocrash.net/">astrocrash.net</a></span>
+      <a href="collage.html">All excerpts</a>
       <a href="https://github.com/guillochon/guest-stars">GitHub</a>
       <a href="#requests">Contribute</a>
     </nav>
@@ -1098,9 +1027,8 @@ document.querySelectorAll(".fold").forEach(b => b.addEventListener("click", () =
 }
 
 // Excerpts: the lines of the record itself, best witness first. Words and images load when an event is opened.
-const recFiles = {};
-const recGet = n => fetch(`excerpts/${n}.json`).then(r => { if (!r.ok) throw r.status; return r.json(); });
-const recLoad = n => recFiles[n] ||= recGet(n).catch(() => new Promise(r => setTimeout(r, 1200)).then(() => recGet(n))).catch(x => { delete recFiles[n]; throw x; });
+const recHome = ""; // where the links to the timeline page lead
+__RECS_JS__
 function recShow(e, maps) {
   recLoad(e.x).then(d => { const list = d[[e.year, e.when, e.title].join("|")]; if (list && maps.isConnected) maps.append(recSection(e, list)); }, () => {
     if (!maps.isConnected) return;
@@ -1110,19 +1038,6 @@ function recShow(e, maps) {
     p.append("The excerpts of this record could not be loaded. ", b); s.append(h, p); maps.append(s);
   });
 }
-const recMark = s => s.split("==").map((t, i) => { const n = document.createElement(i % 2 ? "mark" : "span"); n.textContent = t; return n; });
-const recBoxes = r => r.box.map(b => { const i = document.createElement("i"); ["left", "top", "width", "height"].forEach((k, j) => i.style[k] = b[j] * 100 + "%"); return i; });
-const recImg = r => { const m = new Image(r.w, r.h); m.src = "excerpts/" + r.image + ".webp"; m.alt = "Lines from " + r.work + ", " + r.who; return m; };
-function recLine(cls, label, body) { const p = document.createElement("p"); p.className = cls; if (label) { const l = document.createElement("span"); l.className = "lab"; l.textContent = label; p.append(l); } p.append(...[].concat(body)); return p; }
-function recBig(e, r) {
-  const d = document.createElement("div"); d.className = "bigshot"; d.append(recImg(r), ...recBoxes(r));
-  d.style.width = r.h > 1.6 * r.w ? r.w + "px" : `min(100%, ${Math.round(r.w * 1.3)}px)`;
-  document.getElementById("bigmaptitle").textContent = r.who + ", " + r.work;
-  document.getElementById("bigmapbody").replaceChildren(d);
-  document.documentElement.style.overflow = "hidden"; bigmap.showModal(); bigmap.scrollTop = 0;
-}
-// Stands in for the picture of a record that we cannot show: a written sheet, struck through.
-const NOSCAN = '<svg viewBox="0 0 64 58" role="img" aria-label="No picture"><path class="sheet" d="M15 4h26l9 9v41H15z"/><path d="M41 4v9h9M22 20h20M22 27h20M22 34h20M22 41h12"/><path d="M8 52L56 7" stroke-width="2.4"/></svg>';
 const atOf = r => r.at.join(",");
 // Outline the marker, the excerpts and the points of the light curve of one place, or of none.
 function hotPlace(place) {
@@ -1138,20 +1053,7 @@ function recSection(e, list) {
     if (list.length > 1) { const c = document.createElement("small"); c.textContent = `${n + 1} of ${list.length} excerpts`; h.append(c); }
     const o = document.createElement("div"); o.className = "open" + (tall ? " tall" : ""); if (list.length === 1) o.dataset.at = atOf(r);
     o.onpointerenter = () => hotPlace(atOf(r)); o.onpointerleave = () => hotPlace();
-    let b;
-    if (r.image) { b = document.createElement("button"); b.type = "button"; b.className = "shot"; b.title = "Enlarge"; b.append(recImg(r), ...recBoxes(r)); b.onclick = () => recBig(e, r); }
-    else { b = document.createElement("div"); b.className = "held"; b.tabIndex = -1; b.textContent = r.held; const m = document.createElement("a"); m.href = "#requests"; m.textContent = "How to contribute"; b.append(" ", m, "."); }
-    const w = document.createElement("div"); w.className = "words";
-    const t = recLine("orig", "", recMark(r.text)); t.lang = r.lang; if (!r.map) w.append(t);
-    if (r.en) w.append(recLine("en", r.map ? "What it shows." : "Translation.", r.map || r.by ? recMark(r.en) : [...recMark(r.en), "*"]));
-    const c = recLine("cred", "", []); const k = document.createElement("b"); k.textContent = r.who; const y = document.createElement("i"); y.textContent = r.work;
-    const a = document.createElement("a"); a.href = r.url; a.target = "_blank"; a.rel = "noopener"; a.textContent = r.whole || "See the whole page";
-    c.append(k, ", ", y, ". ", r.how, " ", r.print, " ", r.note ? r.note + " " : "", a, "."); w.append(c);
-    if (r.en && !r.map) {
-      if (r.by) { const f = recLine("foot", "", ["Translation by ", r.by, ". "]), l = document.createElement("a"); l.href = r.by_url; l.target = "_blank"; l.rel = "noopener"; l.textContent = "See the book"; f.append(l, "."); w.append(f); }
-      else w.append(recLine("foot", "", "* Machine translation. No specialist has checked it."));
-    }
-    o.append(b, w);
+    o.append(...recOpen(r));
     const g = document.createElement("div"); g.className = "others";
     list.forEach((q, i) => { const x = document.createElement("button"); x.type = "button"; x.className = "other"; x.dataset.at = atOf(q); x.setAttribute("aria-pressed", i === n);
       const p = document.createElement("div"), z = (q.box || [])[0] || [0, 0, 0, 0]; if (!q.image) { p.className = "noimg"; p.innerHTML = NOSCAN; } else p.style.backgroundImage = `url(excerpts/${q.image}.webp)`;
@@ -1878,6 +1780,15 @@ addEventListener("claude:export", e => e.detail.setRows("#rows", EVENTS.filter(v
   drawCent = () => { hide(); data = count(); fillTable(); draw(); };
   drawCent(); new ResizeObserver(() => { hide(); draw(); }).observe(svg);
 }
+// A link from the page of excerpts opens an event: #event=year|when|title
+function fromLink() {
+  let key = ""; try { key = decodeURIComponent(location.hash).replace(/^#event=/, ""); } catch {}
+  const i = key && !key.startsWith("#") ? EVENTS.findIndex(e => [e.year, e.when, e.title].join("|") === key) : -1;
+  if (i < 0) return;
+  const show = () => detail.scrollIntoView();
+  select(i); show(); document.fonts.ready.then(() => requestAnimationFrame(() => requestAnimationFrame(show))); // again when the heights are final
+}
+fromLink(); addEventListener("hashchange", fromLink);
 </script>
 </body>
 </html>
@@ -5363,6 +5274,7 @@ LLMS = f"""# Guest stars
 > A timeline of comets, guest stars, meteors, aurorae and other sky events recorded from antiquity to 1900 in the
 > histories, catalogs and oral traditions of Asia, the Near East, India, Africa, Europe, the Americas and Oceania.
 
+The words of the records, with pictures of the pages where we may show them, are in [collage.html]({SITE}collage.html).
 The data, one row per recorded event, with every source cited and linked:
 
 - [guest-stars.csv]({SITE}guest-stars.csv): UTF-8 CSV with a header row.
@@ -5536,8 +5448,9 @@ def build() -> Path:
     dest = OUT / "timeline" / "index.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
     shown = excerpts.build(events, dest.parent)
+    collage.build(events, dest.parent, TYPE_LABEL)
     measured = lightcurves.build(events, cite, region)
-    page = (PAGE.replace("__DATA__", json.dumps(pack(events), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
+    page = (fill(PAGE).replace("__DATA__", json.dumps(pack(events), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
             .replace("__SKY__", json.dumps({"stars": stars["stars"], "lines": stars["lines"]}, separators=(",", ":")))
             .replace("__ARCS__", json.dumps(arcs))
             .replace("__TYPES__", json.dumps(TYPE_LABEL)).replace("__OPEN__", str(OPEN)).replace("__LANES__", json.dumps(LANES, ensure_ascii=False))

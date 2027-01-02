@@ -20,6 +20,7 @@ from collections import Counter
 from pathlib import Path
 
 from . import DATA, ROOT
+from .parts import PALETTE
 from .timeline import PAGE, REGIONS, SITE, TYPE_LABEL, build, region, unpack, yr
 
 W, H, SCALE = 1080, 1350, 2  # 4:5, the tallest shape that X shows whole in the feed
@@ -146,8 +147,8 @@ def peak(s: dict) -> tuple[int, int, str, int]:
 def sheet(s: dict, day: datetime.date) -> str:
     symbols = "".join(re.findall(r'<symbol id="[ir]-.*?</symbol>', PAGE, re.S))
     fonts = re.search(r'<link href="https://fonts[^>]*>', PAGE).group(0)
-    light = re.search(r":root \{(.*?)\}", PAGE, re.S).group(1)
-    dark = re.search(r':root\[data-theme="dark"\] \{(.*?)\}', PAGE, re.S).group(1)
+    light = re.search(r":root \{(.*?)\}", PALETTE, re.S).group(1)
+    dark = re.search(r':root\[data-theme="dark"\] \{(.*?)\}', PALETTE, re.S).group(1)
     icon = lambda i, c: f'<svg class="icon" viewBox="0 0 24 24" style="color:{c}"><use href="#{i}"/></svg>'
     tile = lambda n, label: f"<div><b>{n:,}</b><span>{label}</span></div>"
     regions = "".join(f'<li>{icon("r-" + k, f"var(--c-{k})")}<span>{html.escape(REGIONS[k])}</span><i>{n:,}</i></li>'
