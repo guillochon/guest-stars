@@ -3902,6 +3902,7 @@ CITATIONS[:0] = [  # novae and supernovae of 1600-1900, 2026-12-23
     (r"Lundmark 1921", "https://doi.org/10.1086/123101"),
     (r"Chambers 1867", "https://doi.org/10.1093/mnras/27.6.243"),
     (r"Lynn 1883", "https://ui.adsabs.harvard.edu/abs/1883Obs.....6..126L/abstract"),
+    (r"Kövesligethy 1886", "https://adsabs.harvard.edu/full/1886AN....115..305K"),
     (r"Zsoldos & Lévai 1999", "https://doi.org/10.1177/002182869903000303"),
     (r"Seraphimoff 1898", "https://doi.org/10.1002/asna.18981471907"),
     (r"Pickering 1898", "https://ui.adsabs.harvard.edu/abs/1898BHarO..23....1P/abstract"),
