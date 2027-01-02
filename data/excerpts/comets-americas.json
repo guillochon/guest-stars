@@ -1503,5 +1503,44 @@
   "url": "https://archive.org/details/bim_early-english-books-1641-1700_a-collection-of-original_hacke-william_1699/page/n80",
   "gap": 1,
   "at": "Quito"
+ },
+ {
+  "year": 1885,
+  "when": "Apr 6",
+  "title": "Swift's comet of a single night",
+  "rank": 1,
+  "image": "1885-swift-comet",
+  "w": 1000,
+  "h": 193,
+  "box": [
+   [
+    0.095,
+    0.445,
+    0.395,
+    0.1
+   ],
+   [
+    0.01,
+    0.55,
+    0.395,
+    0.105
+   ],
+   [
+    0.595,
+    0.55,
+    0.24,
+    0.105
+   ]
+  ],
+  "who": "Lewis Swift",
+  "work": "Catalogue No. 2 of nebulae discovered at the Warner Observatory, Astronomische Nachrichten 113, column 305",
+  "short": "Lewis Swift, 1886",
+  "lang": "en",
+  "how": "The discoverer's own account. Swift had first listed the object as number 19 in a catalog of new nebulae, and here the entry is struck out.",
+  "text": "I wish to add the following remarks to No. 19 of Catalogue No. 1, A. N. 2683, which by an oversight was omitted. ==It was found 1885 Apr. 6, while searching for Tempel's Comet. On the 8th it was missing,== the evening of the 7th having been cloudy prevented a search for it. A most determined effort to re-find it was made on the evening of the 8th and also on the 10th and 13th but in vain. Neither could it be found at Harvard College Observatory. It was very faint, and in several sweeps was overlooked, but when once found could be seen without difficulty. ==It was of course a Comet,== but I thought at the time that the Decl. was too great to be Tempel's. No. 19 must therefore be struck out, and, with great probability No. 29 of this Catalogue also.",
+  "print": "Printed in Kiel in 1886. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1886AN....113..305S",
+  "gap": 1,
+  "at": "Rochester, New York"
  }
 ]

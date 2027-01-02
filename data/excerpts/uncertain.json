@@ -7089,5 +7089,208 @@
   "text": "Den 22.en julij Sondag, des avonts ten 6: uijren zijn wij present geweest, bij de tablinheros welcke volgens gebruijck salvo slaen, als wanneer wij aan de kant van de stadt, de son aan den hemel, en ==een vuijr, soo groot als het light van een tootsje, off flambouw in de lught hebben gesien==, welck vuijr soo lang als een stock van een pieck was, dat te verschieten quam, en in een wolck wierd beslooten, sijnde alsoo in de lugt gebleeven, 'tselve was een geelagtig vuur, en ==quam van langsamer hant in te corten en als een slang in een te rollen==, wanneer het voorsz: door een swarte wolck wierde overdect",
   "en": "On Sunday, 22 July, at 6 o'clock in the evening, we were present with the drummers, who beat a salute as is the custom, when on the side of the town we saw the Sun in the sky, and ==in the air a fire as large as the light of a torch==. This fire was as long as the shaft of a pike. It shot away and was enclosed in a cloud, and so stayed in the air. It was a yellowish fire, and it ==slowly grew shorter and rolled itself up like a snake==, until it was covered by a black cloud",
   "note": "The last letters of some lines are hidden in the fold of the book."
+ },
+ {
+  "year": 1852,
+  "when": "Aug 8",
+  "title": "A star on Chacornac's chart that was gone in twelve days",
+  "rank": 1,
+  "image": "1852-chacornac",
+  "w": 862,
+  "h": 603,
+  "box": [
+   [
+    0.075,
+    0.145,
+    0.895,
+    0.05
+   ],
+   [
+    0.025,
+    0.195,
+    0.945,
+    0.05
+   ],
+   [
+    0.025,
+    0.245,
+    0.56,
+    0.05
+   ],
+   [
+    0.025,
+    0.84,
+    0.945,
+    0.05
+   ],
+   [
+    0.025,
+    0.89,
+    0.29,
+    0.05
+   ]
+  ],
+  "who": "Jean Chacornac",
+  "work": "On several stars which have disappeared from his ecliptical charts, Monthly Notices of the Royal Astronomical Society 15, p. 199",
+  "short": "Jean Chacornac, 1855",
+  "lang": "en",
+  "how": "Chacornac's own account, in a letter dated at the Imperial Observatory in Paris on 15 April 1855.",
+  "text": "“==On the 7th of August, 1852, at 15ʰ, I placed upon one of my charts, in 21ʰ 36ᵐ·5 of right ascension and + 14° 33′·9 of declination, a star of the seventh magnitude,== which was situate between two stars of the ninth magnitude. The position of this star was obtained by comparisons made with another star of the eighth magnitude in its vicinity. “Next day I only compared with the heavens the regions of the chart where small stars were found to be situate; unfortunately, the region in which the star of the seventh magnitude had been placed was almost entirely wanting in small stars. I did not, therefore, verify it on that day, expecting on a future occasion to fill it up with small stars, and to re-observe at the same time the star which I had placed there. “On the 20th of the same month, having finished this chart, ==I was very much surprised not to find again the star of the seventh magnitude,== while those of the ninth magnitude were found to be perfectly in the place which my chart assigned to …",
+  "print": "Printed in London in 1855. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1855MNRAS..15..199C",
+  "gap": 3,
+  "note": "Astronomers then counted the hours from noon, so 15 hours on 7 August is 3 in the morning of 8 August. On the next page Chacornac says that he searched for a planet, and that the star had not come back since."
+ },
+ {
+  "year": 1886,
+  "when": "Sep 26",
+  "title": "A second nova in the Andromeda Nebula, seen only in Hungary",
+  "rank": 1,
+  "image": "1886-kovesligethy",
+  "w": 1000,
+  "h": 416,
+  "box": [
+   [
+    0.02,
+    0.115,
+    0.97,
+    0.085
+   ],
+   [
+    0.02,
+    0.21,
+    0.165,
+    0.085
+   ],
+   [
+    0.355,
+    0.7,
+    0.635,
+    0.085
+   ],
+   [
+    0.02,
+    0.8,
+    0.315,
+    0.09
+   ]
+  ],
+  "who": "Radó von Kövesligethy",
+  "work": "letter of 17 October 1886, Astronomische Nachrichten 115, column 307",
+  "short": "Radó von Kövesligethy, 1886",
+  "lang": "de",
+  "how": "An observer's own report, sent from Kiskartal in Hungary while the star was still being watched there.",
+  "text": "Ich hebe hervor, was vielleicht von Wichtigkeit ist, ==dass wir die Nova und den alten Kern sahen von Sept. 26 bis Oct. 2.== Seit dieser Zeit sahen wir den Kern nicht mehr deutlich. Dass in dem Nebel unbedingt Veränderungen vorgefallen sind, darf nicht bezweifelt werden. Erstlich sahen wir den Kern und die Nova neben einander (Sept. 26 bis Oct. 2), dann aber ==zeigt die Nova eine regelmässige Helligkeitszunahme,== die nicht auf Gewöhnung des Auges, viel weniger auf Beobachtungsfehlern beruhen kann....",
+  "en": "I stress, as it may be important, ==that we saw the nova and the old nucleus from 26 September to 2 October.== Since that time we have no longer seen the nucleus clearly. That changes have certainly taken place in the nebula must not be doubted. First we saw the nucleus and the nova side by side (26 September to 2 October), but then ==the nova shows a regular increase in brightness,== which cannot be due to the eye growing used to it, and much less to errors of observation …",
+  "print": "Printed in Kiel in 1886. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1886AN....115..305K",
+  "gap": 0,
+  "note": "The other observer was Baron Podmaniczky. In a letter of 31 October, on the same page, Kövesligethy writes that he has not seen the nova since 23 October.",
+  "cite": "Kövesligethy 1886"
+ },
+ {
+  "year": 1888,
+  "when": "Nov 30",
+  "title": "Barnard's nebula in Cetus that faded",
+  "rank": 1,
+  "image": "1888-barnard-cetus",
+  "w": 827,
+  "h": 816,
+  "box": [
+   [
+    0.495,
+    0,
+    0.495,
+    0.044
+   ],
+   [
+    0.4,
+    0.044,
+    0.59,
+    0.041
+   ],
+   [
+    0.4,
+    0.085,
+    0.185,
+    0.041
+   ],
+   [
+    0.51,
+    0.915,
+    0.475,
+    0.042
+   ],
+   [
+    0.01,
+    0.957,
+    0.975,
+    0.043
+   ]
+  ],
+  "who": "E. E. Barnard",
+  "work": "Astronomische Nachrichten 130, column 8",
+  "short": "E. E. Barnard, 1892",
+  "lang": "en",
+  "how": "The observer's own account, written at the Lick Observatory on 27 March 1892.",
+  "text": "==On November 30, 1888, I discovered a small pretty bright nebula in Cetus== and was surprised from the brightness of the nebula, to find that is was not in any catalogue. I carefully measured its position with the micrometer, and examined it the next night for motion, suspecting it to be a comet. No motion being detected it was not observed further. I have a very distinct recollection of the object and from my description I would estimate that it was between the 9th and 10th magnitudes. In its center was a very small stellar nucleus of the 13th mag. Not having seen the nebula in my subsequent sweeps in that neighborhood, I was led in 1891 to examine its position with the 12 inch. The nebula was found with some difficulty. It was extremely faint, and was only identified by the aid of the comparison star of the previous observation. This was November 22, 1891. I estimated it to be 13½ magnitude, ½′ in diameter, with perhaps a faint nucleus. I again examined it on Dec. 24, 1891 and could see a very faint nucleus. The nebula was estimated to be 13 magnitude, round, ½′ in diameter. In a note it is recorded that from recollection, ==the nebula at these last observations could not be ⅕ as bright as on Nov. 30, 1888.==",
+  "print": "Printed in Kiel in 1892. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1892AN....130Q...7B",
+  "gap": 3,
+  "note": "The small drawing belongs to the paragraph before this one, on another nebula that Barnard found in 1889.",
+  "at": "Lick Observatory, California"
+ },
+ {
+  "year": 1898,
+  "when": "Sep 19",
+  "title": "A star at the heart of the Andromeda Nebula, reported from Pulkovo",
+  "rank": 1,
+  "image": "1898-brenner",
+  "w": 1000,
+  "h": 445,
+  "box": [
+   [
+    0.005,
+    0.785,
+    0.485,
+    0.045
+   ],
+   [
+    0.005,
+    0.83,
+    0.415,
+    0.045
+   ],
+   [
+    0.75,
+    0.503,
+    0.245,
+    0.046
+   ],
+   [
+    0.505,
+    0.549,
+    0.49,
+    0.046
+   ],
+   [
+    0.505,
+    0.595,
+    0.485,
+    0.046
+   ]
+  ],
+  "who": "Leo Brenner",
+  "work": "Der neue Stern im Andromeda-Nebel, Astronomische Nachrichten 148, column 59",
+  "short": "Leo Brenner, 1898",
+  "lang": "de",
+  "how": "An observer's own report, written the same day at his observatory at Lussinpiccolo in Istria (now Mali Lošinj in Croatia).",
+  "text": "Den ersten Berichten über einen neuen Stern im Andromeda-Nebel hatte ich deshalb keine Beachtung geschenkt, weil ich aus Erfahrung wusste, dass der Kern des Nebels bei schwachen Vergrösserungen einem Sterne ähnlich sieht, während es mir z. B. am 24. August 1895 gelungen war, ihn bei Luft 1 und 660 facher Vergrösserung in unzählige Lichtpünktchen von höchstens 13. (wahrscheinlich aber 14. bis 15.) Grösse aufzulösen. Durch Herrn Seraphimoff's Mittheilung angeregt, beschloss ich jedoch den Nebel bei der ersten günstigen Gelegenheit zu untersuchen, die aber erst heute Morgen eintrat. Während ich am 24. August 1895 bereits mit 189 facher Vergrösserung Anzeichen von Auflösung gefunden hatte, während gleichzeitig der vorher mit 98 facher Vergrösserung gesehene Stern verschwunden war (weil er in Wirklichkeit nur eine sternartige Verdichtung war), ==konnte ich heute mit den Vergrösserungen 125, 165, 254, 318, 375 und 525 den Stern ganz deutlich sehen== und zwar ebenso hell wie den dem Nebel vorangehenden Stern, den ich auf 11.–12. Grösse schätze. Mit Vergrösserungen 600 und 830 sah ich dagegen keinen Stern, weshalb ich Frau Manora rief, welche nicht wusste, um was es sich handle, und das Aussehen des Nebels, wie es 1895 gewesen war, noch gut in Erinnerung hatte. Sie bestätigte vollständig meine eigenen Wahrnehmungen; und als ich dann nochmals den Nebel mit allen Vergrösserungen ansah, gelang es mir sogar trotz der Morgendämmerung (es war bereits 17½ʰ) auch mit 830 facher Vergrösserung den Stern mehrmals deutlich aufblitzen zu sehen. ==Gerade dieses Funkeln möchte ich als Hauptbeweis dafür ansehen, dass es sich um einen wirklichen Stern und keine Verdichtung handelt.== Wenn trotzdem die Photographie den Stern nicht zeigen sollte, so mag dies davon herrühren, dass der Stern in der Mitte des Kernes sitzt, also bei längerer Exposition durch dessen Helligkeit unkenntlich wird. Im Uebrigen kann ich nur Herrn Seraphimoff's Angaben vollinhaltlich bestätigen. Manora-Sternwarte, Lussinpiccolo (Jstrien), 1898 October 24. Leo Brenner.",
+  "en": "I had paid no attention to the first reports of a new star in the Andromeda Nebula, because I knew from experience that the nucleus of the nebula looks like a star at low powers. On 24 August 1895, for example, in air of quality 1 and at a power of 660, I had managed to resolve it into countless points of light of magnitude 13 at most (but probably 14 to 15). Prompted by Mr. Seraphimoff's report, however, I decided to examine the nebula at the first good opportunity, which came only this morning. On 24 August 1895 I had found signs of resolution already at a power of 189, while the star that I had seen before at a power of 98 had vanished (because it was really only a starlike condensation). ==Today, with powers of 125, 165, 254, 318, 375 and 525, I could see the star quite clearly,== and just as bright as the star that precedes the nebula, which I estimate at magnitude 11 to 12. With powers of 600 and 830, on the other hand, I saw no star. I therefore called Mrs. Manora, who did not know what it was about and who still remembered well how the nebula had looked in 1895. She fully confirmed my own impressions. And when I then looked at the nebula once more with all the powers, I even managed, in spite of the morning twilight (it was already 17½ hours), to see the star flash out clearly several times at a power of 830 too. ==It is just this twinkling that I would take as the main proof that this is a real star and not a condensation.== If photographs should nevertheless fail to show the star, this may be because the star sits in the middle of the nucleus, and so in a longer exposure is lost in its light. For the rest I can only confirm Mr. Seraphimoff's statements in full. Manora Observatory, Lussinpiccolo (Istria), 24 October 1898. Leo Brenner.",
+  "print": "Printed in Kiel in 1898. Scan from the NASA Astrophysics Data System.",
+  "url": "https://adsabs.harvard.edu/full/1898AN....148...59B",
+  "gap": 0,
+  "note": "Seraphimoff himself found that the star was the old nucleus of the nebula. Astronomers then counted the hours from noon, so 17½ hours is half past five in the morning.",
+  "cite": "Brenner 1898"
  }
 ]

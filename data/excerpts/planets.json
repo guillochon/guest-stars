@@ -8846,5 +8846,46 @@
   "url": "https://ndlsearch.ndl.go.jp/books/R100000111-I000019911",
   "text": "一、==五月中旬、南の方に惡星出現す、是を見るものは必ず死去すといふて、大に恐れける==、又此災ひを除くには、家ごとに牡丹餅をこしらへ食する時は、まぬが[るゝと云々]",
   "en": "==In the middle of the 5th month [about 9 to 18 June 1813] an evil star appeared in the south. It was said that whoever saw it would surely die, and people were greatly afraid.== And to avert this disaster, it was said, every house should make botamochi and eat them."
+ },
+ {
+  "year": 1860,
+  "when": "Jul 8",
+  "title": "A guest star at Mito that was Mars",
+  "rank": 1,
+  "image": "1860-japan-nanryo",
+  "w": 182,
+  "h": 900,
+  "box": [
+   [
+    0.67,
+    0.49,
+    0.3,
+    0.43
+   ],
+   [
+    0.17,
+    0.625,
+    0.22,
+    0.135
+   ],
+   [
+    0.02,
+    0.285,
+    0.17,
+    0.2
+   ]
+  ],
+  "who": "Unknown chronicler at Mito",
+  "work": "Nanryo nenroku, 6th month of 1860",
+  "short": "A chronicle of Mito, 1860",
+  "lang": "ja",
+  "how": "The entry stands between notes of the 4th and the 24th day of the 6th month (21 July and 10 August). The answer from Edo was added in red ink.",
+  "text": "一、前月廿日方ゟ東南ニ==一大星明見、客星之由==、□□時ゟ上り、其行甚速也、千里鏡ニ而窺之ニ楕圓の星ニ而有之由。（朱書）江戸天文方へ問合候処、==矢張大火星ニ而有之由==…",
+  "en": "Since about the 20th of last month [8 July 1860] ==one great star has been clearly seen== in the southeast, ==and is said to be a guest star==. It rises from the hour of [two signs unclear], and its motion is very fast. Looked at through a telescope, it is said to be an oval star. (In red ink:) When the astronomers' office at Edo was asked, ==it was the great Fire Star [Mars] after all== …",
+  "print": "The manuscript. National Diet Library.",
+  "url": "https://dl.ndl.go.jp/pid/2577048/1/78",
+  "gap": 0,
+  "note": "This is our own reading of the handwriting. The word for “oval” is probable, and we could not read the last signs of the red note.",
+  "at": "Mito"
  }
 ]
